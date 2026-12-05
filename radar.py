@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
-First-Source Gaming & Tech RSS Radar
-Runs on GitHub Actions, polls 21 primary RSS/Atom feeds directly,
-filters breaking news via Gemini Flash, and pushes concise alerts to Telegram.
+First-Source Gaming & Tech RSS Radar (v2)
+Runs on GitHub Actions, polls 30 verified primary RSS/Atom feeds directly,
+runs 2-pass Gemini Flash triage + full-article fact enrichment with 48h semantic
+deduplication, and pushes zero-spam alerts to Telegram.
 """
 
 from __future__ import annotations
@@ -15,11 +16,13 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 
@@ -29,11 +32,20 @@ LOCAL_OFFSET = timezone(timedelta(hours=int(os.getenv("LOCAL_UTC_OFFSET", "2")))
 SCHEDULER_OFFSET = timezone(timedelta(hours=int(os.getenv("SCHEDULER_UTC_OFFSET", "-4"))))
 
 STATE_PATH = Path(__file__).resolve().parent / "state" / "seen.json"
-MAX_SEEN_IDS = 2500
+MAX_SEEN_IDS = 3000
+MAX_RECENT_ALERTS = 60
+RECENT_ALERT_TTL_HOURS = 48
 LOOKBACK_HOURS = int(os.getenv("LOOKBACK_HOURS", "12"))
-MAX_ITEMS_TO_LLM = 45
+MAX_ITEMS_TO_LLM = 50
 HTTP_TIMEOUT = 15
-USER_AGENT = "GamingRSSRadar/1.0 (contact@gaming-rss-radar.dev)"
+ARTICLE_TIMEOUT = 10
+ARTICLE_MAX_BYTES = 350_000
+
+USER_AGENT = "GamingRSSRadar/2.0 (contact@gaming-rss-radar.dev)"
+BROWSER_UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
 
 # Priority list of Gemini Flash models
 GEMINI_MODELS = [
@@ -42,7 +54,7 @@ GEMINI_MODELS = [
     "gemini-3.1-flash-lite",
 ]
 
-# Keywords used strictly to filter noisy universal streams (GitHub DMCA / SEC)
+# Keywords used strictly to filter noisy universal streams (GitHub DMCA)
 DMCA_KEYWORDS = (
     "take-two",
     "rockstar",
@@ -72,6 +84,7 @@ DMCA_KEYWORDS = (
     "bandai namco",
     "pokemon",
     "riot games",
+    "larian",
 )
 
 SEC_IMPORTANT_FORMS = ("8-K", "10-Q", "NT 10-Q", "10-K", "NT 10-K", "6-K")
@@ -96,38 +109,86 @@ FEEDS: list[dict[str, Any]] = [
         "tier": 0,
         "filter_mode": "sec",
     },
-    # Tier 0/1: Official YouTube Channels (0-min delay via XML RSS)
+    # Tier 0: Key Official Studio / Hardware / Tech YouTube Channels (0-min XML RSS)
     {
         "name": "YouTube: Digital Foundry",
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9PBzalIcEQCsiIkq36PyUA",
         "tier": 0,
+        "is_youtube": True,
     },
     {
         "name": "YouTube: Rockstar Games",
         "url": "https://www.youtube.com/feeds/videos.xml?user=RockstarGames",
         "tier": 0,
+        "is_youtube": True,
     },
     {
         "name": "YouTube: The Game Awards",
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_0CVCfC_3iuHqmyClu59Uw",
         "tier": 0,
+        "is_youtube": True,
     },
+    {
+        "name": "YouTube: Valve",
+        "url": "https://www.youtube.com/feeds/videos.xml?user=Valve",
+        "tier": 0,
+        "is_youtube": True,
+    },
+    {
+        "name": "YouTube: NVIDIA GeForce",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCL-g3eGJi1omSDSz48AML-g",
+        "tier": 0,
+        "is_youtube": True,
+    },
+    {
+        "name": "YouTube: FromSoftware",
+        "url": "https://www.youtube.com/feeds/videos.xml?user=FromSoftwareInc",
+        "tier": 0,
+        "is_youtube": True,
+    },
+    {
+        "name": "YouTube: CD PROJEKT RED",
+        "url": "https://www.youtube.com/feeds/videos.xml?user=CDPRED",
+        "tier": 0,
+        "is_youtube": True,
+    },
+    {
+        "name": "YouTube: Larian Studios",
+        "url": "https://www.youtube.com/feeds/videos.xml?user=LarianStudios",
+        "tier": 0,
+        "is_youtube": True,
+    },
+    # Tier 1: Platform Official YouTube Channels & Direct Official Blogs
     {
         "name": "YouTube: PlayStation",
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-2Y8dQb0S6DtpxNgAKoJKA",
         "tier": 1,
+        "is_youtube": True,
     },
     {
         "name": "YouTube: Xbox",
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjBp_7RuDBUYbd1LegWEJ8g",
         "tier": 1,
+        "is_youtube": True,
     },
     {
         "name": "YouTube: Nintendo America",
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGIY_O-8vW4rfX98KlMkvRg",
         "tier": 1,
+        "is_youtube": True,
     },
-    # Tier 1: Direct Official Blogs & Press Wires
+    {
+        "name": "YouTube: Capcom USA",
+        "url": "https://www.youtube.com/feeds/videos.xml?user=CapcomUnityVideos",
+        "tier": 1,
+        "is_youtube": True,
+    },
+    {
+        "name": "YouTube: Bethesda Softworks",
+        "url": "https://www.youtube.com/feeds/videos.xml?user=BethesdaSoftworks",
+        "tier": 1,
+        "is_youtube": True,
+    },
     {
         "name": "PlayStation Blog",
         "url": "https://blog.playstation.com/feed/",
@@ -148,7 +209,7 @@ FEEDS: list[dict[str, Any]] = [
         "url": "https://www.gematsu.com/feed",
         "tier": 1,
     },
-    # Tier 1/2: Fast Insiders, GTA 6, Hardware & Industry
+    # Tier 1: Fast Insiders, GTA 6, Leaks, Patches & Hardware
     {
         "name": "RockstarINTEL",
         "url": "https://rockstarintel.com/feed/",
@@ -164,6 +225,17 @@ FEEDS: list[dict[str, Any]] = [
         "url": "https://videocardz.com/rss-feed",
         "tier": 1,
     },
+    {
+        "name": "MP1st",
+        "url": "https://mp1st.com/feed",
+        "tier": 1,
+    },
+    {
+        "name": "DSOGaming",
+        "url": "https://www.dsogaming.com/feed/",
+        "tier": 1,
+    },
+    # Tier 2: Fast Backup Gaming & Industry Wires
     {
         "name": "VGC",
         "url": "https://www.videogameschronicle.com/feed/",
@@ -192,22 +264,183 @@ FEEDS: list[dict[str, Any]] = [
 ]
 
 
-# ----------------------------- Utilities -----------------------------
+# ----------------------------- Text Cleaning & HTML Extraction -----------------------------
+
+class ArticleTextExtractor(HTMLParser):
+    """Lightweight stdlib HTML -> main article text extractor."""
+
+    SKIP_TAGS = {
+        "script", "style", "noscript", "svg", "nav", "footer",
+        "header", "aside", "form", "iframe", "button", "select",
+    }
+    BLOCK_TAGS = {"p", "h1", "h2", "h3", "h4", "li", "blockquote", "tr", "div", "section"}
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.skip_depth = 0
+        self.in_article = False
+        self.article_depth = 0
+        self.article_chunks: list[str] = []
+        self.all_chunks: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        t = tag.lower()
+        if t in self.SKIP_TAGS:
+            self.skip_depth += 1
+            return
+        if t == "article":
+            self.in_article = True
+            self.article_depth += 1
+        if t in self.BLOCK_TAGS and self.skip_depth == 0:
+            if self.in_article:
+                self.article_chunks.append("\n")
+            self.all_chunks.append("\n")
+
+    def handle_endtag(self, tag: str) -> None:
+        t = tag.lower()
+        if t in self.SKIP_TAGS and self.skip_depth > 0:
+            self.skip_depth -= 1
+            return
+        if t == "article" and self.article_depth > 0:
+            self.article_depth -= 1
+            if self.article_depth == 0:
+                self.in_article = False
+
+    def handle_data(self, data: str) -> None:
+        if self.skip_depth > 0:
+            return
+        txt = re.sub(r"\s+", " ", data).strip()
+        if not txt:
+            return
+        if self.in_article:
+            self.article_chunks.append(txt + " ")
+        self.all_chunks.append(txt + " ")
+
+    def get_text(self, max_chars: int = 3200) -> str:
+        article_joined = "".join(self.article_chunks)
+        raw = article_joined if len(article_joined) >= 350 else "".join(self.all_chunks)
+        lines: list[str] = []
+        seen_lines: set[str] = set()
+        for line in raw.splitlines():
+            clean = re.sub(r"\s+", " ", line).strip()
+            if len(clean) < 28:
+                continue
+            low = clean.lower()
+            if any(
+                noise in low
+                for noise in (
+                    "cookie", "subscribe to", "sign up for", "privacy policy",
+                    "all rights reserved", "read more:", "related:", "follow us on",
+                    "leave a comment", "advertisement",
+                )
+            ):
+                continue
+            if clean in seen_lines:
+                continue
+            seen_lines.add(clean)
+            lines.append(clean)
+        return "\n".join(lines)[:max_chars]
+
 
 def strip_tags(text: str) -> str:
     if not text:
         return ""
     text = html.unescape(text)
+    text = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", text, flags=re.IGNORECASE | re.DOTALL)
+    text = re.sub(r"<br\s*/?>", "\n", text, flags=re.IGNORECASE)
+    text = re.sub(r"</p\s*>", "\n", text, flags=re.IGNORECASE)
     text = re.sub(r"<[^>]+>", " ", text)
-    text = re.sub(r"\s+", " ", text).strip()
-    return text
+    lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in text.splitlines()]
+    return "\n".join(ln for ln in lines if ln).strip()
 
+
+def clean_rss_text(text: str) -> str:
+    """Remove common WordPress / RSS boilerplate while keeping all factual content."""
+    text = strip_tags(text)
+    if not text:
+        return ""
+    # Strip MP1st / WordPress RSS preambles and footers
+    text = re.sub(
+        r"Having trouble viewing the text\? You can always read the original article here:.*?(?:\n|$)",
+        "",
+        text,
+        flags=re.IGNORECASE,
+    )
+    text = re.sub(
+        r"The post .*? appeared first on .*?(?:\n|$)",
+        "",
+        text,
+        flags=re.IGNORECASE,
+    )
+    return re.sub(r"\n{3,}", "\n\n", text).strip()
+
+
+def clean_youtube_description(raw: str) -> str:
+    """Strip sponsor promo blocks, affiliate URLs, and social footers from YouTube descriptions."""
+    text = strip_tags(raw)
+    if not text:
+        return ""
+    kept: list[str] = []
+    skip_sponsor_block = False
+    for line in text.splitlines():
+        low = line.lower().strip()
+        if not low:
+            skip_sponsor_block = False
+            continue
+        if any(
+            marker in low
+            for marker in (
+                "thanks to ", "sponsored by", "black friday deals", "check out their",
+                "use code ", "discount - http", "subscribe for more", "follow us on",
+                "merch!", "store.", "patreon.com", "join this channel",
+            )
+        ):
+            skip_sponsor_block = True
+            continue
+        # Lines that are pure affiliate product promo with links
+        if skip_sponsor_block and ("http://" in low or "https://" in low or "% discount" in low or "% off" in low):
+            continue
+        skip_sponsor_block = False
+        # Remove bare URLs inline to keep prose dense
+        cleaned_line = re.sub(r"https?://\S+", "", line).strip(" -|")
+        if len(cleaned_line) >= 12:
+            kept.append(cleaned_line)
+    result = "\n".join(kept).strip()
+    return result or text
+
+
+def fetch_article_text(url: str) -> str:
+    """Best-effort fetch of main article body for Pass-2 fact enrichment."""
+    if not url or "youtube.com" in url or "youtu.be" in url or "github.com/github/dmca" in url:
+        return ""
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": BROWSER_UA,
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept-Language": "en-US,en;q=0.9",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=ARTICLE_TIMEOUT) as resp:
+            ctype = (resp.headers.get("Content-Type") or "").lower()
+            if "html" not in ctype and "text" not in ctype:
+                return ""
+            raw = resp.read(ARTICLE_MAX_BYTES).decode("utf-8", errors="ignore")
+        parser = ArticleTextExtractor()
+        parser.feed(raw)
+        extracted = parser.get_text(max_chars=3200)
+        return extracted if len(extracted) >= 260 else ""
+    except Exception:
+        return ""
+
+
+# ----------------------------- Utilities & State -----------------------------
 
 def parse_dt(raw: str | None) -> datetime | None:
     if not raw:
         return None
     raw = raw.strip()
-    # RFC 2822 (RSS pubDate)
     try:
         dt = email.utils.parsedate_to_datetime(raw)
         if dt.tzinfo is None:
@@ -215,7 +448,6 @@ def parse_dt(raw: str | None) -> datetime | None:
         return dt.astimezone(timezone.utc)
     except Exception:
         pass
-    # ISO 8601 (Atom updated/published)
     try:
         iso = raw.replace("Z", "+00:00")
         dt = datetime.fromisoformat(iso)
@@ -235,24 +467,47 @@ def local_tag(tag: str) -> str:
     return tag.split("}", 1)[-1] if "}" in tag else tag
 
 
-def load_state() -> dict[str, str]:
+def load_state() -> tuple[dict[str, str], list[dict[str, str]]]:
     if not STATE_PATH.exists():
-        return {}
+        return {}, []
     try:
         data = json.loads(STATE_PATH.read_text(encoding="utf-8"))
         seen = data.get("seen", {})
-        if isinstance(seen, dict):
-            return seen
+        if not isinstance(seen, dict):
+            seen = {}
+        recent = data.get("recent_alerts", [])
+        if not isinstance(recent, list):
+            recent = []
+        # Filter recent alerts to RECENT_ALERT_TTL_HOURS
+        cutoff = datetime.now(timezone.utc) - timedelta(hours=RECENT_ALERT_TTL_HOURS)
+        fresh_recent: list[dict[str, str]] = []
+        for rec in recent:
+            if not isinstance(rec, dict):
+                continue
+            dt = parse_dt(rec.get("sent_utc"))
+            if dt is None or dt >= cutoff:
+                fresh_recent.append(rec)
+        return seen, fresh_recent[:MAX_RECENT_ALERTS]
     except Exception as exc:
         print(f"[WARN] Failed to load state: {exc}")
-    return {}
+        return {}, []
 
 
-def save_state(seen: dict[str, str]) -> None:
+def save_state(seen: dict[str, str], recent_alerts: list[dict[str, str]]) -> None:
     STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
-    # Keep newest MAX_SEEN_IDS entries sorted by timestamp
-    items = sorted(seen.items(), key=lambda kv: kv[1], reverse=True)[:MAX_SEEN_IDS]
-    payload = {"seen": dict(items), "updated_utc": datetime.now(timezone.utc).isoformat()}
+    seen_items = sorted(seen.items(), key=lambda kv: kv[1], reverse=True)[:MAX_SEEN_IDS]
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=RECENT_ALERT_TTL_HOURS)
+    pruned_recent: list[dict[str, str]] = []
+    for rec in recent_alerts:
+        dt = parse_dt(rec.get("sent_utc"))
+        if dt is None or dt >= cutoff:
+            pruned_recent.append(rec)
+    pruned_recent = pruned_recent[-MAX_RECENT_ALERTS:]
+    payload = {
+        "seen": dict(seen_items),
+        "recent_alerts": pruned_recent,
+        "updated_utc": datetime.now(timezone.utc).isoformat(),
+    }
     STATE_PATH.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
@@ -263,6 +518,7 @@ def fetch_single_feed(feed: dict[str, Any]) -> list[dict[str, Any]]:
     name = feed["name"]
     tier = feed.get("tier", 2)
     filter_mode = feed.get("filter_mode")
+    is_youtube = bool(feed.get("is_youtube", False))
 
     req = urllib.request.Request(
         url,
@@ -271,11 +527,20 @@ def fetch_single_feed(feed: dict[str, Any]) -> list[dict[str, Any]]:
             "Accept": "application/atom+xml, application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
         },
     )
-    try:
-        with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT) as resp:
-            raw_bytes = resp.read()
-    except Exception as exc:
-        print(f"[WARN] Feed failed ({name}): {exc}")
+    raw_bytes = b""
+    last_err: Exception | None = None
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT) as resp:
+                raw_bytes = resp.read()
+            last_err = None
+            break
+        except Exception as exc:
+            last_err = exc
+            if attempt == 0:
+                time.sleep(0.8)
+    if last_err is not None:
+        print(f"[WARN] Feed failed ({name}): {last_err}")
         return []
 
     try:
@@ -293,7 +558,8 @@ def fetch_single_feed(feed: dict[str, Any]) -> list[dict[str, Any]]:
                 continue
             title = ""
             link = ""
-            summary = ""
+            summary_raw = ""
+            content_raw = ""
             pub_raw = ""
             for child in entry:
                 ctag = local_tag(child.tag)
@@ -304,15 +570,23 @@ def fetch_single_feed(feed: dict[str, Any]) -> list[dict[str, Any]]:
                     rel = child.attrib.get("rel", "alternate")
                     if href and (rel == "alternate" or not link):
                         link = href
-                elif ctag in ("summary", "content") and not summary:
-                    summary = strip_tags("".join(child.itertext()))
+                elif ctag == "summary" and not summary_raw:
+                    summary_raw = "".join(child.itertext())
+                elif ctag == "content" and not content_raw:
+                    content_raw = "".join(child.itertext())
                 elif ctag == "group":  # YouTube media:group
                     for sub in child:
-                        if local_tag(sub.tag) == "description" and not summary:
-                            summary = strip_tags("".join(sub.itertext()))
+                        if local_tag(sub.tag) == "description" and not content_raw:
+                            content_raw = "".join(sub.itertext())
                 elif ctag in ("published", "updated"):
                     if ctag == "published" or not pub_raw:
                         pub_raw = (child.text or "").strip()
+
+            if is_youtube:
+                full_text = clean_youtube_description(content_raw or summary_raw)
+            else:
+                full_text = clean_rss_text(content_raw or summary_raw)
+
             if title:
                 entries.append(
                     {
@@ -320,7 +594,8 @@ def fetch_single_feed(feed: dict[str, Any]) -> list[dict[str, Any]]:
                         "tier": tier,
                         "title": title,
                         "link": link,
-                        "summary": summary[:420],
+                        "summary": full_text[:650],
+                        "full_text": full_text[:3400],
                         "published_dt": parse_dt(pub_raw),
                     }
                 )
@@ -332,7 +607,8 @@ def fetch_single_feed(feed: dict[str, Any]) -> list[dict[str, Any]]:
                 continue
             title = ""
             link = ""
-            summary = ""
+            desc_raw = ""
+            encoded_raw = ""
             pub_raw = ""
             for child in item:
                 ctag = local_tag(child.tag)
@@ -340,10 +616,17 @@ def fetch_single_feed(feed: dict[str, Any]) -> list[dict[str, Any]]:
                     title = strip_tags("".join(child.itertext()))
                 elif ctag == "link" and not link:
                     link = (child.text or "").strip()
-                elif ctag in ("description", "encoded") and not summary:
-                    summary = strip_tags("".join(child.itertext()))
+                elif ctag == "description" and not desc_raw:
+                    desc_raw = "".join(child.itertext())
+                elif ctag == "encoded" and not encoded_raw:
+                    encoded_raw = "".join(child.itertext())
                 elif ctag in ("pubDate", "date", "published") and not pub_raw:
                     pub_raw = (child.text or "").strip()
+
+            # Prefer full <content:encoded> over short <description> when richer
+            clean_desc = clean_rss_text(desc_raw)
+            clean_enc = clean_rss_text(encoded_raw)
+            best_full = clean_enc if len(clean_enc) > len(clean_desc) else clean_desc
             if title:
                 entries.append(
                     {
@@ -351,12 +634,13 @@ def fetch_single_feed(feed: dict[str, Any]) -> list[dict[str, Any]]:
                         "tier": tier,
                         "title": title,
                         "link": link,
-                        "summary": summary[:420],
+                        "summary": best_full[:650],
+                        "full_text": best_full[:3400],
                         "published_dt": parse_dt(pub_raw),
                     }
                 )
 
-    # Apply pre-filters for noisy universal feeds (GitHub DMCA / SEC)
+    # Apply pre-filters for noisy universal streams (GitHub DMCA / SEC)
     filtered: list[dict[str, Any]] = []
     for e in entries:
         haystack = f"{e['title']} {e['summary']} {e['link']}".lower()
@@ -371,13 +655,23 @@ def fetch_single_feed(feed: dict[str, Any]) -> list[dict[str, Any]]:
     return filtered
 
 
-def collect_new_items(seen: dict[str, str], is_first_run: bool) -> tuple[list[dict[str, Any]], dict[str, str]]:
+def collect_new_items(
+    seen: dict[str, str], is_first_run: bool
+) -> tuple[list[dict[str, Any]], dict[str, str], dict[str, str]]:
+    """
+    Returns:
+      - candidate fresh items (up to MAX_ITEMS_TO_LLM)
+      - baseline_seen (existing seen + stale/already-filtered IDs)
+      - fresh_id_map ({item_id: iso_timestamp} for candidate fresh items, committed only after successful processing)
+    """
     now_utc = datetime.now(timezone.utc)
     cutoff_utc = now_utc - timedelta(hours=LOOKBACK_HOURS)
     new_items: list[dict[str, Any]] = []
-    updated_seen = dict(seen)
+    baseline_seen = dict(seen)
+    fresh_id_map: dict[str, str] = {}
+    seen_in_cycle: set[str] = set()
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
         results = list(pool.map(fetch_single_feed, FEEDS))
 
     total_fetched = sum(len(r) for r in results)
@@ -386,90 +680,43 @@ def collect_new_items(seen: dict[str, str], is_first_run: bool) -> tuple[list[di
     for feed_entries in results:
         for item in feed_entries:
             item_id = make_item_id(item["source"], item["link"], item["title"])
-            if item_id in updated_seen:
+            if item_id in baseline_seen or item_id in seen_in_cycle:
                 continue
+            seen_in_cycle.add(item_id)
 
             pub_dt = item["published_dt"]
-            # Mark everything seen immediately so old items never trigger later
-            updated_seen[item_id] = (pub_dt or now_utc).isoformat()
+            iso_ts = (pub_dt or now_utc).isoformat()
 
-            # Skip stale items older than LOOKBACK_HOURS
+            # Stale items older than LOOKBACK_HOURS go straight into baseline_seen
             if pub_dt is not None and pub_dt < cutoff_utc:
+                baseline_seen[item_id] = iso_ts
                 continue
 
-            # Add formatted local timestamp
             dt_display = (pub_dt or now_utc).astimezone(LOCAL_OFFSET)
             item["id"] = item_id
             item["published_local"] = dt_display.strftime("%d.%m %H:%M")
             item["sort_ts"] = (pub_dt or now_utc).timestamp()
+            fresh_id_map[item_id] = iso_ts
             new_items.append(item)
 
     # Sort: Tier 0 first, then newest first
     new_items.sort(key=lambda x: (x["tier"], -x["sort_ts"]))
+    selected_items = new_items[:MAX_ITEMS_TO_LLM]
+    selected_id_map = {it["id"]: fresh_id_map[it["id"]] for it in selected_items}
 
     if is_first_run:
-        print(f"[INFO] First run baseline seeded ({len(updated_seen)} items). Picking freshest window for test digest.")
+        print(f"[INFO] First run baseline seeded ({len(baseline_seen) + len(selected_id_map)} items). Picking freshest window.")
 
-    return new_items[:MAX_ITEMS_TO_LLM], updated_seen
-
-
-# ----------------------------- Gemini Filter -----------------------------
-
-def build_prompt(items: list[dict[str, Any]], is_first_run: bool) -> str:
-    compact = [
-        {
-            "source": it["source"],
-            "tier": it["tier"],
-            "time_local": it["published_local"],
-            "title": it["title"],
-            "summary": it["summary"],
-            "url": it["link"],
-        }
-        for it in items
-    ]
-
-    max_alerts = 4 if is_first_run else 5
-    return f"""Ты — жёсткий новостной редактор и охотник за инсайдами для англоязычного игрового X-аккаунта.
-Твоя задача: просмотреть свежие записи из первоисточников (GitHub DMCA, SEC, YouTube Digital Foundry / Rockstar / TGA, PlayStation Blog, Xbox Wire, Insider Gaming, VideoCardz, Gematsu и др.) и выбрать ТОЛЬКО те новости, которые реально могут взорвать игровой X (Twitter).
-
-ГЛАВНЫЕ ПРИОРИТЕТЫ:
-1. GTA 6 / Rockstar Games (патчи, баги, глитчи, ПК-порты, DMCA, рекорды, сливы, онлайн).
-2. Технические и консольные споры / железо (Digital Foundry, PS5 Pro, Switch 2 FPS/разрешение, NVIDIA / RTX / суды / скандалы).
-3. Громкие сливы, анонсы, The Game Awards, крупные трейлеры, скандалы с ценами/дисками/микротранзакциями, увольнения/покупки студий, рекорды Steam/Valve.
-
-ЖЁСТКО ОТСЕИВАЙ (НИКОГДА не включай в alerts):
-- Ежедневные головоломки (NYT Connections, Wordle), обычные гайды ("how to find X"), списки скидок/распродаж, мелкий киберспорт, мелкие патчи нишевых инди, рекламу мерча/аксессуаров без громкого инфоповода, пустые перепечатки.
-- Если в списке НЕТ реально сильных инфоповодов — верни строго {{"alerts": []}}. Лучше промолчать, чем слать спам!
-
-ПРАВИЛА ОТВЕТА:
-- Верни ТОЛЬКО валидный JSON строго такого формата (без markdown-обёртки и лишнего текста):
-{{
-  "alerts": [
-    {{
-      "tier": "RED" или "HOT",
-      "headline_ru": "Короткий хлёсткий заголовок на русском (до 110 символов)",
-      "facts_ru": "2-3 плотных предложения на русском со всеми точными фактами, цифрами и цитатами СТРОГО из входных данных (ничего не выдумывай!). Если это слух/утечка — явно пометь.",
-      "angle_ru": "1 острый угол захода для поста в X (под реплаи, холивар, закладки или иронию; БЕЗ готового английского твита!)",
-      "visual_ru": "Короткая идея визуала или Quote Post",
-      "source": "Название источника",
-      "time_local": "ДД.ММ ЧЧ:ММ",
-      "url": "Точная ссылка из входных данных"
-    }}
-  ]
-}}
-- Выбери максимум {max_alerts} самых сильных и разных новостей (объединяй дубли одной и той же новости с разных сайтов в один алерт, выбирая лучший первоисточник!).
-- "RED" ставь ТОЛЬКО для реальных бомб (срочный DMCA Take-Two/Nintendo, новый патч/слив GTA 6, крупный разбор Digital Foundry, громкий анонс/трейлер, обвал/суд NVIDIA, покупка/закрытие крупной студии).
-
-СВЕЖИЕ ЗАПИСИ ИЗ ПЕРВОИСТОЧНИКОВ:
-{json.dumps(compact, ensure_ascii=False)}
-"""
+    return selected_items, baseline_seen, selected_id_map
 
 
-def call_gemini(api_key: str, prompt: str) -> dict[str, Any] | None:
+# ----------------------------- Gemini Two-Pass Pipeline -----------------------------
+
+def call_gemini_json(api_key: str, prompt: str, label: str = "Gemini") -> dict[str, Any] | None:
     payload = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {
-            "temperature": 0.2,
+            "temperature": 0.15,
             "responseMimeType": "application/json",
         },
     }
@@ -477,34 +724,161 @@ def call_gemini(api_key: str, prompt: str) -> dict[str, Any] | None:
 
     for model in GEMINI_MODELS:
         endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        req = urllib.request.Request(
-            endpoint,
-            data=body,
-            headers={
-                "Content-Type": "application/json",
-                "User-Agent": USER_AGENT,
-                "x-goog-api-key": api_key,
-            },
-            method="POST",
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=45) as resp:
-                raw = json.loads(resp.read().decode("utf-8"))
-            text = raw["candidates"][0]["content"]["parts"][0]["text"].strip()
-            # Clean optional ```json fences just in case
-            text = re.sub(r"^```(?:json)?\s*", "", text)
-            text = re.sub(r"\s*```$", "", text)
-            parsed = json.loads(text)
-            if isinstance(parsed, dict) and isinstance(parsed.get("alerts"), list):
-                print(f"[INFO] Gemini model '{model}' succeeded ({len(parsed['alerts'])} alerts).")
-                return parsed
-        except urllib.error.HTTPError as exc:
-            err_body = exc.read().decode("utf-8", errors="ignore")[:220].replace("\n", " ")
-            print(f"[WARN] Gemini '{model}' HTTP {exc.code}: {err_body}")
-        except Exception as exc:
-            print(f"[WARN] Gemini '{model}' failed: {exc}")
+        for attempt in range(2):
+            req = urllib.request.Request(
+                endpoint,
+                data=body,
+                headers={
+                    "Content-Type": "application/json",
+                    "User-Agent": USER_AGENT,
+                    "x-goog-api-key": api_key,
+                },
+                method="POST",
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=45) as resp:
+                    raw = json.loads(resp.read().decode("utf-8"))
+                text = raw["candidates"][0]["content"]["parts"][0]["text"].strip()
+                text = re.sub(r"^```(?:json)?\s*", "", text)
+                text = re.sub(r"\s*```$", "", text)
+                parsed = json.loads(text)
+                if isinstance(parsed, dict):
+                    print(f"[INFO] {label} via '{model}' succeeded.")
+                    return parsed
+            except urllib.error.HTTPError as exc:
+                err_body = exc.read().decode("utf-8", errors="ignore")[:220].replace("\n", " ")
+                print(f"[WARN] {label} '{model}' HTTP {exc.code}: {err_body}")
+                if exc.code in (500, 502, 503, 504) and attempt == 0:
+                    time.sleep(2.0)
+                    continue
+                break
+            except Exception as exc:
+                print(f"[WARN] {label} '{model}' failed: {exc}")
+                if attempt == 0:
+                    time.sleep(1.5)
+                    continue
+                break
 
     return None
+
+
+def build_triage_prompt(
+    items: list[dict[str, Any]], recent_alerts: list[dict[str, str]], is_first_run: bool
+) -> str:
+    compact = [
+        {
+            "id": it["id"],
+            "source": it["source"],
+            "tier": it["tier"],
+            "time_local": it["published_local"],
+            "title": it["title"],
+            "summary": it["summary"],
+        }
+        for it in items
+    ]
+    already_sent = [
+        {"topic": r.get("topic", ""), "summary": r.get("summary", ""), "source": r.get("source", "")}
+        for r in recent_alerts[-35:]
+    ]
+    max_picks = 4 if is_first_run else 5
+
+    return f"""Ты — максимально жёсткий новостной редактор и охотник за инсайдами для англоязычного игрового X-аккаунта.
+Задача (ЭТАП 1 — ОТБОР): просмотри свежие записи из первоисточников и выбери ТОЛЬКО настоящие бомбы и сильные вирусные инфоповоды, которые реально способны взорвать игровой X (Twitter).
+
+ГЛАВНЫЕ ПРИОРИТЕТЫ (высший балл):
+1. GTA 6 / Rockstar Games (патчи, баги, глитчи, ПК-порт, DMCA Take-Two, GTA 6 Online, разборы, сливы, рекорды, актёры).
+2. Технические и консольные споры / железо (Digital Foundry, PS5 Pro, Switch 2 FPS/графика, NVIDIA / RTX / DLSS / суды / скандалы, железо Valve).
+3. Крупнейшие события индустрии: громкие анонсы/трейлеры топ-студий (FromSoftware, CDPR, Larian, Valve, Sony, Xbox, Nintendo, Capcom, Bethesda), The Game Awards, крупные сливы, скандалы с ценами/дисками/закрытиями/увольнениями/покупками студий, рекорды Steam.
+
+ЖЁСТКО ОТСЕИВАЙ (НИКОГДА не выбирай):
+- Мелкие/нишевые инди (cozy games, неизвестные пиксель-арт проекты), обычные даты выхода мелких игр, ежедневные головоломки, гайды ("Where to find...", "How to..."), списки скидок/распродаж, мелкий киберспорт, рекламу мерча, опросы сайтов ("Poll: ..."), минорные утилиты/драйверы без громкой фичи.
+- Если в списке НЕТ реально жёстких, сильных инфоповодов — верни строго {{"picks": []}}. Лучше промолчать, чем слать проходняк!
+
+УЖЕ ОТПРАВЛЕННЫЕ ТЕМЫ ЗА ПОСЛЕДНИЕ 48 ЧАСОВ (СТРОГО НЕ ДУБЛИРОВАТЬ, даже если ту же новость перепечатал другой сайт! Повторно бери ТОЛЬКО если появился реально крупный новый апдейт/опровержение/официальный ответ — тогда ставь tier="UPDATE"):
+{json.dumps(already_sent, ensure_ascii=False)}
+
+ФОРМАТ ОТВЕТА — строго валидный JSON без лишнего текста:
+{{
+  "picks": [
+    {{
+      "id": "точный id из входных данных",
+      "tier": "RED" | "HOT" | "UPDATE",
+      "topic_slug": "short-english-kebab-slug-for-dedup"
+    }}
+  ]
+}}
+- Выбери максимум {max_picks} самых сильных и РАЗНЫХ новостей (объединяй дубли одной темы с разных сайтов в 1 лучший первоисточник).
+- "RED" ставь ТОЛЬКО для срочных бомб (DMCA Take-Two/Nintendo, свежий разбор DF, крупный патч/слив GTA 6, трейлер/анонс ААА-уровня, крупный суд/обвал NVIDIA, закрытие/покупка крупной студии).
+
+СВЕЖИЕ ЗАПИСИ:
+{json.dumps(compact, ensure_ascii=False)}
+"""
+
+
+def build_brief_prompt(enriched_picks: list[dict[str, Any]]) -> str:
+    return f"""Ты — точный новостной редактор для англоязычного игрового X-аккаунта.
+Задача (ЭТАП 2 — ФИНАЛЬНАЯ КАРТОЧКА): на основе ПОЛНЫХ проверенных текстов выбранных первоисточников оформи короткие, хлёсткие русские карточки для Telegram.
+
+КРИТИЧЕСКИЕ ПРАВИЛА ФАКТЧЕКИНГА (НАРУШАТЬ ЗАПРЕЩЕНО):
+1. НИЧЕГО НЕ ВЫДУМЫВАЙ и НЕ ДОДУМЫВАЙ сверх входного текста! Если в тексте не упоминаются просадки FPS на PS5 — не пиши про них.
+2. Извлекай МАКСИМУМ КОНКРЕТИКИ из полного текста: точные имена актёров/разработчиков/аналитиков, реальные цифры бенчмарков (FPS, ms, % — и если заголовок преувеличивает по сравнению с реальными тестами в тексте, укажи реальные цифры!), названия студий, патчей, игр и точные цитаты.
+3. Если это слух или утечка — явно пометь словом «Слух:» или «Утечка:».
+4. Поле "angle_ru" — только 1 острый угол захода для поста в X на русском (под реплаи, закладки, холивар или иронию). БЕЗ готового английского твита!
+
+ФОРМАТ ОТВЕТА — строго валидный JSON:
+{{
+  "alerts": [
+    {{
+      "tier": "RED" | "HOT" | "UPDATE",
+      "topic_slug": "точный topic_slug из входа",
+      "topic_en": "Short neutral 6-10 word English topic summary for dedup log",
+      "headline_ru": "Короткий хлёсткий заголовок на русском (до 110 символов)",
+      "facts_ru": "2-3 плотных предложения на русском со всеми точными фактами, именами и цифрами СТРОГО из входного текста.",
+      "angle_ru": "1 конкретный угол подачи для X (без готового английского твита)",
+      "visual_ru": "Конкретная идея визуала или Quote Post",
+      "source": "Точное название источника из входа",
+      "time_local": "Точное time_local из входа",
+      "url": "Точная ссылка url из входа"
+    }}
+  ]
+}}
+
+ВЫБРАННЫЕ НОВОСТИ С ПОЛНЫМ ТЕКСТОМ ПЕРВОИСТОЧНИКОВ:
+{json.dumps(enriched_picks, ensure_ascii=False)}
+"""
+
+
+def enrich_picked_items(picks: list[dict[str, Any]], items_by_id: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
+    selected: list[tuple[dict[str, Any], dict[str, Any]]] = []
+    seen_ids: set[str] = set()
+    for p in picks:
+        item_id = str(p.get("id", "")).strip()
+        if not item_id or item_id in seen_ids or item_id not in items_by_id:
+            continue
+        seen_ids.add(item_id)
+        selected.append((p, items_by_id[item_id]))
+
+    def _enrich_one(pair: tuple[dict[str, Any], dict[str, Any]]) -> dict[str, Any]:
+        pick, it = pair
+        body_text = it.get("full_text") or it.get("summary") or ""
+        # If RSS body is thin (< 750 chars), try fetching the full article HTML
+        if len(body_text) < 750 and it.get("link"):
+            fetched = fetch_article_text(it["link"])
+            if len(fetched) > len(body_text):
+                body_text = fetched
+                print(f"[INFO] Enriched full article ({len(fetched)} chars) from {it['source']}.")
+        return {
+            "tier": str(pick.get("tier", "HOT")).upper(),
+            "topic_slug": str(pick.get("topic_slug", it["id"])).strip()[:80],
+            "source": it["source"],
+            "time_local": it["published_local"],
+            "url": it["link"],
+            "title": it["title"],
+            "full_text": body_text[:3400],
+        }
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+        return list(pool.map(_enrich_one, selected))
 
 
 # ----------------------------- Telegram Sender -----------------------------
@@ -514,9 +888,15 @@ def format_telegram_messages(alerts: list[dict[str, Any]], now_local: datetime, 
         f"🛰 <b>First-Source Gaming Radar</b>\n"
         f"🕒 {now_local.strftime('%d.%m %H:%M')} (UTC+2) · {now_x.strftime('%I:%M %p').lstrip('0')} X\n"
     )
+    badge_map = {
+        "RED": "🚨 <b>СРОЧНО</b>",
+        "UPDATE": "🔄 <b>АПДЕЙТ</b>",
+        "HOT": "🔥 <b>ГОРЯЧО</b>",
+    }
     blocks: list[str] = []
     for a in alerts:
-        badge = "🚨 <b>СРОЧНО</b>" if str(a.get("tier", "")).upper() == "RED" else "🔥 <b>ГОРЯЧО</b>"
+        tier_key = str(a.get("tier", "HOT")).upper()
+        badge = badge_map.get(tier_key, "🔥 <b>ГОРЯЧО</b>")
         headline = html.escape(str(a.get("headline_ru", "")).strip())
         facts = html.escape(str(a.get("facts_ru", "")).strip())
         angle = html.escape(str(a.get("angle_ru", "")).strip())
@@ -535,7 +915,6 @@ def format_telegram_messages(alerts: list[dict[str, Any]], now_local: datetime, 
         )
         blocks.append(block)
 
-    # Split cleanly under Telegram's 4096-char limit
     messages: list[str] = []
     current = header
     for blk in blocks:
@@ -551,24 +930,43 @@ def format_telegram_messages(alerts: list[dict[str, Any]], now_local: datetime, 
 
 def send_telegram(token: str, chat_id: str, text: str) -> None:
     url = f"https://api.telegram.org/bot{token}/sendMessage"
-    payload = json.dumps(
-        {
+    for parse_mode in ("HTML", None):
+        payload_dict: dict[str, Any] = {
             "chat_id": chat_id,
-            "text": text,
-            "parse_mode": "HTML",
+            "text": text if parse_mode == "HTML" else strip_tags(text),
             "disable_web_page_preview": True,
         }
-    ).encode("utf-8")
-    req = urllib.request.Request(
-        url,
-        data=payload,
-        headers={"Content-Type": "application/json"},
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        res = json.loads(resp.read().decode("utf-8"))
-        if not res.get("ok"):
-            raise RuntimeError(f"Telegram API error: {res}")
+        if parse_mode:
+            payload_dict["parse_mode"] = parse_mode
+        payload = json.dumps(payload_dict).encode("utf-8")
+
+        for attempt in range(3):
+            req = urllib.request.Request(
+                url,
+                data=payload,
+                headers={"Content-Type": "application/json"},
+                method="POST",
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=20) as resp:
+                    res = json.loads(resp.read().decode("utf-8"))
+                    if res.get("ok"):
+                        return
+                    raise RuntimeError(f"Telegram API error: {res}")
+            except urllib.error.HTTPError as exc:
+                err_txt = exc.read().decode("utf-8", errors="ignore")[:200]
+                if exc.code == 400 and parse_mode == "HTML":
+                    print(f"[WARN] Telegram HTML rejected (400), retrying plain text: {err_txt}")
+                    break
+                if exc.code in (429, 500, 502, 503, 504) and attempt < 2:
+                    time.sleep(2.0 * (attempt + 1))
+                    continue
+                raise RuntimeError(f"Telegram HTTP {exc.code}: {err_txt}") from exc
+            except Exception as exc:
+                if attempt < 2:
+                    time.sleep(2.0 * (attempt + 1))
+                    continue
+                raise exc
 
 
 # ----------------------------- Main -----------------------------
@@ -579,30 +977,62 @@ def main() -> int:
     tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
     tg_chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 
-    seen = load_state()
+    seen, recent_alerts = load_state()
     is_first_run = len(seen) == 0
 
-    new_items, updated_seen = collect_new_items(seen, is_first_run)
+    new_items, baseline_seen, fresh_id_map = collect_new_items(seen, is_first_run)
     print(f"[INFO] Candidate fresh items after dedup: {len(new_items)}")
 
     alerts: list[dict[str, Any]] = []
+    gemini_processed_ok = False
+    fallback_sent_ids: set[str] = set()
+
     if new_items:
         if gemini_key:
-            prompt = build_prompt(new_items, is_first_run)
-            parsed = call_gemini(gemini_key, prompt)
-            if parsed is not None:
-                alerts = parsed.get("alerts", [])
+            triage_prompt = build_triage_prompt(new_items, recent_alerts, is_first_run)
+            triage_res = call_gemini_json(gemini_key, triage_prompt, label="Gemini Pass-1 Triage")
+            if triage_res is not None and isinstance(triage_res.get("picks"), list):
+                gemini_processed_ok = True
+                picks = triage_res["picks"]
+                print(f"[INFO] Pass-1 selected {len(picks)} high-impact item(s).")
+                if picks:
+                    items_by_id = {it["id"]: it for it in new_items}
+                    enriched = enrich_picked_items(picks, items_by_id)
+                    if enriched:
+                        brief_prompt = build_brief_prompt(enriched)
+                        brief_res = call_gemini_json(gemini_key, brief_prompt, label="Gemini Pass-2 Enrich")
+                        if brief_res is not None and isinstance(brief_res.get("alerts"), list):
+                            alerts = brief_res["alerts"]
+                        else:
+                            print("[WARN] Pass-2 failed — falling back to direct enriched summary.")
+                            for ep in enriched:
+                                alerts.append(
+                                    {
+                                        "tier": ep["tier"],
+                                        "topic_slug": ep["topic_slug"],
+                                        "topic_en": ep["title"][:90],
+                                        "headline_ru": ep["title"],
+                                        "facts_ru": ep["full_text"][:360] or "Новая запись в первоисточнике.",
+                                        "angle_ru": "Проверь первоисточник напрямую.",
+                                        "visual_ru": "Скрин первоисточника / Quote Post",
+                                        "source": ep["source"],
+                                        "time_local": ep["time_local"],
+                                        "url": ep["url"],
+                                    }
+                                )
             else:
-                # Safe fallback: only pass through Tier 0 critical feeds if Gemini is temporarily unavailable
-                print("[WARN] Falling back to Tier-0 direct alerts because Gemini failed.")
+                print("[WARN] Gemini unavailable — falling back to Tier-0 direct alerts only; deferring Tier 1/2.")
                 for it in new_items:
                     if it["tier"] == 0:
+                        fallback_sent_ids.add(it["id"])
                         alerts.append(
                             {
                                 "tier": "RED",
+                                "topic_slug": it["id"],
+                                "topic_en": it["title"][:90],
                                 "headline_ru": it["title"],
                                 "facts_ru": it["summary"] or "Новая запись в критическом первоисточнике.",
-                                "angle_ru": "Проверь первоисточник — сработал прямой триггер Tier-0.",
+                                "angle_ru": "Сработал прямой триггер Tier-0 (Gemini временно недоступна).",
                                 "visual_ru": "Скрин первоисточника / Quote Post",
                                 "source": it["source"],
                                 "time_local": it["published_local"],
@@ -613,9 +1043,12 @@ def main() -> int:
             print("[WARN] GEMINI_API_KEY not set — passing Tier-0 items only.")
             for it in new_items:
                 if it["tier"] == 0:
+                    fallback_sent_ids.add(it["id"])
                     alerts.append(
                         {
                             "tier": "HOT",
+                            "topic_slug": it["id"],
+                            "topic_en": it["title"][:90],
                             "headline_ru": it["title"],
                             "facts_ru": it["summary"] or "Новая запись в первоисточнике.",
                             "angle_ru": "Прямой алерт без AI-фильтра.",
@@ -625,6 +1058,8 @@ def main() -> int:
                             "url": it["link"],
                         }
                     )
+    else:
+        gemini_processed_ok = True
 
     now_utc = datetime.now(timezone.utc)
     now_local = now_utc.astimezone(LOCAL_OFFSET)
@@ -649,9 +1084,30 @@ def main() -> int:
     else:
         print("[INFO] No high-impact breaking news this cycle — staying silent.")
 
+    # Build final updated state safely
+    final_seen = dict(baseline_seen)
+    if gemini_processed_ok:
+        final_seen.update(fresh_id_map)
+    else:
+        # Preserve unprocessed Tier-1/2 items for the next cycle if Gemini had an outage
+        for fid in fallback_sent_ids:
+            if fid in fresh_id_map:
+                final_seen[fid] = fresh_id_map[fid]
+
+    updated_recent = list(recent_alerts)
+    for a in alerts:
+        updated_recent.append(
+            {
+                "topic": str(a.get("topic_slug", ""))[:80],
+                "summary": str(a.get("topic_en", a.get("headline_ru", "")))[:120],
+                "source": str(a.get("source", ""))[:50],
+                "sent_utc": now_utc.isoformat(),
+            }
+        )
+
     if not dry_run:
-        save_state(updated_seen)
-        print(f"[INFO] Saved state ({len(updated_seen)} tracked IDs).")
+        save_state(final_seen, updated_recent)
+        print(f"[INFO] Saved state ({len(final_seen)} tracked IDs, {len(updated_recent)} recent topics).")
     else:
         print("[INFO] DRY_RUN=1 — state/seen.json was not modified.")
 
