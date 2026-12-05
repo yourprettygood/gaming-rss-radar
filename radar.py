@@ -712,7 +712,12 @@ def collect_new_items(
 
 # ----------------------------- Gemini Two-Pass Pipeline -----------------------------
 
-def call_gemini_json(api_key: str, prompt: str, label: str = "Gemini") -> dict[str, Any] | None:
+def call_gemini_json(
+    api_key: str,
+    prompt: str,
+    label: str = "Gemini",
+    preferred_model: str | None = None,
+) -> tuple[dict[str, Any] | None, str | None]:
     payload = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -722,7 +727,12 @@ def call_gemini_json(api_key: str, prompt: str, label: str = "Gemini") -> dict[s
     }
     body = json.dumps(payload).encode("utf-8")
 
-    for model in GEMINI_MODELS:
+    models = list(GEMINI_MODELS)
+    if preferred_model and preferred_model in models:
+        models.remove(preferred_model)
+        models.insert(0, preferred_model)
+
+    for model in models:
         endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         for attempt in range(2):
             req = urllib.request.Request(
@@ -736,7 +746,7 @@ def call_gemini_json(api_key: str, prompt: str, label: str = "Gemini") -> dict[s
                 method="POST",
             )
             try:
-                with urllib.request.urlopen(req, timeout=45) as resp:
+                with urllib.request.urlopen(req, timeout=30) as resp:
                     raw = json.loads(resp.read().decode("utf-8"))
                 text = raw["candidates"][0]["content"]["parts"][0]["text"].strip()
                 text = re.sub(r"^```(?:json)?\s*", "", text)
@@ -744,22 +754,21 @@ def call_gemini_json(api_key: str, prompt: str, label: str = "Gemini") -> dict[s
                 parsed = json.loads(text)
                 if isinstance(parsed, dict):
                     print(f"[INFO] {label} via '{model}' succeeded.")
-                    return parsed
+                    return parsed, model
             except urllib.error.HTTPError as exc:
                 err_body = exc.read().decode("utf-8", errors="ignore")[:220].replace("\n", " ")
                 print(f"[WARN] {label} '{model}' HTTP {exc.code}: {err_body}")
-                if exc.code in (500, 502, 503, 504) and attempt == 0:
-                    time.sleep(2.0)
+                # On 503 high-demand spikes, immediately fall over to the next healthy model
+                if exc.code in (500, 502, 504) and attempt == 0:
+                    time.sleep(1.5)
                     continue
                 break
             except Exception as exc:
                 print(f"[WARN] {label} '{model}' failed: {exc}")
-                if attempt == 0:
-                    time.sleep(1.5)
-                    continue
+                # On timeout, fail over directly to the next model instead of waiting another 30s
                 break
 
-    return None
+    return None, None
 
 
 def build_triage_prompt(
@@ -990,7 +999,7 @@ def main() -> int:
     if new_items:
         if gemini_key:
             triage_prompt = build_triage_prompt(new_items, recent_alerts, is_first_run)
-            triage_res = call_gemini_json(gemini_key, triage_prompt, label="Gemini Pass-1 Triage")
+            triage_res, working_model = call_gemini_json(gemini_key, triage_prompt, label="Gemini Pass-1 Triage")
             if triage_res is not None and isinstance(triage_res.get("picks"), list):
                 gemini_processed_ok = True
                 picks = triage_res["picks"]
@@ -1000,7 +1009,12 @@ def main() -> int:
                     enriched = enrich_picked_items(picks, items_by_id)
                     if enriched:
                         brief_prompt = build_brief_prompt(enriched)
-                        brief_res = call_gemini_json(gemini_key, brief_prompt, label="Gemini Pass-2 Enrich")
+                        brief_res, _ = call_gemini_json(
+                            gemini_key,
+                            brief_prompt,
+                            label="Gemini Pass-2 Enrich",
+                            preferred_model=working_model,
+                        )
                         if brief_res is not None and isinstance(brief_res.get("alerts"), list):
                             alerts = brief_res["alerts"]
                         else:
