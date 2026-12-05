@@ -2,10 +2,8 @@ name: First-Source Gaming Radar
 
 on:
   schedule:
-    # Every 30 minutes at off-peak minutes (:23 and :53) from 08:23 to 23:53 UTC
-    - cron: "23,53 8-23 * * *"
-    # Every 2 hours overnight (00:23 to 06:23 UTC)
-    - cron: "23 0,2,4,6 * * *"
+    # Single clean cron line every 30 minutes at off-peak minutes (:13 and :43)
+    - cron: "13,43 * * * *"
   workflow_dispatch:
 
 permissions:
