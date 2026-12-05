@@ -106,6 +106,12 @@ class TestRadarHelpers(unittest.TestCase):
         finally:
             radar.STATE_PATH = orig_path
 
+    def test_make_item_id_stable_and_case_insensitive(self) -> None:
+        id1 = radar.make_item_id("VGC", "https://Example.com/News/1 ", "Title")
+        id2 = radar.make_item_id("VGC", "https://example.com/news/1", "Different")
+        self.assertEqual(id1, id2)
+        self.assertEqual(len(id1), 20)
+
 
 if __name__ == "__main__":
     unittest.main()

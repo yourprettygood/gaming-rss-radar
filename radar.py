@@ -1105,9 +1105,13 @@ def main() -> int:
             }
         )
 
+    state_changed = (final_seen != seen) or (len(updated_recent) != len(recent_alerts))
     if not dry_run:
-        save_state(final_seen, updated_recent)
-        print(f"[INFO] Saved state ({len(final_seen)} tracked IDs, {len(updated_recent)} recent topics).")
+        if state_changed:
+            save_state(final_seen, updated_recent)
+            print(f"[INFO] Saved state ({len(final_seen)} tracked IDs, {len(updated_recent)} recent topics).")
+        else:
+            print(f"[INFO] State unchanged ({len(final_seen)} tracked IDs) — skipping disk write/commit.")
     else:
         print("[INFO] DRY_RUN=1 — state/seen.json was not modified.")
 
