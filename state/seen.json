@@ -1,5 +1,13 @@
 {
   "seen": {
+    "3b9b95fe65b8d5035651": "2026-12-05T18:30:00+00:00",
+    "a73c3c9b6b977ab1bc13": "2026-12-05T18:05:34+00:00",
+    "8131c729fd3ac80ff3af": "2026-12-05T18:03:53+00:00",
+    "d349145de3c678a1a6f2": "2026-12-05T18:00:37+00:00",
+    "3c511b4839f05c158608": "2026-12-05T18:00:26+00:00",
+    "a54a85c5521829f7a096": "2026-12-05T18:00:16+00:00",
+    "de8e44b4177d55fb2a6b": "2026-12-05T18:00:10+00:00",
+    "b83e345f16c1882e24a1": "2026-12-05T18:00:03+00:00",
     "2645e9049174a36fd752": "2026-12-05T17:35:01+00:00",
     "bebfc6e13d1a285f7f4f": "2026-12-05T17:28:35+00:00",
     "d3fa136d8b6f1f756408": "2026-12-05T17:27:49+00:00",
@@ -657,7 +665,19 @@
       "summary": "Music of GTA 6 performed live at The Game Awards",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-05T18:04:40.207936+00:00"
+    },
+    {
+      "topic": "left-4-dead-2-source-code-leak",
+      "summary": "Left 4 Dead 2 source code leaks online",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-05T18:55:17.804447+00:00"
+    },
+    {
+      "topic": "capcom-resident-evil-veronica-tga",
+      "summary": "Resident Evil Code Veronica remake at TGA",
+      "source": "Push Square",
+      "sent_utc": "2026-12-05T18:55:17.804447+00:00"
     }
   ],
-  "updated_utc": "2026-12-05T18:05:11.125826+00:00"
+  "updated_utc": "2026-12-05T18:55:18.262426+00:00"
 }
