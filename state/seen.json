@@ -1,5 +1,8 @@
 {
   "seen": {
+    "381ae22e793ef75548c9": "2026-12-06T20:39:00+00:00",
+    "5c149b39d07836e1c810": "2026-12-06T20:34:35+00:00",
+    "2aa35833319d5889d49f": "2026-12-06T20:31:21+00:00",
     "e01d7bbc44eb16a4b849": "2026-12-06T20:02:50+00:00",
     "d00f5049af6818210135": "2026-12-06T20:02:39+00:00",
     "27d438e50c13ed7a2316": "2026-12-06T20:00:41+00:00",
@@ -1011,8 +1014,14 @@
       "summary": "North Carolina police report crime drop after GTA 6 release",
       "source": "Bluesky: Shinobi602",
       "sent_utc": "2026-12-06T19:30:57.364446+00:00"
+    },
+    {
+      "topic": "persona-4-revival-switch-2-port-almost-abandoned",
+      "summary": "Persona 4 Revival Switch 2 port almost abandoned",
+      "source": "MP1st",
+      "sent_utc": "2026-12-06T21:01:31.207402+00:00"
     }
   ],
   "reminded_events": {},
-  "updated_utc": "2026-12-06T20:30:59.661662+00:00"
+  "updated_utc": "2026-12-06T21:01:31.613796+00:00"
 }
