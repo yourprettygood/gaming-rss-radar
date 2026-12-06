@@ -1,5 +1,15 @@
 {
   "seen": {
+    "135b06392c796f1dc111": "2026-12-06T06:00:00+00:00",
+    "f4eccb320ff3e68051dd": "2026-12-06T05:30:00+00:00",
+    "5b94ea4dff96148a6b88": "2026-12-06T05:00:20+00:00",
+    "da07572350fc8690b614": "2026-12-06T04:45:32+00:00",
+    "a9feebb8ea74fca0d583": "2026-12-06T01:30:00+00:00",
+    "f21c4685a904d1fb55d3": "2026-12-06T01:00:00+00:00",
+    "70875df7f20fcc301220": "2026-12-06T00:30:00+00:00",
+    "4fd17422219b7bfa8e6c": "2026-12-06T00:29:08+00:00",
+    "e553ad54af7ce8850a11": "2026-12-06T00:15:18+00:00",
+    "ae01a57d1e0b6487cf63": "2026-12-06T00:02:25+00:00",
     "d067ce39331f4209376d": "2026-12-05T23:06:30+00:00",
     "311f3c8d09ae81d78943": "2026-12-05T22:20:24+00:00",
     "be8902ff3830824f2b89": "2026-12-05T21:30:17+00:00",
@@ -712,7 +722,19 @@
       "summary": "Fortnite announces Infinite mode with win streak mechanics and rare loot",
       "source": "YouTube: PlayStation",
       "sent_utc": "2026-12-06T00:00:01.787569+00:00"
+    },
+    {
+      "topic": "gta6-snow-weather-clips",
+      "summary": "Leaked clips show snow weather mechanics in GTA 6",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-06T07:24:17.638424+00:00"
+    },
+    {
+      "topic": "overwatch-hudson-hero-trailer",
+      "summary": "Overwatch reveals new Damage hero Hudson releasing December 8",
+      "source": "YouTube: Xbox",
+      "sent_utc": "2026-12-06T07:24:17.638424+00:00"
     }
   ],
-  "updated_utc": "2026-12-06T00:00:02.350946+00:00"
+  "updated_utc": "2026-12-06T07:24:18.108518+00:00"
 }
