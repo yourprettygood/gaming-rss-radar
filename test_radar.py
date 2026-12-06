@@ -96,13 +96,15 @@ class TestRadarHelpers(unittest.TestCase):
                     {"topic": "old-topic", "summary": "Old", "source": "VGC", "sent_utc": old.isoformat()},
                     {"topic": "fresh-topic", "summary": "Fresh", "source": "DF", "sent_utc": now.isoformat()},
                 ]
-                radar.save_state({"abc": now.isoformat()}, recent)
-                seen, loaded_recent = radar.load_state()
+                radar.save_state({"abc": now.isoformat()}, recent, {"ev-1": now.isoformat()})
+                seen, loaded_recent, reminded = radar.load_state()
                 self.assertIn("abc", seen)
                 topics = [r["topic"] for r in loaded_recent]
                 self.assertEqual(topics, ["fresh-topic"])
+                self.assertIn("ev-1", reminded)
                 raw = json.loads(radar.STATE_PATH.read_text(encoding="utf-8"))
                 self.assertEqual(len(raw["recent_alerts"]), 1)
+                self.assertIn("ev-1", raw["reminded_events"])
         finally:
             radar.STATE_PATH = orig_path
 
@@ -111,6 +113,69 @@ class TestRadarHelpers(unittest.TestCase):
         id2 = radar.make_item_id("VGC", "https://example.com/news/1", "Different")
         self.assertEqual(id1, id2)
         self.assertEqual(len(id1), 20)
+
+    def test_bluesky_date_and_deal_filter(self) -> None:
+        dt = radar.parse_dt("05 Dec 2026 17:56 +0000")
+        self.assertIsNotNone(dt)
+        self.assertEqual(dt.hour, 17)
+        self.assertEqual(dt.minute, 56)
+        self.assertTrue(
+            radar.is_retail_deal_spam("apple airpods 5 wireless earbuds is $89 on amazon https://amzn.to/abc")
+        )
+        self.assertFalse(
+            radar.is_retail_deal_spam("a new look at resident evil veronica will premiere at the game awards")
+        )
+        self.assertFalse(
+            radar.is_retail_deal_spam("gta 6 online rumored standalone price is $40 per new leak")
+        )
+
+    def test_five_hour_event_reminder_window_and_formatting(self) -> None:
+        events = [
+            {
+                "id": "tga-r3",
+                "title_ru": "TGA Players' Voice Round 3 <Final>",
+                "post_target_utc": "2026-12-07T17:00:00+00:00",
+                "remind_hours_before": 5,
+                "angle_ru": "GTA 6 vs everyone",
+                "visual_ru": "Screenshot",
+                "url": "https://thegameawards.com/brackets?a=1&b=2",
+            }
+        ]
+        # 6 hours before -> too early
+        t_early = datetime(2026, 12, 7, 11, 0, tzinfo=timezone.utc)
+        self.assertEqual(radar.find_due_event_reminders(events, {}, t_early), [])
+
+        # Exactly 5 hours before -> fires
+        t_exact = datetime(2026, 12, 7, 12, 0, tzinfo=timezone.utc)
+        due = radar.find_due_event_reminders(events, {}, t_exact)
+        self.assertEqual(len(due), 1)
+        msgs = radar.format_event_reminders(
+            due,
+            t_exact,
+            t_exact.astimezone(radar.LOCAL_OFFSET),
+            t_exact.astimezone(radar.SCHEDULER_OFFSET),
+        )
+        self.assertEqual(len(msgs), 1)
+        self.assertIn("НАПОМИНАНИЕ О СОБЫТИИ", msgs[0])
+        self.assertIn("1:00 PM X", msgs[0])
+        self.assertIn("~5 ч 00 мин", msgs[0])
+        self.assertNotIn("<Final>", msgs[0])
+        self.assertIn("&amp;b=2", msgs[0])
+
+        # Already reminded -> never duplicates
+        self.assertEqual(radar.find_due_event_reminders(events, {"tga-r3": t_exact.isoformat()}, t_exact), [])
+
+        # 2 hours after post target -> expired
+        t_late = datetime(2026, 12, 7, 19, 0, tzinfo=timezone.utc)
+        self.assertEqual(radar.find_due_event_reminders(events, {}, t_late), [])
+
+    def test_real_events_json_valid(self) -> None:
+        loaded = radar.load_events()
+        self.assertGreaterEqual(len(loaded), 5)
+        for ev in loaded:
+            self.assertTrue(ev.get("id"))
+            self.assertIsNotNone(radar.parse_dt(ev.get("post_target_utc")))
+            self.assertEqual(ev.get("remind_hours_before"), 5)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,49 @@
+{
+  "events": [
+    {
+      "id": "tga-2026-players-voice-r3",
+      "title_ru": "Старт финала The Game Awards — Players' Voice (Round 3, Топ-5)",
+      "post_target_utc": "2026-12-07T17:00:00+00:00",
+      "remind_hours_before": 5,
+      "angle_ru": "Открывается финальный раунд зрительского голосования (Топ-5). Идеальный повод сделать быстрый пост со списком финалистов и холиваром: заберёт ли GTA 6 всухую или кто-то сделает апсет.",
+      "visual_ru": "Скрин финальной сетки Топ-5 с thegameawards.com или Quote Post анонса @thegameawards",
+      "url": "https://thegameawards.com/brackets/players-voice"
+    },
+    {
+      "id": "guns-of-eschaton-launch",
+      "title_ru": "Релиз Guns of Eschaton — последний проект арт-директора Half-Life 2 и Dishonored Виктора Антонова",
+      "post_target_utc": "2026-12-08T15:00:00+00:00",
+      "remind_hours_before": 5,
+      "angle_ru": "Оккультный FPS-соулслайк на Диком Западе (PC/PS5/Xbox) и последняя работа покойного Виктора Антонова. Сильный эмоциональный и визуальный пост для геймеров, плюс первые оценки и отзывы в Steam.",
+      "visual_ru": "Чистый HD-кадр мира/арта Guns of Eschaton или скрин первых отзывов игроков",
+      "url": "https://store.steampowered.com/"
+    },
+    {
+      "id": "overwatch-hudson-launch",
+      "title_ru": "Выход нового героя урона Hudson в Overwatch",
+      "post_target_utc": "2026-12-08T18:00:00+00:00",
+      "remind_hours_before": 5,
+      "angle_ru": "Выход нового дамагера Hudson — проверь первые реакции игроков на баланс/дизайн и сравни с прошлыми запусками героев Blizzard.",
+      "visual_ru": "Кадр геймплейного трейлера Hudson или Quote Post официального ролика @PlayOverwatch",
+      "url": "https://www.youtube.com/@PlayOverwatch"
+    },
+    {
+      "id": "nvidia-huang-congress-and-dotd",
+      "title_ru": "Закрытые слушания Дженсена Хуанга (NVIDIA) в Конгрессе США + Day of the Devs: TGA",
+      "post_target_utc": "2026-12-09T16:00:00+00:00",
+      "remind_hours_before": 5,
+      "angle_ru": "Закрытые слушания главы NVIDIA в Комитете по разведке Палаты представителей США (идеально под Self-Quote на прошлые посты про Хуанга и падение NVDA), плюс вечерний шоукейс Day of the Devs перед TGA.",
+      "visual_ru": "Self-Quote на прошлый пост про Хуанга/NVIDIA или свежие фото с Капитолийского холма",
+      "url": "https://www.sec.gov/"
+    },
+    {
+      "id": "the-game-awards-2026-live",
+      "title_ru": "The Game Awards 2026 — главная ночь года (старт трансляции в 02:30 UTC+2)",
+      "post_target_utc": "2026-12-11T00:30:00+00:00",
+      "remind_hours_before": 5,
+      "angle_ru": "Через 5 часов старт The Game Awards 2026 (GTA 6 с 8 номинациями, Resident Evil Veronica, Witcher 4, Atomic Heart: The Cube, тех-анонс SOUL). Время выложить разогревочный пост с прогнозами и подготовиться к лайв-реплаям!",
+      "visual_ru": "Подборка главных ожидаемых показов или Quote Post на тред обратного отсчёта @thegameawards",
+      "url": "https://thegameawards.com/"
+    }
+  ]
+}

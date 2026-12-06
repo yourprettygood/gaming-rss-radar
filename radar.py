@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-First-Source Gaming & Tech RSS Radar (v2)
-Runs on GitHub Actions, polls 30 verified primary RSS/Atom feeds directly,
+First-Source Gaming & Tech RSS Radar (v2.5)
+Runs on GitHub Actions, polls 37 verified primary RSS/Atom + Bluesky feeds directly,
 runs 2-pass Gemini Flash triage + full-article fact enrichment with 48h semantic
-deduplication, and pushes zero-spam alerts to Telegram.
+deduplication, sends 5-hour upcoming event reminders, and pushes zero-spam alerts to Telegram.
 """
 
 from __future__ import annotations
@@ -32,16 +32,17 @@ LOCAL_OFFSET = timezone(timedelta(hours=int(os.getenv("LOCAL_UTC_OFFSET", "2")))
 SCHEDULER_OFFSET = timezone(timedelta(hours=int(os.getenv("SCHEDULER_UTC_OFFSET", "-4"))))
 
 STATE_PATH = Path(__file__).resolve().parent / "state" / "seen.json"
-MAX_SEEN_IDS = 3000
+EVENTS_PATH = Path(__file__).resolve().parent / "events.json"
+MAX_SEEN_IDS = 3500
 MAX_RECENT_ALERTS = 60
 RECENT_ALERT_TTL_HOURS = 48
 LOOKBACK_HOURS = int(os.getenv("LOOKBACK_HOURS", "12"))
-MAX_ITEMS_TO_LLM = 50
+MAX_ITEMS_TO_LLM = 55
 HTTP_TIMEOUT = 15
 ARTICLE_TIMEOUT = 10
 ARTICLE_MAX_BYTES = 350_000
 
-USER_AGENT = "GamingRSSRadar/2.0 (contact@gaming-rss-radar.dev)"
+USER_AGENT = "GamingRSSRadar/2.5 (contact@gaming-rss-radar.dev)"
 BROWSER_UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
@@ -89,7 +90,59 @@ DMCA_KEYWORDS = (
 
 SEC_IMPORTANT_FORMS = ("8-K", "10-Q", "NT 10-Q", "10-K", "NT 10-K", "6-K")
 
+DEAL_SPAM_MARKERS = (
+    "amazon", "amzn.to", "best buy", "bestbuy", "walmart", "target.com",
+    "ebay", "fanatical", "humble bundle", "newegg", "woot!", "costco",
+    "gamestop", "ad #", "aff link", "use code", "% off", "lowest price",
+    "back in stock", "preorder live", "pre-order live", "sale on",
+    "wireless earbuds", "airpods", "4k blu-ray", "steelbook",
+)
+
 FEEDS: list[dict[str, Any]] = [
+    # Tier 0: Direct Bluesky Insiders & Instant Mirrors (0-min delay, zero Cloudflare)
+    {
+        "name": "Bluesky: Jason Schreier",
+        "url": "https://bsky.app/profile/jasonschreier.bsky.social/rss",
+        "tier": 0,
+        "is_bluesky": True,
+    },
+    {
+        "name": "Bluesky: Shinobi602",
+        "url": "https://bsky.app/profile/shinobi602.bsky.social/rss",
+        "tier": 0,
+        "is_bluesky": True,
+    },
+    {
+        "name": "Bluesky: Gematsu",
+        "url": "https://bsky.app/profile/gematsu.com/rss",
+        "tier": 0,
+        "is_bluesky": True,
+    },
+    {
+        "name": "Bluesky: billbil-kun",
+        "url": "https://bsky.app/profile/billbil-kun.bsky.social/rss",
+        "tier": 0,
+        "is_bluesky": True,
+    },
+    {
+        "name": "Bluesky: Wario64",
+        "url": "https://bsky.app/profile/wario64.bsky.social/rss",
+        "tier": 0,
+        "is_bluesky": True,
+        "filter_mode": "no_deals",
+    },
+    {
+        "name": "Bluesky: Tom Warren",
+        "url": "https://bsky.app/profile/tomwarren.co.uk/rss",
+        "tier": 1,
+        "is_bluesky": True,
+    },
+    {
+        "name": "Bluesky: Stephen Totilo",
+        "url": "https://bsky.app/profile/stephentotilo.bsky.social/rss",
+        "tier": 1,
+        "is_bluesky": True,
+    },
     # Tier 0: Ultra-early primary sources (before gaming media)
     {
         "name": "GitHub DMCA",
@@ -411,7 +464,13 @@ def clean_youtube_description(raw: str) -> str:
 
 def fetch_article_text(url: str) -> str:
     """Best-effort fetch of main article body for Pass-2 fact enrichment."""
-    if not url or "youtube.com" in url or "youtu.be" in url or "github.com/github/dmca" in url:
+    if (
+        not url
+        or "youtube.com" in url
+        or "youtu.be" in url
+        or "bsky.app" in url
+        or "github.com/github/dmca" in url
+    ):
         return ""
     req = urllib.request.Request(
         url,
@@ -467,9 +526,9 @@ def local_tag(tag: str) -> str:
     return tag.split("}", 1)[-1] if "}" in tag else tag
 
 
-def load_state() -> tuple[dict[str, str], list[dict[str, str]]]:
+def load_state() -> tuple[dict[str, str], list[dict[str, str]], dict[str, str]]:
     if not STATE_PATH.exists():
-        return {}, []
+        return {}, [], {}
     try:
         data = json.loads(STATE_PATH.read_text(encoding="utf-8"))
         seen = data.get("seen", {})
@@ -478,6 +537,9 @@ def load_state() -> tuple[dict[str, str], list[dict[str, str]]]:
         recent = data.get("recent_alerts", [])
         if not isinstance(recent, list):
             recent = []
+        reminded = data.get("reminded_events", {})
+        if not isinstance(reminded, dict):
+            reminded = {}
         # Filter recent alerts to RECENT_ALERT_TTL_HOURS
         cutoff = datetime.now(timezone.utc) - timedelta(hours=RECENT_ALERT_TTL_HOURS)
         fresh_recent: list[dict[str, str]] = []
@@ -487,13 +549,17 @@ def load_state() -> tuple[dict[str, str], list[dict[str, str]]]:
             dt = parse_dt(rec.get("sent_utc"))
             if dt is None or dt >= cutoff:
                 fresh_recent.append(rec)
-        return seen, fresh_recent[:MAX_RECENT_ALERTS]
+        return seen, fresh_recent[:MAX_RECENT_ALERTS], reminded
     except Exception as exc:
         print(f"[WARN] Failed to load state: {exc}")
-        return {}, []
+        return {}, [], {}
 
 
-def save_state(seen: dict[str, str], recent_alerts: list[dict[str, str]]) -> None:
+def save_state(
+    seen: dict[str, str],
+    recent_alerts: list[dict[str, str]],
+    reminded_events: dict[str, str] | None = None,
+) -> None:
     STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
     seen_items = sorted(seen.items(), key=lambda kv: kv[1], reverse=True)[:MAX_SEEN_IDS]
     cutoff = datetime.now(timezone.utc) - timedelta(hours=RECENT_ALERT_TTL_HOURS)
@@ -506,9 +572,99 @@ def save_state(seen: dict[str, str], recent_alerts: list[dict[str, str]]) -> Non
     payload = {
         "seen": dict(seen_items),
         "recent_alerts": pruned_recent,
+        "reminded_events": dict(reminded_events or {}),
         "updated_utc": datetime.now(timezone.utc).isoformat(),
     }
     STATE_PATH.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+# ----------------------------- Upcoming Event Reminders -----------------------------
+
+def load_events() -> list[dict[str, Any]]:
+    if not EVENTS_PATH.exists():
+        return []
+    try:
+        data = json.loads(EVENTS_PATH.read_text(encoding="utf-8"))
+        events = data.get("events", [])
+        return events if isinstance(events, list) else []
+    except Exception as exc:
+        print(f"[WARN] Failed to load events.json: {exc}")
+        return []
+
+
+def find_due_event_reminders(
+    events: list[dict[str, Any]],
+    reminded_events: dict[str, str],
+    now_utc: datetime,
+) -> list[tuple[dict[str, Any], datetime]]:
+    """Return events whose 5-hour pre-post reminder window is active and not yet sent."""
+    due: list[tuple[dict[str, Any], datetime]] = []
+    for ev in events:
+        if not isinstance(ev, dict):
+            continue
+        eid = str(ev.get("id", "")).strip()
+        if not eid or eid in reminded_events:
+            continue
+        post_dt = parse_dt(ev.get("post_target_utc"))
+        if post_dt is None:
+            continue
+        lead_hours = float(ev.get("remind_hours_before", 5))
+        remind_at = post_dt - timedelta(hours=lead_hours)
+        expire_at = post_dt + timedelta(hours=1)
+        if remind_at <= now_utc <= expire_at:
+            due.append((ev, post_dt))
+    due.sort(key=lambda pair: pair[1])
+    return due
+
+
+def format_event_reminders(
+    due_events: list[tuple[dict[str, Any], datetime]],
+    now_utc: datetime,
+    now_local: datetime,
+    now_x: datetime,
+) -> list[str]:
+    header = (
+        f"⏰ <b>НАПОМИНАНИЕ О СОБЫТИИ (подготовка поста)</b>\n"
+        f"🕒 {now_local.strftime('%d.%m %H:%M')} (UTC+2) · {now_x.strftime('%I:%M %p').lstrip('0')} X\n"
+    )
+    blocks: list[str] = []
+    for ev, post_dt in due_events:
+        post_local = post_dt.astimezone(LOCAL_OFFSET)
+        post_x = post_dt.astimezone(SCHEDULER_OFFSET)
+        rem_sec = int((post_dt - now_utc).total_seconds())
+        if rem_sec <= 0:
+            countdown = "пора выкладывать прямо сейчас!"
+        else:
+            hrs, rem = divmod(rem_sec // 60, 60)
+            countdown = f"~{hrs} ч {rem:02d} мин" if hrs > 0 else f"~{rem} мин"
+
+        title = html.escape(str(ev.get("title_ru", "")).strip())
+        angle = html.escape(str(ev.get("angle_ru", "")).strip())
+        visual = html.escape(str(ev.get("visual_ru", "")).strip())
+        url = str(ev.get("url", "")).strip()
+        link_line = f'🔗 <a href="{html.escape(url, quote=True)}">Открыть источник</a>' if url else ""
+
+        block = (
+            f"\n📌 <b>{title}</b>\n"
+            f"• <b>Когда пост:</b> {post_local.strftime('%d.%m %H:%M')} (UTC+2) · "
+            f"<b>{post_x.strftime('%I:%M %p').lstrip('0')} X</b> (осталось {countdown})\n"
+            f"• <b>Угол:</b> {angle}\n"
+            f"• <b>Визуал:</b> {visual}"
+            + (f"\n{link_line}" if link_line else "")
+        )
+        blocks.append(block)
+
+    messages: list[str] = []
+    current = header
+    for blk in blocks:
+        if len(current) + len(blk) + 2 > 3850:
+            messages.append(current.strip())
+            current = blk.lstrip()
+        else:
+            current += "\n" + blk
+    if current.strip():
+        messages.append(current.strip())
+    return messages
 
 
 # ----------------------------- Feed Fetcher -----------------------------
@@ -627,6 +783,10 @@ def fetch_single_feed(feed: dict[str, Any]) -> list[dict[str, Any]]:
             clean_desc = clean_rss_text(desc_raw)
             clean_enc = clean_rss_text(encoded_raw)
             best_full = clean_enc if len(clean_enc) > len(clean_desc) else clean_desc
+            # Bluesky RSS items have no <title> tag; synthesize one from the first line
+            if not title and best_full:
+                first_line = best_full.splitlines()[0].strip()
+                title = first_line[:140]
             if title:
                 entries.append(
                     {
@@ -640,7 +800,7 @@ def fetch_single_feed(feed: dict[str, Any]) -> list[dict[str, Any]]:
                     }
                 )
 
-    # Apply pre-filters for noisy universal streams (GitHub DMCA / SEC)
+    # Apply pre-filters for noisy universal streams (GitHub DMCA / SEC / retail deals)
     filtered: list[dict[str, Any]] = []
     for e in entries:
         haystack = f"{e['title']} {e['summary']} {e['link']}".lower()
@@ -650,9 +810,25 @@ def fetch_single_feed(feed: dict[str, Any]) -> list[dict[str, Any]]:
         elif filter_mode == "sec":
             if not any(form.lower() in e["title"].lower() for form in SEC_IMPORTANT_FORMS):
                 continue
+        elif filter_mode == "no_deals":
+            if is_retail_deal_spam(haystack):
+                continue
         filtered.append(e)
 
     return filtered
+
+
+def is_retail_deal_spam(haystack_lower: str) -> bool:
+    """Filter out retail discount/affiliate posts (e.g. Amazon deals on Wario64) while keeping real news."""
+    if any(marker in haystack_lower for marker in DEAL_SPAM_MARKERS):
+        return True
+    # Pure price-drop pattern like "is $29.99" / "($19.99)" without major breaking news cues
+    if re.search(r"\b(?:is|for)\s+\$\d+", haystack_lower) and not any(
+        cue in haystack_lower
+        for cue in ("gta", "rockstar", "switch 2", "ps5 pro", "valve", "steam", "nvidia", "leak", "announced", "trailer", "delay")
+    ):
+        return True
+    return False
 
 
 def collect_new_items(
@@ -986,8 +1162,36 @@ def main() -> int:
     tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
     tg_chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 
-    seen, recent_alerts = load_state()
+    seen, recent_alerts, reminded_events = load_state()
     is_first_run = len(seen) == 0
+
+    now_utc_start = datetime.now(timezone.utc)
+    events = load_events()
+    due_events = find_due_event_reminders(events, reminded_events, now_utc_start)
+    updated_reminded = dict(reminded_events)
+    if due_events:
+        rem_msgs = format_event_reminders(
+            due_events,
+            now_utc_start,
+            now_utc_start.astimezone(LOCAL_OFFSET),
+            now_utc_start.astimezone(SCHEDULER_OFFSET),
+        )
+        if dry_run:
+            print("\n" + "=" * 60)
+            print("DRY RUN — EVENT REMINDER PREVIEW:")
+            print("=" * 60)
+            for msg in rem_msgs:
+                print(msg)
+                print("-" * 40)
+        else:
+            if not tg_token or not tg_chat_id:
+                print("[ERROR] TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID missing for event reminder!", file=sys.stderr)
+                return 1
+            for msg in rem_msgs:
+                send_telegram(tg_token, tg_chat_id, msg)
+            for ev, _ in due_events:
+                updated_reminded[str(ev["id"])] = now_utc_start.isoformat()
+            print(f"[INFO] Sent {len(rem_msgs)} event reminder message(s) for {len(due_events)} event(s).")
 
     new_items, baseline_seen, fresh_id_map = collect_new_items(seen, is_first_run)
     print(f"[INFO] Candidate fresh items after dedup: {len(new_items)}")
@@ -1119,11 +1323,18 @@ def main() -> int:
             }
         )
 
-    state_changed = (final_seen != seen) or (len(updated_recent) != len(recent_alerts))
+    state_changed = (
+        (final_seen != seen)
+        or (len(updated_recent) != len(recent_alerts))
+        or (updated_reminded != reminded_events)
+    )
     if not dry_run:
         if state_changed:
-            save_state(final_seen, updated_recent)
-            print(f"[INFO] Saved state ({len(final_seen)} tracked IDs, {len(updated_recent)} recent topics).")
+            save_state(final_seen, updated_recent, updated_reminded)
+            print(
+                f"[INFO] Saved state ({len(final_seen)} tracked IDs, "
+                f"{len(updated_recent)} recent topics, {len(updated_reminded)} reminded events)."
+            )
         else:
             print(f"[INFO] State unchanged ({len(final_seen)} tracked IDs) — skipping disk write/commit.")
     else:
