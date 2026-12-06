@@ -1,5 +1,8 @@
 {
   "seen": {
+    "89a68d17efff52be1466": "2026-12-06T15:45:00+00:00",
+    "b1ed890090386915bdfd": "2026-12-06T15:42:59+00:00",
+    "444d2054de9d5cf9483e": "2026-12-06T15:36:34+00:00",
     "803342e4f91411419ba2": "2026-12-06T15:27:43+00:00",
     "71011a5f2c34216b0de4": "2026-12-06T15:18:00+00:00",
     "7fe98164a6cd3c420f2a": "2026-12-06T15:12:47+00:00",
@@ -964,8 +967,14 @@
       "summary": "Ed Boon confirms next Mortal Kombat is not reboot",
       "source": "MP1st",
       "sent_utc": "2026-12-06T15:31:33.862377+00:00"
+    },
+    {
+      "topic": "rocksteady-new-batman-wb-montreal-superman-leak",
+      "summary": "Rocksteady reportedly making new Batman game, WB Montreal developing Superman",
+      "source": "MP1st",
+      "sent_utc": "2026-12-06T16:01:35.096425+00:00"
     }
   ],
   "reminded_events": {},
-  "updated_utc": "2026-12-06T15:31:34.175733+00:00"
+  "updated_utc": "2026-12-06T16:01:35.508374+00:00"
 }
