@@ -1,5 +1,16 @@
 {
   "seen": {
+    "d067ce39331f4209376d": "2026-12-05T23:06:30+00:00",
+    "311f3c8d09ae81d78943": "2026-12-05T22:20:24+00:00",
+    "be8902ff3830824f2b89": "2026-12-05T21:30:17+00:00",
+    "817674755fdb189abb9d": "2026-12-05T21:30:01+00:00",
+    "398fa66f608559cdbbd9": "2026-12-05T20:45:26+00:00",
+    "e148f0fc55b69ee085e7": "2026-12-05T20:19:36+00:00",
+    "a0a2fa48a73a5c7b5340": "2026-12-05T20:15:00+00:00",
+    "4ab4dd89b1678f4d4c23": "2026-12-05T20:10:20+00:00",
+    "7b20a542dd842938f2ad": "2026-12-05T20:01:21+00:00",
+    "039a5063a5e678bea3f5": "2026-12-05T19:45:00+00:00",
+    "b220c590f3ad808f2c11": "2026-12-05T19:02:36+00:00",
     "3b9b95fe65b8d5035651": "2026-12-05T18:30:00+00:00",
     "a73c3c9b6b977ab1bc13": "2026-12-05T18:05:34+00:00",
     "8131c729fd3ac80ff3af": "2026-12-05T18:03:53+00:00",
@@ -677,7 +688,31 @@
       "summary": "Resident Evil Code Veronica remake at TGA",
       "source": "Push Square",
       "sent_utc": "2026-12-05T18:55:17.804447+00:00"
+    },
+    {
+      "topic": "gta6-stephen-root-15k-lines",
+      "summary": "Stephen Root recorded 15,000 ADR lines for GTA 6",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-06T00:00:01.787569+00:00"
+    },
+    {
+      "topic": "gta6-devs-quiet-missions",
+      "summary": "Developers call nonviolent GTA 6 missions the hardest to make",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-06T00:00:01.787569+00:00"
+    },
+    {
+      "topic": "ck3-director-admits-ai-dlc-backlash",
+      "summary": "Crusader Kings 3 director admits using AI for DLC events",
+      "source": "MP1st",
+      "sent_utc": "2026-12-06T00:00:01.787569+00:00"
+    },
+    {
+      "topic": "fortnite-infinite-first-person-mode",
+      "summary": "Fortnite announces Infinite mode with win streak mechanics and rare loot",
+      "source": "YouTube: PlayStation",
+      "sent_utc": "2026-12-06T00:00:01.787569+00:00"
     }
   ],
-  "updated_utc": "2026-12-05T18:55:18.262426+00:00"
+  "updated_utc": "2026-12-06T00:00:02.350946+00:00"
 }
