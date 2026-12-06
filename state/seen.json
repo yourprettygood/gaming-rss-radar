@@ -1,5 +1,9 @@
 {
   "seen": {
+    "803342e4f91411419ba2": "2026-12-06T15:27:43+00:00",
+    "71011a5f2c34216b0de4": "2026-12-06T15:18:00+00:00",
+    "7fe98164a6cd3c420f2a": "2026-12-06T15:12:47+00:00",
+    "1e7412213301621976c8": "2026-12-06T15:00:09+00:00",
     "3862718600f897c75b24": "2026-12-06T14:42:57+00:00",
     "f6d2a831911369df5d0e": "2026-12-06T14:39:00+00:00",
     "e1f4d09de87e426607b3": "2026-12-06T14:35:56+00:00",
@@ -948,8 +952,20 @@
       "summary": "Intel confirms Hyper-Threading bug with no fix planned",
       "source": "VideoCardz",
       "sent_utc": "2026-12-06T15:01:34.455768+00:00"
+    },
+    {
+      "topic": "gta6-lucia-steroids-gym-missions",
+      "summary": "GTA 6 Chapter Four Lucia gym steroids mission outcomes",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-06T15:31:33.862377+00:00"
+    },
+    {
+      "topic": "mortal-kombat-no-reboot-ed-boon",
+      "summary": "Ed Boon confirms next Mortal Kombat is not reboot",
+      "source": "MP1st",
+      "sent_utc": "2026-12-06T15:31:33.862377+00:00"
     }
   ],
   "reminded_events": {},
-  "updated_utc": "2026-12-06T15:01:34.975034+00:00"
+  "updated_utc": "2026-12-06T15:31:34.175733+00:00"
 }
