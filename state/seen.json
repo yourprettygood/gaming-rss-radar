@@ -1,5 +1,9 @@
 {
   "seen": {
+    "708d32f602133a7d71cb": "2026-12-06T19:24:08+00:00",
+    "ec9d9a6075050411f05f": "2026-12-06T19:22:58+00:00",
+    "d8b2b841b509404caddd": "2026-12-06T19:09:00+00:00",
+    "9c41951730bac7c140e2": "2026-12-06T19:08:00+00:00",
     "522371d3d5af95e187ea": "2026-12-06T19:00:08+00:00",
     "bed23394cceae945a961": "2026-12-06T18:41:00+00:00",
     "e5589ef075c206f376ca": "2026-12-06T18:23:32+00:00",
@@ -997,8 +1001,14 @@
       "summary": "Intel Hammer Lake CPUs reportedly bring back Hyper-Threading",
       "source": "VideoCardz",
       "sent_utc": "2026-12-06T18:31:29.971854+00:00"
+    },
+    {
+      "topic": "gta6-crime-drop-police-north-carolina",
+      "summary": "North Carolina police report crime drop after GTA 6 release",
+      "source": "Bluesky: Shinobi602",
+      "sent_utc": "2026-12-06T19:30:57.364446+00:00"
     }
   ],
   "reminded_events": {},
-  "updated_utc": "2026-12-06T19:01:34.003967+00:00"
+  "updated_utc": "2026-12-06T19:30:57.780548+00:00"
 }
