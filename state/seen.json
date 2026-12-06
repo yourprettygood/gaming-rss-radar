@@ -1,5 +1,9 @@
 {
   "seen": {
+    "e5589ef075c206f376ca": "2026-12-06T18:23:32+00:00",
+    "cdfaba74fee486e41ac6": "2026-12-06T18:23:00+00:00",
+    "752f7f6e889243cab9cd": "2026-12-06T18:20:55+00:00",
+    "b3e5ccfc408b5de01a75": "2026-12-06T18:02:00+00:00",
     "77653bd0eaec12d36622": "2026-12-06T17:50:00+00:00",
     "495c4bb7818c461f47ae": "2026-12-06T17:30:25+00:00",
     "92cfdb64330ecfbb9604": "2026-12-06T17:03:00+00:00",
@@ -985,8 +989,14 @@
       "summary": "Open-source GPU drivers double PC gaming performance on Android",
       "source": "VideoCardz",
       "sent_utc": "2026-12-06T17:30:57.850652+00:00"
+    },
+    {
+      "topic": "intel-hammer-lake-hyper-threading",
+      "summary": "Intel Hammer Lake CPUs reportedly bring back Hyper-Threading",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-06T18:31:29.971854+00:00"
     }
   ],
   "reminded_events": {},
-  "updated_utc": "2026-12-06T18:01:04.038507+00:00"
+  "updated_utc": "2026-12-06T18:31:30.344948+00:00"
 }
