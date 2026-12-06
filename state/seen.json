@@ -1,5 +1,7 @@
 {
   "seen": {
+    "495c4bb7818c461f47ae": "2026-12-06T17:30:25+00:00",
+    "92cfdb64330ecfbb9604": "2026-12-06T17:03:00+00:00",
     "21681067eff0d627468a": "2026-12-06T16:55:02+00:00",
     "af93ce2a8bc306dbf9d6": "2026-12-06T16:46:36+00:00",
     "0ddb31ecd10bfc87414b": "2026-12-06T16:02:00+00:00",
@@ -976,8 +978,14 @@
       "summary": "Rocksteady reportedly making new Batman game, WB Montreal developing Superman",
       "source": "MP1st",
       "sent_utc": "2026-12-06T16:01:35.096425+00:00"
+    },
+    {
+      "topic": "android-open-source-gpu-drivers-snapdragon-rdna",
+      "summary": "Open-source GPU drivers double PC gaming performance on Android",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-06T17:30:57.850652+00:00"
     }
   ],
   "reminded_events": {},
-  "updated_utc": "2026-12-06T17:01:05.703274+00:00"
+  "updated_utc": "2026-12-06T17:30:58.345841+00:00"
 }
