@@ -1,5 +1,6 @@
 {
   "seen": {
+    "74dfb5cefcb474a37227": "2026-12-06T12:18:00+00:00",
     "e997d19452f98e2e592d": "2026-12-06T11:58:09+00:00",
     "59f2ccbad27e475e079c": "2026-12-06T11:51:49+00:00",
     "970d4480a717038e1ada": "2026-12-06T11:37:32+00:00",
@@ -925,8 +926,14 @@
       "summary": "Overwatch reveals new Damage hero Hudson releasing December 8",
       "source": "YouTube: Xbox",
       "sent_utc": "2026-12-06T07:24:17.638424+00:00"
+    },
+    {
+      "topic": "spyro-a-realm-beyond-leak-billbil-kun",
+      "summary": "Leak reveals Spyro A Realm Beyond details for TGA 2026",
+      "source": "Bluesky: billbil-kun",
+      "sent_utc": "2026-12-06T12:31:14.001129+00:00"
     }
   ],
   "reminded_events": {},
-  "updated_utc": "2026-12-06T12:01:15.163019+00:00"
+  "updated_utc": "2026-12-06T12:31:18.171367+00:00"
 }
