@@ -122,6 +122,11 @@ class TestRadarHelpers(unittest.TestCase):
         self.assertTrue(
             radar.is_retail_deal_spam("apple airpods 5 wireless earbuds is $89 on amazon https://amzn.to/abc")
         )
+        self.assertTrue(
+            radar.is_retail_deal_spam(
+                "nintendo switch 2 – the legend of zelda – 40th anniversary edition at nintendo store buff.ly/wguwdaa"
+            )
+        )
         self.assertFalse(
             radar.is_retail_deal_spam("a new look at resident evil veronica will premiere at the game awards")
         )

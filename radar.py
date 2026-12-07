@@ -93,8 +93,12 @@ SEC_IMPORTANT_FORMS = ("8-K", "10-Q", "NT 10-Q", "10-K", "NT 10-K", "6-K")
 DEAL_SPAM_MARKERS = (
     "amazon", "amzn.to", "best buy", "bestbuy", "walmart", "target.com",
     "ebay", "fanatical", "humble bundle", "newegg", "woot!", "costco",
-    "gamestop", "ad #", "aff link", "use code", "% off", "lowest price",
-    "back in stock", "preorder live", "pre-order live", "sale on",
+    "gamestop", "gamebillet", "green man gaming", "buff.ly", "bit.ly",
+    "#ad", "ad #", "aff link", "use code", "% off", "lowest price",
+    "in stock", "restock", "up for preorder", "up for pre-order",
+    "preorder live", "pre-order live", "sale on", "at nintendo store",
+    "on nintendo store", "nintendo store", "playstation direct",
+    "on us psn", "on psn", "on eshop",
     "wireless earbuds", "airpods", "4k blu-ray", "steelbook",
 )
 
@@ -976,7 +980,7 @@ def build_triage_prompt(
 3. Крупнейшие события индустрии: громкие анонсы/трейлеры топ-студий (FromSoftware, CDPR, Larian, Valve, Sony, Xbox, Nintendo, Capcom, Bethesda), The Game Awards, крупные сливы, скандалы с ценами/дисками/закрытиями/увольнениями/покупками студий, рекорды Steam.
 
 ЖЁСТКО ОТСЕИВАЙ (НИКОГДА не выбирай):
-- Мелкие/нишевые инди (cozy games, неизвестные пиксель-арт проекты), обычные даты выхода мелких игр, ежедневные головоломки, гайды ("Where to find...", "How to..."), списки скидок/распродаж, мелкий киберспорт, рекламу мерча, опросы сайтов ("Poll: ..."), минорные утилиты/драйверы без громкой фичи.
+- Мелкие/нишевые инди (cozy games, неизвестные пиксель-арт проекты), обычные даты выхода мелких игр, ежедневные головоломки, гайды ("Where to find...", "How to..."), списки скидок/распродаж, ресток уже вышедших консолей/игр и ссылки на магазины (Nintendo Store, Amazon, Best Buy, buff.ly — НИКОГДА не принимай ресток в магазине за новый анонс!), мелкий киберспорт, рекламу мерча, опросы сайтов ("Poll: ..."), минорные утилиты/драйверы без громкой фичи.
 - Если в списке НЕТ реально жёстких, сильных инфоповодов — верни строго {{"picks": []}}. Лучше промолчать, чем слать проходняк!
 
 УЖЕ ОТПРАВЛЕННЫЕ ТЕМЫ ЗА ПОСЛЕДНИЕ 48 ЧАСОВ (СТРОГО НЕ ДУБЛИРОВАТЬ, даже если ту же новость перепечатал другой сайт! Повторно бери ТОЛЬКО если появился реально крупный новый апдейт/опровержение/официальный ответ — тогда ставь tier="UPDATE"):
@@ -1220,6 +1224,15 @@ def main() -> int:
                             preferred_model=working_model,
                         )
                         if brief_res is not None and isinstance(brief_res.get("alerts"), list):
+                            enriched_by_url = {ep["url"]: ep for ep in enriched}
+                            for al in brief_res["alerts"]:
+                                if not str(al.get("facts_ru", "")).strip():
+                                    ep_match = enriched_by_url.get(str(al.get("url", "")).strip())
+                                    al["facts_ru"] = (
+                                        (ep_match["full_text"][:320] if ep_match else "")
+                                        or str(al.get("headline_ru", ""))
+                                        or "Подробности в первоисточнике."
+                                    )
                             alerts = brief_res["alerts"]
                         else:
                             print("[WARN] Pass-2 failed — falling back to direct enriched summary.")
