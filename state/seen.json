@@ -1,5 +1,10 @@
 {
   "seen": {
+    "7097e16b39ccdede8f90": "2026-12-07T09:28:20+00:00",
+    "f7482e45ea30668ed519": "2026-12-07T09:21:20+00:00",
+    "42807d6858acaf64657c": "2026-12-07T09:16:54+00:00",
+    "cf98d7094f85929e0282": "2026-12-07T09:11:46+00:00",
+    "239048c3130b043ac6d6": "2026-12-07T09:04:21+00:00",
     "e45e6247670c374103b8": "2026-12-07T08:09:00+00:00",
     "1dd18fda2c8bd1d462c4": "2026-12-07T08:05:42+00:00",
     "f254cc39c0ca9f3aa980": "2026-12-07T08:04:00+00:00",
@@ -1043,8 +1048,14 @@
       "summary": "Persona 4 Revival Switch 2 port almost abandoned",
       "source": "MP1st",
       "sent_utc": "2026-12-06T21:01:31.207402+00:00"
+    },
+    {
+      "topic": "rockstar-gta6-dev-archive-france-library",
+      "summary": "Rockstar donates GTA 6 development archive to French library",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-07T09:31:28.706159+00:00"
     }
   ],
   "reminded_events": {},
-  "updated_utc": "2026-12-07T09:01:08.246090+00:00"
+  "updated_utc": "2026-12-07T09:31:29.028872+00:00"
 }
