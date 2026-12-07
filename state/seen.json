@@ -1,9 +1,14 @@
 {
   "seen": {
+    "c6ece027190772fcd670": "2026-12-07T15:15:00+00:00",
+    "8287cce2b1165fffb8a1": "2026-12-07T15:08:00+00:00",
+    "06b190e93b9e9425e785": "2026-12-07T15:04:50+00:00",
+    "d66ab9326f74300bce96": "2026-12-07T15:00:00+00:00",
     "5c375c9ea8b4b83e5514": "2026-12-07T14:49:00+00:00",
     "c39abfcf2e50dcc1e04e": "2026-12-07T14:40:00+00:00",
     "7a2bedbc72ff51394bbe": "2026-12-07T14:30:00+00:00",
     "606d6c257319de671a53": "2026-12-07T14:30:00+00:00",
+    "47eaedb6b0eff2943a09": "2026-12-07T14:24:53+00:00",
     "00406d8c3bbab0881282": "2026-12-07T14:15:39+00:00",
     "cbc137008830ca28fafe": "2026-12-07T14:09:00+00:00",
     "d7866ce7fc7638eeff57": "2026-12-07T14:06:00+00:00",
@@ -1159,10 +1164,28 @@
       "summary": "Bungie reveals Marathon trailer and Open Play Week starting December 8",
       "source": "YouTube: PlayStation",
       "sent_utc": "2026-12-07T14:31:07.489341+00:00"
+    },
+    {
+      "topic": "asus-rtx-5090-gold-dropped-pcb",
+      "summary": "Technician repairs dropped $11,000 gold RTX 5090 using donor PCB",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-07T15:31:19.986395+00:00"
+    },
+    {
+      "topic": "200-game-studios-closed-four-years",
+      "summary": "Over 200 game studios closed in four years mostly in West",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-07T15:31:19.986395+00:00"
+    },
+    {
+      "topic": "persona-30th-anniversary-tga",
+      "summary": "The Game Awards 2026 to feature Persona 30th anniversary performance",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-07T15:31:19.986395+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
   },
-  "updated_utc": "2026-12-07T15:01:12.870396+00:00"
+  "updated_utc": "2026-12-07T15:31:20.464312+00:00"
 }
