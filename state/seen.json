@@ -1,5 +1,17 @@
 {
   "seen": {
+    "62eb922850a0400deed1": "2026-12-07T17:22:09+00:00",
+    "7cf261c64dc1a19007bc": "2026-12-07T17:11:00+00:00",
+    "a3e1adc70f8c37f57914": "2026-12-07T17:10:46+00:00",
+    "1cc1e51503d6fa6b180b": "2026-12-07T17:08:00+00:00",
+    "4ce0b19dd1fdd8435f99": "2026-12-07T17:04:00+00:00",
+    "98188a2da981e4c82ed3": "2026-12-07T17:01:36+00:00",
+    "7afb22b5577aee5a7afa": "2026-12-07T17:01:23+00:00",
+    "a82acd46bbfcafa1c61e": "2026-12-07T17:01:00+00:00",
+    "83af3cebb4a563437c41": "2026-12-07T17:00:28+00:00",
+    "642787fae7d0435fd969": "2026-12-07T17:00:27+00:00",
+    "5148dbc08dc0664335d0": "2026-12-07T17:00:00+00:00",
+    "4f5a2d56d333e3caedbe": "2026-12-07T17:00:00+00:00",
     "8ad38699ab7da35c8b17": "2026-12-07T16:57:57+00:00",
     "ef4c5d6a8fd9bfdeaf20": "2026-12-07T16:57:52+00:00",
     "579468775e9cee0b63a1": "2026-12-07T16:37:33+00:00",
@@ -1226,10 +1238,28 @@
       "summary": "Fable reboot main story takes 15-20 hours to complete",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-07T17:01:23.855132+00:00"
+    },
+    {
+      "topic": "switch-2-zelda-40th-anniversary-edition",
+      "summary": "Nintendo Switch 2 Zelda 40th Anniversary Edition listed",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-07T17:31:20.703628+00:00"
+    },
+    {
+      "topic": "yoshi-mysterious-book-unofficial-pc-port",
+      "summary": "Unofficial PC port of Yoshi and the Mysterious Book released",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-07T17:31:20.703628+00:00"
+    },
+    {
+      "topic": "persona-6-reveal-rumour-tga-music-show",
+      "summary": "Persona 6 reveal rumors grow ahead of TGA music show",
+      "source": "Push Square",
+      "sent_utc": "2026-12-07T17:31:20.703628+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
   },
-  "updated_utc": "2026-12-07T17:01:24.395841+00:00"
+  "updated_utc": "2026-12-07T17:31:21.211673+00:00"
 }
