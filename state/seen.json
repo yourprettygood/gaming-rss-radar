@@ -1,5 +1,12 @@
 {
   "seen": {
+    "5647c3e1c8214a221c3f": "2026-12-07T11:24:50+00:00",
+    "c1ccb967eac2f0841349": "2026-12-07T11:23:30+00:00",
+    "d1a9d804f30434be2e34": "2026-12-07T11:22:20+00:00",
+    "edc1287592d9889973ad": "2026-12-07T11:21:44+00:00",
+    "779ac0cf29bb59c0be7a": "2026-12-07T11:17:36+00:00",
+    "1dbb6fc2b5896ed2546f": "2026-12-07T11:15:00+00:00",
+    "bbe1c822ec6f2638f3bc": "2026-12-07T11:00:00+00:00",
     "0d311a857c843536f354": "2026-12-07T10:50:46+00:00",
     "3000851ba009af96c4fe": "2026-12-07T10:42:17+00:00",
     "2926be2af960d89cc9cc": "2026-12-07T10:30:36+00:00",
@@ -1067,8 +1074,14 @@
       "summary": "Rockstar donates GTA 6 development archive to French library",
       "source": "GamesIndustry.biz",
       "sent_utc": "2026-12-07T09:31:28.706159+00:00"
+    },
+    {
+      "topic": "bethesda-terminally-ill-fan-tes6-sentinel",
+      "summary": "Bethesda lets terminally ill fan play TES 6 early",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-07T11:31:14.913644+00:00"
     }
   ],
   "reminded_events": {},
-  "updated_utc": "2026-12-07T11:01:30.267819+00:00"
+  "updated_utc": "2026-12-07T11:31:15.474021+00:00"
 }
