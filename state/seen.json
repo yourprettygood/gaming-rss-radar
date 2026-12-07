@@ -1,5 +1,10 @@
 {
   "seen": {
+    "4fac3498bd632cd625cf": "2026-12-07T20:27:22+00:00",
+    "137cff3a3afc0f8a7ebc": "2026-12-07T20:22:52+00:00",
+    "cf0a055455c45147daa1": "2026-12-07T20:18:10+00:00",
+    "473ba54ef5ca1698d2c1": "2026-12-07T20:02:34+00:00",
+    "bc3badd7993548457254": "2026-12-07T20:00:32+00:00",
     "bc01f357b01fe06c4bb2": "2026-12-07T19:45:50+00:00",
     "a0753cb8df86f71d0778": "2026-12-07T19:45:09+00:00",
     "b41d24cd1e8dab1950ac": "2026-12-07T19:45:00+00:00",
@@ -1288,10 +1293,28 @@
       "summary": "BlizzCon officially set to return in November 2028",
       "source": "Bluesky: Gematsu",
       "sent_utc": "2026-12-07T18:31:14.759413+00:00"
+    },
+    {
+      "topic": "phantom-blade-zero-path-tracing-dlss-45",
+      "summary": "Phantom Blade Zero shown with path tracing and DLSS 4.5",
+      "source": "YouTube: NVIDIA GeForce",
+      "sent_utc": "2026-12-07T20:31:00.503218+00:00"
+    },
+    {
+      "topic": "zelda-breath-of-the-wild-switch-2-edition",
+      "summary": "Nintendo showcases Breath of the Wild Switch 2 Edition",
+      "source": "YouTube: Nintendo America",
+      "sent_utc": "2026-12-07T20:31:00.503218+00:00"
+    },
+    {
+      "topic": "overwatch-fallout-collaboration-season-6",
+      "summary": "Overwatch confirms Fallout crossover for Season 6 Chasing Shadows",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-07T20:31:00.503218+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
   },
-  "updated_utc": "2026-12-07T20:01:09.016332+00:00"
+  "updated_utc": "2026-12-07T20:31:00.948015+00:00"
 }
