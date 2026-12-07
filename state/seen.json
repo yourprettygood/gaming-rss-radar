@@ -1,8 +1,18 @@
 {
   "seen": {
+    "ef15ec632ba94039c8fb": "2026-12-07T16:26:13+00:00",
+    "9cdb22c77b51533140c6": "2026-12-07T16:06:21+00:00",
+    "fc1aca89d5bb68aa5b35": "2026-12-07T16:05:53+00:00",
+    "d45c88863cbe3386ce0f": "2026-12-07T16:02:15+00:00",
     "d7359e96b564565d23f1": "2026-12-07T16:02:00+00:00",
+    "a053a048e6d8eee0d6bc": "2026-12-07T16:00:30+00:00",
     "834a1bf3089160851abc": "2026-12-07T16:00:27+00:00",
+    "0d60808d6ad0f2ed639c": "2026-12-07T16:00:06+00:00",
+    "69c8f6c17634d206ec20": "2026-12-07T16:00:00+00:00",
+    "44b5127dfeed1cdaf4d6": "2026-12-07T16:00:00+00:00",
+    "418cbf7def0f63660d6b": "2026-12-07T16:00:00+00:00",
     "2f37a5a5efa65a2049b7": "2026-12-07T15:44:08+00:00",
+    "e8114c3e4822fd12af7a": "2026-12-07T15:33:24+00:00",
     "392dbe274e4f01096441": "2026-12-07T15:30:00+00:00",
     "c6ece027190772fcd670": "2026-12-07T15:15:00+00:00",
     "8287cce2b1165fffb8a1": "2026-12-07T15:08:00+00:00",
@@ -1198,10 +1208,16 @@
       "summary": "Morefine G2S RTX 5090 Thunderbolt 5 eGPU Hands On Testing!",
       "source": "YouTube: The Game Awards",
       "sent_utc": "2026-12-07T16:15:55.312792+00:00"
+    },
+    {
+      "topic": "df-direct-methodical-studios-halo-rtx60",
+      "summary": "Digital Foundry discusses new Halo developer Methodical Studios and leaks",
+      "source": "YouTube: Digital Foundry",
+      "sent_utc": "2026-12-07T16:31:06.728619+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
   },
-  "updated_utc": "2026-12-07T16:15:55.706646+00:00"
+  "updated_utc": "2026-12-07T16:31:07.130090+00:00"
 }
