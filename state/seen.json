@@ -1,6 +1,12 @@
 {
   "seen": {
+    "267c1d7b683538b92d89": "2026-12-07T19:00:00+00:00",
+    "3ea9d57c34ba4572aa90": "2026-12-07T18:44:43+00:00",
+    "b7eebf310b7af7c1a9bd": "2026-12-07T18:42:12+00:00",
+    "90e9ff23527d5ab263fc": "2026-12-07T18:33:00+00:00",
+    "d3b5b762dd654243d466": "2026-12-07T18:30:01+00:00",
     "53542bca4fb041f87ce7": "2026-12-07T18:30:00+00:00",
+    "0a6279a03dea666c3741": "2026-12-07T18:30:00+00:00",
     "f110203ecb7b11b7adf9": "2026-12-07T18:29:00+00:00",
     "117daa788e4e388d67ab": "2026-12-07T18:26:00+00:00",
     "195f92dfd9cfaf89d4b6": "2026-12-07T18:25:45+00:00",
@@ -1045,18 +1051,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "left-4-dead-2-source-code-leak",
-      "summary": "Left 4 Dead 2 source code leaks online",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-05T18:55:17.804447+00:00"
-    },
-    {
-      "topic": "capcom-resident-evil-veronica-tga",
-      "summary": "Resident Evil Code Veronica remake at TGA",
-      "source": "Push Square",
-      "sent_utc": "2026-12-05T18:55:17.804447+00:00"
-    },
-    {
       "topic": "gta6-stephen-root-15k-lines",
       "summary": "Stephen Root recorded 15,000 ADR lines for GTA 6",
       "source": "Insider Gaming",
@@ -1288,5 +1282,5 @@
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
   },
-  "updated_utc": "2026-12-07T18:31:16.475971+00:00"
+  "updated_utc": "2026-12-07T19:01:21.905489+00:00"
 }
