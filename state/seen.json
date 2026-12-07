@@ -1,5 +1,20 @@
 {
   "seen": {
+    "66cf7620f2d4c1e76de1": "2026-12-07T18:00:04+00:00",
+    "d200a3700689ce79f657": "2026-12-07T18:00:00+00:00",
+    "eb5aecda8a948ef3c238": "2026-12-07T17:58:00+00:00",
+    "7a8460ae504eb761d69e": "2026-12-07T17:57:40+00:00",
+    "19104155e026bdb4b24d": "2026-12-07T17:56:44+00:00",
+    "53b3af4c4a5d51d1bd3b": "2026-12-07T17:52:20+00:00",
+    "c3a76a52b7a5f76c2cc4": "2026-12-07T17:47:51+00:00",
+    "abf23fa000970f6e49c2": "2026-12-07T17:44:07+00:00",
+    "f1d816a4d901178fd5ec": "2026-12-07T17:44:00+00:00",
+    "e53290a94ede2c285231": "2026-12-07T17:37:37+00:00",
+    "b4b9fb5583fa334c3c8c": "2026-12-07T17:37:00+00:00",
+    "16b38be6adb781594941": "2026-12-07T17:30:32+00:00",
+    "f0cb93d2aea7e03d08bb": "2026-12-07T17:30:27+00:00",
+    "13b9218a12cd27f6dca7": "2026-12-07T17:30:00+00:00",
+    "4a40f8f31c1536fcb805": "2026-12-07T17:30:00+00:00",
     "62eb922850a0400deed1": "2026-12-07T17:22:09+00:00",
     "7cf261c64dc1a19007bc": "2026-12-07T17:11:00+00:00",
     "a3e1adc70f8c37f57914": "2026-12-07T17:10:46+00:00",
@@ -1256,10 +1271,28 @@
       "summary": "Persona 6 reveal rumors grow ahead of TGA music show",
       "source": "Push Square",
       "sent_utc": "2026-12-07T17:31:20.703628+00:00"
+    },
+    {
+      "topic": "xbox-google-apple-account-sign-in",
+      "summary": "Xbox now lets you sign-in with a Google or Apple account. You no longer need a Microsoft a",
+      "source": "Bluesky: Tom Warren",
+      "sent_utc": "2026-12-07T18:02:06.616239+00:00"
+    },
+    {
+      "topic": "blizzard-no-blizzcon-2027",
+      "summary": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCr",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-07T18:02:06.616239+00:00"
+    },
+    {
+      "topic": "ea-iron-man-gen-ai-steam-disclosure",
+      "summary": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-07T18:02:06.616239+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
   },
-  "updated_utc": "2026-12-07T17:31:21.211673+00:00"
+  "updated_utc": "2026-12-07T18:02:06.966656+00:00"
 }
