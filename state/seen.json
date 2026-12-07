@@ -1,5 +1,12 @@
 {
   "seen": {
+    "00406d8c3bbab0881282": "2026-12-07T14:15:39+00:00",
+    "cbc137008830ca28fafe": "2026-12-07T14:09:00+00:00",
+    "d7866ce7fc7638eeff57": "2026-12-07T14:06:00+00:00",
+    "6b0cd31537e3a36887e9": "2026-12-07T14:05:00+00:00",
+    "60e4f86f4e7d207b7b1a": "2026-12-07T14:01:29+00:00",
+    "cd546f1370565f5cd94d": "2026-12-07T14:00:00+00:00",
+    "f7f2950d2a8070bfe0dd": "2026-12-07T14:00:00+00:00",
     "5d96d139c6bdc1e0058e": "2026-12-07T13:50:27+00:00",
     "7084061821b20ba56fea": "2026-12-07T13:47:50+00:00",
     "5a9d81f5d58dde06c5ba": "2026-12-07T13:36:00+00:00",
@@ -1142,10 +1149,16 @@
       "summary": "Atlus officially reviewing Persona 1 and 2 remakes",
       "source": "Push Square",
       "sent_utc": "2026-12-07T14:01:34.802115+00:00"
+    },
+    {
+      "topic": "marathon-symbiosis-cinematic-trailer-open-play",
+      "summary": "Bungie reveals Marathon trailer and Open Play Week starting December 8",
+      "source": "YouTube: PlayStation",
+      "sent_utc": "2026-12-07T14:31:07.489341+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
   },
-  "updated_utc": "2026-12-07T14:01:35.434068+00:00"
+  "updated_utc": "2026-12-07T14:31:07.802855+00:00"
 }
