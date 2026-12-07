@@ -1,7 +1,19 @@
 {
   "seen": {
+    "53542bca4fb041f87ce7": "2026-12-07T18:30:00+00:00",
+    "f110203ecb7b11b7adf9": "2026-12-07T18:29:00+00:00",
+    "117daa788e4e388d67ab": "2026-12-07T18:26:00+00:00",
+    "195f92dfd9cfaf89d4b6": "2026-12-07T18:25:45+00:00",
+    "cf0bf8e79c8bba185922": "2026-12-07T18:15:00+00:00",
+    "9f8ffa20978ce1a8f3b5": "2026-12-07T18:15:00+00:00",
+    "1f576faf9952b0447933": "2026-12-07T18:14:58+00:00",
+    "45073d001fc00d27fecc": "2026-12-07T18:13:00+00:00",
+    "4baf085b6b5930751d09": "2026-12-07T18:06:53+00:00",
+    "b8f7795e48d2966ebc72": "2026-12-07T18:03:43+00:00",
+    "0ceafb860b2273613333": "2026-12-07T18:00:14+00:00",
     "66cf7620f2d4c1e76de1": "2026-12-07T18:00:04+00:00",
     "d200a3700689ce79f657": "2026-12-07T18:00:00+00:00",
+    "7991c4d7f3ba36033637": "2026-12-07T18:00:00+00:00",
     "eb5aecda8a948ef3c238": "2026-12-07T17:58:00+00:00",
     "7a8460ae504eb761d69e": "2026-12-07T17:57:40+00:00",
     "19104155e026bdb4b24d": "2026-12-07T17:56:44+00:00",
@@ -1033,30 +1045,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta6-df-interiors-online",
-      "summary": "Digital Foundry breakdown of GTA 6 interiors and GTA 6 Online",
-      "source": "YouTube: Digital Foundry",
-      "sent_utc": "2026-12-05T18:04:40.207936+00:00"
-    },
-    {
-      "topic": "gta6-walking-dead-emily-kinney",
-      "summary": "The Walking Dead Emily Kinney reveals GTA 6 voice role",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-05T18:04:40.207936+00:00"
-    },
-    {
-      "topic": "dlssg-sm86-int8-rtx20-30",
-      "summary": "DLSSG for SM86 v0.4.3 adds INT8 acceleration for RTX 20 and RTX 30",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-05T18:04:40.207936+00:00"
-    },
-    {
-      "topic": "gta6-music-tga-live",
-      "summary": "Music of GTA 6 performed live at The Game Awards",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-05T18:04:40.207936+00:00"
-    },
-    {
       "topic": "left-4-dead-2-source-code-leak",
       "summary": "Left 4 Dead 2 source code leaks online",
       "source": "VideoCardz",
@@ -1289,10 +1277,16 @@
       "summary": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
       "source": "Eurogamer",
       "sent_utc": "2026-12-07T18:02:06.616239+00:00"
+    },
+    {
+      "topic": "blizzcon-returns-november-2028",
+      "summary": "BlizzCon officially set to return in November 2028",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-07T18:31:14.759413+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
   },
-  "updated_utc": "2026-12-07T18:02:06.966656+00:00"
+  "updated_utc": "2026-12-07T18:31:16.475971+00:00"
 }
