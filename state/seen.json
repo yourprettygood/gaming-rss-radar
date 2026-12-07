@@ -1,5 +1,8 @@
 {
   "seen": {
+    "4bccefeed74be51b41cc": "2026-12-07T11:45:00+00:00",
+    "bb0fa53180715ba614b7": "2026-12-07T11:38:50+00:00",
+    "b7bb3b713dd03aee9703": "2026-12-07T11:35:06+00:00",
     "5647c3e1c8214a221c3f": "2026-12-07T11:24:50+00:00",
     "c1ccb967eac2f0841349": "2026-12-07T11:23:30+00:00",
     "d1a9d804f30434be2e34": "2026-12-07T11:22:20+00:00",
@@ -1080,8 +1083,22 @@
       "summary": "Bethesda lets terminally ill fan play TES 6 early",
       "source": "Eurogamer",
       "sent_utc": "2026-12-07T11:31:14.913644+00:00"
+    },
+    {
+      "topic": "gta-6-unofficial-pc-port-handhelds",
+      "summary": "Unofficial GTA 6 PC builds benchmarked on Ryzen handheld consoles",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-07T12:02:03.368685+00:00"
+    },
+    {
+      "topic": "ps5-stock-shortage-refurbished-preorders",
+      "summary": "Sony opens pre-orders for refurbished PS5 consoles amid hardware shortages",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-07T12:02:03.368685+00:00"
     }
   ],
-  "reminded_events": {},
-  "updated_utc": "2026-12-07T11:31:15.474021+00:00"
+  "reminded_events": {
+    "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
+  },
+  "updated_utc": "2026-12-07T12:02:03.859543+00:00"
 }
