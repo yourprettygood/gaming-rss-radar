@@ -1,5 +1,10 @@
 {
   "seen": {
+    "8ad38699ab7da35c8b17": "2026-12-07T16:57:57+00:00",
+    "ef4c5d6a8fd9bfdeaf20": "2026-12-07T16:57:52+00:00",
+    "579468775e9cee0b63a1": "2026-12-07T16:37:33+00:00",
+    "3c38133a7c0ec68c2d99": "2026-12-07T16:36:00+00:00",
+    "9ab08b6c5136cfd1ac11": "2026-12-07T16:30:00+00:00",
     "ef15ec632ba94039c8fb": "2026-12-07T16:26:13+00:00",
     "9cdb22c77b51533140c6": "2026-12-07T16:06:21+00:00",
     "fc1aca89d5bb68aa5b35": "2026-12-07T16:05:53+00:00",
@@ -8,6 +13,7 @@
     "a053a048e6d8eee0d6bc": "2026-12-07T16:00:30+00:00",
     "834a1bf3089160851abc": "2026-12-07T16:00:27+00:00",
     "0d60808d6ad0f2ed639c": "2026-12-07T16:00:06+00:00",
+    "b57992853191b8195475": "2026-12-07T16:00:06+00:00",
     "69c8f6c17634d206ec20": "2026-12-07T16:00:00+00:00",
     "44b5127dfeed1cdaf4d6": "2026-12-07T16:00:00+00:00",
     "418cbf7def0f63660d6b": "2026-12-07T16:00:00+00:00",
@@ -1214,10 +1220,16 @@
       "summary": "Digital Foundry discusses new Halo developer Methodical Studios and leaks",
       "source": "YouTube: Digital Foundry",
       "sent_utc": "2026-12-07T16:31:06.728619+00:00"
+    },
+    {
+      "topic": "fable-reboot-main-story-playtime-15-20-hours",
+      "summary": "Fable reboot main story takes 15-20 hours to complete",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-07T17:01:23.855132+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
   },
-  "updated_utc": "2026-12-07T16:31:07.130090+00:00"
+  "updated_utc": "2026-12-07T17:01:24.395841+00:00"
 }
