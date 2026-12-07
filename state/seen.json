@@ -1,5 +1,7 @@
 {
   "seen": {
+    "d7359e96b564565d23f1": "2026-12-07T16:02:00+00:00",
+    "834a1bf3089160851abc": "2026-12-07T16:00:27+00:00",
     "2f37a5a5efa65a2049b7": "2026-12-07T15:44:08+00:00",
     "392dbe274e4f01096441": "2026-12-07T15:30:00+00:00",
     "c6ece027190772fcd670": "2026-12-07T15:15:00+00:00",
@@ -1184,10 +1186,22 @@
       "summary": "The Game Awards 2026 to feature Persona 30th anniversary performance",
       "source": "Bluesky: Gematsu",
       "sent_utc": "2026-12-07T15:31:19.986395+00:00"
+    },
+    {
+      "topic": "d7359e96b564565d23f1",
+      "summary": "STRANGER THAN HEAVEN 'Act 4: Atami / Act 5: Shinjuku' story trailer https://www.gematsu.co",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-07T16:15:55.312792+00:00"
+    },
+    {
+      "topic": "834a1bf3089160851abc",
+      "summary": "Morefine G2S RTX 5090 Thunderbolt 5 eGPU Hands On Testing!",
+      "source": "YouTube: The Game Awards",
+      "sent_utc": "2026-12-07T16:15:55.312792+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
   },
-  "updated_utc": "2026-12-07T16:01:12.265391+00:00"
+  "updated_utc": "2026-12-07T16:15:55.706646+00:00"
 }
