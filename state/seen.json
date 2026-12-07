@@ -1,5 +1,7 @@
 {
   "seen": {
+    "95e77a20201c2c4d8dab": "2026-12-07T23:00:00+00:00",
+    "2e70ff24b8956dc40f32": "2026-12-07T22:48:52+00:00",
     "c54ec4de20c0c20eec5f": "2026-12-07T22:14:00+00:00",
     "1ebfdcb7ef7b15642b75": "2026-12-07T22:13:25+00:00",
     "74a503cdfb09f738dde6": "2026-12-07T22:13:12+00:00",
@@ -1320,10 +1322,16 @@
       "summary": "Overwatch confirms Fallout crossover for Season 6 Chasing Shadows",
       "source": "Eurogamer",
       "sent_utc": "2026-12-07T20:31:00.503218+00:00"
+    },
+    {
+      "topic": "rayman-legends-remake-anti-ai-message",
+      "summary": "Rayman Legends Remake Hides Secret Anti-AI Message in Code",
+      "source": "Push Square",
+      "sent_utc": "2026-12-07T23:01:30.347581+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
   },
-  "updated_utc": "2026-12-07T22:31:05.242515+00:00"
+  "updated_utc": "2026-12-07T23:01:30.783757+00:00"
 }
