@@ -1,5 +1,10 @@
 {
   "seen": {
+    "3005129695b4c4787368": "2026-12-08T12:25:08+00:00",
+    "1511c1c3c397eb5b2676": "2026-12-08T12:21:30+00:00",
+    "42e0afe408953a7daae3": "2026-12-08T12:19:50+00:00",
+    "1e29eb44d425d02db596": "2026-12-08T12:07:19+00:00",
+    "fac989378256eaa66dd6": "2026-12-08T12:03:44+00:00",
     "4fac36834db03c57cd18": "2026-12-08T12:00:00+00:00",
     "3012139eb5b10a33ac83": "2026-12-08T11:55:01+00:00",
     "bc7f39a548ecf6fc9d21": "2026-12-08T11:53:36+00:00",
@@ -1154,12 +1159,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "spyro-a-realm-beyond-leak-billbil-kun",
-      "summary": "Leak reveals Spyro A Realm Beyond details for TGA 2026",
-      "source": "Bluesky: billbil-kun",
-      "sent_utc": "2026-12-06T12:31:14.001129+00:00"
-    },
-    {
       "topic": "intel-hyper-threading-bug-no-fix",
       "summary": "Intel confirms Hyper-Threading bug with no fix planned",
       "source": "VideoCardz",
@@ -1452,11 +1451,17 @@
       "summary": "Cyberpunk 2077 PS5 update 2.51 adds console mods",
       "source": "Push Square",
       "sent_utc": "2026-12-08T12:01:24.614339+00:00"
+    },
+    {
+      "topic": "star-wars-kotor-remake-leaked-screenshots-tga",
+      "summary": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-08T12:32:27.517129+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00",
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00"
   },
-  "updated_utc": "2026-12-08T12:01:25.150336+00:00"
+  "updated_utc": "2026-12-08T12:32:27.817419+00:00"
 }
