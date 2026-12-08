@@ -1,12 +1,24 @@
 {
   "seen": {
+    "fa3ed8dfd13445b0960b": "2026-12-08T20:00:00+00:00",
+    "c1c8ea32960c42abf0c9": "2026-12-08T19:56:00+00:00",
+    "9f65910a45468d3da037": "2026-12-08T19:54:06+00:00",
+    "b87f3072975cc2e9cb2d": "2026-12-08T19:50:00+00:00",
+    "7d15a355a4c45365b063": "2026-12-08T19:49:58+00:00",
+    "fd67a4544e8b4a914deb": "2026-12-08T19:46:00+00:00",
+    "772ae8484ece0d91a95e": "2026-12-08T19:44:00+00:00",
+    "34f7b7631256262e4d1f": "2026-12-08T19:34:10+00:00",
+    "637db85a26b04c35fe89": "2026-12-08T19:32:00+00:00",
+    "733344d6d09b738edfae": "2026-12-08T19:31:51+00:00",
     "0e99d960f95ccc49ea6c": "2026-12-08T19:27:00+00:00",
     "12f54ec3b8f0a475e1df": "2026-12-08T19:23:10+00:00",
     "55418f55c5f4e84d3431": "2026-12-08T19:18:01+00:00",
     "2983fc5e1f973ccde2cb": "2026-12-08T19:16:00+00:00",
     "7742bf08d13044777589": "2026-12-08T19:15:26+00:00",
+    "5629546dee9a92b5c9a6": "2026-12-08T19:15:21+00:00",
     "abcfa27733d6c5a3a9cd": "2026-12-08T19:14:07+00:00",
     "028526ff77ba75e8d7f7": "2026-12-08T19:12:55+00:00",
+    "01b6e36b53f801ec3dfc": "2026-12-08T19:09:32+00:00",
     "83e603c5a9576a3900a2": "2026-12-08T19:08:23+00:00",
     "082f8957fc2a02a98b70": "2026-12-08T19:03:56+00:00",
     "7681e7a8c21d1e217746": "2026-12-08T19:00:00+00:00",
@@ -1298,12 +1310,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "d7359e96b564565d23f1",
-      "summary": "STRANGER THAN HEAVEN 'Act 4: Atami / Act 5: Shinjuku' story trailer https://www.gematsu.co",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-07T16:15:55.312792+00:00"
-    },
-    {
       "topic": "834a1bf3089160851abc",
       "summary": "Morefine G2S RTX 5090 Thunderbolt 5 eGPU Hands On Testing!",
       "source": "YouTube: The Game Awards",
@@ -1656,6 +1662,12 @@
       "summary": "Sony patent allows playing streamer gameplay moments",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-08T19:31:25.443279+00:00"
+    },
+    {
+      "topic": "camouflaj-splits-from-meta-independent-studio",
+      "summary": "'Camouflaj, the studio behind Batman: Arkham Shadow and Marvel’s Iron Man VR, has split fr",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-08T20:01:34.026898+00:00"
     }
   ],
   "reminded_events": {
@@ -1663,5 +1675,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-08T19:31:28.271643+00:00"
+  "updated_utc": "2026-12-08T20:01:34.581335+00:00"
 }
