@@ -1,5 +1,6 @@
 {
   "seen": {
+    "83afb4cf17f4b8bb6068": "2026-12-08T07:00:34+00:00",
     "8d1aee50a899a1c18b16": "2026-12-08T06:05:00+00:00",
     "215ffe6905e343ef06a9": "2026-12-08T05:51:17+00:00",
     "5dcc18cb15d013af7c8d": "2026-12-08T05:51:00+00:00",
@@ -1113,18 +1114,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta6-snow-weather-clips",
-      "summary": "Leaked clips show snow weather mechanics in GTA 6",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-06T07:24:17.638424+00:00"
-    },
-    {
-      "topic": "overwatch-hudson-hero-trailer",
-      "summary": "Overwatch reveals new Damage hero Hudson releasing December 8",
-      "source": "YouTube: Xbox",
-      "sent_utc": "2026-12-06T07:24:17.638424+00:00"
-    },
-    {
       "topic": "spyro-a-realm-beyond-leak-billbil-kun",
       "summary": "Leak reveals Spyro A Realm Beyond details for TGA 2026",
       "source": "Bluesky: billbil-kun",
@@ -1368,5 +1357,5 @@
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
   },
-  "updated_utc": "2026-12-08T06:30:54.323269+00:00"
+  "updated_utc": "2026-12-08T07:31:01.462352+00:00"
 }
