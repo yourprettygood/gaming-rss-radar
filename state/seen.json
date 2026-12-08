@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d406770bb4d673cc9210": "2026-12-08T00:00:13+00:00",
     "3b20c1590bd7ea6acd2c": "2026-12-07T23:00:39+00:00",
     "ebf695d535489e60dc2c": "2026-12-07T23:00:08+00:00",
     "95e77a20201c2c4d8dab": "2026-12-07T23:00:00+00:00",
@@ -1081,30 +1082,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta6-stephen-root-15k-lines",
-      "summary": "Stephen Root recorded 15,000 ADR lines for GTA 6",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-06T00:00:01.787569+00:00"
-    },
-    {
-      "topic": "gta6-devs-quiet-missions",
-      "summary": "Developers call nonviolent GTA 6 missions the hardest to make",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-06T00:00:01.787569+00:00"
-    },
-    {
-      "topic": "ck3-director-admits-ai-dlc-backlash",
-      "summary": "Crusader Kings 3 director admits using AI for DLC events",
-      "source": "MP1st",
-      "sent_utc": "2026-12-06T00:00:01.787569+00:00"
-    },
-    {
-      "topic": "fortnite-infinite-first-person-mode",
-      "summary": "Fortnite announces Infinite mode with win streak mechanics and rare loot",
-      "source": "YouTube: PlayStation",
-      "sent_utc": "2026-12-06T00:00:01.787569+00:00"
-    },
-    {
       "topic": "gta6-snow-weather-clips",
       "summary": "Leaked clips show snow weather mechanics in GTA 6",
       "source": "Insider Gaming",
@@ -1336,5 +1313,5 @@
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
   },
-  "updated_utc": "2026-12-07T23:30:50.467670+00:00"
+  "updated_utc": "2026-12-08T00:30:56.696733+00:00"
 }
