@@ -1,5 +1,11 @@
 {
   "seen": {
+    "a04163902aa19c524cee": "2026-12-08T14:25:00+00:00",
+    "4131450fec2e6d2df785": "2026-12-08T14:08:00+00:00",
+    "a0b3f06078ce8f5ad9c5": "2026-12-08T14:07:00+00:00",
+    "7cbe2c8989d3cab1a3d2": "2026-12-08T14:02:00+00:00",
+    "543dcec21256517661b7": "2026-12-08T14:01:00+00:00",
+    "65651b59aac678f767fb": "2026-12-08T14:00:01+00:00",
     "8ee29ece0d1d1fae2742": "2026-12-08T13:52:03+00:00",
     "0d7ab664b23dabcfda6a": "2026-12-08T13:52:00+00:00",
     "227cc0dd80d7ed69e296": "2026-12-08T13:37:57+00:00",
@@ -1510,6 +1516,42 @@
       "summary": "UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s",
       "source": "GamesIndustry.biz",
       "sent_utc": "2026-12-08T13:32:32.269312+00:00"
+    },
+    {
+      "topic": "a04163902aa19c524cee",
+      "summary": "Imperium Romanum II announced for PS5, Xbox Series, and PC https://www.gematsu.com/2026/12",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-08T14:30:55.243810+00:00"
+    },
+    {
+      "topic": "4131450fec2e6d2df785",
+      "summary": "Demeo x Dungeons & Dragons: Battlemarked 'Campaign Editor' beta now available on PC https:",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-08T14:30:55.243810+00:00"
+    },
+    {
+      "topic": "a0b3f06078ce8f5ad9c5",
+      "summary": "Rockbeasts launches January 27, 2027 for PS5 and PC, later in 2027 for Xbox Series and Swi",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-08T14:30:55.243810+00:00"
+    },
+    {
+      "topic": "7cbe2c8989d3cab1a3d2",
+      "summary": "Pokémon: Wild Card | Official Teaser Trailer 2 https://www.youtube.com/watch?v=Y5-9bOc_Lm0",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-08T14:30:55.243810+00:00"
+    },
+    {
+      "topic": "543dcec21256517661b7",
+      "summary": "Sonic the Hedgehog 4 | Trailer Tomorrow (2027 movie) https://www.youtube.com/watch?v=nhTSJ",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-08T14:30:55.243810+00:00"
+    },
+    {
+      "topic": "65651b59aac678f767fb",
+      "summary": "ANANTA | Game Overview Trailer",
+      "source": "YouTube: NVIDIA GeForce",
+      "sent_utc": "2026-12-08T14:30:55.243810+00:00"
     }
   ],
   "reminded_events": {
@@ -1517,5 +1559,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-08T14:01:10.424420+00:00"
+  "updated_utc": "2026-12-08T14:30:55.698867+00:00"
 }
