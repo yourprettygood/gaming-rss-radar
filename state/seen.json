@@ -1,11 +1,27 @@
 {
   "seen": {
+    "ea197b7cf7ffa239e0ac": "2026-12-08T15:00:20+00:00",
+    "37a8446e488f8f4f3942": "2026-12-08T14:45:00+00:00",
+    "d2f5521f99151bac306e": "2026-12-08T14:44:06+00:00",
+    "e964c6421c6f489bf810": "2026-12-08T14:34:22+00:00",
+    "643b659e6543384093a3": "2026-12-08T14:30:00+00:00",
+    "092fdd96b08855001f81": "2026-12-08T14:30:00+00:00",
+    "0d67cc49268c729664ff": "2026-12-08T14:28:52+00:00",
+    "ab07014dff98acee3f1c": "2026-12-08T14:25:13+00:00",
     "a04163902aa19c524cee": "2026-12-08T14:25:00+00:00",
+    "c0b3c05e6f7df2319eb4": "2026-12-08T14:20:50+00:00",
+    "9cf325aa3df73241cc9c": "2026-12-08T14:16:42+00:00",
+    "6aa05d772d80a43cf2bf": "2026-12-08T14:13:10+00:00",
+    "c1b405a66bf3cd79b183": "2026-12-08T14:11:14+00:00",
     "4131450fec2e6d2df785": "2026-12-08T14:08:00+00:00",
     "a0b3f06078ce8f5ad9c5": "2026-12-08T14:07:00+00:00",
     "7cbe2c8989d3cab1a3d2": "2026-12-08T14:02:00+00:00",
     "543dcec21256517661b7": "2026-12-08T14:01:00+00:00",
+    "0a9c55919cab74790ba4": "2026-12-08T14:00:27+00:00",
+    "7df5432a4ca93f7be5f4": "2026-12-08T14:00:16+00:00",
     "65651b59aac678f767fb": "2026-12-08T14:00:01+00:00",
+    "0f4b933dffd39f4c1956": "2026-12-08T14:00:00+00:00",
+    "02dadc2f69e52633cbc3": "2026-12-08T14:00:00+00:00",
     "8ee29ece0d1d1fae2742": "2026-12-08T13:52:03+00:00",
     "0d7ab664b23dabcfda6a": "2026-12-08T13:52:00+00:00",
     "227cc0dd80d7ed69e296": "2026-12-08T13:37:57+00:00",
@@ -1194,24 +1210,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "intel-hyper-threading-bug-no-fix",
-      "summary": "Intel confirms Hyper-Threading bug with no fix planned",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-06T15:01:34.455768+00:00"
-    },
-    {
-      "topic": "gta6-lucia-steroids-gym-missions",
-      "summary": "GTA 6 Chapter Four Lucia gym steroids mission outcomes",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-06T15:31:33.862377+00:00"
-    },
-    {
-      "topic": "mortal-kombat-no-reboot-ed-boon",
-      "summary": "Ed Boon confirms next Mortal Kombat is not reboot",
-      "source": "MP1st",
-      "sent_utc": "2026-12-06T15:31:33.862377+00:00"
-    },
-    {
       "topic": "rocksteady-new-batman-wb-montreal-superman-leak",
       "summary": "Rocksteady reportedly making new Batman game, WB Montreal developing Superman",
       "source": "MP1st",
@@ -1552,6 +1550,24 @@
       "summary": "ANANTA | Game Overview Trailer",
       "source": "YouTube: NVIDIA GeForce",
       "sent_utc": "2026-12-08T14:30:55.243810+00:00"
+    },
+    {
+      "topic": "sony-final-deadline-physical-ps5-game-production",
+      "summary": "Sony reportedly sets December 2027 physical PS5 deadline",
+      "source": "Push Square",
+      "sent_utc": "2026-12-08T15:01:36.189850+00:00"
+    },
+    {
+      "topic": "ign-indie-showcase-february-steam-next-fest",
+      "summary": "IGN launches February indie showcase after Steam cancellation",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-08T15:01:36.189850+00:00"
+    },
+    {
+      "topic": "justice-gta-6-music-score-interview",
+      "summary": "Justice discusses writing the original score for GTA 6",
+      "source": "Push Square",
+      "sent_utc": "2026-12-08T15:01:36.189850+00:00"
     }
   ],
   "reminded_events": {
@@ -1559,5 +1575,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-08T14:30:55.698867+00:00"
+  "updated_utc": "2026-12-08T15:01:36.804968+00:00"
 }
