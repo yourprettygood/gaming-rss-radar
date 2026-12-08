@@ -1,6 +1,12 @@
 {
   "seen": {
+    "dfa6159d7c017b2758bb": "2026-12-08T20:30:17+00:00",
+    "b8e6d59f083aba7d6190": "2026-12-08T20:16:54+00:00",
+    "d276de6de8d1f02d16db": "2026-12-08T20:16:36+00:00",
+    "c0ccb44fd1c924faacd4": "2026-12-08T20:09:59+00:00",
+    "bb1830084af8b260a730": "2026-12-08T20:00:38+00:00",
     "fa3ed8dfd13445b0960b": "2026-12-08T20:00:00+00:00",
+    "5c9c92e238b339674ed2": "2026-12-08T20:00:00+00:00",
     "c1c8ea32960c42abf0c9": "2026-12-08T19:56:00+00:00",
     "9f65910a45468d3da037": "2026-12-08T19:54:06+00:00",
     "b87f3072975cc2e9cb2d": "2026-12-08T19:50:00+00:00",
@@ -1310,12 +1316,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "834a1bf3089160851abc",
-      "summary": "Morefine G2S RTX 5090 Thunderbolt 5 eGPU Hands On Testing!",
-      "source": "YouTube: The Game Awards",
-      "sent_utc": "2026-12-07T16:15:55.312792+00:00"
-    },
-    {
       "topic": "df-direct-methodical-studios-halo-rtx60",
       "summary": "Digital Foundry discusses new Halo developer Methodical Studios and leaks",
       "source": "YouTube: Digital Foundry",
@@ -1668,6 +1668,12 @@
       "summary": "'Camouflaj, the studio behind Batman: Arkham Shadow and Marvel’s Iron Man VR, has split fr",
       "source": "Bluesky: Wario64",
       "sent_utc": "2026-12-08T20:01:34.026898+00:00"
+    },
+    {
+      "topic": "phantom-blade-zero-dlss-4-5-path-tracing",
+      "summary": "Phantom Blade Zero confirmed with DLSS 4.5 and path tracing",
+      "source": "YouTube: NVIDIA GeForce",
+      "sent_utc": "2026-12-08T20:30:53.723964+00:00"
     }
   ],
   "reminded_events": {
@@ -1675,5 +1681,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-08T20:01:34.581335+00:00"
+  "updated_utc": "2026-12-08T20:30:54.340582+00:00"
 }
