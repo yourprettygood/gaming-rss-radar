@@ -1,5 +1,11 @@
 {
   "seen": {
+    "142321bdeb39b1b70e6e": "2026-12-08T09:30:00+00:00",
+    "c71cde70a775199cff85": "2026-12-08T09:25:31+00:00",
+    "c8bf1a40ea16ca58e554": "2026-12-08T09:20:40+00:00",
+    "bfa3d8486e35957808be": "2026-12-08T09:09:00+00:00",
+    "9f2f42f4b0e696415e7d": "2026-12-08T09:00:31+00:00",
+    "27ed47834083edfc8c93": "2026-12-08T09:00:30+00:00",
     "bd0d6baec04634bf6ed4": "2026-12-08T09:00:00+00:00",
     "649c11620046657e8a46": "2026-12-08T08:26:46+00:00",
     "4a4f65b850ac58161dc9": "2026-12-08T08:00:34+00:00",
@@ -1355,10 +1361,16 @@
       "summary": "Back 4 Blood 2 Closed Beta Test appears on SteamDB",
       "source": "Gematsu",
       "sent_utc": "2026-12-08T06:01:18.407049+00:00"
+    },
+    {
+      "topic": "portal-2-online-coop-disabled-security-hack",
+      "summary": "Valve disables Portal 2 online co-op due to security exploit fears",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-08T09:32:11.386455+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
   },
-  "updated_utc": "2026-12-08T09:01:42.790038+00:00"
+  "updated_utc": "2026-12-08T09:32:11.685385+00:00"
 }
