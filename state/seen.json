@@ -1,5 +1,6 @@
 {
   "seen": {
+    "9d593f859d8de008db2c": "2026-12-08T16:53:00+00:00",
     "0aa715325c2cda9e1612": "2026-12-08T16:27:00+00:00",
     "82f32bf772683a6c7255": "2026-12-08T16:03:00+00:00",
     "95d3dafb8174b2d6a607": "2026-12-08T16:02:00+00:00",
@@ -1227,12 +1228,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "rockstar-gta6-dev-archive-france-library",
-      "summary": "Rockstar donates GTA 6 development archive to French library",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-07T09:31:28.706159+00:00"
-    },
-    {
       "topic": "bethesda-terminally-ill-fan-tes6-sentinel",
       "summary": "Bethesda lets terminally ill fan play TES 6 early",
       "source": "Eurogamer",
@@ -1585,6 +1580,12 @@
       "summary": "The Precinct coming to Switch 2 on December 17 https://www.gematsu.com/2026/12/the-precinc",
       "source": "Bluesky: Gematsu",
       "sent_utc": "2026-12-08T16:31:21.163575+00:00"
+    },
+    {
+      "topic": "9d593f859d8de008db2c",
+      "summary": "The Hong Kong Massacre DLC 'The Reaper' announced https://www.gematsu.com/2026/12/the-hong",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-08T17:01:34.660477+00:00"
     }
   ],
   "reminded_events": {
@@ -1592,5 +1593,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-08T16:31:21.590313+00:00"
+  "updated_utc": "2026-12-08T17:01:35.222154+00:00"
 }
