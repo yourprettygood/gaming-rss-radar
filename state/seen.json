@@ -1,5 +1,12 @@
 {
   "seen": {
+    "6f6205bad5b223394d32": "2026-12-08T10:28:31+00:00",
+    "1ec975adbd4b3572508c": "2026-12-08T10:13:33+00:00",
+    "b95c8603732dca1358fb": "2026-12-08T10:05:19+00:00",
+    "5590415709ff9bde6040": "2026-12-08T10:03:51+00:00",
+    "0d7828ce6329709a9ac5": "2026-12-08T10:00:20+00:00",
+    "9bd53dfe9e8873120c17": "2026-12-08T10:00:00+00:00",
+    "1b41f7a0875550d2786b": "2026-12-08T09:59:53+00:00",
     "663d843776294a31b75a": "2026-12-08T09:51:30+00:00",
     "14be1d42e987d7afbd1f": "2026-12-08T09:34:50+00:00",
     "142321bdeb39b1b70e6e": "2026-12-08T09:30:00+00:00",
@@ -1370,11 +1377,17 @@
       "summary": "Valve disables Portal 2 online co-op due to security exploit fears",
       "source": "Eurogamer",
       "sent_utc": "2026-12-08T09:32:11.386455+00:00"
+    },
+    {
+      "topic": "helldivers-2-wings-of-annihilation-update",
+      "summary": "Helldivers 2 Wings of Annihilation update released",
+      "source": "YouTube: PlayStation",
+      "sent_utc": "2026-12-08T10:31:53.495444+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00",
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00"
   },
-  "updated_utc": "2026-12-08T10:01:29.466960+00:00"
+  "updated_utc": "2026-12-08T10:31:53.975444+00:00"
 }
