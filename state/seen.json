@@ -1,5 +1,9 @@
 {
   "seen": {
+    "4acd804a0c3f608eb377": "2026-12-08T02:00:33+00:00",
+    "89c81d4ce26636ffec2d": "2026-12-08T01:44:57+00:00",
+    "9633730c763ea353127a": "2026-12-08T01:30:34+00:00",
+    "186f58967cb9849205b1": "2026-12-08T01:30:00+00:00",
     "340c2f25a18256c558c4": "2026-12-08T01:05:00+00:00",
     "10926ccc953fe218232d": "2026-12-08T01:02:00+00:00",
     "8cc021aaa5c89b2c4dd4": "2026-12-08T01:00:37+00:00",
@@ -1316,10 +1320,22 @@
       "summary": "Rayman Legends Remake Hides Secret Anti-AI Message in Code",
       "source": "Push Square",
       "sent_utc": "2026-12-07T23:01:30.347581+00:00"
+    },
+    {
+      "topic": "bonfire-studios-closure-arkheron-shutdown",
+      "summary": "Bonfire Studios closing and Arkheron servers shutting down",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-08T02:01:13.351710+00:00"
+    },
+    {
+      "topic": "ananta-ps5-gameplay-trailer-release-date",
+      "summary": "Ananta launches on PS5 January 15 2027",
+      "source": "PlayStation Blog",
+      "sent_utc": "2026-12-08T02:01:13.351710+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
   },
-  "updated_utc": "2026-12-08T01:30:48.276937+00:00"
+  "updated_utc": "2026-12-08T02:01:13.735326+00:00"
 }
