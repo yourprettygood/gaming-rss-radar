@@ -1,5 +1,6 @@
 {
   "seen": {
+    "5f502726888048ee2909": "2026-12-08T17:52:00+00:00",
     "acc85b93ae7c9fde27bb": "2026-12-08T17:22:10+00:00",
     "50e2d6b69bf97bd09831": "2026-12-08T17:22:00+00:00",
     "c7848c1fa8d2ba4b809f": "2026-12-08T17:18:00+00:00",
@@ -1264,12 +1265,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "ea-javelin-anticheat-steamos-battlefield-apex",
-      "summary": "EA exploring Javelin anti-cheat for SteamOS support",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-07T14:01:34.802115+00:00"
-    },
-    {
       "topic": "epic-ceo-all-in-on-ai-fortnite-backlash",
       "summary": "Epic CEO says company is all in on AI despite backlash",
       "source": "MP1st",
@@ -1622,6 +1617,12 @@
       "summary": "Rumour: Star Wars KOTOR Remake at The Game Awards with Re-Reveal",
       "source": "Push Square",
       "sent_utc": "2026-12-08T17:31:58.372932+00:00"
+    },
+    {
+      "topic": "5f502726888048ee2909",
+      "summary": "Ghost of Tsushima Legends Anime First Look Trailer https://www.youtube.com/watch?v=B0616nD",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-08T18:01:36.379455+00:00"
     }
   ],
   "reminded_events": {
@@ -1629,5 +1630,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-08T17:31:58.776966+00:00"
+  "updated_utc": "2026-12-08T18:01:39.156215+00:00"
 }
