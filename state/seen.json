@@ -1,5 +1,24 @@
 {
   "seen": {
+    "85fce33ac07c7ace45b7": "2026-12-08T13:26:00+00:00",
+    "3c91f5fe05babd31ebad": "2026-12-08T13:25:06+00:00",
+    "d0771bcf1168ee6cb3bb": "2026-12-08T13:19:13+00:00",
+    "e86765f86ade0572471e": "2026-12-08T13:19:12+00:00",
+    "d31de6d123fddc40e350": "2026-12-08T13:11:00+00:00",
+    "5c9286d9cfe0655cfc52": "2026-12-08T13:09:00+00:00",
+    "8b50689bb72297877930": "2026-12-08T13:04:40+00:00",
+    "356759163ee6a82ed438": "2026-12-08T13:01:09+00:00",
+    "637668cf43c976eca7db": "2026-12-08T13:00:39+00:00",
+    "c3a26c843b54ea538773": "2026-12-08T13:00:31+00:00",
+    "6f66105fb8741f6a0b75": "2026-12-08T13:00:17+00:00",
+    "f2c9bf59f299025d9672": "2026-12-08T13:00:00+00:00",
+    "d304ffb3bbbda366dddc": "2026-12-08T13:00:00+00:00",
+    "b7f90c0b04cb251eb687": "2026-12-08T12:55:50+00:00",
+    "ee0f766ca1a181637379": "2026-12-08T12:53:39+00:00",
+    "61a53e56cb88bd066d3c": "2026-12-08T12:51:03+00:00",
+    "85f295483d7290363401": "2026-12-08T12:50:54+00:00",
+    "64844a0207fd7fccc1d8": "2026-12-08T12:45:00+00:00",
+    "3016254c6a0f6c572f15": "2026-12-08T12:33:25+00:00",
     "3005129695b4c4787368": "2026-12-08T12:25:08+00:00",
     "1511c1c3c397eb5b2676": "2026-12-08T12:21:30+00:00",
     "42e0afe408953a7daae3": "2026-12-08T12:19:50+00:00",
@@ -1457,6 +1476,30 @@
       "summary": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
       "source": "Eurogamer",
       "sent_utc": "2026-12-08T12:32:27.517129+00:00"
+    },
+    {
+      "topic": "persona-4-revival-switch-2-delay-unreal-engine",
+      "summary": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-08T13:32:32.269312+00:00"
+    },
+    {
+      "topic": "cyberpunk-2077-patch-2-51-switch-2-performance",
+      "summary": "Cyberpunk 2077 Update Improves Switch 2 Performance, Here Are The Full Patch Notes",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-08T13:32:32.269312+00:00"
+    },
+    {
+      "topic": "ananta-ps5-console-exclusive-6-months",
+      "summary": "Ananta Will Be a PS5 Console Exclusive for at Least 6 Months",
+      "source": "Push Square",
+      "sent_utc": "2026-12-08T13:32:32.269312+00:00"
+    },
+    {
+      "topic": "uk-social-media-ban-twitch-discord-youtube-under-16",
+      "summary": "UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-08T13:32:32.269312+00:00"
     }
   ],
   "reminded_events": {
@@ -1464,5 +1507,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-08T13:01:30.134398+00:00"
+  "updated_utc": "2026-12-08T13:32:32.634563+00:00"
 }
