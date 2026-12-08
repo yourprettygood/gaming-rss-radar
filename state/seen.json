@@ -1,5 +1,8 @@
 {
   "seen": {
+    "215ffe6905e343ef06a9": "2026-12-08T05:51:17+00:00",
+    "5dcc18cb15d013af7c8d": "2026-12-08T05:51:00+00:00",
+    "32269b85470c86849244": "2026-12-08T05:32:00+00:00",
     "20005133c4d0668c7f66": "2026-12-08T04:30:00+00:00",
     "d7d816f963796eb4a083": "2026-12-08T04:01:43+00:00",
     "46a4958d289ebb49b0ef": "2026-12-08T03:51:42+00:00",
@@ -1353,10 +1356,16 @@
       "summary": "Onimusha Way of the Sword surpasses 2 million sales",
       "source": "Push Square",
       "sent_utc": "2026-12-08T03:30:53.208923+00:00"
+    },
+    {
+      "topic": "back-4-blood-2-steamdb-closed-beta",
+      "summary": "Back 4 Blood 2 Closed Beta Test appears on SteamDB",
+      "source": "Gematsu",
+      "sent_utc": "2026-12-08T06:01:18.407049+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00"
   },
-  "updated_utc": "2026-12-08T05:01:04.362658+00:00"
+  "updated_utc": "2026-12-08T06:01:18.995385+00:00"
 }
