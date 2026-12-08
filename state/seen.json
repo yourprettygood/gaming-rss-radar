@@ -1,6 +1,24 @@
 {
   "seen": {
+    "5b00742db69a449ee603": "2026-12-08T18:24:00+00:00",
+    "69ff7f552a41ee676b11": "2026-12-08T18:21:18+00:00",
+    "04e955c9f112dc178462": "2026-12-08T18:19:38+00:00",
+    "f0a788d8845e70bf507a": "2026-12-08T18:15:13+00:00",
+    "ea4886e5250e10f22d7d": "2026-12-08T18:15:00+00:00",
+    "22806fe955de6ea516b6": "2026-12-08T18:10:14+00:00",
+    "67a0c4f2a6a4628db549": "2026-12-08T18:00:18+00:00",
+    "115f3b2c22561606e01d": "2026-12-08T18:00:09+00:00",
+    "7c459a86581b5728f09d": "2026-12-08T18:00:07+00:00",
+    "e90a6495bca0ddf7fe2d": "2026-12-08T18:00:00+00:00",
+    "5c09871f392020c3f13f": "2026-12-08T18:00:00+00:00",
+    "9e7c2768417013979c0d": "2026-12-08T17:59:47+00:00",
+    "1cc232fc256dfe3dddfb": "2026-12-08T17:55:03+00:00",
     "5f502726888048ee2909": "2026-12-08T17:52:00+00:00",
+    "e2efd9c9ec03ac813b6a": "2026-12-08T17:51:59+00:00",
+    "754a7f9a17ff67f889b2": "2026-12-08T17:47:18+00:00",
+    "61f7c72d9d4eaeb9ae8f": "2026-12-08T17:45:00+00:00",
+    "507b07a597f7a5fec0dd": "2026-12-08T17:32:06+00:00",
+    "d20c020190d2cef2e776": "2026-12-08T17:27:41+00:00",
     "acc85b93ae7c9fde27bb": "2026-12-08T17:22:10+00:00",
     "50e2d6b69bf97bd09831": "2026-12-08T17:22:00+00:00",
     "c7848c1fa8d2ba4b809f": "2026-12-08T17:18:00+00:00",
@@ -1265,30 +1283,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "epic-ceo-all-in-on-ai-fortnite-backlash",
-      "summary": "Epic CEO says company is all in on AI despite backlash",
-      "source": "MP1st",
-      "sent_utc": "2026-12-07T14:01:34.802115+00:00"
-    },
-    {
-      "topic": "atlus-reviewing-persona-1-and-2-remakes",
-      "summary": "Atlus officially reviewing Persona 1 and 2 remakes",
-      "source": "Push Square",
-      "sent_utc": "2026-12-07T14:01:34.802115+00:00"
-    },
-    {
-      "topic": "marathon-symbiosis-cinematic-trailer-open-play",
-      "summary": "Bungie reveals Marathon trailer and Open Play Week starting December 8",
-      "source": "YouTube: PlayStation",
-      "sent_utc": "2026-12-07T14:31:07.489341+00:00"
-    },
-    {
-      "topic": "asus-rtx-5090-gold-dropped-pcb",
-      "summary": "Technician repairs dropped $11,000 gold RTX 5090 using donor PCB",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-07T15:31:19.986395+00:00"
-    },
-    {
       "topic": "200-game-studios-closed-four-years",
       "summary": "Over 200 game studios closed in four years mostly in West",
       "source": "GamesIndustry.biz",
@@ -1623,6 +1617,30 @@
       "summary": "Ghost of Tsushima Legends Anime First Look Trailer https://www.youtube.com/watch?v=B0616nD",
       "source": "Bluesky: Wario64",
       "sent_utc": "2026-12-08T18:01:36.379455+00:00"
+    },
+    {
+      "topic": "gta-6-xbox-cloud-gaming-samsung-smart-tv",
+      "summary": "GTA 6 available on Xbox Cloud Gaming for Samsung TVs",
+      "source": "Xbox Wire",
+      "sent_utc": "2026-12-08T18:31:37.241084+00:00"
+    },
+    {
+      "topic": "nvidia-steps-in-rtx-5090-fe-retailer-dispute",
+      "summary": "NVIDIA helps gamer replace wrongfully discarded RTX 5090 FE",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-08T18:31:37.241084+00:00"
+    },
+    {
+      "topic": "xenoblade-chronicles-3-switch-2-dlss-upgrade-df",
+      "summary": "Digital Foundry analyzes Xenoblade Chronicles 3 Switch 2 Edition",
+      "source": "YouTube: Digital Foundry",
+      "sent_utc": "2026-12-08T18:31:37.241084+00:00"
+    },
+    {
+      "topic": "path-of-exile-2-patch-1-0-0-full-release",
+      "summary": "Path of Exile 2 patch 1.0.0 details full release with 1500 tweaks",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-08T18:31:37.241084+00:00"
     }
   ],
   "reminded_events": {
@@ -1630,5 +1648,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-08T18:01:39.156215+00:00"
+  "updated_utc": "2026-12-08T18:31:41.042325+00:00"
 }
