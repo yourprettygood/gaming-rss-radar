@@ -1,5 +1,8 @@
 {
   "seen": {
+    "0aa715325c2cda9e1612": "2026-12-08T16:27:00+00:00",
+    "82f32bf772683a6c7255": "2026-12-08T16:03:00+00:00",
+    "95d3dafb8174b2d6a607": "2026-12-08T16:02:00+00:00",
     "557a4d000717232ad46e": "2026-12-08T15:57:52+00:00",
     "d02274477feec55ece4c": "2026-12-08T15:45:00+00:00",
     "a8b01a18db376f04490e": "2026-12-08T15:32:45+00:00",
@@ -1224,24 +1227,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "intel-hammer-lake-hyper-threading",
-      "summary": "Intel Hammer Lake CPUs reportedly bring back Hyper-Threading",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-06T18:31:29.971854+00:00"
-    },
-    {
-      "topic": "gta6-crime-drop-police-north-carolina",
-      "summary": "North Carolina police report crime drop after GTA 6 release",
-      "source": "Bluesky: Shinobi602",
-      "sent_utc": "2026-12-06T19:30:57.364446+00:00"
-    },
-    {
-      "topic": "persona-4-revival-switch-2-port-almost-abandoned",
-      "summary": "Persona 4 Revival Switch 2 port almost abandoned",
-      "source": "MP1st",
-      "sent_utc": "2026-12-06T21:01:31.207402+00:00"
-    },
-    {
       "topic": "rockstar-gta6-dev-archive-france-library",
       "summary": "Rockstar donates GTA 6 development archive to French library",
       "source": "GamesIndustry.biz",
@@ -1582,6 +1567,24 @@
       "summary": "Guns of Eschaton occult Wild West soulslike FPS launch",
       "source": "YouTube: PlayStation",
       "sent_utc": "2026-12-08T16:01:22.557514+00:00"
+    },
+    {
+      "topic": "0aa715325c2cda9e1612",
+      "summary": "Cairn coming to Xbox Series in spring 2027 https://www.gematsu.com/2026/12/cairn-coming-to",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-08T16:31:21.163575+00:00"
+    },
+    {
+      "topic": "82f32bf772683a6c7255",
+      "summary": "PlayStation Wrap-Up 2026 available starting this week https://blog.playstation.com/2026/12",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-08T16:31:21.163575+00:00"
+    },
+    {
+      "topic": "95d3dafb8174b2d6a607",
+      "summary": "The Precinct coming to Switch 2 on December 17 https://www.gematsu.com/2026/12/the-precinc",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-08T16:31:21.163575+00:00"
     }
   ],
   "reminded_events": {
@@ -1589,5 +1592,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-08T16:01:23.111143+00:00"
+  "updated_utc": "2026-12-08T16:31:21.590313+00:00"
 }
