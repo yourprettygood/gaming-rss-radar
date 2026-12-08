@@ -1,5 +1,10 @@
 {
   "seen": {
+    "9da46a96897ec268dc37": "2026-12-08T11:00:52+00:00",
+    "09a0d94e61b961f98a16": "2026-12-08T10:53:41+00:00",
+    "283c3f2a906a623fa327": "2026-12-08T10:45:00+00:00",
+    "fd42ecc1ba830407222d": "2026-12-08T10:32:47+00:00",
+    "bc6fc13312c2e2810d1a": "2026-12-08T10:31:32+00:00",
     "6f6205bad5b223394d32": "2026-12-08T10:28:31+00:00",
     "1ec975adbd4b3572508c": "2026-12-08T10:13:33+00:00",
     "b95c8603732dca1358fb": "2026-12-08T10:05:19+00:00",
@@ -1383,11 +1388,17 @@
       "summary": "Helldivers 2 Wings of Annihilation update released",
       "source": "YouTube: PlayStation",
       "sent_utc": "2026-12-08T10:31:53.495444+00:00"
+    },
+    {
+      "topic": "gta-6-update-patch-1-0-3-1-released",
+      "summary": "Rockstar releases GTA 6 patch 1.0.3.1 with bug fixes",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-08T11:01:03.301716+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00",
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00"
   },
-  "updated_utc": "2026-12-08T10:31:53.975444+00:00"
+  "updated_utc": "2026-12-08T11:01:03.727058+00:00"
 }
