@@ -1,6 +1,16 @@
 {
   "seen": {
+    "1ee543e73261277bd320": "2026-12-08T11:30:00+00:00",
+    "261b68b043fc285555db": "2026-12-08T11:26:30+00:00",
+    "efddb94e712e9db1ba54": "2026-12-08T11:21:41+00:00",
+    "148bb0cc914e43118388": "2026-12-08T11:15:54+00:00",
+    "1b3864ef0480bf324dad": "2026-12-08T11:14:58+00:00",
+    "1f288b4359ec0731bd46": "2026-12-08T11:14:41+00:00",
+    "6f24d683dcb6e5580bfa": "2026-12-08T11:11:20+00:00",
+    "a859430527df204a5532": "2026-12-08T11:10:03+00:00",
     "9da46a96897ec268dc37": "2026-12-08T11:00:52+00:00",
+    "9ff01c7604ec9c266803": "2026-12-08T11:00:23+00:00",
+    "d8fa8fd3931031a43d1b": "2026-12-08T10:59:31+00:00",
     "09a0d94e61b961f98a16": "2026-12-08T10:53:41+00:00",
     "283c3f2a906a623fa327": "2026-12-08T10:45:00+00:00",
     "fd42ecc1ba830407222d": "2026-12-08T10:32:47+00:00",
@@ -1394,11 +1404,35 @@
       "summary": "Rockstar releases GTA 6 patch 1.0.3.1 with bug fixes",
       "source": "RockstarINTEL",
       "sent_utc": "2026-12-08T11:01:03.301716+00:00"
+    },
+    {
+      "topic": "gta-6-60-million-copies-sold",
+      "summary": "GTA VI nears 60 million copies sold milestone",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-08T11:31:42.570055+00:00"
+    },
+    {
+      "topic": "ea-removes-denuvo-battlefield-1-v",
+      "summary": "EA removes Denuvo from Battlefield 1 and V",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-08T11:31:42.570055+00:00"
+    },
+    {
+      "topic": "gta-6-update-patch-december-8",
+      "summary": "New GTA 6 update fixes missions and autosave",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-08T11:31:42.570055+00:00"
+    },
+    {
+      "topic": "back-4-blood-2-steam-beta-leak",
+      "summary": "Back 4 Blood 2 beta test found on Steam",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-08T11:31:42.570055+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00",
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00"
   },
-  "updated_utc": "2026-12-08T11:01:03.727058+00:00"
+  "updated_utc": "2026-12-08T11:31:43.117646+00:00"
 }
