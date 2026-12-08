@@ -1,6 +1,16 @@
 {
   "seen": {
+    "0e99d960f95ccc49ea6c": "2026-12-08T19:27:00+00:00",
+    "12f54ec3b8f0a475e1df": "2026-12-08T19:23:10+00:00",
+    "55418f55c5f4e84d3431": "2026-12-08T19:18:01+00:00",
+    "2983fc5e1f973ccde2cb": "2026-12-08T19:16:00+00:00",
+    "7742bf08d13044777589": "2026-12-08T19:15:26+00:00",
+    "abcfa27733d6c5a3a9cd": "2026-12-08T19:14:07+00:00",
+    "028526ff77ba75e8d7f7": "2026-12-08T19:12:55+00:00",
+    "83e603c5a9576a3900a2": "2026-12-08T19:08:23+00:00",
+    "082f8957fc2a02a98b70": "2026-12-08T19:03:56+00:00",
     "7681e7a8c21d1e217746": "2026-12-08T19:00:00+00:00",
+    "e9335260db400aa5a62d": "2026-12-08T19:00:00+00:00",
     "51a4d8f0c08b1a6df54b": "2026-12-08T18:45:34+00:00",
     "986eaea948042140caca": "2026-12-08T18:30:29+00:00",
     "1fa007dcc4ee51f36c97": "2026-12-08T18:30:00+00:00",
@@ -1288,18 +1298,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "200-game-studios-closed-four-years",
-      "summary": "Over 200 game studios closed in four years mostly in West",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-07T15:31:19.986395+00:00"
-    },
-    {
-      "topic": "persona-30th-anniversary-tga",
-      "summary": "The Game Awards 2026 to feature Persona 30th anniversary performance",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-07T15:31:19.986395+00:00"
-    },
-    {
       "topic": "d7359e96b564565d23f1",
       "summary": "STRANGER THAN HEAVEN 'Act 4: Atami / Act 5: Shinjuku' story trailer https://www.gematsu.co",
       "source": "Bluesky: Gematsu",
@@ -1646,6 +1644,18 @@
       "summary": "Path of Exile 2 patch 1.0.0 details full release with 1500 tweaks",
       "source": "DSOGaming",
       "sent_utc": "2026-12-08T18:31:37.241084+00:00"
+    },
+    {
+      "topic": "sony-final-deadline-physical-ps5-game-production",
+      "summary": "Sony sets December 2027 deadline for physical game orders",
+      "source": "MP1st",
+      "sent_utc": "2026-12-08T19:31:25.443279+00:00"
+    },
+    {
+      "topic": "sony-patent-streamer-moments-playable-gameplay",
+      "summary": "Sony patent allows playing streamer gameplay moments",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-08T19:31:25.443279+00:00"
     }
   ],
   "reminded_events": {
@@ -1653,5 +1663,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-08T19:01:00.688959+00:00"
+  "updated_utc": "2026-12-08T19:31:28.271643+00:00"
 }
