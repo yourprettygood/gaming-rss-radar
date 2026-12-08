@@ -1,5 +1,11 @@
 {
   "seen": {
+    "557a4d000717232ad46e": "2026-12-08T15:57:52+00:00",
+    "d02274477feec55ece4c": "2026-12-08T15:45:00+00:00",
+    "a8b01a18db376f04490e": "2026-12-08T15:32:45+00:00",
+    "6715cee1dde30e3d11b2": "2026-12-08T15:31:00+00:00",
+    "3235f345845deeb6233b": "2026-12-08T15:30:16+00:00",
+    "817821c1db811f959498": "2026-12-08T15:30:00+00:00",
     "63e7046a2c8a4664e159": "2026-12-08T15:22:08+00:00",
     "292dfacbd9c11f6d87ce": "2026-12-08T15:15:29+00:00",
     "a5a12a3673a3d55a242f": "2026-12-08T15:01:12+00:00",
@@ -1218,12 +1224,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "android-open-source-gpu-drivers-snapdragon-rdna",
-      "summary": "Open-source GPU drivers double PC gaming performance on Android",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-06T17:30:57.850652+00:00"
-    },
-    {
       "topic": "intel-hammer-lake-hyper-threading",
       "summary": "Intel Hammer Lake CPUs reportedly bring back Hyper-Threading",
       "source": "VideoCardz",
@@ -1576,6 +1576,12 @@
       "summary": "Until Dawn 2 gameplay reveal livestream announced for December 11",
       "source": "Push Square",
       "sent_utc": "2026-12-08T15:31:17.497825+00:00"
+    },
+    {
+      "topic": "guns-of-eschaton-launch-trailer-viktor-antonov",
+      "summary": "Guns of Eschaton occult Wild West soulslike FPS launch",
+      "source": "YouTube: PlayStation",
+      "sent_utc": "2026-12-08T16:01:22.557514+00:00"
     }
   ],
   "reminded_events": {
@@ -1583,5 +1589,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-08T15:31:17.932172+00:00"
+  "updated_utc": "2026-12-08T16:01:23.111143+00:00"
 }
