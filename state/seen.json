@@ -1,6 +1,12 @@
 {
   "seen": {
+    "4fac36834db03c57cd18": "2026-12-08T12:00:00+00:00",
+    "3012139eb5b10a33ac83": "2026-12-08T11:55:01+00:00",
+    "bc7f39a548ecf6fc9d21": "2026-12-08T11:53:36+00:00",
+    "323c44016db09f8237a4": "2026-12-08T11:46:02+00:00",
+    "d42bde6dc76251c1326c": "2026-12-08T11:41:16+00:00",
     "1ee543e73261277bd320": "2026-12-08T11:30:00+00:00",
+    "236976cf6cde1584097a": "2026-12-08T11:30:00+00:00",
     "261b68b043fc285555db": "2026-12-08T11:26:30+00:00",
     "efddb94e712e9db1ba54": "2026-12-08T11:21:41+00:00",
     "148bb0cc914e43118388": "2026-12-08T11:15:54+00:00",
@@ -1428,11 +1434,29 @@
       "summary": "Back 4 Blood 2 beta test found on Steam",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-08T11:31:42.570055+00:00"
+    },
+    {
+      "topic": "gta-6-money-glitch-patched",
+      "summary": "Rockstar Games quietly patches GTA 6 stash bag glitch",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-08T12:01:24.614339+00:00"
+    },
+    {
+      "topic": "elden-ring-pc-remaster-mod-rtgi",
+      "summary": "Elden Ring gets PC remaster mod with ray tracing",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-08T12:01:24.614339+00:00"
+    },
+    {
+      "topic": "cyberpunk-2077-ps5-update-console-mods",
+      "summary": "Cyberpunk 2077 PS5 update 2.51 adds console mods",
+      "source": "Push Square",
+      "sent_utc": "2026-12-08T12:01:24.614339+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00",
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00"
   },
-  "updated_utc": "2026-12-08T11:31:43.117646+00:00"
+  "updated_utc": "2026-12-08T12:01:25.150336+00:00"
 }
