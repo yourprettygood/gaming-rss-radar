@@ -1,5 +1,11 @@
 {
   "seen": {
+    "03063697b4ce2e7a96de": "2026-12-09T13:51:00+00:00",
+    "469c033d0b2cfb8a46f2": "2026-12-09T13:49:00+00:00",
+    "e6e7ce5374e01b58e1bc": "2026-12-09T13:47:55+00:00",
+    "8589df28023251ed86d2": "2026-12-09T13:46:00+00:00",
+    "f7a23ceb89a1a94e38a8": "2026-12-09T13:42:27+00:00",
+    "e8266983f3b5ccc126cf": "2026-12-09T13:30:00+00:00",
     "3e459b919d20e082b2f0": "2026-12-09T13:21:13+00:00",
     "cf96516ab2f4390b77db": "2026-12-09T13:16:00+00:00",
     "5da8072910ec7275c7dc": "2026-12-09T13:15:30+00:00",
@@ -1429,12 +1435,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "helldivers-2-wings-of-annihilation-update",
-      "summary": "Helldivers 2 Wings of Annihilation update released",
-      "source": "YouTube: PlayStation",
-      "sent_utc": "2026-12-08T10:31:53.495444+00:00"
-    },
-    {
       "topic": "gta-6-update-patch-1-0-3-1-released",
       "summary": "Rockstar releases GTA 6 patch 1.0.3.1 with bug fixes",
       "source": "RockstarINTEL",
@@ -1787,6 +1787,12 @@
       "summary": "RGG Studio's Stranger Than Heaven goes gold ahead of January 15 launch",
       "source": "Push Square",
       "sent_utc": "2026-12-09T13:31:15.525019+00:00"
+    },
+    {
+      "topic": "spyro-a-realm-beyond-leak-billbil-kun",
+      "summary": "Insider billbil-kun leaks Spyro: A Realm Beyond details",
+      "source": "Bluesky: billbil-kun",
+      "sent_utc": "2026-12-09T14:01:25.379146+00:00"
     }
   ],
   "reminded_events": {
@@ -1795,5 +1801,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-09T13:31:16.069742+00:00"
+  "updated_utc": "2026-12-09T14:01:25.927722+00:00"
 }
