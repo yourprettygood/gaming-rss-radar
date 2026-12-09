@@ -1,13 +1,21 @@
 {
   "seen": {
+    "0a6d4615e75e31d020df": "2026-12-09T18:29:45+00:00",
+    "855b935b8aee4145e018": "2026-12-09T18:26:49+00:00",
     "4b824cd42cad868885b7": "2026-12-09T18:15:00+00:00",
+    "bc94894974aac73cba74": "2026-12-09T18:07:00+00:00",
+    "3d86bc2959e7cd44f165": "2026-12-09T18:02:00+00:00",
+    "565b13063ca9fb8705a8": "2026-12-09T18:01:00+00:00",
     "263ad28d82521bc2c9b7": "2026-12-09T18:00:50+00:00",
     "77f6b460b0dcd3cf1e92": "2026-12-09T18:00:00+00:00",
+    "5393e40930ce0210c951": "2026-12-09T18:00:00+00:00",
+    "b3d4458accea81275ad2": "2026-12-09T18:00:00+00:00",
     "545cce4b494b2f66935a": "2026-12-09T17:58:09+00:00",
     "e2f5e98e183684024f8a": "2026-12-09T17:57:18+00:00",
     "5391be48c591d001cd54": "2026-12-09T17:57:10+00:00",
     "4bd8d7673f6f1aa0cf5b": "2026-12-09T17:57:00+00:00",
     "1fb2f6a826f3f39931ff": "2026-12-09T17:56:00+00:00",
+    "92ca0e39d20096820117": "2026-12-09T17:55:58+00:00",
     "50d7d9d17428b895b5da": "2026-12-09T17:54:00+00:00",
     "5fb9cdd2a06d5091b6d7": "2026-12-09T17:53:57+00:00",
     "bc33d516dc48329c7c5f": "2026-12-09T17:51:03+00:00",
@@ -1543,18 +1551,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "4131450fec2e6d2df785",
-      "summary": "Demeo x Dungeons & Dragons: Battlemarked 'Campaign Editor' beta now available on PC https:",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-08T14:30:55.243810+00:00"
-    },
-    {
-      "topic": "a0b3f06078ce8f5ad9c5",
-      "summary": "Rockbeasts launches January 27, 2027 for PS5 and PC, later in 2027 for Xbox Series and Swi",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-08T14:30:55.243810+00:00"
-    },
-    {
       "topic": "7cbe2c8989d3cab1a3d2",
       "summary": "Pokémon: Wild Card | Official Teaser Trailer 2 https://www.youtube.com/watch?v=Y5-9bOc_Lm0",
       "source": "Bluesky: Wario64",
@@ -1901,6 +1897,18 @@
       "summary": "Salt and Sacrilege announced for 2027 release",
       "source": "Gematsu",
       "sent_utc": "2026-12-09T18:01:37.859682+00:00"
+    },
+    {
+      "topic": "gta-6-chapter-2-development-changes",
+      "summary": "Rockstar reworked GTA 6 Chapter 2 story pacing during development",
+      "source": "MP1st",
+      "sent_utc": "2026-12-09T18:31:14.045217+00:00"
+    },
+    {
+      "topic": "kojima-od-game-awards-appearance",
+      "summary": "Hideo Kojima's OD expected at TGA amid Xbox exclusivity questions",
+      "source": "Push Square",
+      "sent_utc": "2026-12-09T18:31:14.045217+00:00"
     }
   ],
   "reminded_events": {
@@ -1909,5 +1917,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-09T18:01:38.414105+00:00"
+  "updated_utc": "2026-12-09T18:31:14.534756+00:00"
 }
