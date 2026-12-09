@@ -1,5 +1,11 @@
 {
   "seen": {
+    "e403bad7edc77c8ebecf": "2026-12-09T12:54:55+00:00",
+    "1b8ab258e8cbf65b51bd": "2026-12-09T12:54:37+00:00",
+    "936a1d3a14b870831f4b": "2026-12-09T12:54:00+00:00",
+    "3574aa6220e8f397ced3": "2026-12-09T12:40:42+00:00",
+    "b63509e7d6bba59c512a": "2026-12-09T12:31:08+00:00",
+    "f79d44fee8d26aea38ed": "2026-12-09T12:28:27+00:00",
     "5cf9d80233f76e83daf4": "2026-12-09T12:20:00+00:00",
     "c10fc29184491dfcc3f2": "2026-12-09T12:20:00+00:00",
     "bcae93235652b1e57ce2": "2026-12-09T12:15:00+00:00",
@@ -1416,12 +1422,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "onimusha-way-of-the-sword-2-million-sales",
-      "summary": "Onimusha Way of the Sword surpasses 2 million sales",
-      "source": "Push Square",
-      "sent_utc": "2026-12-08T03:30:53.208923+00:00"
-    },
-    {
       "topic": "back-4-blood-2-steamdb-closed-beta",
       "summary": "Back 4 Blood 2 Closed Beta Test appears on SteamDB",
       "source": "Gematsu",
@@ -1774,6 +1774,12 @@
       "summary": "HWiNFO adds early support for NVIDIA Rubin GPU architecture",
       "source": "VideoCardz",
       "sent_utc": "2026-12-09T12:31:27.441437+00:00"
+    },
+    {
+      "topic": "gta-6-pc-reveal-rockstar-steam-updates",
+      "summary": "Rockstar Steam updates trigger speculation of imminent GTA 6 PC reveal",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-09T13:01:23.767948+00:00"
     }
   ],
   "reminded_events": {
@@ -1782,5 +1788,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-09T12:31:27.978027+00:00"
+  "updated_utc": "2026-12-09T13:01:26.396270+00:00"
 }
