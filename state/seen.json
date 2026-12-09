@@ -1,5 +1,21 @@
 {
   "seen": {
+    "5ec116eed5b78c926abe": "2026-12-09T17:30:02+00:00",
+    "c95f8de6c8885469a25b": "2026-12-09T17:29:57+00:00",
+    "bd7ca8e3af17dcc92448": "2026-12-09T17:29:00+00:00",
+    "3c6d98d0c6ce50d79db9": "2026-12-09T17:29:00+00:00",
+    "71f0b37f306a5414881d": "2026-12-09T17:28:00+00:00",
+    "c96d44dbb353155ed887": "2026-12-09T17:25:41+00:00",
+    "d712f228a2e73a471a4b": "2026-12-09T17:22:52+00:00",
+    "23823854fa9e66740b3b": "2026-12-09T17:18:01+00:00",
+    "6847454ff7601bfe17af": "2026-12-09T17:17:00+00:00",
+    "408e0a71cbbc53b0d244": "2026-12-09T17:15:00+00:00",
+    "ade4a73845ea0c9b22fc": "2026-12-09T17:13:22+00:00",
+    "d07405618e70fef284ad": "2026-12-09T17:13:00+00:00",
+    "c1faebabe5553dc010dc": "2026-12-09T17:05:00+00:00",
+    "7e13f6c250641d40609f": "2026-12-09T17:05:00+00:00",
+    "779c078677ceaa8bd7d9": "2026-12-09T17:04:55+00:00",
+    "a86d7d68231e057896f7": "2026-12-09T17:01:51+00:00",
     "5a12d32442b3c007830e": "2026-12-09T17:00:25+00:00",
     "6c031f2296e6dca12581": "2026-12-09T17:00:00+00:00",
     "92bf489da7d72381eb88": "2026-12-09T16:59:30+00:00",
@@ -1501,24 +1517,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "star-wars-kotor-remake-leaked-screenshots-tga",
-      "summary": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-08T12:32:27.517129+00:00"
-    },
-    {
-      "topic": "persona-4-revival-switch-2-delay-unreal-engine",
-      "summary": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-08T13:32:32.269312+00:00"
-    },
-    {
-      "topic": "cyberpunk-2077-patch-2-51-switch-2-performance",
-      "summary": "Cyberpunk 2077 Update Improves Switch 2 Performance, Here Are The Full Patch Notes",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-08T13:32:32.269312+00:00"
-    },
-    {
       "topic": "ananta-ps5-console-exclusive-6-months",
       "summary": "Ananta Will Be a PS5 Console Exclusive for at Least 6 Months",
       "source": "Push Square",
@@ -1859,6 +1857,24 @@
       "summary": "PlayStation Plus December Game Catalog lineup announced",
       "source": "PlayStation Blog",
       "sent_utc": "2026-12-09T17:01:18.657652+00:00"
+    },
+    {
+      "topic": "gta-6-first-nationwide-ban-iraq",
+      "summary": "Iraq issues first nationwide ban on GTA VI for harmful digital content",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-09T17:31:20.539425+00:00"
+    },
+    {
+      "topic": "official-twin-peaks-game-announced",
+      "summary": "Observer Interactive announces official Twin Peaks game featuring full TV show cast",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-09T17:31:20.539425+00:00"
+    },
+    {
+      "topic": "xbox-classic-backward-compatibility-pc",
+      "summary": "Xbox classic backward compatibility on PC expands with new games and achievements",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-09T17:31:20.539425+00:00"
     }
   ],
   "reminded_events": {
@@ -1867,5 +1883,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-09T17:01:19.374622+00:00"
+  "updated_utc": "2026-12-09T17:31:20.993433+00:00"
 }
