@@ -1,5 +1,7 @@
 {
   "seen": {
+    "d4f84c577479ed99b300": "2026-12-09T20:31:16+00:00",
+    "0e8fc25cfd6a1ef668de": "2026-12-09T20:29:21+00:00",
     "24fe82de0d9eeb0739a3": "2026-12-09T20:26:22+00:00",
     "3c193a73d6ef0d927824": "2026-12-09T20:19:10+00:00",
     "bdf8450681ddc078626a": "2026-12-09T20:17:18+00:00",
@@ -1580,12 +1582,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "sony-final-deadline-physical-ps5-game-production",
-      "summary": "Sony reportedly sets December 2027 physical PS5 deadline",
-      "source": "Push Square",
-      "sent_utc": "2026-12-08T15:01:36.189850+00:00"
-    },
-    {
       "topic": "ign-indie-showcase-february-steam-next-fest",
       "summary": "IGN launches February indie showcase after Steam cancellation",
       "source": "GamesIndustry.biz",
@@ -1938,6 +1934,12 @@
       "summary": "Tencent invests $500M in Ubisoft, increasing Vantage stake",
       "source": "Bluesky: Shinobi602",
       "sent_utc": "2026-12-09T20:30:59.678410+00:00"
+    },
+    {
+      "topic": "gta-6-lucia-porn-hub-search-spike",
+      "summary": "GTA 6 Lucia searches surged on PornHub this year",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-09T21:01:13.983861+00:00"
     }
   ],
   "reminded_events": {
@@ -1946,5 +1948,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-09T20:31:00.156160+00:00"
+  "updated_utc": "2026-12-09T21:01:14.542875+00:00"
 }
