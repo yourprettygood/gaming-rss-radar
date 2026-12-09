@@ -1,5 +1,11 @@
 {
   "seen": {
+    "2569edaa2c7efa60daa4": "2026-12-09T09:59:40+00:00",
+    "6a000063033071578aca": "2026-12-09T09:40:50+00:00",
+    "a08c9e60bf2bc6d7311e": "2026-12-09T09:40:07+00:00",
+    "eeabb5a5482f201c9e89": "2026-12-09T09:40:01+00:00",
+    "dbf4c12a0b2aeedfbd90": "2026-12-09T09:31:00+00:00",
+    "c753d8e54e4f83cbc13a": "2026-12-09T09:30:28+00:00",
     "6b284cb03d42566f7248": "2026-12-09T09:19:31+00:00",
     "40344ffde4937a809517": "2026-12-09T08:48:32+00:00",
     "b2eba682444da41f999b": "2026-12-09T08:43:41+00:00",
@@ -1378,24 +1384,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "ea-iron-man-gen-ai-steam-disclosure",
-      "summary": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-07T18:02:06.616239+00:00"
-    },
-    {
-      "topic": "blizzcon-returns-november-2028",
-      "summary": "BlizzCon officially set to return in November 2028",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-07T18:31:14.759413+00:00"
-    },
-    {
-      "topic": "phantom-blade-zero-path-tracing-dlss-45",
-      "summary": "Phantom Blade Zero shown with path tracing and DLSS 4.5",
-      "source": "YouTube: NVIDIA GeForce",
-      "sent_utc": "2026-12-07T20:31:00.503218+00:00"
-    },
-    {
       "topic": "zelda-breath-of-the-wild-switch-2-edition",
       "summary": "Nintendo showcases Breath of the Wild Switch 2 Edition",
       "source": "YouTube: Nintendo America",
@@ -1736,6 +1724,24 @@
       "summary": "Persona 6 Steam page updated ahead of The Game Awards",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-09T09:31:34.588807+00:00"
+    },
+    {
+      "topic": "rockstar-games-launcher-update-old-overlay-removed",
+      "summary": "Rockstar Games Launcher update removes legacy in-game overlay",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-09T10:01:48.835695+00:00"
+    },
+    {
+      "topic": "radeon-rx-9070-rtx-5070-ray-tracing-parity",
+      "summary": "Radeon RX 9070 catches up with RTX 5070 in ray tracing",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-09T10:01:48.835695+00:00"
+    },
+    {
+      "topic": "cdpr-internal-ai-tools-human-made-games",
+      "summary": "CDPR develops internal AI tools while keeping core human focus",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-09T10:01:48.835695+00:00"
     }
   ],
   "reminded_events": {
@@ -1743,5 +1749,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-09T09:31:35.088544+00:00"
+  "updated_utc": "2026-12-09T10:01:49.333586+00:00"
 }
