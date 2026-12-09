@@ -1,5 +1,6 @@
 {
   "seen": {
+    "59b104ea40778afbb6d2": "2026-12-09T03:35:00+00:00",
     "7eeeae0411aa4303abb6": "2026-12-09T02:16:00+00:00",
     "7f60513aec0c4fe66c58": "2026-12-09T02:10:00+00:00",
     "d10111c05d2522426112": "2026-12-09T02:06:00+00:00",
@@ -1361,12 +1362,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "fable-reboot-main-story-playtime-15-20-hours",
-      "summary": "Fable reboot main story takes 15-20 hours to complete",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-07T17:01:23.855132+00:00"
-    },
-    {
       "topic": "switch-2-zelda-40th-anniversary-edition",
       "summary": "Nintendo Switch 2 Zelda 40th Anniversary Edition listed",
       "source": "Bluesky: Wario64",
@@ -1719,6 +1714,12 @@
       "summary": "The Witcher 4 Microsoft Store page opens before TGA 2026",
       "source": "Bluesky: Gematsu",
       "sent_utc": "2026-12-09T02:31:16.421590+00:00"
+    },
+    {
+      "topic": "tomb-raider-legacy-of-atlantis-tga-trailer",
+      "summary": "New Tomb Raider: Legacy of Atlantis trailer scheduled for TGA 2026",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-09T04:01:07.030844+00:00"
     }
   ],
   "reminded_events": {
@@ -1726,5 +1727,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-09T02:31:16.914999+00:00"
+  "updated_utc": "2026-12-09T04:01:07.375184+00:00"
 }
