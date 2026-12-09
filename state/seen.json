@@ -1,17 +1,43 @@
 {
   "seen": {
+    "4b824cd42cad868885b7": "2026-12-09T18:15:00+00:00",
+    "263ad28d82521bc2c9b7": "2026-12-09T18:00:50+00:00",
+    "77f6b460b0dcd3cf1e92": "2026-12-09T18:00:00+00:00",
+    "545cce4b494b2f66935a": "2026-12-09T17:58:09+00:00",
+    "e2f5e98e183684024f8a": "2026-12-09T17:57:18+00:00",
+    "5391be48c591d001cd54": "2026-12-09T17:57:10+00:00",
+    "4bd8d7673f6f1aa0cf5b": "2026-12-09T17:57:00+00:00",
+    "1fb2f6a826f3f39931ff": "2026-12-09T17:56:00+00:00",
+    "50d7d9d17428b895b5da": "2026-12-09T17:54:00+00:00",
+    "5fb9cdd2a06d5091b6d7": "2026-12-09T17:53:57+00:00",
+    "bc33d516dc48329c7c5f": "2026-12-09T17:51:03+00:00",
+    "dd344f3c5d57d5e1f6f4": "2026-12-09T17:51:00+00:00",
+    "cb5dc959b454ac8041a4": "2026-12-09T17:49:00+00:00",
+    "d089c7ca1f9c0ce128a5": "2026-12-09T17:48:00+00:00",
+    "b9b083bf33680890051c": "2026-12-09T17:47:20+00:00",
+    "617d0e3382b030b0cc8a": "2026-12-09T17:45:40+00:00",
+    "36f14d86494cb63b3ac6": "2026-12-09T17:45:00+00:00",
+    "0c77987b6110c77253b3": "2026-12-09T17:45:00+00:00",
+    "98bc6c28b0dbfcfdf701": "2026-12-09T17:43:34+00:00",
+    "0f5657aa4304a6ca0d5a": "2026-12-09T17:39:00+00:00",
+    "1333ee86316267a54b47": "2026-12-09T17:37:22+00:00",
+    "aac8776b92f14ffe6a7a": "2026-12-09T17:35:00+00:00",
+    "ee63c7fb2ebd9ea55e57": "2026-12-09T17:32:07+00:00",
     "5ec116eed5b78c926abe": "2026-12-09T17:30:02+00:00",
+    "e58ce37e12a40f4e624d": "2026-12-09T17:30:00+00:00",
     "c95f8de6c8885469a25b": "2026-12-09T17:29:57+00:00",
     "bd7ca8e3af17dcc92448": "2026-12-09T17:29:00+00:00",
     "3c6d98d0c6ce50d79db9": "2026-12-09T17:29:00+00:00",
     "71f0b37f306a5414881d": "2026-12-09T17:28:00+00:00",
     "c96d44dbb353155ed887": "2026-12-09T17:25:41+00:00",
+    "bab54c911899dcd8f88e": "2026-12-09T17:24:27+00:00",
     "d712f228a2e73a471a4b": "2026-12-09T17:22:52+00:00",
     "23823854fa9e66740b3b": "2026-12-09T17:18:01+00:00",
     "6847454ff7601bfe17af": "2026-12-09T17:17:00+00:00",
     "408e0a71cbbc53b0d244": "2026-12-09T17:15:00+00:00",
     "ade4a73845ea0c9b22fc": "2026-12-09T17:13:22+00:00",
     "d07405618e70fef284ad": "2026-12-09T17:13:00+00:00",
+    "0d07d006101e5b932643": "2026-12-09T17:10:52+00:00",
     "c1faebabe5553dc010dc": "2026-12-09T17:05:00+00:00",
     "7e13f6c250641d40609f": "2026-12-09T17:05:00+00:00",
     "779c078677ceaa8bd7d9": "2026-12-09T17:04:55+00:00",
@@ -1517,24 +1543,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "ananta-ps5-console-exclusive-6-months",
-      "summary": "Ananta Will Be a PS5 Console Exclusive for at Least 6 Months",
-      "source": "Push Square",
-      "sent_utc": "2026-12-08T13:32:32.269312+00:00"
-    },
-    {
-      "topic": "uk-social-media-ban-twitch-discord-youtube-under-16",
-      "summary": "UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-08T13:32:32.269312+00:00"
-    },
-    {
-      "topic": "a04163902aa19c524cee",
-      "summary": "Imperium Romanum II announced for PS5, Xbox Series, and PC https://www.gematsu.com/2026/12",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-08T14:30:55.243810+00:00"
-    },
-    {
       "topic": "4131450fec2e6d2df785",
       "summary": "Demeo x Dungeons & Dragons: Battlemarked 'Campaign Editor' beta now available on PC https:",
       "source": "Bluesky: Gematsu",
@@ -1875,6 +1883,24 @@
       "summary": "Xbox classic backward compatibility on PC expands with new games and achievements",
       "source": "Bluesky: Wario64",
       "sent_utc": "2026-12-09T17:31:20.539425+00:00"
+    },
+    {
+      "topic": "microsoft-windows-gaming-performance-2027",
+      "summary": "Microsoft promises Windows gaming performance boosts by 2027",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-09T18:01:37.859682+00:00"
+    },
+    {
+      "topic": "unofficial-pc-ports-console-classics",
+      "summary": "Unofficial PC ports of console classics released",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-09T18:01:37.859682+00:00"
+    },
+    {
+      "topic": "salt-and-sacrilege-announcement",
+      "summary": "Salt and Sacrilege announced for 2027 release",
+      "source": "Gematsu",
+      "sent_utc": "2026-12-09T18:01:37.859682+00:00"
     }
   ],
   "reminded_events": {
@@ -1883,5 +1909,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-09T17:31:20.993433+00:00"
+  "updated_utc": "2026-12-09T18:01:38.414105+00:00"
 }
