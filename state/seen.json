@@ -1,5 +1,8 @@
 {
   "seen": {
+    "a69defcd2f5bdb6ab2c1": "2026-12-09T21:30:26+00:00",
+    "9b6bf3b7e4e1d8c843fc": "2026-12-09T21:15:40+00:00",
+    "aad09b2f8bfa0355ad4b": "2026-12-09T21:07:41+00:00",
     "d4f84c577479ed99b300": "2026-12-09T20:31:16+00:00",
     "0e8fc25cfd6a1ef668de": "2026-12-09T20:29:21+00:00",
     "24fe82de0d9eeb0739a3": "2026-12-09T20:26:22+00:00",
@@ -1582,12 +1585,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "ign-indie-showcase-february-steam-next-fest",
-      "summary": "IGN launches February indie showcase after Steam cancellation",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-08T15:01:36.189850+00:00"
-    },
-    {
       "topic": "justice-gta-6-music-score-interview",
       "summary": "Justice discusses writing the original score for GTA 6",
       "source": "Push Square",
@@ -1940,6 +1937,12 @@
       "summary": "GTA 6 Lucia searches surged on PornHub this year",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-09T21:01:13.983861+00:00"
+    },
+    {
+      "topic": "tencent-invests-500m-ubisoft-vantage-studios",
+      "summary": "Tencent invests nearly 500 million dollars in Ubisoft",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-09T21:31:22.675878+00:00"
     }
   ],
   "reminded_events": {
@@ -1948,5 +1951,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-09T21:01:14.542875+00:00"
+  "updated_utc": "2026-12-09T21:31:23.087106+00:00"
 }
