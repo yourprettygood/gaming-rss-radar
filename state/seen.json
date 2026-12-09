@@ -1,11 +1,22 @@
 {
   "seen": {
+    "75292672e902b3e0fbc5": "2026-12-09T11:45:59+00:00",
+    "b54cf463e9433748ce65": "2026-12-09T11:43:31+00:00",
+    "6c2657e9a6d3a942ff5d": "2026-12-09T11:39:12+00:00",
+    "875dfdcbed162dd2c341": "2026-12-09T11:33:50+00:00",
+    "a20b45bbf23288789777": "2026-12-09T11:30:00+00:00",
+    "035459a6c394b1febfc8": "2026-12-09T11:23:53+00:00",
+    "504c7bf249366e11e1af": "2026-12-09T11:09:36+00:00",
+    "3e216ce05708aec45d05": "2026-12-09T11:08:59+00:00",
+    "f99b08ca6d3ca96812d7": "2026-12-09T11:03:13+00:00",
+    "0ad0bd8f2bd1bb096522": "2026-12-09T11:00:27+00:00",
     "9090c77ab76a565f2a41": "2026-12-09T11:00:13+00:00",
     "9bf995d270be3aee0f14": "2026-12-09T10:57:30+00:00",
     "33ab7737f6fe268106fe": "2026-12-09T10:57:00+00:00",
     "e53d4842b47eccb17447": "2026-12-09T10:54:00+00:00",
     "c915c2b80f855f0796f6": "2026-12-09T10:52:00+00:00",
     "ebfe2c07264627a74ee6": "2026-12-09T10:42:05+00:00",
+    "daa455f3b7b6b697cc2a": "2026-12-09T10:34:19+00:00",
     "d9c4333b6936f373cfd6": "2026-12-09T10:15:00+00:00",
     "972de131b8f40c83753f": "2026-12-09T10:14:58+00:00",
     "06c140386ffe71c9c9e0": "2026-12-09T10:12:43+00:00",
@@ -1394,18 +1405,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "zelda-breath-of-the-wild-switch-2-edition",
-      "summary": "Nintendo showcases Breath of the Wild Switch 2 Edition",
-      "source": "YouTube: Nintendo America",
-      "sent_utc": "2026-12-07T20:31:00.503218+00:00"
-    },
-    {
-      "topic": "overwatch-fallout-collaboration-season-6",
-      "summary": "Overwatch confirms Fallout crossover for Season 6 Chasing Shadows",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-07T20:31:00.503218+00:00"
-    },
-    {
       "topic": "rayman-legends-remake-anti-ai-message",
       "summary": "Rayman Legends Remake Hides Secret Anti-AI Message in Code",
       "source": "Push Square",
@@ -1752,6 +1751,18 @@
       "summary": "CDPR develops internal AI tools while keeping core human focus",
       "source": "GamesIndustry.biz",
       "sent_utc": "2026-12-09T10:01:48.835695+00:00"
+    },
+    {
+      "topic": "diablo-first-person-mod-released",
+      "summary": "First-person mod for the original Diablo released",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-09T12:01:19.839061+00:00"
+    },
+    {
+      "topic": "msi-member-center-security-breach-hack",
+      "summary": "MSI Member Center hacked, unauthorized logins reported",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-09T12:01:19.839061+00:00"
     }
   ],
   "reminded_events": {
@@ -1760,5 +1771,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-09T11:01:18.060618+00:00"
+  "updated_utc": "2026-12-09T12:01:20.227526+00:00"
 }
