@@ -1,5 +1,19 @@
 {
   "seen": {
+    "5a12d32442b3c007830e": "2026-12-09T17:00:25+00:00",
+    "6c031f2296e6dca12581": "2026-12-09T17:00:00+00:00",
+    "92bf489da7d72381eb88": "2026-12-09T16:59:30+00:00",
+    "31f71645c23203dcdc26": "2026-12-09T16:54:00+00:00",
+    "656831479b44c36646e9": "2026-12-09T16:41:36+00:00",
+    "49b7d5e454fb88b7ab01": "2026-12-09T16:39:44+00:00",
+    "584798b76e2e369c39a8": "2026-12-09T16:37:17+00:00",
+    "cf26c683e368d387ecec": "2026-12-09T16:37:00+00:00",
+    "2c9c5728984d79d42e5b": "2026-12-09T16:32:00+00:00",
+    "cc57539cca7dcac25dbe": "2026-12-09T16:31:51+00:00",
+    "643309f0d37c0618aa40": "2026-12-09T16:31:29+00:00",
+    "d789b1814af4ba14a2dd": "2026-12-09T16:30:45+00:00",
+    "fba0fcfad74f5a3ab8c8": "2026-12-09T16:30:34+00:00",
+    "3db781d5dc4209a6140f": "2026-12-09T16:30:00+00:00",
     "3dc9328228d47bd854cb": "2026-12-09T16:17:00+00:00",
     "1ebf384da314862106fe": "2026-12-09T16:16:48+00:00",
     "57121868fd1324898034": "2026-12-09T16:15:32+00:00",
@@ -1487,12 +1501,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "cyberpunk-2077-ps5-update-console-mods",
-      "summary": "Cyberpunk 2077 PS5 update 2.51 adds console mods",
-      "source": "Push Square",
-      "sent_utc": "2026-12-08T12:01:24.614339+00:00"
-    },
-    {
       "topic": "star-wars-kotor-remake-leaked-screenshots-tga",
       "summary": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
       "source": "Eurogamer",
@@ -1845,6 +1853,12 @@
       "summary": "EA removes Denuvo protection from Star Wars Battlefront 1 and 2",
       "source": "DSOGaming",
       "sent_utc": "2026-12-09T16:31:58.431078+00:00"
+    },
+    {
+      "topic": "ps-plus-december-lineup-astro-bot-mass-effect",
+      "summary": "PlayStation Plus December Game Catalog lineup announced",
+      "source": "PlayStation Blog",
+      "sent_utc": "2026-12-09T17:01:18.657652+00:00"
     }
   ],
   "reminded_events": {
@@ -1853,5 +1867,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-09T16:32:00.004090+00:00"
+  "updated_utc": "2026-12-09T17:01:19.374622+00:00"
 }
