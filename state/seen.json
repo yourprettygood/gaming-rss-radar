@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6b284cb03d42566f7248": "2026-12-09T09:19:31+00:00",
     "40344ffde4937a809517": "2026-12-09T08:48:32+00:00",
     "b2eba682444da41f999b": "2026-12-09T08:43:41+00:00",
     "63f69c8d2117995c6b39": "2026-12-09T08:40:14+00:00",
@@ -1377,12 +1378,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "blizzard-no-blizzcon-2027",
-      "summary": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCr",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-07T18:02:06.616239+00:00"
-    },
-    {
       "topic": "ea-iron-man-gen-ai-steam-disclosure",
       "summary": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
       "source": "Eurogamer",
@@ -1735,6 +1730,12 @@
       "summary": "South of Midnight TV series announced by Obama media company",
       "source": "GamesIndustry.biz",
       "sent_utc": "2026-12-09T08:31:19.072035+00:00"
+    },
+    {
+      "topic": "persona-6-steam-page-update-tga",
+      "summary": "Persona 6 Steam page updated ahead of The Game Awards",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-09T09:31:34.588807+00:00"
     }
   ],
   "reminded_events": {
@@ -1742,5 +1743,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-09T09:01:20.105340+00:00"
+  "updated_utc": "2026-12-09T09:31:35.088544+00:00"
 }
