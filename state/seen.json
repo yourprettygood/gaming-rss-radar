@@ -1,5 +1,8 @@
 {
   "seen": {
+    "ebbe936cfe746426716d": "2026-12-09T08:25:39+00:00",
+    "ea9d313d5ce51a47afc2": "2026-12-09T08:19:50+00:00",
+    "e70c9990da180985c16e": "2026-12-09T08:19:23+00:00",
     "2b98506f8d6f7a0a9120": "2026-12-09T08:00:26+00:00",
     "dc910822ad89ef1edc83": "2026-12-09T07:11:06+00:00",
     "4571695c2ef77eb72ca6": "2026-12-09T06:55:00+00:00",
@@ -1371,24 +1374,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "yoshi-mysterious-book-unofficial-pc-port",
-      "summary": "Unofficial PC port of Yoshi and the Mysterious Book released",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-07T17:31:20.703628+00:00"
-    },
-    {
-      "topic": "persona-6-reveal-rumour-tga-music-show",
-      "summary": "Persona 6 reveal rumors grow ahead of TGA music show",
-      "source": "Push Square",
-      "sent_utc": "2026-12-07T17:31:20.703628+00:00"
-    },
-    {
-      "topic": "xbox-google-apple-account-sign-in",
-      "summary": "Xbox now lets you sign-in with a Google or Apple account. You no longer need a Microsoft a",
-      "source": "Bluesky: Tom Warren",
-      "sent_utc": "2026-12-07T18:02:06.616239+00:00"
-    },
-    {
       "topic": "blizzard-no-blizzcon-2027",
       "summary": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCr",
       "source": "Eurogamer",
@@ -1729,6 +1714,24 @@
       "summary": "New report details Nintendo Switch 2 NDSR spatial upscaler",
       "source": "Nintendo Life",
       "sent_utc": "2026-12-09T04:31:30.709294+00:00"
+    },
+    {
+      "topic": "gta-6-realism-cut-features-rockstar-north",
+      "summary": "Rockstar North details cut realistic mechanics in GTA 6",
+      "source": "MP1st",
+      "sent_utc": "2026-12-09T08:31:19.072035+00:00"
+    },
+    {
+      "topic": "injustice-3-screenshots-leak-tga",
+      "summary": "Injustice 3 screenshots leaked online before TGA 2026",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-09T08:31:19.072035+00:00"
+    },
+    {
+      "topic": "south-of-midnight-tv-adaptation-obama-higher-ground",
+      "summary": "South of Midnight TV series announced by Obama media company",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-09T08:31:19.072035+00:00"
     }
   ],
   "reminded_events": {
@@ -1736,5 +1739,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-09T08:01:07.650328+00:00"
+  "updated_utc": "2026-12-09T08:31:19.535938+00:00"
 }
