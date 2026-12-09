@@ -1,10 +1,17 @@
 {
   "seen": {
+    "7eeeae0411aa4303abb6": "2026-12-09T02:16:00+00:00",
+    "7f60513aec0c4fe66c58": "2026-12-09T02:10:00+00:00",
+    "d10111c05d2522426112": "2026-12-09T02:06:00+00:00",
+    "1b0e0e1d09d4638f67dd": "2026-12-09T02:00:30+00:00",
+    "dc5274ca0ddc497c0f66": "2026-12-09T02:00:14+00:00",
+    "b8ac8880c9f4ca3b6464": "2026-12-09T02:00:02+00:00",
     "62399a3ec29d7a5719e6": "2026-12-09T01:53:00+00:00",
     "ed9818f01848b26d5fba": "2026-12-09T01:41:50+00:00",
     "2aff239c14ffc08c6ac7": "2026-12-09T01:35:00+00:00",
     "6f7c27d5c1c7f38bd505": "2026-12-09T01:29:21+00:00",
     "a5f027cd872b94cc8530": "2026-12-09T01:29:00+00:00",
+    "fa2c1530eaaaf2eeb01c": "2026-12-09T01:22:45+00:00",
     "8b6ebf49fe11799025e1": "2026-12-09T01:17:14+00:00",
     "6b9770e0744f8582e590": "2026-12-09T01:17:00+00:00",
     "2a699f1e063514040973": "2026-12-09T01:15:00+00:00",
@@ -1354,12 +1361,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "df-direct-methodical-studios-halo-rtx60",
-      "summary": "Digital Foundry discusses new Halo developer Methodical Studios and leaks",
-      "source": "YouTube: Digital Foundry",
-      "sent_utc": "2026-12-07T16:31:06.728619+00:00"
-    },
-    {
       "topic": "fable-reboot-main-story-playtime-15-20-hours",
       "summary": "Fable reboot main story takes 15-20 hours to complete",
       "source": "Insider Gaming",
@@ -1712,6 +1713,12 @@
       "summary": "Phantom Blade Zero confirmed with DLSS 4.5 and path tracing",
       "source": "YouTube: NVIDIA GeForce",
       "sent_utc": "2026-12-08T20:30:53.723964+00:00"
+    },
+    {
+      "topic": "the-witcher-4-microsoft-store-page-tga",
+      "summary": "The Witcher 4 Microsoft Store page opens before TGA 2026",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-09T02:31:16.421590+00:00"
     }
   ],
   "reminded_events": {
@@ -1719,5 +1726,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-09T02:00:59.220818+00:00"
+  "updated_utc": "2026-12-09T02:31:16.914999+00:00"
 }
