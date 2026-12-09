@@ -1,7 +1,26 @@
 {
   "seen": {
+    "3dc9328228d47bd854cb": "2026-12-09T16:17:00+00:00",
+    "1ebf384da314862106fe": "2026-12-09T16:16:48+00:00",
+    "57121868fd1324898034": "2026-12-09T16:15:32+00:00",
+    "dc30ff429e6ed6a00462": "2026-12-09T16:11:49+00:00",
+    "24d926384c1b79795480": "2026-12-09T16:10:33+00:00",
+    "c0ebc073a604920f6225": "2026-12-09T16:10:00+00:00",
+    "89035975f0340c1c58b9": "2026-12-09T16:09:00+00:00",
+    "df0ce260f6dda6ea1abb": "2026-12-09T16:08:12+00:00",
+    "f6e40a3ca3062306e8f8": "2026-12-09T16:08:04+00:00",
+    "c5afb67aa9e6c5e432a4": "2026-12-09T16:08:03+00:00",
+    "3dde517195aad1e8271d": "2026-12-09T16:05:42+00:00",
+    "a131e8d368973c3fa95e": "2026-12-09T16:05:39+00:00",
+    "6c2ce64be2b106a2761a": "2026-12-09T16:04:00+00:00",
+    "af404c502f4fa7d9189e": "2026-12-09T16:02:53+00:00",
+    "5dd5121637145a195159": "2026-12-09T16:00:22+00:00",
+    "25a0a78b95a978971f3f": "2026-12-09T16:00:04+00:00",
+    "138a5445851b0a63f4b7": "2026-12-09T16:00:03+00:00",
+    "33633d625de06a40931e": "2026-12-09T16:00:00+00:00",
     "039ef5aeca981bf2ce8a": "2026-12-09T15:56:14+00:00",
     "8f4f222f00e402cc502d": "2026-12-09T15:55:45+00:00",
+    "075f1c2f4afea9487107": "2026-12-09T15:43:45+00:00",
     "23e8cd27e5efd563b7bd": "2026-12-09T15:39:25+00:00",
     "0cc2b5e485b9baec88e4": "2026-12-09T15:32:59+00:00",
     "48765bf99c89510831dc": "2026-12-09T15:32:00+00:00",
@@ -1468,24 +1487,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "back-4-blood-2-steam-beta-leak",
-      "summary": "Back 4 Blood 2 beta test found on Steam",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-08T11:31:42.570055+00:00"
-    },
-    {
-      "topic": "gta-6-money-glitch-patched",
-      "summary": "Rockstar Games quietly patches GTA 6 stash bag glitch",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-08T12:01:24.614339+00:00"
-    },
-    {
-      "topic": "elden-ring-pc-remaster-mod-rtgi",
-      "summary": "Elden Ring gets PC remaster mod with ray tracing",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-08T12:01:24.614339+00:00"
-    },
-    {
       "topic": "cyberpunk-2077-ps5-update-console-mods",
       "summary": "Cyberpunk 2077 PS5 update 2.51 adds console mods",
       "source": "Push Square",
@@ -1826,6 +1827,24 @@
       "summary": "Digital Foundry discusses GTA 6 as peak gaming tech",
       "source": "YouTube: Digital Foundry",
       "sent_utc": "2026-12-09T15:30:51.398279+00:00"
+    },
+    {
+      "topic": "microsoft-windows-pc-gaming-handheld-performance-roadmap",
+      "summary": "Microsoft plans Windows PC gaming performance improvements for 2027",
+      "source": "Bluesky: Tom Warren",
+      "sent_utc": "2026-12-09T16:31:58.431078+00:00"
+    },
+    {
+      "topic": "bungie-marathon-free-week-player-count-rebound",
+      "summary": "Bungie's Marathon reaches 50k Steam peak during free week",
+      "source": "Push Square",
+      "sent_utc": "2026-12-09T16:31:58.431078+00:00"
+    },
+    {
+      "topic": "ea-removes-denuvo-star-wars-battlefront",
+      "summary": "EA removes Denuvo protection from Star Wars Battlefront 1 and 2",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-09T16:31:58.431078+00:00"
     }
   ],
   "reminded_events": {
@@ -1834,5 +1853,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-09T16:01:19.469978+00:00"
+  "updated_utc": "2026-12-09T16:32:00.004090+00:00"
 }
