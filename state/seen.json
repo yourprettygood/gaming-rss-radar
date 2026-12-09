@@ -1,5 +1,18 @@
 {
   "seen": {
+    "8b385c0c814ad8db6aa3": "2026-12-09T14:27:00+00:00",
+    "d7670c4874c75bafbc6b": "2026-12-09T14:25:00+00:00",
+    "c2b6f767fbd8c481e9c2": "2026-12-09T14:24:52+00:00",
+    "2cdc4c2072be1df624bb": "2026-12-09T14:20:20+00:00",
+    "4c5be53ae3b4331b7151": "2026-12-09T14:19:12+00:00",
+    "fb527aa848de0ef492eb": "2026-12-09T14:13:00+00:00",
+    "771d08190e0ab415be63": "2026-12-09T14:12:55+00:00",
+    "223696c07d7666cf2cd0": "2026-12-09T14:11:36+00:00",
+    "e47511fe29c72bc93080": "2026-12-09T14:11:00+00:00",
+    "1bf84dcd91c79e6ef4d8": "2026-12-09T14:09:52+00:00",
+    "ee05f4d3f6620bf79630": "2026-12-09T14:00:33+00:00",
+    "79da4f3644f522e7080a": "2026-12-09T14:00:29+00:00",
+    "205c3dbd22fd49f9fa8b": "2026-12-09T14:00:25+00:00",
     "03063697b4ce2e7a96de": "2026-12-09T13:51:00+00:00",
     "469c033d0b2cfb8a46f2": "2026-12-09T13:49:00+00:00",
     "e6e7ce5374e01b58e1bc": "2026-12-09T13:47:55+00:00",
@@ -1435,24 +1448,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-update-patch-1-0-3-1-released",
-      "summary": "Rockstar releases GTA 6 patch 1.0.3.1 with bug fixes",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-08T11:01:03.301716+00:00"
-    },
-    {
-      "topic": "gta-6-60-million-copies-sold",
-      "summary": "GTA VI nears 60 million copies sold milestone",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-08T11:31:42.570055+00:00"
-    },
-    {
-      "topic": "ea-removes-denuvo-battlefield-1-v",
-      "summary": "EA removes Denuvo from Battlefield 1 and V",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-08T11:31:42.570055+00:00"
-    },
-    {
       "topic": "gta-6-update-patch-december-8",
       "summary": "New GTA 6 update fixes missions and autosave",
       "source": "Insider Gaming",
@@ -1793,6 +1788,24 @@
       "summary": "Insider billbil-kun leaks Spyro: A Realm Beyond details",
       "source": "Bluesky: billbil-kun",
       "sent_utc": "2026-12-09T14:01:25.379146+00:00"
+    },
+    {
+      "topic": "dokev-new-gameplay-december-16",
+      "summary": "New DokeV gameplay premiering on December 16",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-09T14:31:02.583702+00:00"
+    },
+    {
+      "topic": "gran-turismo-7-spec-iv-part-2-update",
+      "summary": "Gran Turismo 7 Spec IV Part 2 update launched",
+      "source": "PlayStation Blog",
+      "sent_utc": "2026-12-09T14:31:02.583702+00:00"
+    },
+    {
+      "topic": "sonic-the-hedgehog-4-movie-trailer",
+      "summary": "Sonic the Hedgehog 4 movie trailer released",
+      "source": "VGC",
+      "sent_utc": "2026-12-09T14:31:02.583702+00:00"
     }
   ],
   "reminded_events": {
@@ -1801,5 +1814,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-09T14:01:25.927722+00:00"
+  "updated_utc": "2026-12-09T14:31:03.135674+00:00"
 }
