@@ -1,5 +1,15 @@
 {
   "seen": {
+    "2998c76a44bb0af14338": "2026-12-09T19:18:51+00:00",
+    "ae0439fdc4cf50648c17": "2026-12-09T19:13:00+00:00",
+    "b2df8cccf49b00504807": "2026-12-09T19:12:10+00:00",
+    "172bd736332ef5eafb6f": "2026-12-09T19:00:30+00:00",
+    "a035914d6ac3b7a52679": "2026-12-09T19:00:29+00:00",
+    "131ad38b371f863032e5": "2026-12-09T19:00:28+00:00",
+    "9f019d88287348c7120d": "2026-12-09T19:00:22+00:00",
+    "f039cae6698b5f20bc54": "2026-12-09T19:00:21+00:00",
+    "c7317daffb511dc54af6": "2026-12-09T19:00:20+00:00",
+    "3146462a2f1112d1ce3e": "2026-12-09T19:00:00+00:00",
     "0e995e35a1facac9fe43": "2026-12-09T18:47:30+00:00",
     "350291b7c344c219911b": "2026-12-09T18:46:59+00:00",
     "bf5fc7b44b261b5de70f": "2026-12-09T18:37:00+00:00",
@@ -46,6 +56,7 @@
     "bab54c911899dcd8f88e": "2026-12-09T17:24:27+00:00",
     "d712f228a2e73a471a4b": "2026-12-09T17:22:52+00:00",
     "abf360dce2da12e6b5c2": "2026-12-09T17:19:35+00:00",
+    "6f0b73f6b1e39d5b01b9": "2026-12-09T17:19:35+00:00",
     "23823854fa9e66740b3b": "2026-12-09T17:18:01+00:00",
     "6847454ff7601bfe17af": "2026-12-09T17:17:00+00:00",
     "408e0a71cbbc53b0d244": "2026-12-09T17:15:00+00:00",
@@ -1557,12 +1568,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "7cbe2c8989d3cab1a3d2",
-      "summary": "Pokémon: Wild Card | Official Teaser Trailer 2 https://www.youtube.com/watch?v=Y5-9bOc_Lm0",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-08T14:30:55.243810+00:00"
-    },
-    {
       "topic": "543dcec21256517661b7",
       "summary": "Sonic the Hedgehog 4 | Trailer Tomorrow (2027 movie) https://www.youtube.com/watch?v=nhTSJ",
       "source": "Bluesky: Wario64",
@@ -1915,6 +1920,12 @@
       "summary": "Hideo Kojima's OD expected at TGA amid Xbox exclusivity questions",
       "source": "Push Square",
       "sent_utc": "2026-12-09T18:31:14.045217+00:00"
+    },
+    {
+      "topic": "minecraft-switch-2-joy-con-2-mouse-mode",
+      "summary": "Minecraft on Nintendo Switch 2 gets Joy-Con mouse mode",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-09T19:31:08.506971+00:00"
     }
   ],
   "reminded_events": {
@@ -1923,5 +1934,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-09T19:01:06.662778+00:00"
+  "updated_utc": "2026-12-09T19:31:09.040438+00:00"
 }
