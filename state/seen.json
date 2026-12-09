@@ -1,5 +1,14 @@
 {
   "seen": {
+    "5cf9d80233f76e83daf4": "2026-12-09T12:20:00+00:00",
+    "c10fc29184491dfcc3f2": "2026-12-09T12:20:00+00:00",
+    "bcae93235652b1e57ce2": "2026-12-09T12:15:00+00:00",
+    "f7e035c81c5669e42e0c": "2026-12-09T12:14:11+00:00",
+    "8645f743e1385500516d": "2026-12-09T12:13:53+00:00",
+    "daf7a0bf5bbc88235115": "2026-12-09T12:09:20+00:00",
+    "f641d7f04b7bd6a28b5e": "2026-12-09T12:06:36+00:00",
+    "897cf86efc24f68e23e4": "2026-12-09T12:05:33+00:00",
+    "a27354024f7e9cd5eb48": "2026-12-09T12:01:13+00:00",
     "75292672e902b3e0fbc5": "2026-12-09T11:45:59+00:00",
     "b54cf463e9433748ce65": "2026-12-09T11:43:31+00:00",
     "6c2657e9a6d3a942ff5d": "2026-12-09T11:39:12+00:00",
@@ -21,6 +30,7 @@
     "972de131b8f40c83753f": "2026-12-09T10:14:58+00:00",
     "06c140386ffe71c9c9e0": "2026-12-09T10:12:43+00:00",
     "2aa892b8ee509d5ff908": "2026-12-09T10:11:49+00:00",
+    "88d835999e43122b0285": "2026-12-09T10:10:49+00:00",
     "2569edaa2c7efa60daa4": "2026-12-09T09:59:40+00:00",
     "6a000063033071578aca": "2026-12-09T09:40:50+00:00",
     "a08c9e60bf2bc6d7311e": "2026-12-09T09:40:07+00:00",
@@ -34,6 +44,7 @@
     "ebbe936cfe746426716d": "2026-12-09T08:25:39+00:00",
     "ea9d313d5ce51a47afc2": "2026-12-09T08:19:50+00:00",
     "e70c9990da180985c16e": "2026-12-09T08:19:23+00:00",
+    "a804173bae6bc76cfc40": "2026-12-09T08:10:50+00:00",
     "2b98506f8d6f7a0a9120": "2026-12-09T08:00:26+00:00",
     "dc910822ad89ef1edc83": "2026-12-09T07:11:06+00:00",
     "4571695c2ef77eb72ca6": "2026-12-09T06:55:00+00:00",
@@ -1405,24 +1416,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "rayman-legends-remake-anti-ai-message",
-      "summary": "Rayman Legends Remake Hides Secret Anti-AI Message in Code",
-      "source": "Push Square",
-      "sent_utc": "2026-12-07T23:01:30.347581+00:00"
-    },
-    {
-      "topic": "bonfire-studios-closure-arkheron-shutdown",
-      "summary": "Bonfire Studios closing and Arkheron servers shutting down",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-08T02:01:13.351710+00:00"
-    },
-    {
-      "topic": "ananta-ps5-gameplay-trailer-release-date",
-      "summary": "Ananta launches on PS5 January 15 2027",
-      "source": "PlayStation Blog",
-      "sent_utc": "2026-12-08T02:01:13.351710+00:00"
-    },
-    {
       "topic": "onimusha-way-of-the-sword-2-million-sales",
       "summary": "Onimusha Way of the Sword surpasses 2 million sales",
       "source": "Push Square",
@@ -1763,6 +1756,24 @@
       "summary": "MSI Member Center hacked, unauthorized logins reported",
       "source": "VideoCardz",
       "sent_utc": "2026-12-09T12:01:19.839061+00:00"
+    },
+    {
+      "topic": "sony-ps-portal-128gb-internal-storage-japan-model",
+      "summary": "Sony launches new PS Portal in Japan with 128GB internal storage",
+      "source": "Push Square",
+      "sent_utc": "2026-12-09T12:31:27.441437+00:00"
+    },
+    {
+      "topic": "paradox-explains-ai-use-crusader-kings-3-backlash",
+      "summary": "Paradox explains AI workflow after Crusader Kings 3 DLC backlash",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-09T12:31:27.441437+00:00"
+    },
+    {
+      "topic": "hwinfo-nvidia-rubin-gpu-architecture-support",
+      "summary": "HWiNFO adds early support for NVIDIA Rubin GPU architecture",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-09T12:31:27.441437+00:00"
     }
   ],
   "reminded_events": {
@@ -1771,5 +1782,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-09T12:01:20.227526+00:00"
+  "updated_utc": "2026-12-09T12:31:27.978027+00:00"
 }
