@@ -1,5 +1,11 @@
 {
   "seen": {
+    "3e459b919d20e082b2f0": "2026-12-09T13:21:13+00:00",
+    "cf96516ab2f4390b77db": "2026-12-09T13:16:00+00:00",
+    "5da8072910ec7275c7dc": "2026-12-09T13:15:30+00:00",
+    "887a257f2425a8d0cd22": "2026-12-09T13:12:13+00:00",
+    "e41a32abec155e58d655": "2026-12-09T13:00:10+00:00",
+    "9e8f5ad5f2f3404b81a4": "2026-12-09T13:00:00+00:00",
     "e403bad7edc77c8ebecf": "2026-12-09T12:54:55+00:00",
     "1b8ab258e8cbf65b51bd": "2026-12-09T12:54:37+00:00",
     "936a1d3a14b870831f4b": "2026-12-09T12:54:00+00:00",
@@ -44,6 +50,7 @@
     "dbf4c12a0b2aeedfbd90": "2026-12-09T09:31:00+00:00",
     "c753d8e54e4f83cbc13a": "2026-12-09T09:30:28+00:00",
     "6b284cb03d42566f7248": "2026-12-09T09:19:31+00:00",
+    "67a1b4e4fa06bc190368": "2026-12-09T09:10:25+00:00",
     "40344ffde4937a809517": "2026-12-09T08:48:32+00:00",
     "b2eba682444da41f999b": "2026-12-09T08:43:41+00:00",
     "63f69c8d2117995c6b39": "2026-12-09T08:40:14+00:00",
@@ -1422,18 +1429,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "back-4-blood-2-steamdb-closed-beta",
-      "summary": "Back 4 Blood 2 Closed Beta Test appears on SteamDB",
-      "source": "Gematsu",
-      "sent_utc": "2026-12-08T06:01:18.407049+00:00"
-    },
-    {
-      "topic": "portal-2-online-coop-disabled-security-hack",
-      "summary": "Valve disables Portal 2 online co-op due to security exploit fears",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-08T09:32:11.386455+00:00"
-    },
-    {
       "topic": "helldivers-2-wings-of-annihilation-update",
       "summary": "Helldivers 2 Wings of Annihilation update released",
       "source": "YouTube: PlayStation",
@@ -1780,6 +1775,18 @@
       "summary": "Rockstar Steam updates trigger speculation of imminent GTA 6 PC reveal",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-09T13:01:23.767948+00:00"
+    },
+    {
+      "topic": "saudi-pif-ea-savvy-games-group-merger",
+      "summary": "Saudi PIF reportedly planning to merge Savvy Games Group with EA",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-09T13:31:15.525019+00:00"
+    },
+    {
+      "topic": "stranger-than-heaven-goes-gold",
+      "summary": "RGG Studio's Stranger Than Heaven goes gold ahead of January 15 launch",
+      "source": "Push Square",
+      "sent_utc": "2026-12-09T13:31:15.525019+00:00"
     }
   ],
   "reminded_events": {
@@ -1788,5 +1795,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-09T13:01:26.396270+00:00"
+  "updated_utc": "2026-12-09T13:31:16.069742+00:00"
 }
