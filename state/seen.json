@@ -1,6 +1,10 @@
 {
   "seen": {
+    "d853ac670ef204e73acf": "2026-12-09T15:17:27+00:00",
+    "6c9872a13e51e4ac086b": "2026-12-09T15:08:25+00:00",
+    "074cc21b0e81a84c1801": "2026-12-09T15:02:00+00:00",
     "2d7aba6edae9aa079f95": "2026-12-09T15:00:41+00:00",
+    "a45a57e91edb148e9a28": "2026-12-09T15:00:15+00:00",
     "606fc69c5e1e7b097f95": "2026-12-09T14:57:36+00:00",
     "189f4a84a63bdd01932d": "2026-12-09T14:53:00+00:00",
     "d287441ed75e405fadb7": "2026-12-09T14:52:00+00:00",
@@ -1456,12 +1460,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-update-patch-december-8",
-      "summary": "New GTA 6 update fixes missions and autosave",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-08T11:31:42.570055+00:00"
-    },
-    {
       "topic": "back-4-blood-2-steam-beta-leak",
       "summary": "Back 4 Blood 2 beta test found on Steam",
       "source": "Insider Gaming",
@@ -1814,6 +1812,12 @@
       "summary": "Sonic the Hedgehog 4 movie trailer released",
       "source": "VGC",
       "sent_utc": "2026-12-09T14:31:02.583702+00:00"
+    },
+    {
+      "topic": "digital-foundry-gta-6-peak-gaming-tech-next-gen",
+      "summary": "Digital Foundry discusses GTA 6 as peak gaming tech",
+      "source": "YouTube: Digital Foundry",
+      "sent_utc": "2026-12-09T15:30:51.398279+00:00"
     }
   ],
   "reminded_events": {
@@ -1822,5 +1826,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-09T15:01:15.285922+00:00"
+  "updated_utc": "2026-12-09T15:30:51.852396+00:00"
 }
