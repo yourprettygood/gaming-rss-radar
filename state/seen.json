@@ -1,5 +1,7 @@
 {
   "seen": {
+    "3c7cff1190fc40ed1cb3": "2026-12-09T04:00:27+00:00",
+    "1d8583747ec183885b2c": "2026-12-09T03:55:00+00:00",
     "59b104ea40778afbb6d2": "2026-12-09T03:35:00+00:00",
     "7eeeae0411aa4303abb6": "2026-12-09T02:16:00+00:00",
     "7f60513aec0c4fe66c58": "2026-12-09T02:10:00+00:00",
@@ -1362,12 +1364,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "switch-2-zelda-40th-anniversary-edition",
-      "summary": "Nintendo Switch 2 Zelda 40th Anniversary Edition listed",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-07T17:31:20.703628+00:00"
-    },
-    {
       "topic": "yoshi-mysterious-book-unofficial-pc-port",
       "summary": "Unofficial PC port of Yoshi and the Mysterious Book released",
       "source": "DSOGaming",
@@ -1720,6 +1716,12 @@
       "summary": "New Tomb Raider: Legacy of Atlantis trailer scheduled for TGA 2026",
       "source": "Bluesky: Gematsu",
       "sent_utc": "2026-12-09T04:01:07.030844+00:00"
+    },
+    {
+      "topic": "nintendo-ndsr-upscaler-switch-2-report",
+      "summary": "New report details Nintendo Switch 2 NDSR spatial upscaler",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-09T04:31:30.709294+00:00"
     }
   ],
   "reminded_events": {
@@ -1727,5 +1729,5 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00"
   },
-  "updated_utc": "2026-12-09T04:01:07.375184+00:00"
+  "updated_utc": "2026-12-09T04:31:31.016454+00:00"
 }
