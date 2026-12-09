@@ -1,7 +1,17 @@
 {
   "seen": {
+    "24fe82de0d9eeb0739a3": "2026-12-09T20:26:22+00:00",
+    "3c193a73d6ef0d927824": "2026-12-09T20:19:10+00:00",
+    "bdf8450681ddc078626a": "2026-12-09T20:17:18+00:00",
+    "a1eb487bfe55616fe8da": "2026-12-09T20:09:00+00:00",
+    "bd7fe01dc6c0c088e1e1": "2026-12-09T20:08:10+00:00",
+    "bb5ff72920e2d57173f9": "2026-12-09T20:04:23+00:00",
+    "6cfba3cedf78607607cb": "2026-12-09T20:00:32+00:00",
     "eda4562a71d5bcd26f28": "2026-12-09T20:00:00+00:00",
+    "029aa311e06e75bb0bf2": "2026-12-09T20:00:00+00:00",
     "3c44413786f9080c7168": "2026-12-09T19:58:14+00:00",
+    "ab86289e078dec220e48": "2026-12-09T19:55:35+00:00",
+    "0e669414ec3137dea554": "2026-12-09T19:55:15+00:00",
     "2998c76a44bb0af14338": "2026-12-09T19:18:51+00:00",
     "ae0439fdc4cf50648c17": "2026-12-09T19:13:00+00:00",
     "b2df8cccf49b00504807": "2026-12-09T19:12:10+00:00",
@@ -1570,18 +1580,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "543dcec21256517661b7",
-      "summary": "Sonic the Hedgehog 4 | Trailer Tomorrow (2027 movie) https://www.youtube.com/watch?v=nhTSJ",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-08T14:30:55.243810+00:00"
-    },
-    {
-      "topic": "65651b59aac678f767fb",
-      "summary": "ANANTA | Game Overview Trailer",
-      "source": "YouTube: NVIDIA GeForce",
-      "sent_utc": "2026-12-08T14:30:55.243810+00:00"
-    },
-    {
       "topic": "sony-final-deadline-physical-ps5-game-production",
       "summary": "Sony reportedly sets December 2027 physical PS5 deadline",
       "source": "Push Square",
@@ -1928,6 +1926,18 @@
       "summary": "Minecraft on Nintendo Switch 2 gets Joy-Con mouse mode",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-09T19:31:08.506971+00:00"
+    },
+    {
+      "topic": "gta-6-online-summer-2027-release-report",
+      "summary": "GTA VI Online release likely delayed until Summer 2027",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-09T20:30:59.678410+00:00"
+    },
+    {
+      "topic": "tencent-invests-500m-ubisoft-vantage-studios",
+      "summary": "Tencent invests $500M in Ubisoft, increasing Vantage stake",
+      "source": "Bluesky: Shinobi602",
+      "sent_utc": "2026-12-09T20:30:59.678410+00:00"
     }
   ],
   "reminded_events": {
@@ -1936,5 +1946,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-09T20:01:01.003978+00:00"
+  "updated_utc": "2026-12-09T20:31:00.156160+00:00"
 }
