@@ -1,5 +1,17 @@
 {
   "seen": {
+    "e207c15221a6e10484a8": "2026-12-10T14:19:22+00:00",
+    "a4bbf213efd6acd574db": "2026-12-10T14:15:21+00:00",
+    "b7b4805961eac14ac9fa": "2026-12-10T14:10:39+00:00",
+    "a796015967b194ba035b": "2026-12-10T14:09:00+00:00",
+    "f80f814abdc4d0fd35b7": "2026-12-10T14:03:00+00:00",
+    "85f3f37168bf30627811": "2026-12-10T14:02:04+00:00",
+    "ac523355905a37dc463d": "2026-12-10T14:00:33+00:00",
+    "8e13a01db1e028095816": "2026-12-10T14:00:13+00:00",
+    "d647e2e1161b60bdb02c": "2026-12-10T14:00:10+00:00",
+    "c0a4b9d9866a9e8bc4ee": "2026-12-10T14:00:07+00:00",
+    "51913c7b39c95eddf6f7": "2026-12-10T14:00:00+00:00",
+    "5f8d4d873b5793b7d3f4": "2026-12-10T14:00:00+00:00",
     "29aadf578417e0a3ea58": "2026-12-10T13:59:05+00:00",
     "513511fc929962549c27": "2026-12-10T13:54:58+00:00",
     "278e1343a3588f227984": "2026-12-10T13:53:10+00:00",
@@ -1703,12 +1715,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-realism-cut-features-rockstar-north",
-      "summary": "Rockstar North details cut realistic mechanics in GTA 6",
-      "source": "MP1st",
-      "sent_utc": "2026-12-09T08:31:19.072035+00:00"
-    },
-    {
       "topic": "injustice-3-screenshots-leak-tga",
       "summary": "Injustice 3 screenshots leaked online before TGA 2026",
       "source": "Insider Gaming",
@@ -2061,6 +2067,12 @@
       "summary": "CDPR develops AI tools for efficiency but keeps human creators",
       "source": "Eurogamer",
       "sent_utc": "2026-12-10T14:01:20.645772+00:00"
+    },
+    {
+      "topic": "gta-6-ps4-to-ps5-upgrade-spike-ampere",
+      "summary": "Ampere: Over 350,000 PS4 owners upgraded to PS5 following GTA 6 launch",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-10T14:31:10.685308+00:00"
     }
   ],
   "reminded_events": {
@@ -2069,5 +2081,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T14:01:21.254786+00:00"
+  "updated_utc": "2026-12-10T14:31:11.020256+00:00"
 }
