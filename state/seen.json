@@ -1,5 +1,6 @@
 {
   "seen": {
+    "86d380ca767d211605b4": "2026-12-10T01:30:00+00:00",
     "e1f46d4dc36e54cb3536": "2026-12-10T01:28:00+00:00",
     "6a0eff2ec032d5b4d776": "2026-12-10T01:23:26+00:00",
     "c323318e70622d0680c9": "2026-12-10T01:21:00+00:00",
@@ -1616,12 +1617,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "0aa715325c2cda9e1612",
-      "summary": "Cairn coming to Xbox Series in spring 2027 https://www.gematsu.com/2026/12/cairn-coming-to",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-08T16:31:21.163575+00:00"
-    },
-    {
       "topic": "82f32bf772683a6c7255",
       "summary": "PlayStation Wrap-Up 2026 available starting this week https://blog.playstation.com/2026/12",
       "source": "Bluesky: Wario64",
@@ -1974,6 +1969,12 @@
       "summary": "Switch 2 dominates Black Friday as PS5 suffers shortages",
       "source": "Push Square",
       "sent_utc": "2026-12-10T01:31:02.853118+00:00"
+    },
+    {
+      "topic": "the-duskbloods-switch-2-brazil-rating",
+      "summary": "The Duskbloods Switch 2 receives rating in Brazil",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-10T02:01:11.623852+00:00"
     }
   ],
   "reminded_events": {
@@ -1982,5 +1983,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T01:31:03.398757+00:00"
+  "updated_utc": "2026-12-10T02:01:12.076225+00:00"
 }
