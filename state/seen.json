@@ -1,5 +1,6 @@
 {
   "seen": {
+    "762128a44bb6fa475a38": "2026-12-10T21:40:30+00:00",
     "f6a9895cf9cb4abcac43": "2026-12-10T21:22:00+00:00",
     "f4f19ac73b19cc6be787": "2026-12-10T21:21:00+00:00",
     "a2e9491c63ede8b147b6": "2026-12-10T21:10:00+00:00",
@@ -1782,12 +1783,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-pc-reveal-rockstar-steam-updates",
-      "summary": "Rockstar Steam updates trigger speculation of imminent GTA 6 PC reveal",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-09T13:01:23.767948+00:00"
-    },
-    {
       "topic": "saudi-pif-ea-savvy-games-group-merger",
       "summary": "Saudi PIF reportedly planning to merge Savvy Games Group with EA",
       "source": "Eurogamer",
@@ -2140,6 +2135,12 @@
       "summary": "Unreal Engine 5.9 released with WebGPU and AI agents",
       "source": "VideoCardz",
       "sent_utc": "2026-12-10T20:31:28.833935+00:00"
+    },
+    {
+      "topic": "doom-the-dark-ages-revelations-expansion-announcement",
+      "summary": "DOOM The Dark Ages Revelations campaign expansion announced",
+      "source": "YouTube: Bethesda Softworks",
+      "sent_utc": "2026-12-10T22:01:22.309422+00:00"
     }
   ],
   "reminded_events": {
@@ -2149,5 +2150,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-10T21:31:04.235403+00:00"
+  "updated_utc": "2026-12-10T22:01:22.839609+00:00"
 }
