@@ -1,5 +1,22 @@
 {
   "seen": {
+    "8f3fdd0fbb204be09eff": "2026-12-10T13:29:00+00:00",
+    "963ce7fdff22f21f0eb5": "2026-12-10T13:28:37+00:00",
+    "504d6cb735a80ac65a16": "2026-12-10T13:27:00+00:00",
+    "7387377e3f0877731dd4": "2026-12-10T13:24:00+00:00",
+    "d9dd654dac0bc3bfc068": "2026-12-10T13:23:00+00:00",
+    "c412022e723c807bc183": "2026-12-10T13:22:00+00:00",
+    "7dc67d2ac7aad0a27082": "2026-12-10T13:19:00+00:00",
+    "e74ea51820fb1ab6e79b": "2026-12-10T13:15:00+00:00",
+    "a1a7c9dd5dda4bda3019": "2026-12-10T13:13:00+00:00",
+    "a4ba6ddfc0465860da1b": "2026-12-10T13:10:10+00:00",
+    "aa0abb717629bf1f6ba8": "2026-12-10T13:06:38+00:00",
+    "6997ae88fef56f1bbca4": "2026-12-10T13:05:47+00:00",
+    "f47a61c2899538d391ae": "2026-12-10T13:04:13+00:00",
+    "f9f946fc75a5f2605049": "2026-12-10T13:04:00+00:00",
+    "9892aae1b2716d524990": "2026-12-10T13:00:21+00:00",
+    "ca0be9e4aec8cbb50101": "2026-12-10T13:00:15+00:00",
+    "8bd85edcffd03c8cc156": "2026-12-10T13:00:00+00:00",
     "0057c431265315767d35": "2026-12-10T12:55:00+00:00",
     "9d9c40700d616ae64927": "2026-12-10T12:55:00+00:00",
     "c82c58bce513079c236a": "2026-12-10T12:26:00+00:00",
@@ -7,6 +24,8 @@
     "3250661ec8b20c01b906": "2026-12-10T12:16:09+00:00",
     "2b4e4c61cfebfa494429": "2026-12-10T12:10:30+00:00",
     "c78cf21ae15ae161b32b": "2026-12-10T12:06:03+00:00",
+    "6d5576cfb92644824f26": "2026-12-10T12:05:37+00:00",
+    "d974ab3ea0a5dbd13295": "2026-12-10T12:00:24+00:00",
     "9a7f2150ff78a277ae40": "2026-12-10T12:00:14+00:00",
     "a8f720650aaa24fb3ee1": "2026-12-10T12:00:00+00:00",
     "1db805ea4c4d5f9d7196": "2026-12-10T11:52:00+00:00",
@@ -1678,12 +1697,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "the-witcher-4-microsoft-store-page-tga",
-      "summary": "The Witcher 4 Microsoft Store page opens before TGA 2026",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-09T02:31:16.421590+00:00"
-    },
-    {
       "topic": "tomb-raider-legacy-of-atlantis-tga-trailer",
       "summary": "New Tomb Raider: Legacy of Atlantis trailer scheduled for TGA 2026",
       "source": "Bluesky: Gematsu",
@@ -2036,6 +2049,12 @@
       "summary": "NVIDIA cuts CEO Jensen Huang salary to 1 dollar",
       "source": "VideoCardz",
       "sent_utc": "2026-12-10T12:31:00.023429+00:00"
+    },
+    {
+      "topic": "gta-6-lucia-actress-travis-scott-miami",
+      "summary": "Lucia actress spotted filming with Travis Scott in Miami",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-10T13:30:59.385199+00:00"
     }
   ],
   "reminded_events": {
@@ -2044,5 +2063,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T13:01:20.721375+00:00"
+  "updated_utc": "2026-12-10T13:30:59.827134+00:00"
 }
