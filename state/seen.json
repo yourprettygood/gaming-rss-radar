@@ -1,5 +1,9 @@
 {
   "seen": {
+    "4639c62f72c8c3717850": "2026-12-10T08:10:05+00:00",
+    "38baa7a5d92134b9b846": "2026-12-10T08:01:19+00:00",
+    "cd4c1d9c09107992ced9": "2026-12-10T08:00:31+00:00",
+    "ea742b0fa969b43873d2": "2026-12-10T08:00:29+00:00",
     "3d079ccb1f09cf8b050a": "2026-12-10T07:55:15+00:00",
     "80bcce22028e00f196d4": "2026-12-10T06:09:00+00:00",
     "e39446497143b7ed4bc4": "2026-12-10T06:08:16+00:00",
@@ -1633,12 +1637,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-pigeon-glitch-game-crash",
-      "summary": "GTA VI Has A Bird That Can Crash The Entire Game",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-08T17:31:58.372932+00:00"
-    },
-    {
       "topic": "xbox-360-android-emulator-gta-v-gears-30fps",
       "summary": "Xbox 360 emulator for Android runs GTA V and Gears of War at 30 FPS on Snapdragon 8 Elite",
       "source": "VideoCardz",
@@ -1991,6 +1989,12 @@
       "summary": "Star Wars KOTOR Remake Xbox store page leaks",
       "source": "Bluesky: Wario64",
       "sent_utc": "2026-12-10T05:56:29.548967+00:00"
+    },
+    {
+      "topic": "kotor-remake-trailer-leak-game-pass-launch",
+      "summary": "KOTOR Remake trailer leaks online revealing day-one Game Pass launch",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-10T08:31:12.549635+00:00"
     }
   ],
   "reminded_events": {
@@ -1999,5 +2003,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T08:01:07.405525+00:00"
+  "updated_utc": "2026-12-10T08:31:12.880002+00:00"
 }
