@@ -1,5 +1,11 @@
 {
   "seen": {
+    "98b31bca31c07f437ef3": "2026-12-10T10:53:08+00:00",
+    "822a94d39a7bbf78cc8d": "2026-12-10T10:47:19+00:00",
+    "0385532b636d6b199bda": "2026-12-10T10:34:34+00:00",
+    "ade7700c54f2c533d3c4": "2026-12-10T10:32:59+00:00",
+    "6f2034d679c9b1bb7dee": "2026-12-10T10:30:19+00:00",
+    "c4ddb91686612d236e3d": "2026-12-10T10:30:00+00:00",
     "8f7abbad1ff75746ad74": "2026-12-10T10:16:45+00:00",
     "5cc90f21433860347704": "2026-12-10T10:16:39+00:00",
     "88d2f7d2d26e76c8a13a": "2026-12-10T10:16:16+00:00",
@@ -1653,18 +1659,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "path-of-exile-2-patch-1-0-0-full-release",
-      "summary": "Path of Exile 2 patch 1.0.0 details full release with 1500 tweaks",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-08T18:31:37.241084+00:00"
-    },
-    {
-      "topic": "sony-final-deadline-physical-ps5-game-production",
-      "summary": "Sony sets December 2027 deadline for physical game orders",
-      "source": "MP1st",
-      "sent_utc": "2026-12-08T19:31:25.443279+00:00"
-    },
-    {
       "topic": "sony-patent-streamer-moments-playable-gameplay",
       "summary": "Sony patent allows playing streamer gameplay moments",
       "source": "Insider Gaming",
@@ -2011,6 +2005,18 @@
       "summary": "Simpsons Hit and Run remake trailer registered online",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-10T10:31:04.737400+00:00"
+    },
+    {
+      "topic": "god-of-war-ps3-remasters-unofficial-pc-ports",
+      "summary": "Unofficial native PC ports released for classic God of War PS3 remasters",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-10T11:01:31.820808+00:00"
+    },
+    {
+      "topic": "kingdom-hearts-4-marvel-rivals-tga-trailers-registered",
+      "summary": "Disney registers trailers for Kingdom Hearts 4 and Marvel Rivals ahead of TGA",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-10T11:01:31.820808+00:00"
     }
   ],
   "reminded_events": {
@@ -2019,5 +2025,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T10:31:05.228162+00:00"
+  "updated_utc": "2026-12-10T11:01:32.364356+00:00"
 }
