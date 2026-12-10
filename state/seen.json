@@ -1,5 +1,9 @@
 {
   "seen": {
+    "e26decb95bd3bb234c00": "2026-12-10T20:00:00+00:00",
+    "75ac419f2d35df57b3ac": "2026-12-10T19:55:45+00:00",
+    "d6e6d8df22f3ffb50b4b": "2026-12-10T19:46:39+00:00",
+    "55a580fd4716a7f7eb38": "2026-12-10T19:36:00+00:00",
     "80174f4c3e8ce051eaff": "2026-12-10T19:25:46+00:00",
     "a4b2d228b5afd348ee52": "2026-12-10T19:18:17+00:00",
     "c865942d7da3842a572d": "2026-12-10T19:17:56+00:00",
@@ -1764,18 +1768,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "msi-member-center-security-breach-hack",
-      "summary": "MSI Member Center hacked, unauthorized logins reported",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-09T12:01:19.839061+00:00"
-    },
-    {
-      "topic": "sony-ps-portal-128gb-internal-storage-japan-model",
-      "summary": "Sony launches new PS Portal in Japan with 128GB internal storage",
-      "source": "Push Square",
-      "sent_utc": "2026-12-09T12:31:27.441437+00:00"
-    },
-    {
       "topic": "paradox-explains-ai-use-crusader-kings-3-backlash",
       "summary": "Paradox explains AI workflow after Crusader Kings 3 DLC backlash",
       "source": "GamesIndustry.biz",
@@ -2122,6 +2114,18 @@
       "summary": "BioShock trilogy receives 4K 60fps legacy update on PS5",
       "source": "Push Square",
       "sent_utc": "2026-12-10T19:31:02.623247+00:00"
+    },
+    {
+      "topic": "playstation-wrap-up-2026-launch",
+      "summary": "PlayStation Wrap-Up 2026 is now available worldwide",
+      "source": "Push Square",
+      "sent_utc": "2026-12-10T20:01:53.973073+00:00"
+    },
+    {
+      "topic": "denuvo-cracked-metaphor-refantazio-final-fantasy",
+      "summary": "Denuvo removed from Metaphor ReFantazio and new release",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-10T20:01:53.973073+00:00"
     }
   ],
   "reminded_events": {
@@ -2131,5 +2135,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-10T19:31:02.923171+00:00"
+  "updated_utc": "2026-12-10T20:01:54.539119+00:00"
 }
