@@ -1,11 +1,19 @@
 {
   "seen": {
+    "c82c58bce513079c236a": "2026-12-10T12:26:00+00:00",
+    "ead67e0ea9e330447b7e": "2026-12-10T12:26:00+00:00",
+    "3250661ec8b20c01b906": "2026-12-10T12:16:09+00:00",
+    "2b4e4c61cfebfa494429": "2026-12-10T12:10:30+00:00",
+    "c78cf21ae15ae161b32b": "2026-12-10T12:06:03+00:00",
+    "9a7f2150ff78a277ae40": "2026-12-10T12:00:14+00:00",
+    "a8f720650aaa24fb3ee1": "2026-12-10T12:00:00+00:00",
     "1db805ea4c4d5f9d7196": "2026-12-10T11:52:00+00:00",
     "afa2927bfe7d8aa3bb03": "2026-12-10T11:45:33+00:00",
     "7f83b16a3ea2011d14ff": "2026-12-10T11:34:30+00:00",
     "dc1873ed833570bce114": "2026-12-10T11:08:42+00:00",
     "d016ff3bebb6c4df104c": "2026-12-10T11:04:20+00:00",
     "6b27b612007d51252fcf": "2026-12-10T11:03:10+00:00",
+    "35ab7f7bf37f07db8ef3": "2026-12-10T11:00:13+00:00",
     "98b31bca31c07f437ef3": "2026-12-10T10:53:08+00:00",
     "822a94d39a7bbf78cc8d": "2026-12-10T10:47:19+00:00",
     "8751dcd3c4f0047ec3ee": "2026-12-10T10:47:08+00:00",
@@ -16,6 +24,7 @@
     "8f7abbad1ff75746ad74": "2026-12-10T10:16:45+00:00",
     "5cc90f21433860347704": "2026-12-10T10:16:39+00:00",
     "88d2f7d2d26e76c8a13a": "2026-12-10T10:16:16+00:00",
+    "2228d8523035647912bc": "2026-12-10T10:15:54+00:00",
     "5af030b54d8ca3498093": "2026-12-10T10:15:00+00:00",
     "d2729f69bb77922d812a": "2026-12-10T10:14:17+00:00",
     "b09153c6353e034feade": "2026-12-10T10:02:00+00:00",
@@ -1666,18 +1675,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "camouflaj-splits-from-meta-independent-studio",
-      "summary": "'Camouflaj, the studio behind Batman: Arkham Shadow and Marvel’s Iron Man VR, has split fr",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-08T20:01:34.026898+00:00"
-    },
-    {
-      "topic": "phantom-blade-zero-dlss-4-5-path-tracing",
-      "summary": "Phantom Blade Zero confirmed with DLSS 4.5 and path tracing",
-      "source": "YouTube: NVIDIA GeForce",
-      "sent_utc": "2026-12-08T20:30:53.723964+00:00"
-    },
-    {
       "topic": "the-witcher-4-microsoft-store-page-tga",
       "summary": "The Witcher 4 Microsoft Store page opens before TGA 2026",
       "source": "Bluesky: Gematsu",
@@ -2024,6 +2021,18 @@
       "summary": "NVIDIA reportedly restarting production of GeForce RTX 3070 Ti",
       "source": "VideoCardz",
       "sent_utc": "2026-12-10T11:31:11.991056+00:00"
+    },
+    {
+      "topic": "saudi-arabia-pif-merging-ea-savvy-games",
+      "summary": "Saudi Arabia PIF nearing deal to merge EA",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-10T12:31:00.023429+00:00"
+    },
+    {
+      "topic": "nvidia-cuts-jensen-huang-salary-1-dollar",
+      "summary": "NVIDIA cuts CEO Jensen Huang salary to 1 dollar",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-10T12:31:00.023429+00:00"
     }
   ],
   "reminded_events": {
@@ -2032,5 +2041,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T12:01:13.938027+00:00"
+  "updated_utc": "2026-12-10T12:31:00.409239+00:00"
 }
