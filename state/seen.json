@@ -1,7 +1,15 @@
 {
   "seen": {
+    "f9367632ec83d49812f6": "2026-12-10T00:59:00+00:00",
+    "bd50006e6f894391d037": "2026-12-10T00:52:11+00:00",
+    "617fc04b4d29fd1cab54": "2026-12-10T00:38:00+00:00",
+    "b491c33362c88742af3f": "2026-12-10T00:35:00+00:00",
+    "d7f3e018cd827c11253e": "2026-12-10T00:34:47+00:00",
+    "2f5df08e8fb0165dec63": "2026-12-10T00:32:26+00:00",
     "6dd49abd2e969e8c56c0": "2026-12-10T00:30:26+00:00",
     "d735e22cf29c8f5fcb93": "2026-12-10T00:30:00+00:00",
+    "fb519ee7ccd7279066e9": "2026-12-10T00:30:00+00:00",
+    "b361fa7da0366ceea32b": "2026-12-10T00:30:00+00:00",
     "b0dee38d869a288168f0": "2026-12-10T00:15:00+00:00",
     "94ff5ed507c2e24a8856": "2026-12-10T00:00:00+00:00",
     "37cfc62cf8a78c48d613": "2026-12-10T00:00:00+00:00",
@@ -1601,12 +1609,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "until-dawn-2-ps5-gameplay-reveal-date",
-      "summary": "Until Dawn 2 gameplay reveal livestream announced for December 11",
-      "source": "Push Square",
-      "sent_utc": "2026-12-08T15:31:17.497825+00:00"
-    },
-    {
       "topic": "guns-of-eschaton-launch-trailer-viktor-antonov",
       "summary": "Guns of Eschaton occult Wild West soulslike FPS launch",
       "source": "YouTube: PlayStation",
@@ -1959,6 +1961,12 @@
       "summary": "Street Fighter 6 surpasses 8 million units sold worldwide",
       "source": "Gematsu",
       "sent_utc": "2026-12-09T23:31:19.328167+00:00"
+    },
+    {
+      "topic": "netherrealm-next-fighting-game-leak",
+      "summary": "Injustice 3 key artwork and story details leaked",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-10T01:01:00.704683+00:00"
     }
   ],
   "reminded_events": {
@@ -1967,5 +1975,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T00:30:50.568310+00:00"
+  "updated_utc": "2026-12-10T01:01:01.166623+00:00"
 }
