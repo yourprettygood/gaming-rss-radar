@@ -1,5 +1,7 @@
 {
   "seen": {
+    "df8f24604f148a0b415e": "2026-12-10T15:07:00+00:00",
+    "ee0e3d079830705ea674": "2026-12-10T15:00:16+00:00",
     "e207c15221a6e10484a8": "2026-12-10T14:19:22+00:00",
     "a4bbf213efd6acd574db": "2026-12-10T14:15:21+00:00",
     "b7b4805961eac14ac9fa": "2026-12-10T14:10:39+00:00",
@@ -1715,18 +1717,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "injustice-3-screenshots-leak-tga",
-      "summary": "Injustice 3 screenshots leaked online before TGA 2026",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-09T08:31:19.072035+00:00"
-    },
-    {
-      "topic": "south-of-midnight-tv-adaptation-obama-higher-ground",
-      "summary": "South of Midnight TV series announced by Obama media company",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-09T08:31:19.072035+00:00"
-    },
-    {
       "topic": "persona-6-steam-page-update-tga",
       "summary": "Persona 6 Steam page updated ahead of The Game Awards",
       "source": "Insider Gaming",
@@ -2073,6 +2063,18 @@
       "summary": "Ampere: Over 350,000 PS4 owners upgraded to PS5 following GTA 6 launch",
       "source": "GamesIndustry.biz",
       "sent_utc": "2026-12-10T14:31:10.685308+00:00"
+    },
+    {
+      "topic": "df8f24604f148a0b415e",
+      "summary": "Xbox Series X - DOOMBOX available by winning sweepstakes https://news.xbox.com/en-us/2026/",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-10T15:31:09.826939+00:00"
+    },
+    {
+      "topic": "ee0e3d079830705ea674",
+      "summary": "Grand Theft Auto 6 Played On Sony FW900 - The Ultimate CRT Experience",
+      "source": "YouTube: Digital Foundry",
+      "sent_utc": "2026-12-10T15:31:09.826939+00:00"
     }
   ],
   "reminded_events": {
@@ -2081,5 +2083,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T14:31:11.020256+00:00"
+  "updated_utc": "2026-12-10T15:31:10.281591+00:00"
 }
