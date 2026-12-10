@@ -1,5 +1,7 @@
 {
   "seen": {
+    "720a29810f7caff2211b": "2026-12-10T08:41:47+00:00",
+    "71b68fe6a8bc5c19dbf0": "2026-12-10T08:40:36+00:00",
     "4639c62f72c8c3717850": "2026-12-10T08:10:05+00:00",
     "38baa7a5d92134b9b846": "2026-12-10T08:01:19+00:00",
     "cd4c1d9c09107992ced9": "2026-12-10T08:00:31+00:00",
@@ -1637,12 +1639,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "xbox-360-android-emulator-gta-v-gears-30fps",
-      "summary": "Xbox 360 emulator for Android runs GTA V and Gears of War at 30 FPS on Snapdragon 8 Elite",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-08T17:31:58.372932+00:00"
-    },
-    {
       "topic": "gta-6-bafta-games-awards-2027-longlist-nominations",
       "summary": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
       "source": "VGC",
@@ -1995,6 +1991,12 @@
       "summary": "KOTOR Remake trailer leaks online revealing day-one Game Pass launch",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-10T08:31:12.549635+00:00"
+    },
+    {
+      "topic": "fake-ryzen-7-9800x3d-amazon-scam",
+      "summary": "Amazon buyer receives fake Ryzen 7 9800X3D with rotated IHS",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-10T09:01:02.241684+00:00"
     }
   ],
   "reminded_events": {
@@ -2003,5 +2005,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T08:31:12.880002+00:00"
+  "updated_utc": "2026-12-10T09:01:02.581505+00:00"
 }
