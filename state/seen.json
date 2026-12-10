@@ -1,6 +1,15 @@
 {
   "seen": {
+    "80174f4c3e8ce051eaff": "2026-12-10T19:25:46+00:00",
+    "a4b2d228b5afd348ee52": "2026-12-10T19:18:17+00:00",
+    "c865942d7da3842a572d": "2026-12-10T19:17:56+00:00",
+    "0c81a25065939fa5e533": "2026-12-10T19:15:00+00:00",
+    "b38e9478327cb34f3085": "2026-12-10T19:10:12+00:00",
+    "9c8b5c61f57397e79ff0": "2026-12-10T19:10:00+00:00",
+    "ceeabfe20c14f55dec09": "2026-12-10T19:09:48+00:00",
+    "3b0017572f206753ddb2": "2026-12-10T19:06:56+00:00",
     "c8f736fe1cabe3a33676": "2026-12-10T19:00:00+00:00",
+    "729adccd6e5f125e590f": "2026-12-10T19:00:00+00:00",
     "fbb02d36683e50be95a7": "2026-12-10T18:16:00+00:00",
     "1794c6339b06464c7be5": "2026-12-10T18:03:00+00:00",
     "df251de7aca813efcf85": "2026-12-10T17:55:39+00:00",
@@ -1755,12 +1764,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "diablo-first-person-mod-released",
-      "summary": "First-person mod for the original Diablo released",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-09T12:01:19.839061+00:00"
-    },
-    {
       "topic": "msi-member-center-security-breach-hack",
       "summary": "MSI Member Center hacked, unauthorized logins reported",
       "source": "VideoCardz",
@@ -2113,13 +2116,20 @@
       "summary": "$10 Starbucks Gift Card & more available on Xfinity Rewards drops: customer.xfinity.com/me",
       "source": "Bluesky: Wario64",
       "sent_utc": "2026-12-10T17:01:22.339865+00:00"
+    },
+    {
+      "topic": "bioshock-trilogy-legacy-edition-4k-60fps-update",
+      "summary": "BioShock trilogy receives 4K 60fps legacy update on PS5",
+      "source": "Push Square",
+      "sent_utc": "2026-12-10T19:31:02.623247+00:00"
     }
   ],
   "reminded_events": {
     "tga-2026-players-voice-r3": "2026-12-07T12:00:56.444230+00:00",
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
-    "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
+    "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
+    "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-10T19:01:41.736492+00:00"
+  "updated_utc": "2026-12-10T19:31:02.923171+00:00"
 }
