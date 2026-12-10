@@ -1,5 +1,6 @@
 {
   "seen": {
+    "80f05f75dd0679fd9e27": "2026-12-10T05:51:00+00:00",
     "1d61d4095455174909f4": "2026-12-10T05:02:23+00:00",
     "c109e4bc2df247086bb6": "2026-12-10T05:02:00+00:00",
     "d6136721f33fb7c1f49b": "2026-12-10T05:00:10+00:00",
@@ -1629,12 +1630,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "9d593f859d8de008db2c",
-      "summary": "The Hong Kong Massacre DLC 'The Reaper' announced https://www.gematsu.com/2026/12/the-hong",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-08T17:01:34.660477+00:00"
-    },
-    {
       "topic": "gta-6-pigeon-glitch-game-crash",
       "summary": "GTA VI Has A Bird That Can Crash The Entire Game",
       "source": "RockstarINTEL",
@@ -1987,6 +1982,12 @@
       "summary": "Disney IP game trailers registered in EIDR for TGA 2026",
       "source": "Gematsu",
       "sent_utc": "2026-12-10T05:30:53.087118+00:00"
+    },
+    {
+      "topic": "star-wars-knights-of-the-old-republic-remake-xbox-page-leak",
+      "summary": "Star Wars KOTOR Remake Xbox store page leaks",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-10T05:56:29.548967+00:00"
     }
   ],
   "reminded_events": {
@@ -1995,5 +1996,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T05:30:53.426682+00:00"
+  "updated_utc": "2026-12-10T05:56:29.930778+00:00"
 }
