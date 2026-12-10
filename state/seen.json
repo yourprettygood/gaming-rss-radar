@@ -1,6 +1,13 @@
 {
   "seen": {
+    "e1f46d4dc36e54cb3536": "2026-12-10T01:28:00+00:00",
+    "6a0eff2ec032d5b4d776": "2026-12-10T01:23:26+00:00",
+    "c323318e70622d0680c9": "2026-12-10T01:21:00+00:00",
+    "16840feeacde2324150b": "2026-12-10T01:13:00+00:00",
+    "71903f9487793812a9f4": "2026-12-10T01:00:00+00:00",
     "f9367632ec83d49812f6": "2026-12-10T00:59:00+00:00",
+    "63dbba85423895dda904": "2026-12-10T00:55:51+00:00",
+    "91dc37b50d0d84cd7503": "2026-12-10T00:53:19+00:00",
     "bd50006e6f894391d037": "2026-12-10T00:52:11+00:00",
     "617fc04b4d29fd1cab54": "2026-12-10T00:38:00+00:00",
     "b491c33362c88742af3f": "2026-12-10T00:35:00+00:00",
@@ -1609,12 +1616,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "guns-of-eschaton-launch-trailer-viktor-antonov",
-      "summary": "Guns of Eschaton occult Wild West soulslike FPS launch",
-      "source": "YouTube: PlayStation",
-      "sent_utc": "2026-12-08T16:01:22.557514+00:00"
-    },
-    {
       "topic": "0aa715325c2cda9e1612",
       "summary": "Cairn coming to Xbox Series in spring 2027 https://www.gematsu.com/2026/12/cairn-coming-to",
       "source": "Bluesky: Gematsu",
@@ -1967,6 +1968,12 @@
       "summary": "Injustice 3 key artwork and story details leaked",
       "source": "Nintendo Life",
       "sent_utc": "2026-12-10T01:01:00.704683+00:00"
+    },
+    {
+      "topic": "ps5-stock-shortages-black-friday-sales-switch-2",
+      "summary": "Switch 2 dominates Black Friday as PS5 suffers shortages",
+      "source": "Push Square",
+      "sent_utc": "2026-12-10T01:31:02.853118+00:00"
     }
   ],
   "reminded_events": {
@@ -1975,5 +1982,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T01:01:01.166623+00:00"
+  "updated_utc": "2026-12-10T01:31:03.398757+00:00"
 }
