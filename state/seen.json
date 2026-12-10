@@ -1,8 +1,29 @@
 {
   "seen": {
+    "c62b50c1626d27287a7c": "2026-12-10T16:28:04+00:00",
+    "3c5ec2bf7183b7ab4f7e": "2026-12-10T16:27:00+00:00",
+    "dfc8e503117e25be1c4c": "2026-12-10T16:12:57+00:00",
+    "8a3b7cf56cda86fff3e0": "2026-12-10T16:11:25+00:00",
+    "4a4d1fc54169363e4f3a": "2026-12-10T16:03:09+00:00",
+    "6d2c8ca7ec2ef419114e": "2026-12-10T16:00:00+00:00",
+    "faf36207445dcf76dbc4": "2026-12-10T16:00:00+00:00",
+    "90257b0e2cd500e914a6": "2026-12-10T16:00:00+00:00",
+    "8f67c1b11a73075f43c9": "2026-12-10T15:57:30+00:00",
+    "a417dc11139eda84de14": "2026-12-10T15:40:00+00:00",
+    "5f263da2b89edf6a4dd6": "2026-12-10T15:39:15+00:00",
     "04fb3bb2a532f9496a1f": "2026-12-10T15:37:53+00:00",
+    "85d62588ddcaca5b06a3": "2026-12-10T15:18:20+00:00",
+    "f06f8140a160598a14a1": "2026-12-10T15:15:00+00:00",
+    "b9dd8acbb71083462763": "2026-12-10T15:08:21+00:00",
     "df8f24604f148a0b415e": "2026-12-10T15:07:00+00:00",
+    "625345184f475a16f894": "2026-12-10T15:00:40+00:00",
+    "7854fa2ec8125bdafa8d": "2026-12-10T15:00:32+00:00",
     "ee0e3d079830705ea674": "2026-12-10T15:00:16+00:00",
+    "2214589d03d41ff1c584": "2026-12-10T15:00:00+00:00",
+    "4560c4214827b270172d": "2026-12-10T15:00:00+00:00",
+    "3ba05e8fe282102e3c10": "2026-12-10T15:00:00+00:00",
+    "b975828e1209f85e1cba": "2026-12-10T14:46:51+00:00",
+    "2b0a972531cd9f8754f0": "2026-12-10T14:30:00+00:00",
     "e207c15221a6e10484a8": "2026-12-10T14:19:22+00:00",
     "a4bbf213efd6acd574db": "2026-12-10T14:15:21+00:00",
     "b7b4805961eac14ac9fa": "2026-12-10T14:10:39+00:00",
@@ -1718,18 +1739,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "rockstar-games-launcher-update-old-overlay-removed",
-      "summary": "Rockstar Games Launcher update removes legacy in-game overlay",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-09T10:01:48.835695+00:00"
-    },
-    {
-      "topic": "radeon-rx-9070-rtx-5070-ray-tracing-parity",
-      "summary": "Radeon RX 9070 catches up with RTX 5070 in ray tracing",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-09T10:01:48.835695+00:00"
-    },
-    {
       "topic": "cdpr-internal-ai-tools-human-made-games",
       "summary": "CDPR develops internal AI tools while keeping core human focus",
       "source": "GamesIndustry.biz",
@@ -2076,6 +2085,18 @@
       "summary": "Bosgame VTA439 Mini PC Hands On, Ryzen AI HX 470 Power!",
       "source": "YouTube: The Game Awards",
       "sent_utc": "2026-12-10T16:01:22.378490+00:00"
+    },
+    {
+      "topic": "sony-biggest-shareholder-gungho",
+      "summary": "Sony Music acquires 23% stake in GungHo Online Entertainment",
+      "source": "Push Square",
+      "sent_utc": "2026-12-10T16:31:08.318150+00:00"
+    },
+    {
+      "topic": "dragon-quest-monsters-japan-charts-switch-2",
+      "summary": "Dragon Quest Monsters tops Japanese boxed charts over GTA 6",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-10T16:31:08.318150+00:00"
     }
   ],
   "reminded_events": {
@@ -2084,5 +2105,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T16:01:22.937264+00:00"
+  "updated_utc": "2026-12-10T16:31:08.652183+00:00"
 }
