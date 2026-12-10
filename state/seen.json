@@ -1,5 +1,13 @@
 {
   "seen": {
+    "8f7abbad1ff75746ad74": "2026-12-10T10:16:45+00:00",
+    "5cc90f21433860347704": "2026-12-10T10:16:39+00:00",
+    "88d2f7d2d26e76c8a13a": "2026-12-10T10:16:16+00:00",
+    "5af030b54d8ca3498093": "2026-12-10T10:15:00+00:00",
+    "d2729f69bb77922d812a": "2026-12-10T10:14:17+00:00",
+    "b09153c6353e034feade": "2026-12-10T10:02:00+00:00",
+    "87b253bdd0ea2ff3e5f6": "2026-12-10T10:01:52+00:00",
+    "6a8c0c299a9799e59fcd": "2026-12-10T10:00:10+00:00",
     "770d8ad620a36898cd50": "2026-12-10T09:45:00+00:00",
     "c7046932ea310732b2c4": "2026-12-10T09:33:50+00:00",
     "925dfcadacb50b48b896": "2026-12-10T09:20:00+00:00",
@@ -14,6 +22,7 @@
     "3d079ccb1f09cf8b050a": "2026-12-10T07:55:15+00:00",
     "80bcce22028e00f196d4": "2026-12-10T06:09:00+00:00",
     "e39446497143b7ed4bc4": "2026-12-10T06:08:16+00:00",
+    "90a9a294943c3613ffac": "2026-12-10T06:00:00+00:00",
     "80f05f75dd0679fd9e27": "2026-12-10T05:51:00+00:00",
     "1d61d4095455174909f4": "2026-12-10T05:02:23+00:00",
     "c109e4bc2df247086bb6": "2026-12-10T05:02:00+00:00",
@@ -1644,18 +1653,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "nvidia-steps-in-rtx-5090-fe-retailer-dispute",
-      "summary": "NVIDIA helps gamer replace wrongfully discarded RTX 5090 FE",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-08T18:31:37.241084+00:00"
-    },
-    {
-      "topic": "xenoblade-chronicles-3-switch-2-dlss-upgrade-df",
-      "summary": "Digital Foundry analyzes Xenoblade Chronicles 3 Switch 2 Edition",
-      "source": "YouTube: Digital Foundry",
-      "sent_utc": "2026-12-08T18:31:37.241084+00:00"
-    },
-    {
       "topic": "path-of-exile-2-patch-1-0-0-full-release",
       "summary": "Path of Exile 2 patch 1.0.0 details full release with 1500 tweaks",
       "source": "DSOGaming",
@@ -2002,6 +1999,18 @@
       "summary": "Attack on Titan 3 suffers severe performance issues on Switch 2",
       "source": "Nintendo Life",
       "sent_utc": "2026-12-10T10:01:33.860590+00:00"
+    },
+    {
+      "topic": "nvidia-reflex-2-launch-the-finals",
+      "summary": "NVIDIA launches Reflex 2 with Frame Warp support",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-10T10:31:04.737400+00:00"
+    },
+    {
+      "topic": "simpsons-hit-and-run-remake-trailer-registered",
+      "summary": "Simpsons Hit and Run remake trailer registered online",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-10T10:31:04.737400+00:00"
     }
   ],
   "reminded_events": {
@@ -2010,5 +2019,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T10:01:34.308608+00:00"
+  "updated_utc": "2026-12-10T10:31:05.228162+00:00"
 }
