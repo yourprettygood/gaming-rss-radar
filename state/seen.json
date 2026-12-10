@@ -1,5 +1,10 @@
 {
   "seen": {
+    "770d8ad620a36898cd50": "2026-12-10T09:45:00+00:00",
+    "c7046932ea310732b2c4": "2026-12-10T09:33:50+00:00",
+    "925dfcadacb50b48b896": "2026-12-10T09:20:00+00:00",
+    "cef671c1086893ab1228": "2026-12-10T09:16:09+00:00",
+    "0e4993491686dfb75307": "2026-12-10T09:10:00+00:00",
     "720a29810f7caff2211b": "2026-12-10T08:41:47+00:00",
     "71b68fe6a8bc5c19dbf0": "2026-12-10T08:40:36+00:00",
     "4639c62f72c8c3717850": "2026-12-10T08:10:05+00:00",
@@ -1639,30 +1644,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-bafta-games-awards-2027-longlist-nominations",
-      "summary": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
-      "source": "VGC",
-      "sent_utc": "2026-12-08T17:31:58.372932+00:00"
-    },
-    {
-      "topic": "star-wars-kotor-remake-tga-rereveal-rumor",
-      "summary": "Rumour: Star Wars KOTOR Remake at The Game Awards with Re-Reveal",
-      "source": "Push Square",
-      "sent_utc": "2026-12-08T17:31:58.372932+00:00"
-    },
-    {
-      "topic": "5f502726888048ee2909",
-      "summary": "Ghost of Tsushima Legends Anime First Look Trailer https://www.youtube.com/watch?v=B0616nD",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-08T18:01:36.379455+00:00"
-    },
-    {
-      "topic": "gta-6-xbox-cloud-gaming-samsung-smart-tv",
-      "summary": "GTA 6 available on Xbox Cloud Gaming for Samsung TVs",
-      "source": "Xbox Wire",
-      "sent_utc": "2026-12-08T18:31:37.241084+00:00"
-    },
-    {
       "topic": "nvidia-steps-in-rtx-5090-fe-retailer-dispute",
       "summary": "NVIDIA helps gamer replace wrongfully discarded RTX 5090 FE",
       "source": "VideoCardz",
@@ -1997,6 +1978,30 @@
       "summary": "Amazon buyer receives fake Ryzen 7 9800X3D with rotated IHS",
       "source": "VideoCardz",
       "sent_utc": "2026-12-10T09:01:02.241684+00:00"
+    },
+    {
+      "topic": "kotor-remake-trailer-leak-game-pass-launch",
+      "summary": "Leaked KOTOR Remake trailer confirms Xbox Game Pass launch",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-10T10:01:33.860590+00:00"
+    },
+    {
+      "topic": "digital-foundry-xenoblade-chronicles-3-switch-2",
+      "summary": "Digital Foundry praises Xenoblade Chronicles 3 Switch 2 edition performance",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-10T10:01:33.860590+00:00"
+    },
+    {
+      "topic": "tencent-invests-500m-ubisoft-vantage-studios",
+      "summary": "Tencent invests another $487M into Ubisoft's Vantage Studios subsidiary",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-10T10:01:33.860590+00:00"
+    },
+    {
+      "topic": "attack-on-titan-3-switch-2-performance-issues",
+      "summary": "Attack on Titan 3 suffers severe performance issues on Switch 2",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-10T10:01:33.860590+00:00"
     }
   ],
   "reminded_events": {
@@ -2005,5 +2010,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T09:01:02.581505+00:00"
+  "updated_utc": "2026-12-10T10:01:34.308608+00:00"
 }
