@@ -1,5 +1,6 @@
 {
   "seen": {
+    "04fb3bb2a532f9496a1f": "2026-12-10T15:37:53+00:00",
     "df8f24604f148a0b415e": "2026-12-10T15:07:00+00:00",
     "ee0e3d079830705ea674": "2026-12-10T15:00:16+00:00",
     "e207c15221a6e10484a8": "2026-12-10T14:19:22+00:00",
@@ -1717,12 +1718,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "persona-6-steam-page-update-tga",
-      "summary": "Persona 6 Steam page updated ahead of The Game Awards",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-09T09:31:34.588807+00:00"
-    },
-    {
       "topic": "rockstar-games-launcher-update-old-overlay-removed",
       "summary": "Rockstar Games Launcher update removes legacy in-game overlay",
       "source": "RockstarINTEL",
@@ -2075,6 +2070,12 @@
       "summary": "Grand Theft Auto 6 Played On Sony FW900 - The Ultimate CRT Experience",
       "source": "YouTube: Digital Foundry",
       "sent_utc": "2026-12-10T15:31:09.826939+00:00"
+    },
+    {
+      "topic": "04fb3bb2a532f9496a1f",
+      "summary": "Bosgame VTA439 Mini PC Hands On, Ryzen AI HX 470 Power!",
+      "source": "YouTube: The Game Awards",
+      "sent_utc": "2026-12-10T16:01:22.378490+00:00"
     }
   ],
   "reminded_events": {
@@ -2083,5 +2084,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T15:31:10.281591+00:00"
+  "updated_utc": "2026-12-10T16:01:22.937264+00:00"
 }
