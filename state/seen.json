@@ -1,7 +1,11 @@
 {
   "seen": {
+    "dc1873ed833570bce114": "2026-12-10T11:08:42+00:00",
+    "d016ff3bebb6c4df104c": "2026-12-10T11:04:20+00:00",
+    "6b27b612007d51252fcf": "2026-12-10T11:03:10+00:00",
     "98b31bca31c07f437ef3": "2026-12-10T10:53:08+00:00",
     "822a94d39a7bbf78cc8d": "2026-12-10T10:47:19+00:00",
+    "8751dcd3c4f0047ec3ee": "2026-12-10T10:47:08+00:00",
     "0385532b636d6b199bda": "2026-12-10T10:34:34+00:00",
     "ade7700c54f2c533d3c4": "2026-12-10T10:32:59+00:00",
     "6f2034d679c9b1bb7dee": "2026-12-10T10:30:19+00:00",
@@ -1659,12 +1663,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "sony-patent-streamer-moments-playable-gameplay",
-      "summary": "Sony patent allows playing streamer gameplay moments",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-08T19:31:25.443279+00:00"
-    },
-    {
       "topic": "camouflaj-splits-from-meta-independent-studio",
       "summary": "'Camouflaj, the studio behind Batman: Arkham Shadow and Marvel’s Iron Man VR, has split fr",
       "source": "Bluesky: Wario64",
@@ -2017,6 +2015,12 @@
       "summary": "Disney registers trailers for Kingdom Hearts 4 and Marvel Rivals ahead of TGA",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-10T11:01:31.820808+00:00"
+    },
+    {
+      "topic": "nvidia-restarting-rtx-3070-ti-production",
+      "summary": "NVIDIA reportedly restarting production of GeForce RTX 3070 Ti",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-10T11:31:11.991056+00:00"
     }
   ],
   "reminded_events": {
@@ -2025,5 +2029,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T11:01:32.364356+00:00"
+  "updated_utc": "2026-12-10T11:31:12.346318+00:00"
 }
