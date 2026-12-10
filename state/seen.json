@@ -1,7 +1,10 @@
 {
   "seen": {
+    "1256087d79e71dc0f2c0": "2026-12-10T23:15:09+00:00",
+    "36fd54eb8a37fd6a2295": "2026-12-10T23:06:00+00:00",
     "149cffde79535338bc0e": "2026-12-10T22:49:00+00:00",
     "7b56ab157fc2e3ccda1f": "2026-12-10T22:46:32+00:00",
+    "c0021adf65dc590bef8e": "2026-12-10T21:56:18+00:00",
     "762128a44bb6fa475a38": "2026-12-10T21:40:30+00:00",
     "f6a9895cf9cb4abcac43": "2026-12-10T21:22:00+00:00",
     "f4f19ac73b19cc6be787": "2026-12-10T21:21:00+00:00",
@@ -1785,12 +1788,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "saudi-pif-ea-savvy-games-group-merger",
-      "summary": "Saudi PIF reportedly planning to merge Savvy Games Group with EA",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-09T13:31:15.525019+00:00"
-    },
-    {
       "topic": "stranger-than-heaven-goes-gold",
       "summary": "RGG Studio's Stranger Than Heaven goes gold ahead of January 15 launch",
       "source": "Push Square",
@@ -2143,6 +2140,12 @@
       "summary": "DOOM The Dark Ages Revelations campaign expansion announced",
       "source": "YouTube: Bethesda Softworks",
       "sent_utc": "2026-12-10T22:01:22.309422+00:00"
+    },
+    {
+      "topic": "the-game-awards-2026-everything-announced",
+      "summary": "Everything announced at The Game Awards 2026 event",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-10T23:30:57.004196+00:00"
     }
   ],
   "reminded_events": {
@@ -2152,5 +2155,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-10T23:01:45.569291+00:00"
+  "updated_utc": "2026-12-10T23:30:57.491714+00:00"
 }
