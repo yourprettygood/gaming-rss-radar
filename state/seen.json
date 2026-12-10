@@ -1,5 +1,11 @@
 {
   "seen": {
+    "29aadf578417e0a3ea58": "2026-12-10T13:59:05+00:00",
+    "513511fc929962549c27": "2026-12-10T13:54:58+00:00",
+    "278e1343a3588f227984": "2026-12-10T13:53:10+00:00",
+    "66adf7b09d098ca9ab5e": "2026-12-10T13:49:47+00:00",
+    "92a58452db8f16ef5495": "2026-12-10T13:30:00+00:00",
+    "6e99c4149d328738fc12": "2026-12-10T13:30:00+00:00",
     "8f3fdd0fbb204be09eff": "2026-12-10T13:29:00+00:00",
     "963ce7fdff22f21f0eb5": "2026-12-10T13:28:37+00:00",
     "504d6cb735a80ac65a16": "2026-12-10T13:27:00+00:00",
@@ -1697,18 +1703,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "tomb-raider-legacy-of-atlantis-tga-trailer",
-      "summary": "New Tomb Raider: Legacy of Atlantis trailer scheduled for TGA 2026",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-09T04:01:07.030844+00:00"
-    },
-    {
-      "topic": "nintendo-ndsr-upscaler-switch-2-report",
-      "summary": "New report details Nintendo Switch 2 NDSR spatial upscaler",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-09T04:31:30.709294+00:00"
-    },
-    {
       "topic": "gta-6-realism-cut-features-rockstar-north",
       "summary": "Rockstar North details cut realistic mechanics in GTA 6",
       "source": "MP1st",
@@ -2055,6 +2049,18 @@
       "summary": "Lucia actress spotted filming with Travis Scott in Miami",
       "source": "RockstarINTEL",
       "sent_utc": "2026-12-10T13:30:59.385199+00:00"
+    },
+    {
+      "topic": "elden-ring-real-time-full-path-tracing-mod",
+      "summary": "Elden Ring receives real-time full path tracing mod",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-10T14:01:20.645772+00:00"
+    },
+    {
+      "topic": "cd-projekt-red-ai-tools-development",
+      "summary": "CDPR develops AI tools for efficiency but keeps human creators",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-10T14:01:20.645772+00:00"
     }
   ],
   "reminded_events": {
@@ -2063,5 +2069,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T13:30:59.827134+00:00"
+  "updated_utc": "2026-12-10T14:01:21.254786+00:00"
 }
