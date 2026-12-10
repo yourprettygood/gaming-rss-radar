@@ -1,5 +1,9 @@
 {
   "seen": {
+    "1d61d4095455174909f4": "2026-12-10T05:02:23+00:00",
+    "c109e4bc2df247086bb6": "2026-12-10T05:02:00+00:00",
+    "d6136721f33fb7c1f49b": "2026-12-10T05:00:10+00:00",
+    "e54ecdb9a6f1b934cf54": "2026-12-10T04:55:00+00:00",
     "840ffd4aca5bbf247abd": "2026-12-10T03:38:00+00:00",
     "17aec26f27bf44dda530": "2026-12-10T03:28:12+00:00",
     "42cc6e26ec7e239ff35c": "2026-12-10T03:28:00+00:00",
@@ -1625,12 +1629,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "95d3dafb8174b2d6a607",
-      "summary": "The Precinct coming to Switch 2 on December 17 https://www.gematsu.com/2026/12/the-precinc",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-08T16:31:21.163575+00:00"
-    },
-    {
       "topic": "9d593f859d8de008db2c",
       "summary": "The Hong Kong Massacre DLC 'The Reaper' announced https://www.gematsu.com/2026/12/the-hong",
       "source": "Bluesky: Gematsu",
@@ -1983,6 +1981,12 @@
       "summary": "Untitled Goose Game removed from Xbox store for BDS boycott",
       "source": "Bluesky: Tom Warren",
       "sent_utc": "2026-12-10T04:01:09.107758+00:00"
+    },
+    {
+      "topic": "disney-ip-game-trailers-registered-eidr-tga",
+      "summary": "Disney IP game trailers registered in EIDR for TGA 2026",
+      "source": "Gematsu",
+      "sent_utc": "2026-12-10T05:30:53.087118+00:00"
     }
   ],
   "reminded_events": {
@@ -1991,5 +1995,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T04:01:09.637120+00:00"
+  "updated_utc": "2026-12-10T05:30:53.426682+00:00"
 }
