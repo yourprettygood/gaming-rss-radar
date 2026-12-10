@@ -1,5 +1,6 @@
 {
   "seen": {
+    "363ca8853ffd8f20e157": "2026-12-10T16:59:00+00:00",
     "c62b50c1626d27287a7c": "2026-12-10T16:28:04+00:00",
     "3c5ec2bf7183b7ab4f7e": "2026-12-10T16:27:00+00:00",
     "dfc8e503117e25be1c4c": "2026-12-10T16:12:57+00:00",
@@ -1739,12 +1740,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "cdpr-internal-ai-tools-human-made-games",
-      "summary": "CDPR develops internal AI tools while keeping core human focus",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-09T10:01:48.835695+00:00"
-    },
-    {
       "topic": "diablo-first-person-mod-released",
       "summary": "First-person mod for the original Diablo released",
       "source": "DSOGaming",
@@ -2097,6 +2092,12 @@
       "summary": "Dragon Quest Monsters tops Japanese boxed charts over GTA 6",
       "source": "Nintendo Life",
       "sent_utc": "2026-12-10T16:31:08.318150+00:00"
+    },
+    {
+      "topic": "363ca8853ffd8f20e157",
+      "summary": "$10 Starbucks Gift Card & more available on Xfinity Rewards drops: customer.xfinity.com/me",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-10T17:01:22.339865+00:00"
     }
   ],
   "reminded_events": {
@@ -2105,5 +2106,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T16:31:08.652183+00:00"
+  "updated_utc": "2026-12-10T17:01:22.961993+00:00"
 }
