@@ -1,5 +1,6 @@
 {
   "seen": {
+    "840ffd4aca5bbf247abd": "2026-12-10T03:38:00+00:00",
     "17aec26f27bf44dda530": "2026-12-10T03:28:12+00:00",
     "42cc6e26ec7e239ff35c": "2026-12-10T03:28:00+00:00",
     "182685ea7b6731aee853": "2026-12-10T03:05:00+00:00",
@@ -1624,12 +1625,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "82f32bf772683a6c7255",
-      "summary": "PlayStation Wrap-Up 2026 available starting this week https://blog.playstation.com/2026/12",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-08T16:31:21.163575+00:00"
-    },
-    {
       "topic": "95d3dafb8174b2d6a607",
       "summary": "The Precinct coming to Switch 2 on December 17 https://www.gematsu.com/2026/12/the-precinc",
       "source": "Bluesky: Gematsu",
@@ -1982,6 +1977,12 @@
       "summary": "The Duskbloods Switch 2 receives rating in Brazil",
       "source": "Nintendo Life",
       "sent_utc": "2026-12-10T02:01:11.623852+00:00"
+    },
+    {
+      "topic": "untitled-goose-game-removed-xbox-bds-boycott",
+      "summary": "Untitled Goose Game removed from Xbox store for BDS boycott",
+      "source": "Bluesky: Tom Warren",
+      "sent_utc": "2026-12-10T04:01:09.107758+00:00"
     }
   ],
   "reminded_events": {
@@ -1990,5 +1991,5 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00"
   },
-  "updated_utc": "2026-12-10T03:30:57.332930+00:00"
+  "updated_utc": "2026-12-10T04:01:09.637120+00:00"
 }
