@@ -1,8 +1,61 @@
 {
   "seen": {
+    "20c0bd7c081b77caf581": "2026-12-11T02:30:00+00:00",
+    "8b5ce05e0a17e1a18bbb": "2026-12-11T02:30:00+00:00",
+    "70aba61e24540d041086": "2026-12-11T02:27:00+00:00",
+    "599dae944968371f66aa": "2026-12-11T02:27:00+00:00",
+    "d218b392318cd7e7ee38": "2026-12-11T02:26:00+00:00",
+    "26b4c08d9bca874f5479": "2026-12-11T02:25:30+00:00",
+    "51bc67145ef9c6ca27ae": "2026-12-11T02:23:00+00:00",
+    "83c10992cf32fdcc08e3": "2026-12-11T02:23:00+00:00",
+    "28027c385b30063e5031": "2026-12-11T02:22:56+00:00",
+    "44c7bf471b43f573b287": "2026-12-11T02:22:13+00:00",
+    "8feb384369007a2f5dfe": "2026-12-11T02:22:00+00:00",
+    "09a6a7fcd8881fb71beb": "2026-12-11T02:21:00+00:00",
+    "cf8ca477305e7a034ce3": "2026-12-11T02:20:53+00:00",
+    "489bf594b20833689056": "2026-12-11T02:20:00+00:00",
+    "5eb5bb99747f5071045e": "2026-12-11T02:20:00+00:00",
+    "d5fe79ceeba8db1b2cd0": "2026-12-11T02:19:48+00:00",
+    "a3cf2031f887d6f4dcd5": "2026-12-11T02:19:12+00:00",
+    "7b54dd690e710b6baa95": "2026-12-11T02:19:06+00:00",
+    "7ad6bc0fde7ee57b56b0": "2026-12-11T02:19:00+00:00",
+    "9bbc0f747d8ed8579074": "2026-12-11T02:16:00+00:00",
+    "a97571e8b97163a07259": "2026-12-11T02:15:57+00:00",
+    "4b2d14f27137f26845d5": "2026-12-11T02:15:54+00:00",
+    "e0d4354bdbfa53040b2c": "2026-12-11T02:15:00+00:00",
+    "487478e8b639843de61f": "2026-12-11T02:14:00+00:00",
+    "60cca8db9a4e27c92edb": "2026-12-11T02:13:26+00:00",
+    "d75d0f2d9c0aab0e7c70": "2026-12-11T02:13:12+00:00",
+    "0e34b4d218c1a8e92bbb": "2026-12-11T02:13:08+00:00",
+    "bb7aa50d4f5d4f627409": "2026-12-11T02:13:00+00:00",
+    "e25b75260e12f2a1ddf4": "2026-12-11T02:13:00+00:00",
+    "69d3565e4c481fa61463": "2026-12-11T02:12:43+00:00",
+    "486f0150dba5a8150115": "2026-12-11T02:12:10+00:00",
+    "fa614ac8d68878d92a1a": "2026-12-11T02:12:00+00:00",
+    "5d9f9e26a6c5fc749b2b": "2026-12-11T02:11:12+00:00",
+    "47b294ba760576c193c5": "2026-12-11T02:11:00+00:00",
+    "3724fe2ec8b254a50036": "2026-12-11T02:10:00+00:00",
+    "046f540df491cab13d54": "2026-12-11T02:09:57+00:00",
+    "cb685b3667968034f884": "2026-12-11T02:09:39+00:00",
+    "8f3b079b696a44e86745": "2026-12-11T02:09:30+00:00",
+    "6b304ccad70344b9f231": "2026-12-11T02:08:44+00:00",
+    "f37543a53f07132b7051": "2026-12-11T02:08:24+00:00",
+    "4d9899bd768261626460": "2026-12-11T02:08:00+00:00",
+    "ce1e19829cc7f7e88232": "2026-12-11T02:07:54+00:00",
+    "e107884e333d3bfbe10f": "2026-12-11T02:07:40+00:00",
+    "c6fa84f0b1e65a901651": "2026-12-11T02:06:23+00:00",
+    "d29c43c89736deceafc7": "2026-12-11T02:06:00+00:00",
+    "036227d8d5d28fa86e18": "2026-12-11T02:05:34+00:00",
+    "4af964bdaac9751a7029": "2026-12-11T02:05:00+00:00",
+    "859aced02bbc60228c93": "2026-12-11T02:04:00+00:00",
+    "64c26cd14166f4473d7a": "2026-12-11T02:04:00+00:00",
+    "fd1b80d67a8336cd6d97": "2026-12-11T02:04:00+00:00",
+    "7f229f2d9eaf309f5166": "2026-12-11T02:01:00+00:00",
     "b5ad1a7fb9fbdf8156ec": "2026-12-11T01:59:36+00:00",
+    "4797e845338bc4a47d8f": "2026-12-11T01:59:16+00:00",
     "c0925fdcb4e1fcf3284c": "2026-12-11T01:59:00+00:00",
     "0280e968fbd90ce11263": "2026-12-11T01:57:00+00:00",
+    "77b626f89ca3e7403696": "2026-12-11T01:56:50+00:00",
     "e87d97ed6dee57a7bf9b": "2026-12-11T01:56:00+00:00",
     "68bcf7b09cf3a0577028": "2026-12-11T01:56:00+00:00",
     "b63b5b6cce8637840d51": "2026-12-11T01:54:26+00:00",
@@ -33,6 +86,7 @@
     "113449911dc9dac1e446": "2026-12-11T01:42:35+00:00",
     "c2bce3922747697e58c6": "2026-12-11T01:42:00+00:00",
     "a4cda93237984e657c6f": "2026-12-11T01:41:00+00:00",
+    "52661bb92bda34ce2dbc": "2026-12-11T01:40:34+00:00",
     "be8f1e732454f5f63989": "2026-12-11T01:40:00+00:00",
     "90f2ce204cfb09ecd152": "2026-12-11T01:40:00+00:00",
     "0162637a81136d4500cb": "2026-12-11T01:39:42+00:00",
@@ -84,6 +138,7 @@
     "9db4d76ded90795d7608": "2026-12-11T01:00:00+00:00",
     "5e40356bc4cdc1734394": "2026-12-11T01:00:00+00:00",
     "d8fdc2f8a172fa9fdcb3": "2026-12-11T00:58:00+00:00",
+    "96fc463dc70fed2f58cc": "2026-12-11T00:57:13+00:00",
     "ec4f891705426c951e5a": "2026-12-11T00:57:00+00:00",
     "37afe4bbde28415ff614": "2026-12-11T00:56:00+00:00",
     "f1d67319e6fbedec57de": "2026-12-11T00:55:00+00:00",
@@ -1918,36 +1973,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "xbox-classic-backward-compatibility-pc",
-      "summary": "Xbox classic backward compatibility on PC expands with new games and achievements",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-09T17:31:20.539425+00:00"
-    },
-    {
-      "topic": "microsoft-windows-gaming-performance-2027",
-      "summary": "Microsoft promises Windows gaming performance boosts by 2027",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-09T18:01:37.859682+00:00"
-    },
-    {
-      "topic": "unofficial-pc-ports-console-classics",
-      "summary": "Unofficial PC ports of console classics released",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-09T18:01:37.859682+00:00"
-    },
-    {
-      "topic": "salt-and-sacrilege-announcement",
-      "summary": "Salt and Sacrilege announced for 2027 release",
-      "source": "Gematsu",
-      "sent_utc": "2026-12-09T18:01:37.859682+00:00"
-    },
-    {
-      "topic": "gta-6-chapter-2-development-changes",
-      "summary": "Rockstar reworked GTA 6 Chapter 2 story pacing during development",
-      "source": "MP1st",
-      "sent_utc": "2026-12-09T18:31:14.045217+00:00"
-    },
-    {
       "topic": "kojima-od-game-awards-appearance",
       "summary": "Hideo Kojima's OD expected at TGA amid Xbox exclusivity questions",
       "source": "Push Square",
@@ -2276,6 +2301,36 @@
       "summary": "Dead Rising Wreckoning announced for multiplatform",
       "source": "Bluesky: Shinobi602",
       "sent_utc": "2026-12-11T02:01:08.327652+00:00"
+    },
+    {
+      "topic": "lord-of-the-rings-legolas-crystal-dynamics",
+      "summary": "The Lord of the Rings Legolas announced at TGA 2026",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-11T02:31:05.471750+00:00"
+    },
+    {
+      "topic": "fromsoftware-duskbloods-switch-2-release-date",
+      "summary": "The Duskbloods by FromSoftware launches March 18 on Switch 2",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-11T02:31:05.471750+00:00"
+    },
+    {
+      "topic": "god-of-war-laufey-story-trailer",
+      "summary": "God of War Laufey story trailer shows Faye's magic",
+      "source": "PlayStation Blog",
+      "sent_utc": "2026-12-11T02:31:05.471750+00:00"
+    },
+    {
+      "topic": "metro-2039-reveal-trailer",
+      "summary": "Metro 2039 cinematic trailer revealed at The Game Awards",
+      "source": "YouTube: Xbox",
+      "sent_utc": "2026-12-11T02:31:05.471750+00:00"
+    },
+    {
+      "topic": "exodus-demo-shadow-dropped",
+      "summary": "PC demo released for sci-fi RPG Exodus by Archetype",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-11T02:31:05.471750+00:00"
     }
   ],
   "reminded_events": {
@@ -2285,5 +2340,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T02:01:12.630981+00:00"
+  "updated_utc": "2026-12-11T02:31:05.910400+00:00"
 }
