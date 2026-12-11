@@ -1,5 +1,12 @@
 {
   "seen": {
+    "1bfd0040d534c24a0eae": "2026-12-11T14:15:00+00:00",
+    "aac7614f55a5febc19a5": "2026-12-11T14:14:00+00:00",
+    "fb5923c6a27e60bb7fd7": "2026-12-11T14:12:12+00:00",
+    "ff32fd0e7d1e8d25814a": "2026-12-11T14:09:30+00:00",
+    "fa301b87269ca4bbb6b4": "2026-12-11T14:08:58+00:00",
+    "dd94aefc08f6b5dc5640": "2026-12-11T14:00:30+00:00",
+    "a7b0f62c6be2650d662c": "2026-12-11T14:00:00+00:00",
     "623de272c5f10155ca5a": "2026-12-11T13:51:40+00:00",
     "abda9248bd855e01ffc1": "2026-12-11T13:43:09+00:00",
     "4a26e9b86b0cfa8974f2": "2026-12-11T13:30:00+00:00",
@@ -2282,30 +2289,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "dragon-quest-monsters-japan-charts-switch-2",
-      "summary": "Dragon Quest Monsters tops Japanese boxed charts over GTA 6",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-10T16:31:08.318150+00:00"
-    },
-    {
-      "topic": "363ca8853ffd8f20e157",
-      "summary": "$10 Starbucks Gift Card & more available on Xfinity Rewards drops: customer.xfinity.com/me",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-10T17:01:22.339865+00:00"
-    },
-    {
-      "topic": "bioshock-trilogy-legacy-edition-4k-60fps-update",
-      "summary": "BioShock trilogy receives 4K 60fps legacy update on PS5",
-      "source": "Push Square",
-      "sent_utc": "2026-12-10T19:31:02.623247+00:00"
-    },
-    {
-      "topic": "playstation-wrap-up-2026-launch",
-      "summary": "PlayStation Wrap-Up 2026 is now available worldwide",
-      "source": "Push Square",
-      "sent_utc": "2026-12-10T20:01:53.973073+00:00"
-    },
-    {
       "topic": "denuvo-cracked-metaphor-refantazio-final-fantasy",
       "summary": "Denuvo removed from Metaphor ReFantazio and new release",
       "source": "DSOGaming",
@@ -2640,6 +2623,30 @@
       "summary": "Tomb Raider Legacy of Atlantis adds new present day storyline",
       "source": "Nintendo Life",
       "sent_utc": "2026-12-11T14:02:13.556333+00:00"
+    },
+    {
+      "topic": "007-first-light-reveal-doja-cat",
+      "summary": "007 First Light - Crown of Aleph Reveal Trailer | The Game Awards 2026",
+      "source": "YouTube: Xbox",
+      "sent_utc": "2026-12-11T14:32:29.274814+00:00"
+    },
+    {
+      "topic": "network-n-layoffs-pcgamesn",
+      "summary": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-11T14:32:29.274814+00:00"
+    },
+    {
+      "topic": "tales-of-the-abyss-reprise-announced",
+      "summary": "Tales of the Abyss Reprise - Announcement Trailer",
+      "source": "YouTube: Xbox",
+      "sent_utc": "2026-12-11T14:32:29.274814+00:00"
+    },
+    {
+      "topic": "god-of-war-laufey-screenshots",
+      "summary": "God of War Laufey Is Pushing PS5 Hard in 6 Magical New Screenshots",
+      "source": "Push Square",
+      "sent_utc": "2026-12-11T14:32:29.274814+00:00"
     }
   ],
   "reminded_events": {
@@ -2649,5 +2656,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T14:02:14.000262+00:00"
+  "updated_utc": "2026-12-11T14:32:29.818830+00:00"
 }
