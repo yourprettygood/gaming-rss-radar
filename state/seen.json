@@ -1,5 +1,7 @@
 {
   "seen": {
+    "96b79b5b4e0d75f4883e": "2026-12-11T21:07:24+00:00",
+    "2433812dad38f18c1227": "2026-12-11T21:00:30+00:00",
     "774cfc819c88a5ba3b3f": "2026-12-11T20:46:40+00:00",
     "e471b965481f6b07d674": "2026-12-11T20:31:51+00:00",
     "44beedae62425aaf7d9c": "2026-12-11T20:30:00+00:00",
@@ -2764,36 +2766,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "10th",
-        "16th",
-        "bonuses",
-        "event",
-        "gta",
-        "online",
-        "post",
-        "vi",
-        "week"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-09T21:15:40+00:00"
-    },
-    {
-      "tokens": [
-        "an",
-        "discovered",
-        "glitch",
-        "gta",
-        "in",
-        "infinite",
-        "plane",
-        "vi",
-        "we"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-09T21:30:26+00:00"
-    },
     {
       "tokens": [
         "8",
@@ -5826,7 +5798,23 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-11T20:46:40+00:00"
+    },
+    {
+      "tokens": [
+        "27",
+        "deducted",
+        "fc",
+        "group",
+        "in",
+        "open",
+        "points",
+        "pro",
+        "stages",
+        "vejrgang"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-11T21:07:24+00:00"
     }
   ],
-  "updated_utc": "2026-12-11T21:01:10.562941+00:00"
+  "updated_utc": "2026-12-11T21:30:53.249260+00:00"
 }
