@@ -1,5 +1,14 @@
 {
   "seen": {
+    "44beedae62425aaf7d9c": "2026-12-11T20:30:00+00:00",
+    "013b36d9cd5d889fab86": "2026-12-11T20:24:27+00:00",
+    "f4ad2985536642ee8b97": "2026-12-11T20:24:03+00:00",
+    "9bd59a290faff248ba3e": "2026-12-11T20:13:32+00:00",
+    "e49c22c8b180227734d7": "2026-12-11T20:10:25+00:00",
+    "75d1fdb55d89ce4093c8": "2026-12-11T20:05:35+00:00",
+    "cc67bee36283cf3d01fd": "2026-12-11T20:04:00+00:00",
+    "4a5d92150c6d5ea6a672": "2026-12-11T20:01:12+00:00",
+    "5733ec03cc819938a406": "2026-12-11T20:00:50+00:00",
     "1455147dbe1c7318dadd": "2026-12-11T19:53:00+00:00",
     "d8a2f6b435eb8c859524": "2026-12-11T19:49:03+00:00",
     "4c46af86208b7b703714": "2026-12-11T19:48:00+00:00",
@@ -292,6 +301,7 @@
     "96903979fa28be17c857": "2026-12-11T03:13:00+00:00",
     "32daf87ec3d09477c635": "2026-12-11T03:10:00+00:00",
     "632217fa4d0bae0665e2": "2026-12-11T03:09:54+00:00",
+    "d1d88302b8c905488cc5": "2026-12-11T03:09:49+00:00",
     "3f9e12e21ee24d29509a": "2026-12-11T03:09:00+00:00",
     "de16773e23de1e2c03dd": "2026-12-11T03:08:48+00:00",
     "83d468c2ce8bf63a4a42": "2026-12-11T03:08:30+00:00",
@@ -2730,6 +2740,18 @@
       "summary": "Forza Horizon 6 expansion Racers Paradise announced",
       "source": "Bluesky: Gematsu",
       "sent_utc": "2026-12-11T20:01:14.179062+00:00"
+    },
+    {
+      "topic": "epic-games-takes-down-ali-a-fortnite-video",
+      "summary": "Epic Games takes down Ali-A Fortnite scam video",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-11T20:31:01.202248+00:00"
+    },
+    {
+      "topic": "zelda-ocarina-of-time-pc-ray-tracing",
+      "summary": "Zelda Ocarina of Time PC port gets ray tracing",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-11T20:31:01.202248+00:00"
     }
   ],
   "reminded_events": {
@@ -2739,5 +2761,3040 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T20:01:14.498530+00:00"
+  "seen_titles": [
+    {
+      "tokens": [
+        "10th",
+        "16th",
+        "bonuses",
+        "event",
+        "gta",
+        "online",
+        "post",
+        "vi",
+        "week"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-09T21:15:40+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "discovered",
+        "glitch",
+        "gta",
+        "in",
+        "infinite",
+        "plane",
+        "vi",
+        "we"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-09T21:30:26+00:00"
+    },
+    {
+      "tokens": [
+        "8",
+        "current"
+      ],
+      "source": "SEC EDGAR (NVIDIA)",
+      "first_seen_utc": "2026-12-09T21:39:34+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "13",
+        "15",
+        "or",
+        "quarterly",
+        "sections"
+      ],
+      "source": "SEC EDGAR (NVIDIA)",
+      "first_seen_utc": "2026-12-09T21:41:29+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "fortress",
+        "released",
+        "team",
+        "update"
+      ],
+      "source": "Steam News",
+      "first_seen_utc": "2026-12-09T22:17:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "disney",
+        "dreamlight",
+        "holidays",
+        "ohana",
+        "update",
+        "valley"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-09T23:00:14+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "bds",
+        "boycott",
+        "donating",
+        "gener",
+        "goose",
+        "house",
+        "it",
+        "of",
+        "part",
+        "removed",
+        "revenue"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-10T03:38:00+00:00"
+    },
+    {
+      "tokens": [
+        "8",
+        "cpus",
+        "intel",
+        "lake",
+        "nova",
+        "pin",
+        "power",
+        "prime",
+        "ready",
+        "seasonic",
+        "supplies",
+        "triple"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-10T07:55:15+00:00"
+    },
+    {
+      "tokens": [
+        "180",
+        "7",
+        "9800x3d",
+        "arrives",
+        "by",
+        "degrees",
+        "fake",
+        "heat",
+        "rotated",
+        "ryzen",
+        "spreader"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-10T08:40:36+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "even",
+        "gta",
+        "later",
+        "mode",
+        "not",
+        "online",
+        "or",
+        "until"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-10T08:41:47+00:00"
+    },
+    {
+      "tokens": [
+        "day",
+        "it",
+        "kotor",
+        "leaked",
+        "on",
+        "one",
+        "pass",
+        "star",
+        "store",
+        "wars"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-10T09:10:00+00:00"
+    },
+    {
+      "tokens": [
+        "console",
+        "exclusive",
+        "former",
+        "is",
+        "kotor",
+        "leaks",
+        "pass",
+        "star",
+        "to",
+        "wars"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-10T09:16:09+00:00"
+    },
+    {
+      "tokens": [
+        "500m",
+        "as",
+        "assassin",
+        "controls",
+        "creed",
+        "cry",
+        "far",
+        "in",
+        "increases",
+        "it",
+        "nearly",
+        "rainbow"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-10T09:33:50+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "finals",
+        "frame",
+        "nvidia",
+        "reflex",
+        "warp"
+      ],
+      "source": "YouTube: NVIDIA GeForce",
+      "first_seen_utc": "2026-12-10T10:00:10+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "23",
+        "finally",
+        "geforce",
+        "gpus",
+        "months",
+        "nvidia",
+        "reflex",
+        "rtx",
+        "supports"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-10T10:16:16+00:00"
+    },
+    {
+      "tokens": [
+        "3070",
+        "geforce",
+        "nvidia",
+        "production",
+        "restarting",
+        "rtx",
+        "ti"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-10T10:47:08+00:00"
+    },
+    {
+      "tokens": [
+        "350m",
+        "448m",
+        "additional",
+        "in",
+        "invests",
+        "is",
+        "of",
+        "studios",
+        "subsidiary",
+        "tencent",
+        "ubisoft",
+        "vantage"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-10T11:03:10+00:00"
+    },
+    {
+      "tokens": [
+        "by",
+        "kotor",
+        "leaked",
+        "microsoft",
+        "re",
+        "screenshots",
+        "star",
+        "store",
+        "wars"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-10T11:04:20+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "hearts",
+        "hit",
+        "kingdom",
+        "kotor",
+        "of",
+        "registered",
+        "run",
+        "simpsons",
+        "star",
+        "wars"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-10T11:08:42+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "amd",
+        "capacity",
+        "chip",
+        "compute",
+        "expands",
+        "memory",
+        "on",
+        "rdna",
+        "sgpr",
+        "shared",
+        "user"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-10T11:34:30+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "back",
+        "bounce",
+        "goes",
+        "in",
+        "live",
+        "marathon",
+        "mode",
+        "numbers",
+        "player",
+        "pve",
+        "symbiosis"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-10T11:52:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "cuts",
+        "huang",
+        "jensen",
+        "nvidia",
+        "salary",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-10T12:06:03+00:00"
+    },
+    {
+      "tokens": [
+        "arabia",
+        "deal",
+        "ea",
+        "merge",
+        "nearing",
+        "pif",
+        "saudi",
+        "savvy",
+        "to"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-10T12:10:30+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "big",
+        "everything",
+        "gta",
+        "live",
+        "maybe",
+        "while",
+        "wins"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-10T12:55:00+00:00"
+    },
+    {
+      "tokens": [
+        "7",
+        "an",
+        "behind",
+        "gran",
+        "interview",
+        "iv",
+        "kazunori",
+        "producer",
+        "spec",
+        "turismo",
+        "update",
+        "yamauchi"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-10T13:00:15+00:00"
+    },
+    {
+      "tokens": [
+        "000",
+        "013",
+        "1",
+        "10",
+        "27",
+        "ea",
+        "fc",
+        "fixes",
+        "on",
+        "released",
+        "sports",
+        "update"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-10T13:05:47+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "6",
+        "amd",
+        "core",
+        "elitebook",
+        "g3a",
+        "g3i",
+        "hp",
+        "intel",
+        "ultra",
+        "zen"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-10T13:10:10+00:00"
+    },
+    {
+      "tokens": [
+        "actress",
+        "filming",
+        "gta",
+        "in",
+        "lucia",
+        "miami",
+        "music",
+        "scott",
+        "spotted",
+        "travis",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-10T13:28:37+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "based",
+        "but",
+        "by",
+        "cd",
+        "created",
+        "developing",
+        "efficiency",
+        "everything",
+        "improve",
+        "is",
+        "people"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-10T13:53:10+00:00"
+    },
+    {
+      "tokens": [
+        "000",
+        "350",
+        "6",
+        "ampere",
+        "analysis",
+        "following",
+        "gta",
+        "in",
+        "owners",
+        "to",
+        "two",
+        "upgraded"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-10T14:03:00+00:00"
+    },
+    {
+      "tokens": [
+        "am5",
+        "amd",
+        "b850i",
+        "brings",
+        "budget",
+        "builds",
+        "devil",
+        "motherboard",
+        "night",
+        "oculink",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-10T14:19:22+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "as",
+        "development",
+        "efficiency",
+        "improve",
+        "in",
+        "not",
+        "people",
+        "replace",
+        "to",
+        "tool",
+        "tools"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-10T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "auto",
+        "crt",
+        "experience",
+        "fw900",
+        "grand",
+        "on",
+        "played",
+        "sony",
+        "theft",
+        "ultimate"
+      ],
+      "source": "YouTube: Digital Foundry",
+      "first_seen_utc": "2026-12-10T15:00:16+00:00"
+    },
+    {
+      "tokens": [
+        "192gb",
+        "495",
+        "ai",
+        "amd",
+        "g3a",
+        "hp",
+        "max",
+        "mini",
+        "pro",
+        "ram",
+        "ryzen",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-10T15:08:21+00:00"
+    },
+    {
+      "tokens": [
+        "adding",
+        "alongside",
+        "control",
+        "demo",
+        "difficulty",
+        "major",
+        "mode",
+        "on",
+        "photo",
+        "qssr",
+        "resonant",
+        "support"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-10T15:18:20+00:00"
+    },
+    {
+      "tokens": [
+        "470",
+        "ai",
+        "bosgame",
+        "hands",
+        "hx",
+        "mini",
+        "on",
+        "power",
+        "ryzen",
+        "vta439"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-10T15:37:53+00:00"
+    },
+    {
+      "tokens": [
+        "57",
+        "expand",
+        "gta",
+        "month",
+        "rewards",
+        "to",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-10T15:39:15+00:00"
+    },
+    {
+      "tokens": [
+        "amy",
+        "annual",
+        "at",
+        "briefly",
+        "chief",
+        "company",
+        "during",
+        "en",
+        "financial",
+        "hood",
+        "meeting",
+        "microsoft"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-10T15:40:00+00:00"
+    },
+    {
+      "tokens": [
+        "3dmark",
+        "because",
+        "buy",
+        "end",
+        "gen",
+        "harder",
+        "high",
+        "lighter",
+        "next",
+        "pcs",
+        "to",
+        "version"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-10T16:11:25+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "1",
+        "10",
+        "47",
+        "9",
+        "arma",
+        "driving",
+        "feedback",
+        "fixes",
+        "force",
+        "on",
+        "reforger"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-10T16:12:57+00:00"
+    },
+    {
+      "tokens": [
+        "60k",
+        "ai",
+        "asked",
+        "brad",
+        "buyouts",
+        "deadline",
+        "decide",
+        "impact",
+        "microsoft",
+        "ms",
+        "of",
+        "on"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-10T16:27:00+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "brings",
+        "changes",
+        "fortnite",
+        "hotfix",
+        "infinite",
+        "on",
+        "weapon"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-10T16:28:04+00:00"
+    },
+    {
+      "tokens": [
+        "80gbps",
+        "icraft",
+        "maxsun",
+        "motherboard",
+        "support",
+        "teases",
+        "usb",
+        "vertex",
+        "z990"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-10T17:15:52+00:00"
+    },
+    {
+      "tokens": [
+        "009",
+        "1",
+        "10",
+        "adds",
+        "mode",
+        "mortis",
+        "on",
+        "update",
+        "valor"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-10T17:27:23+00:00"
+    },
+    {
+      "tokens": [
+        "60",
+        "copies",
+        "driving",
+        "gta",
+        "is",
+        "million",
+        "sales",
+        "sold",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-10T20:24:25+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "9",
+        "browsers",
+        "can",
+        "directly",
+        "engine",
+        "in",
+        "released",
+        "run",
+        "unreal",
+        "web"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-10T20:26:22+00:00"
+    },
+    {
+      "tokens": [
+        "4k",
+        "ages",
+        "cinematics",
+        "dark",
+        "doom",
+        "revelations"
+      ],
+      "source": "YouTube: Bethesda Softworks",
+      "first_seen_utc": "2026-12-10T21:40:30+00:00"
+    },
+    {
+      "tokens": [
+        "founders",
+        "id",
+        "panel",
+        "quakecon",
+        "software"
+      ],
+      "source": "YouTube: Bethesda Softworks",
+      "first_seen_utc": "2026-12-10T22:46:32+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "band",
+        "days",
+        "emergency",
+        "just",
+        "microsoft",
+        "of",
+        "patch",
+        "released",
+        "security",
+        "today",
+        "tuesday"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-11T00:26:00+00:00"
+    },
+    {
+      "tokens": [
+        "2k",
+        "at",
+        "bioshock",
+        "brief",
+        "head",
+        "memento",
+        "mori",
+        "rears",
+        "troubled"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T01:21:20+00:00"
+    },
+    {
+      "tokens": [
+        "back",
+        "bioshock",
+        "but",
+        "dive",
+        "getting",
+        "going",
+        "is",
+        "original",
+        "rapture",
+        "re",
+        "to",
+        "until"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T01:23:20+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "gaga",
+        "in",
+        "lady",
+        "orelia",
+        "plays",
+        "witcher"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-11T01:27:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "dead",
+        "frank",
+        "in",
+        "returns",
+        "rising",
+        "to",
+        "west",
+        "wreckoning"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T01:28:00+00:00"
+    },
+    {
+      "tokens": [
+        "origins",
+        "turok"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T01:33:00+00:00"
+    },
+    {
+      "tokens": [
+        "battle",
+        "fantasy",
+        "final",
+        "planet",
+        "revelation",
+        "unveils",
+        "vii"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T01:35:00+00:00"
+    },
+    {
+      "tokens": [
+        "action",
+        "best",
+        "blade",
+        "phantom",
+        "wins",
+        "zero"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T01:36:00+00:00"
+    },
+    {
+      "tokens": [
+        "character",
+        "fantasy",
+        "final",
+        "hearts",
+        "in",
+        "iv",
+        "kingdom",
+        "sora",
+        "teams",
+        "up"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T01:41:00+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "at",
+        "haunted",
+        "hearts",
+        "kingdom",
+        "late",
+        "mansion",
+        "of",
+        "worlds",
+        "zootopia"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T01:44:00+00:00"
+    },
+    {
+      "tokens": [
+        "development",
+        "in",
+        "mikami",
+        "project",
+        "sanguis",
+        "shinji"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T01:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "amazon",
+        "fallout",
+        "premieres",
+        "season"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T01:49:00+00:00"
+    },
+    {
+      "tokens": [
+        "2039",
+        "35mm",
+        "authenticity",
+        "dark",
+        "film",
+        "footage",
+        "in",
+        "metro",
+        "onto",
+        "puts",
+        "real",
+        "scene"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T01:52:00+00:00"
+    },
+    {
+      "tokens": [
+        "007",
+        "arrives",
+        "cat",
+        "doja",
+        "in",
+        "is",
+        "light",
+        "mission"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-11T01:56:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "auto",
+        "best",
+        "grand",
+        "music",
+        "theft",
+        "wins"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T01:57:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "console",
+        "duskbloods",
+        "limited"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T02:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "18",
+        "duskbloods"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T02:04:00+00:00"
+    },
+    {
+      "tokens": [
+        "by",
+        "crystal",
+        "dynamics",
+        "legolas",
+        "lord",
+        "of",
+        "rings"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T02:06:00+00:00"
+    },
+    {
+      "tokens": [
+        "available",
+        "demo",
+        "effect",
+        "exodus",
+        "in",
+        "is",
+        "it",
+        "like",
+        "mass",
+        "play",
+        "right",
+        "to"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T02:08:30+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "date",
+        "duskbloods",
+        "finally",
+        "fromsoftware"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T02:09:30+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "exodus"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T02:10:00+00:00"
+    },
+    {
+      "tokens": [
+        "clutch",
+        "date",
+        "forza",
+        "horizon",
+        "led",
+        "racing",
+        "veterans"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T02:12:00+00:00"
+    },
+    {
+      "tokens": [
+        "20",
+        "at",
+        "god",
+        "laufey",
+        "of",
+        "war"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T02:20:00+00:00"
+    },
+    {
+      "tokens": [
+        "19",
+        "dlc",
+        "echoes",
+        "evil",
+        "of",
+        "requiem",
+        "resident",
+        "spencer"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T02:27:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "hit",
+        "in",
+        "run",
+        "simpsons",
+        "to"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T02:32:00+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "boycott",
+        "calls",
+        "co",
+        "creator",
+        "days",
+        "goose",
+        "jake",
+        "of",
+        "pass",
+        "pulling",
+        "strasser"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-11T02:34:00+00:00"
+    },
+    {
+      "tokens": [
+        "another",
+        "by",
+        "hazelight",
+        "in",
+        "it",
+        "takes",
+        "two"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T02:40:00+00:00"
+    },
+    {
+      "tokens": [
+        "combat",
+        "evolving",
+        "fallen",
+        "grapple",
+        "how",
+        "ii",
+        "is",
+        "lords",
+        "of",
+        "umbral"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-11T02:40:00+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "hollower",
+        "independent",
+        "mina",
+        "wins"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T02:41:00+00:00"
+    },
+    {
+      "tokens": [
+        "atlantis",
+        "croft",
+        "lara",
+        "legacy",
+        "newest",
+        "of",
+        "off",
+        "raider",
+        "tomb"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T02:47:10+00:00"
+    },
+    {
+      "tokens": [
+        "free",
+        "hit",
+        "palestine",
+        "second"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T02:49:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "27",
+        "4",
+        "back",
+        "blood"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T02:50:00+00:00"
+    },
+    {
+      "tokens": [
+        "activision",
+        "hit",
+        "just",
+        "run",
+        "simpsons"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-11T02:52:36+00:00"
+    },
+    {
+      "tokens": [
+        "2nd",
+        "arrives",
+        "beyond",
+        "on",
+        "realm",
+        "spyro"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-11T02:55:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "beyond",
+        "pass",
+        "realm",
+        "spyro",
+        "to"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T02:56:00+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "anyone",
+        "beyond",
+        "chonky",
+        "includes",
+        "is",
+        "open",
+        "orders",
+        "pre",
+        "realm",
+        "skin",
+        "spyro"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T02:56:10+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "dawn",
+        "nightmare",
+        "until",
+        "yoona"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-11T03:01:13+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "in",
+        "knights",
+        "multiplatform",
+        "of",
+        "old",
+        "republic",
+        "returns",
+        "star",
+        "wars"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T03:05:00+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "blood",
+        "dawnwalker",
+        "of",
+        "rpg",
+        "wins"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T03:06:00+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "14",
+        "beta",
+        "last",
+        "nakwon",
+        "paradise",
+        "test",
+        "to"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-11T03:08:30+00:00"
+    },
+    {
+      "tokens": [
+        "adventure",
+        "chants",
+        "in",
+        "myrrha",
+        "of",
+        "puzzle",
+        "sennaar",
+        "sil",
+        "universe"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-11T03:08:48+00:00"
+    },
+    {
+      "tokens": [
+        "screenshots",
+        "stars"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-11T03:09:49+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "another",
+        "everyone",
+        "getting",
+        "glimpse",
+        "is",
+        "of",
+        "persona",
+        "protagonist",
+        "re",
+        "sorry",
+        "you"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T03:10:00+00:00"
+    },
+    {
+      "tokens": [
+        "building",
+        "in",
+        "is",
+        "keanu",
+        "reeves"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T03:13:00+00:00"
+    },
+    {
+      "tokens": [
+        "city",
+        "cyberpunk",
+        "night",
+        "stories"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-11T03:13:52+00:00"
+    },
+    {
+      "tokens": [
+        "ace",
+        "attorney",
+        "brand",
+        "decade",
+        "getting",
+        "in",
+        "is",
+        "take"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T03:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "26th",
+        "6",
+        "7",
+        "fantasy",
+        "fighter",
+        "final",
+        "on",
+        "street",
+        "tifa",
+        "waterkicks"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T03:20:00+00:00"
+    },
+    {
+      "tokens": [
+        "armored",
+        "core",
+        "prisoner",
+        "vigil"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-11T03:22:15+00:00"
+    },
+    {
+      "tokens": [
+        "awaited",
+        "finally",
+        "in",
+        "judas",
+        "ken",
+        "levine",
+        "long",
+        "on"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T03:25:00+00:00"
+    },
+    {
+      "tokens": [
+        "collaboration",
+        "fantasy",
+        "final",
+        "honkai",
+        "rail",
+        "star",
+        "vii"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-11T03:28:15+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "in",
+        "judas"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T03:29:00+00:00"
+    },
+    {
+      "tokens": [
+        "beta",
+        "cinder",
+        "city",
+        "closed",
+        "test"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-11T03:29:06+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "dawn",
+        "gives",
+        "glimpse",
+        "horrors",
+        "in",
+        "latest",
+        "of",
+        "until",
+        "us"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T03:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "early",
+        "hunter",
+        "in",
+        "nazi",
+        "nekome"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-11T03:31:22+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "appearance",
+        "persona",
+        "protagonist",
+        "teased"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-11T03:33:54+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "alongside",
+        "forza",
+        "horizon",
+        "on",
+        "paradise",
+        "racers"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T03:35:00+00:00"
+    },
+    {
+      "tokens": [
+        "evil",
+        "in",
+        "resident",
+        "veronica"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-11T03:38:06+00:00"
+    },
+    {
+      "tokens": [
+        "brings",
+        "hit",
+        "multiplayer",
+        "not",
+        "on",
+        "or",
+        "player",
+        "ready",
+        "single",
+        "spin",
+        "warrants"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T03:40:00+00:00"
+    },
+    {
+      "tokens": [
+        "crossfire",
+        "in"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-11T03:40:10+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "action",
+        "adventure",
+        "dawnfire",
+        "fantasy",
+        "rpg"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-11T03:42:47+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "arrival",
+        "dawn",
+        "fresh",
+        "horror",
+        "makes",
+        "of",
+        "splash",
+        "tropical",
+        "until"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T03:43:40+00:00"
+    },
+    {
+      "tokens": [
+        "available",
+        "tau",
+        "warframe"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-11T03:47:10+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "27",
+        "3",
+        "injustice",
+        "to"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T03:52:00+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "an",
+        "date",
+        "injustice"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-11T03:53:53+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "appeared",
+        "at",
+        "but",
+        "ears",
+        "eyes",
+        "it",
+        "persona",
+        "than",
+        "treat"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T03:54:10+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "injustice",
+        "is",
+        "it",
+        "real"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T03:58:10+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "exclusive",
+        "is",
+        "it",
+        "knights",
+        "longer",
+        "no",
+        "of",
+        "old",
+        "republic",
+        "star",
+        "to"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-11T04:01:00+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "foe",
+        "friend",
+        "judas",
+        "or"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-11T04:03:34+00:00"
+    },
+    {
+      "tokens": [
+        "capcom",
+        "collectibles",
+        "superlatives"
+      ],
+      "source": "YouTube: Capcom USA",
+      "first_seen_utc": "2026-12-11T04:03:50+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "ace",
+        "attorney",
+        "chapter",
+        "next"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-11T04:04:51+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "classic",
+        "knights",
+        "of",
+        "old",
+        "republic",
+        "revitalises",
+        "rpg",
+        "star",
+        "wars"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T04:05:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "7",
+        "as",
+        "complete",
+        "gta",
+        "list",
+        "of",
+        "winners",
+        "wins",
+        "year"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-11T04:11:14+00:00"
+    },
+    {
+      "tokens": [
+        "guide",
+        "winners"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T04:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "capcom",
+        "development",
+        "in",
+        "is",
+        "phoenix",
+        "wright"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-11T04:15:17+00:00"
+    },
+    {
+      "tokens": [
+        "stage",
+        "tour"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-11T04:18:22+00:00"
+    },
+    {
+      "tokens": [
+        "affliction",
+        "crossfire",
+        "xenobot"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-11T04:18:22+00:00"
+    },
+    {
+      "tokens": [
+        "abyss",
+        "of",
+        "reprise",
+        "tales"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-11T04:18:22+00:00"
+    },
+    {
+      "tokens": [
+        "lior",
+        "lufona",
+        "nocturne"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-11T04:18:22+00:00"
+    },
+    {
+      "tokens": [
+        "ascendance",
+        "beta",
+        "hunter",
+        "monster",
+        "open",
+        "test",
+        "wilds"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-11T04:18:22+00:00"
+    },
+    {
+      "tokens": [
+        "announcements",
+        "okinawa",
+        "springfield",
+        "to"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-11T04:20:00+00:00"
+    },
+    {
+      "tokens": [
+        "how",
+        "poll",
+        "rate",
+        "you"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T04:20:00+00:00"
+    },
+    {
+      "tokens": [
+        "28",
+        "be",
+        "blades",
+        "fairy",
+        "on",
+        "released",
+        "sword",
+        "twin"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-11T04:26:27+00:00"
+    },
+    {
+      "tokens": [
+        "16",
+        "anniversary",
+        "broadcast",
+        "man",
+        "mega",
+        "special"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-11T04:32:12+00:00"
+    },
+    {
+      "tokens": [
+        "33",
+        "be",
+        "clair",
+        "concert",
+        "ever",
+        "expedition",
+        "finale",
+        "largest",
+        "obscur",
+        "tour"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-11T04:33:57+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "everything"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-11T04:34:51+00:00"
+    },
+    {
+      "tokens": [
+        "asia",
+        "downloads",
+        "store",
+        "top"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-11T04:44:32+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "round",
+        "up",
+        "what"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T04:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "32",
+        "highlights",
+        "to"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-11T05:08:13+00:00"
+    },
+    {
+      "tokens": [
+        "atomic",
+        "cube",
+        "heart",
+        "screenshots"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T06:47:00+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "101",
+        "32",
+        "9261",
+        "arc",
+        "driver",
+        "graphics",
+        "intel"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-11T08:19:33+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "at",
+        "eight",
+        "goty",
+        "gta",
+        "including",
+        "nine",
+        "nominations",
+        "of",
+        "wins"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-11T08:44:00+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "bioware",
+        "but",
+        "cancellation",
+        "closure",
+        "creates",
+        "devs",
+        "effect",
+        "exodus",
+        "fill",
+        "former",
+        "mass"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T09:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "10400",
+        "cl46",
+        "ddr5",
+        "desktop",
+        "memory",
+        "teamgroup"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-11T09:00:29+00:00"
+    },
+    {
+      "tokens": [
+        "evil",
+        "fragments",
+        "resident"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T09:24:00+00:00"
+    },
+    {
+      "tokens": [
+        "date",
+        "dual",
+        "in",
+        "man",
+        "mega",
+        "next",
+        "override",
+        "presentation",
+        "week"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T09:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "based",
+        "client",
+        "cpu",
+        "discord",
+        "lower",
+        "ram",
+        "rolls",
+        "rust",
+        "usage"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-11T09:48:55+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "bringing",
+        "chaos",
+        "co",
+        "in",
+        "is",
+        "it",
+        "op",
+        "takes",
+        "to",
+        "two"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T10:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "at",
+        "big",
+        "boycott",
+        "calls",
+        "developer",
+        "free",
+        "goose",
+        "on",
+        "palestine",
+        "stage",
+        "untitled"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T10:26:50+00:00"
+    },
+    {
+      "tokens": [
+        "5070",
+        "action",
+        "bundled",
+        "doctor",
+        "doom",
+        "figure",
+        "geforce",
+        "marvel",
+        "msi",
+        "rtx"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-11T10:40:01+00:00"
+    },
+    {
+      "tokens": [
+        "bill",
+        "calls",
+        "esa",
+        "extend",
+        "film",
+        "government",
+        "incentive",
+        "industry",
+        "on",
+        "production",
+        "proposed",
+        "tax"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-11T10:42:10+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "brief",
+        "in",
+        "off",
+        "persona",
+        "protagonist"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T11:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "3d",
+        "adventures",
+        "dev",
+        "is",
+        "n64",
+        "next",
+        "nostalgic",
+        "of",
+        "sea",
+        "stars",
+        "throwback",
+        "to"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T11:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "8",
+        "9",
+        "fixes",
+        "fps",
+        "frame",
+        "improves",
+        "issues",
+        "limiter",
+        "pacing",
+        "stable",
+        "steamos"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-11T11:40:48+00:00"
+    },
+    {
+      "tokens": [
+        "boxes",
+        "cake",
+        "delibird",
+        "event",
+        "gift",
+        "guide",
+        "mon",
+        "party",
+        "pok",
+        "pokopia",
+        "red",
+        "swap"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T11:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "2039",
+        "4",
+        "dead",
+        "hearts",
+        "kingdom",
+        "legolas",
+        "lord",
+        "metro",
+        "of",
+        "rings",
+        "rising",
+        "wreckoning"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-11T12:21:58+00:00"
+    },
+    {
+      "tokens": [
+        "23",
+        "4",
+        "8",
+        "film",
+        "honkai",
+        "rail",
+        "reel",
+        "star",
+        "traveler",
+        "update",
+        "version"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-11T12:30:13+00:00"
+    },
+    {
+      "tokens": [
+        "250",
+        "4k",
+        "5070",
+        "fantasy",
+        "final",
+        "gb",
+        "requires",
+        "revelation",
+        "rtx",
+        "specs",
+        "ssd",
+        "ti"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-11T12:41:14+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "22",
+        "4",
+        "embers",
+        "everbright",
+        "of",
+        "update",
+        "version",
+        "waves",
+        "wuthering"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-11T12:45:40+00:00"
+    },
+    {
+      "tokens": [
+        "20",
+        "buy",
+        "feature",
+        "in",
+        "ps",
+        "sale",
+        "store",
+        "to"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T13:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "dimensional",
+        "exd",
+        "extra",
+        "ps",
+        "vr2"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-11T13:00:37+00:00"
+    },
+    {
+      "tokens": [
+        "80",
+        "acorn",
+        "at",
+        "away",
+        "chris",
+        "co",
+        "computers",
+        "curry",
+        "founder",
+        "passes"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-11T13:08:00+00:00"
+    },
+    {
+      "tokens": [
+        "account",
+        "console",
+        "gta",
+        "how",
+        "on",
+        "or",
+        "own",
+        "plays",
+        "psn",
+        "second",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-11T13:23:34+00:00"
+    },
+    {
+      "tokens": [
+        "atlantis",
+        "be",
+        "is",
+        "legacy",
+        "much",
+        "of",
+        "raider",
+        "shaping",
+        "simple",
+        "than",
+        "to",
+        "tomb"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T13:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "16",
+        "balancing",
+        "grizzly",
+        "ii",
+        "introduces",
+        "load",
+        "passive",
+        "phanteks",
+        "pin",
+        "thermal",
+        "wireview"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-11T13:43:09+00:00"
+    },
+    {
+      "tokens": [
+        "28m",
+        "88m",
+        "assassination",
+        "hitman",
+        "lifetime",
+        "of",
+        "players",
+        "reaches",
+        "sold",
+        "surpasses",
+        "units",
+        "world"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-11T13:51:40+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "flat",
+        "free",
+        "human",
+        "update"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-11T14:00:30+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "podcast",
+        "yet"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-11T14:09:30+00:00"
+    },
+    {
+      "tokens": [
+        "007",
+        "aleph",
+        "crown",
+        "light",
+        "of"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-11T14:12:12+00:00"
+    },
+    {
+      "tokens": [
+        "editorial",
+        "laying",
+        "majority",
+        "network",
+        "of",
+        "off",
+        "pcgamesn",
+        "pocket",
+        "publisher",
+        "staff",
+        "tactics"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-11T14:14:00+00:00"
+    },
+    {
+      "tokens": [
+        "deluxe",
+        "detective",
+        "fans",
+        "gallery",
+        "golden",
+        "idol",
+        "irresistable",
+        "is",
+        "physical",
+        "saga"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T14:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "city",
+        "gta",
+        "in",
+        "modders",
+        "on",
+        "running",
+        "smartphone",
+        "vi",
+        "vice"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-11T14:44:44+00:00"
+    },
+    {
+      "tokens": [
+        "grant",
+        "led",
+        "majority",
+        "platform",
+        "program",
+        "studios",
+        "women"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-11T14:59:40+00:00"
+    },
+    {
+      "tokens": [
+        "14",
+        "18",
+        "next",
+        "on",
+        "to",
+        "week"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-11T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "be",
+        "can",
+        "detective",
+        "loaded",
+        "next",
+        "on",
+        "palace",
+        "pre",
+        "rpg",
+        "silver",
+        "week"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "big",
+        "biggest",
+        "gta",
+        "in",
+        "is",
+        "it",
+        "of",
+        "results",
+        "technically",
+        "winner",
+        "year"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T15:09:20+00:00"
+    },
+    {
+      "tokens": [
+        "144mb",
+        "4970k",
+        "9",
+        "appears",
+        "bfc",
+        "cache",
+        "competitor",
+        "core",
+        "geekbench",
+        "intel",
+        "on",
+        "ryzen"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-11T15:25:46+00:00"
+    },
+    {
+      "tokens": [
+        "ace",
+        "attorney",
+        "big",
+        "discounts",
+        "entire",
+        "fanatical",
+        "including",
+        "on",
+        "sale",
+        "started"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-11T15:26:08+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "bonus",
+        "harley",
+        "injustice",
+        "is",
+        "on",
+        "order",
+        "pre",
+        "quinn"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T15:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "in",
+        "party",
+        "softer",
+        "sony",
+        "still",
+        "takes",
+        "two",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "barbie",
+        "can",
+        "fix",
+        "nostalgia",
+        "past",
+        "pinkwashed",
+        "review",
+        "rewind"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "hollow",
+        "knight",
+        "of",
+        "sea",
+        "silksong",
+        "sorrow"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-11T16:00:15+00:00"
+    },
+    {
+      "tokens": [
+        "ark",
+        "dragontopia"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-11T16:00:26+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "developers",
+        "in",
+        "made",
+        "witcher"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-11T16:07:53+00:00"
+    },
+    {
+      "tokens": [
+        "aorus",
+        "gigabyte",
+        "intel",
+        "itx",
+        "lake",
+        "mini",
+        "motherboard",
+        "nova",
+        "pro",
+        "teases",
+        "z990i"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-11T16:15:22+00:00"
+    },
+    {
+      "tokens": [
+        "evo",
+        "fastest",
+        "gmktec",
+        "hands",
+        "igpu",
+        "intel",
+        "mini",
+        "on",
+        "t2"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-11T16:15:33+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "best",
+        "crowned",
+        "esport",
+        "league",
+        "legends",
+        "of"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-11T16:36:21+00:00"
+    },
+    {
+      "tokens": [
+        "atlantis",
+        "day",
+        "legacy",
+        "of",
+        "present",
+        "raider",
+        "storyline",
+        "tomb",
+        "tory"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T16:40:00+00:00"
+    },
+    {
+      "tokens": [
+        "8",
+        "asrock",
+        "atx",
+        "connectors",
+        "cpu",
+        "feature",
+        "motherboards",
+        "pin",
+        "power",
+        "three",
+        "z990"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-11T16:53:42+00:00"
+    },
+    {
+      "tokens": [
+        "ark",
+        "ascended",
+        "beyond",
+        "inside",
+        "survival"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-11T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "drop",
+        "hit",
+        "info",
+        "next",
+        "run",
+        "schedules",
+        "simpsons"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "auto",
+        "grand",
+        "of",
+        "share",
+        "theft",
+        "vi",
+        "week"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-11T17:00:32+00:00"
+    },
+    {
+      "tokens": [
+        "asked",
+        "but",
+        "comment",
+        "ign",
+        "it",
+        "kotor",
+        "no",
+        "on",
+        "pass",
+        "proba",
+        "response",
+        "saber"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-11T17:06:00+00:00"
+    },
+    {
+      "tokens": [
+        "format",
+        "in",
+        "lcs",
+        "lock",
+        "schedule"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-11T17:14:12+00:00"
+    },
+    {
+      "tokens": [
+        "automatically",
+        "claims",
+        "don",
+        "epic",
+        "free",
+        "made",
+        "so",
+        "someone",
+        "store",
+        "to",
+        "tool",
+        "you"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-11T17:31:28+00:00"
+    },
+    {
+      "tokens": [
+        "day",
+        "getting",
+        "knights",
+        "not",
+        "of",
+        "old",
+        "one",
+        "pass",
+        "republic",
+        "yet"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-11T17:47:44+00:00"
+    },
+    {
+      "tokens": [
+        "007",
+        "5",
+        "copies",
+        "light",
+        "million",
+        "sold"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T17:50:00+00:00"
+    },
+    {
+      "tokens": [
+        "16",
+        "access",
+        "early",
+        "humankind",
+        "ii",
+        "in",
+        "on"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T17:55:00+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "windblown"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T17:56:00+00:00"
+    },
+    {
+      "tokens": [
+        "animal",
+        "community",
+        "competitive",
+        "how",
+        "inspired",
+        "mode",
+        "royale",
+        "super",
+        "tournaments"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-11T18:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "dazzling",
+        "decorations",
+        "diva",
+        "impressions",
+        "me",
+        "mon",
+        "pok",
+        "pokopia",
+        "turned"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T18:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "available",
+        "bioshock",
+        "collection",
+        "legacy"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-11T18:00:18+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "2077",
+        "bring",
+        "cyberpunk",
+        "day",
+        "it",
+        "modders",
+        "nvidia",
+        "reflex",
+        "to",
+        "took",
+        "years"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-11T18:15:41+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "backgrounds",
+        "bloom",
+        "by",
+        "inspired",
+        "is",
+        "microsoft",
+        "original",
+        "wallpaper",
+        "windows"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-11T18:23:00+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "5",
+        "alamo",
+        "at",
+        "collectible",
+        "drafthouse",
+        "event",
+        "exclusive",
+        "food",
+        "free",
+        "glass",
+        "heaven"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-11T18:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "asphalt",
+        "shine",
+        "spotlight",
+        "tmnt",
+        "under"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-11T18:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "best",
+        "poll",
+        "what"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T18:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "16",
+        "witchfire"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T18:35:00+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "double",
+        "phasmophobia",
+        "start",
+        "weekends",
+        "xp"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-11T18:52:50+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "8",
+        "marvel",
+        "rivals",
+        "season",
+        "update"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T18:55:00+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "completely",
+        "despite",
+        "evil",
+        "nominations",
+        "requiem",
+        "resident",
+        "shut",
+        "six"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-11T19:04:13+00:00"
+    },
+    {
+      "tokens": [
+        "card",
+        "dueler",
+        "fi",
+        "sci",
+        "sundown",
+        "western"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T19:21:00+00:00"
+    },
+    {
+      "tokens": [
+        "esports",
+        "fame",
+        "hall",
+        "league",
+        "of",
+        "rocket"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-11T19:24:24+00:00"
+    },
+    {
+      "tokens": [
+        "cast",
+        "tankrat",
+        "voice"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T19:44:00+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "resort",
+        "simulator"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-11T19:45:55+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "1280",
+        "answers",
+        "connections",
+        "hints",
+        "nyt",
+        "saturday",
+        "today"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-11T19:47:55+00:00"
+    },
+    {
+      "tokens": [
+        "big",
+        "boycott",
+        "creators",
+        "human",
+        "microsoft",
+        "responds",
+        "rights",
+        "seriously",
+        "take",
+        "to",
+        "walk",
+        "we"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-11T20:00:50+00:00"
+    },
+    {
+      "tokens": [
+        "attack",
+        "cyber",
+        "data",
+        "during",
+        "fnatic",
+        "personal",
+        "recent",
+        "stolen"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-11T20:05:35+00:00"
+    },
+    {
+      "tokens": [
+        "ambient",
+        "global",
+        "illumination",
+        "legend",
+        "ocarina",
+        "occlusion",
+        "of",
+        "ray",
+        "reflections",
+        "shadows",
+        "sun",
+        "supports"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-11T20:10:25+00:00"
+    },
+    {
+      "tokens": [
+        "ali",
+        "by",
+        "devs",
+        "down",
+        "fortnite",
+        "infinite",
+        "scam",
+        "taken",
+        "token"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-11T20:24:27+00:00"
+    },
+    {
+      "tokens": [
+        "banks",
+        "brave",
+        "expedition",
+        "flooded",
+        "gallipoli",
+        "hanna",
+        "in",
+        "of",
+        "tigris"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-11T20:30:00+00:00"
+    }
+  ],
+  "updated_utc": "2026-12-11T20:31:01.518892+00:00"
 }
