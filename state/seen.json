@@ -1,5 +1,40 @@
 {
   "seen": {
+    "9db4d76ded90795d7608": "2026-12-11T01:00:00+00:00",
+    "d8fdc2f8a172fa9fdcb3": "2026-12-11T00:58:00+00:00",
+    "ec4f891705426c951e5a": "2026-12-11T00:57:00+00:00",
+    "37afe4bbde28415ff614": "2026-12-11T00:56:00+00:00",
+    "3e8dba8756c44b2faec8": "2026-12-11T00:54:40+00:00",
+    "e2b3b255ec521bf8a220": "2026-12-11T00:54:00+00:00",
+    "619cead35fe4439b7fb5": "2026-12-11T00:54:00+00:00",
+    "c79ff033c855179dfbef": "2026-12-11T00:53:00+00:00",
+    "a7642c98af02f3263fa9": "2026-12-11T00:52:00+00:00",
+    "b735203b0b3f2f543624": "2026-12-11T00:51:00+00:00",
+    "32ebaf60ee68bd620a95": "2026-12-11T00:50:00+00:00",
+    "cb10ee7ab5502b097593": "2026-12-11T00:50:00+00:00",
+    "e8f713eccee6f8511b1f": "2026-12-11T00:49:00+00:00",
+    "24239d8ccc62826496d0": "2026-12-11T00:46:00+00:00",
+    "d6e6de8f353e46138f8f": "2026-12-11T00:45:31+00:00",
+    "d53170f9a7b3d83f1c8b": "2026-12-11T00:45:00+00:00",
+    "5f49830533e08348b030": "2026-12-11T00:45:00+00:00",
+    "e945ccf3fc7c208b57ab": "2026-12-11T00:44:00+00:00",
+    "56728ca3c9c318016764": "2026-12-11T00:43:00+00:00",
+    "daa9c5063c87f113c27a": "2026-12-11T00:42:00+00:00",
+    "d9fbc13aa43118130672": "2026-12-11T00:42:00+00:00",
+    "04cd6d3fb195ccdc6c2c": "2026-12-11T00:41:24+00:00",
+    "aa943f92f914e882dec9": "2026-12-11T00:41:24+00:00",
+    "62d10de387dd754a1652": "2026-12-11T00:40:00+00:00",
+    "7d91c464a45e971ea004": "2026-12-11T00:39:00+00:00",
+    "3a29d8f706f8fda52123": "2026-12-11T00:38:00+00:00",
+    "e3da0c991a3ef580e593": "2026-12-11T00:36:00+00:00",
+    "4ebfde5938f7d6d78501": "2026-12-11T00:35:41+00:00",
+    "40c64b95c0ec238492a4": "2026-12-11T00:35:00+00:00",
+    "5e5c31bc4685bb7d0606": "2026-12-11T00:35:00+00:00",
+    "9ee6e2a89c5d41330c6b": "2026-12-11T00:34:00+00:00",
+    "cd3c32556aaa5222a15f": "2026-12-11T00:33:00+00:00",
+    "41bf67a304ca392ddab1": "2026-12-11T00:32:47+00:00",
+    "e8b9946d5a18d7d92248": "2026-12-11T00:32:00+00:00",
+    "66024b085efff22c0f15": "2026-12-11T00:31:52+00:00",
     "dc5a062a0a17abad8670": "2026-12-11T00:30:00+00:00",
     "14d245f85590e569e338": "2026-12-11T00:26:00+00:00",
     "7d2506f9ba2b089e399a": "2026-12-11T00:20:00+00:00",
@@ -1798,18 +1833,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "stranger-than-heaven-goes-gold",
-      "summary": "RGG Studio's Stranger Than Heaven goes gold ahead of January 15 launch",
-      "source": "Push Square",
-      "sent_utc": "2026-12-09T13:31:15.525019+00:00"
-    },
-    {
-      "topic": "spyro-a-realm-beyond-leak-billbil-kun",
-      "summary": "Insider billbil-kun leaks Spyro: A Realm Beyond details",
-      "source": "Bluesky: billbil-kun",
-      "sent_utc": "2026-12-09T14:01:25.379146+00:00"
-    },
-    {
       "topic": "dokev-new-gameplay-december-16",
       "summary": "New DokeV gameplay premiering on December 16",
       "source": "Bluesky: Gematsu",
@@ -2156,6 +2179,18 @@
       "summary": "Everything announced at The Game Awards 2026 event",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-10T23:30:57.004196+00:00"
+    },
+    {
+      "topic": "gta-6-loses-metacritic-top-spot",
+      "summary": "GTA 6 loses Metacritic top spot to Ocarina of Time",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-11T01:01:01.518106+00:00"
+    },
+    {
+      "topic": "monster-hunter-wilds-ascendance-open-beta",
+      "summary": "Monster Hunter Wilds Ascendance open beta announced",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-11T01:01:01.518106+00:00"
     }
   ],
   "reminded_events": {
@@ -2165,5 +2200,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T00:31:09.420740+00:00"
+  "updated_utc": "2026-12-11T01:01:01.979179+00:00"
 }
