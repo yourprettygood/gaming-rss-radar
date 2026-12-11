@@ -1,5 +1,11 @@
 {
   "seen": {
+    "30515cb0c76d89390cde": "2026-12-11T17:00:00+00:00",
+    "b681792e7e057acca43a": "2026-12-11T16:53:42+00:00",
+    "d8d436617cf831adc4d7": "2026-12-11T16:40:00+00:00",
+    "b605104f390a2ca7ae64": "2026-12-11T16:36:21+00:00",
+    "33b07fd23f7b53bb6876": "2026-12-11T16:30:00+00:00",
+    "172a59befbe5f34402e9": "2026-12-11T16:28:05+00:00",
     "8bd0207c7b036a557645": "2026-12-11T16:15:33+00:00",
     "ddb6f33e4d189a04459a": "2026-12-11T16:15:22+00:00",
     "e0594670ef40826ce41a": "2026-12-11T16:11:00+00:00",
@@ -2315,12 +2321,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "witcher-4-lady-gaga-gameplay-trailer",
-      "summary": "Witcher 4 trailer features Geralt and Lady Gaga",
-      "source": "Bluesky: Shinobi602",
-      "sent_utc": "2026-12-11T01:30:57.927468+00:00"
-    },
-    {
       "topic": "bioshock-remake-memento-mori-announced",
       "summary": "2K Games announces BioShock Remake and Memento Mori",
       "source": "DSOGaming",
@@ -2673,6 +2673,12 @@
       "summary": "CD Projekt Red confirms Witcher 4 trailer was created in-game",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-11T16:31:09.523728+00:00"
+    },
+    {
+      "topic": "resident-evil-requiem-echoes-of-spencer-trailer",
+      "summary": "New Resident Evil Requiem prequel announced for Xbox",
+      "source": "YouTube: Xbox",
+      "sent_utc": "2026-12-11T17:02:08.127776+00:00"
     }
   ],
   "reminded_events": {
@@ -2682,5 +2688,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T16:31:10.087858+00:00"
+  "updated_utc": "2026-12-11T17:02:08.438260+00:00"
 }
