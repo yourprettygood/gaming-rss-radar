@@ -1,6 +1,14 @@
 {
   "seen": {
+    "1455147dbe1c7318dadd": "2026-12-11T19:53:00+00:00",
+    "d8a2f6b435eb8c859524": "2026-12-11T19:49:03+00:00",
+    "4c46af86208b7b703714": "2026-12-11T19:48:00+00:00",
+    "25a0c3f0a670e8807dba": "2026-12-11T19:47:55+00:00",
+    "f9bfbe4fe140f33de79f": "2026-12-11T19:45:55+00:00",
+    "4f44603afa4870e591ca": "2026-12-11T19:44:00+00:00",
+    "6ce02f90fc3c190c6595": "2026-12-11T19:37:00+00:00",
     "5d37b9a22fb78286ca27": "2026-12-11T19:30:00+00:00",
+    "44a9ba2c5eded45bfff2": "2026-12-11T19:30:00+00:00",
     "6001b37e527b68ad8965": "2026-12-11T19:24:24+00:00",
     "48b69559278cdf51bea1": "2026-12-11T19:21:00+00:00",
     "6ba290d76ed325ddfff4": "2026-12-11T19:05:00+00:00",
@@ -205,6 +213,7 @@
     "c6284be8351e2d018477": "2026-12-11T04:01:00+00:00",
     "b90b653b77e1d413c357": "2026-12-11T04:01:00+00:00",
     "954ad32563bbec1bfaf2": "2026-12-11T04:00:57+00:00",
+    "8d25f2fa3ec38ca2e40e": "2026-12-11T04:00:55+00:00",
     "b137a473ad4237574a7d": "2026-12-11T04:00:00+00:00",
     "bf66ba873470eedbcbcc": "2026-12-11T03:58:10+00:00",
     "bb4eb78f6b0b22c24a77": "2026-12-11T03:58:00+00:00",
@@ -257,6 +266,7 @@
     "a64364f4d20a5abdf836": "2026-12-11T03:30:30+00:00",
     "93519c8c950e3cf09d7a": "2026-12-11T03:30:00+00:00",
     "0b674eade175a7e0e35e": "2026-12-11T03:29:42+00:00",
+    "77d4af84e508aee9dfdc": "2026-12-11T03:29:06+00:00",
     "c2291b58f99db36c9640": "2026-12-11T03:29:00+00:00",
     "dd204f9fd5781af019e2": "2026-12-11T03:29:00+00:00",
     "313110f437cfcc583bb9": "2026-12-11T03:28:37+00:00",
@@ -2362,18 +2372,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "dead-rising-wreckoning-announced-2028",
-      "summary": "Dead Rising Wreckoning announced for multiplatform",
-      "source": "Bluesky: Shinobi602",
-      "sent_utc": "2026-12-11T02:01:08.327652+00:00"
-    },
-    {
-      "topic": "lord-of-the-rings-legolas-crystal-dynamics",
-      "summary": "The Lord of the Rings Legolas announced at TGA 2026",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-11T02:31:05.471750+00:00"
-    },
-    {
       "topic": "fromsoftware-duskbloods-switch-2-release-date",
       "summary": "The Duskbloods by FromSoftware launches March 18 on Switch 2",
       "source": "Eurogamer",
@@ -2720,6 +2718,18 @@
       "summary": "Resident Evil Requiem shut out at TGA 2026 while GTA 6 wins 8",
       "source": "MP1st",
       "sent_utc": "2026-12-11T19:31:18.237793+00:00"
+    },
+    {
+      "topic": "metro-2039-tga-trailer",
+      "summary": "Metro 2039 announced with a Game Awards 2026 trailer",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-11T20:01:14.179062+00:00"
+    },
+    {
+      "topic": "forza-horizon-6-racers-paradise-expansion",
+      "summary": "Forza Horizon 6 expansion Racers Paradise announced",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-11T20:01:14.179062+00:00"
     }
   ],
   "reminded_events": {
@@ -2729,5 +2739,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T19:31:18.784126+00:00"
+  "updated_utc": "2026-12-11T20:01:14.498530+00:00"
 }
