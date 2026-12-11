@@ -1,5 +1,15 @@
 {
   "seen": {
+    "216ac32360b8b9e224b7": "2026-12-11T04:56:00+00:00",
+    "6d9b076b23dd560d63bf": "2026-12-11T04:51:00+00:00",
+    "408d5aa669978d7fada5": "2026-12-11T04:51:00+00:00",
+    "b4717f8ed5fc11208b4c": "2026-12-11T04:45:00+00:00",
+    "bacccf4099a6236b75f7": "2026-12-11T04:44:32+00:00",
+    "e7fd38952bc6fafd63ac": "2026-12-11T04:42:00+00:00",
+    "d4c8ef5ad36f5021b523": "2026-12-11T04:38:00+00:00",
+    "f732f89401497550533d": "2026-12-11T04:34:51+00:00",
+    "a2183708dd2260c285ca": "2026-12-11T04:33:57+00:00",
+    "cac6aa0b4dccd88ea889": "2026-12-11T04:32:17+00:00",
     "57c764fb16f538a0b4b3": "2026-12-11T04:26:27+00:00",
     "1eb35b7ce10ba4b8bdba": "2026-12-11T04:20:00+00:00",
     "2c244e8047ebc838788f": "2026-12-11T04:20:00+00:00",
@@ -18,6 +28,7 @@
     "0c2963c971a264cc5a13": "2026-12-11T04:18:09+00:00",
     "86c81a76a13caee66f33": "2026-12-11T04:18:09+00:00",
     "7598d90978c4d9fa1a52": "2026-12-11T04:18:09+00:00",
+    "720ea06c463b5c0abcfb": "2026-12-11T04:18:09+00:00",
     "080335fb0cc84b7e0d2c": "2026-12-11T04:18:00+00:00",
     "9788c386ee157883cc2b": "2026-12-11T04:16:48+00:00",
     "1eb5d5e524caf7265db1": "2026-12-11T04:15:17+00:00",
@@ -34,6 +45,7 @@
     "0a139cf65dc7151eb6b3": "2026-12-11T04:11:00+00:00",
     "c48a0755edb2a9692574": "2026-12-11T04:10:03+00:00",
     "6d52ef3050c6576929ad": "2026-12-11T04:10:00+00:00",
+    "0a696e7f8c26ac76d9aa": "2026-12-11T04:10:00+00:00",
     "249c7e3d9c26999f4b5f": "2026-12-11T04:07:00+00:00",
     "46db56f97ae46e2e42e8": "2026-12-11T04:05:17+00:00",
     "d046adeddf4a7c916b1d": "2026-12-11T04:05:00+00:00",
@@ -75,19 +87,24 @@
     "a69bb5f75891ee3c1741": "2026-12-11T03:40:26+00:00",
     "50d0271c8ad4f5c1bc0b": "2026-12-11T03:40:10+00:00",
     "86f43e3427a163846e57": "2026-12-11T03:40:00+00:00",
+    "0f6f3bb1b812dafde56a": "2026-12-11T03:40:00+00:00",
     "113f33c7952c52da1a29": "2026-12-11T03:39:00+00:00",
+    "7e3cbc7e13b62a0050d2": "2026-12-11T03:38:06+00:00",
     "e6d5fdba2448dc840783": "2026-12-11T03:38:00+00:00",
     "890dde605d3f83ff94f7": "2026-12-11T03:38:00+00:00",
     "f6bdd8b936ee76c56805": "2026-12-11T03:36:00+00:00",
     "d0dba705494545006dd3": "2026-12-11T03:35:18+00:00",
     "d1150b0b7d1f2945fd84": "2026-12-11T03:35:00+00:00",
+    "95956e35d5842d27f625": "2026-12-11T03:35:00+00:00",
     "3e7ec0c8abf34eee6d23": "2026-12-11T03:34:00+00:00",
+    "ee85577840bf0fb396eb": "2026-12-11T03:33:54+00:00",
     "6faea35a272a55c600f3": "2026-12-11T03:33:00+00:00",
     "a170a631577171ed709a": "2026-12-11T03:31:58+00:00",
     "81d2c69d773688e8e6be": "2026-12-11T03:31:55+00:00",
     "620ee95be81bea3a3ae7": "2026-12-11T03:31:20+00:00",
     "5937b81b6868aac46df7": "2026-12-11T03:31:00+00:00",
     "a64364f4d20a5abdf836": "2026-12-11T03:30:30+00:00",
+    "93519c8c950e3cf09d7a": "2026-12-11T03:30:00+00:00",
     "0b674eade175a7e0e35e": "2026-12-11T03:29:42+00:00",
     "c2291b58f99db36c9640": "2026-12-11T03:29:00+00:00",
     "dd204f9fd5781af019e2": "2026-12-11T03:29:00+00:00",
@@ -97,6 +114,7 @@
     "455aaf63676cc273ca3f": "2026-12-11T03:26:30+00:00",
     "f88c4e3162608d514427": "2026-12-11T03:26:00+00:00",
     "928226030cee26461a06": "2026-12-11T03:25:33+00:00",
+    "2fa7d1a0676d35e0aa53": "2026-12-11T03:25:00+00:00",
     "0cd8b27def301c5fef3e": "2026-12-11T03:24:00+00:00",
     "2c744b6ac71cb9a66a65": "2026-12-11T03:23:00+00:00",
     "d338080b303ccd296d86": "2026-12-11T03:22:15+00:00",
@@ -143,6 +161,7 @@
     "f4752b46250bb9a1c3d4": "2026-12-11T02:53:07+00:00",
     "70630f9ceb9564ac5f56": "2026-12-11T02:53:00+00:00",
     "4dee59ccd534e79364b4": "2026-12-11T02:52:36+00:00",
+    "1a02b85c595b204518a5": "2026-12-11T02:52:06+00:00",
     "fb1b7255db333781c43a": "2026-12-11T02:51:49+00:00",
     "9feb449e1c658b12e8fd": "2026-12-11T02:50:00+00:00",
     "445a898cdc871a3bda74": "2026-12-11T02:50:00+00:00",
@@ -2181,30 +2200,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "simpsons-hit-and-run-remake-trailer-registered",
-      "summary": "Simpsons Hit and Run remake trailer registered online",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-10T10:31:04.737400+00:00"
-    },
-    {
-      "topic": "god-of-war-ps3-remasters-unofficial-pc-ports",
-      "summary": "Unofficial native PC ports released for classic God of War PS3 remasters",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-10T11:01:31.820808+00:00"
-    },
-    {
-      "topic": "kingdom-hearts-4-marvel-rivals-tga-trailers-registered",
-      "summary": "Disney registers trailers for Kingdom Hearts 4 and Marvel Rivals ahead of TGA",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-10T11:01:31.820808+00:00"
-    },
-    {
-      "topic": "nvidia-restarting-rtx-3070-ti-production",
-      "summary": "NVIDIA reportedly restarting production of GeForce RTX 3070 Ti",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-10T11:31:11.991056+00:00"
-    },
-    {
       "topic": "saudi-arabia-pif-merging-ea-savvy-games",
       "summary": "Saudi Arabia PIF nearing deal to merge EA",
       "source": "GamesIndustry.biz",
@@ -2539,6 +2534,30 @@
       "summary": "Monster Hunter Wilds Ascendance Open Beta announced for PS5",
       "source": "YouTube: PlayStation",
       "sent_utc": "2026-12-11T04:30:58.358762+00:00"
+    },
+    {
+      "topic": "resident-evil-veronica-fall-2027",
+      "summary": "Resident Evil Code Veronica remake launches fall 2027",
+      "source": "Gematsu",
+      "sent_utc": "2026-12-11T05:01:36.043367+00:00"
+    },
+    {
+      "topic": "persona-6-protagonist-appearance-teased",
+      "summary": "ATLUS teases Persona 6 protagonist appearance at TGA",
+      "source": "Gematsu",
+      "sent_utc": "2026-12-11T05:01:36.043367+00:00"
+    },
+    {
+      "topic": "atomic-heart-the-cube-gameplay",
+      "summary": "Atomic Heart The Cube gameplay reveal trailer released",
+      "source": "YouTube: PlayStation",
+      "sent_utc": "2026-12-11T05:01:36.043367+00:00"
+    },
+    {
+      "topic": "secret-level-season-2-teaser",
+      "summary": "Secret Level Season 2 teaser reveals 10 episodes",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-11T05:01:36.043367+00:00"
     }
   ],
   "reminded_events": {
@@ -2548,5 +2567,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T04:30:59.261883+00:00"
+  "updated_utc": "2026-12-11T05:01:36.367265+00:00"
 }
