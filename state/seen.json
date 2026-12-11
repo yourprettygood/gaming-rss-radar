@@ -1,14 +1,60 @@
 {
   "seen": {
+    "954ad32563bbec1bfaf2": "2026-12-11T04:00:57+00:00",
+    "b137a473ad4237574a7d": "2026-12-11T04:00:00+00:00",
+    "bf66ba873470eedbcbcc": "2026-12-11T03:58:10+00:00",
+    "bb4eb78f6b0b22c24a77": "2026-12-11T03:58:00+00:00",
+    "b7c83a6d091b9ff813fd": "2026-12-11T03:58:00+00:00",
+    "d483502eb439ac5473d0": "2026-12-11T03:57:46+00:00",
+    "93a520049e611b4e8328": "2026-12-11T03:55:00+00:00",
+    "e30eb851c771d6c8463a": "2026-12-11T03:54:10+00:00",
+    "62596b9466908c29c9b7": "2026-12-11T03:53:53+00:00",
+    "e512d2f7cf2579d0b83d": "2026-12-11T03:53:40+00:00",
+    "2906fe0dbd03050d7b5d": "2026-12-11T03:52:00+00:00",
+    "2d3d62c9d4c306a3283e": "2026-12-11T03:52:00+00:00",
+    "742f32b2bff2cfa32532": "2026-12-11T03:50:00+00:00",
+    "359ef0fe2047877e2dd0": "2026-12-11T03:47:59+00:00",
+    "7f366022dbd365412a40": "2026-12-11T03:47:10+00:00",
+    "e78938f1b876ff59ddea": "2026-12-11T03:46:00+00:00",
+    "b71bb743845400dc7751": "2026-12-11T03:45:30+00:00",
+    "df6291954edd87beca10": "2026-12-11T03:45:00+00:00",
+    "cd41ad90b88839cac5e2": "2026-12-11T03:44:13+00:00",
+    "fa4d369b92b68943e67c": "2026-12-11T03:43:40+00:00",
+    "28b6f9a1b986f9cc3d6d": "2026-12-11T03:43:16+00:00",
+    "7329404ec10554ece9dc": "2026-12-11T03:42:56+00:00",
+    "2b7a6e513bc4a9fa9ef1": "2026-12-11T03:42:36+00:00",
+    "af075b575820c19338dc": "2026-12-11T03:42:16+00:00",
+    "163638313bd70dd547dd": "2026-12-11T03:42:00+00:00",
+    "36d8a1e892faf0ec0319": "2026-12-11T03:41:00+00:00",
+    "685079026c37c11f00a3": "2026-12-11T03:40:45+00:00",
+    "a69bb5f75891ee3c1741": "2026-12-11T03:40:26+00:00",
+    "50d0271c8ad4f5c1bc0b": "2026-12-11T03:40:10+00:00",
+    "86f43e3427a163846e57": "2026-12-11T03:40:00+00:00",
+    "113f33c7952c52da1a29": "2026-12-11T03:39:00+00:00",
+    "e6d5fdba2448dc840783": "2026-12-11T03:38:00+00:00",
+    "890dde605d3f83ff94f7": "2026-12-11T03:38:00+00:00",
+    "f6bdd8b936ee76c56805": "2026-12-11T03:36:00+00:00",
+    "d0dba705494545006dd3": "2026-12-11T03:35:18+00:00",
+    "d1150b0b7d1f2945fd84": "2026-12-11T03:35:00+00:00",
+    "3e7ec0c8abf34eee6d23": "2026-12-11T03:34:00+00:00",
+    "6faea35a272a55c600f3": "2026-12-11T03:33:00+00:00",
+    "a170a631577171ed709a": "2026-12-11T03:31:58+00:00",
+    "81d2c69d773688e8e6be": "2026-12-11T03:31:55+00:00",
+    "620ee95be81bea3a3ae7": "2026-12-11T03:31:20+00:00",
+    "5937b81b6868aac46df7": "2026-12-11T03:31:00+00:00",
+    "a64364f4d20a5abdf836": "2026-12-11T03:30:30+00:00",
     "0b674eade175a7e0e35e": "2026-12-11T03:29:42+00:00",
     "c2291b58f99db36c9640": "2026-12-11T03:29:00+00:00",
     "dd204f9fd5781af019e2": "2026-12-11T03:29:00+00:00",
+    "313110f437cfcc583bb9": "2026-12-11T03:28:37+00:00",
     "2eccfbc4d78dfe8c3909": "2026-12-11T03:28:35+00:00",
     "5eba944d382adca8a5d6": "2026-12-11T03:27:00+00:00",
+    "455aaf63676cc273ca3f": "2026-12-11T03:26:30+00:00",
     "f88c4e3162608d514427": "2026-12-11T03:26:00+00:00",
     "928226030cee26461a06": "2026-12-11T03:25:33+00:00",
     "0cd8b27def301c5fef3e": "2026-12-11T03:24:00+00:00",
     "2c744b6ac71cb9a66a65": "2026-12-11T03:23:00+00:00",
+    "d338080b303ccd296d86": "2026-12-11T03:22:15+00:00",
     "96bd166c32681d42ecda": "2026-12-11T03:17:00+00:00",
     "51785455b95092c63edd": "2026-12-11T03:17:00+00:00",
     "e40f4effe8bdd3ae9d99": "2026-12-11T03:16:12+00:00",
@@ -29,6 +75,7 @@
     "74d041ea2dbce01cd7ec": "2026-12-11T03:01:19+00:00",
     "fb0d399b1ee869e42dff": "2026-12-11T03:01:00+00:00",
     "039227bb57700f78dae8": "2026-12-11T03:00:00+00:00",
+    "22994748cc1c65356b04": "2026-12-11T03:00:00+00:00",
     "ecc87253e6871069d199": "2026-12-11T02:59:00+00:00",
     "42c63062477ed314d895": "2026-12-11T02:57:45+00:00",
     "5b9858f528f466e860e7": "2026-12-11T02:56:27+00:00",
@@ -43,11 +90,13 @@
     "b3b5074ab82c371d2e99": "2026-12-11T02:55:00+00:00",
     "bf0034b2bb6a739225c1": "2026-12-11T02:55:00+00:00",
     "e2895c1db8a96aa19599": "2026-12-11T02:55:00+00:00",
+    "df1323489c1f3657e565": "2026-12-11T02:55:00+00:00",
     "f4752b46250bb9a1c3d4": "2026-12-11T02:53:07+00:00",
     "70630f9ceb9564ac5f56": "2026-12-11T02:53:00+00:00",
     "4dee59ccd534e79364b4": "2026-12-11T02:52:36+00:00",
     "fb1b7255db333781c43a": "2026-12-11T02:51:49+00:00",
     "9feb449e1c658b12e8fd": "2026-12-11T02:50:00+00:00",
+    "445a898cdc871a3bda74": "2026-12-11T02:50:00+00:00",
     "9683b91c844012c42d80": "2026-12-11T02:49:04+00:00",
     "2ba9b27b5a095aab531f": "2026-12-11T02:49:00+00:00",
     "c6ccc2327b1414787b3d": "2026-12-11T02:48:38+00:00",
@@ -143,6 +192,7 @@
     "e107884e333d3bfbe10f": "2026-12-11T02:07:40+00:00",
     "c6fa84f0b1e65a901651": "2026-12-11T02:06:23+00:00",
     "d29c43c89736deceafc7": "2026-12-11T02:06:00+00:00",
+    "3044c4ff28ca338f9984": "2026-12-11T02:05:44+00:00",
     "036227d8d5d28fa86e18": "2026-12-11T02:05:34+00:00",
     "4af964bdaac9751a7029": "2026-12-11T02:05:00+00:00",
     "519fae74587736607a5f": "2026-12-11T02:05:00+00:00",
@@ -2080,36 +2130,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "untitled-goose-game-removed-xbox-bds-boycott",
-      "summary": "Untitled Goose Game removed from Xbox store for BDS boycott",
-      "source": "Bluesky: Tom Warren",
-      "sent_utc": "2026-12-10T04:01:09.107758+00:00"
-    },
-    {
-      "topic": "disney-ip-game-trailers-registered-eidr-tga",
-      "summary": "Disney IP game trailers registered in EIDR for TGA 2026",
-      "source": "Gematsu",
-      "sent_utc": "2026-12-10T05:30:53.087118+00:00"
-    },
-    {
-      "topic": "star-wars-knights-of-the-old-republic-remake-xbox-page-leak",
-      "summary": "Star Wars KOTOR Remake Xbox store page leaks",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-10T05:56:29.548967+00:00"
-    },
-    {
-      "topic": "kotor-remake-trailer-leak-game-pass-launch",
-      "summary": "KOTOR Remake trailer leaks online revealing day-one Game Pass launch",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-10T08:31:12.549635+00:00"
-    },
-    {
-      "topic": "fake-ryzen-7-9800x3d-amazon-scam",
-      "summary": "Amazon buyer receives fake Ryzen 7 9800X3D with rotated IHS",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-10T09:01:02.241684+00:00"
-    },
-    {
       "topic": "kotor-remake-trailer-leak-game-pass-launch",
       "summary": "Leaked KOTOR Remake trailer confirms Xbox Game Pass launch",
       "source": "VideoCardz",
@@ -2438,6 +2458,36 @@
       "summary": "Exodus sci-fi RPG demo shadow dropped on all platforms",
       "source": "Eurogamer",
       "sent_utc": "2026-12-11T03:31:01.995955+00:00"
+    },
+    {
+      "topic": "injustice-3-officially-announced-2027",
+      "summary": "Injustice 3 officially announced for April 2027",
+      "source": "Bluesky: Shinobi602",
+      "sent_utc": "2026-12-11T04:01:24.155510+00:00"
+    },
+    {
+      "topic": "kotor-remake-re-revealed-tga",
+      "summary": "KOTOR remake re-revealed with new details",
+      "source": "Bluesky: Shinobi602",
+      "sent_utc": "2026-12-11T04:01:24.155510+00:00"
+    },
+    {
+      "topic": "armored-core-prisoners-vigil-announced",
+      "summary": "FromSoftware announces Armored Core Prisoner's Vigil",
+      "source": "YouTube: FromSoftware",
+      "sent_utc": "2026-12-11T04:01:24.155510+00:00"
+    },
+    {
+      "topic": "resident-evil-veronica-fall-2027",
+      "summary": "Resident Evil Veronica remake coming Fall 2027",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-11T04:01:24.155510+00:00"
+    },
+    {
+      "topic": "judas-2027-gameplay-trailer",
+      "summary": "Ken Levine's Judas gets 2027 release window and trailer",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-11T04:01:24.155510+00:00"
     }
   ],
   "reminded_events": {
@@ -2447,5 +2497,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T03:31:02.721324+00:00"
+  "updated_utc": "2026-12-11T04:01:24.702925+00:00"
 }
