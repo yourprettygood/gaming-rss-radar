@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """
-First-Source Gaming & Tech RSS Radar (v2.5)
+First-Source Gaming & Tech RSS Radar (v2.6)
 Runs on GitHub Actions, polls 37 verified primary RSS/Atom + Bluesky feeds directly,
-runs 2-pass Gemini Flash triage + full-article fact enrichment with 48h semantic
-deduplication, sends 5-hour upcoming event reminders, and pushes zero-spam alerts to Telegram.
+runs 2-pass Gemini Flash triage + full-article fact enrichment with 72h programmatic
+and semantic deduplication + anti-stale-echo filtering, sends 5-hour upcoming event
+reminders, and pushes zero-spam alerts to Telegram.
 """
 
 from __future__ import annotations
@@ -33,16 +34,19 @@ SCHEDULER_OFFSET = timezone(timedelta(hours=int(os.getenv("SCHEDULER_UTC_OFFSET"
 
 STATE_PATH = Path(__file__).resolve().parent / "state" / "seen.json"
 EVENTS_PATH = Path(__file__).resolve().parent / "events.json"
-MAX_SEEN_IDS = 3500
-MAX_RECENT_ALERTS = 60
-RECENT_ALERT_TTL_HOURS = 48
-LOOKBACK_HOURS = int(os.getenv("LOOKBACK_HOURS", "12"))
-MAX_ITEMS_TO_LLM = 55
+MAX_SEEN_IDS = 4500
+MAX_RECENT_ALERTS = 250
+RECENT_ALERT_TTL_HOURS = 72
+MAX_SEEN_TITLES = 1200
+SEEN_TITLES_TTL_HOURS = 48
+LATE_ECHO_HOURS = 3.5
+LOOKBACK_HOURS = int(os.getenv("LOOKBACK_HOURS", "4"))
+MAX_ITEMS_TO_LLM = 70
 HTTP_TIMEOUT = 15
 ARTICLE_TIMEOUT = 10
 ARTICLE_MAX_BYTES = 350_000
 
-USER_AGENT = "GamingRSSRadar/2.5 (contact@gaming-rss-radar.dev)"
+USER_AGENT = "GamingRSSRadar/2.6 (contact@gaming-rss-radar.dev)"
 BROWSER_UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
@@ -530,9 +534,162 @@ def local_tag(tag: str) -> str:
     return tag.split("}", 1)[-1] if "}" in tag else tag
 
 
-def load_state() -> tuple[dict[str, str], list[dict[str, str]], dict[str, str]]:
+TOPIC_STOPWORDS = {
+    "the", "and", "for", "with", "from", "into", "over", "after", "ahead", "about",
+    "that", "this", "these", "those", "have", "has", "had", "will", "would", "could",
+    "should", "are", "was", "were", "been", "being", "its", "their", "your", "our",
+    "new", "official", "officially", "game", "games", "gaming", "video", "watch",
+    "trailer", "trailers", "teaser", "reveal", "revealed", "reveals", "announce",
+    "announced", "announces", "announcement", "first", "look", "full", "gameplay",
+    "story", "cinematic", "launch", "launches", "launching", "release", "releases",
+    "releasing", "coming", "set", "gets", "get", "now", "out", "here", "all", "more",
+    "awards", "award", "tga", "show", "showcase", "edition", "series", "animated",
+    "anthology", "expansion", "remake", "remaster", "prequel", "sequel", "report",
+    "reports", "reportedly", "says", "said", "per", "via", "confirm", "confirmed",
+    "confirms", "details", "detailed", "features", "featuring", "shows", "showing",
+    "xbox", "playstation", "ps5", "ps4", "pc", "steam", "switch", "nintendo",
+    "2025", "2026", "2027", "2028", "2029", "january", "february", "march", "april",
+    "may", "june", "july", "august", "september", "october", "november", "december",
+    "spring", "summer", "fall", "autumn", "winter",
+}
+
+FRESH_UPDATE_CUES = (
+    "clarif", "respond", "react", "apolog", "delay", "cancel", "shut down",
+    "debunk", "deny", "denies", "not coming", "error", "mistake", "fake", "false",
+    "patch", "hotfix", "fix", "ban", "sue", "lawsuit", "layoff", "million copies",
+    "sales", "benchmark", "fps", "specs", "price", "boycott", "outage", "leak",
+)
+
+LATE_TRAILER_CUES = (
+    "reveal trailer", "announcement trailer", "official trailer",
+    "gameplay trailer", "launch trailer", "the game awards 2026 trailer",
+    "game awards trailer", "teaser trailer", "story trailer",
+)
+
+
+def extract_topic_tokens(text: str) -> set[str]:
+    """Extract specific entity/subject tokens (including sequel digits) for topic dedup."""
+    if not text:
+        return set()
+    cleaned = re.sub(r"https?://\S+", " ", text.lower())
+    cleaned = cleaned.replace("’", "'").replace("'s", " ")
+    raw_tokens = re.findall(r"[a-z0-9]+", cleaned)
+    tokens: set[str] = set()
+    for tok in raw_tokens:
+        if tok in TOPIC_STOPWORDS:
+            continue
+        if len(tok) == 1 and not tok.isdigit():
+            continue
+        tokens.add(tok)
+    return tokens
+
+
+def topics_match(tokens_a: set[str], tokens_b: set[str]) -> bool:
+    """Return True if two token sets refer to the same core news subject without false positives."""
+    if not tokens_a or not tokens_b:
+        return False
+    shared = tokens_a & tokens_b
+    min_len = min(len(tokens_a), len(tokens_b))
+    if len(shared) >= 3 and (len(shared) / min_len) >= 0.65:
+        return True
+    if len(shared) == 2 and min_len == 2:
+        # Avoid matching bare sequel-only pairs like {"gta", "6"} unless both titles are literally just that
+        non_digit = [t for t in shared if not t.isdigit()]
+        if len(non_digit) >= 2 or any(len(t) >= 4 for t in shared):
+            # Still guard against ultra-broad franchise+number pairs like ("gta", "6")
+            if shared not in ({"gta", "6"}, {"gta", "vi"}, {"ps5", "pro"}, {"switch", "2"}):
+                return True
+    return False
+
+
+def is_late_echo_of_seen_title(
+    title: str,
+    summary: str,
+    item_dt: datetime,
+    seen_titles: list[dict[str, Any]],
+) -> tuple[bool, str | None]:
+    """
+    Detect delayed re-uploads or late media write-ups (e.g. Gematsu/Xbox posting a TGA reveal
+    16 hours later with a fresh pubDate) by checking whether an earlier source already published
+    the same subject at least LATE_ECHO_HOURS before this item's own timestamp.
+    Genuine new developments (clarifications, delays, cancellations, specs, sales) are allowed through.
+    """
+    cand_tokens = extract_topic_tokens(title)
+    if len(cand_tokens) < 2:
+        return False, None
+    low_full = f"{title} {summary[:260]}".lower()
+    is_trailer_reupload = any(c in low_full for c in LATE_TRAILER_CUES)
+    has_update_cue = (not is_trailer_reupload) and any(c in low_full for c in FRESH_UPDATE_CUES)
+    if has_update_cue:
+        return False, None
+
+    for rec in seen_titles:
+        first_dt = parse_dt(rec.get("first_seen_utc"))
+        if first_dt is None:
+            continue
+        lag_hours = (item_dt - first_dt).total_seconds() / 3600.0
+        if lag_hours < LATE_ECHO_HOURS:
+            continue
+        prev_tokens = set(rec.get("tokens", []))
+        if topics_match(cand_tokens, prev_tokens):
+            src = rec.get("source", "another feed")
+            return True, f"already seen {lag_hours:.1f}h earlier on {src}"
+    return False, None
+
+
+def filter_duplicate_picks(
+    picks: list[dict[str, Any]],
+    items_by_id: dict[str, dict[str, Any]],
+    recent_alerts: list[dict[str, str]],
+) -> list[dict[str, Any]]:
+    """Programmatic hard dedup guard after Pass-1 Triage (prevents LLM duplicate slips)."""
+    existing_slugs: set[str] = set()
+    existing_token_sets: list[set[str]] = []
+    for r in recent_alerts:
+        slug = str(r.get("topic", "")).strip().lower()
+        if slug:
+            existing_slugs.add(slug)
+        toks = extract_topic_tokens(f"{r.get('summary', '')} {slug.replace('-', ' ')}")
+        if toks:
+            existing_token_sets.append(toks)
+
+    accepted: list[dict[str, Any]] = []
+    batch_slugs: set[str] = set()
+    batch_token_sets: list[set[str]] = []
+
+    for p in picks:
+        item_id = str(p.get("id", "")).strip()
+        if not item_id or item_id not in items_by_id:
+            continue
+        it = items_by_id[item_id]
+        tier = str(p.get("tier", "HOT")).upper()
+        slug = str(p.get("topic_slug", "")).strip().lower()
+        cand_tokens = extract_topic_tokens(f"{it.get('title', '')} {slug.replace('-', ' ')}")
+
+        # Always deduplicate within the same run batch
+        if (slug and slug in batch_slugs) or any(topics_match(cand_tokens, bt) for bt in batch_token_sets):
+            print(f"[INFO] Dedup dropped same-batch duplicate: {slug or it['title'][:60]}")
+            continue
+
+        # Block duplicates of anything already sent in last 72h (unless genuine UPDATE with fresh angle)
+        slug_dup = bool(slug and slug in existing_slugs)
+        title_dup = any(topics_match(cand_tokens, et) for et in existing_token_sets)
+        if slug_dup or (title_dup and tier != "UPDATE"):
+            print(f"[INFO] Dedup dropped already-sent topic ({slug}): {it['title'][:70]}")
+            continue
+
+        accepted.append(p)
+        if slug:
+            batch_slugs.add(slug)
+        if cand_tokens:
+            batch_token_sets.append(cand_tokens)
+
+    return accepted
+
+
+def load_state() -> tuple[dict[str, str], list[dict[str, str]], dict[str, str], list[dict[str, Any]]]:
     if not STATE_PATH.exists():
-        return {}, [], {}
+        return {}, [], {}, []
     try:
         data = json.loads(STATE_PATH.read_text(encoding="utf-8"))
         seen = data.get("seen", {})
@@ -544,8 +701,12 @@ def load_state() -> tuple[dict[str, str], list[dict[str, str]], dict[str, str]]:
         reminded = data.get("reminded_events", {})
         if not isinstance(reminded, dict):
             reminded = {}
-        # Filter recent alerts to RECENT_ALERT_TTL_HOURS
-        cutoff = datetime.now(timezone.utc) - timedelta(hours=RECENT_ALERT_TTL_HOURS)
+        seen_titles = data.get("seen_titles", [])
+        if not isinstance(seen_titles, list):
+            seen_titles = []
+
+        now_utc = datetime.now(timezone.utc)
+        cutoff = now_utc - timedelta(hours=RECENT_ALERT_TTL_HOURS)
         fresh_recent: list[dict[str, str]] = []
         for rec in recent:
             if not isinstance(rec, dict):
@@ -553,31 +714,55 @@ def load_state() -> tuple[dict[str, str], list[dict[str, str]], dict[str, str]]:
             dt = parse_dt(rec.get("sent_utc"))
             if dt is None or dt >= cutoff:
                 fresh_recent.append(rec)
-        return seen, fresh_recent[:MAX_RECENT_ALERTS], reminded
+
+        titles_cutoff = now_utc - timedelta(hours=SEEN_TITLES_TTL_HOURS)
+        fresh_titles: list[dict[str, Any]] = []
+        for rec in seen_titles:
+            if not isinstance(rec, dict):
+                continue
+            dt = parse_dt(rec.get("first_seen_utc"))
+            if dt is None or dt >= titles_cutoff:
+                fresh_titles.append(rec)
+
+        return seen, fresh_recent[-MAX_RECENT_ALERTS:], reminded, fresh_titles[-MAX_SEEN_TITLES:]
     except Exception as exc:
         print(f"[WARN] Failed to load state: {exc}")
-        return {}, [], {}
+        return {}, [], {}, []
 
 
 def save_state(
     seen: dict[str, str],
     recent_alerts: list[dict[str, str]],
     reminded_events: dict[str, str] | None = None,
+    seen_titles: list[dict[str, Any]] | None = None,
 ) -> None:
     STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
     seen_items = sorted(seen.items(), key=lambda kv: kv[1], reverse=True)[:MAX_SEEN_IDS]
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=RECENT_ALERT_TTL_HOURS)
+    now_utc = datetime.now(timezone.utc)
+    cutoff = now_utc - timedelta(hours=RECENT_ALERT_TTL_HOURS)
     pruned_recent: list[dict[str, str]] = []
     for rec in recent_alerts:
         dt = parse_dt(rec.get("sent_utc"))
         if dt is None or dt >= cutoff:
             pruned_recent.append(rec)
     pruned_recent = pruned_recent[-MAX_RECENT_ALERTS:]
+
+    titles_cutoff = now_utc - timedelta(hours=SEEN_TITLES_TTL_HOURS)
+    pruned_titles: list[dict[str, Any]] = []
+    for rec in (seen_titles or []):
+        if not isinstance(rec, dict):
+            continue
+        dt = parse_dt(rec.get("first_seen_utc"))
+        if dt is None or dt >= titles_cutoff:
+            pruned_titles.append(rec)
+    pruned_titles = pruned_titles[-MAX_SEEN_TITLES:]
+
     payload = {
         "seen": dict(seen_items),
         "recent_alerts": pruned_recent,
         "reminded_events": dict(reminded_events or {}),
-        "updated_utc": datetime.now(timezone.utc).isoformat(),
+        "seen_titles": pruned_titles,
+        "updated_utc": now_utc.isoformat(),
     }
     STATE_PATH.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
@@ -743,6 +928,8 @@ def fetch_single_feed(feed: dict[str, Any]) -> list[dict[str, Any]]:
                         pub_raw = (child.text or "").strip()
 
             if is_youtube:
+                if "/shorts/" in link.lower():
+                    continue
                 full_text = clean_youtube_description(content_raw or summary_raw)
             else:
                 full_text = clean_rss_text(content_raw or summary_raw)
@@ -836,13 +1023,16 @@ def is_retail_deal_spam(haystack_lower: str) -> bool:
 
 
 def collect_new_items(
-    seen: dict[str, str], is_first_run: bool
-) -> tuple[list[dict[str, Any]], dict[str, str], dict[str, str]]:
+    seen: dict[str, str],
+    is_first_run: bool,
+    seen_titles: list[dict[str, Any]] | None = None,
+) -> tuple[list[dict[str, Any]], dict[str, str], dict[str, str], list[dict[str, Any]]]:
     """
     Returns:
       - candidate fresh items (up to MAX_ITEMS_TO_LLM)
-      - baseline_seen (existing seen + stale/already-filtered IDs)
+      - baseline_seen (existing seen + stale/already-filtered/echo IDs)
       - fresh_id_map ({item_id: iso_timestamp} for candidate fresh items, committed only after successful processing)
+      - updated_seen_titles (history of all observed topic tokens to catch 4h-48h late re-uploads/echoes)
     """
     now_utc = datetime.now(timezone.utc)
     cutoff_utc = now_utc - timedelta(hours=LOOKBACK_HOURS)
@@ -850,12 +1040,37 @@ def collect_new_items(
     baseline_seen = dict(seen)
     fresh_id_map: dict[str, str] = {}
     seen_in_cycle: set[str] = set()
+    updated_titles: list[dict[str, Any]] = list(seen_titles or [])
+    skipped_echoes = 0
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
         results = list(pool.map(fetch_single_feed, FEEDS))
 
     total_fetched = sum(len(r) for r in results)
     print(f"[INFO] Fetched {total_fetched} entries across {len(FEEDS)} primary feeds.")
+
+    # Pre-seed updated_titles oldest-first from ALL fetched entries (including already-seen ones)
+    # within SEEN_TITLES_TTL_HOURS so first_seen_utc always reflects the earliest source that broke a story.
+    all_entries_flat: list[dict[str, Any]] = [item for feed_entries in results for item in feed_entries]
+    titles_cutoff_utc = now_utc - timedelta(hours=SEEN_TITLES_TTL_HOURS)
+    for item in sorted(
+        all_entries_flat,
+        key=lambda x: (x["published_dt"] or now_utc).timestamp(),
+    ):
+        pub_dt = item["published_dt"]
+        if pub_dt is None or pub_dt < titles_cutoff_utc:
+            continue
+        toks = extract_topic_tokens(item["title"])
+        if len(toks) < 2:
+            continue
+        if not any(topics_match(toks, set(r.get("tokens", []))) for r in updated_titles):
+            updated_titles.append(
+                {
+                    "tokens": sorted(toks)[:12],
+                    "source": item["source"][:40],
+                    "first_seen_utc": pub_dt.isoformat(),
+                }
+            )
 
     for feed_entries in results:
         for item in feed_entries:
@@ -872,6 +1087,16 @@ def collect_new_items(
                 baseline_seen[item_id] = iso_ts
                 continue
 
+            # Drop delayed re-uploads / late write-ups of announcements already seen hours earlier
+            is_echo, echo_reason = is_late_echo_of_seen_title(
+                item["title"], item.get("summary", ""), (pub_dt or now_utc), updated_titles
+            )
+            if is_echo:
+                baseline_seen[item_id] = iso_ts
+                skipped_echoes += 1
+                print(f"[INFO] Dropped stale echo ({echo_reason}): [{item['source']}] {item['title'][:80]}")
+                continue
+
             dt_display = (pub_dt or now_utc).astimezone(LOCAL_OFFSET)
             item["id"] = item_id
             item["published_local"] = dt_display.strftime("%d.%m %H:%M")
@@ -879,15 +1104,22 @@ def collect_new_items(
             fresh_id_map[item_id] = iso_ts
             new_items.append(item)
 
-    # Sort: Tier 0 first, then newest first
+    if skipped_echoes:
+        print(f"[INFO] Filtered {skipped_echoes} delayed echo/re-upload item(s) before triage.")
+
+    # Sort: newest first within high priority so urgent breaking news never stalls behind old backlog
     new_items.sort(key=lambda x: (x["tier"], -x["sort_ts"]))
     selected_items = new_items[:MAX_ITEMS_TO_LLM]
+    overflow_items = new_items[MAX_ITEMS_TO_LLM:]
+    for ov in overflow_items:
+        # Never let huge event bursts build a multi-hour backlog queue
+        baseline_seen[ov["id"]] = fresh_id_map[ov["id"]]
     selected_id_map = {it["id"]: fresh_id_map[it["id"]] for it in selected_items}
 
     if is_first_run:
         print(f"[INFO] First run baseline seeded ({len(baseline_seen) + len(selected_id_map)} items). Picking freshest window.")
 
-    return selected_items, baseline_seen, selected_id_map
+    return selected_items, baseline_seen, selected_id_map, updated_titles[-MAX_SEEN_TITLES:]
 
 
 # ----------------------------- Gemini Two-Pass Pipeline -----------------------------
@@ -965,25 +1197,28 @@ def build_triage_prompt(
         }
         for it in items
     ]
+    now_local_str = datetime.now(timezone.utc).astimezone(LOCAL_OFFSET).strftime("%d.%m.%Y %H:%M (UTC+2)")
     already_sent = [
-        {"topic": r.get("topic", ""), "summary": r.get("summary", ""), "source": r.get("source", "")}
-        for r in recent_alerts[-35:]
+        f"{r.get('topic', '')}: {r.get('summary', '')}"
+        for r in recent_alerts[-200:]
     ]
     max_picks = 4 if is_first_run else 5
 
     return f"""Ты — максимально жёсткий новостной редактор и охотник за инсайдами для англоязычного игрового X-аккаунта.
-Задача (ЭТАП 1 — ОТБОР): просмотри свежие записи из первоисточников и выбери ТОЛЬКО настоящие бомбы и сильные вирусные инфоповоды, которые реально способны взорвать игровой X (Twitter).
+ТЕКУЩЕЕ ВРЕМЯ: {now_local_str}.
+Задача (ЭТАП 1 — ОТБОР): просмотри свежие записи из первоисточников и выбери ТОЛЬКО настоящие бомбы и сильные вирусные инфоповоды, которые реально случились СЕЙЧАС и способны взорвать игровой X (Twitter).
 
 ГЛАВНЫЕ ПРИОРИТЕТЫ (высший балл):
 1. GTA 6 / Rockstar Games (патчи, баги, глитчи, ПК-порт, DMCA Take-Two, GTA 6 Online, разборы, сливы, рекорды, актёры).
-2. Технические и консольные споры / железо (Digital Foundry, PS5 Pro, Switch 2 FPS/графика, NVIDIA / RTX / DLSS / суды / скандалы, железо Valve).
+2. Технические и консольные споры / железо (Digital Foundry, PS5 Pro, PS Portal, Switch 2 FPS/графика, NVIDIA / RTX / DLSS / суды / скандалы, железо Valve).
 3. Крупнейшие события индустрии: громкие анонсы/трейлеры топ-студий (FromSoftware, CDPR, Larian, Valve, Sony, Xbox, Nintendo, Capcom, Bethesda), The Game Awards, крупные сливы, скандалы с ценами/дисками/закрытиями/увольнениями/покупками студий, рекорды Steam.
 
 ЖЁСТКО ОТСЕИВАЙ (НИКОГДА не выбирай):
+- ЗАПОЗДАЛЫЕ ПЕРЕЗАЛИВЫ И ПЕРЕСКАЗЫ: если на YouTube (Xbox / PlayStation) или Bluesky (Gematsu) с опозданием на 6–24 часа перезалили трейлер с уже прошедшего шоу (например, The Game Awards / Summer Game Fest) или написали догоняющую заметку про вчерашний анонс — НИКОГДА не бери это как «СРОЧНО»! Бери ТОЛЬКО реально свежие события последних 1–3 часов!
 - Мелкие/нишевые инди (cozy games, неизвестные пиксель-арт проекты), обычные даты выхода мелких игр, ежедневные головоломки, гайды ("Where to find...", "How to..."), списки скидок/распродаж, ресток уже вышедших консолей/игр и ссылки на магазины (Nintendo Store, Amazon, Best Buy, buff.ly — НИКОГДА не принимай ресток в магазине за новый анонс!), мелкий киберспорт, рекламу мерча, опросы сайтов ("Poll: ..."), минорные утилиты/драйверы без громкой фичи.
-- Если в списке НЕТ реально жёстких, сильных инфоповодов — верни строго {{"picks": []}}. Лучше промолчать, чем слать проходняк!
+- Если в списке НЕТ реально жёстких, СВЕЖИХ инфоповодов — верни строго {{"picks": []}}. Лучше промолчать, чем слать старьё или проходняк!
 
-УЖЕ ОТПРАВЛЕННЫЕ ТЕМЫ ЗА ПОСЛЕДНИЕ 48 ЧАСОВ (СТРОГО НЕ ДУБЛИРОВАТЬ, даже если ту же новость перепечатал другой сайт! Повторно бери ТОЛЬКО если появился реально крупный новый апдейт/опровержение/официальный ответ — тогда ставь tier="UPDATE"):
+УЖЕ ОТПРАВЛЕННЫЕ ТЕМЫ ЗА ПОСЛЕДНИЕ 72 ЧАСА (СТРОГО НЕ ДУБЛИРОВАТЬ, даже если ту же новость перепечатал другой сайт или перезалил другой YouTube-канал! Повторно бери ТОЛЬКО если появился реально крупный новый поворот/опровержение/официальный ответ — тогда ставь tier="UPDATE"):
 {json.dumps(already_sent, ensure_ascii=False)}
 
 ФОРМАТ ОТВЕТА — строго валидный JSON без лишнего текста:
@@ -1166,7 +1401,7 @@ def main() -> int:
     tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
     tg_chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 
-    seen, recent_alerts, reminded_events = load_state()
+    seen, recent_alerts, reminded_events, seen_titles = load_state()
     is_first_run = len(seen) == 0
 
     now_utc_start = datetime.now(timezone.utc)
@@ -1197,7 +1432,9 @@ def main() -> int:
                 updated_reminded[str(ev["id"])] = now_utc_start.isoformat()
             print(f"[INFO] Sent {len(rem_msgs)} event reminder message(s) for {len(due_events)} event(s).")
 
-    new_items, baseline_seen, fresh_id_map = collect_new_items(seen, is_first_run)
+    new_items, baseline_seen, fresh_id_map, updated_seen_titles = collect_new_items(
+        seen, is_first_run, seen_titles
+    )
     print(f"[INFO] Candidate fresh items after dedup: {len(new_items)}")
 
     alerts: list[dict[str, Any]] = []
@@ -1210,10 +1447,11 @@ def main() -> int:
             triage_res, working_model = call_gemini_json(gemini_key, triage_prompt, label="Gemini Pass-1 Triage")
             if triage_res is not None and isinstance(triage_res.get("picks"), list):
                 gemini_processed_ok = True
-                picks = triage_res["picks"]
-                print(f"[INFO] Pass-1 selected {len(picks)} high-impact item(s).")
+                raw_picks = triage_res["picks"]
+                items_by_id = {it["id"]: it for it in new_items}
+                picks = filter_duplicate_picks(raw_picks, items_by_id, recent_alerts)
+                print(f"[INFO] Pass-1 selected {len(raw_picks)} item(s); {len(picks)} passed hard dedup.")
                 if picks:
-                    items_by_id = {it["id"]: it for it in new_items}
                     enriched = enrich_picked_items(picks, items_by_id)
                     if enriched:
                         brief_prompt = build_brief_prompt(enriched)
@@ -1340,13 +1578,15 @@ def main() -> int:
         (final_seen != seen)
         or (len(updated_recent) != len(recent_alerts))
         or (updated_reminded != reminded_events)
+        or (updated_seen_titles != seen_titles)
     )
     if not dry_run:
         if state_changed:
-            save_state(final_seen, updated_recent, updated_reminded)
+            save_state(final_seen, updated_recent, updated_reminded, updated_seen_titles)
             print(
                 f"[INFO] Saved state ({len(final_seen)} tracked IDs, "
-                f"{len(updated_recent)} recent topics, {len(updated_reminded)} reminded events)."
+                f"{len(updated_recent)} recent topics, {len(updated_seen_titles)} seen titles, "
+                f"{len(updated_reminded)} reminded events)."
             )
         else:
             print(f"[INFO] State unchanged ({len(final_seen)} tracked IDs) — skipping disk write/commit.")

@@ -91,13 +91,13 @@ class TestRadarHelpers(unittest.TestCase):
             with tempfile.TemporaryDirectory() as td:
                 radar.STATE_PATH = Path(td) / "seen.json"
                 now = datetime.now(timezone.utc)
-                old = now - timedelta(hours=72)
+                old = now - timedelta(hours=96)
                 recent = [
                     {"topic": "old-topic", "summary": "Old", "source": "VGC", "sent_utc": old.isoformat()},
                     {"topic": "fresh-topic", "summary": "Fresh", "source": "DF", "sent_utc": now.isoformat()},
                 ]
-                radar.save_state({"abc": now.isoformat()}, recent, {"ev-1": now.isoformat()})
-                seen, loaded_recent, reminded = radar.load_state()
+                radar.save_state({"abc": now.isoformat()}, recent, {"ev-1": now.isoformat()}, [])
+                seen, loaded_recent, reminded, _ = radar.load_state()
                 self.assertIn("abc", seen)
                 topics = [r["topic"] for r in loaded_recent]
                 self.assertEqual(topics, ["fresh-topic"])
@@ -181,6 +181,84 @@ class TestRadarHelpers(unittest.TestCase):
             self.assertTrue(ev.get("id"))
             self.assertIsNotNone(radar.parse_dt(ev.get("post_target_utc")))
             self.assertEqual(ev.get("remind_hours_before"), 5)
+
+    def test_late_echo_and_programmatic_dedup_guards(self) -> None:
+        now = datetime(2026, 12, 11, 20, 0, tzinfo=timezone.utc)
+        seen_titles = [
+            {
+                "tokens": sorted(radar.extract_topic_tokens("Metro 2039 cinematic trailer revealed at The Game Awards")),
+                "source": "YouTube: Xbox",
+                "first_seen_utc": (now - timedelta(hours=17)).isoformat(),
+            },
+            {
+                "tokens": sorted(radar.extract_topic_tokens("Forza Horizon 6 Will Launch on PS5 Alongside Its First Expansion, Racers Paradise")),
+                "source": "Push Square",
+                "first_seen_utc": (now - timedelta(hours=16)).isoformat(),
+            },
+            {
+                "tokens": sorted(radar.extract_topic_tokens("Star Wars Knights of the Old Republic Remake re-revealed")),
+                "source": "Bluesky: Shinobi602",
+                "first_seen_utc": (now - timedelta(hours=14)).isoformat(),
+            },
+        ]
+        # 16-17h late Gematsu echoes must be caught & dropped
+        echo_metro, _ = radar.is_late_echo_of_seen_title("METRO 2039 - The Game Awards 2026 trailer", "", now, seen_titles)
+        echo_forza, _ = radar.is_late_echo_of_seen_title("Forza Horizon 6 expansion 'Racers Paradise' announced", "", now, seen_titles)
+        self.assertTrue(echo_metro)
+        self.assertTrue(echo_forza)
+
+        # An original item published 3.9h ago must NOT self-match itself when checked against its own timestamp
+        self_dt = now - timedelta(hours=3.9)
+        self_titles = [
+            {
+                "tokens": sorted(radar.extract_topic_tokens("GIGABYTE teases AORUS Z990I PRO motherboard")),
+                "source": "VideoCardz",
+                "first_seen_utc": self_dt.isoformat(),
+            }
+        ]
+        self_echo, _ = radar.is_late_echo_of_seen_title(
+            "GIGABYTE teases AORUS Z990I PRO motherboard", "", self_dt, self_titles
+        )
+        self.assertFalse(self_echo)
+
+        # Genuine new clarification update about KOTOR Game Pass must NOT be dropped as an echo
+        echo_kotor_upd, _ = radar.is_late_echo_of_seen_title(
+            "Saber clarifies KOTOR Remake Game Pass inclusion was an error", "", now, seen_titles
+        )
+        self.assertFalse(echo_kotor_upd)
+
+        # Different GTA 6 stories must NOT collide with each other
+        t_goty = radar.extract_topic_tokens("GTA 6 wins Game of the Year at The Game Awards")
+        t_mod = radar.extract_topic_tokens("Modders get GTA Vice City and iOS 27 running in GTA 6")
+        self.assertFalse(radar.topics_match(t_goty, t_mod))
+
+        # Hard programmatic dedup after Pass-1 blocks exact slug repeats & semantic repeats
+        recent_alerts = [
+            {
+                "topic": "kotor-remake-game-pass-clarification",
+                "summary": "Saber clarifies KOTOR remake Game Pass inclusion was likely an error",
+                "source": "Bluesky: Tom Warren",
+                "sent_utc": (now - timedelta(minutes=30)).isoformat(),
+            },
+            {
+                "topic": "cyberpunk-night-city-stories-netflix",
+                "summary": "Netflix announces Cyberpunk Night City Stories anthology series",
+                "source": "Push Square",
+                "sent_utc": (now - timedelta(hours=16)).isoformat(),
+            },
+        ]
+        items_by_id = {
+            "id1": {"id": "id1", "title": "KOTOR Remake not coming to Game Pass day one"},
+            "id2": {"id": "id2", "title": "Cyberpunk: Night City Stories animated anthology series announced"},
+            "id3": {"id": "id3", "title": "Intel Core Ultra 9 4970K BFC spotted on Geekbench with 144MB cache"},
+        }
+        picks = [
+            {"id": "id1", "tier": "RED", "topic_slug": "kotor-remake-game-pass-clarification"},
+            {"id": "id2", "tier": "HOT", "topic_slug": "cyberpunk-night-city-stories-animated-anthology"},
+            {"id": "id3", "tier": "HOT", "topic_slug": "intel-4970k-bfc-144mb-cache"},
+        ]
+        filtered = radar.filter_duplicate_picks(picks, items_by_id, recent_alerts)
+        self.assertEqual([p["id"] for p in filtered], ["id3"])
 
 
 if __name__ == "__main__":
