@@ -1,5 +1,9 @@
 {
   "seen": {
+    "a94568fac36decafb5e2": "2026-12-11T15:00:00+00:00",
+    "aaebe49b20c5bb530e89": "2026-12-11T14:59:40+00:00",
+    "934726cda13d79f3267c": "2026-12-11T14:44:44+00:00",
+    "cbea32a7526c2b4b7a0d": "2026-12-11T14:30:00+00:00",
     "1bfd0040d534c24a0eae": "2026-12-11T14:15:00+00:00",
     "aac7614f55a5febc19a5": "2026-12-11T14:14:00+00:00",
     "fb5923c6a27e60bb7fd7": "2026-12-11T14:12:12+00:00",
@@ -2289,12 +2293,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "denuvo-cracked-metaphor-refantazio-final-fantasy",
-      "summary": "Denuvo removed from Metaphor ReFantazio and new release",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-10T20:01:53.973073+00:00"
-    },
-    {
       "topic": "gta-6-60-million-copies-sold-21-days",
       "summary": "GTA VI sold estimated 60 million copies in 21 days",
       "source": "RockstarINTEL",
@@ -2647,6 +2645,12 @@
       "summary": "God of War Laufey Is Pushing PS5 Hard in 6 Magical New Screenshots",
       "source": "Push Square",
       "sent_utc": "2026-12-11T14:32:29.274814+00:00"
+    },
+    {
+      "topic": "gta-6-modders-vice-city-smartphone",
+      "summary": "Modders run Vice City and iOS 27 in GTA 6",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-11T15:01:47.465395+00:00"
     }
   ],
   "reminded_events": {
@@ -2656,5 +2660,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T14:32:29.818830+00:00"
+  "updated_utc": "2026-12-11T15:01:48.305861+00:00"
 }
