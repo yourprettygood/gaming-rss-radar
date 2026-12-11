@@ -1,9 +1,42 @@
 {
   "seen": {
+    "4a70db81c935352143bd": "2026-12-11T01:28:00+00:00",
+    "16f88a36b59ab116cece": "2026-12-11T01:27:15+00:00",
+    "3011e50f66638b9d5bc2": "2026-12-11T01:27:00+00:00",
+    "240e8ca7190b68b524c0": "2026-12-11T01:27:00+00:00",
+    "8aa509b16d8c6ae52b1c": "2026-12-11T01:26:00+00:00",
+    "043af3c36972d0eb8eb2": "2026-12-11T01:25:41+00:00",
+    "6ff061b8d6a2641567b7": "2026-12-11T01:25:00+00:00",
+    "0405f9531e856139cd69": "2026-12-11T01:25:00+00:00",
+    "58ae120475a91036d058": "2026-12-11T01:24:54+00:00",
+    "12286bbd3cc48dd564a8": "2026-12-11T01:23:04+00:00",
+    "36623fc8ce2ef7db43b7": "2026-12-11T01:23:00+00:00",
+    "25eb275ce37991846797": "2026-12-11T01:21:00+00:00",
+    "3af24f67b39632ad0a65": "2026-12-11T01:20:00+00:00",
+    "1ca1145822938634acd7": "2026-12-11T01:19:12+00:00",
+    "f5d5ee26d7588e8e9a60": "2026-12-11T01:19:00+00:00",
+    "807b8a2977434a683076": "2026-12-11T01:18:16+00:00",
+    "bf9b37c127348ccd8103": "2026-12-11T01:16:25+00:00",
+    "c3c677345f1a5213fd35": "2026-12-11T01:16:00+00:00",
+    "bb88971038120cc71d40": "2026-12-11T01:15:20+00:00",
+    "4e7a900071806eb97df9": "2026-12-11T01:15:09+00:00",
+    "68aab8b98cae2839cb4a": "2026-12-11T01:15:00+00:00",
+    "42c93617221389fc9576": "2026-12-11T01:13:01+00:00",
+    "f6b566ef0499ce821678": "2026-12-11T01:12:00+00:00",
+    "7b74a4d2c52c8ad88b86": "2026-12-11T01:11:00+00:00",
+    "03f4ede6b40bc36d9340": "2026-12-11T01:08:00+00:00",
+    "4f3a97d5e52b358bd438": "2026-12-11T01:07:19+00:00",
+    "fdbb6db9c7c31f984c42": "2026-12-11T01:07:00+00:00",
+    "006dfb91ab5fb1b80f83": "2026-12-11T01:06:00+00:00",
+    "deb079d6057d3500d079": "2026-12-11T01:05:34+00:00",
+    "c4bd936a38371d3a6e67": "2026-12-11T01:03:00+00:00",
+    "937f564e9d523aa9695b": "2026-12-11T01:00:26+00:00",
     "9db4d76ded90795d7608": "2026-12-11T01:00:00+00:00",
+    "5e40356bc4cdc1734394": "2026-12-11T01:00:00+00:00",
     "d8fdc2f8a172fa9fdcb3": "2026-12-11T00:58:00+00:00",
     "ec4f891705426c951e5a": "2026-12-11T00:57:00+00:00",
     "37afe4bbde28415ff614": "2026-12-11T00:56:00+00:00",
+    "f1d67319e6fbedec57de": "2026-12-11T00:55:00+00:00",
     "3e8dba8756c44b2faec8": "2026-12-11T00:54:40+00:00",
     "e2b3b255ec521bf8a220": "2026-12-11T00:54:00+00:00",
     "619cead35fe4439b7fb5": "2026-12-11T00:54:00+00:00",
@@ -13,6 +46,7 @@
     "32ebaf60ee68bd620a95": "2026-12-11T00:50:00+00:00",
     "cb10ee7ab5502b097593": "2026-12-11T00:50:00+00:00",
     "e8f713eccee6f8511b1f": "2026-12-11T00:49:00+00:00",
+    "fa67f6eb7abe94290286": "2026-12-11T00:48:55+00:00",
     "24239d8ccc62826496d0": "2026-12-11T00:46:00+00:00",
     "d6e6de8f353e46138f8f": "2026-12-11T00:45:31+00:00",
     "d53170f9a7b3d83f1c8b": "2026-12-11T00:45:00+00:00",
@@ -39,6 +73,7 @@
     "14d245f85590e569e338": "2026-12-11T00:26:00+00:00",
     "7d2506f9ba2b089e399a": "2026-12-11T00:20:00+00:00",
     "72f97376c3dbfb35f613": "2026-12-11T00:17:59+00:00",
+    "60ac7afad75be57d24b2": "2026-12-11T00:05:00+00:00",
     "5dde801ea9536d351948": "2026-12-11T00:00:00+00:00",
     "6f71ea280201e8d142b4": "2026-12-11T00:00:00+00:00",
     "4b803ced1c857762c9ec": "2026-12-11T00:00:00+00:00",
@@ -1833,36 +1868,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "dokev-new-gameplay-december-16",
-      "summary": "New DokeV gameplay premiering on December 16",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-09T14:31:02.583702+00:00"
-    },
-    {
-      "topic": "gran-turismo-7-spec-iv-part-2-update",
-      "summary": "Gran Turismo 7 Spec IV Part 2 update launched",
-      "source": "PlayStation Blog",
-      "sent_utc": "2026-12-09T14:31:02.583702+00:00"
-    },
-    {
-      "topic": "sonic-the-hedgehog-4-movie-trailer",
-      "summary": "Sonic the Hedgehog 4 movie trailer released",
-      "source": "VGC",
-      "sent_utc": "2026-12-09T14:31:02.583702+00:00"
-    },
-    {
-      "topic": "digital-foundry-gta-6-peak-gaming-tech-next-gen",
-      "summary": "Digital Foundry discusses GTA 6 as peak gaming tech",
-      "source": "YouTube: Digital Foundry",
-      "sent_utc": "2026-12-09T15:30:51.398279+00:00"
-    },
-    {
-      "topic": "microsoft-windows-pc-gaming-handheld-performance-roadmap",
-      "summary": "Microsoft plans Windows PC gaming performance improvements for 2027",
-      "source": "Bluesky: Tom Warren",
-      "sent_utc": "2026-12-09T16:31:58.431078+00:00"
-    },
-    {
       "topic": "bungie-marathon-free-week-player-count-rebound",
       "summary": "Bungie's Marathon reaches 50k Steam peak during free week",
       "source": "Push Square",
@@ -2191,6 +2196,36 @@
       "summary": "Monster Hunter Wilds Ascendance open beta announced",
       "source": "Nintendo Life",
       "sent_utc": "2026-12-11T01:01:01.518106+00:00"
+    },
+    {
+      "topic": "witcher-4-lady-gaga-gameplay-trailer",
+      "summary": "Witcher 4 trailer features Geralt and Lady Gaga",
+      "source": "Bluesky: Shinobi602",
+      "sent_utc": "2026-12-11T01:30:57.927468+00:00"
+    },
+    {
+      "topic": "bioshock-remake-memento-mori-announced",
+      "summary": "2K Games announces BioShock Remake and Memento Mori",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-11T01:30:57.927468+00:00"
+    },
+    {
+      "topic": "manni-perez-best-performance-gta-6-lucia",
+      "summary": "Manni Perez wins Best Performance for Lucia in GTA 6",
+      "source": "Bluesky: Shinobi602",
+      "sent_utc": "2026-12-11T01:30:57.927468+00:00"
+    },
+    {
+      "topic": "tales-of-the-abyss-reprise-announced",
+      "summary": "Tales of the Abyss Reprise announced for multiple platforms",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-11T01:30:57.927468+00:00"
+    },
+    {
+      "topic": "dead-rising-wreckoning-announced",
+      "summary": "Dead Rising Wreckoning announced for release in 2028",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-11T01:30:57.927468+00:00"
     }
   ],
   "reminded_events": {
@@ -2200,5 +2235,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T01:01:01.979179+00:00"
+  "updated_utc": "2026-12-11T01:30:58.599512+00:00"
 }
