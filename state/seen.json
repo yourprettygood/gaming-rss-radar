@@ -1,6 +1,55 @@
 {
   "seen": {
+    "b5ad1a7fb9fbdf8156ec": "2026-12-11T01:59:36+00:00",
+    "c0925fdcb4e1fcf3284c": "2026-12-11T01:59:00+00:00",
+    "0280e968fbd90ce11263": "2026-12-11T01:57:00+00:00",
+    "e87d97ed6dee57a7bf9b": "2026-12-11T01:56:00+00:00",
+    "68bcf7b09cf3a0577028": "2026-12-11T01:56:00+00:00",
+    "b63b5b6cce8637840d51": "2026-12-11T01:54:26+00:00",
+    "2d9715e19ff38128ad4a": "2026-12-11T01:54:00+00:00",
+    "cd9754551ef613db0a3e": "2026-12-11T01:54:00+00:00",
+    "7dcb5a596d73d899d32a": "2026-12-11T01:53:00+00:00",
+    "128ffec5bc370fca2755": "2026-12-11T01:52:00+00:00",
+    "99b52157620e9af0d51e": "2026-12-11T01:51:36+00:00",
+    "da7175a7c57703d87ac5": "2026-12-11T01:51:17+00:00",
+    "d89847597452773da24a": "2026-12-11T01:50:53+00:00",
+    "f64d0f8eed7db625e89b": "2026-12-11T01:50:00+00:00",
+    "42f585aa4478e51996ac": "2026-12-11T01:49:00+00:00",
+    "d6948c1108f293ca2631": "2026-12-11T01:48:01+00:00",
+    "2ce5eee9f8046f94dd31": "2026-12-11T01:48:00+00:00",
+    "dbd17614a28fe9de0707": "2026-12-11T01:47:00+00:00",
+    "2bcd89b5feb756df9921": "2026-12-11T01:46:53+00:00",
+    "c183f218b3f837127932": "2026-12-11T01:46:18+00:00",
+    "b1361a13bcd61d0bc04f": "2026-12-11T01:46:00+00:00",
+    "aad8d348e6b2283ceb55": "2026-12-11T01:45:21+00:00",
+    "8dde5b90ca424aa36cb7": "2026-12-11T01:45:00+00:00",
+    "4e02f217c6e9e532683d": "2026-12-11T01:45:00+00:00",
+    "44bbdcacb0ae6c40084b": "2026-12-11T01:45:00+00:00",
+    "92829d1e7e5d583a6916": "2026-12-11T01:44:37+00:00",
+    "59ea71c346dda1527f98": "2026-12-11T01:44:17+00:00",
+    "23272b67b57ed43f2403": "2026-12-11T01:44:04+00:00",
+    "749f568b07e3f5a58ae3": "2026-12-11T01:44:00+00:00",
+    "2a729ed2ce028e1ca298": "2026-12-11T01:43:00+00:00",
+    "113449911dc9dac1e446": "2026-12-11T01:42:35+00:00",
+    "c2bce3922747697e58c6": "2026-12-11T01:42:00+00:00",
+    "a4cda93237984e657c6f": "2026-12-11T01:41:00+00:00",
+    "be8f1e732454f5f63989": "2026-12-11T01:40:00+00:00",
+    "90f2ce204cfb09ecd152": "2026-12-11T01:40:00+00:00",
+    "0162637a81136d4500cb": "2026-12-11T01:39:42+00:00",
+    "c10e21720b75eff780bb": "2026-12-11T01:38:00+00:00",
+    "f7164dc9508a43d55818": "2026-12-11T01:36:00+00:00",
+    "19ee781866839d516667": "2026-12-11T01:35:00+00:00",
+    "95021fa78bc688df075a": "2026-12-11T01:35:00+00:00",
+    "6678e4572f2f30ea41a5": "2026-12-11T01:34:37+00:00",
+    "b606a9322078e7dd6019": "2026-12-11T01:34:00+00:00",
+    "6f4fc3287294064d4535": "2026-12-11T01:33:45+00:00",
+    "35551d6264f42c83b170": "2026-12-11T01:33:00+00:00",
+    "db12dc373d701e35827a": "2026-12-11T01:32:00+00:00",
+    "d913d76cc59f188803de": "2026-12-11T01:31:00+00:00",
+    "ab714adf2cb800e48a48": "2026-12-11T01:31:00+00:00",
+    "50c4d39a21a15c4cb8dc": "2026-12-11T01:30:00+00:00",
     "4a70db81c935352143bd": "2026-12-11T01:28:00+00:00",
+    "1c25c02ab3c7857a2aff": "2026-12-11T01:28:00+00:00",
     "16f88a36b59ab116cece": "2026-12-11T01:27:15+00:00",
     "3011e50f66638b9d5bc2": "2026-12-11T01:27:00+00:00",
     "240e8ca7190b68b524c0": "2026-12-11T01:27:00+00:00",
@@ -11,6 +60,7 @@
     "58ae120475a91036d058": "2026-12-11T01:24:54+00:00",
     "12286bbd3cc48dd564a8": "2026-12-11T01:23:04+00:00",
     "36623fc8ce2ef7db43b7": "2026-12-11T01:23:00+00:00",
+    "92a6383e41b2c531e9be": "2026-12-11T01:22:52+00:00",
     "25eb275ce37991846797": "2026-12-11T01:21:00+00:00",
     "3af24f67b39632ad0a65": "2026-12-11T01:20:00+00:00",
     "1ca1145822938634acd7": "2026-12-11T01:19:12+00:00",
@@ -1868,36 +1918,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "bungie-marathon-free-week-player-count-rebound",
-      "summary": "Bungie's Marathon reaches 50k Steam peak during free week",
-      "source": "Push Square",
-      "sent_utc": "2026-12-09T16:31:58.431078+00:00"
-    },
-    {
-      "topic": "ea-removes-denuvo-star-wars-battlefront",
-      "summary": "EA removes Denuvo protection from Star Wars Battlefront 1 and 2",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-09T16:31:58.431078+00:00"
-    },
-    {
-      "topic": "ps-plus-december-lineup-astro-bot-mass-effect",
-      "summary": "PlayStation Plus December Game Catalog lineup announced",
-      "source": "PlayStation Blog",
-      "sent_utc": "2026-12-09T17:01:18.657652+00:00"
-    },
-    {
-      "topic": "gta-6-first-nationwide-ban-iraq",
-      "summary": "Iraq issues first nationwide ban on GTA VI for harmful digital content",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-09T17:31:20.539425+00:00"
-    },
-    {
-      "topic": "official-twin-peaks-game-announced",
-      "summary": "Observer Interactive announces official Twin Peaks game featuring full TV show cast",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-09T17:31:20.539425+00:00"
-    },
-    {
       "topic": "xbox-classic-backward-compatibility-pc",
       "summary": "Xbox classic backward compatibility on PC expands with new games and achievements",
       "source": "Bluesky: Wario64",
@@ -2226,6 +2246,36 @@
       "summary": "Dead Rising Wreckoning announced for release in 2028",
       "source": "Bluesky: Wario64",
       "sent_utc": "2026-12-11T01:30:57.927468+00:00"
+    },
+    {
+      "topic": "witcher-4-world-on-the-brink-trailer-lady-gaga",
+      "summary": "The Witcher IV World on the Brink cinematic trailer",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-11T02:01:08.327652+00:00"
+    },
+    {
+      "topic": "final-fantasy-7-revelation-tga-trailer",
+      "summary": "Final Fantasy 7 Revelation TGA 2026 trailer surprise",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-11T02:01:08.327652+00:00"
+    },
+    {
+      "topic": "kingdom-hearts-4-tga-trailer-zootopia",
+      "summary": "Kingdom Hearts IV The Game Awards 2026 trailer",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-11T02:01:08.327652+00:00"
+    },
+    {
+      "topic": "shinji-mikami-unbound-studio-three-games",
+      "summary": "Shinji Mikami Unbound studio working on three games",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-11T02:01:08.327652+00:00"
+    },
+    {
+      "topic": "dead-rising-wreckoning-announced-2028",
+      "summary": "Dead Rising Wreckoning announced for multiplatform",
+      "source": "Bluesky: Shinobi602",
+      "sent_utc": "2026-12-11T02:01:08.327652+00:00"
     }
   ],
   "reminded_events": {
@@ -2235,5 +2285,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T01:30:58.599512+00:00"
+  "updated_utc": "2026-12-11T02:01:12.630981+00:00"
 }
