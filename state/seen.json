@@ -1,11 +1,56 @@
 {
   "seen": {
+    "57c764fb16f538a0b4b3": "2026-12-11T04:26:27+00:00",
+    "1eb35b7ce10ba4b8bdba": "2026-12-11T04:20:00+00:00",
+    "2c244e8047ebc838788f": "2026-12-11T04:20:00+00:00",
+    "39075ccfba43db58f8d7": "2026-12-11T04:19:00+00:00",
+    "f83c9fe638419b66497d": "2026-12-11T04:18:22+00:00",
+    "fcc44e6f3320d2ea541a": "2026-12-11T04:18:22+00:00",
+    "5066f6159f17bf9eecc8": "2026-12-11T04:18:22+00:00",
+    "b7c8d73df0231179c388": "2026-12-11T04:18:22+00:00",
+    "03db574f103eca841ddc": "2026-12-11T04:18:22+00:00",
+    "bb82a2c4b6537c6c02c6": "2026-12-11T04:18:22+00:00",
+    "a9b3c9389feb8959bf20": "2026-12-11T04:18:22+00:00",
+    "c9da740dd427368eb659": "2026-12-11T04:18:22+00:00",
+    "99a8107529f99b974f83": "2026-12-11T04:18:17+00:00",
+    "0838d93501d82b6a5774": "2026-12-11T04:18:10+00:00",
+    "7c1ac42a06a953695ac5": "2026-12-11T04:18:09+00:00",
+    "0c2963c971a264cc5a13": "2026-12-11T04:18:09+00:00",
+    "86c81a76a13caee66f33": "2026-12-11T04:18:09+00:00",
+    "7598d90978c4d9fa1a52": "2026-12-11T04:18:09+00:00",
+    "080335fb0cc84b7e0d2c": "2026-12-11T04:18:00+00:00",
+    "9788c386ee157883cc2b": "2026-12-11T04:16:48+00:00",
+    "1eb5d5e524caf7265db1": "2026-12-11T04:15:17+00:00",
+    "ad73a6eeaa6312913306": "2026-12-11T04:15:00+00:00",
+    "2fcf5d845ffdfb13a89f": "2026-12-11T04:15:00+00:00",
+    "6ab857903aacb98748be": "2026-12-11T04:15:00+00:00",
+    "f27d87a960891ef03f83": "2026-12-11T04:14:28+00:00",
+    "ca108b8513aa7e91cc5f": "2026-12-11T04:13:00+00:00",
+    "a372f0527baa6570ccba": "2026-12-11T04:12:36+00:00",
+    "9053bbc13c7a4ac6fd62": "2026-12-11T04:12:00+00:00",
+    "26d267cf4cc692eb0779": "2026-12-11T04:11:27+00:00",
+    "5dec0ca9262444cbff47": "2026-12-11T04:11:14+00:00",
+    "c10f26f6820fd285cd4c": "2026-12-11T04:11:00+00:00",
+    "0a139cf65dc7151eb6b3": "2026-12-11T04:11:00+00:00",
+    "c48a0755edb2a9692574": "2026-12-11T04:10:03+00:00",
+    "6d52ef3050c6576929ad": "2026-12-11T04:10:00+00:00",
+    "249c7e3d9c26999f4b5f": "2026-12-11T04:07:00+00:00",
+    "46db56f97ae46e2e42e8": "2026-12-11T04:05:17+00:00",
+    "d046adeddf4a7c916b1d": "2026-12-11T04:05:00+00:00",
+    "cae68a71a7142dedf5d3": "2026-12-11T04:05:00+00:00",
+    "e5014208632824ee101d": "2026-12-11T04:03:50+00:00",
+    "f938fe25d359da35c82c": "2026-12-11T04:03:34+00:00",
+    "ac31104bf410f2594ffd": "2026-12-11T04:02:53+00:00",
+    "dfcb77ec01759d39ce35": "2026-12-11T04:02:50+00:00",
+    "c6284be8351e2d018477": "2026-12-11T04:01:00+00:00",
+    "b90b653b77e1d413c357": "2026-12-11T04:01:00+00:00",
     "954ad32563bbec1bfaf2": "2026-12-11T04:00:57+00:00",
     "b137a473ad4237574a7d": "2026-12-11T04:00:00+00:00",
     "bf66ba873470eedbcbcc": "2026-12-11T03:58:10+00:00",
     "bb4eb78f6b0b22c24a77": "2026-12-11T03:58:00+00:00",
     "b7c83a6d091b9ff813fd": "2026-12-11T03:58:00+00:00",
     "d483502eb439ac5473d0": "2026-12-11T03:57:46+00:00",
+    "7f5f6b11aea8e0be0c73": "2026-12-11T03:57:08+00:00",
     "93a520049e611b4e8328": "2026-12-11T03:55:00+00:00",
     "e30eb851c771d6c8463a": "2026-12-11T03:54:10+00:00",
     "62596b9466908c29c9b7": "2026-12-11T03:53:53+00:00",
@@ -55,13 +100,16 @@
     "0cd8b27def301c5fef3e": "2026-12-11T03:24:00+00:00",
     "2c744b6ac71cb9a66a65": "2026-12-11T03:23:00+00:00",
     "d338080b303ccd296d86": "2026-12-11T03:22:15+00:00",
+    "994c8929a443e80c431e": "2026-12-11T03:20:00+00:00",
     "96bd166c32681d42ecda": "2026-12-11T03:17:00+00:00",
     "51785455b95092c63edd": "2026-12-11T03:17:00+00:00",
     "e40f4effe8bdd3ae9d99": "2026-12-11T03:16:12+00:00",
     "2cb35ccc847648666b3f": "2026-12-11T03:16:00+00:00",
+    "4d2e3f0b86d0b2bc3540": "2026-12-11T03:15:00+00:00",
     "596facb2e798074365fa": "2026-12-11T03:13:25+00:00",
     "03977e17c320faab085b": "2026-12-11T03:13:00+00:00",
     "96903979fa28be17c857": "2026-12-11T03:13:00+00:00",
+    "32daf87ec3d09477c635": "2026-12-11T03:10:00+00:00",
     "632217fa4d0bae0665e2": "2026-12-11T03:09:54+00:00",
     "3f9e12e21ee24d29509a": "2026-12-11T03:09:00+00:00",
     "de16773e23de1e2c03dd": "2026-12-11T03:08:48+00:00",
@@ -69,6 +117,7 @@
     "a832173ec789e45a154e": "2026-12-11T03:07:00+00:00",
     "47aedbb358d2bae8f2f8": "2026-12-11T03:06:00+00:00",
     "b8ef47edb7048f7998cb": "2026-12-11T03:05:25+00:00",
+    "1187f9caaca0635a5ee1": "2026-12-11T03:05:00+00:00",
     "4b5618c48858970d437a": "2026-12-11T03:04:00+00:00",
     "a1e790b67330418aab6c": "2026-12-11T03:02:41+00:00",
     "0b9fbece629d2a54f93c": "2026-12-11T03:02:00+00:00",
@@ -218,6 +267,7 @@
     "99b52157620e9af0d51e": "2026-12-11T01:51:36+00:00",
     "da7175a7c57703d87ac5": "2026-12-11T01:51:17+00:00",
     "d89847597452773da24a": "2026-12-11T01:50:53+00:00",
+    "01dfc2f900848aa5ae38": "2026-12-11T01:50:35+00:00",
     "f64d0f8eed7db625e89b": "2026-12-11T01:50:00+00:00",
     "7cb32b6679ebd235dc25": "2026-12-11T01:50:00+00:00",
     "42f585aa4478e51996ac": "2026-12-11T01:49:00+00:00",
@@ -248,6 +298,7 @@
     "f7164dc9508a43d55818": "2026-12-11T01:36:00+00:00",
     "19ee781866839d516667": "2026-12-11T01:35:00+00:00",
     "95021fa78bc688df075a": "2026-12-11T01:35:00+00:00",
+    "39d305d5487456369a99": "2026-12-11T01:35:00+00:00",
     "6678e4572f2f30ea41a5": "2026-12-11T01:34:37+00:00",
     "b606a9322078e7dd6019": "2026-12-11T01:34:00+00:00",
     "6f4fc3287294064d4535": "2026-12-11T01:33:45+00:00",
@@ -2130,36 +2181,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "kotor-remake-trailer-leak-game-pass-launch",
-      "summary": "Leaked KOTOR Remake trailer confirms Xbox Game Pass launch",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-10T10:01:33.860590+00:00"
-    },
-    {
-      "topic": "digital-foundry-xenoblade-chronicles-3-switch-2",
-      "summary": "Digital Foundry praises Xenoblade Chronicles 3 Switch 2 edition performance",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-10T10:01:33.860590+00:00"
-    },
-    {
-      "topic": "tencent-invests-500m-ubisoft-vantage-studios",
-      "summary": "Tencent invests another $487M into Ubisoft's Vantage Studios subsidiary",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-10T10:01:33.860590+00:00"
-    },
-    {
-      "topic": "attack-on-titan-3-switch-2-performance-issues",
-      "summary": "Attack on Titan 3 suffers severe performance issues on Switch 2",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-10T10:01:33.860590+00:00"
-    },
-    {
-      "topic": "nvidia-reflex-2-launch-the-finals",
-      "summary": "NVIDIA launches Reflex 2 with Frame Warp support",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-10T10:31:04.737400+00:00"
-    },
-    {
       "topic": "simpsons-hit-and-run-remake-trailer-registered",
       "summary": "Simpsons Hit and Run remake trailer registered online",
       "source": "Insider Gaming",
@@ -2488,6 +2509,36 @@
       "summary": "Ken Levine's Judas gets 2027 release window and trailer",
       "source": "DSOGaming",
       "sent_utc": "2026-12-11T04:01:24.155510+00:00"
+    },
+    {
+      "topic": "gta-6-wins-game-of-the-year-tga-2026",
+      "summary": "GTA VI wins Game of the Year at The Game Awards 2026",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-11T04:30:58.358762+00:00"
+    },
+    {
+      "topic": "star-wars-kotor-remake-multiplatform-xbox-game-pass",
+      "summary": "Star Wars Knights of the Old Republic Remake re-revealed",
+      "source": "Gematsu",
+      "sent_utc": "2026-12-11T04:30:58.358762+00:00"
+    },
+    {
+      "topic": "injustice-3-officially-announced",
+      "summary": "Injustice 3 officially announced for current gen platforms",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-11T04:30:58.358762+00:00"
+    },
+    {
+      "topic": "ace-attorney-next-chapter-announced",
+      "summary": "Next chapter of Ace Attorney is officially in development",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-11T04:30:58.358762+00:00"
+    },
+    {
+      "topic": "monster-hunter-wilds-ascendance-open-beta",
+      "summary": "Monster Hunter Wilds Ascendance Open Beta announced for PS5",
+      "source": "YouTube: PlayStation",
+      "sent_utc": "2026-12-11T04:30:58.358762+00:00"
     }
   ],
   "reminded_events": {
@@ -2497,5 +2548,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T04:01:24.702925+00:00"
+  "updated_utc": "2026-12-11T04:30:59.261883+00:00"
 }
