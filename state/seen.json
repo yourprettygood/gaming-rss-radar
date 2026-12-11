@@ -1,7 +1,14 @@
 {
   "seen": {
+    "bf4d81533ac93b84ba90": "2026-12-11T15:26:08+00:00",
+    "83ceedde72886e2b3d40": "2026-12-11T15:25:46+00:00",
+    "5c40d548d7526f6ab944": "2026-12-11T15:12:40+00:00",
+    "d2ca5ee92a316f99e07f": "2026-12-11T15:11:00+00:00",
+    "dcd291ebc453f75b0c2b": "2026-12-11T15:09:20+00:00",
     "a94568fac36decafb5e2": "2026-12-11T15:00:00+00:00",
+    "0f2c5aee93f46331f5bd": "2026-12-11T15:00:00+00:00",
     "aaebe49b20c5bb530e89": "2026-12-11T14:59:40+00:00",
+    "a37b696cc430f73705e1": "2026-12-11T14:53:59+00:00",
     "934726cda13d79f3267c": "2026-12-11T14:44:44+00:00",
     "cbea32a7526c2b4b7a0d": "2026-12-11T14:30:00+00:00",
     "1bfd0040d534c24a0eae": "2026-12-11T14:15:00+00:00",
@@ -2293,24 +2300,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-60-million-copies-sold-21-days",
-      "summary": "GTA VI sold estimated 60 million copies in 21 days",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-10T20:31:28.833935+00:00"
-    },
-    {
-      "topic": "unreal-engine-5-9-released-webgpu-browser-support",
-      "summary": "Unreal Engine 5.9 released with WebGPU and AI agents",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-10T20:31:28.833935+00:00"
-    },
-    {
-      "topic": "doom-the-dark-ages-revelations-expansion-announcement",
-      "summary": "DOOM The Dark Ages Revelations campaign expansion announced",
-      "source": "YouTube: Bethesda Softworks",
-      "sent_utc": "2026-12-10T22:01:22.309422+00:00"
-    },
-    {
       "topic": "the-game-awards-2026-everything-announced",
       "summary": "Everything announced at The Game Awards 2026 event",
       "source": "Insider Gaming",
@@ -2651,6 +2640,24 @@
       "summary": "Modders run Vice City and iOS 27 in GTA 6",
       "source": "VideoCardz",
       "sent_utc": "2026-12-11T15:01:47.465395+00:00"
+    },
+    {
+      "topic": "dead-rising-wreckoning-announced-2028",
+      "summary": "Dead Rising Wreckoning featuring Frank West announced for 2028 release",
+      "source": "YouTube: Xbox",
+      "sent_utc": "2026-12-11T15:31:30.516014+00:00"
+    },
+    {
+      "topic": "intel-core-ultra-9-4970k-x3d-competitor-geekbench",
+      "summary": "Intel Core Ultra 9 4970K BFC spotted on Geekbench database",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-11T15:31:30.516014+00:00"
+    },
+    {
+      "topic": "hollow-knight-silksong-sea-of-sorrow-details",
+      "summary": "Team Cherry details access to Sea of Sorrow in Silksong",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-11T15:31:30.516014+00:00"
     }
   ],
   "reminded_events": {
@@ -2660,5 +2667,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T15:01:48.305861+00:00"
+  "updated_utc": "2026-12-11T15:31:30.906867+00:00"
 }
