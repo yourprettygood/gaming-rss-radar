@@ -1,5 +1,9 @@
 {
   "seen": {
+    "623de272c5f10155ca5a": "2026-12-11T13:51:40+00:00",
+    "abda9248bd855e01ffc1": "2026-12-11T13:43:09+00:00",
+    "4a26e9b86b0cfa8974f2": "2026-12-11T13:30:00+00:00",
+    "be6828a346f669f4d2c8": "2026-12-11T13:30:00+00:00",
     "7776663652e2ba91d851": "2026-12-11T13:23:34+00:00",
     "46d248efb7cf14eea8dd": "2026-12-11T13:15:00+00:00",
     "31d2056b926d35d77d67": "2026-12-11T13:13:04+00:00",
@@ -2278,18 +2282,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "04fb3bb2a532f9496a1f",
-      "summary": "Bosgame VTA439 Mini PC Hands On, Ryzen AI HX 470 Power!",
-      "source": "YouTube: The Game Awards",
-      "sent_utc": "2026-12-10T16:01:22.378490+00:00"
-    },
-    {
-      "topic": "sony-biggest-shareholder-gungho",
-      "summary": "Sony Music acquires 23% stake in GungHo Online Entertainment",
-      "source": "Push Square",
-      "sent_utc": "2026-12-10T16:31:08.318150+00:00"
-    },
-    {
       "topic": "dragon-quest-monsters-japan-charts-switch-2",
       "summary": "Dragon Quest Monsters tops Japanese boxed charts over GTA 6",
       "source": "Nintendo Life",
@@ -2636,6 +2628,18 @@
       "summary": "Capcom announces Resident Evil Fragments animated anthology",
       "source": "Nintendo Life",
       "sent_utc": "2026-12-11T12:31:33.564655+00:00"
+    },
+    {
+      "topic": "hitman-world-of-assassination-88m-players",
+      "summary": "Hitman World of Assassination reaches 88M players with 28M sales",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-11T14:02:13.556333+00:00"
+    },
+    {
+      "topic": "tomb-raider-legacy-of-atlantis-new-content",
+      "summary": "Tomb Raider Legacy of Atlantis adds new present day storyline",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-11T14:02:13.556333+00:00"
     }
   ],
   "reminded_events": {
@@ -2645,5 +2649,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T13:31:03.100795+00:00"
+  "updated_utc": "2026-12-11T14:02:14.000262+00:00"
 }
