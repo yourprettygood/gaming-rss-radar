@@ -1,7 +1,62 @@
 {
   "seen": {
+    "ecc87253e6871069d199": "2026-12-11T02:59:00+00:00",
+    "42c63062477ed314d895": "2026-12-11T02:57:45+00:00",
+    "0bac597507fc9191fa85": "2026-12-11T02:56:10+00:00",
+    "ac5cc0d17485f4946107": "2026-12-11T02:56:00+00:00",
+    "c95fb6d8bb9b741ba659": "2026-12-11T02:56:00+00:00",
+    "4cc0320f5bce6958df0a": "2026-12-11T02:55:40+00:00",
+    "0699857506e92f871946": "2026-12-11T02:55:39+00:00",
+    "94d4320586ac07f4dad6": "2026-12-11T02:55:33+00:00",
+    "b3b5074ab82c371d2e99": "2026-12-11T02:55:00+00:00",
+    "bf0034b2bb6a739225c1": "2026-12-11T02:55:00+00:00",
+    "e2895c1db8a96aa19599": "2026-12-11T02:55:00+00:00",
+    "f4752b46250bb9a1c3d4": "2026-12-11T02:53:07+00:00",
+    "70630f9ceb9564ac5f56": "2026-12-11T02:53:00+00:00",
+    "4dee59ccd534e79364b4": "2026-12-11T02:52:36+00:00",
+    "9feb449e1c658b12e8fd": "2026-12-11T02:50:00+00:00",
+    "9683b91c844012c42d80": "2026-12-11T02:49:04+00:00",
+    "2ba9b27b5a095aab531f": "2026-12-11T02:49:00+00:00",
+    "c6ccc2327b1414787b3d": "2026-12-11T02:48:38+00:00",
+    "5883f1a64b93802c397f": "2026-12-11T02:48:10+00:00",
+    "eb2620965647e06e53d7": "2026-12-11T02:48:00+00:00",
+    "4a01bb53b1207ac25492": "2026-12-11T02:47:17+00:00",
+    "c066da9569d3b101bc80": "2026-12-11T02:47:10+00:00",
+    "7cbaa826c352912149b1": "2026-12-11T02:47:00+00:00",
+    "44d78dc8f98fb7d9a9f2": "2026-12-11T02:45:00+00:00",
+    "a56de2a3c555182e0ab5": "2026-12-11T02:44:00+00:00",
+    "83e299089c4acadfe6ee": "2026-12-11T02:43:47+00:00",
+    "fbcab32f0c239ed44d0d": "2026-12-11T02:41:59+00:00",
+    "e131bf314a3b47ef2899": "2026-12-11T02:41:00+00:00",
+    "f4a3269d59bdf1bfceb1": "2026-12-11T02:40:00+00:00",
+    "e76eb015234af731ba9c": "2026-12-11T02:40:00+00:00",
+    "fcf1704bbf74f9a4072d": "2026-12-11T02:40:00+00:00",
+    "0d29182774b96cdba0dc": "2026-12-11T02:40:00+00:00",
+    "b4f92e0c93bdca7eb55c": "2026-12-11T02:39:53+00:00",
+    "131359b6a33b39e22265": "2026-12-11T02:39:01+00:00",
+    "7bc2c92da419f8447fbe": "2026-12-11T02:39:00+00:00",
+    "76c382b845e256541f30": "2026-12-11T02:37:00+00:00",
+    "4be7d490c21867bc29d9": "2026-12-11T02:36:22+00:00",
+    "857da7ffd6d8ddb2f563": "2026-12-11T02:35:08+00:00",
+    "eb6bb7db15d67b20f9a4": "2026-12-11T02:35:00+00:00",
+    "4af91051f227c9f56d82": "2026-12-11T02:35:00+00:00",
+    "c80f1cb6872a7b4fb73c": "2026-12-11T02:34:00+00:00",
+    "18fe8f4f790cdbaeb93c": "2026-12-11T02:34:00+00:00",
+    "627c7300840e5210e17d": "2026-12-11T02:34:00+00:00",
+    "955eadb4ce73a6ad1728": "2026-12-11T02:33:04+00:00",
+    "d7dfb8da293ff797c46d": "2026-12-11T02:33:00+00:00",
+    "27c79bc0e752673c03a7": "2026-12-11T02:32:39+00:00",
+    "2be00db9a16ff304f6e7": "2026-12-11T02:32:37+00:00",
+    "c2164d9ab847c34183ec": "2026-12-11T02:32:32+00:00",
+    "2173458dd4d898e8dac3": "2026-12-11T02:32:00+00:00",
+    "8e23a6c87eb176b84c84": "2026-12-11T02:32:00+00:00",
+    "ce500e38e5c5e4e0afc0": "2026-12-11T02:31:41+00:00",
+    "7c83fe94620b88e01aab": "2026-12-11T02:31:26+00:00",
+    "4e54bddd9fdc2edf4585": "2026-12-11T02:30:49+00:00",
+    "1724249ad515bd64a272": "2026-12-11T02:30:46+00:00",
     "20c0bd7c081b77caf581": "2026-12-11T02:30:00+00:00",
     "8b5ce05e0a17e1a18bbb": "2026-12-11T02:30:00+00:00",
+    "ad9c3216dcd938bc15e7": "2026-12-11T02:30:00+00:00",
     "70aba61e24540d041086": "2026-12-11T02:27:00+00:00",
     "599dae944968371f66aa": "2026-12-11T02:27:00+00:00",
     "d218b392318cd7e7ee38": "2026-12-11T02:26:00+00:00",
@@ -1973,36 +2028,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "kojima-od-game-awards-appearance",
-      "summary": "Hideo Kojima's OD expected at TGA amid Xbox exclusivity questions",
-      "source": "Push Square",
-      "sent_utc": "2026-12-09T18:31:14.045217+00:00"
-    },
-    {
-      "topic": "minecraft-switch-2-joy-con-2-mouse-mode",
-      "summary": "Minecraft on Nintendo Switch 2 gets Joy-Con mouse mode",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-09T19:31:08.506971+00:00"
-    },
-    {
-      "topic": "gta-6-online-summer-2027-release-report",
-      "summary": "GTA VI Online release likely delayed until Summer 2027",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-09T20:30:59.678410+00:00"
-    },
-    {
-      "topic": "tencent-invests-500m-ubisoft-vantage-studios",
-      "summary": "Tencent invests $500M in Ubisoft, increasing Vantage stake",
-      "source": "Bluesky: Shinobi602",
-      "sent_utc": "2026-12-09T20:30:59.678410+00:00"
-    },
-    {
-      "topic": "gta-6-lucia-porn-hub-search-spike",
-      "summary": "GTA 6 Lucia searches surged on PornHub this year",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-09T21:01:13.983861+00:00"
-    },
-    {
       "topic": "tencent-invests-500m-ubisoft-vantage-studios",
       "summary": "Tencent invests nearly 500 million dollars in Ubisoft",
       "source": "Insider Gaming",
@@ -2331,6 +2356,36 @@
       "summary": "PC demo released for sci-fi RPG Exodus by Archetype",
       "source": "DSOGaming",
       "sent_utc": "2026-12-11T02:31:05.471750+00:00"
+    },
+    {
+      "topic": "simpsons-hit-run-remake-announced",
+      "summary": "Activision announced The Simpsons Hit Run remake",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-11T03:01:08.011146+00:00"
+    },
+    {
+      "topic": "spyro-a-realm-beyond-open-world",
+      "summary": "Spyro A Realm Beyond open world sequel April 2027",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-11T03:01:08.011146+00:00"
+    },
+    {
+      "topic": "it-takes-another-two-hazelight",
+      "summary": "Hazelight Games announces It Takes Another Two for 2028",
+      "source": "Bluesky: Shinobi602",
+      "sent_utc": "2026-12-11T03:01:08.011146+00:00"
+    },
+    {
+      "topic": "back-4-blood-2-announced",
+      "summary": "Back 4 Blood 2 release date revealed at TGA",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-11T03:01:08.011146+00:00"
+    },
+    {
+      "topic": "big-walk-developer-xbox-boycott-tga",
+      "summary": "Big Walk developer tells gamers to boycott Xbox at TGA",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-11T03:01:08.011146+00:00"
     }
   ],
   "reminded_events": {
@@ -2340,5 +2395,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T02:31:05.910400+00:00"
+  "updated_utc": "2026-12-11T03:01:08.596177+00:00"
 }
