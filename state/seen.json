@@ -1,5 +1,11 @@
 {
   "seen": {
+    "5d37b9a22fb78286ca27": "2026-12-11T19:30:00+00:00",
+    "6001b37e527b68ad8965": "2026-12-11T19:24:24+00:00",
+    "48b69559278cdf51bea1": "2026-12-11T19:21:00+00:00",
+    "6ba290d76ed325ddfff4": "2026-12-11T19:05:00+00:00",
+    "a0a575aebfce1ccb3aca": "2026-12-11T19:04:13+00:00",
+    "32cf97d114b2e02bb1a5": "2026-12-11T19:02:00+00:00",
     "8c51b3435bbded7bec5f": "2026-12-11T18:55:00+00:00",
     "35a6544b1d0eb2e325eb": "2026-12-11T18:52:50+00:00",
     "1e29155ba2fa20216072": "2026-12-11T18:52:00+00:00",
@@ -270,6 +276,7 @@
     "e40f4effe8bdd3ae9d99": "2026-12-11T03:16:12+00:00",
     "2cb35ccc847648666b3f": "2026-12-11T03:16:00+00:00",
     "4d2e3f0b86d0b2bc3540": "2026-12-11T03:15:00+00:00",
+    "67f6e07ddb5cf6768250": "2026-12-11T03:13:52+00:00",
     "596facb2e798074365fa": "2026-12-11T03:13:25+00:00",
     "03977e17c320faab085b": "2026-12-11T03:13:00+00:00",
     "96903979fa28be17c857": "2026-12-11T03:13:00+00:00",
@@ -277,6 +284,7 @@
     "632217fa4d0bae0665e2": "2026-12-11T03:09:54+00:00",
     "3f9e12e21ee24d29509a": "2026-12-11T03:09:00+00:00",
     "de16773e23de1e2c03dd": "2026-12-11T03:08:48+00:00",
+    "83d468c2ce8bf63a4a42": "2026-12-11T03:08:30+00:00",
     "c0cc66807a591333156b": "2026-12-11T03:08:00+00:00",
     "a832173ec789e45a154e": "2026-12-11T03:07:00+00:00",
     "47aedbb358d2bae8f2f8": "2026-12-11T03:06:00+00:00",
@@ -286,9 +294,11 @@
     "a1e790b67330418aab6c": "2026-12-11T03:02:41+00:00",
     "0b9fbece629d2a54f93c": "2026-12-11T03:02:00+00:00",
     "74d041ea2dbce01cd7ec": "2026-12-11T03:01:19+00:00",
+    "600b50336015a1befc04": "2026-12-11T03:01:13+00:00",
     "fb0d399b1ee869e42dff": "2026-12-11T03:01:00+00:00",
     "039227bb57700f78dae8": "2026-12-11T03:00:00+00:00",
     "22994748cc1c65356b04": "2026-12-11T03:00:00+00:00",
+    "9dcd559245f87cd7c224": "2026-12-11T02:59:03+00:00",
     "ecc87253e6871069d199": "2026-12-11T02:59:00+00:00",
     "42c63062477ed314d895": "2026-12-11T02:57:45+00:00",
     "5b9858f528f466e860e7": "2026-12-11T02:56:27+00:00",
@@ -2352,24 +2362,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "final-fantasy-7-revelation-tga-trailer",
-      "summary": "Final Fantasy 7 Revelation TGA 2026 trailer surprise",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-11T02:01:08.327652+00:00"
-    },
-    {
-      "topic": "kingdom-hearts-4-tga-trailer-zootopia",
-      "summary": "Kingdom Hearts IV The Game Awards 2026 trailer",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-11T02:01:08.327652+00:00"
-    },
-    {
-      "topic": "shinji-mikami-unbound-studio-three-games",
-      "summary": "Shinji Mikami Unbound studio working on three games",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-11T02:01:08.327652+00:00"
-    },
-    {
       "topic": "dead-rising-wreckoning-announced-2028",
       "summary": "Dead Rising Wreckoning announced for multiplatform",
       "source": "Bluesky: Shinobi602",
@@ -2710,6 +2702,24 @@
       "summary": "BioShock: Legacy Collection released as free update to 2016 bundle",
       "source": "YouTube: Xbox",
       "sent_utc": "2026-12-11T18:31:23.416461+00:00"
+    },
+    {
+      "topic": "cyberpunk-night-city-stories-animated-anthology",
+      "summary": "Cyberpunk Night City Stories animated anthology series announced",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-11T19:31:18.237793+00:00"
+    },
+    {
+      "topic": "until-dawn-2-yoonas-nightmare-trailer",
+      "summary": "Until Dawn 2 Yoona's Nightmare trailer released",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-11T19:31:18.237793+00:00"
+    },
+    {
+      "topic": "resident-evil-requiem-shut-out-tga-2026-gta-6-wins",
+      "summary": "Resident Evil Requiem shut out at TGA 2026 while GTA 6 wins 8",
+      "source": "MP1st",
+      "sent_utc": "2026-12-11T19:31:18.237793+00:00"
     }
   ],
   "reminded_events": {
@@ -2719,5 +2729,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T19:01:20.320212+00:00"
+  "updated_utc": "2026-12-11T19:31:18.784126+00:00"
 }
