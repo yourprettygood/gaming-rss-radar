@@ -1,5 +1,8 @@
 {
   "seen": {
+    "7f7fb76c11c59fa326a6": "2026-12-11T15:31:21+00:00",
+    "550796e493aa5adbd4a1": "2026-12-11T15:30:00+00:00",
+    "5e188db29f66969afb9d": "2026-12-11T15:27:20+00:00",
     "bf4d81533ac93b84ba90": "2026-12-11T15:26:08+00:00",
     "83ceedde72886e2b3d40": "2026-12-11T15:25:46+00:00",
     "5c40d548d7526f6ab944": "2026-12-11T15:12:40+00:00",
@@ -2300,18 +2303,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "the-game-awards-2026-everything-announced",
-      "summary": "Everything announced at The Game Awards 2026 event",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-10T23:30:57.004196+00:00"
-    },
-    {
-      "topic": "gta-6-loses-metacritic-top-spot",
-      "summary": "GTA 6 loses Metacritic top spot to Ocarina of Time",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-11T01:01:01.518106+00:00"
-    },
-    {
       "topic": "monster-hunter-wilds-ascendance-open-beta",
       "summary": "Monster Hunter Wilds Ascendance open beta announced",
       "source": "Nintendo Life",
@@ -2658,6 +2649,18 @@
       "summary": "Team Cherry details access to Sea of Sorrow in Silksong",
       "source": "Bluesky: Wario64",
       "sent_utc": "2026-12-11T15:31:30.516014+00:00"
+    },
+    {
+      "topic": "lord-of-the-rings-legolas-new-details",
+      "summary": "Crystal Dynamics reveals new Lord of the Rings Legolas details",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-11T16:01:43.852165+00:00"
+    },
+    {
+      "topic": "injustice-3-harley-quinn-pre-order-bonus",
+      "summary": "Harley Quinn is a pre-order bonus for Injustice 3 on PS5",
+      "source": "Push Square",
+      "sent_utc": "2026-12-11T16:01:43.852165+00:00"
     }
   ],
   "reminded_events": {
@@ -2667,5 +2670,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T15:31:30.906867+00:00"
+  "updated_utc": "2026-12-11T16:01:44.456900+00:00"
 }
