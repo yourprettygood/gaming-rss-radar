@@ -1,5 +1,7 @@
 {
   "seen": {
+    "c3f5b418a5a0c1234e60": "2026-12-11T06:47:00+00:00",
+    "f739552da74c3b011df0": "2026-12-11T06:32:00+00:00",
     "046affb63f7fd179ff44": "2026-12-11T06:21:00+00:00",
     "b37020cf662209b7aa5d": "2026-12-11T06:10:00+00:00",
     "bd7178f262c2d10c7102": "2026-12-11T05:55:00+00:00",
@@ -133,6 +135,7 @@
     "dd204f9fd5781af019e2": "2026-12-11T03:29:00+00:00",
     "313110f437cfcc583bb9": "2026-12-11T03:28:37+00:00",
     "2eccfbc4d78dfe8c3909": "2026-12-11T03:28:35+00:00",
+    "33b047ee0069820c30aa": "2026-12-11T03:28:15+00:00",
     "5eba944d382adca8a5d6": "2026-12-11T03:27:00+00:00",
     "455aaf63676cc273ca3f": "2026-12-11T03:26:30+00:00",
     "f88c4e3162608d514427": "2026-12-11T03:26:00+00:00",
@@ -2226,12 +2229,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "elden-ring-real-time-full-path-tracing-mod",
-      "summary": "Elden Ring receives real-time full path tracing mod",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-10T14:01:20.645772+00:00"
-    },
-    {
       "topic": "cd-projekt-red-ai-tools-development",
       "summary": "CDPR develops AI tools for efficiency but keeps human creators",
       "source": "Eurogamer",
@@ -2584,6 +2581,12 @@
       "summary": "Final Fantasy VII Revelation PC version requires 250GB storage",
       "source": "Bluesky: Wario64",
       "sent_utc": "2026-12-11T06:01:07.812242+00:00"
+    },
+    {
+      "topic": "honkai-star-rail-ff7-remake-collaboration",
+      "summary": "Honkai Star Rail and Final Fantasy VII Remake collaboration announced",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-11T07:01:04.990723+00:00"
     }
   ],
   "reminded_events": {
@@ -2593,5 +2596,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T06:30:51.704327+00:00"
+  "updated_utc": "2026-12-11T07:01:05.471715+00:00"
 }
