@@ -1,5 +1,15 @@
 {
   "seen": {
+    "8bd0207c7b036a557645": "2026-12-11T16:15:33+00:00",
+    "ddb6f33e4d189a04459a": "2026-12-11T16:15:22+00:00",
+    "e0594670ef40826ce41a": "2026-12-11T16:11:00+00:00",
+    "d5fcba912bf5d0ecb937": "2026-12-11T16:10:00+00:00",
+    "0da3a8ee10efb88a6bb9": "2026-12-11T16:07:53+00:00",
+    "d69906e34920209cf77d": "2026-12-11T16:00:26+00:00",
+    "4d7fb79eb2997659d974": "2026-12-11T16:00:15+00:00",
+    "0d8064ebad91d59c1cdf": "2026-12-11T16:00:00+00:00",
+    "aa1587a55599299f57a9": "2026-12-11T16:00:00+00:00",
+    "8b60e79a41d7ca319c57": "2026-12-11T15:50:14+00:00",
     "7f7fb76c11c59fa326a6": "2026-12-11T15:31:21+00:00",
     "550796e493aa5adbd4a1": "2026-12-11T15:30:00+00:00",
     "5e188db29f66969afb9d": "2026-12-11T15:27:20+00:00",
@@ -32,8 +42,10 @@
     "ce44bd5ba97892f34fda": "2026-12-11T13:00:37+00:00",
     "3652c80134e038c4ebcd": "2026-12-11T13:00:00+00:00",
     "c3be238a1161f641f33c": "2026-12-11T13:00:00+00:00",
+    "0d6fe3e54ead0903ebc1": "2026-12-11T12:45:40+00:00",
     "412814008b9e0e86d9b7": "2026-12-11T12:41:14+00:00",
     "052fbc2804de3d3e1868": "2026-12-11T12:34:08+00:00",
+    "fddd36f5eb3c86c3a431": "2026-12-11T12:30:13+00:00",
     "3faa25bfa9a18509702e": "2026-12-11T12:30:00+00:00",
     "3b9376fd0c2854f6410f": "2026-12-11T12:21:58+00:00",
     "9ad711799848c9946343": "2026-12-11T12:18:02+00:00",
@@ -2303,12 +2315,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "monster-hunter-wilds-ascendance-open-beta",
-      "summary": "Monster Hunter Wilds Ascendance open beta announced",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-11T01:01:01.518106+00:00"
-    },
-    {
       "topic": "witcher-4-lady-gaga-gameplay-trailer",
       "summary": "Witcher 4 trailer features Geralt and Lady Gaga",
       "source": "Bluesky: Shinobi602",
@@ -2661,6 +2667,12 @@
       "summary": "Harley Quinn is a pre-order bonus for Injustice 3 on PS5",
       "source": "Push Square",
       "sent_utc": "2026-12-11T16:01:43.852165+00:00"
+    },
+    {
+      "topic": "witcher-4-trailer-in-game-engine-cdpr",
+      "summary": "CD Projekt Red confirms Witcher 4 trailer was created in-game",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-11T16:31:09.523728+00:00"
     }
   ],
   "reminded_events": {
@@ -2670,5 +2682,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T16:01:44.456900+00:00"
+  "updated_utc": "2026-12-11T16:31:10.087858+00:00"
 }
