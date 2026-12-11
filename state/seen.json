@@ -1,6 +1,11 @@
 {
   "seen": {
+    "dfd4f6ed39a31a6c15ca": "2026-12-11T17:14:12+00:00",
+    "e6b0785ed2a60191e721": "2026-12-11T17:06:00+00:00",
+    "20d23ed0345911a71a57": "2026-12-11T17:06:00+00:00",
+    "4d3d8dccbbf6aee34e39": "2026-12-11T17:00:32+00:00",
     "30515cb0c76d89390cde": "2026-12-11T17:00:00+00:00",
+    "f15fb351515c4eb800e4": "2026-12-11T17:00:00+00:00",
     "b681792e7e057acca43a": "2026-12-11T16:53:42+00:00",
     "d8d436617cf831adc4d7": "2026-12-11T16:40:00+00:00",
     "b605104f390a2ca7ae64": "2026-12-11T16:36:21+00:00",
@@ -134,6 +139,7 @@
     "bb82a2c4b6537c6c02c6": "2026-12-11T04:18:22+00:00",
     "a9b3c9389feb8959bf20": "2026-12-11T04:18:22+00:00",
     "c9da740dd427368eb659": "2026-12-11T04:18:22+00:00",
+    "429410369690b5043d25": "2026-12-11T04:18:22+00:00",
     "99a8107529f99b974f83": "2026-12-11T04:18:17+00:00",
     "0838d93501d82b6a5774": "2026-12-11T04:18:10+00:00",
     "7c1ac42a06a953695ac5": "2026-12-11T04:18:09+00:00",
@@ -284,6 +290,7 @@
     "445a898cdc871a3bda74": "2026-12-11T02:50:00+00:00",
     "9683b91c844012c42d80": "2026-12-11T02:49:04+00:00",
     "2ba9b27b5a095aab531f": "2026-12-11T02:49:00+00:00",
+    "351ac468fcf8daffa761": "2026-12-11T02:48:52+00:00",
     "c6ccc2327b1414787b3d": "2026-12-11T02:48:38+00:00",
     "5883f1a64b93802c397f": "2026-12-11T02:48:10+00:00",
     "eb2620965647e06e53d7": "2026-12-11T02:48:00+00:00",
@@ -2321,12 +2328,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "bioshock-remake-memento-mori-announced",
-      "summary": "2K Games announces BioShock Remake and Memento Mori",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-11T01:30:57.927468+00:00"
-    },
-    {
       "topic": "manni-perez-best-performance-gta-6-lucia",
       "summary": "Manni Perez wins Best Performance for Lucia in GTA 6",
       "source": "Bluesky: Shinobi602",
@@ -2679,6 +2680,12 @@
       "summary": "New Resident Evil Requiem prequel announced for Xbox",
       "source": "YouTube: Xbox",
       "sent_utc": "2026-12-11T17:02:08.127776+00:00"
+    },
+    {
+      "topic": "kotor-remake-game-pass-clarification",
+      "summary": "Saber clarifies KOTOR remake Game Pass inclusion was likely an error",
+      "source": "Bluesky: Tom Warren",
+      "sent_utc": "2026-12-11T17:31:33.524481+00:00"
     }
   ],
   "reminded_events": {
@@ -2688,5 +2695,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T17:02:08.438260+00:00"
+  "updated_utc": "2026-12-11T17:31:33.979828+00:00"
 }
