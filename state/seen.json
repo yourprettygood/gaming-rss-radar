@@ -1,5 +1,13 @@
 {
   "seen": {
+    "03de1b55561c21217df9": "2026-12-11T18:00:00+00:00",
+    "63fe20559142b744eb5e": "2026-12-11T17:56:00+00:00",
+    "26ac470d1064eee18fce": "2026-12-11T17:56:00+00:00",
+    "b374867b5f5cb3563e72": "2026-12-11T17:55:00+00:00",
+    "857cc2b505b895b9e386": "2026-12-11T17:50:00+00:00",
+    "fa0538ed018607281a7c": "2026-12-11T17:47:44+00:00",
+    "1db410658b30c5a2c767": "2026-12-11T17:31:28+00:00",
+    "6c8d347429f9b0df22b6": "2026-12-11T17:30:00+00:00",
     "dfd4f6ed39a31a6c15ca": "2026-12-11T17:14:12+00:00",
     "e6b0785ed2a60191e721": "2026-12-11T17:06:00+00:00",
     "20d23ed0345911a71a57": "2026-12-11T17:06:00+00:00",
@@ -286,6 +294,7 @@
     "4dee59ccd534e79364b4": "2026-12-11T02:52:36+00:00",
     "1a02b85c595b204518a5": "2026-12-11T02:52:06+00:00",
     "fb1b7255db333781c43a": "2026-12-11T02:51:49+00:00",
+    "6bbcabbdc14e1d4a9e0e": "2026-12-11T02:50:57+00:00",
     "9feb449e1c658b12e8fd": "2026-12-11T02:50:00+00:00",
     "445a898cdc871a3bda74": "2026-12-11T02:50:00+00:00",
     "9683b91c844012c42d80": "2026-12-11T02:49:04+00:00",
@@ -2328,18 +2337,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "manni-perez-best-performance-gta-6-lucia",
-      "summary": "Manni Perez wins Best Performance for Lucia in GTA 6",
-      "source": "Bluesky: Shinobi602",
-      "sent_utc": "2026-12-11T01:30:57.927468+00:00"
-    },
-    {
-      "topic": "tales-of-the-abyss-reprise-announced",
-      "summary": "Tales of the Abyss Reprise announced for multiple platforms",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-11T01:30:57.927468+00:00"
-    },
-    {
       "topic": "dead-rising-wreckoning-announced",
       "summary": "Dead Rising Wreckoning announced for release in 2028",
       "source": "Bluesky: Wario64",
@@ -2686,6 +2683,18 @@
       "summary": "Saber clarifies KOTOR remake Game Pass inclusion was likely an error",
       "source": "Bluesky: Tom Warren",
       "sent_utc": "2026-12-11T17:31:33.524481+00:00"
+    },
+    {
+      "topic": "007-first-light-5-million-sales",
+      "summary": "007 First Light reaches 5 million copies sold",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-11T18:01:08.471313+00:00"
+    },
+    {
+      "topic": "kotor-remake-game-pass-clarification",
+      "summary": "KOTOR Remake not coming to Game Pass day one",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-11T18:01:08.471313+00:00"
     }
   ],
   "reminded_events": {
@@ -2695,5 +2704,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T17:31:33.979828+00:00"
+  "updated_utc": "2026-12-11T18:01:08.792499+00:00"
 }
