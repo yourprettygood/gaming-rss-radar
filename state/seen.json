@@ -1,5 +1,19 @@
 {
   "seen": {
+    "cadb5c205b9edb8402ca": "2026-12-11T05:22:17+00:00",
+    "2ae2d20443dbeda451b8": "2026-12-11T05:20:00+00:00",
+    "ea5443c0bb71db28dd9c": "2026-12-11T05:14:18+00:00",
+    "56aa6fd27c821e1e402d": "2026-12-11T05:12:00+00:00",
+    "7c2d8244bc8cea2ea277": "2026-12-11T05:12:00+00:00",
+    "07d28b7421506ad2dbb8": "2026-12-11T05:08:13+00:00",
+    "b1e30ed3a58a98c904af": "2026-12-11T05:07:18+00:00",
+    "df93440348d0da432555": "2026-12-11T05:07:00+00:00",
+    "21c2f19e8fe274bb24c4": "2026-12-11T05:06:00+00:00",
+    "7fcc8e5c4084f51cc7d2": "2026-12-11T05:04:48+00:00",
+    "ada84884314822592d79": "2026-12-11T05:04:37+00:00",
+    "e4067ee8b169fd9a1b30": "2026-12-11T05:02:00+00:00",
+    "713057649bcba32c1bd5": "2026-12-11T05:01:35+00:00",
+    "c5ff01f16ba702fdf99e": "2026-12-11T05:01:00+00:00",
     "216ac32360b8b9e224b7": "2026-12-11T04:56:00+00:00",
     "6d9b076b23dd560d63bf": "2026-12-11T04:51:00+00:00",
     "408d5aa669978d7fada5": "2026-12-11T04:51:00+00:00",
@@ -10,6 +24,7 @@
     "f732f89401497550533d": "2026-12-11T04:34:51+00:00",
     "a2183708dd2260c285ca": "2026-12-11T04:33:57+00:00",
     "cac6aa0b4dccd88ea889": "2026-12-11T04:32:17+00:00",
+    "4363214382947a4c3bb9": "2026-12-11T04:32:12+00:00",
     "57c764fb16f538a0b4b3": "2026-12-11T04:26:27+00:00",
     "1eb35b7ce10ba4b8bdba": "2026-12-11T04:20:00+00:00",
     "2c244e8047ebc838788f": "2026-12-11T04:20:00+00:00",
@@ -50,6 +65,7 @@
     "46db56f97ae46e2e42e8": "2026-12-11T04:05:17+00:00",
     "d046adeddf4a7c916b1d": "2026-12-11T04:05:00+00:00",
     "cae68a71a7142dedf5d3": "2026-12-11T04:05:00+00:00",
+    "b8499601a1e5d78cb597": "2026-12-11T04:04:51+00:00",
     "e5014208632824ee101d": "2026-12-11T04:03:50+00:00",
     "f938fe25d359da35c82c": "2026-12-11T04:03:34+00:00",
     "ac31104bf410f2594ffd": "2026-12-11T04:02:53+00:00",
@@ -75,6 +91,7 @@
     "e78938f1b876ff59ddea": "2026-12-11T03:46:00+00:00",
     "b71bb743845400dc7751": "2026-12-11T03:45:30+00:00",
     "df6291954edd87beca10": "2026-12-11T03:45:00+00:00",
+    "119903082dbb3a386a44": "2026-12-11T03:45:00+00:00",
     "cd41ad90b88839cac5e2": "2026-12-11T03:44:13+00:00",
     "fa4d369b92b68943e67c": "2026-12-11T03:43:40+00:00",
     "28b6f9a1b986f9cc3d6d": "2026-12-11T03:43:16+00:00",
@@ -2200,18 +2217,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "saudi-arabia-pif-merging-ea-savvy-games",
-      "summary": "Saudi Arabia PIF nearing deal to merge EA",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-10T12:31:00.023429+00:00"
-    },
-    {
-      "topic": "nvidia-cuts-jensen-huang-salary-1-dollar",
-      "summary": "NVIDIA cuts CEO Jensen Huang salary to 1 dollar",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-10T12:31:00.023429+00:00"
-    },
-    {
       "topic": "gta-6-lucia-actress-travis-scott-miami",
       "summary": "Lucia actress spotted filming with Travis Scott in Miami",
       "source": "RockstarINTEL",
@@ -2558,6 +2563,18 @@
       "summary": "Secret Level Season 2 teaser reveals 10 episodes",
       "source": "Bluesky: Wario64",
       "sent_utc": "2026-12-11T05:01:36.043367+00:00"
+    },
+    {
+      "topic": "street-fighter-6-tifa-lockhart-guest-character",
+      "summary": "Tifa Lockhart from Final Fantasy VII joins Street Fighter 6",
+      "source": "YouTube: PlayStation",
+      "sent_utc": "2026-12-11T05:31:09.378172+00:00"
+    },
+    {
+      "topic": "nintendo-switch-2-duskbloods-limited-edition-console",
+      "summary": "Nintendo announces Switch 2 The Duskbloods Limited Edition in Japan",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-11T05:31:09.378172+00:00"
     }
   ],
   "reminded_events": {
@@ -2567,5 +2584,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T05:01:36.367265+00:00"
+  "updated_utc": "2026-12-11T05:31:09.911663+00:00"
 }
