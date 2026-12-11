@@ -1,5 +1,9 @@
 {
   "seen": {
+    "bd7178f262c2d10c7102": "2026-12-11T05:55:00+00:00",
+    "fc753e1e78961f5bf4a9": "2026-12-11T05:41:15+00:00",
+    "27ee03c6904c191bac04": "2026-12-11T05:34:00+00:00",
+    "89a3a48e85f30d040588": "2026-12-11T05:31:00+00:00",
     "cadb5c205b9edb8402ca": "2026-12-11T05:22:17+00:00",
     "2ae2d20443dbeda451b8": "2026-12-11T05:20:00+00:00",
     "ea5443c0bb71db28dd9c": "2026-12-11T05:14:18+00:00",
@@ -2217,12 +2221,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-lucia-actress-travis-scott-miami",
-      "summary": "Lucia actress spotted filming with Travis Scott in Miami",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-10T13:30:59.385199+00:00"
-    },
-    {
       "topic": "elden-ring-real-time-full-path-tracing-mod",
       "summary": "Elden Ring receives real-time full path tracing mod",
       "source": "DSOGaming",
@@ -2575,6 +2573,12 @@
       "summary": "Nintendo announces Switch 2 The Duskbloods Limited Edition in Japan",
       "source": "Bluesky: Wario64",
       "sent_utc": "2026-12-11T05:31:09.378172+00:00"
+    },
+    {
+      "topic": "final-fantasy-7-revelation-pc-specs-250gb",
+      "summary": "Final Fantasy VII Revelation PC version requires 250GB storage",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-11T06:01:07.812242+00:00"
     }
   ],
   "reminded_events": {
@@ -2584,5 +2588,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T05:31:09.911663+00:00"
+  "updated_utc": "2026-12-11T06:01:08.276789+00:00"
 }
