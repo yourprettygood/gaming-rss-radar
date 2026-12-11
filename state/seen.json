@@ -1,5 +1,8 @@
 {
   "seen": {
+    "3b9376fd0c2854f6410f": "2026-12-11T12:21:58+00:00",
+    "9ad711799848c9946343": "2026-12-11T12:18:02+00:00",
+    "eb4ceb3609aafc3459e6": "2026-12-11T12:00:00+00:00",
     "5aee4018e5207f8a09ec": "2026-12-11T11:53:42+00:00",
     "a7eeadfb1749897b01db": "2026-12-11T11:45:29+00:00",
     "11c35665275dc49d6d98": "2026-12-11T11:45:00+00:00",
@@ -2264,24 +2267,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-ps4-to-ps5-upgrade-spike-ampere",
-      "summary": "Ampere: Over 350,000 PS4 owners upgraded to PS5 following GTA 6 launch",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-10T14:31:10.685308+00:00"
-    },
-    {
-      "topic": "df8f24604f148a0b415e",
-      "summary": "Xbox Series X - DOOMBOX available by winning sweepstakes https://news.xbox.com/en-us/2026/",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-10T15:31:09.826939+00:00"
-    },
-    {
-      "topic": "ee0e3d079830705ea674",
-      "summary": "Grand Theft Auto 6 Played On Sony FW900 - The Ultimate CRT Experience",
-      "source": "YouTube: Digital Foundry",
-      "sent_utc": "2026-12-10T15:31:09.826939+00:00"
-    },
-    {
       "topic": "04fb3bb2a532f9496a1f",
       "summary": "Bosgame VTA439 Mini PC Hands On, Ryzen AI HX 470 Power!",
       "source": "YouTube: The Game Awards",
@@ -2622,6 +2607,24 @@
       "summary": "Microsoft responds to Game Awards speech calling for Xbox boycott",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-11T11:48:08.732283+00:00"
+    },
+    {
+      "topic": "kingdom-hearts-4-tga-2026-trailer",
+      "summary": "TGA 2026 reveals Kingdom Hearts 4 and other titles",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-11T12:31:33.564655+00:00"
+    },
+    {
+      "topic": "witcher-4-prerequisite-witcher-3",
+      "summary": "Official account says play Witcher 3 before Witcher 4",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-11T12:31:33.564655+00:00"
+    },
+    {
+      "topic": "resident-evil-fragments-animated-anthology",
+      "summary": "Capcom announces Resident Evil Fragments animated anthology",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-11T12:31:33.564655+00:00"
     }
   ],
   "reminded_events": {
@@ -2631,5 +2634,5 @@
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
-  "updated_utc": "2026-12-11T12:01:21.813364+00:00"
+  "updated_utc": "2026-12-11T12:31:33.884399+00:00"
 }
