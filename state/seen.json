@@ -1,5 +1,7 @@
 {
   "seen": {
+    "8429f62869f8380713ad": "2026-12-12T11:44:40+00:00",
+    "5a6d88a9dc0505f92c54": "2026-12-12T11:30:12+00:00",
     "1cb960e432a61ebb9324": "2026-12-12T11:04:10+00:00",
     "cc7b9273e522882ae392": "2026-12-12T10:57:54+00:00",
     "d43966c3ae3fafe9cf22": "2026-12-12T10:55:50+00:00",
@@ -2808,6 +2810,12 @@
       "summary": "Lucia actress wins TGA award while opening act spoils ending",
       "source": "RockstarINTEL",
       "sent_utc": "2026-12-12T08:31:27.237033+00:00"
+    },
+    {
+      "topic": "xbox-employees-confidence-leadership-leaked-survey",
+      "summary": "Leaked internal survey reveals falling employee confidence in Xbox leadership",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-12T12:01:18.856163+00:00"
     }
   ],
   "reminded_events": {
@@ -2818,42 +2826,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "5",
-        "amd",
-        "capacity",
-        "chip",
-        "compute",
-        "expands",
-        "memory",
-        "on",
-        "rdna",
-        "sgpr",
-        "shared",
-        "user"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-10T11:34:30+00:00"
-    },
-    {
-      "tokens": [
-        "as",
-        "back",
-        "bounce",
-        "goes",
-        "in",
-        "live",
-        "marathon",
-        "mode",
-        "numbers",
-        "player",
-        "pve",
-        "symbiosis"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-10T11:52:00+00:00"
-    },
     {
       "tokens": [
         "1",
@@ -5989,7 +5961,36 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-12T10:57:54+00:00"
+    },
+    {
+      "tokens": [
+        "digimon",
+        "eternal",
+        "hero",
+        "legacy",
+        "stranger",
+        "time"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-12T11:30:12+00:00"
+    },
+    {
+      "tokens": [
+        "according",
+        "confidence",
+        "employees",
+        "falling",
+        "in",
+        "internal",
+        "is",
+        "leadership",
+        "leaked",
+        "survey",
+        "to"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-12T11:44:40+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T11:31:09.751015+00:00"
+  "updated_utc": "2026-12-12T12:01:19.417359+00:00"
 }
