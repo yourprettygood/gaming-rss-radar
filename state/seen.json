@@ -1,5 +1,8 @@
 {
   "seen": {
+    "ea5ba1684089c25a1b68": "2026-12-12T15:50:00+00:00",
+    "2727a1dae5fcd3ba2cc0": "2026-12-12T15:48:00+00:00",
+    "329019757547cd71ff13": "2026-12-12T15:39:51+00:00",
     "724074ce31f86ef5e135": "2026-12-12T15:00:07+00:00",
     "50be58106fa6e8386474": "2026-12-12T14:35:59+00:00",
     "d6ef36c836b4e3f54d64": "2026-12-12T14:15:02+00:00",
@@ -13,6 +16,7 @@
     "8429f62869f8380713ad": "2026-12-12T11:44:40+00:00",
     "13c8b2742fe1e5665029": "2026-12-12T11:36:16+00:00",
     "5a6d88a9dc0505f92c54": "2026-12-12T11:30:12+00:00",
+    "65fcdf6d972ae60fb210": "2026-12-12T11:30:11+00:00",
     "1cb960e432a61ebb9324": "2026-12-12T11:04:10+00:00",
     "cc7b9273e522882ae392": "2026-12-12T10:57:54+00:00",
     "d43966c3ae3fafe9cf22": "2026-12-12T10:55:50+00:00",
@@ -2843,53 +2847,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "470",
-        "ai",
-        "bosgame",
-        "hands",
-        "hx",
-        "mini",
-        "on",
-        "power",
-        "ryzen",
-        "vta439"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-10T15:37:53+00:00"
-    },
-    {
-      "tokens": [
-        "57",
-        "expand",
-        "gta",
-        "month",
-        "rewards",
-        "to",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-10T15:39:15+00:00"
-    },
-    {
-      "tokens": [
-        "amy",
-        "annual",
-        "at",
-        "briefly",
-        "chief",
-        "company",
-        "during",
-        "en",
-        "financial",
-        "hood",
-        "meeting",
-        "microsoft"
-      ],
-      "source": "Bluesky: Stephen Totilo",
-      "first_seen_utc": "2026-12-10T15:40:00+00:00"
-    },
     {
       "tokens": [
         "3dmark",
@@ -5914,7 +5871,25 @@
       ],
       "source": "YouTube: PlayStation",
       "first_seen_utc": "2026-12-12T15:00:07+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "candy",
+        "cane",
+        "catch",
+        "fish",
+        "fishing",
+        "gta",
+        "how",
+        "in",
+        "locations",
+        "lure",
+        "spot"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-12T15:39:51+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T15:31:06.625864+00:00"
+  "updated_utc": "2026-12-12T16:01:13.627658+00:00"
 }
