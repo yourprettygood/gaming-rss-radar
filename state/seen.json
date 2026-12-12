@@ -1,5 +1,6 @@
 {
   "seen": {
+    "f649ba0d1da12cd4fd09": "2026-12-12T08:46:03+00:00",
     "fd833397fb8cbf114353": "2026-12-12T08:24:50+00:00",
     "88ec1604be32f27eaa4d": "2026-12-12T08:18:25+00:00",
     "60017ccf30620bcac2a8": "2026-12-12T06:30:00+00:00",
@@ -2809,38 +2810,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "180",
-        "7",
-        "9800x3d",
-        "arrives",
-        "by",
-        "degrees",
-        "fake",
-        "heat",
-        "rotated",
-        "ryzen",
-        "spreader"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-10T08:40:36+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "even",
-        "gta",
-        "later",
-        "mode",
-        "not",
-        "online",
-        "or",
-        "until"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-10T08:41:47+00:00"
-    },
     {
       "tokens": [
         "day",
@@ -6026,7 +5995,22 @@
       ],
       "source": "RockstarINTEL",
       "first_seen_utc": "2026-12-12T08:24:50+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "camera",
+        "easiest",
+        "explained",
+        "gta",
+        "how",
+        "in",
+        "method",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-12T08:46:03+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T08:31:27.544563+00:00"
+  "updated_utc": "2026-12-12T09:01:29.847198+00:00"
 }
