@@ -1,6 +1,9 @@
 {
   "seen": {
+    "fe65cf4253cfd8a28d80": "2026-12-12T12:13:03+00:00",
+    "209ba86590e7eea90882": "2026-12-12T12:00:00+00:00",
     "8429f62869f8380713ad": "2026-12-12T11:44:40+00:00",
+    "13c8b2742fe1e5665029": "2026-12-12T11:36:16+00:00",
     "5a6d88a9dc0505f92c54": "2026-12-12T11:30:12+00:00",
     "1cb960e432a61ebb9324": "2026-12-12T11:04:10+00:00",
     "cc7b9273e522882ae392": "2026-12-12T10:57:54+00:00",
@@ -2826,34 +2829,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1",
-        "cuts",
-        "huang",
-        "jensen",
-        "nvidia",
-        "salary",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-10T12:06:03+00:00"
-    },
-    {
-      "tokens": [
-        "arabia",
-        "deal",
-        "ea",
-        "merge",
-        "nearing",
-        "pif",
-        "saudi",
-        "savvy",
-        "to"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-10T12:10:30+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -5990,7 +5965,49 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-12T11:44:40+00:00"
+    },
+    {
+      "tokens": [
+        "8",
+        "core",
+        "demoed",
+        "elitebook",
+        "engineering",
+        "hp",
+        "intel",
+        "lake",
+        "laptop",
+        "nova",
+        "sample"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-12T11:36:16+00:00"
+    },
+    {
+      "tokens": [
+        "14th",
+        "20th",
+        "25",
+        "guide",
+        "next",
+        "plus",
+        "ps",
+        "week"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-12T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "cdpr",
+        "graphics",
+        "match",
+        "witcher"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-12T12:13:03+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T12:01:19.417359+00:00"
+  "updated_utc": "2026-12-12T12:30:56.494771+00:00"
 }
