@@ -1,5 +1,6 @@
 {
   "seen": {
+    "9cec44eeedc54c878d98": "2026-12-12T17:00:00+00:00",
     "c65ea0df5cc8b1d57555": "2026-12-12T16:43:04+00:00",
     "e059ded08e3ced52857b": "2026-12-12T16:33:39+00:00",
     "4ffcff27152300bf3419": "2026-12-12T16:17:00+00:00",
@@ -2866,36 +2867,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "80gbps",
-        "icraft",
-        "maxsun",
-        "motherboard",
-        "support",
-        "teases",
-        "usb",
-        "vertex",
-        "z990"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-10T17:15:52+00:00"
-    },
-    {
-      "tokens": [
-        "009",
-        "1",
-        "10",
-        "adds",
-        "mode",
-        "mortis",
-        "on",
-        "update",
-        "valor"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-10T17:27:23+00:00"
-    },
     {
       "tokens": [
         "60",
@@ -5925,7 +5896,23 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-12T16:43:04+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "absolutely",
+        "an",
+        "dawn",
+        "essential",
+        "exclusive",
+        "in",
+        "like",
+        "looks",
+        "until"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-12T17:00:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T17:02:00.080531+00:00"
+  "updated_utc": "2026-12-12T17:31:03.352689+00:00"
 }
