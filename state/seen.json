@@ -1,5 +1,6 @@
 {
   "seen": {
+    "5d0d5a57afca90c171d5": "2026-12-12T21:27:08+00:00",
     "7cb45198459f9020c8b2": "2026-12-12T20:00:14+00:00",
     "2fc7246cfd2cde0cd965": "2026-12-12T19:00:12+00:00",
     "44a0c40e96bc8758da9e": "2026-12-12T19:00:00+00:00",
@@ -2879,6 +2880,12 @@
       "summary": "CD Projekt Red credits 18 modders in Cyberpunk 2077 patch 2.51",
       "source": "Eurogamer",
       "sent_utc": "2026-12-12T19:01:15.728267+00:00"
+    },
+    {
+      "topic": "kotor-remake-director-story-details",
+      "summary": "KOTOR Remake director explains faithful story approach",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-12T21:30:50.850393+00:00"
     }
   ],
   "reminded_events": {
@@ -6008,7 +6015,19 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-12T18:59:43+00:00"
+    },
+    {
+      "tokens": [
+        "director",
+        "kotor",
+        "original",
+        "stays",
+        "to",
+        "true"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-12T21:27:08+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T20:30:54.000165+00:00"
+  "updated_utc": "2026-12-12T21:30:51.214075+00:00"
 }
