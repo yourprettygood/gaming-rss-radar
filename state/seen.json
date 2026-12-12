@@ -1,5 +1,6 @@
 {
   "seen": {
+    "bb5de4c17388f7512fea": "2026-12-12T09:15:44+00:00",
     "f649ba0d1da12cd4fd09": "2026-12-12T08:46:03+00:00",
     "fd833397fb8cbf114353": "2026-12-12T08:24:50+00:00",
     "88ec1604be32f27eaa4d": "2026-12-12T08:18:25+00:00",
@@ -2810,38 +2811,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "day",
-        "it",
-        "kotor",
-        "leaked",
-        "on",
-        "one",
-        "pass",
-        "star",
-        "store",
-        "wars"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-10T09:10:00+00:00"
-    },
-    {
-      "tokens": [
-        "console",
-        "exclusive",
-        "former",
-        "is",
-        "kotor",
-        "leaks",
-        "pass",
-        "star",
-        "to",
-        "wars"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-10T09:16:09+00:00"
-    },
     {
       "tokens": [
         "500m",
@@ -6010,7 +5979,38 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-12T08:46:03+00:00"
+    },
+    {
+      "tokens": [
+        "day",
+        "deal",
+        "kotor",
+        "no",
+        "one",
+        "pass",
+        "saber",
+        "star",
+        "wars"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-11T20:24:03+00:00"
+    },
+    {
+      "tokens": [
+        "13",
+        "8000g",
+        "adds",
+        "amd",
+        "asrock",
+        "bios",
+        "processors",
+        "refresh",
+        "ryzen",
+        "support"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-12T09:15:44+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T09:01:29.847198+00:00"
+  "updated_utc": "2026-12-12T09:31:01.431493+00:00"
 }
