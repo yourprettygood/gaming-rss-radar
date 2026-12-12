@@ -1,5 +1,7 @@
 {
   "seen": {
+    "302be1c31fa7e65059af": "2026-12-12T18:20:20+00:00",
+    "7df4a124a3c93ae322cb": "2026-12-12T17:49:56+00:00",
     "4e2b6dae5e889badcc25": "2026-12-12T17:30:00+00:00",
     "9cec44eeedc54c878d98": "2026-12-12T17:00:00+00:00",
     "c65ea0df5cc8b1d57555": "2026-12-12T16:43:04+00:00",
@@ -5925,7 +5927,41 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-12T17:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "gpd",
+        "halo",
+        "handheld",
+        "issues",
+        "max",
+        "powered",
+        "stability",
+        "strix",
+        "win"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-12T17:49:56+00:00"
+    },
+    {
+      "tokens": [
+        "100",
+        "crimson",
+        "desert",
+        "fills",
+        "finally",
+        "greymanes",
+        "guests",
+        "hire",
+        "latest",
+        "lets",
+        "update",
+        "wedding"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-12T18:20:20+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T18:01:25.495381+00:00"
+  "updated_utc": "2026-12-12T18:30:55.792479+00:00"
 }
