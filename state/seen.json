@@ -1,6 +1,8 @@
 {
   "seen": {
+    "7c76a465ca8939acf5d8": "2026-12-12T13:56:41+00:00",
     "0a112a30cabc63b9291a": "2026-12-12T13:18:36+00:00",
+    "17d4add32a1813b6537c": "2026-12-12T13:13:40+00:00",
     "26496b0deefe29f7f923": "2026-12-12T13:00:00+00:00",
     "2b45558ea86d13bcc100": "2026-12-12T12:35:50+00:00",
     "fe65cf4253cfd8a28d80": "2026-12-12T12:13:03+00:00",
@@ -2822,6 +2824,12 @@
       "summary": "Leaked internal survey reveals falling employee confidence in Xbox leadership",
       "source": "Eurogamer",
       "sent_utc": "2026-12-12T12:01:18.856163+00:00"
+    },
+    {
+      "topic": "playstation-cto-rising-aaa-costs-dangerous-ai",
+      "summary": "PlayStation CTO calls AAA budgets dangerous and supports AI",
+      "source": "MP1st",
+      "sent_utc": "2026-12-12T14:01:28.929496+00:00"
     }
   ],
   "reminded_events": {
@@ -2832,24 +2840,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "ai",
-        "based",
-        "but",
-        "by",
-        "cd",
-        "created",
-        "developing",
-        "efficiency",
-        "everything",
-        "improve",
-        "is",
-        "people"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-10T13:53:10+00:00"
-    },
     {
       "tokens": [
         "000",
@@ -5778,20 +5768,6 @@
     {
       "tokens": [
         "2",
-        "available",
-        "finals",
-        "frame",
-        "in",
-        "nvidia",
-        "reflex",
-        "warp"
-      ],
-      "source": "YouTube: NVIDIA GeForce",
-      "first_seen_utc": "2026-12-10T14:00:10+00:00"
-    },
-    {
-      "tokens": [
-        "2",
         "3",
         "4",
         "adds",
@@ -5961,7 +5937,41 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-12T13:18:36+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "32gb",
+        "799",
+        "arc",
+        "as",
+        "asus",
+        "b65",
+        "b70",
+        "price",
+        "pro",
+        "same",
+        "super"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-12T13:13:40+00:00"
+    },
+    {
+      "tokens": [
+        "aaa",
+        "ai",
+        "calls",
+        "costs",
+        "cto",
+        "dangerous",
+        "help",
+        "industry",
+        "rising",
+        "studios"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-12T13:56:41+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T13:31:06.195104+00:00"
+  "updated_utc": "2026-12-12T14:01:29.341038+00:00"
 }
