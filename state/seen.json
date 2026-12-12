@@ -1,5 +1,9 @@
 {
   "seen": {
+    "844a608db9b2116a8c28": "2026-12-12T18:59:43+00:00",
+    "d1ea3c7dcaa37b88dfbf": "2026-12-12T18:59:20+00:00",
+    "ef718d5d36b2a33b18bc": "2026-12-12T18:45:18+00:00",
+    "2f05dc9fb6f460671db6": "2026-12-12T18:37:50+00:00",
     "302be1c31fa7e65059af": "2026-12-12T18:20:20+00:00",
     "7df4a124a3c93ae322cb": "2026-12-12T17:49:56+00:00",
     "4e2b6dae5e889badcc25": "2026-12-12T17:30:00+00:00",
@@ -2860,6 +2864,18 @@
       "summary": "Unofficial PC ports of GTA 6 finished by players",
       "source": "VideoCardz",
       "sent_utc": "2026-12-12T17:01:59.624023+00:00"
+    },
+    {
+      "topic": "halo-campaign-evolved-firefight-update-ps5",
+      "summary": "Halo Campaign Evolved gets free Firefight update trailer on PS5",
+      "source": "YouTube: PlayStation",
+      "sent_utc": "2026-12-12T19:01:15.728267+00:00"
+    },
+    {
+      "topic": "cyberpunk-2077-patch-251-modders-credits",
+      "summary": "CD Projekt Red credits 18 modders in Cyberpunk 2077 patch 2.51",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-12T19:01:15.728267+00:00"
     }
   ],
   "reminded_events": {
@@ -5961,7 +5977,67 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-12T18:20:20+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "at",
+        "day",
+        "dplus",
+        "falcons",
+        "lead",
+        "pubg",
+        "team",
+        "united",
+        "way"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-12T18:37:50+00:00"
+    },
+    {
+      "tokens": [
+        "campaign",
+        "evolved",
+        "firefight",
+        "halo",
+        "update"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-12T18:45:18+00:00"
+    },
+    {
+      "tokens": [
+        "18",
+        "2",
+        "2077",
+        "51",
+        "credits",
+        "cyberpunk",
+        "modders",
+        "patch",
+        "writes"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-12T18:59:20+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "7",
+        "7730u",
+        "advertised",
+        "amd",
+        "chinese",
+        "cpu",
+        "instead",
+        "laptop",
+        "old",
+        "ryzen",
+        "year"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-12T18:59:43+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T18:30:55.792479+00:00"
+  "updated_utc": "2026-12-12T19:01:16.322695+00:00"
 }
