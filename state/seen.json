@@ -1,5 +1,8 @@
 {
   "seen": {
+    "a12f123ab8d8b4fb5889": "2026-12-12T10:22:44+00:00",
+    "3a292273573e3ed09952": "2026-12-12T10:11:55+00:00",
+    "c358cb5d03c2dd7ec613": "2026-12-12T10:00:00+00:00",
     "bb5de4c17388f7512fea": "2026-12-12T09:15:44+00:00",
     "f649ba0d1da12cd4fd09": "2026-12-12T08:46:03+00:00",
     "fd833397fb8cbf114353": "2026-12-12T08:24:50+00:00",
@@ -2811,22 +2814,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "23",
-        "finally",
-        "geforce",
-        "gpus",
-        "months",
-        "nvidia",
-        "reflex",
-        "rtx",
-        "supports"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-10T10:16:16+00:00"
-    },
     {
       "tokens": [
         "3070",
@@ -5984,24 +5971,6 @@
     {
       "tokens": [
         "2",
-        "announcing",
-        "available",
-        "finally",
-        "frame",
-        "is",
-        "it",
-        "nearly",
-        "nvidia",
-        "originally",
-        "reflex",
-        "technology"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-10T10:02:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
         "available",
         "finals",
         "frame",
@@ -6012,7 +5981,41 @@
       ],
       "source": "YouTube: NVIDIA GeForce",
       "first_seen_utc": "2026-12-10T14:00:10+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "3",
+        "4",
+        "adds",
+        "asus",
+        "detection",
+        "disable",
+        "gpu",
+        "iii",
+        "option",
+        "sag",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-12T10:11:55+00:00"
+    },
+    {
+      "tokens": [
+        "60",
+        "at",
+        "can",
+        "doom",
+        "fps",
+        "kb",
+        "on",
+        "play",
+        "snes",
+        "you"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-12T10:22:44+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T10:01:06.947664+00:00"
+  "updated_utc": "2026-12-12T10:30:54.402282+00:00"
 }
