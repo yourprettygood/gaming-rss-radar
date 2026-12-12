@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7cb45198459f9020c8b2": "2026-12-12T20:00:14+00:00",
     "2fc7246cfd2cde0cd965": "2026-12-12T19:00:12+00:00",
     "44a0c40e96bc8758da9e": "2026-12-12T19:00:00+00:00",
     "844a608db9b2116a8c28": "2026-12-12T18:59:43+00:00",
@@ -2888,38 +2889,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "60",
-        "copies",
-        "driving",
-        "gta",
-        "is",
-        "million",
-        "sales",
-        "sold",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-10T20:24:25+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "9",
-        "browsers",
-        "can",
-        "directly",
-        "engine",
-        "in",
-        "released",
-        "run",
-        "unreal",
-        "web"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-10T20:26:22+00:00"
-    },
     {
       "tokens": [
         "4k",
@@ -6041,5 +6010,5 @@
       "first_seen_utc": "2026-12-12T18:59:43+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T19:30:52.810709+00:00"
+  "updated_utc": "2026-12-12T20:30:54.000165+00:00"
 }
