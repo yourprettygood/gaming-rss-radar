@@ -1,5 +1,7 @@
 {
   "seen": {
+    "0a112a30cabc63b9291a": "2026-12-12T13:18:36+00:00",
+    "26496b0deefe29f7f923": "2026-12-12T13:00:00+00:00",
     "2b45558ea86d13bcc100": "2026-12-12T12:35:50+00:00",
     "fe65cf4253cfd8a28d80": "2026-12-12T12:13:03+00:00",
     "209ba86590e7eea90882": "2026-12-12T12:00:00+00:00",
@@ -2830,58 +2832,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "000",
-        "013",
-        "1",
-        "10",
-        "27",
-        "ea",
-        "fc",
-        "fixes",
-        "on",
-        "released",
-        "sports",
-        "update"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-10T13:05:47+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "6",
-        "amd",
-        "core",
-        "elitebook",
-        "g3a",
-        "g3i",
-        "hp",
-        "intel",
-        "ultra",
-        "zen"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-10T13:10:10+00:00"
-    },
-    {
-      "tokens": [
-        "actress",
-        "filming",
-        "gta",
-        "in",
-        "lucia",
-        "miami",
-        "music",
-        "scott",
-        "spotted",
-        "travis",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-10T13:28:37+00:00"
-    },
     {
       "tokens": [
         "ai",
@@ -5994,7 +5944,24 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-12T12:35:50+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "despite",
+        "digital",
+        "fallen",
+        "generating",
+        "half",
+        "lords",
+        "of",
+        "physical",
+        "revenue",
+        "sales"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-12T13:18:36+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T13:01:12.855074+00:00"
+  "updated_utc": "2026-12-12T13:31:06.195104+00:00"
 }
