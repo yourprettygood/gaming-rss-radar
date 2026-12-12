@@ -1,8 +1,12 @@
 {
   "seen": {
+    "4ffcff27152300bf3419": "2026-12-12T16:17:00+00:00",
+    "758c4eb45adfce02393e": "2026-12-12T16:14:00+00:00",
+    "0aae217aea51cdd4be8f": "2026-12-12T16:00:00+00:00",
     "ea5ba1684089c25a1b68": "2026-12-12T15:50:00+00:00",
     "2727a1dae5fcd3ba2cc0": "2026-12-12T15:48:00+00:00",
     "329019757547cd71ff13": "2026-12-12T15:39:51+00:00",
+    "2a37fed5262bede140a5": "2026-12-12T15:26:49+00:00",
     "724074ce31f86ef5e135": "2026-12-12T15:00:07+00:00",
     "50be58106fa6e8386474": "2026-12-12T14:35:59+00:00",
     "d6ef36c836b4e3f54d64": "2026-12-12T14:15:02+00:00",
@@ -12,6 +16,7 @@
     "26496b0deefe29f7f923": "2026-12-12T13:00:00+00:00",
     "2b45558ea86d13bcc100": "2026-12-12T12:35:50+00:00",
     "fe65cf4253cfd8a28d80": "2026-12-12T12:13:03+00:00",
+    "c26019cd7cb6ebca1a8a": "2026-12-12T12:00:19+00:00",
     "209ba86590e7eea90882": "2026-12-12T12:00:00+00:00",
     "8429f62869f8380713ad": "2026-12-12T11:44:40+00:00",
     "13c8b2742fe1e5665029": "2026-12-12T11:36:16+00:00",
@@ -2837,6 +2842,12 @@
       "summary": "PlayStation CTO calls AAA budgets dangerous and supports AI",
       "source": "MP1st",
       "sent_utc": "2026-12-12T14:01:28.929496+00:00"
+    },
+    {
+      "topic": "valorant-extraction-shooter-exclusive-details",
+      "summary": "Riot Games is reportedly developing a VALORANT extraction shooter",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-12T16:30:58.117145+00:00"
     }
   ],
   "reminded_events": {
@@ -2847,74 +2858,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "3dmark",
-        "because",
-        "buy",
-        "end",
-        "gen",
-        "harder",
-        "high",
-        "lighter",
-        "next",
-        "pcs",
-        "to",
-        "version"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-10T16:11:25+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "1",
-        "10",
-        "47",
-        "9",
-        "arma",
-        "driving",
-        "feedback",
-        "fixes",
-        "force",
-        "on",
-        "reforger"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-10T16:12:57+00:00"
-    },
-    {
-      "tokens": [
-        "60k",
-        "ai",
-        "asked",
-        "brad",
-        "buyouts",
-        "deadline",
-        "decide",
-        "impact",
-        "microsoft",
-        "ms",
-        "of",
-        "on"
-      ],
-      "source": "Bluesky: Stephen Totilo",
-      "first_seen_utc": "2026-12-10T16:27:00+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "brings",
-        "changes",
-        "fortnite",
-        "hotfix",
-        "infinite",
-        "on",
-        "weapon"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-10T16:28:04+00:00"
-    },
     {
       "tokens": [
         "80gbps",
@@ -5889,7 +5832,65 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-12T15:39:51+00:00"
+    },
+    {
+      "tokens": [
+        "kingdoms",
+        "of",
+        "romance",
+        "three",
+        "xv"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-12T12:00:19+00:00"
+    },
+    {
+      "tokens": [
+        "1080p",
+        "160hz",
+        "27",
+        "320hz",
+        "4k",
+        "agon",
+        "aoc",
+        "inch",
+        "introduces",
+        "modes",
+        "monitor",
+        "white"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-12T15:26:49+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "8bitdo",
+        "arcade",
+        "controller",
+        "most",
+        "near",
+        "option",
+        "people",
+        "perfect",
+        "pro",
+        "review"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-12T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "exclusive",
+        "extraction",
+        "on",
+        "shooter",
+        "valorant"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-12T16:14:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T16:01:13.627658+00:00"
+  "updated_utc": "2026-12-12T16:30:58.572419+00:00"
 }
