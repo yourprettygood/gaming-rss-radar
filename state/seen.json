@@ -1,5 +1,6 @@
 {
   "seen": {
+    "50be58106fa6e8386474": "2026-12-12T14:35:59+00:00",
     "d6ef36c836b4e3f54d64": "2026-12-12T14:15:02+00:00",
     "7c76a465ca8939acf5d8": "2026-12-12T13:56:41+00:00",
     "0a112a30cabc63b9291a": "2026-12-12T13:18:36+00:00",
@@ -2841,41 +2842,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "ai",
-        "as",
-        "development",
-        "efficiency",
-        "improve",
-        "in",
-        "not",
-        "people",
-        "replace",
-        "to",
-        "tool",
-        "tools"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-10T15:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "auto",
-        "crt",
-        "experience",
-        "fw900",
-        "grand",
-        "on",
-        "played",
-        "sony",
-        "theft",
-        "ultimate"
-      ],
-      "source": "YouTube: Digital Foundry",
-      "first_seen_utc": "2026-12-10T15:00:16+00:00"
-    },
     {
       "tokens": [
         "192gb",
@@ -5955,7 +5921,24 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-12T14:15:02+00:00"
+    },
+    {
+      "tokens": [
+        "192gb",
+        "495",
+        "ai",
+        "beelink",
+        "gtr9",
+        "hands",
+        "max",
+        "on",
+        "pro",
+        "ram",
+        "ryzen"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-12T14:35:59+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T14:30:58.895087+00:00"
+  "updated_utc": "2026-12-12T15:01:31.304957+00:00"
 }
