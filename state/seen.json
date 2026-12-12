@@ -1,5 +1,8 @@
 {
   "seen": {
+    "cc7b9273e522882ae392": "2026-12-12T10:57:54+00:00",
+    "d43966c3ae3fafe9cf22": "2026-12-12T10:55:50+00:00",
+    "cdb418ad2d3546db8565": "2026-12-12T10:40:50+00:00",
     "a12f123ab8d8b4fb5889": "2026-12-12T10:22:44+00:00",
     "3a292273573e3ed09952": "2026-12-12T10:11:55+00:00",
     "c358cb5d03c2dd7ec613": "2026-12-12T10:00:00+00:00",
@@ -2814,19 +2817,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "3070",
-        "geforce",
-        "nvidia",
-        "production",
-        "restarting",
-        "rtx",
-        "ti"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-10T10:47:08+00:00"
-    },
     {
       "tokens": [
         "350m",
@@ -6015,7 +6005,40 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-12T10:22:44+00:00"
+    },
+    {
+      "tokens": [
+        "854",
+        "by",
+        "cpu",
+        "edge",
+        "improves",
+        "mirror",
+        "performance",
+        "physx",
+        "to",
+        "tweaks",
+        "up",
+        "v5"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-12T10:40:50+00:00"
+    },
+    {
+      "tokens": [
+        "combat",
+        "fallout",
+        "is",
+        "of",
+        "original",
+        "person",
+        "real",
+        "time",
+        "unity"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-12T10:57:54+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T10:30:54.402282+00:00"
+  "updated_utc": "2026-12-12T11:01:09.254792+00:00"
 }
