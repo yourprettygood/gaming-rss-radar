@@ -1,5 +1,7 @@
 {
   "seen": {
+    "c65ea0df5cc8b1d57555": "2026-12-12T16:43:04+00:00",
+    "e059ded08e3ced52857b": "2026-12-12T16:33:39+00:00",
     "4ffcff27152300bf3419": "2026-12-12T16:17:00+00:00",
     "758c4eb45adfce02393e": "2026-12-12T16:14:00+00:00",
     "0aae217aea51cdd4be8f": "2026-12-12T16:00:00+00:00",
@@ -2848,6 +2850,12 @@
       "summary": "Riot Games is reportedly developing a VALORANT extraction shooter",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-12T16:30:58.117145+00:00"
+    },
+    {
+      "topic": "gta-6-unofficial-pc-port-completed",
+      "summary": "Unofficial PC ports of GTA 6 finished by players",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-12T17:01:59.624023+00:00"
     }
   ],
   "reminded_events": {
@@ -5890,7 +5898,34 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-12T16:14:00+00:00"
+    },
+    {
+      "tokens": [
+        "before",
+        "finishing",
+        "gamers",
+        "gta",
+        "on",
+        "vi"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-12T16:33:39+00:00"
+    },
+    {
+      "tokens": [
+        "contest",
+        "final",
+        "furia",
+        "grand",
+        "major",
+        "navi",
+        "pgl",
+        "singapore",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-12T16:43:04+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T16:30:58.572419+00:00"
+  "updated_utc": "2026-12-12T17:02:00.080531+00:00"
 }
