@@ -2898,18 +2898,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "4k",
-        "ages",
-        "cinematics",
-        "dark",
-        "doom",
-        "revelations"
-      ],
-      "source": "YouTube: Bethesda Softworks",
-      "first_seen_utc": "2026-12-10T21:40:30+00:00"
-    },
-    {
-      "tokens": [
         "founders",
         "id",
         "panel",
@@ -6027,7 +6015,25 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-12T21:27:08+00:00"
+    },
+    {
+      "tokens": [
+        "41",
+        "ages",
+        "ch",
+        "club",
+        "dark",
+        "doom",
+        "endgame",
+        "goroth",
+        "hugo",
+        "live",
+        "martin",
+        "revelations"
+      ],
+      "source": "YouTube: Bethesda Softworks",
+      "first_seen_utc": "2026-12-10T23:10:39+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T21:30:51.214075+00:00"
+  "updated_utc": "2026-12-12T21:59:56.992243+00:00"
 }
