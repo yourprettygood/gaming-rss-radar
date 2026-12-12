@@ -1,5 +1,6 @@
 {
   "seen": {
+    "724074ce31f86ef5e135": "2026-12-12T15:00:07+00:00",
     "50be58106fa6e8386474": "2026-12-12T14:35:59+00:00",
     "d6ef36c836b4e3f54d64": "2026-12-12T14:15:02+00:00",
     "7c76a465ca8939acf5d8": "2026-12-12T13:56:41+00:00",
@@ -2842,42 +2843,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "192gb",
-        "495",
-        "ai",
-        "amd",
-        "g3a",
-        "hp",
-        "max",
-        "mini",
-        "pro",
-        "ram",
-        "ryzen",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-10T15:08:21+00:00"
-    },
-    {
-      "tokens": [
-        "adding",
-        "alongside",
-        "control",
-        "demo",
-        "difficulty",
-        "major",
-        "mode",
-        "on",
-        "photo",
-        "qssr",
-        "resonant",
-        "support"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-10T15:18:20+00:00"
-    },
     {
       "tokens": [
         "470",
@@ -5938,7 +5903,18 @@
       ],
       "source": "YouTube: The Game Awards",
       "first_seen_utc": "2026-12-12T14:35:59+00:00"
+    },
+    {
+      "tokens": [
+        "animation",
+        "fortnite",
+        "pictures",
+        "sony",
+        "winterfest"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-12T15:00:07+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T15:01:31.304957+00:00"
+  "updated_utc": "2026-12-12T15:31:06.625864+00:00"
 }
