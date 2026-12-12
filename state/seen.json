@@ -1,5 +1,7 @@
 {
   "seen": {
+    "360d95b0e178b6150ab5": "2026-12-12T01:00:00+00:00",
+    "9794fbbf346da66db55e": "2026-12-12T00:53:32+00:00",
     "b64724bf83d8cef7bf47": "2026-12-12T00:21:54+00:00",
     "c016fdbd82d5ea35d9fa": "2026-12-12T00:20:00+00:00",
     "60be3dfa80390dab3532": "2026-12-12T00:18:13+00:00",
@@ -5868,7 +5870,41 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-12T00:21:54+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "complete",
+        "find",
+        "grow",
+        "gta",
+        "how",
+        "in",
+        "key",
+        "location",
+        "m7",
+        "to",
+        "valuables"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-12T00:53:32+00:00"
+    },
+    {
+      "tokens": [
+        "adding",
+        "clank",
+        "of",
+        "on",
+        "plus",
+        "ps",
+        "ratchet",
+        "suprise",
+        "tweak",
+        "version"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-12T01:00:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T00:30:54.575246+00:00"
+  "updated_utc": "2026-12-12T01:01:17.781997+00:00"
 }
