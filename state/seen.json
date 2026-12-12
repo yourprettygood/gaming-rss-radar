@@ -1,5 +1,7 @@
 {
   "seen": {
+    "fd833397fb8cbf114353": "2026-12-12T08:24:50+00:00",
+    "88ec1604be32f27eaa4d": "2026-12-12T08:18:25+00:00",
     "60017ccf30620bcac2a8": "2026-12-12T06:30:00+00:00",
     "bf893ef111222c707e54": "2026-12-12T05:30:00+00:00",
     "c058e8b42c6d5183bb96": "2026-12-12T05:03:00+00:00",
@@ -2785,6 +2787,18 @@
       "summary": "CDPR developers break down Witcher IV trailer on iPad",
       "source": "Bluesky: Stephen Totilo",
       "sent_utc": "2026-12-12T00:30:54.121004+00:00"
+    },
+    {
+      "topic": "gta-6-hidden-radio-message-easter-egg",
+      "summary": "GTA VI players discover hidden audio message in radio track",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-12T08:31:27.237033+00:00"
+    },
+    {
+      "topic": "gta-6-lucia-actress-tga-speech",
+      "summary": "Lucia actress wins TGA award while opening act spoils ending",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-12T08:31:27.237033+00:00"
     }
   ],
   "reminded_events": {
@@ -2795,24 +2809,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "8",
-        "cpus",
-        "intel",
-        "lake",
-        "nova",
-        "pin",
-        "power",
-        "prime",
-        "ready",
-        "seasonic",
-        "supplies",
-        "triple"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-10T07:55:15+00:00"
-    },
     {
       "tokens": [
         "180",
@@ -5998,7 +5994,39 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-12T04:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "actress",
+        "at",
+        "delivers",
+        "lucia",
+        "manni",
+        "message",
+        "perez",
+        "powerful"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-12T08:18:25+00:00"
+    },
+    {
+      "tokens": [
+        "but",
+        "discover",
+        "does",
+        "gta",
+        "hidden",
+        "in",
+        "it",
+        "mean",
+        "message",
+        "players",
+        "radio",
+        "song"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-12T08:24:50+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T07:30:52.947807+00:00"
+  "updated_utc": "2026-12-12T08:31:27.544563+00:00"
 }
