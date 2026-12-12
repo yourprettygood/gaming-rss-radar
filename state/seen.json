@@ -1,5 +1,6 @@
 {
   "seen": {
+    "1cb960e432a61ebb9324": "2026-12-12T11:04:10+00:00",
     "cc7b9273e522882ae392": "2026-12-12T10:57:54+00:00",
     "d43966c3ae3fafe9cf22": "2026-12-12T10:55:50+00:00",
     "cdb418ad2d3546db8565": "2026-12-12T10:40:50+00:00",
@@ -2817,56 +2818,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "350m",
-        "448m",
-        "additional",
-        "in",
-        "invests",
-        "is",
-        "of",
-        "studios",
-        "subsidiary",
-        "tencent",
-        "ubisoft",
-        "vantage"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-10T11:03:10+00:00"
-    },
-    {
-      "tokens": [
-        "by",
-        "kotor",
-        "leaked",
-        "microsoft",
-        "re",
-        "screenshots",
-        "star",
-        "store",
-        "wars"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-10T11:04:20+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "hearts",
-        "hit",
-        "kingdom",
-        "kotor",
-        "of",
-        "registered",
-        "run",
-        "simpsons",
-        "star",
-        "wars"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-10T11:08:42+00:00"
-    },
     {
       "tokens": [
         "5",
@@ -6040,5 +5991,5 @@
       "first_seen_utc": "2026-12-12T10:57:54+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T11:01:09.254792+00:00"
+  "updated_utc": "2026-12-12T11:31:09.751015+00:00"
 }
