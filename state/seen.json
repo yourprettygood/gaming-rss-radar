@@ -1,5 +1,6 @@
 {
   "seen": {
+    "2b45558ea86d13bcc100": "2026-12-12T12:35:50+00:00",
     "fe65cf4253cfd8a28d80": "2026-12-12T12:13:03+00:00",
     "209ba86590e7eea90882": "2026-12-12T12:00:00+00:00",
     "8429f62869f8380713ad": "2026-12-12T11:44:40+00:00",
@@ -2829,38 +2830,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "6",
-        "big",
-        "everything",
-        "gta",
-        "live",
-        "maybe",
-        "while",
-        "wins"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-10T12:55:00+00:00"
-    },
-    {
-      "tokens": [
-        "7",
-        "an",
-        "behind",
-        "gran",
-        "interview",
-        "iv",
-        "kazunori",
-        "producer",
-        "spec",
-        "turismo",
-        "update",
-        "yamauchi"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-10T13:00:15+00:00"
-    },
     {
       "tokens": [
         "000",
@@ -6007,7 +5976,25 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-12T12:13:03+00:00"
+    },
+    {
+      "tokens": [
+        "ali",
+        "calls",
+        "claiming",
+        "code",
+        "creator",
+        "epic",
+        "fortnite",
+        "his",
+        "infinite",
+        "it",
+        "misleading",
+        "pulled"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-12T12:35:50+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T12:30:56.494771+00:00"
+  "updated_utc": "2026-12-12T13:01:12.855074+00:00"
 }
