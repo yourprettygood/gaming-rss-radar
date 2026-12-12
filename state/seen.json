@@ -1,5 +1,9 @@
 {
   "seen": {
+    "b64724bf83d8cef7bf47": "2026-12-12T00:21:54+00:00",
+    "c016fdbd82d5ea35d9fa": "2026-12-12T00:20:00+00:00",
+    "60be3dfa80390dab3532": "2026-12-12T00:18:13+00:00",
+    "2c6bda1b518323634e1d": "2026-12-12T00:00:00+00:00",
     "24caf533edc0f7a2bcd8": "2026-12-11T23:29:00+00:00",
     "5f97db0ca0a4fe8d4be8": "2026-12-11T22:53:00+00:00",
     "847ed3cac3a459c65896": "2026-12-11T22:00:17+00:00",
@@ -2761,6 +2765,12 @@
       "summary": "Zelda Ocarina of Time PC port gets ray tracing",
       "source": "DSOGaming",
       "sent_utc": "2026-12-11T20:31:01.202248+00:00"
+    },
+    {
+      "topic": "witcher-4-trailer-developer-breakdown-gamefile",
+      "summary": "CDPR developers break down Witcher IV trailer on iPad",
+      "source": "Bluesky: Stephen Totilo",
+      "sent_utc": "2026-12-12T00:30:54.121004+00:00"
     }
   ],
   "reminded_events": {
@@ -5809,7 +5819,56 @@
       ],
       "source": "YouTube: Xbox",
       "first_seen_utc": "2026-12-11T22:53:00+00:00"
+    },
+    {
+      "tokens": [
+        "662",
+        "issue",
+        "playing",
+        "point",
+        "talking",
+        "weekend",
+        "what",
+        "you"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-12T00:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "developers",
+        "down",
+        "ipad",
+        "iv",
+        "loaded",
+        "morning",
+        "my",
+        "on",
+        "sat",
+        "senior",
+        "two",
+        "witcher"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-12T00:20:00+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "batman",
+        "conroy",
+        "craig",
+        "in",
+        "injustice",
+        "is",
+        "kevin",
+        "roger",
+        "smith",
+        "succeeding"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-12T00:21:54+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T00:01:04.432109+00:00"
+  "updated_utc": "2026-12-12T00:30:54.575246+00:00"
 }
