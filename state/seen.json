@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d6ef36c836b4e3f54d64": "2026-12-12T14:15:02+00:00",
     "7c76a465ca8939acf5d8": "2026-12-12T13:56:41+00:00",
     "0a112a30cabc63b9291a": "2026-12-12T13:18:36+00:00",
     "17d4add32a1813b6537c": "2026-12-12T13:13:40+00:00",
@@ -2840,41 +2841,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "000",
-        "350",
-        "6",
-        "ampere",
-        "analysis",
-        "following",
-        "gta",
-        "in",
-        "owners",
-        "to",
-        "two",
-        "upgraded"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-10T14:03:00+00:00"
-    },
-    {
-      "tokens": [
-        "am5",
-        "amd",
-        "b850i",
-        "brings",
-        "budget",
-        "builds",
-        "devil",
-        "motherboard",
-        "night",
-        "oculink",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-10T14:19:22+00:00"
-    },
     {
       "tokens": [
         "ai",
@@ -5971,7 +5937,25 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-12T13:56:41+00:00"
+    },
+    {
+      "tokens": [
+        "arc",
+        "b70",
+        "battlemage",
+        "big",
+        "factor",
+        "form",
+        "goes",
+        "gunnir",
+        "intel",
+        "mini",
+        "mobile",
+        "mxm"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-12T14:15:02+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T14:01:29.341038+00:00"
+  "updated_utc": "2026-12-12T14:30:58.895087+00:00"
 }
