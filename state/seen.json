@@ -1,5 +1,7 @@
 {
   "seen": {
+    "92d1cdf9fbab3f5747f4": "2026-12-13T21:56:23+00:00",
+    "69520768d9404d010745": "2026-12-13T21:41:40+00:00",
     "c4e0ac17def14dce4b4d": "2026-12-13T21:09:16+00:00",
     "6a17408f0d7e10316127": "2026-12-13T21:06:05+00:00",
     "341a00c4fd9b9dcce59b": "2026-12-13T21:04:55+00:00",
@@ -3002,6 +3004,12 @@
       "summary": "The Witcher 4 director says Lady Gaga casting was based on character script",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-13T21:31:10.257681+00:00"
+    },
+    {
+      "topic": "escape-from-tarkov-down-indefinitely-compensation",
+      "summary": "Escape from Tarkov goes offline indefinitely for maintenance",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-13T22:01:05.367419+00:00"
     }
   ],
   "reminded_events": {
@@ -4241,14 +4249,6 @@
     },
     {
       "tokens": [
-        "ark",
-        "dragontopia"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-11T21:45:22+00:00"
-    },
-    {
-      "tokens": [
         "approach",
         "developer",
         "dog",
@@ -4279,19 +4279,6 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-13T15:46:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "hollow",
-        "knight",
-        "of",
-        "sea",
-        "silksong",
-        "sorrow"
-      ],
-      "source": "YouTube: Nintendo America",
-      "first_seen_utc": "2026-12-11T22:00:17+00:00"
     },
     {
       "tokens": [
@@ -4711,7 +4698,35 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T21:09:16+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "campaign",
+        "come",
+        "deliverance",
+        "fan",
+        "got",
+        "kingdom",
+        "post"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-13T21:41:40+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "battlestate",
+        "compensation",
+        "down",
+        "escape",
+        "indefinitely",
+        "prepares",
+        "tarkov"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-13T21:56:23+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T21:31:10.647069+00:00"
+  "updated_utc": "2026-12-13T22:01:05.834822+00:00"
 }
