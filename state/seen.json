@@ -1,5 +1,6 @@
 {
   "seen": {
+    "25c6310b0593a95c29bc": "2026-12-13T22:31:00+00:00",
     "28e20373fe08d4a3191c": "2026-12-13T22:14:17+00:00",
     "92d1cdf9fbab3f5747f4": "2026-12-13T21:56:23+00:00",
     "69520768d9404d010745": "2026-12-13T21:41:40+00:00",
@@ -3011,6 +3012,12 @@
       "summary": "Escape from Tarkov goes offline indefinitely for maintenance",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-13T22:01:05.367419+00:00"
+    },
+    {
+      "topic": "nway-studio-shutdown-power-rangers-delisted",
+      "summary": "nWay studio shuts down after Power Rangers games delisted",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-13T23:01:13.447154+00:00"
     }
   ],
   "reminded_events": {
@@ -3021,17 +3028,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "dune",
-        "flight",
-        "microsoft",
-        "ornithopter",
-        "simulator"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-11T22:53:00+00:00"
-    },
     {
       "tokens": [
         "662",
@@ -4744,7 +4740,25 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T22:14:17+00:00"
+    },
+    {
+      "tokens": [
+        "battle",
+        "delistings",
+        "down",
+        "following",
+        "grid",
+        "legacy",
+        "nway",
+        "of",
+        "power",
+        "rangers",
+        "shut",
+        "wars"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-13T22:31:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T22:31:01.831427+00:00"
+  "updated_utc": "2026-12-13T23:01:13.909545+00:00"
 }
