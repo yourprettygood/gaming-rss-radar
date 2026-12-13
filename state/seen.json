@@ -1,5 +1,7 @@
 {
   "seen": {
+    "7fcc6a06eececea0726a": "2026-12-13T14:30:00+00:00",
+    "30c6712ba0ca220b578f": "2026-12-13T14:08:08+00:00",
     "cd46ef76acd91942c079": "2026-12-13T14:00:00+00:00",
     "26060e8df32e53606722": "2026-12-13T14:00:00+00:00",
     "4d0600a029f94a342684": "2026-12-13T13:43:38+00:00",
@@ -2930,6 +2932,12 @@
       "summary": "Eve Online data breach exposes player accounts and real names",
       "source": "Eurogamer",
       "sent_utc": "2026-12-13T14:01:40.153808+00:00"
+    },
+    {
+      "topic": "valve-portal-2006-beta-leak-half-life-2",
+      "summary": "Original 2006 Portal beta leaks online with old maps",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-13T15:01:33.010547+00:00"
     }
   ],
   "reminded_events": {
@@ -2940,63 +2948,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "city",
-        "gta",
-        "in",
-        "modders",
-        "on",
-        "running",
-        "smartphone",
-        "vi",
-        "vice"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-11T14:44:44+00:00"
-    },
-    {
-      "tokens": [
-        "grant",
-        "led",
-        "majority",
-        "platform",
-        "program",
-        "studios",
-        "women"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-11T14:59:40+00:00"
-    },
-    {
-      "tokens": [
-        "14",
-        "18",
-        "next",
-        "on",
-        "to",
-        "week"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-11T15:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "be",
-        "can",
-        "detective",
-        "loaded",
-        "next",
-        "on",
-        "palace",
-        "pre",
-        "rpg",
-        "silver",
-        "week"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T15:00:00+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -4883,15 +4834,6 @@
     },
     {
       "tokens": [
-        "dead",
-        "rising",
-        "wreckoning"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-11T14:53:59+00:00"
-    },
-    {
-      "tokens": [
         "23",
         "4",
         "8",
@@ -5117,7 +5059,51 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-13T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "on",
+        "week"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-12T00:18:13+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "2006",
+        "alongside",
+        "beta",
+        "early",
+        "half",
+        "leaks",
+        "life",
+        "maps",
+        "original",
+        "portal",
+        "valve"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-13T14:08:08+00:00"
+    },
+    {
+      "tokens": [
+        "blade",
+        "close",
+        "defying",
+        "eye",
+        "fans",
+        "fate",
+        "keep",
+        "on",
+        "stellar",
+        "to",
+        "vindictus",
+        "want"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-13T14:30:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T14:31:01.075296+00:00"
+  "updated_utc": "2026-12-13T15:01:33.407256+00:00"
 }
