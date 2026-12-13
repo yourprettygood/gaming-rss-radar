@@ -2910,103 +2910,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "18",
-        "duskbloods"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T02:04:00+00:00"
-    },
-    {
-      "tokens": [
-        "by",
-        "crystal",
-        "dynamics",
-        "legolas",
-        "lord",
-        "of",
-        "rings"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T02:06:00+00:00"
-    },
-    {
-      "tokens": [
-        "available",
-        "demo",
-        "effect",
-        "exodus",
-        "in",
-        "is",
-        "it",
-        "like",
-        "mass",
-        "play",
-        "right",
-        "to"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T02:08:30+00:00"
-    },
-    {
-      "tokens": [
-        "at",
-        "date",
-        "duskbloods",
-        "finally",
-        "fromsoftware"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T02:09:30+00:00"
-    },
-    {
-      "tokens": [
-        "at",
-        "exodus"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T02:10:00+00:00"
-    },
-    {
-      "tokens": [
-        "clutch",
-        "date",
-        "forza",
-        "horizon",
-        "led",
-        "racing",
-        "veterans"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T02:12:00+00:00"
-    },
-    {
-      "tokens": [
-        "20",
-        "at",
-        "god",
-        "laufey",
-        "of",
-        "war"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T02:20:00+00:00"
-    },
-    {
-      "tokens": [
-        "19",
-        "dlc",
-        "echoes",
-        "evil",
-        "of",
-        "requiem",
-        "resident",
-        "spencer"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T02:27:00+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "hit",
         "in",
@@ -5918,7 +5821,37 @@
       ],
       "source": "YouTube: Nintendo America",
       "first_seen_utc": "2026-12-13T01:42:36+00:00"
+    },
+    {
+      "tokens": [
+        "dlc",
+        "echoes",
+        "evil",
+        "of",
+        "requiem",
+        "resident",
+        "spencer"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T09:20:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "god",
+        "hard",
+        "in",
+        "is",
+        "laufey",
+        "magical",
+        "of",
+        "pushing",
+        "screenshots",
+        "war"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T14:00:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T02:01:04.701767+00:00"
+  "updated_utc": "2026-12-13T02:30:51.596853+00:00"
 }
