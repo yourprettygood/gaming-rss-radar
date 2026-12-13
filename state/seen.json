@@ -1,5 +1,9 @@
 {
   "seen": {
+    "548e2a3174695d11ef95": "2026-12-13T18:58:00+00:00",
+    "8cc99cd5184133201a2b": "2026-12-13T18:57:50+00:00",
+    "f7ad82240d89b2d437f1": "2026-12-13T18:50:32+00:00",
+    "24e097d82a3a73033c0a": "2026-12-13T18:34:00+00:00",
     "203dc5b5a7f42189d7e1": "2026-12-13T18:19:07+00:00",
     "c4543d80d05d9ee2ba69": "2026-12-13T18:03:26+00:00",
     "5547d1a7d7cb69907091": "2026-12-13T18:02:32+00:00",
@@ -2973,38 +2977,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "16",
-        "witchfire"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T18:35:00+00:00"
-    },
-    {
-      "tokens": [
-        "11",
-        "double",
-        "phasmophobia",
-        "start",
-        "weekends",
-        "xp"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-11T18:52:50+00:00"
-    },
-    {
-      "tokens": [
-        "12",
-        "8",
-        "marvel",
-        "rivals",
-        "season",
-        "update"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T18:55:00+00:00"
-    },
-    {
-      "tokens": [
         "at",
         "completely",
         "despite",
@@ -4017,19 +3989,6 @@
     },
     {
       "tokens": [
-        "friend",
-        "levels",
-        "original",
-        "origins",
-        "pass",
-        "tribute",
-        "turok"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T18:43:00+00:00"
-    },
-    {
-      "tokens": [
         "hearts",
         "iv",
         "kingdom"
@@ -4481,19 +4440,6 @@
     },
     {
       "tokens": [
-        "00",
-        "007",
-        "aleph",
-        "crown",
-        "light",
-        "mission",
-        "of"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T18:52:00+00:00"
-    },
-    {
-      "tokens": [
         "007",
         "cat",
         "dlc",
@@ -4832,7 +4778,56 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T18:19:07+00:00"
+    },
+    {
+      "tokens": [
+        "acclaimed",
+        "any",
+        "asked",
+        "executive",
+        "feeling",
+        "ga",
+        "gorzata",
+        "gta",
+        "iv",
+        "ma",
+        "mitr",
+        "pressure"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-13T18:34:00+00:00"
+    },
+    {
+      "tokens": [
+        "27",
+        "champion",
+        "crowned",
+        "ea",
+        "eeuro",
+        "fc",
+        "sports",
+        "tekkz",
+        "uefa"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-13T18:50:32+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "back",
+        "is",
+        "japanese",
+        "palace",
+        "retro",
+        "selection",
+        "silver",
+        "sunsoft",
+        "week"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-13T18:57:50+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T18:31:04.748544+00:00"
+  "updated_utc": "2026-12-13T19:01:15.379100+00:00"
 }
