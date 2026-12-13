@@ -1,5 +1,6 @@
 {
   "seen": {
+    "46b8686589124239bff5": "2026-12-13T00:45:00+00:00",
     "db355854b6f2a5acfa82": "2026-12-12T22:36:14+00:00",
     "2cdffad63f3f50961bc9": "2026-12-12T22:35:28+00:00",
     "09751d0fef0418eb3ce4": "2026-12-12T21:59:56+00:00",
@@ -2905,24 +2906,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "an",
-        "band",
-        "days",
-        "emergency",
-        "just",
-        "microsoft",
-        "of",
-        "patch",
-        "released",
-        "security",
-        "today",
-        "tuesday"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-11T00:26:00+00:00"
-    },
     {
       "tokens": [
         "2k",
@@ -6005,24 +5988,6 @@
     },
     {
       "tokens": [
-        "41",
-        "ages",
-        "ch",
-        "club",
-        "dark",
-        "doom",
-        "endgame",
-        "goroth",
-        "hugo",
-        "live",
-        "martin",
-        "revelations"
-      ],
-      "source": "YouTube: Bethesda Softworks",
-      "first_seen_utc": "2026-12-10T23:10:39+00:00"
-    },
-    {
-      "tokens": [
         "1",
         "4",
         "gaga",
@@ -6059,7 +6024,21 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-12T22:35:28+00:00"
+    },
+    {
+      "tokens": [
+        "firefight",
+        "free",
+        "halo",
+        "hurrah",
+        "last",
+        "massive",
+        "one",
+        "update"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-13T00:45:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-12T23:01:07.264873+00:00"
+  "updated_utc": "2026-12-13T01:01:05.988107+00:00"
 }
