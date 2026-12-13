@@ -1,5 +1,6 @@
 {
   "seen": {
+    "8e87d38e65922aa96598": "2026-12-13T01:05:00+00:00",
     "46b8686589124239bff5": "2026-12-13T00:45:00+00:00",
     "db355854b6f2a5acfa82": "2026-12-12T22:36:14+00:00",
     "2cdffad63f3f50961bc9": "2026-12-12T22:35:28+00:00",
@@ -2906,67 +2907,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2k",
-        "at",
-        "bioshock",
-        "brief",
-        "head",
-        "memento",
-        "mori",
-        "rears",
-        "troubled"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T01:21:20+00:00"
-    },
-    {
-      "tokens": [
-        "back",
-        "bioshock",
-        "but",
-        "dive",
-        "getting",
-        "going",
-        "is",
-        "original",
-        "rapture",
-        "re",
-        "to",
-        "until"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T01:23:20+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "gaga",
-        "in",
-        "lady",
-        "orelia",
-        "plays",
-        "witcher"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-11T01:27:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "dead",
-        "frank",
-        "in",
-        "returns",
-        "rising",
-        "to",
-        "west",
-        "wreckoning"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-11T01:28:00+00:00"
-    },
     {
       "tokens": [
         "origins",
@@ -6038,7 +5978,29 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-13T00:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "dead",
+        "rising",
+        "to",
+        "wreckoning"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T01:31:00+00:00"
+    },
+    {
+      "tokens": [
+        "dead",
+        "in",
+        "rising",
+        "surprise",
+        "wreckoning"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T01:39:30+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T01:01:05.988107+00:00"
+  "updated_utc": "2026-12-13T01:30:47.452773+00:00"
 }
