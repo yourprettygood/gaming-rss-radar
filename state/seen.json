@@ -2910,62 +2910,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "16",
-        "anniversary",
-        "broadcast",
-        "man",
-        "mega",
-        "special"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-11T04:32:12+00:00"
-    },
-    {
-      "tokens": [
-        "33",
-        "be",
-        "clair",
-        "concert",
-        "ever",
-        "expedition",
-        "finale",
-        "largest",
-        "obscur",
-        "tour"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-11T04:33:57+00:00"
-    },
-    {
-      "tokens": [
-        "at",
-        "everything"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-11T04:34:51+00:00"
-    },
-    {
-      "tokens": [
-        "asia",
-        "downloads",
-        "store",
-        "top"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-11T04:44:32+00:00"
-    },
-    {
-      "tokens": [
-        "at",
-        "round",
-        "up",
-        "what"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T04:45:00+00:00"
-    },
-    {
-      "tokens": [
         "32",
         "highlights",
         "to"
@@ -5113,20 +5057,6 @@
     },
     {
       "tokens": [
-        "activision",
-        "before",
-        "developer",
-        "hit",
-        "run",
-        "screenshots",
-        "shares",
-        "simpsons"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-11T04:32:17+00:00"
-    },
-    {
-      "tokens": [
         "24",
         "activision",
         "cancellation",
@@ -5418,7 +5348,18 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-13T01:05:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "at",
+        "everything",
+        "round",
+        "up"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T09:15:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T04:30:50.058709+00:00"
+  "updated_utc": "2026-12-13T05:00:58.208853+00:00"
 }
