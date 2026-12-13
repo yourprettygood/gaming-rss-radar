@@ -1,5 +1,7 @@
 {
   "seen": {
+    "8fae36dbf8cfcc0b4b2f": "2026-12-13T17:58:25+00:00",
+    "2e318a4d6b4513b1d77f": "2026-12-13T17:32:58+00:00",
     "c4ec673cbd36af5671ea": "2026-12-13T17:19:52+00:00",
     "99e43ee91f56f63acf23": "2026-12-13T17:11:19+00:00",
     "cab2e491fae383a0e414": "2026-12-13T16:56:02+00:00",
@@ -2968,113 +2970,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "automatically",
-        "claims",
-        "don",
-        "epic",
-        "free",
-        "made",
-        "so",
-        "someone",
-        "store",
-        "to",
-        "tool",
-        "you"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-11T17:31:28+00:00"
-    },
-    {
-      "tokens": [
-        "day",
-        "getting",
-        "knights",
-        "not",
-        "of",
-        "old",
-        "one",
-        "pass",
-        "republic",
-        "yet"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-11T17:47:44+00:00"
-    },
-    {
-      "tokens": [
-        "007",
-        "5",
-        "copies",
-        "light",
-        "million",
-        "sold"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T17:50:00+00:00"
-    },
-    {
-      "tokens": [
-        "16",
-        "access",
-        "early",
-        "humankind",
-        "ii",
-        "in",
-        "on"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T17:55:00+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "windblown"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T17:56:00+00:00"
-    },
-    {
-      "tokens": [
-        "animal",
-        "community",
-        "competitive",
-        "how",
-        "inspired",
-        "mode",
-        "royale",
-        "super",
-        "tournaments"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-11T18:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "dazzling",
-        "decorations",
-        "diva",
-        "impressions",
-        "me",
-        "mon",
-        "pok",
-        "pokopia",
-        "turned"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-11T18:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "available",
-        "bioshock",
-        "collection",
-        "legacy"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-11T18:00:18+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "2077",
         "bring",
@@ -4666,21 +4561,6 @@
     },
     {
       "tokens": [
-        "absolutely",
-        "abyss",
-        "brutal",
-        "fan",
-        "of",
-        "reaction",
-        "reprise",
-        "tales",
-        "to"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T18:00:00+00:00"
-    },
-    {
-      "tokens": [
         "00",
         "007",
         "aleph",
@@ -4950,7 +4830,47 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-13T17:19:52+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "access",
+        "early",
+        "in",
+        "nautus",
+        "on"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T18:08:00+00:00"
+    },
+    {
+      "tokens": [
+        "achievements",
+        "found",
+        "gta",
+        "in",
+        "list",
+        "movie",
+        "of",
+        "references",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-13T17:32:58+00:00"
+    },
+    {
+      "tokens": [
+        "he",
+        "in",
+        "lck",
+        "ll",
+        "midlaner",
+        "retire",
+        "showmaker"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-13T17:58:25+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T17:30:52.290055+00:00"
+  "updated_utc": "2026-12-13T18:01:16.686305+00:00"
 }
