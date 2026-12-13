@@ -1,5 +1,6 @@
 {
   "seen": {
+    "28e20373fe08d4a3191c": "2026-12-13T22:14:17+00:00",
     "92d1cdf9fbab3f5747f4": "2026-12-13T21:56:23+00:00",
     "69520768d9404d010745": "2026-12-13T21:41:40+00:00",
     "c4e0ac17def14dce4b4d": "2026-12-13T21:09:16+00:00",
@@ -4726,7 +4727,24 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T21:56:23+00:00"
+    },
+    {
+      "tokens": [
+        "amid",
+        "arena",
+        "battlestate",
+        "esports",
+        "fans",
+        "letter",
+        "open",
+        "pen",
+        "silence",
+        "tarkov",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-13T22:14:17+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T22:01:05.834822+00:00"
+  "updated_utc": "2026-12-13T22:31:01.831427+00:00"
 }
