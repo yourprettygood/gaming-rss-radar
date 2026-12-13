@@ -2910,224 +2910,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2",
-        "dawn",
-        "nightmare",
-        "until",
-        "yoona"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-11T03:01:13+00:00"
-    },
-    {
-      "tokens": [
-        "as",
-        "in",
-        "knights",
-        "multiplatform",
-        "of",
-        "old",
-        "republic",
-        "returns",
-        "star",
-        "wars"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T03:05:00+00:00"
-    },
-    {
-      "tokens": [
-        "best",
-        "blood",
-        "dawnwalker",
-        "of",
-        "rpg",
-        "wins"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T03:06:00+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "14",
-        "beta",
-        "last",
-        "nakwon",
-        "paradise",
-        "test",
-        "to"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-11T03:08:30+00:00"
-    },
-    {
-      "tokens": [
-        "adventure",
-        "chants",
-        "in",
-        "myrrha",
-        "of",
-        "puzzle",
-        "sennaar",
-        "sil",
-        "universe"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-11T03:08:48+00:00"
-    },
-    {
-      "tokens": [
-        "screenshots",
-        "stars"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-11T03:09:49+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "another",
-        "everyone",
-        "getting",
-        "glimpse",
-        "is",
-        "of",
-        "persona",
-        "protagonist",
-        "re",
-        "sorry",
-        "you"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T03:10:00+00:00"
-    },
-    {
-      "tokens": [
-        "building",
-        "in",
-        "is",
-        "keanu",
-        "reeves"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T03:13:00+00:00"
-    },
-    {
-      "tokens": [
-        "city",
-        "cyberpunk",
-        "night",
-        "stories"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-11T03:13:52+00:00"
-    },
-    {
-      "tokens": [
-        "ace",
-        "attorney",
-        "brand",
-        "decade",
-        "getting",
-        "in",
-        "is",
-        "take"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T03:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "26th",
-        "6",
-        "7",
-        "fantasy",
-        "fighter",
-        "final",
-        "on",
-        "street",
-        "tifa",
-        "waterkicks"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T03:20:00+00:00"
-    },
-    {
-      "tokens": [
-        "armored",
-        "core",
-        "prisoner",
-        "vigil"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-11T03:22:15+00:00"
-    },
-    {
-      "tokens": [
-        "awaited",
-        "finally",
-        "in",
-        "judas",
-        "ken",
-        "levine",
-        "long",
-        "on"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T03:25:00+00:00"
-    },
-    {
-      "tokens": [
-        "collaboration",
-        "fantasy",
-        "final",
-        "honkai",
-        "rail",
-        "star",
-        "vii"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-11T03:28:15+00:00"
-    },
-    {
-      "tokens": [
-        "at",
-        "in",
-        "judas"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T03:29:00+00:00"
-    },
-    {
-      "tokens": [
-        "beta",
-        "cinder",
-        "city",
-        "closed",
-        "test"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-11T03:29:06+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "dawn",
-        "gives",
-        "glimpse",
-        "horrors",
-        "in",
-        "latest",
-        "of",
-        "until",
-        "us"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T03:30:00+00:00"
-    },
-    {
-      "tokens": [
         "early",
         "hunter",
         "in",
@@ -5583,19 +5365,6 @@
     },
     {
       "tokens": [
-        "6",
-        "auto",
-        "best",
-        "direction",
-        "grand",
-        "theft",
-        "wins"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T03:17:00+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "duskbloods"
       ],
@@ -5748,7 +5517,133 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-11T13:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "armored",
+        "core",
+        "fromsoftware",
+        "is",
+        "next",
+        "player",
+        "prisoner",
+        "single",
+        "title",
+        "vigil"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T03:31:20+00:00"
+    },
+    {
+      "tokens": [
+        "another",
+        "cd",
+        "city",
+        "cyberpunk",
+        "night",
+        "projekt",
+        "red",
+        "stories",
+        "tv"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T03:36:00+00:00"
+    },
+    {
+      "tokens": [
+        "be",
+        "in",
+        "judas",
+        "ken",
+        "levine",
+        "released"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-11T03:40:26+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "auto",
+        "grand",
+        "of",
+        "theft",
+        "wins",
+        "year"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-11T04:13:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "fighter",
+        "street",
+        "tifa"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-11T05:14:18+00:00"
+    },
+    {
+      "tokens": [
+        "chants",
+        "dev",
+        "in",
+        "language",
+        "myrrha",
+        "of",
+        "puzzles",
+        "returns",
+        "sennaar",
+        "sil"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T12:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "14",
+        "beta",
+        "last",
+        "nakwon",
+        "paradise",
+        "test",
+        "to"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T19:02:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "dawn",
+        "nightmare",
+        "until",
+        "yoona"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T19:05:00+00:00"
+    },
+    {
+      "tokens": [
+        "beta",
+        "cinder",
+        "city",
+        "closed",
+        "test"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T19:53:00+00:00"
+    },
+    {
+      "tokens": [
+        "screenshots",
+        "stars"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T20:04:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T03:00:57.969929+00:00"
+  "updated_utc": "2026-12-13T03:30:46.078286+00:00"
 }
