@@ -1,5 +1,6 @@
 {
   "seen": {
+    "2c3e44d585cd42e6e1cf": "2026-12-13T01:30:00+00:00",
     "8e87d38e65922aa96598": "2026-12-13T01:05:00+00:00",
     "46b8686589124239bff5": "2026-12-13T00:45:00+00:00",
     "db355854b6f2a5acfa82": "2026-12-12T22:36:14+00:00",
@@ -2907,149 +2908,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "origins",
-        "turok"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T01:33:00+00:00"
-    },
-    {
-      "tokens": [
-        "battle",
-        "fantasy",
-        "final",
-        "planet",
-        "revelation",
-        "unveils",
-        "vii"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-11T01:35:00+00:00"
-    },
-    {
-      "tokens": [
-        "action",
-        "best",
-        "blade",
-        "phantom",
-        "wins",
-        "zero"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T01:36:00+00:00"
-    },
-    {
-      "tokens": [
-        "character",
-        "fantasy",
-        "final",
-        "hearts",
-        "in",
-        "iv",
-        "kingdom",
-        "sora",
-        "teams",
-        "up"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-11T01:41:00+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "at",
-        "haunted",
-        "hearts",
-        "kingdom",
-        "late",
-        "mansion",
-        "of",
-        "worlds",
-        "zootopia"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T01:44:00+00:00"
-    },
-    {
-      "tokens": [
-        "development",
-        "in",
-        "mikami",
-        "project",
-        "sanguis",
-        "shinji"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T01:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "amazon",
-        "fallout",
-        "premieres",
-        "season"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T01:49:00+00:00"
-    },
-    {
-      "tokens": [
-        "2039",
-        "35mm",
-        "authenticity",
-        "dark",
-        "film",
-        "footage",
-        "in",
-        "metro",
-        "onto",
-        "puts",
-        "real",
-        "scene"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T01:52:00+00:00"
-    },
-    {
-      "tokens": [
-        "007",
-        "arrives",
-        "cat",
-        "doja",
-        "in",
-        "is",
-        "light",
-        "mission"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-11T01:56:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "auto",
-        "best",
-        "grand",
-        "music",
-        "theft",
-        "wins"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T01:57:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "console",
-        "duskbloods",
-        "limited"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-11T02:00:00+00:00"
-    },
     {
       "tokens": [
         "18",
@@ -5981,26 +5839,86 @@
     },
     {
       "tokens": [
-        "2",
-        "dead",
-        "rising",
-        "to",
-        "wreckoning"
+        "6",
+        "auto",
+        "best",
+        "direction",
+        "grand",
+        "theft",
+        "wins"
       ],
       "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T01:31:00+00:00"
+      "first_seen_utc": "2026-12-11T03:17:00+00:00"
     },
     {
       "tokens": [
-        "dead",
-        "in",
-        "rising",
-        "surprise",
-        "wreckoning"
+        "2",
+        "duskbloods"
       ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T01:39:30+00:00"
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-11T05:01:35+00:00"
+    },
+    {
+      "tokens": [
+        "friend",
+        "levels",
+        "original",
+        "origins",
+        "pass",
+        "tribute",
+        "turok"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T18:43:00+00:00"
+    },
+    {
+      "tokens": [
+        "hearts",
+        "iv",
+        "kingdom"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-11T20:13:32+00:00"
+    },
+    {
+      "tokens": [
+        "battle",
+        "fantasy",
+        "final",
+        "planet",
+        "revelation",
+        "vii"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-12T02:24:30+00:00"
+    },
+    {
+      "tokens": [
+        "adds",
+        "ananta",
+        "before",
+        "biggest",
+        "man",
+        "nte",
+        "since",
+        "spider",
+        "teases",
+        "traversal"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-13T01:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "cup",
+        "kart",
+        "mario",
+        "world"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-13T01:42:36+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T01:30:47.452773+00:00"
+  "updated_utc": "2026-12-13T02:01:04.701767+00:00"
 }
