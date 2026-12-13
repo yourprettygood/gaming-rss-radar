@@ -1,5 +1,7 @@
 {
   "seen": {
+    "0cc67e3add99e62affd1": "2026-12-13T19:18:52+00:00",
+    "ccbacd92b31f85da7c57": "2026-12-13T19:03:45+00:00",
     "548e2a3174695d11ef95": "2026-12-13T18:58:00+00:00",
     "8cc99cd5184133201a2b": "2026-12-13T18:57:50+00:00",
     "f7ad82240d89b2d437f1": "2026-12-13T18:50:32+00:00",
@@ -2977,45 +2979,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "at",
-        "completely",
-        "despite",
-        "evil",
-        "nominations",
-        "requiem",
-        "resident",
-        "shut",
-        "six"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-11T19:04:13+00:00"
-    },
-    {
-      "tokens": [
-        "card",
-        "dueler",
-        "fi",
-        "sci",
-        "sundown",
-        "western"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T19:21:00+00:00"
-    },
-    {
-      "tokens": [
-        "esports",
-        "fame",
-        "hall",
-        "league",
-        "of",
-        "rocket"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-11T19:24:24+00:00"
-    },
-    {
-      "tokens": [
         "cast",
         "tankrat",
         "voice"
@@ -4037,31 +4000,6 @@
     },
     {
       "tokens": [
-        "10",
-        "14",
-        "beta",
-        "last",
-        "nakwon",
-        "paradise",
-        "test",
-        "to"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T19:02:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "dawn",
-        "nightmare",
-        "until",
-        "yoona"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T19:05:00+00:00"
-    },
-    {
-      "tokens": [
         "beta",
         "cinder",
         "city",
@@ -4078,16 +4016,6 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-11T20:04:00+00:00"
-    },
-    {
-      "tokens": [
-        "city",
-        "cyberpunk",
-        "night",
-        "stories"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T19:30:00+00:00"
     },
     {
       "tokens": [
@@ -4160,21 +4088,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T08:49:29+00:00"
-    },
-    {
-      "tokens": [
-        "an",
-        "anime",
-        "different",
-        "directors",
-        "evil",
-        "fragments",
-        "is",
-        "resident",
-        "studios"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T19:30:00+00:00"
     },
     {
       "tokens": [
@@ -4827,7 +4740,39 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-13T18:57:50+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "clues",
+        "code",
+        "explained",
+        "fire",
+        "gliding",
+        "gta",
+        "locations",
+        "man",
+        "mystery",
+        "shed",
+        "tower"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-13T19:03:45+00:00"
+    },
+    {
+      "tokens": [
+        "4k",
+        "63gb",
+        "elden",
+        "got",
+        "just",
+        "mod",
+        "ring",
+        "texture"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-13T19:18:52+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T19:01:15.379100+00:00"
+  "updated_utc": "2026-12-13T19:31:18.778979+00:00"
 }
