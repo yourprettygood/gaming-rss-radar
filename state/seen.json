@@ -1,5 +1,8 @@
 {
   "seen": {
+    "cab2e491fae383a0e414": "2026-12-13T16:56:02+00:00",
+    "60150dff32147abf33a8": "2026-12-13T16:49:17+00:00",
+    "3671f8605033f44e562b": "2026-12-13T16:48:56+00:00",
     "a53c33252aa0431d2bd6": "2026-12-13T16:12:24+00:00",
     "d54705b55fa0bc71b133": "2026-12-13T16:02:51+00:00",
     "f3039b484efe96e79725": "2026-12-13T15:51:00+00:00",
@@ -2945,6 +2948,12 @@
       "summary": "Original 2006 Portal beta leaks online with old maps",
       "source": "VideoCardz",
       "sent_utc": "2026-12-13T15:01:33.010547+00:00"
+    },
+    {
+      "topic": "gta-6-loses-metacritic-99-score-drops-to-98",
+      "summary": "GTA VI Metacritic score drops from 99 to 98",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-13T17:01:04.468068+00:00"
     }
   ],
   "reminded_events": {
@@ -2955,88 +2964,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "at",
-        "best",
-        "crowned",
-        "esport",
-        "league",
-        "legends",
-        "of"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-11T16:36:21+00:00"
-    },
-    {
-      "tokens": [
-        "atlantis",
-        "day",
-        "legacy",
-        "of",
-        "present",
-        "raider",
-        "storyline",
-        "tomb",
-        "tory"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T16:40:00+00:00"
-    },
-    {
-      "tokens": [
-        "8",
-        "asrock",
-        "atx",
-        "connectors",
-        "cpu",
-        "feature",
-        "motherboards",
-        "pin",
-        "power",
-        "three",
-        "z990"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-11T16:53:42+00:00"
-    },
-    {
-      "tokens": [
-        "ark",
-        "ascended",
-        "beyond",
-        "inside",
-        "survival"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-11T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "drop",
-        "hit",
-        "info",
-        "next",
-        "run",
-        "schedules",
-        "simpsons"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "auto",
-        "grand",
-        "of",
-        "share",
-        "theft",
-        "vi",
-        "week"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-11T17:00:32+00:00"
-    },
     {
       "tokens": [
         "asked",
@@ -4995,7 +4922,54 @@
       ],
       "source": "YouTube: The Game Awards",
       "first_seen_utc": "2026-12-13T16:12:24+00:00"
+    },
+    {
+      "tokens": [
+        "but",
+        "fair",
+        "gta",
+        "highest",
+        "is",
+        "longer",
+        "no",
+        "rated",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-13T16:48:56+00:00"
+    },
+    {
+      "tokens": [
+        "alienware",
+        "ces",
+        "intel",
+        "lake",
+        "laptop",
+        "nova",
+        "of",
+        "slim",
+        "teases",
+        "ultra"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-13T16:49:17+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "at",
+        "audience",
+        "found",
+        "french",
+        "gta",
+        "home",
+        "retirement",
+        "unexpected",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-13T16:56:02+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T16:30:52.673036+00:00"
+  "updated_utc": "2026-12-13T17:01:04.842497+00:00"
 }
