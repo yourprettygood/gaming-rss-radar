@@ -1,5 +1,8 @@
 {
   "seen": {
+    "f3039b484efe96e79725": "2026-12-13T15:51:00+00:00",
+    "15eab97594c2773a84ed": "2026-12-13T15:46:00+00:00",
+    "2ddd911938c57519b09c": "2026-12-13T15:34:26+00:00",
     "d301d20cf53243cae9c3": "2026-12-13T15:26:01+00:00",
     "7fcc6a06eececea0726a": "2026-12-13T14:30:00+00:00",
     "30c6712ba0ca220b578f": "2026-12-13T14:08:08+00:00",
@@ -35,6 +38,7 @@
     "44a0c40e96bc8758da9e": "2026-12-12T19:00:00+00:00",
     "844a608db9b2116a8c28": "2026-12-12T18:59:43+00:00",
     "d1ea3c7dcaa37b88dfbf": "2026-12-12T18:59:20+00:00",
+    "6ebb8c1572b15e9f2f85": "2026-12-12T18:45:33+00:00",
     "ef718d5d36b2a33b18bc": "2026-12-12T18:45:18+00:00",
     "2f05dc9fb6f460671db6": "2026-12-12T18:37:50+00:00",
     "302be1c31fa7e65059af": "2026-12-12T18:20:20+00:00",
@@ -2951,55 +2955,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "in",
-        "party",
-        "softer",
-        "sony",
-        "still",
-        "takes",
-        "two",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "barbie",
-        "can",
-        "fix",
-        "nostalgia",
-        "past",
-        "pinkwashed",
-        "review",
-        "rewind"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-11T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "hollow",
-        "knight",
-        "of",
-        "sea",
-        "silksong",
-        "sorrow"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-11T16:00:15+00:00"
-    },
-    {
-      "tokens": [
-        "ark",
-        "dragontopia"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-11T16:00:26+00:00"
-    },
-    {
-      "tokens": [
         "4",
         "developers",
         "in",
@@ -4483,16 +4438,6 @@
     },
     {
       "tokens": [
-        "armored",
-        "core",
-        "prisoner",
-        "vigil"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-11T15:31:21+00:00"
-    },
-    {
-      "tokens": [
         "not",
         "or",
         "ready",
@@ -5054,7 +4999,62 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-13T15:26:01+00:00"
+    },
+    {
+      "tokens": [
+        "dlc",
+        "hollow",
+        "knight",
+        "of",
+        "on",
+        "sea",
+        "silksong",
+        "sorrow"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T16:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "ark",
+        "dragontopia"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-11T21:45:22+00:00"
+    },
+    {
+      "tokens": [
+        "approach",
+        "developer",
+        "dog",
+        "following",
+        "former",
+        "naughty",
+        "rockstar",
+        "storytelling",
+        "years"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-13T15:34:26+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "arkham",
+        "batman",
+        "craig",
+        "dark",
+        "in",
+        "injustice",
+        "knight",
+        "next",
+        "rocksteady",
+        "roger",
+        "smith"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-13T15:46:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T15:30:53.620198+00:00"
+  "updated_utc": "2026-12-13T16:01:18.562167+00:00"
 }
