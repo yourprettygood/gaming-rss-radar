@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d301d20cf53243cae9c3": "2026-12-13T15:26:01+00:00",
     "7fcc6a06eececea0726a": "2026-12-13T14:30:00+00:00",
     "30c6712ba0ca220b578f": "2026-12-13T14:08:08+00:00",
     "cd46ef76acd91942c079": "2026-12-13T14:00:00+00:00",
@@ -2950,73 +2951,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "6",
-        "big",
-        "biggest",
-        "gta",
-        "in",
-        "is",
-        "it",
-        "of",
-        "results",
-        "technically",
-        "winner",
-        "year"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T15:09:20+00:00"
-    },
-    {
-      "tokens": [
-        "144mb",
-        "4970k",
-        "9",
-        "appears",
-        "bfc",
-        "cache",
-        "competitor",
-        "core",
-        "geekbench",
-        "intel",
-        "on",
-        "ryzen"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-11T15:25:46+00:00"
-    },
-    {
-      "tokens": [
-        "ace",
-        "attorney",
-        "big",
-        "discounts",
-        "entire",
-        "fanatical",
-        "including",
-        "on",
-        "sale",
-        "started"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-11T15:26:08+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "bonus",
-        "harley",
-        "injustice",
-        "is",
-        "on",
-        "order",
-        "pre",
-        "quinn"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T15:30:00+00:00"
-    },
-    {
-      "tokens": [
         "in",
         "party",
         "softer",
@@ -5103,7 +5037,24 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-13T14:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "9050",
+        "fan",
+        "in",
+        "japan",
+        "low",
+        "powercolor",
+        "profile",
+        "radeon",
+        "rx",
+        "showcased",
+        "triple"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-13T15:26:01+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T15:01:33.407256+00:00"
+  "updated_utc": "2026-12-13T15:30:53.620198+00:00"
 }
