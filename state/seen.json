@@ -2910,16 +2910,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "atomic",
-        "cube",
-        "heart",
-        "screenshots"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T06:47:00+00:00"
-    },
-    {
-      "tokens": [
         "0",
         "101",
         "32",
@@ -5325,16 +5315,6 @@
     },
     {
       "tokens": [
-        "ace",
-        "attorney",
-        "next",
-        "project"
-      ],
-      "source": "YouTube: Capcom USA",
-      "first_seen_utc": "2026-12-11T05:41:15+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "520",
         "amiibo",
@@ -5348,7 +5328,23 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-11T09:39:20+00:00"
+    },
+    {
+      "tokens": [
+        "arc",
+        "atomic",
+        "cube",
+        "destiny",
+        "heart",
+        "in",
+        "meets",
+        "online",
+        "raiders",
+        "rpg"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T14:30:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T05:30:50.641559+00:00"
+  "updated_utc": "2026-12-13T07:00:58.264141+00:00"
 }
