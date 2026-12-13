@@ -2910,15 +2910,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "32",
-        "highlights",
-        "to"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-11T05:08:13+00:00"
-    },
-    {
-      "tokens": [
         "atomic",
         "cube",
         "heart",
@@ -4958,14 +4949,6 @@
     },
     {
       "tokens": [
-        "2",
-        "duskbloods"
-      ],
-      "source": "YouTube: Nintendo America",
-      "first_seen_utc": "2026-12-11T05:01:35+00:00"
-    },
-    {
-      "tokens": [
         "friend",
         "levels",
         "original",
@@ -5084,16 +5067,6 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-11T13:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "fighter",
-        "street",
-        "tifa"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-11T05:14:18+00:00"
     },
     {
       "tokens": [
@@ -5252,16 +5225,6 @@
     },
     {
       "tokens": [
-        "ace",
-        "attorney",
-        "chapter",
-        "next"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-11T05:22:17+00:00"
-    },
-    {
-      "tokens": [
         "ascendance",
         "available",
         "beta",
@@ -5359,7 +5322,33 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-11T09:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "ace",
+        "attorney",
+        "next",
+        "project"
+      ],
+      "source": "YouTube: Capcom USA",
+      "first_seen_utc": "2026-12-11T05:41:15+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "520",
+        "amiibo",
+        "an",
+        "big",
+        "collector",
+        "duskbloods",
+        "getting",
+        "is",
+        "limited"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T09:39:20+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T05:00:58.208853+00:00"
+  "updated_utc": "2026-12-13T05:30:50.641559+00:00"
 }
