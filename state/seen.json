@@ -2910,172 +2910,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "3",
-        "foe",
-        "friend",
-        "judas",
-        "or"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-11T04:03:34+00:00"
-    },
-    {
-      "tokens": [
-        "capcom",
-        "collectibles",
-        "superlatives"
-      ],
-      "source": "YouTube: Capcom USA",
-      "first_seen_utc": "2026-12-11T04:03:50+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "ace",
-        "attorney",
-        "chapter",
-        "next"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-11T04:04:51+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "classic",
-        "knights",
-        "of",
-        "old",
-        "republic",
-        "revitalises",
-        "rpg",
-        "star",
-        "wars"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-11T04:05:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "7",
-        "as",
-        "complete",
-        "gta",
-        "list",
-        "of",
-        "winners",
-        "wins",
-        "year"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-11T04:11:14+00:00"
-    },
-    {
-      "tokens": [
-        "guide",
-        "winners"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T04:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "capcom",
-        "development",
-        "in",
-        "is",
-        "phoenix",
-        "wright"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-11T04:15:17+00:00"
-    },
-    {
-      "tokens": [
-        "stage",
-        "tour"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-11T04:18:22+00:00"
-    },
-    {
-      "tokens": [
-        "affliction",
-        "crossfire",
-        "xenobot"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-11T04:18:22+00:00"
-    },
-    {
-      "tokens": [
-        "abyss",
-        "of",
-        "reprise",
-        "tales"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-11T04:18:22+00:00"
-    },
-    {
-      "tokens": [
-        "lior",
-        "lufona",
-        "nocturne"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-11T04:18:22+00:00"
-    },
-    {
-      "tokens": [
-        "ascendance",
-        "beta",
-        "hunter",
-        "monster",
-        "open",
-        "test",
-        "wilds"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-11T04:18:22+00:00"
-    },
-    {
-      "tokens": [
-        "announcements",
-        "okinawa",
-        "springfield",
-        "to"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-11T04:20:00+00:00"
-    },
-    {
-      "tokens": [
-        "how",
-        "poll",
-        "rate",
-        "you"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T04:20:00+00:00"
-    },
-    {
-      "tokens": [
-        "28",
-        "be",
-        "blades",
-        "fairy",
-        "on",
-        "released",
-        "sword",
-        "twin"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-11T04:26:27+00:00"
-    },
-    {
-      "tokens": [
         "16",
         "anniversary",
         "broadcast",
@@ -4542,18 +4376,6 @@
     },
     {
       "tokens": [
-        "18",
-        "2",
-        "delayed",
-        "sword",
-        "to",
-        "wandering"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-11T04:30:03+00:00"
-    },
-    {
-      "tokens": [
         "00",
         "007",
         "dlc",
@@ -5291,18 +5113,6 @@
     },
     {
       "tokens": [
-        "2",
-        "beyond",
-        "order",
-        "pre",
-        "realm",
-        "spyro"
-      ],
-      "source": "YouTube: Nintendo America",
-      "first_seen_utc": "2026-12-11T04:14:28+00:00"
-    },
-    {
-      "tokens": [
         "activision",
         "before",
         "developer",
@@ -5344,19 +5154,6 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-11T13:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "auto",
-        "grand",
-        "of",
-        "theft",
-        "wins",
-        "year"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T04:13:00+00:00"
     },
     {
       "tokens": [
@@ -5522,7 +5319,106 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "ace",
+        "attorney",
+        "chapter",
+        "next"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-11T05:22:17+00:00"
+    },
+    {
+      "tokens": [
+        "ascendance",
+        "available",
+        "beta",
+        "hunter",
+        "monster",
+        "open",
+        "test",
+        "wilds"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T09:55:00+00:00"
+    },
+    {
+      "tokens": [
+        "how",
+        "poll",
+        "rate",
+        "so",
+        "you"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T13:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "abyss",
+        "of",
+        "reprise",
+        "tales"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-11T14:08:58+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "forza",
+        "horizon",
+        "paradise",
+        "racers"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T19:37:00+00:00"
+    },
+    {
+      "tokens": [
+        "18",
+        "2",
+        "delayed",
+        "sword",
+        "to",
+        "wandering"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-12T05:03:00+00:00"
+    },
+    {
+      "tokens": [
+        "is",
+        "knights",
+        "legends",
+        "of",
+        "old",
+        "republic",
+        "star",
+        "still",
+        "wars"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-12T05:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "according",
+        "activision",
+        "beyond",
+        "card",
+        "is",
+        "key",
+        "realm",
+        "spyro",
+        "to"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-13T01:05:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T04:01:25.672748+00:00"
+  "updated_utc": "2026-12-13T04:30:50.058709+00:00"
 }
