@@ -1,5 +1,7 @@
 {
   "seen": {
+    "b9d2a54fa3afaeaef1f3": "2026-12-13T13:17:27+00:00",
+    "151f78cafe218ea783ee": "2026-12-13T13:04:20+00:00",
     "af11004306a46f1ccb2c": "2026-12-13T12:49:25+00:00",
     "08185ae8164efb752159": "2026-12-13T12:00:40+00:00",
     "807848dc6682efa4bea4": "2026-12-13T11:40:00+00:00",
@@ -2929,57 +2931,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "80",
-        "acorn",
-        "at",
-        "away",
-        "chris",
-        "co",
-        "computers",
-        "curry",
-        "founder",
-        "passes"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-11T13:08:00+00:00"
-    },
-    {
-      "tokens": [
-        "account",
-        "console",
-        "gta",
-        "how",
-        "on",
-        "or",
-        "own",
-        "plays",
-        "psn",
-        "second",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-11T13:23:34+00:00"
-    },
-    {
-      "tokens": [
-        "atlantis",
-        "be",
-        "is",
-        "legacy",
-        "much",
-        "of",
-        "raider",
-        "shaping",
-        "simple",
-        "than",
-        "to",
-        "tomb"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-11T13:30:00+00:00"
-    },
-    {
-      "tokens": [
         "16",
         "balancing",
         "grizzly",
@@ -4708,18 +4659,6 @@
     },
     {
       "tokens": [
-        "2",
-        "4",
-        "back",
-        "blood",
-        "in",
-        "is"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T13:30:00+00:00"
-    },
-    {
-      "tokens": [
         "10",
         "14",
         "beta",
@@ -4807,17 +4746,6 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-11T19:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "how",
-        "poll",
-        "rate",
-        "so",
-        "you"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-11T13:15:00+00:00"
     },
     {
       "tokens": [
@@ -5177,7 +5105,37 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-13T12:49:25+00:00"
+    },
+    {
+      "tokens": [
+        "back",
+        "brings",
+        "classic",
+        "in",
+        "it",
+        "on",
+        "sega",
+        "spotlight",
+        "to",
+        "vote",
+        "wants",
+        "which"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-13T13:04:20+00:00"
+    },
+    {
+      "tokens": [
+        "championship",
+        "global",
+        "minds",
+        "pubg",
+        "twisted",
+        "win"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-13T13:17:27+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T13:01:05.420008+00:00"
+  "updated_utc": "2026-12-13T13:30:56.369028+00:00"
 }
