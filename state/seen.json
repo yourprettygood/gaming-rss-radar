@@ -2911,165 +2911,6 @@
     {
       "tokens": [
         "2",
-        "hit",
-        "in",
-        "run",
-        "simpsons",
-        "to"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T02:32:00+00:00"
-    },
-    {
-      "tokens": [
-        "at",
-        "boycott",
-        "calls",
-        "co",
-        "creator",
-        "days",
-        "goose",
-        "jake",
-        "of",
-        "pass",
-        "pulling",
-        "strasser"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-11T02:34:00+00:00"
-    },
-    {
-      "tokens": [
-        "another",
-        "by",
-        "hazelight",
-        "in",
-        "it",
-        "takes",
-        "two"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T02:40:00+00:00"
-    },
-    {
-      "tokens": [
-        "combat",
-        "evolving",
-        "fallen",
-        "grapple",
-        "how",
-        "ii",
-        "is",
-        "lords",
-        "of",
-        "umbral"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-11T02:40:00+00:00"
-    },
-    {
-      "tokens": [
-        "best",
-        "hollower",
-        "independent",
-        "mina",
-        "wins"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T02:41:00+00:00"
-    },
-    {
-      "tokens": [
-        "atlantis",
-        "croft",
-        "lara",
-        "legacy",
-        "newest",
-        "of",
-        "off",
-        "raider",
-        "tomb"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T02:47:10+00:00"
-    },
-    {
-      "tokens": [
-        "free",
-        "hit",
-        "palestine",
-        "second"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T02:49:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "27",
-        "4",
-        "back",
-        "blood"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T02:50:00+00:00"
-    },
-    {
-      "tokens": [
-        "activision",
-        "hit",
-        "just",
-        "run",
-        "simpsons"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-11T02:52:36+00:00"
-    },
-    {
-      "tokens": [
-        "2nd",
-        "arrives",
-        "beyond",
-        "on",
-        "realm",
-        "spyro"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-11T02:55:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "beyond",
-        "pass",
-        "realm",
-        "spyro",
-        "to"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T02:56:00+00:00"
-    },
-    {
-      "tokens": [
-        "an",
-        "anyone",
-        "beyond",
-        "chonky",
-        "includes",
-        "is",
-        "open",
-        "orders",
-        "pre",
-        "realm",
-        "skin",
-        "spyro"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T02:56:10+00:00"
-    },
-    {
-      "tokens": [
-        "2",
         "dawn",
         "nightmare",
         "until",
@@ -5851,7 +5692,63 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-11T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "beyond",
+        "order",
+        "pre",
+        "realm",
+        "spyro"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-11T04:14:28+00:00"
+    },
+    {
+      "tokens": [
+        "activision",
+        "before",
+        "developer",
+        "hit",
+        "run",
+        "screenshots",
+        "shares",
+        "simpsons"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-11T04:32:17+00:00"
+    },
+    {
+      "tokens": [
+        "24",
+        "activision",
+        "cancellation",
+        "crash",
+        "hit",
+        "is",
+        "racing",
+        "real",
+        "run",
+        "simpsons",
+        "studio",
+        "team"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-11T08:34:40+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "4",
+        "back",
+        "blood",
+        "in",
+        "is"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T13:30:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T02:30:51.596853+00:00"
+  "updated_utc": "2026-12-13T03:00:57.969929+00:00"
 }
