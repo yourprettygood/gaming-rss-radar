@@ -1,5 +1,6 @@
 {
   "seen": {
+    "2ac5b40a7182f1abf770": "2026-12-13T08:49:29+00:00",
     "9537a77a2f0689d37224": "2026-12-13T08:00:00+00:00",
     "2c3e44d585cd42e6e1cf": "2026-12-13T01:30:00+00:00",
     "8e87d38e65922aa96598": "2026-12-13T01:05:00+00:00",
@@ -2911,66 +2912,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "0",
-        "101",
-        "32",
-        "9261",
-        "arc",
-        "driver",
-        "graphics",
-        "intel"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-11T08:19:33+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "at",
-        "eight",
-        "goty",
-        "gta",
-        "including",
-        "nine",
-        "nominations",
-        "of",
-        "wins"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-11T08:44:00+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "bioware",
-        "but",
-        "cancellation",
-        "closure",
-        "creates",
-        "devs",
-        "effect",
-        "exodus",
-        "fill",
-        "former",
-        "mass"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T09:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "10400",
-        "cl46",
-        "ddr5",
-        "desktop",
-        "memory",
-        "teamgroup"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-11T09:00:29+00:00"
-    },
-    {
-      "tokens": [
         "evil",
         "fragments",
         "resident"
@@ -5031,24 +4972,6 @@
     },
     {
       "tokens": [
-        "24",
-        "activision",
-        "cancellation",
-        "crash",
-        "hit",
-        "is",
-        "racing",
-        "real",
-        "run",
-        "simpsons",
-        "studio",
-        "team"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T08:34:40+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "4",
         "back",
@@ -5118,17 +5041,6 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-11T20:04:00+00:00"
-    },
-    {
-      "tokens": [
-        "early",
-        "hunter",
-        "in",
-        "nazi",
-        "nekome"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T08:19:00+00:00"
     },
     {
       "tokens": [
@@ -5333,7 +5245,25 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-11T14:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "bit",
+        "falcons",
+        "limit",
+        "making",
+        "mistakes",
+        "not",
+        "of",
+        "pubg",
+        "re",
+        "scared",
+        "team",
+        "testing"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-13T08:49:29+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T08:01:09.363440+00:00"
+  "updated_utc": "2026-12-13T09:01:21.505632+00:00"
 }
