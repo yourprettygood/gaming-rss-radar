@@ -1,5 +1,7 @@
 {
   "seen": {
+    "c4ec673cbd36af5671ea": "2026-12-13T17:19:52+00:00",
+    "99e43ee91f56f63acf23": "2026-12-13T17:11:19+00:00",
     "cab2e491fae383a0e414": "2026-12-13T16:56:02+00:00",
     "60150dff32147abf33a8": "2026-12-13T16:49:17+00:00",
     "3671f8605033f44e562b": "2026-12-13T16:48:56+00:00",
@@ -2966,35 +2968,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "asked",
-        "but",
-        "comment",
-        "ign",
-        "it",
-        "kotor",
-        "no",
-        "on",
-        "pass",
-        "proba",
-        "response",
-        "saber"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-11T17:06:00+00:00"
-    },
-    {
-      "tokens": [
-        "format",
-        "in",
-        "lcs",
-        "lock",
-        "schedule"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-11T17:14:12+00:00"
-    },
-    {
-      "tokens": [
         "automatically",
         "claims",
         "don",
@@ -4324,32 +4297,6 @@
     },
     {
       "tokens": [
-        "not",
-        "or",
-        "ready",
-        "warrants"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T17:06:00+00:00"
-    },
-    {
-      "tokens": [
-        "crossfire",
-        "good",
-        "in",
-        "like",
-        "looks",
-        "player",
-        "shooter",
-        "single",
-        "stupidly",
-        "to"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T17:30:00+00:00"
-    },
-    {
-      "tokens": [
         "city",
         "cyberpunk",
         "night",
@@ -4969,7 +4916,41 @@
       ],
       "source": "RockstarINTEL",
       "first_seen_utc": "2026-12-13T16:56:02+00:00"
+    },
+    {
+      "tokens": [
+        "airport",
+        "gta",
+        "life",
+        "players",
+        "real",
+        "referenced",
+        "rockstar",
+        "shooting",
+        "think",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-13T17:11:19+00:00"
+    },
+    {
+      "tokens": [
+        "100",
+        "6",
+        "as",
+        "boss",
+        "couldn",
+        "everything",
+        "explore",
+        "frustrated",
+        "gta",
+        "he",
+        "hours",
+        "left"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-13T17:19:52+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T17:01:04.842497+00:00"
+  "updated_utc": "2026-12-13T17:30:52.290055+00:00"
 }
