@@ -1,6 +1,7 @@
 {
   "seen": {
     "a479a48495651abafbfd": "2026-12-13T09:30:19+00:00",
+    "22264ae0935c5a64cda5": "2026-12-13T09:29:42+00:00",
     "1212a10d06690f6096e2": "2026-12-13T09:23:42+00:00",
     "2ac5b40a7182f1abf770": "2026-12-13T08:49:29+00:00",
     "9537a77a2f0689d37224": "2026-12-13T08:00:00+00:00",
@@ -2902,6 +2903,12 @@
       "summary": "The Witcher 4 crosses one million wishlists after trailer",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-12T22:30:55.810192+00:00"
+    },
+    {
+      "topic": "gta-6-xbox-achievement-bans",
+      "summary": "Xbox players face bans over GTA 6 achievement name",
+      "source": "MP1st",
+      "sent_utc": "2026-12-13T09:39:52.639687+00:00"
     }
   ],
   "reminded_events": {
@@ -5185,22 +5192,6 @@
     },
     {
       "tokens": [
-        "2",
-        "520",
-        "amiibo",
-        "an",
-        "big",
-        "collector",
-        "duskbloods",
-        "getting",
-        "is",
-        "limited"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T09:39:20+00:00"
-    },
-    {
-      "tokens": [
         "arc",
         "atomic",
         "cube",
@@ -5300,7 +5291,21 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T09:30:19+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "achievement",
+        "bans",
+        "face",
+        "gta",
+        "name",
+        "players",
+        "vulgar"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-13T09:29:42+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T09:31:20.135065+00:00"
+  "updated_utc": "2026-12-13T09:39:53.006303+00:00"
 }
