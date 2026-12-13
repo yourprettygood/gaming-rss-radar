@@ -1,5 +1,6 @@
 {
   "seen": {
+    "87af2e9cee7acc079faf": "2026-12-13T09:43:23+00:00",
     "a479a48495651abafbfd": "2026-12-13T09:30:19+00:00",
     "22264ae0935c5a64cda5": "2026-12-13T09:29:42+00:00",
     "1212a10d06690f6096e2": "2026-12-13T09:23:42+00:00",
@@ -2921,36 +2922,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "date",
-        "dual",
-        "in",
-        "man",
-        "mega",
-        "next",
-        "override",
-        "presentation",
-        "week"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-11T09:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "based",
-        "client",
-        "cpu",
-        "discord",
-        "lower",
-        "ram",
-        "rolls",
-        "rust",
-        "usage"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-11T09:48:55+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "bringing",
         "chaos",
@@ -5103,20 +5074,6 @@
     },
     {
       "tokens": [
-        "ascendance",
-        "available",
-        "beta",
-        "hunter",
-        "monster",
-        "open",
-        "test",
-        "wilds"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T09:55:00+00:00"
-    },
-    {
-      "tokens": [
         "how",
         "poll",
         "rate",
@@ -5305,7 +5262,35 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-13T09:29:42+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "amiibo",
+        "collector",
+        "console",
+        "duskbloods",
+        "getting",
+        "is",
+        "limited"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-11T11:53:42+00:00"
+    },
+    {
+      "tokens": [
+        "1281",
+        "13",
+        "answers",
+        "connections",
+        "hints",
+        "nyt",
+        "sunday",
+        "today"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-13T09:43:23+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T09:39:53.006303+00:00"
+  "updated_utc": "2026-12-13T10:01:10.769777+00:00"
 }
