@@ -2910,179 +2910,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "early",
-        "hunter",
-        "in",
-        "nazi",
-        "nekome"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-11T03:31:22+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "appearance",
-        "persona",
-        "protagonist",
-        "teased"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-11T03:33:54+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "alongside",
-        "forza",
-        "horizon",
-        "on",
-        "paradise",
-        "racers"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T03:35:00+00:00"
-    },
-    {
-      "tokens": [
-        "evil",
-        "in",
-        "resident",
-        "veronica"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-11T03:38:06+00:00"
-    },
-    {
-      "tokens": [
-        "brings",
-        "hit",
-        "multiplayer",
-        "not",
-        "on",
-        "or",
-        "player",
-        "ready",
-        "single",
-        "spin",
-        "warrants"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T03:40:00+00:00"
-    },
-    {
-      "tokens": [
-        "crossfire",
-        "in"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-11T03:40:10+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "action",
-        "adventure",
-        "dawnfire",
-        "fantasy",
-        "rpg"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-11T03:42:47+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "arrival",
-        "dawn",
-        "fresh",
-        "horror",
-        "makes",
-        "of",
-        "splash",
-        "tropical",
-        "until"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T03:43:40+00:00"
-    },
-    {
-      "tokens": [
-        "available",
-        "tau",
-        "warframe"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-11T03:47:10+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "27",
-        "3",
-        "injustice",
-        "to"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T03:52:00+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "an",
-        "date",
-        "injustice"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-11T03:53:53+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "appeared",
-        "at",
-        "but",
-        "ears",
-        "eyes",
-        "it",
-        "persona",
-        "than",
-        "treat"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T03:54:10+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "injustice",
-        "is",
-        "it",
-        "real"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T03:58:10+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "exclusive",
-        "is",
-        "it",
-        "knights",
-        "longer",
-        "no",
-        "of",
-        "old",
-        "republic",
-        "star",
-        "to"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-11T04:01:00+00:00"
-    },
-    {
-      "tokens": [
         "3",
         "foe",
         "friend",
@@ -5520,49 +5347,6 @@
     },
     {
       "tokens": [
-        "armored",
-        "core",
-        "fromsoftware",
-        "is",
-        "next",
-        "player",
-        "prisoner",
-        "single",
-        "title",
-        "vigil"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T03:31:20+00:00"
-    },
-    {
-      "tokens": [
-        "another",
-        "cd",
-        "city",
-        "cyberpunk",
-        "night",
-        "projekt",
-        "red",
-        "stories",
-        "tv"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T03:36:00+00:00"
-    },
-    {
-      "tokens": [
-        "be",
-        "in",
-        "judas",
-        "ken",
-        "levine",
-        "released"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-11T03:40:26+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "auto",
         "grand",
@@ -5643,7 +5427,102 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-11T20:04:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "action",
+        "adventure",
+        "dawnfire",
+        "fantasy",
+        "rpg"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T07:57:00+00:00"
+    },
+    {
+      "tokens": [
+        "early",
+        "hunter",
+        "in",
+        "nazi",
+        "nekome"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T08:19:00+00:00"
+    },
+    {
+      "tokens": [
+        "2nd",
+        "evil",
+        "resident",
+        "veronica"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-11T11:45:29+00:00"
+    },
+    {
+      "tokens": [
+        "arms",
+        "evil",
+        "fans",
+        "in",
+        "leon",
+        "protagonist",
+        "requiem",
+        "resident",
+        "temu",
+        "up"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T13:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "armored",
+        "core",
+        "prisoner",
+        "vigil"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-11T15:31:21+00:00"
+    },
+    {
+      "tokens": [
+        "not",
+        "or",
+        "ready",
+        "warrants"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T17:06:00+00:00"
+    },
+    {
+      "tokens": [
+        "crossfire",
+        "good",
+        "in",
+        "like",
+        "looks",
+        "player",
+        "shooter",
+        "single",
+        "stupidly",
+        "to"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T17:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "city",
+        "cyberpunk",
+        "night",
+        "stories"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T19:30:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T03:30:46.078286+00:00"
+  "updated_utc": "2026-12-13T04:01:25.672748+00:00"
 }
