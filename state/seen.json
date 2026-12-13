@@ -1,5 +1,6 @@
 {
   "seen": {
+    "08185ae8164efb752159": "2026-12-13T12:00:40+00:00",
     "19abe2a12328028b2635": "2026-12-13T11:29:50+00:00",
     "07ac69a91b954e3ad169": "2026-12-13T11:13:58+00:00",
     "410bd027532c93b2a8ed": "2026-12-13T10:38:58+00:00",
@@ -2926,42 +2927,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "3",
-        "8",
-        "9",
-        "fixes",
-        "fps",
-        "frame",
-        "improves",
-        "issues",
-        "limiter",
-        "pacing",
-        "stable",
-        "steamos"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-11T11:40:48+00:00"
-    },
-    {
-      "tokens": [
-        "boxes",
-        "cake",
-        "delibird",
-        "event",
-        "gift",
-        "guide",
-        "mon",
-        "party",
-        "pok",
-        "pokopia",
-        "red",
-        "swap"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-11T11:45:00+00:00"
-    },
-    {
-      "tokens": [
         "2039",
         "4",
         "dead",
@@ -4907,16 +4872,6 @@
     },
     {
       "tokens": [
-        "2nd",
-        "evil",
-        "resident",
-        "veronica"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-11T11:45:29+00:00"
-    },
-    {
-      "tokens": [
         "arms",
         "evil",
         "fans",
@@ -5088,19 +5043,6 @@
     },
     {
       "tokens": [
-        "evil",
-        "fragments",
-        "mainline",
-        "nine",
-        "resident",
-        "stories",
-        "tells"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-11T12:00:00+00:00"
-    },
-    {
-      "tokens": [
         "an",
         "anime",
         "different",
@@ -5155,20 +5097,6 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-13T09:29:42+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "amiibo",
-        "collector",
-        "console",
-        "duskbloods",
-        "getting",
-        "is",
-        "limited"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-11T11:53:42+00:00"
     },
     {
       "tokens": [
@@ -5251,7 +5179,35 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T11:13:58+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "evil",
+        "resident",
+        "veronica",
+        "wishlist"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-11T21:00:30+00:00"
+    },
+    {
+      "tokens": [
+        "42",
+        "back",
+        "brings",
+        "edgefield",
+        "final",
+        "krampus",
+        "of",
+        "phasmophobia",
+        "reworks",
+        "road",
+        "update"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-13T12:00:40+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T11:31:02.847650+00:00"
+  "updated_utc": "2026-12-13T12:01:40.183701+00:00"
 }
