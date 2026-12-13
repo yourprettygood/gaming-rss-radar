@@ -1,5 +1,7 @@
 {
   "seen": {
+    "cd46ef76acd91942c079": "2026-12-13T14:00:00+00:00",
+    "26060e8df32e53606722": "2026-12-13T14:00:00+00:00",
     "4d0600a029f94a342684": "2026-12-13T13:43:38+00:00",
     "bf5a461d245fa72fc64d": "2026-12-13T13:32:00+00:00",
     "ba9622a230acbb689c02": "2026-12-13T13:26:41+00:00",
@@ -2940,59 +2942,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "best",
-        "podcast",
-        "yet"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-11T14:09:30+00:00"
-    },
-    {
-      "tokens": [
-        "007",
-        "aleph",
-        "crown",
-        "light",
-        "of"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-11T14:12:12+00:00"
-    },
-    {
-      "tokens": [
-        "editorial",
-        "laying",
-        "majority",
-        "network",
-        "of",
-        "off",
-        "pcgamesn",
-        "pocket",
-        "publisher",
-        "staff",
-        "tactics"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-11T14:14:00+00:00"
-    },
-    {
-      "tokens": [
-        "deluxe",
-        "detective",
-        "fans",
-        "gallery",
-        "golden",
-        "idol",
-        "irresistable",
-        "is",
-        "physical",
-        "saga"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-11T14:15:00+00:00"
-    },
-    {
-      "tokens": [
         "city",
         "gta",
         "in",
@@ -4695,16 +4644,6 @@
     },
     {
       "tokens": [
-        "abyss",
-        "of",
-        "reprise",
-        "tales"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-11T14:08:58+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "forza",
         "horizon",
@@ -4756,22 +4695,6 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-13T01:05:00+00:00"
-    },
-    {
-      "tokens": [
-        "arc",
-        "atomic",
-        "cube",
-        "destiny",
-        "heart",
-        "in",
-        "meets",
-        "online",
-        "raiders",
-        "rpg"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T14:30:00+00:00"
     },
     {
       "tokens": [
@@ -5131,7 +5054,70 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T13:43:38+00:00"
+    },
+    {
+      "tokens": [
+        "absolutely",
+        "abyss",
+        "brutal",
+        "fan",
+        "of",
+        "reaction",
+        "reprise",
+        "tales",
+        "to"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T18:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "00",
+        "007",
+        "aleph",
+        "crown",
+        "light",
+        "mission",
+        "of"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T18:52:00+00:00"
+    },
+    {
+      "tokens": [
+        "007",
+        "cat",
+        "dlc",
+        "doja",
+        "hit",
+        "huge",
+        "in",
+        "is",
+        "light",
+        "mission",
+        "stars"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-13T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "catching",
+        "feature",
+        "jabu",
+        "link",
+        "malon",
+        "my",
+        "ocarina",
+        "of",
+        "photo",
+        "quest",
+        "saliva",
+        "shipping"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-13T14:00:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T14:01:40.690863+00:00"
+  "updated_utc": "2026-12-13T14:31:01.075296+00:00"
 }
