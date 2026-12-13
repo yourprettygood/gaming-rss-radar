@@ -1,5 +1,6 @@
 {
   "seen": {
+    "b184da5e85cdcd5064c7": "2026-12-13T19:43:30+00:00",
     "0cc67e3add99e62affd1": "2026-12-13T19:18:52+00:00",
     "ccbacd92b31f85da7c57": "2026-12-13T19:03:45+00:00",
     "548e2a3174695d11ef95": "2026-12-13T18:58:00+00:00",
@@ -2979,56 +2980,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "cast",
-        "tankrat",
-        "voice"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T19:44:00+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "resort",
-        "simulator"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-11T19:45:55+00:00"
-    },
-    {
-      "tokens": [
-        "12",
-        "1280",
-        "answers",
-        "connections",
-        "hints",
-        "nyt",
-        "saturday",
-        "today"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-11T19:47:55+00:00"
-    },
-    {
-      "tokens": [
-        "big",
-        "boycott",
-        "creators",
-        "human",
-        "microsoft",
-        "responds",
-        "rights",
-        "seriously",
-        "take",
-        "to",
-        "walk",
-        "we"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-11T20:00:50+00:00"
-    },
-    {
-      "tokens": [
         "attack",
         "cyber",
         "data",
@@ -4000,33 +3951,11 @@
     },
     {
       "tokens": [
-        "beta",
-        "cinder",
-        "city",
-        "closed",
-        "test"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T19:53:00+00:00"
-    },
-    {
-      "tokens": [
         "screenshots",
         "stars"
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-11T20:04:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "forza",
-        "horizon",
-        "paradise",
-        "racers"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T19:37:00+00:00"
     },
     {
       "tokens": [
@@ -4228,14 +4157,6 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-13T12:00:40+00:00"
-    },
-    {
-      "tokens": [
-        "2039",
-        "metro"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T19:48:00+00:00"
     },
     {
       "tokens": [
@@ -4640,19 +4561,6 @@
     },
     {
       "tokens": [
-        "2",
-        "2077",
-        "cyberpunk",
-        "mod",
-        "nvidia",
-        "reflex",
-        "released"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-11T19:49:03+00:00"
-    },
-    {
-      "tokens": [
         "brings",
         "close",
         "dplus",
@@ -4772,7 +4680,20 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-13T19:18:52+00:00"
+    },
+    {
+      "tokens": [
+        "champions",
+        "crowned",
+        "fallen",
+        "furia",
+        "major",
+        "pgl",
+        "singapore"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-13T19:43:30+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T19:31:18.778979+00:00"
+  "updated_utc": "2026-12-13T20:01:15.021907+00:00"
 }
