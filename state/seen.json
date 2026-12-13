@@ -1,5 +1,7 @@
 {
   "seen": {
+    "a479a48495651abafbfd": "2026-12-13T09:30:19+00:00",
+    "1212a10d06690f6096e2": "2026-12-13T09:23:42+00:00",
     "2ac5b40a7182f1abf770": "2026-12-13T08:49:29+00:00",
     "9537a77a2f0689d37224": "2026-12-13T08:00:00+00:00",
     "2c3e44d585cd42e6e1cf": "2026-12-13T01:30:00+00:00",
@@ -2912,15 +2914,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "evil",
-        "fragments",
-        "resident"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T09:24:00+00:00"
-    },
-    {
-      "tokens": [
         "date",
         "dual",
         "in",
@@ -4942,19 +4935,6 @@
     },
     {
       "tokens": [
-        "dlc",
-        "echoes",
-        "evil",
-        "of",
-        "requiem",
-        "resident",
-        "spencer"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T09:20:00+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "god",
         "hard",
@@ -5206,17 +5186,6 @@
     {
       "tokens": [
         "2",
-        "at",
-        "everything",
-        "round",
-        "up"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-11T09:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
         "520",
         "amiibo",
         "an",
@@ -5263,7 +5232,75 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T08:49:29+00:00"
+    },
+    {
+      "tokens": [
+        "echoes",
+        "evil",
+        "of",
+        "requiem",
+        "resident",
+        "spencer"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-11T11:30:36+00:00"
+    },
+    {
+      "tokens": [
+        "evil",
+        "fragments",
+        "mainline",
+        "nine",
+        "resident",
+        "stories",
+        "tells"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "anime",
+        "different",
+        "directors",
+        "evil",
+        "fragments",
+        "is",
+        "resident",
+        "studios"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "280",
+        "grizzly",
+        "ii",
+        "noctua",
+        "pro",
+        "thermal",
+        "wired",
+        "wireview"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-13T09:23:42+00:00"
+    },
+    {
+      "tokens": [
+        "godlike",
+        "guys",
+        "interview",
+        "keep",
+        "pubg",
+        "surprising",
+        "we",
+        "you"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-13T09:30:19+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T09:01:21.505632+00:00"
+  "updated_utc": "2026-12-13T09:31:20.135065+00:00"
 }
