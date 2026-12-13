@@ -1,5 +1,8 @@
 {
   "seen": {
+    "203dc5b5a7f42189d7e1": "2026-12-13T18:19:07+00:00",
+    "c4543d80d05d9ee2ba69": "2026-12-13T18:03:26+00:00",
+    "5547d1a7d7cb69907091": "2026-12-13T18:02:32+00:00",
     "8fae36dbf8cfcc0b4b2f": "2026-12-13T17:58:25+00:00",
     "2e318a4d6b4513b1d77f": "2026-12-13T17:32:58+00:00",
     "c4ec673cbd36af5671ea": "2026-12-13T17:19:52+00:00",
@@ -2970,79 +2973,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2",
-        "2077",
-        "bring",
-        "cyberpunk",
-        "day",
-        "it",
-        "modders",
-        "nvidia",
-        "reflex",
-        "to",
-        "took",
-        "years"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-11T18:15:41+00:00"
-    },
-    {
-      "tokens": [
-        "11",
-        "backgrounds",
-        "bloom",
-        "by",
-        "inspired",
-        "is",
-        "microsoft",
-        "original",
-        "wallpaper",
-        "windows"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-11T18:23:00+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "5",
-        "alamo",
-        "at",
-        "collectible",
-        "drafthouse",
-        "event",
-        "exclusive",
-        "food",
-        "free",
-        "glass",
-        "heaven"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-11T18:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "asphalt",
-        "shine",
-        "spotlight",
-        "tmnt",
-        "under"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-11T18:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "at",
-        "best",
-        "poll",
-        "what"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T18:30:00+00:00"
-    },
-    {
-      "tokens": [
         "16",
         "witchfire"
       ],
@@ -4429,16 +4359,6 @@
     },
     {
       "tokens": [
-        "legolas",
-        "lord",
-        "of",
-        "rings"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-11T18:09:00+00:00"
-    },
-    {
-      "tokens": [
         "2039",
         "metro"
       ],
@@ -4833,18 +4753,6 @@
     },
     {
       "tokens": [
-        "11",
-        "access",
-        "early",
-        "in",
-        "nautus",
-        "on"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T18:08:00+00:00"
-    },
-    {
-      "tokens": [
         "achievements",
         "found",
         "gta",
@@ -4870,7 +4778,61 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T17:58:25+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "2077",
+        "cyberpunk",
+        "mod",
+        "nvidia",
+        "reflex",
+        "released"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-11T19:49:03+00:00"
+    },
+    {
+      "tokens": [
+        "brings",
+        "close",
+        "dplus",
+        "kia",
+        "pmgc",
+        "pubg",
+        "to",
+        "united",
+        "victory"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-13T18:02:32+00:00"
+    },
+    {
+      "tokens": [
+        "10600",
+        "colorful",
+        "ddr5",
+        "igame",
+        "introduces",
+        "motherboard",
+        "oc",
+        "support",
+        "vulcan",
+        "x870e"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-13T18:03:26+00:00"
+    },
+    {
+      "tokens": [
+        "19",
+        "hit",
+        "run",
+        "simpsons"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-13T18:19:07+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T18:01:16.686305+00:00"
+  "updated_utc": "2026-12-13T18:31:04.748544+00:00"
 }
