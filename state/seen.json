@@ -1,7 +1,11 @@
 {
   "seen": {
+    "7d84c9e2eb675c9657ef": "2026-12-13T20:21:53+00:00",
+    "f10a5d3a89a46e3cb376": "2026-12-13T20:15:16+00:00",
+    "9a3a59e441f54d05b1b1": "2026-12-13T20:03:25+00:00",
     "b184da5e85cdcd5064c7": "2026-12-13T19:43:30+00:00",
     "0cc67e3add99e62affd1": "2026-12-13T19:18:52+00:00",
+    "941ef30c21278b617a68": "2026-12-13T19:15:56+00:00",
     "ccbacd92b31f85da7c57": "2026-12-13T19:03:45+00:00",
     "548e2a3174695d11ef95": "2026-12-13T18:58:00+00:00",
     "8cc99cd5184133201a2b": "2026-12-13T18:57:50+00:00",
@@ -2968,6 +2972,12 @@
       "summary": "GTA VI Metacritic score drops from 99 to 98",
       "source": "RockstarINTEL",
       "sent_utc": "2026-12-13T17:01:04.468068+00:00"
+    },
+    {
+      "topic": "path-of-exile-2-steam-concurrent-record",
+      "summary": "Path of Exile 2 hits 682k Steam peak players",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-13T20:31:00.935926+00:00"
     }
   ],
   "reminded_events": {
@@ -2978,68 +2988,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "attack",
-        "cyber",
-        "data",
-        "during",
-        "fnatic",
-        "personal",
-        "recent",
-        "stolen"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-11T20:05:35+00:00"
-    },
-    {
-      "tokens": [
-        "ambient",
-        "global",
-        "illumination",
-        "legend",
-        "ocarina",
-        "occlusion",
-        "of",
-        "ray",
-        "reflections",
-        "shadows",
-        "sun",
-        "supports"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-11T20:10:25+00:00"
-    },
-    {
-      "tokens": [
-        "ali",
-        "by",
-        "devs",
-        "down",
-        "fortnite",
-        "infinite",
-        "scam",
-        "taken",
-        "token"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-11T20:24:27+00:00"
-    },
-    {
-      "tokens": [
-        "banks",
-        "brave",
-        "expedition",
-        "flooded",
-        "gallipoli",
-        "hanna",
-        "in",
-        "of",
-        "tigris"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-11T20:30:00+00:00"
-    },
     {
       "tokens": [
         "008",
@@ -3326,21 +3274,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-12T08:46:03+00:00"
-    },
-    {
-      "tokens": [
-        "day",
-        "deal",
-        "kotor",
-        "no",
-        "one",
-        "pass",
-        "saber",
-        "star",
-        "wars"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-11T20:24:03+00:00"
     },
     {
       "tokens": [
@@ -3903,15 +3836,6 @@
     },
     {
       "tokens": [
-        "hearts",
-        "iv",
-        "kingdom"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-11T20:13:32+00:00"
-    },
-    {
-      "tokens": [
         "battle",
         "fantasy",
         "final",
@@ -3948,14 +3872,6 @@
       ],
       "source": "YouTube: Nintendo America",
       "first_seen_utc": "2026-12-13T01:42:36+00:00"
-    },
-    {
-      "tokens": [
-        "screenshots",
-        "stars"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T20:04:00+00:00"
     },
     {
       "tokens": [
@@ -4693,7 +4609,69 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T19:43:30+00:00"
+    },
+    {
+      "tokens": [
+        "accelerated",
+        "ban",
+        "cfd",
+        "f1",
+        "finally",
+        "gpu",
+        "in",
+        "lift",
+        "on",
+        "simulations"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-13T19:15:56+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "access",
+        "early",
+        "fallout",
+        "in",
+        "mod",
+        "path",
+        "released",
+        "rtx",
+        "tracing"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-13T20:03:25+00:00"
+    },
+    {
+      "tokens": [
+        "adds",
+        "fame",
+        "hall",
+        "jstn",
+        "kaydop",
+        "league",
+        "of",
+        "rocket",
+        "turbopolsa"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-13T20:15:16+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "1",
+        "2",
+        "682k",
+        "exile",
+        "of",
+        "path",
+        "players",
+        "surpasses"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-13T20:21:53+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T20:01:15.021907+00:00"
+  "updated_utc": "2026-12-13T20:31:01.487629+00:00"
 }
