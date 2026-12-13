@@ -1,5 +1,7 @@
 {
   "seen": {
+    "a53c33252aa0431d2bd6": "2026-12-13T16:12:24+00:00",
+    "d54705b55fa0bc71b133": "2026-12-13T16:02:51+00:00",
     "f3039b484efe96e79725": "2026-12-13T15:51:00+00:00",
     "15eab97594c2773a84ed": "2026-12-13T15:46:00+00:00",
     "2ddd911938c57519b09c": "2026-12-13T15:34:26+00:00",
@@ -2955,49 +2957,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "4",
-        "developers",
-        "in",
-        "made",
-        "witcher"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-11T16:07:53+00:00"
-    },
-    {
-      "tokens": [
-        "aorus",
-        "gigabyte",
-        "intel",
-        "itx",
-        "lake",
-        "mini",
-        "motherboard",
-        "nova",
-        "pro",
-        "teases",
-        "z990i"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-11T16:15:22+00:00"
-    },
-    {
-      "tokens": [
-        "evo",
-        "fastest",
-        "gmktec",
-        "hands",
-        "igpu",
-        "intel",
-        "mini",
-        "on",
-        "t2"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-11T16:15:33+00:00"
-    },
-    {
-      "tokens": [
         "at",
         "best",
         "crowned",
@@ -4642,18 +4601,6 @@
     },
     {
       "tokens": [
-        "echoes",
-        "evil",
-        "of",
-        "requiem",
-        "resident",
-        "spencer"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-11T16:28:05+00:00"
-    },
-    {
-      "tokens": [
         "8000",
         "chipset",
         "ddr5",
@@ -4713,23 +4660,6 @@
     },
     {
       "tokens": [
-        "23",
-        "4",
-        "8",
-        "film",
-        "honkai",
-        "rail",
-        "reel",
-        "star",
-        "traveler",
-        "update",
-        "version"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T16:10:00+00:00"
-    },
-    {
-      "tokens": [
         "legolas",
         "lord",
         "of",
@@ -4761,22 +4691,6 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-13T11:40:00+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "22",
-        "4",
-        "embers",
-        "everbright",
-        "of",
-        "update",
-        "version",
-        "waves",
-        "wuthering"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-11T16:11:00+00:00"
     },
     {
       "tokens": [
@@ -5002,20 +4916,6 @@
     },
     {
       "tokens": [
-        "dlc",
-        "hollow",
-        "knight",
-        "of",
-        "on",
-        "sea",
-        "silksong",
-        "sorrow"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T16:30:00+00:00"
-    },
-    {
-      "tokens": [
         "ark",
         "dragontopia"
       ],
@@ -5054,7 +4954,48 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-13T15:46:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "hollow",
+        "knight",
+        "of",
+        "sea",
+        "silksong",
+        "sorrow"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-11T22:00:17+00:00"
+    },
+    {
+      "tokens": [
+        "029",
+        "25",
+        "big",
+        "df",
+        "every",
+        "og",
+        "retro",
+        "super",
+        "tested"
+      ],
+      "source": "YouTube: Digital Foundry",
+      "first_seen_utc": "2026-12-13T16:02:51+00:00"
+    },
+    {
+      "tokens": [
+        "anbernic",
+        "dds",
+        "dual",
+        "handheld",
+        "rg",
+        "screen",
+        "snapdragon"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-13T16:12:24+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T16:01:18.562167+00:00"
+  "updated_utc": "2026-12-13T16:30:52.673036+00:00"
 }
