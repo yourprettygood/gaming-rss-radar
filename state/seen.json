@@ -1,5 +1,6 @@
 {
   "seen": {
+    "af11004306a46f1ccb2c": "2026-12-13T12:49:25+00:00",
     "08185ae8164efb752159": "2026-12-13T12:00:40+00:00",
     "807848dc6682efa4bea4": "2026-12-13T11:40:00+00:00",
     "19abe2a12328028b2635": "2026-12-13T11:29:50+00:00",
@@ -2928,65 +2929,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "250",
-        "4k",
-        "5070",
-        "fantasy",
-        "final",
-        "gb",
-        "requires",
-        "revelation",
-        "rtx",
-        "specs",
-        "ssd",
-        "ti"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-11T12:41:14+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "22",
-        "4",
-        "embers",
-        "everbright",
-        "of",
-        "update",
-        "version",
-        "waves",
-        "wuthering"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-11T12:45:40+00:00"
-    },
-    {
-      "tokens": [
-        "20",
-        "buy",
-        "feature",
-        "in",
-        "ps",
-        "sale",
-        "store",
-        "to"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T13:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "dimensional",
-        "exd",
-        "extra",
-        "ps",
-        "vr2"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-11T13:00:37+00:00"
-    },
-    {
-      "tokens": [
         "80",
         "acorn",
         "at",
@@ -4822,22 +4764,6 @@
     },
     {
       "tokens": [
-        "arms",
-        "evil",
-        "fans",
-        "in",
-        "leon",
-        "protagonist",
-        "requiem",
-        "resident",
-        "temu",
-        "up"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-11T13:00:00+00:00"
-    },
-    {
-      "tokens": [
         "armored",
         "core",
         "prisoner",
@@ -5217,7 +5143,41 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-13T11:40:00+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "22",
+        "4",
+        "embers",
+        "everbright",
+        "of",
+        "update",
+        "version",
+        "waves",
+        "wuthering"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-11T16:11:00+00:00"
+    },
+    {
+      "tokens": [
+        "12v",
+        "2",
+        "6",
+        "cable",
+        "current",
+        "grizzly",
+        "imbalance",
+        "reduce",
+        "tester",
+        "thermal",
+        "to",
+        "unveils"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-13T12:49:25+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T12:31:19.776549+00:00"
+  "updated_utc": "2026-12-13T13:01:05.420008+00:00"
 }
