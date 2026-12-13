@@ -1,5 +1,8 @@
 {
   "seen": {
+    "4d0600a029f94a342684": "2026-12-13T13:43:38+00:00",
+    "bf5a461d245fa72fc64d": "2026-12-13T13:32:00+00:00",
+    "ba9622a230acbb689c02": "2026-12-13T13:26:41+00:00",
     "b9d2a54fa3afaeaef1f3": "2026-12-13T13:17:27+00:00",
     "151f78cafe218ea783ee": "2026-12-13T13:04:20+00:00",
     "af11004306a46f1ccb2c": "2026-12-13T12:49:25+00:00",
@@ -2919,6 +2922,12 @@
       "summary": "Xbox players face bans over GTA 6 achievement name",
       "source": "MP1st",
       "sent_utc": "2026-12-13T09:39:52.639687+00:00"
+    },
+    {
+      "topic": "eve-online-data-breach-exposes-real-identities",
+      "summary": "Eve Online data breach exposes player accounts and real names",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-13T14:01:40.153808+00:00"
     }
   ],
   "reminded_events": {
@@ -2929,52 +2938,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "16",
-        "balancing",
-        "grizzly",
-        "ii",
-        "introduces",
-        "load",
-        "passive",
-        "phanteks",
-        "pin",
-        "thermal",
-        "wireview"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-11T13:43:09+00:00"
-    },
-    {
-      "tokens": [
-        "28m",
-        "88m",
-        "assassination",
-        "hitman",
-        "lifetime",
-        "of",
-        "players",
-        "reaches",
-        "sold",
-        "surpasses",
-        "units",
-        "world"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-11T13:51:40+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "flat",
-        "free",
-        "human",
-        "update"
-      ],
-      "source": "YouTube: Nintendo America",
-      "first_seen_utc": "2026-12-11T14:00:30+00:00"
-    },
     {
       "tokens": [
         "best",
@@ -4642,23 +4605,6 @@
     },
     {
       "tokens": [
-        "6",
-        "god",
-        "hard",
-        "in",
-        "is",
-        "laufey",
-        "magical",
-        "of",
-        "pushing",
-        "screenshots",
-        "war"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-11T14:00:00+00:00"
-    },
-    {
-      "tokens": [
         "10",
         "14",
         "beta",
@@ -5135,7 +5081,57 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T13:17:27+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "custody",
+        "explained",
+        "gta",
+        "in",
+        "mendez",
+        "mission",
+        "protective",
+        "shoot",
+        "you"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-13T13:26:41+00:00"
+    },
+    {
+      "tokens": [
+        "behind",
+        "breach",
+        "character",
+        "data",
+        "eve",
+        "exposes",
+        "name",
+        "names",
+        "of",
+        "online",
+        "person",
+        "players"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-13T13:32:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "baby",
+        "explained",
+        "gta",
+        "help",
+        "in",
+        "mattia",
+        "mission",
+        "vc",
+        "you"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-13T13:43:38+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T13:30:56.369028+00:00"
+  "updated_utc": "2026-12-13T14:01:40.690863+00:00"
 }
