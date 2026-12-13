@@ -1,5 +1,6 @@
 {
   "seen": {
+    "a316c2d7fcce7faceeca": "2026-12-13T10:00:00+00:00",
     "87af2e9cee7acc079faf": "2026-12-13T09:43:23+00:00",
     "a479a48495651abafbfd": "2026-12-13T09:30:19+00:00",
     "22264ae0935c5a64cda5": "2026-12-13T09:29:42+00:00",
@@ -2922,41 +2923,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2",
-        "bringing",
-        "chaos",
-        "co",
-        "in",
-        "is",
-        "it",
-        "op",
-        "takes",
-        "to",
-        "two"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-11T10:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "an",
-        "at",
-        "big",
-        "boycott",
-        "calls",
-        "developer",
-        "free",
-        "goose",
-        "on",
-        "palestine",
-        "stage",
-        "untitled"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-11T10:26:50+00:00"
-    },
-    {
-      "tokens": [
         "5070",
         "action",
         "bundled",
@@ -5290,7 +5256,32 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T09:43:23+00:00"
+    },
+    {
+      "tokens": [
+        "another",
+        "it",
+        "takes",
+        "two"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-12T02:15:16+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "art",
+        "best",
+        "box",
+        "is",
+        "poll",
+        "red",
+        "steel",
+        "which"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-13T10:00:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T10:01:10.769777+00:00"
+  "updated_utc": "2026-12-13T10:31:28.386120+00:00"
 }
