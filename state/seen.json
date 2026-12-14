@@ -1,5 +1,6 @@
 {
   "seen": {
+    "cd496668cc2a72430b5d": "2026-12-14T08:52:29+00:00",
     "63487e6a1d0ee77b3f33": "2026-12-14T07:46:57+00:00",
     "e0b86c621600f1574d51": "2026-12-14T02:24:00+00:00",
     "32dba8e54245c0d9c1bd": "2026-12-14T01:06:28+00:00",
@@ -2834,6 +2835,12 @@
       "summary": "nWay studio shuts down after Power Rangers games delisted",
       "source": "Bluesky: Wario64",
       "sent_utc": "2026-12-13T23:01:13.447154+00:00"
+    },
+    {
+      "topic": "sapphire-warns-radeon-gpu-price-hikes",
+      "summary": "Sapphire advises buyers not to delay purchasing Radeon graphics cards",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-14T09:01:12.791183+00:00"
     }
   ],
   "reminded_events": {
@@ -2844,53 +2851,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "actress",
-        "at",
-        "delivers",
-        "lucia",
-        "manni",
-        "message",
-        "perez",
-        "powerful"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-12T08:18:25+00:00"
-    },
-    {
-      "tokens": [
-        "but",
-        "discover",
-        "does",
-        "gta",
-        "hidden",
-        "in",
-        "it",
-        "mean",
-        "message",
-        "players",
-        "radio",
-        "song"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-12T08:24:50+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "camera",
-        "easiest",
-        "explained",
-        "gta",
-        "how",
-        "in",
-        "method",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-12T08:46:03+00:00"
-    },
     {
       "tokens": [
         "13",
@@ -4487,7 +4447,24 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-14T07:46:57+00:00"
+    },
+    {
+      "tokens": [
+        "buy",
+        "gamers",
+        "gpus",
+        "long",
+        "not",
+        "radeon",
+        "sapphire",
+        "tells",
+        "to",
+        "too",
+        "wait"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-14T08:52:29+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T08:01:05.442732+00:00"
+  "updated_utc": "2026-12-14T09:01:13.287841+00:00"
 }
