@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e0b86c621600f1574d51": "2026-12-14T02:24:00+00:00",
     "32dba8e54245c0d9c1bd": "2026-12-14T01:06:28+00:00",
     "5580128ea181a999986c": "2026-12-14T01:00:00+00:00",
     "367add8598e44206d85b": "2026-12-14T00:00:00+00:00",
@@ -3677,18 +3678,6 @@
     },
     {
       "tokens": [
-        "battle",
-        "fantasy",
-        "final",
-        "planet",
-        "revelation",
-        "vii"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-12T02:24:30+00:00"
-    },
-    {
-      "tokens": [
         "adds",
         "ananta",
         "before",
@@ -3830,16 +3819,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T09:43:23+00:00"
-    },
-    {
-      "tokens": [
-        "another",
-        "it",
-        "takes",
-        "two"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-12T02:15:16+00:00"
     },
     {
       "tokens": [
@@ -4754,7 +4733,25 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-12T06:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "achievement",
+        "activity",
+        "ai",
+        "ass",
+        "banned",
+        "because",
+        "completed",
+        "days",
+        "drug",
+        "excellent",
+        "feed"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-14T02:24:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T02:01:05.066892+00:00"
+  "updated_utc": "2026-12-14T02:30:49.933824+00:00"
 }
