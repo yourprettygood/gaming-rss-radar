@@ -1,5 +1,7 @@
 {
   "seen": {
+    "f17705608a514991a71b": "2026-12-14T09:15:40+00:00",
+    "47d41f8a32d33893b41d": "2026-12-14T09:13:50+00:00",
     "cd496668cc2a72430b5d": "2026-12-14T08:52:29+00:00",
     "63487e6a1d0ee77b3f33": "2026-12-14T07:46:57+00:00",
     "e0b86c621600f1574d51": "2026-12-14T02:24:00+00:00",
@@ -2853,22 +2855,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "13",
-        "8000g",
-        "adds",
-        "amd",
-        "asrock",
-        "bios",
-        "processors",
-        "refresh",
-        "ryzen",
-        "support"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-12T09:15:44+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "3",
         "4",
@@ -4464,7 +4450,40 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-14T08:52:29+00:00"
+    },
+    {
+      "tokens": [
+        "addresses",
+        "breach",
+        "character",
+        "data",
+        "email",
+        "eve",
+        "exposed",
+        "hit",
+        "names",
+        "online",
+        "usernames",
+        "users"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-14T09:13:50+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "escape",
+        "extended",
+        "indefinitely",
+        "maintenance",
+        "still",
+        "sudden",
+        "tarkov",
+        "unplayable"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-14T09:15:40+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T09:01:13.287841+00:00"
+  "updated_utc": "2026-12-14T09:31:26.161637+00:00"
 }
