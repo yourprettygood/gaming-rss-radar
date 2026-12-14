@@ -1,5 +1,8 @@
 {
   "seen": {
+    "c0dd66645d223ce66b79": "2026-12-14T11:39:21+00:00",
+    "5875a0702174bac2cd51": "2026-12-14T11:38:50+00:00",
+    "c83ee5a7ed5e67822e2e": "2026-12-14T11:38:40+00:00",
     "50a6d3d872f3c39ae37f": "2026-12-14T11:25:15+00:00",
     "7736a747b1f1d2b1f31b": "2026-12-14T11:17:49+00:00",
     "077ab19a98fa858eaf4f": "2026-12-14T10:40:00+00:00",
@@ -2549,12 +2552,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "microsoft-responds-xbox-boycott-tga",
-      "summary": "Microsoft responds to Game Awards speech calling for Xbox boycott",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-11T11:48:08.732283+00:00"
-    },
-    {
       "topic": "kingdom-hearts-4-tga-2026-trailer",
       "summary": "TGA 2026 reveals Kingdom Hearts 4 and other titles",
       "source": "DSOGaming",
@@ -2877,6 +2874,18 @@
       "summary": "Xbox reverses bans for GTA 6 achievement profanity",
       "source": "Bluesky: Tom Warren",
       "sent_utc": "2026-12-14T11:01:24.500817+00:00"
+    },
+    {
+      "topic": "capcom-pragmata-brutal-playtest-feedback-delays",
+      "summary": "Capcom Pragmata faced brutal early playtest feedback",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-14T12:01:45.671122+00:00"
+    },
+    {
+      "topic": "fnatic-esports-team-administration-financial-troubles",
+      "summary": "Esports giant Fnatic faces administration over financial losses",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-14T12:01:45.671122+00:00"
     }
   ],
   "reminded_events": {
@@ -2887,54 +2896,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "according",
-        "confidence",
-        "employees",
-        "falling",
-        "in",
-        "internal",
-        "is",
-        "leadership",
-        "leaked",
-        "survey",
-        "to"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-12T11:44:40+00:00"
-    },
-    {
-      "tokens": [
-        "8",
-        "core",
-        "demoed",
-        "elitebook",
-        "engineering",
-        "hp",
-        "intel",
-        "lake",
-        "laptop",
-        "nova",
-        "sample"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-12T11:36:16+00:00"
-    },
-    {
-      "tokens": [
-        "14th",
-        "20th",
-        "25",
-        "guide",
-        "next",
-        "plus",
-        "ps",
-        "week"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-12T12:00:00+00:00"
-    },
     {
       "tokens": [
         "4",
@@ -3078,17 +3039,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-12T15:39:51+00:00"
-    },
-    {
-      "tokens": [
-        "kingdoms",
-        "of",
-        "romance",
-        "three",
-        "xv"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-12T12:00:19+00:00"
     },
     {
       "tokens": [
@@ -4632,7 +4582,81 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-14T11:25:15+00:00"
+    },
+    {
+      "tokens": [
+        "kingdoms",
+        "of",
+        "romance",
+        "three",
+        "xv"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-12T16:17:00+00:00"
+    },
+    {
+      "tokens": [
+        "14th",
+        "20th",
+        "25",
+        "guide",
+        "plus",
+        "ps",
+        "week"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-14T01:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "administration",
+        "borrowing",
+        "declining",
+        "esports",
+        "faces",
+        "fnatic",
+        "following",
+        "increased",
+        "revenue",
+        "team"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-14T11:38:40+00:00"
+    },
+    {
+      "tokens": [
+        "brutal",
+        "but",
+        "capcom",
+        "caused",
+        "clearly",
+        "delays",
+        "dev",
+        "early",
+        "end",
+        "feedback",
+        "it",
+        "player"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-14T11:38:50+00:00"
+    },
+    {
+      "tokens": [
+        "20th",
+        "5080",
+        "anniversary",
+        "away",
+        "christmas",
+        "geforce",
+        "giving",
+        "is",
+        "rtx",
+        "zotac"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-14T11:39:21+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T11:31:31.454920+00:00"
+  "updated_utc": "2026-12-14T12:01:46.228520+00:00"
 }
