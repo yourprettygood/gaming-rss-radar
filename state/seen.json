@@ -1,15 +1,31 @@
 {
   "seen": {
+    "47b6197a5149376ebd3c": "2026-12-14T15:24:00+00:00",
+    "0075905b60a28b51d668": "2026-12-14T15:19:31+00:00",
+    "0011213de05166ddb847": "2026-12-14T15:19:00+00:00",
+    "69385f420cbdb4b75564": "2026-12-14T15:12:01+00:00",
+    "6c1965bbbae9f0a3c79f": "2026-12-14T15:00:47+00:00",
+    "4e45b8a7759f2893506d": "2026-12-14T15:00:14+00:00",
+    "2367031cff5f7f1b1964": "2026-12-14T15:00:00+00:00",
+    "7cdb0387d2caeeced598": "2026-12-14T14:59:30+00:00",
+    "26e4b8bd6850857bb64b": "2026-12-14T14:58:19+00:00",
+    "86631f2ea32b0f33cf8f": "2026-12-14T14:56:20+00:00",
     "52fe2bfaae8dc8ed9b93": "2026-12-14T14:56:00+00:00",
+    "34e7f6a22314af3431ae": "2026-12-14T14:52:37+00:00",
+    "214417db01ff698ab9e0": "2026-12-14T14:47:00+00:00",
+    "0f578bd3f88c46ff9c7c": "2026-12-14T14:45:44+00:00",
+    "232b5f5cf8431c4e6c86": "2026-12-14T14:45:00+00:00",
     "c3a2efbf1638d4ce9cc7": "2026-12-14T14:38:00+00:00",
     "842ceff9425f9a1ac8e9": "2026-12-14T14:33:00+00:00",
     "6e772802eeb42fc2e863": "2026-12-14T14:32:00+00:00",
     "d2a6d95f9e5c028e84c9": "2026-12-14T14:32:00+00:00",
+    "cdad1bdf7727662e4d7a": "2026-12-14T14:32:00+00:00",
     "45189a79194e90885884": "2026-12-14T14:29:45+00:00",
     "54303347ba967c2b4f63": "2026-12-14T14:28:26+00:00",
     "8f96360be2287a04fff9": "2026-12-14T14:26:10+00:00",
     "28fbe33fed6cab241360": "2026-12-14T14:22:00+00:00",
     "707299267b673115d923": "2026-12-14T14:20:00+00:00",
+    "74b053e9388c0b02233e": "2026-12-14T14:05:36+00:00",
     "593c6d8983aede697efa": "2026-12-14T14:01:03+00:00",
     "fe24a6282ae533a757b4": "2026-12-14T14:01:00+00:00",
     "2d17f14009f10ea1c18a": "2026-12-14T14:00:22+00:00",
@@ -17,6 +33,7 @@
     "3a9bb4453876706ed9cc": "2026-12-14T14:00:00+00:00",
     "6d70b58311428f1e2375": "2026-12-14T14:00:00+00:00",
     "25f1aca364cd455e812e": "2026-12-14T14:00:00+00:00",
+    "2b03edbde85505de9cb8": "2026-12-14T13:55:04+00:00",
     "593e5face1b4709c87f9": "2026-12-14T13:36:19+00:00",
     "37ccde96381ba36f6dd3": "2026-12-14T13:27:52+00:00",
     "5d19c31f00b6ac16cf37": "2026-12-14T13:06:15+00:00",
@@ -2578,30 +2595,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-modders-vice-city-smartphone",
-      "summary": "Modders run Vice City and iOS 27 in GTA 6",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-11T15:01:47.465395+00:00"
-    },
-    {
-      "topic": "dead-rising-wreckoning-announced-2028",
-      "summary": "Dead Rising Wreckoning featuring Frank West announced for 2028 release",
-      "source": "YouTube: Xbox",
-      "sent_utc": "2026-12-11T15:31:30.516014+00:00"
-    },
-    {
-      "topic": "intel-core-ultra-9-4970k-x3d-competitor-geekbench",
-      "summary": "Intel Core Ultra 9 4970K BFC spotted on Geekbench database",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-11T15:31:30.516014+00:00"
-    },
-    {
-      "topic": "hollow-knight-silksong-sea-of-sorrow-details",
-      "summary": "Team Cherry details access to Sea of Sorrow in Silksong",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-11T15:31:30.516014+00:00"
-    },
-    {
       "topic": "lord-of-the-rings-legolas-new-details",
       "summary": "Crystal Dynamics reveals new Lord of the Rings Legolas details",
       "source": "Insider Gaming",
@@ -2900,6 +2893,12 @@
       "summary": "They Are Here: Alien Abduction Horror launches February 4, 2027 https://www.gematsu.com/20",
       "source": "Bluesky: Gematsu",
       "sent_utc": "2026-12-14T15:01:12.387642+00:00"
+    },
+    {
+      "topic": "witcher-4-geralt-not-playable",
+      "summary": "Geralt of Rivia is not playable in Witcher 4",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-14T15:32:01.592606+00:00"
     }
   ],
   "reminded_events": {
@@ -2927,24 +2926,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-12T15:39:51+00:00"
-    },
-    {
-      "tokens": [
-        "1080p",
-        "160hz",
-        "27",
-        "320hz",
-        "4k",
-        "agon",
-        "aoc",
-        "inch",
-        "introduces",
-        "modes",
-        "monitor",
-        "white"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-12T15:26:49+00:00"
     },
     {
       "tokens": [
@@ -4976,7 +4957,78 @@
       ],
       "source": "GamesIndustry.biz",
       "first_seen_utc": "2026-12-14T14:59:30+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "how",
+        "impossible",
+        "lair",
+        "laylee",
+        "on",
+        "performs",
+        "yooka"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-14T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "locals",
+        "meet",
+        "outbound",
+        "update"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-14T15:00:14+00:00"
+    },
+    {
+      "tokens": [
+        "achievements",
+        "complete",
+        "how",
+        "list",
+        "palace",
+        "silver",
+        "to",
+        "trophies",
+        "trophy"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-14T15:12:01+00:00"
+    },
+    {
+      "tokens": [
+        "15",
+        "6",
+        "forza",
+        "horizon",
+        "minutes",
+        "of",
+        "paradise",
+        "racers"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-14T15:19:00+00:00"
+    },
+    {
+      "tokens": [
+        "00",
+        "1",
+        "15",
+        "23",
+        "6",
+        "9",
+        "abyss",
+        "at",
+        "et",
+        "jst",
+        "of",
+        "on"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-14T15:24:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T15:01:12.898411+00:00"
+  "updated_utc": "2026-12-14T15:32:01.967635+00:00"
 }
