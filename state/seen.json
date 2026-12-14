@@ -1,5 +1,6 @@
 {
   "seen": {
+    "63487e6a1d0ee77b3f33": "2026-12-14T07:46:57+00:00",
     "e0b86c621600f1574d51": "2026-12-14T02:24:00+00:00",
     "32dba8e54245c0d9c1bd": "2026-12-14T01:06:28+00:00",
     "5580128ea181a999986c": "2026-12-14T01:00:00+00:00",
@@ -2529,84 +2530,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-wins-game-of-the-year-tga-2026",
-      "summary": "GTA VI wins Game of the Year at The Game Awards 2026",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-11T04:30:58.358762+00:00"
-    },
-    {
-      "topic": "star-wars-kotor-remake-multiplatform-xbox-game-pass",
-      "summary": "Star Wars Knights of the Old Republic Remake re-revealed",
-      "source": "Gematsu",
-      "sent_utc": "2026-12-11T04:30:58.358762+00:00"
-    },
-    {
-      "topic": "injustice-3-officially-announced",
-      "summary": "Injustice 3 officially announced for current gen platforms",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-11T04:30:58.358762+00:00"
-    },
-    {
-      "topic": "ace-attorney-next-chapter-announced",
-      "summary": "Next chapter of Ace Attorney is officially in development",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-11T04:30:58.358762+00:00"
-    },
-    {
-      "topic": "monster-hunter-wilds-ascendance-open-beta",
-      "summary": "Monster Hunter Wilds Ascendance Open Beta announced for PS5",
-      "source": "YouTube: PlayStation",
-      "sent_utc": "2026-12-11T04:30:58.358762+00:00"
-    },
-    {
-      "topic": "resident-evil-veronica-fall-2027",
-      "summary": "Resident Evil Code Veronica remake launches fall 2027",
-      "source": "Gematsu",
-      "sent_utc": "2026-12-11T05:01:36.043367+00:00"
-    },
-    {
-      "topic": "persona-6-protagonist-appearance-teased",
-      "summary": "ATLUS teases Persona 6 protagonist appearance at TGA",
-      "source": "Gematsu",
-      "sent_utc": "2026-12-11T05:01:36.043367+00:00"
-    },
-    {
-      "topic": "atomic-heart-the-cube-gameplay",
-      "summary": "Atomic Heart The Cube gameplay reveal trailer released",
-      "source": "YouTube: PlayStation",
-      "sent_utc": "2026-12-11T05:01:36.043367+00:00"
-    },
-    {
-      "topic": "secret-level-season-2-teaser",
-      "summary": "Secret Level Season 2 teaser reveals 10 episodes",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-11T05:01:36.043367+00:00"
-    },
-    {
-      "topic": "street-fighter-6-tifa-lockhart-guest-character",
-      "summary": "Tifa Lockhart from Final Fantasy VII joins Street Fighter 6",
-      "source": "YouTube: PlayStation",
-      "sent_utc": "2026-12-11T05:31:09.378172+00:00"
-    },
-    {
-      "topic": "nintendo-switch-2-duskbloods-limited-edition-console",
-      "summary": "Nintendo announces Switch 2 The Duskbloods Limited Edition in Japan",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-11T05:31:09.378172+00:00"
-    },
-    {
-      "topic": "final-fantasy-7-revelation-pc-specs-250gb",
-      "summary": "Final Fantasy VII Revelation PC version requires 250GB storage",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-11T06:01:07.812242+00:00"
-    },
-    {
-      "topic": "honkai-star-rail-ff7-remake-collaboration",
-      "summary": "Honkai Star Rail and Final Fantasy VII Remake collaboration announced",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-11T07:01:04.990723+00:00"
-    },
-    {
       "topic": "microsoft-responds-xbox-boycott-tga",
       "summary": "Microsoft responds to Game Awards speech calling for Xbox boycott",
       "source": "Insider Gaming",
@@ -3542,33 +3465,6 @@
       ],
       "source": "YouTube: Nintendo America",
       "first_seen_utc": "2026-12-13T01:42:36+00:00"
-    },
-    {
-      "tokens": [
-        "18",
-        "2",
-        "delayed",
-        "sword",
-        "to",
-        "wandering"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-12T05:03:00+00:00"
-    },
-    {
-      "tokens": [
-        "is",
-        "knights",
-        "legends",
-        "of",
-        "old",
-        "republic",
-        "star",
-        "still",
-        "wars"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-12T05:30:00+00:00"
     },
     {
       "tokens": [
@@ -4548,17 +4444,6 @@
     },
     {
       "tokens": [
-        "3",
-        "character",
-        "guide",
-        "injustice",
-        "roster"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-12T06:30:00+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "achievement",
         "activity",
@@ -4586,7 +4471,23 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-12T11:04:10+00:00"
+    },
+    {
+      "tokens": [
+        "achievement",
+        "admits",
+        "an",
+        "banned",
+        "earning",
+        "gta",
+        "it",
+        "players",
+        "profanity",
+        "vi"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-14T07:46:57+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T04:30:50.409116+00:00"
+  "updated_utc": "2026-12-14T08:01:05.442732+00:00"
 }
