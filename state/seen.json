@@ -1,5 +1,10 @@
 {
   "seen": {
+    "5c40c154636f804beaf3": "2026-12-14T19:00:19+00:00",
+    "166bce46b281036defc2": "2026-12-14T18:56:30+00:00",
+    "d92cd830fd8d74dd43ac": "2026-12-14T18:43:02+00:00",
+    "8d15205f0800df3d5731": "2026-12-14T18:35:44+00:00",
+    "8c52afcc74658f7d5d71": "2026-12-14T18:31:00+00:00",
     "e1bcd2c80cd5a11b1564": "2026-12-14T18:15:50+00:00",
     "240809664efa57cf1c8d": "2026-12-14T18:13:10+00:00",
     "8695bc78d11779c28256": "2026-12-14T18:03:24+00:00",
@@ -2631,18 +2636,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "nvidia-reflex-2-cyberpunk-2077-mod",
-      "summary": "Modder brings NVIDIA Reflex 2 Frame Warp to Cyberpunk 2077",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-11T18:31:23.416461+00:00"
-    },
-    {
-      "topic": "bioshock-legacy-collection-free-update",
-      "summary": "BioShock: Legacy Collection released as free update to 2016 bundle",
-      "source": "YouTube: Xbox",
-      "sent_utc": "2026-12-11T18:31:23.416461+00:00"
-    },
-    {
       "topic": "cyberpunk-night-city-stories-animated-anthology",
       "summary": "Cyberpunk Night City Stories animated anthology series announced",
       "source": "Bluesky: Gematsu",
@@ -2929,6 +2922,24 @@
       "summary": "GTA VI electric scooter physics launch glitch discovered",
       "source": "RockstarINTEL",
       "sent_utc": "2026-12-14T18:01:43.121264+00:00"
+    },
+    {
+      "topic": "intel-neural-texture-compression-sdk",
+      "summary": "Intel open sources Neural Texture Compression SDK 1.0",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-14T19:01:22.429223+00:00"
+    },
+    {
+      "topic": "liquid-frames-multi-frame-gen-all-gpus",
+      "summary": "Liquid Frames multi-frame generation announced for all GPUs",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-14T19:01:22.429223+00:00"
+    },
+    {
+      "topic": "final-fantasy-7-revelation-pc-requirements-denuvo",
+      "summary": "Final Fantasy 7 Revelation official PC requirements and Denuvo",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-14T19:01:22.429223+00:00"
     }
   ],
   "reminded_events": {
@@ -2939,66 +2950,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "at",
-        "day",
-        "dplus",
-        "falcons",
-        "lead",
-        "pubg",
-        "team",
-        "united",
-        "way"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-12T18:37:50+00:00"
-    },
-    {
-      "tokens": [
-        "campaign",
-        "evolved",
-        "firefight",
-        "halo",
-        "update"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-12T18:45:18+00:00"
-    },
-    {
-      "tokens": [
-        "18",
-        "2",
-        "2077",
-        "51",
-        "credits",
-        "cyberpunk",
-        "modders",
-        "patch",
-        "writes"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-12T18:59:20+00:00"
-    },
-    {
-      "tokens": [
-        "11",
-        "7",
-        "7730u",
-        "advertised",
-        "amd",
-        "chinese",
-        "cpu",
-        "instead",
-        "laptop",
-        "old",
-        "ryzen",
-        "year"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-12T18:59:43+00:00"
-    },
     {
       "tokens": [
         "director",
@@ -4655,20 +4606,6 @@
     },
     {
       "tokens": [
-        "animation",
-        "creates",
-        "fortnite",
-        "original",
-        "pictures",
-        "short",
-        "sony",
-        "winterfest"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-12T19:00:00+00:00"
-    },
-    {
-      "tokens": [
         "combat",
         "extra",
         "fate",
@@ -5415,7 +5352,157 @@
       ],
       "source": "YouTube: PlayStation",
       "first_seen_utc": "2026-12-14T18:15:50+00:00"
+    },
+    {
+      "tokens": [
+        "back",
+        "bringing",
+        "campaign",
+        "devs",
+        "evolved",
+        "firefight",
+        "free",
+        "halo",
+        "podcast",
+        "update"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-12T20:00:14+00:00"
+    },
+    {
+      "tokens": [
+        "bit",
+        "but",
+        "by",
+        "campaign",
+        "evolved",
+        "feels",
+        "firefight",
+        "grim",
+        "halo",
+        "history",
+        "it",
+        "mode"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-14T09:43:10+00:00"
+    },
+    {
+      "tokens": [
+        "campaign",
+        "co",
+        "evolved",
+        "firefight",
+        "free",
+        "getting",
+        "halo",
+        "is",
+        "op",
+        "pve",
+        "update",
+        "week"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-14T11:17:49+00:00"
+    },
+    {
+      "tokens": [
+        "15",
+        "back",
+        "campaign",
+        "evolved",
+        "firefight",
+        "fireteam",
+        "grab",
+        "halo",
+        "in",
+        "is",
+        "on"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-14T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "aim",
+        "copycat",
+        "effort",
+        "eshop",
+        "guidelines",
+        "low",
+        "on",
+        "seemingly",
+        "shovelware",
+        "tackle",
+        "to"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-14T18:31:00+00:00"
+    },
+    {
+      "tokens": [
+        "amd",
+        "be",
+        "better",
+        "bring",
+        "frame",
+        "frames",
+        "gen",
+        "gpus",
+        "intel",
+        "liquid",
+        "lowssless",
+        "multi"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-14T18:35:44+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "4",
+        "adds",
+        "long",
+        "mechs",
+        "underwater",
+        "waves",
+        "worlds",
+        "wuthering",
+        "year"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-14T18:43:02+00:00"
+    },
+    {
+      "tokens": [
+        "73",
+        "by",
+        "compression",
+        "cuts",
+        "intel",
+        "memory",
+        "neural",
+        "open",
+        "sdk",
+        "sources",
+        "texture",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-14T18:56:30+00:00"
+    },
+    {
+      "tokens": [
+        "7",
+        "fantasy",
+        "final",
+        "requirements",
+        "revelation"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-14T19:00:19+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T18:31:01.152158+00:00"
+  "updated_utc": "2026-12-14T19:01:22.766956+00:00"
 }
