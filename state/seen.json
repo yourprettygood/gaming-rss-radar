@@ -1,5 +1,6 @@
 {
   "seen": {
+    "b675ba3759ef69d3a585": "2026-12-14T12:33:14+00:00",
     "169eef36f36c1da0ec47": "2026-12-14T12:18:18+00:00",
     "9498973667299b3d0983": "2026-12-14T12:11:00+00:00",
     "c2d105e5aa3422aad1f2": "2026-12-14T12:09:11+00:00",
@@ -2555,24 +2556,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "kingdom-hearts-4-tga-2026-trailer",
-      "summary": "TGA 2026 reveals Kingdom Hearts 4 and other titles",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-11T12:31:33.564655+00:00"
-    },
-    {
-      "topic": "witcher-4-prerequisite-witcher-3",
-      "summary": "Official account says play Witcher 3 before Witcher 4",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-11T12:31:33.564655+00:00"
-    },
-    {
-      "topic": "resident-evil-fragments-animated-anthology",
-      "summary": "Capcom announces Resident Evil Fragments animated anthology",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-11T12:31:33.564655+00:00"
-    },
-    {
       "topic": "hitman-world-of-assassination-88m-players",
       "summary": "Hitman World of Assassination reaches 88M players with 28M sales",
       "source": "GamesIndustry.biz",
@@ -2889,6 +2872,12 @@
       "summary": "Esports giant Fnatic faces administration over financial losses",
       "source": "GamesIndustry.biz",
       "sent_utc": "2026-12-14T12:01:45.671122+00:00"
+    },
+    {
+      "topic": "asus-next-gen-gpu-ces-2027",
+      "summary": "ASUS teases next-gen GPUs for CES 2027 event",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-14T13:01:36.816883+00:00"
     }
   ],
   "reminded_events": {
@@ -2899,24 +2888,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "ali",
-        "calls",
-        "claiming",
-        "code",
-        "creator",
-        "epic",
-        "fortnite",
-        "his",
-        "infinite",
-        "it",
-        "misleading",
-        "pulled"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-12T12:35:50+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -4547,20 +4518,6 @@
     },
     {
       "tokens": [
-        "digimon",
-        "eternal",
-        "hero",
-        "legacy",
-        "released",
-        "stranger",
-        "time",
-        "tory"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-12T13:00:00+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "arrives",
         "as",
@@ -4696,7 +4653,34 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-14T12:18:18+00:00"
+    },
+    {
+      "tokens": [
+        "digimon",
+        "eternal",
+        "hero",
+        "legacy",
+        "stranger",
+        "time",
+        "tory"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-12T15:48:00+00:00"
+    },
+    {
+      "tokens": [
+        "asus",
+        "cards",
+        "ces",
+        "event",
+        "generation",
+        "graphics",
+        "next",
+        "rog"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-14T12:33:14+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T12:31:12.893026+00:00"
+  "updated_utc": "2026-12-14T13:01:37.297629+00:00"
 }
