@@ -1,5 +1,8 @@
 {
   "seen": {
+    "2d17f14009f10ea1c18a": "2026-12-14T14:00:22+00:00",
+    "3a9bb4453876706ed9cc": "2026-12-14T14:00:00+00:00",
+    "593e5face1b4709c87f9": "2026-12-14T13:36:19+00:00",
     "37ccde96381ba36f6dd3": "2026-12-14T13:27:52+00:00",
     "5d19c31f00b6ac16cf37": "2026-12-14T13:06:15+00:00",
     "5b9fbe6d7025907d20f7": "2026-12-14T13:00:11+00:00",
@@ -2899,22 +2902,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "aaa",
-        "ai",
-        "calls",
-        "costs",
-        "cto",
-        "dangerous",
-        "help",
-        "industry",
-        "rising",
-        "studios"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-12T13:56:41+00:00"
-    },
-    {
-      "tokens": [
         "arc",
         "b70",
         "battlemage",
@@ -4712,7 +4699,33 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-14T13:27:52+00:00"
+    },
+    {
+      "tokens": [
+        "240hz",
+        "4k",
+        "asus",
+        "monitor",
+        "oled",
+        "pg27ucwm",
+        "rog",
+        "swift",
+        "tandem",
+        "white"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-14T13:36:19+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "community",
+        "divinity",
+        "update"
+      ],
+      "source": "YouTube: Larian Studios",
+      "first_seen_utc": "2026-12-14T14:00:22+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T13:31:28.608823+00:00"
+  "updated_utc": "2026-12-14T14:02:02.407048+00:00"
 }
