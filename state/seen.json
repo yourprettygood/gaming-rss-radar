@@ -1,5 +1,8 @@
 {
   "seen": {
+    "327c2752899f25f25fda": "2026-12-14T22:00:00+00:00",
+    "9bd59ff7a6662a4fccc5": "2026-12-14T21:44:19+00:00",
+    "2baf4735e0a3c77512c4": "2026-12-14T21:16:11+00:00",
     "4252cc7d79674bf39c6b": "2026-12-14T21:01:58+00:00",
     "37fac1b5f409df6eb4ab": "2026-12-14T21:00:22+00:00",
     "39c56f8bebe69b2c2338": "2026-12-14T20:45:50+00:00",
@@ -2917,6 +2920,18 @@
       "summary": "Escape from Tarkov servers are back online quietly",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-14T21:01:14.128755+00:00"
+    },
+    {
+      "topic": "xbox-pc-app-rewritten-in-rust",
+      "summary": "Xbox PC app rewritten in Rust for performance",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-14T22:01:46.795303+00:00"
+    },
+    {
+      "topic": "lenovo-legion-go-2-intel-arc-g3",
+      "summary": "Lenovo Legion Go 2 with Intel Arc G3 leaked",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-14T22:01:46.795303+00:00"
     }
   ],
   "reminded_events": {
@@ -2927,20 +2942,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1",
-        "4",
-        "gaga",
-        "lady",
-        "million",
-        "passes",
-        "wishlists",
-        "witcher"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-12T21:59:56+00:00"
-    },
     {
       "tokens": [
         "3",
@@ -5628,7 +5629,72 @@
       ],
       "source": "YouTube: NVIDIA GeForce",
       "first_seen_utc": "2026-12-14T21:01:58+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "4",
+        "day",
+        "gaga",
+        "in",
+        "lady",
+        "less",
+        "million",
+        "racks",
+        "than",
+        "up",
+        "wishlists"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-13T11:29:50+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "arc",
+        "ces",
+        "extreme",
+        "g3",
+        "go",
+        "intel",
+        "leaks",
+        "legion",
+        "lenovo",
+        "of",
+        "processor"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-14T21:16:11+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "7",
+        "app",
+        "in",
+        "just",
+        "rewritten",
+        "rust",
+        "seconds",
+        "starts"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-14T21:44:19+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "fresh",
+        "in",
+        "judas",
+        "ken",
+        "levine",
+        "next",
+        "to"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-14T22:00:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T21:31:48.797067+00:00"
+  "updated_utc": "2026-12-14T22:01:47.349875+00:00"
 }
