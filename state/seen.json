@@ -1,7 +1,17 @@
 {
   "seen": {
+    "45189a79194e90885884": "2026-12-14T14:29:45+00:00",
+    "54303347ba967c2b4f63": "2026-12-14T14:28:26+00:00",
+    "8f96360be2287a04fff9": "2026-12-14T14:26:10+00:00",
+    "28fbe33fed6cab241360": "2026-12-14T14:22:00+00:00",
+    "707299267b673115d923": "2026-12-14T14:20:00+00:00",
+    "593c6d8983aede697efa": "2026-12-14T14:01:03+00:00",
+    "fe24a6282ae533a757b4": "2026-12-14T14:01:00+00:00",
     "2d17f14009f10ea1c18a": "2026-12-14T14:00:22+00:00",
+    "d8e40626b7e4bf075920": "2026-12-14T14:00:04+00:00",
     "3a9bb4453876706ed9cc": "2026-12-14T14:00:00+00:00",
+    "6d70b58311428f1e2375": "2026-12-14T14:00:00+00:00",
+    "25f1aca364cd455e812e": "2026-12-14T14:00:00+00:00",
     "593e5face1b4709c87f9": "2026-12-14T13:36:19+00:00",
     "37ccde96381ba36f6dd3": "2026-12-14T13:27:52+00:00",
     "5d19c31f00b6ac16cf37": "2026-12-14T13:06:15+00:00",
@@ -2562,18 +2572,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "hitman-world-of-assassination-88m-players",
-      "summary": "Hitman World of Assassination reaches 88M players with 28M sales",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-11T14:02:13.556333+00:00"
-    },
-    {
-      "topic": "tomb-raider-legacy-of-atlantis-new-content",
-      "summary": "Tomb Raider Legacy of Atlantis adds new present day storyline",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-11T14:02:13.556333+00:00"
-    },
-    {
       "topic": "007-first-light-reveal-doja-cat",
       "summary": "007 First Light - Crown of Aleph Reveal Trailer | The Game Awards 2026",
       "source": "YouTube: Xbox",
@@ -2890,6 +2888,12 @@
       "summary": "Capcom reportedly restarted Resident Evil 0 Remake for 2028 release",
       "source": "MP1st",
       "sent_utc": "2026-12-14T13:31:28.144393+00:00"
+    },
+    {
+      "topic": "xbox-gta-6-achievement-ban-statement",
+      "summary": "XBOX Issues Statement on AI Mods Banning Accounts Over GTA 6 Achievement",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-14T14:31:36.157412+00:00"
     }
   ],
   "reminded_events": {
@@ -2900,24 +2904,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "arc",
-        "b70",
-        "battlemage",
-        "big",
-        "factor",
-        "form",
-        "goes",
-        "gunnir",
-        "intel",
-        "mini",
-        "mobile",
-        "mxm"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-12T14:15:02+00:00"
-    },
     {
       "tokens": [
         "192gb",
@@ -4725,7 +4711,119 @@
       ],
       "source": "YouTube: Larian Studios",
       "first_seen_utc": "2026-12-14T14:00:22+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "dlc",
+        "hollow",
+        "knight",
+        "mini",
+        "of",
+        "plundering",
+        "review",
+        "sea",
+        "silksong",
+        "sorrow",
+        "worth"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-14T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "dome",
+        "keeper"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-14T14:00:04+00:00"
+    },
+    {
+      "tokens": [
+        "crawler",
+        "demo",
+        "dungeon",
+        "hujinkou",
+        "language",
+        "learning",
+        "today"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-14T14:01:00+00:00"
+    },
+    {
+      "tokens": [
+        "7",
+        "delighted",
+        "independent",
+        "indies",
+        "team"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-14T14:01:03+00:00"
+    },
+    {
+      "tokens": [
+        "22",
+        "at",
+        "divinity",
+        "east",
+        "pax"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-14T14:20:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "accounts",
+        "achievement",
+        "ai",
+        "banning",
+        "gta",
+        "issues",
+        "mods",
+        "on",
+        "statement"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-14T14:22:00+00:00"
+    },
+    {
+      "tokens": [
+        "also",
+        "between",
+        "control",
+        "different",
+        "of",
+        "reason",
+        "remedy",
+        "resonant",
+        "seem",
+        "so",
+        "than",
+        "there"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-14T14:26:10+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "car",
+        "explained",
+        "fastest",
+        "fathom",
+        "fr36",
+        "gta",
+        "how",
+        "in",
+        "location",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-14T14:28:26+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T14:02:02.407048+00:00"
+  "updated_utc": "2026-12-14T14:31:36.576967+00:00"
 }
