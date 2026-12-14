@@ -1,5 +1,11 @@
 {
   "seen": {
+    "c4bf6dac3f90244d7f76": "2026-12-14T10:00:00+00:00",
+    "4882f1394b15679e3ee5": "2026-12-14T09:52:23+00:00",
+    "2b7b6e3e54978917cd3f": "2026-12-14T09:45:10+00:00",
+    "30b496d4c865590de3cf": "2026-12-14T09:45:00+00:00",
+    "caa783faa6c4fd269812": "2026-12-14T09:43:10+00:00",
+    "20e314c2d83e47ee0bee": "2026-12-14T09:37:48+00:00",
     "f17705608a514991a71b": "2026-12-14T09:15:40+00:00",
     "47d41f8a32d33893b41d": "2026-12-14T09:13:50+00:00",
     "cd496668cc2a72430b5d": "2026-12-14T08:52:29+00:00",
@@ -2843,6 +2849,12 @@
       "summary": "Sapphire advises buyers not to delay purchasing Radeon graphics cards",
       "source": "VideoCardz",
       "sent_utc": "2026-12-14T09:01:12.791183+00:00"
+    },
+    {
+      "topic": "gta-6-taiwanese-flag-china-controversy",
+      "summary": "Taiwanese flag in GTA VI sparks controversy in China",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-14T10:01:41.538859+00:00"
     }
   ],
   "reminded_events": {
@@ -4284,19 +4296,6 @@
     },
     {
       "tokens": [
-        "12th",
-        "playing",
-        "point",
-        "talking",
-        "weekend",
-        "what",
-        "you"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-12T10:00:00+00:00"
-    },
-    {
-      "tokens": [
         "championship",
         "club",
         "gentle",
@@ -4483,7 +4482,83 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-14T09:15:40+00:00"
+    },
+    {
+      "tokens": [
+        "angered",
+        "chinese",
+        "flag",
+        "gta",
+        "in",
+        "players",
+        "taiwanese",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-14T09:37:48+00:00"
+    },
+    {
+      "tokens": [
+        "back",
+        "brings",
+        "charts",
+        "genre",
+        "rhythm",
+        "stage",
+        "ten",
+        "top",
+        "tour",
+        "uk"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-14T09:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "effect",
+        "gta",
+        "having",
+        "is",
+        "on",
+        "players",
+        "psychological",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-14T09:45:10+00:00"
+    },
+    {
+      "tokens": [
+        "create",
+        "gta",
+        "how",
+        "iconic",
+        "in",
+        "outfits",
+        "to",
+        "tommy",
+        "vercetti",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-14T09:52:23+00:00"
+    },
+    {
+      "tokens": [
+        "20",
+        "buy",
+        "chance",
+        "feature",
+        "in",
+        "last",
+        "ps",
+        "sale",
+        "store",
+        "to"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-14T10:00:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T09:31:26.161637+00:00"
+  "updated_utc": "2026-12-14T10:01:42.067084+00:00"
 }
