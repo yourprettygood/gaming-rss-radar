@@ -1,5 +1,6 @@
 {
   "seen": {
+    "df417ded7b9f125ac48c": "2026-12-13T23:43:30+00:00",
     "25c6310b0593a95c29bc": "2026-12-13T22:31:00+00:00",
     "28e20373fe08d4a3191c": "2026-12-13T22:14:17+00:00",
     "92d1cdf9fbab3f5747f4": "2026-12-13T21:56:23+00:00",
@@ -3030,20 +3031,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "662",
-        "issue",
-        "playing",
-        "point",
-        "talking",
-        "weekend",
-        "what",
-        "you"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-12T00:00:00+00:00"
-    },
-    {
-      "tokens": [
         "developers",
         "down",
         "ipad",
@@ -3765,17 +3752,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-12T21:59:56+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "fortress",
-        "released",
-        "team",
-        "update"
-      ],
-      "source": "Steam News",
-      "first_seen_utc": "2026-12-11T23:29:00+00:00"
     },
     {
       "tokens": [
@@ -4758,7 +4734,34 @@
       ],
       "source": "Bluesky: Wario64",
       "first_seen_utc": "2026-12-13T22:31:00+00:00"
+    },
+    {
+      "tokens": [
+        "12th",
+        "playing",
+        "point",
+        "talking",
+        "weekend",
+        "what",
+        "you"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-12T10:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "championship",
+        "club",
+        "gentle",
+        "kick",
+        "mates",
+        "off",
+        "rlcs",
+        "win"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-13T23:43:30+00:00"
     }
   ],
-  "updated_utc": "2026-12-13T23:01:13.909545+00:00"
+  "updated_utc": "2026-12-14T00:01:18.384973+00:00"
 }
