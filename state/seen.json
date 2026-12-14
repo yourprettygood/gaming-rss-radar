@@ -1,5 +1,7 @@
 {
   "seen": {
+    "6ad6df2615e8ea100f3f": "2026-12-14T20:15:11+00:00",
+    "b4e06d3eb1638c25baaf": "2026-12-14T20:00:00+00:00",
     "70126e6dc343b94148d8": "2026-12-14T19:40:05+00:00",
     "96b8617e2c740cb17c11": "2026-12-14T19:34:00+00:00",
     "621c05ee0e7b590d2096": "2026-12-14T19:25:00+00:00",
@@ -2641,18 +2643,6 @@
     "704e3dc57a6544429178": "2023-06-11T21:41:20+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "epic-games-takes-down-ali-a-fortnite-video",
-      "summary": "Epic Games takes down Ali-A Fortnite scam video",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-11T20:31:01.202248+00:00"
-    },
-    {
-      "topic": "zelda-ocarina-of-time-pc-ray-tracing",
-      "summary": "Zelda Ocarina of Time PC port gets ray tracing",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-11T20:31:01.202248+00:00"
-    },
     {
       "topic": "witcher-4-trailer-developer-breakdown-gamefile",
       "summary": "CDPR developers break down Witcher IV trailer on iPad",
@@ -5566,7 +5556,27 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-14T19:40:05+00:00"
+    },
+    {
+      "tokens": [
+        "anticipated",
+        "most",
+        "of",
+        "poll",
+        "what"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-14T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "doomsday",
+        "fortnite",
+        "reload"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-14T20:15:11+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T20:01:32.452152+00:00"
+  "updated_utc": "2026-12-14T20:31:15.353471+00:00"
 }
