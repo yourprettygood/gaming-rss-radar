@@ -1,8 +1,14 @@
 {
   "seen": {
+    "302d1f4667cff457af31": "2026-12-14T16:00:00+00:00",
+    "6bcb62a90c4230144229": "2026-12-14T15:47:14+00:00",
+    "b9e12396a257c82fefce": "2026-12-14T15:45:41+00:00",
+    "eaae111614023ae624d6": "2026-12-14T15:30:57+00:00",
+    "b2517abfbbbd7f7643f6": "2026-12-14T15:30:00+00:00",
     "47b6197a5149376ebd3c": "2026-12-14T15:24:00+00:00",
     "0075905b60a28b51d668": "2026-12-14T15:19:31+00:00",
     "0011213de05166ddb847": "2026-12-14T15:19:00+00:00",
+    "ddfce4f382739abe29e9": "2026-12-14T15:15:04+00:00",
     "69385f420cbdb4b75564": "2026-12-14T15:12:01+00:00",
     "6c1965bbbae9f0a3c79f": "2026-12-14T15:00:47+00:00",
     "4e45b8a7759f2893506d": "2026-12-14T15:00:14+00:00",
@@ -2595,18 +2601,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "lord-of-the-rings-legolas-new-details",
-      "summary": "Crystal Dynamics reveals new Lord of the Rings Legolas details",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-11T16:01:43.852165+00:00"
-    },
-    {
-      "topic": "injustice-3-harley-quinn-pre-order-bonus",
-      "summary": "Harley Quinn is a pre-order bonus for Injustice 3 on PS5",
-      "source": "Push Square",
-      "sent_utc": "2026-12-11T16:01:43.852165+00:00"
-    },
-    {
       "topic": "witcher-4-trailer-in-game-engine-cdpr",
       "summary": "CD Projekt Red confirms Witcher 4 trailer was created in-game",
       "source": "Insider Gaming",
@@ -2899,6 +2893,12 @@
       "summary": "Geralt of Rivia is not playable in Witcher 4",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-14T15:32:01.592606+00:00"
+    },
+    {
+      "topic": "kotor-remake-jennifer-hale-bastila-return",
+      "summary": "Jennifer Hale returns as Bastila in KOTOR remake",
+      "source": "Xbox Wire",
+      "sent_utc": "2026-12-14T16:01:53.969838+00:00"
     }
   ],
   "reminded_events": {
@@ -2909,42 +2909,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "6",
-        "candy",
-        "cane",
-        "catch",
-        "fish",
-        "fishing",
-        "gta",
-        "how",
-        "in",
-        "locations",
-        "lure",
-        "spot"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-12T15:39:51+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "2",
-        "8bitdo",
-        "arcade",
-        "controller",
-        "most",
-        "near",
-        "option",
-        "people",
-        "perfect",
-        "pro",
-        "review"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-12T16:00:00+00:00"
-    },
     {
       "tokens": [
         "exclusive",
@@ -4562,19 +4526,6 @@
     },
     {
       "tokens": [
-        "digimon",
-        "eternal",
-        "hero",
-        "legacy",
-        "stranger",
-        "time",
-        "tory"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-12T15:48:00+00:00"
-    },
-    {
-      "tokens": [
         "asus",
         "cards",
         "ces",
@@ -5028,7 +4979,97 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-14T15:24:00+00:00"
+    },
+    {
+      "tokens": [
+        "of",
+        "stardust",
+        "wish",
+        "witch"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-14T15:15:04+00:00"
+    },
+    {
+      "tokens": [
+        "avengers",
+        "before",
+        "best",
+        "big",
+        "doomsday",
+        "fighting",
+        "update"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-14T15:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "action",
+        "combat",
+        "feature",
+        "kotor",
+        "pauses",
+        "real",
+        "reimagined",
+        "star",
+        "system",
+        "tactical",
+        "time",
+        "wars"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-14T15:30:57+00:00"
+    },
+    {
+      "tokens": [
+        "32gb",
+        "35",
+        "6000",
+        "660",
+        "builder",
+        "corsair",
+        "ddr5",
+        "dummy",
+        "instead",
+        "kit",
+        "memory",
+        "of"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-14T15:45:41+00:00"
+    },
+    {
+      "tokens": [
+        "codes",
+        "how",
+        "palace",
+        "redeem",
+        "silver",
+        "them",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-14T15:47:14+00:00"
+    },
+    {
+      "tokens": [
+        "bastila",
+        "hale",
+        "in",
+        "jennifer",
+        "knights",
+        "of",
+        "old",
+        "republic",
+        "returns",
+        "shan",
+        "star",
+        "to"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-14T16:00:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T15:32:01.967635+00:00"
+  "updated_utc": "2026-12-14T16:01:54.609102+00:00"
 }
