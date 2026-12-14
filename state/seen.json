@@ -1,5 +1,9 @@
 {
   "seen": {
+    "b8912ad7bde13b9d21a8": "2026-12-14T17:57:57+00:00",
+    "78e9660dd2e07ec17d3b": "2026-12-14T17:50:53+00:00",
+    "601ac954475f15571f00": "2026-12-14T17:45:49+00:00",
+    "32d54528cb52e74c1f0c": "2026-12-14T17:45:00+00:00",
     "e26c6ec45323d717af35": "2026-12-14T17:18:30+00:00",
     "ec1ebd67ca09afdf7409": "2026-12-14T17:15:20+00:00",
     "f280baeb72209c0f3247": "2026-12-14T17:09:48+00:00",
@@ -2621,24 +2625,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "kotor-remake-game-pass-clarification",
-      "summary": "Saber clarifies KOTOR remake Game Pass inclusion was likely an error",
-      "source": "Bluesky: Tom Warren",
-      "sent_utc": "2026-12-11T17:31:33.524481+00:00"
-    },
-    {
-      "topic": "007-first-light-5-million-sales",
-      "summary": "007 First Light reaches 5 million copies sold",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-11T18:01:08.471313+00:00"
-    },
-    {
-      "topic": "kotor-remake-game-pass-clarification",
-      "summary": "KOTOR Remake not coming to Game Pass day one",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-11T18:01:08.471313+00:00"
-    },
-    {
       "topic": "nvidia-reflex-2-cyberpunk-2077-mod",
       "summary": "Modder brings NVIDIA Reflex 2 Frame Warp to Cyberpunk 2077",
       "source": "VideoCardz",
@@ -2925,6 +2911,18 @@
       "summary": "Fnatic sweeps G2 to win Valorant Home Ground",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-14T17:30:56.950133+00:00"
+    },
+    {
+      "topic": "xbox-gta-6-achievement-ban-update",
+      "summary": "Xbox players banned over GTA VI achievement profanity",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-14T18:01:43.121264+00:00"
+    },
+    {
+      "topic": "gta-6-scooter-physics-glitch",
+      "summary": "GTA VI electric scooter physics launch glitch discovered",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-14T18:01:43.121264+00:00"
     }
   ],
   "reminded_events": {
@@ -2935,22 +2933,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "3",
-        "gpd",
-        "halo",
-        "handheld",
-        "issues",
-        "max",
-        "powered",
-        "stability",
-        "strix",
-        "win"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-12T17:49:56+00:00"
-    },
     {
       "tokens": [
         "100",
@@ -5313,7 +5295,65 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-14T17:18:30+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "announcements",
+        "at",
+        "best",
+        "feature"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-14T17:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "achievement",
+        "an",
+        "banned",
+        "because",
+        "got",
+        "gta",
+        "of",
+        "on",
+        "players",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-14T17:45:49+00:00"
+    },
+    {
+      "tokens": [
+        "beyond",
+        "cards",
+        "expands",
+        "graphics",
+        "mini",
+        "nvidia",
+        "palit",
+        "rtx",
+        "spark"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-14T17:50:53+00:00"
+    },
+    {
+      "tokens": [
+        "across",
+        "discover",
+        "flying",
+        "glitch",
+        "gta",
+        "map",
+        "players",
+        "sends",
+        "them",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-14T17:57:57+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T17:30:57.358321+00:00"
+  "updated_utc": "2026-12-14T18:01:43.582960+00:00"
 }
