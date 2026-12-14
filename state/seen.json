@@ -1,10 +1,15 @@
 {
   "seen": {
+    "64a1237574194e0c2aa1": "2026-12-14T10:13:20+00:00",
+    "7b6ef29baf130629dc79": "2026-12-14T10:11:50+00:00",
+    "c816509b5c582d6d5e09": "2026-12-14T10:09:31+00:00",
+    "e781753c8301c500187a": "2026-12-14T10:02:14+00:00",
     "c4bf6dac3f90244d7f76": "2026-12-14T10:00:00+00:00",
     "4882f1394b15679e3ee5": "2026-12-14T09:52:23+00:00",
     "2b7b6e3e54978917cd3f": "2026-12-14T09:45:10+00:00",
     "30b496d4c865590de3cf": "2026-12-14T09:45:00+00:00",
     "caa783faa6c4fd269812": "2026-12-14T09:43:10+00:00",
+    "a85d7e24c195caaec721": "2026-12-14T09:40:00+00:00",
     "20e314c2d83e47ee0bee": "2026-12-14T09:37:48+00:00",
     "f17705608a514991a71b": "2026-12-14T09:15:40+00:00",
     "47d41f8a32d33893b41d": "2026-12-14T09:13:50+00:00",
@@ -2855,6 +2860,12 @@
       "summary": "Taiwanese flag in GTA VI sparks controversy in China",
       "source": "RockstarINTEL",
       "sent_utc": "2026-12-14T10:01:41.538859+00:00"
+    },
+    {
+      "topic": "hdcp-2x-copy-protection-bypassed-4k-netflix",
+      "summary": "Researcher bypasses HDCP 2.x using firmware keys",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-14T10:31:24.725601+00:00"
     }
   ],
   "reminded_events": {
@@ -2865,40 +2876,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "3",
-        "4",
-        "adds",
-        "asus",
-        "detection",
-        "disable",
-        "gpu",
-        "iii",
-        "option",
-        "sag",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-12T10:11:55+00:00"
-    },
-    {
-      "tokens": [
-        "60",
-        "at",
-        "can",
-        "doom",
-        "fps",
-        "kb",
-        "on",
-        "play",
-        "snes",
-        "you"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-12T10:22:44+00:00"
-    },
     {
       "tokens": [
         "854",
@@ -4558,7 +4535,67 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-14T10:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "4k",
+        "bypassed",
+        "capture",
+        "copy",
+        "demonstrates",
+        "hdcp",
+        "netflix",
+        "protection",
+        "researcher"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-14T09:40:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "achievement",
+        "earning",
+        "gta",
+        "in",
+        "incorrectly",
+        "players",
+        "suspended",
+        "swearing",
+        "title"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-14T10:02:14+00:00"
+    },
+    {
+      "tokens": [
+        "14",
+        "answer",
+        "contexto",
+        "hints"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-14T10:09:31+00:00"
+    },
+    {
+      "tokens": [
+        "cco",
+        "day",
+        "deal",
+        "despite",
+        "knights",
+        "leaked",
+        "no",
+        "of",
+        "old",
+        "one",
+        "pass",
+        "republic"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-14T10:11:50+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T10:01:42.067084+00:00"
+  "updated_utc": "2026-12-14T10:31:25.029132+00:00"
 }
