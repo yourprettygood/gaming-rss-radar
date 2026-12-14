@@ -1,5 +1,10 @@
 {
   "seen": {
+    "52fe2bfaae8dc8ed9b93": "2026-12-14T14:56:00+00:00",
+    "c3a2efbf1638d4ce9cc7": "2026-12-14T14:38:00+00:00",
+    "842ceff9425f9a1ac8e9": "2026-12-14T14:33:00+00:00",
+    "6e772802eeb42fc2e863": "2026-12-14T14:32:00+00:00",
+    "d2a6d95f9e5c028e84c9": "2026-12-14T14:32:00+00:00",
     "45189a79194e90885884": "2026-12-14T14:29:45+00:00",
     "54303347ba967c2b4f63": "2026-12-14T14:28:26+00:00",
     "8f96360be2287a04fff9": "2026-12-14T14:26:10+00:00",
@@ -25,6 +30,7 @@
     "c83ee5a7ed5e67822e2e": "2026-12-14T11:38:40+00:00",
     "50a6d3d872f3c39ae37f": "2026-12-14T11:25:15+00:00",
     "7736a747b1f1d2b1f31b": "2026-12-14T11:17:49+00:00",
+    "fbe54e4ea0b679b4fa4d": "2026-12-14T11:00:19+00:00",
     "077ab19a98fa858eaf4f": "2026-12-14T10:40:00+00:00",
     "43a031ff0162058457a4": "2026-12-14T10:38:23+00:00",
     "283b9d27572977eb58cc": "2026-12-14T10:38:16+00:00",
@@ -2572,30 +2578,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "007-first-light-reveal-doja-cat",
-      "summary": "007 First Light - Crown of Aleph Reveal Trailer | The Game Awards 2026",
-      "source": "YouTube: Xbox",
-      "sent_utc": "2026-12-11T14:32:29.274814+00:00"
-    },
-    {
-      "topic": "network-n-layoffs-pcgamesn",
-      "summary": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-11T14:32:29.274814+00:00"
-    },
-    {
-      "topic": "tales-of-the-abyss-reprise-announced",
-      "summary": "Tales of the Abyss Reprise - Announcement Trailer",
-      "source": "YouTube: Xbox",
-      "sent_utc": "2026-12-11T14:32:29.274814+00:00"
-    },
-    {
-      "topic": "god-of-war-laufey-screenshots",
-      "summary": "God of War Laufey Is Pushing PS5 Hard in 6 Magical New Screenshots",
-      "source": "Push Square",
-      "sent_utc": "2026-12-11T14:32:29.274814+00:00"
-    },
-    {
       "topic": "gta-6-modders-vice-city-smartphone",
       "summary": "Modders run Vice City and iOS 27 in GTA 6",
       "source": "VideoCardz",
@@ -2894,6 +2876,30 @@
       "summary": "XBOX Issues Statement on AI Mods Banning Accounts Over GTA 6 Achievement",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-14T14:31:36.157412+00:00"
+    },
+    {
+      "topic": "52fe2bfaae8dc8ed9b93",
+      "summary": "The Invincible now available for Switch https://www.gematsu.com/2026/12/the-invincible-now",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-14T15:01:12.387642+00:00"
+    },
+    {
+      "topic": "c3a2efbf1638d4ce9cc7",
+      "summary": "Free holiday movie via Microsoft Rewards (requires using Bing once a day for 5 days) https",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-14T15:01:12.387642+00:00"
+    },
+    {
+      "topic": "842ceff9425f9a1ac8e9",
+      "summary": "Divinity gameplay reveal set for PAX East 2027 https://www.gematsu.com/2026/12/divinity-ga",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-14T15:01:12.387642+00:00"
+    },
+    {
+      "topic": "d2a6d95f9e5c028e84c9",
+      "summary": "They Are Here: Alien Abduction Horror launches February 4, 2027 https://www.gematsu.com/20",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-14T15:01:12.387642+00:00"
     }
   ],
   "reminded_events": {
@@ -2904,34 +2910,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "192gb",
-        "495",
-        "ai",
-        "beelink",
-        "gtr9",
-        "hands",
-        "max",
-        "on",
-        "pro",
-        "ram",
-        "ryzen"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-12T14:35:59+00:00"
-    },
-    {
-      "tokens": [
-        "animation",
-        "fortnite",
-        "pictures",
-        "sony",
-        "winterfest"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-12T15:00:07+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -4823,7 +4801,182 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-14T14:28:26+00:00"
+    },
+    {
+      "tokens": [
+        "animation",
+        "creates",
+        "fortnite",
+        "original",
+        "pictures",
+        "short",
+        "sony",
+        "winterfest"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-12T19:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "combat",
+        "extra",
+        "fate",
+        "guide",
+        "record",
+        "saber"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-14T11:00:19+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "abduction",
+        "alien",
+        "horror",
+        "they"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-14T13:55:04+00:00"
+    },
+    {
+      "tokens": [
+        "changes",
+        "dev",
+        "every",
+        "house",
+        "news",
+        "noticed",
+        "of",
+        "on",
+        "order",
+        "staff",
+        "studio",
+        "time"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-14T14:32:00+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "bing",
+        "day",
+        "days",
+        "free",
+        "holiday",
+        "microsoft",
+        "movie",
+        "once",
+        "requires",
+        "rewards",
+        "using"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-14T14:38:00+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "90",
+        "baldur",
+        "blowout",
+        "dev",
+        "divinity",
+        "gate",
+        "minute"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-14T14:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "colorful",
+        "intel",
+        "kg",
+        "lake",
+        "laptop",
+        "lunar",
+        "old",
+        "processor",
+        "two",
+        "year"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-14T14:45:44+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "at",
+        "baldur",
+        "divinity",
+        "finally",
+        "gate",
+        "getting",
+        "in",
+        "larian",
+        "of",
+        "re",
+        "runaway"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-14T14:47:00+00:00"
+    },
+    {
+      "tokens": [
+        "25",
+        "adventure",
+        "fanatical",
+        "hela",
+        "is",
+        "limited",
+        "magic",
+        "mice",
+        "mouse",
+        "newly",
+        "of",
+        "off"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-14T14:52:37+00:00"
+    },
+    {
+      "tokens": [
+        "available",
+        "invincible"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-14T14:56:00+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "back",
+        "but",
+        "geralt",
+        "he",
+        "isn",
+        "playable",
+        "welcomes",
+        "witcher"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-14T14:58:19+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "engine",
+        "immens",
+        "initial",
+        "investment",
+        "powered"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-14T14:59:30+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T14:31:36.576967+00:00"
+  "updated_utc": "2026-12-14T15:01:12.898411+00:00"
 }
