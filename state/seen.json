@@ -1,5 +1,7 @@
 {
   "seen": {
+    "50a6d3d872f3c39ae37f": "2026-12-14T11:25:15+00:00",
+    "7736a747b1f1d2b1f31b": "2026-12-14T11:17:49+00:00",
     "077ab19a98fa858eaf4f": "2026-12-14T10:40:00+00:00",
     "43a031ff0162058457a4": "2026-12-14T10:38:23+00:00",
     "283b9d27572977eb58cc": "2026-12-14T10:38:16+00:00",
@@ -2887,18 +2889,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "digimon",
-        "eternal",
-        "hero",
-        "legacy",
-        "stranger",
-        "time"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-12T11:30:12+00:00"
-    },
-    {
-      "tokens": [
         "according",
         "confidence",
         "employees",
@@ -4360,18 +4350,6 @@
     },
     {
       "tokens": [
-        "007",
-        "5",
-        "light",
-        "million",
-        "sales",
-        "tops"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-12T11:04:10+00:00"
-    },
-    {
-      "tokens": [
         "achievement",
         "admits",
         "an",
@@ -4624,7 +4602,37 @@
       ],
       "source": "Bluesky: Tom Warren",
       "first_seen_utc": "2026-12-14T10:40:00+00:00"
+    },
+    {
+      "tokens": [
+        "digimon",
+        "eternal",
+        "hero",
+        "legacy",
+        "released",
+        "stranger",
+        "time",
+        "tory"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-12T13:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "arrives",
+        "as",
+        "fallen",
+        "lords",
+        "of",
+        "orders",
+        "pre",
+        "start",
+        "strong"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-14T11:25:15+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T11:01:24.894867+00:00"
+  "updated_utc": "2026-12-14T11:31:31.454920+00:00"
 }
