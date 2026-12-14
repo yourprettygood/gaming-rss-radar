@@ -1,5 +1,8 @@
 {
   "seen": {
+    "39c56f8bebe69b2c2338": "2026-12-14T20:45:50+00:00",
+    "05b9bf9c041826481167": "2026-12-14T20:45:33+00:00",
+    "26170c8ab99d4af6d618": "2026-12-14T20:30:18+00:00",
     "6ad6df2615e8ea100f3f": "2026-12-14T20:15:11+00:00",
     "b4e06d3eb1638c25baaf": "2026-12-14T20:00:00+00:00",
     "70126e6dc343b94148d8": "2026-12-14T19:40:05+00:00",
@@ -2906,6 +2909,12 @@
       "summary": "Final Fantasy 7 Revelation official PC requirements and Denuvo",
       "source": "DSOGaming",
       "sent_utc": "2026-12-14T19:01:22.429223+00:00"
+    },
+    {
+      "topic": "escape-from-tarkov-back-online",
+      "summary": "Escape from Tarkov servers are back online quietly",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-14T21:01:14.128755+00:00"
     }
   ],
   "reminded_events": {
@@ -5576,7 +5585,40 @@
       ],
       "source": "YouTube: Xbox",
       "first_seen_utc": "2026-12-14T20:15:11+00:00"
+    },
+    {
+      "tokens": [
+        "28",
+        "back",
+        "comes",
+        "escape",
+        "hour",
+        "online",
+        "outage",
+        "quietly",
+        "tarkov"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-14T20:45:33+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "already",
+        "but",
+        "cd",
+        "gaga",
+        "going",
+        "if",
+        "in",
+        "lady",
+        "played",
+        "projekt",
+        "re"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-14T20:45:50+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T20:31:15.353471+00:00"
+  "updated_utc": "2026-12-14T21:01:14.591178+00:00"
 }
