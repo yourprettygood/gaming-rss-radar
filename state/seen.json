@@ -1,7 +1,10 @@
 {
   "seen": {
+    "32dba8e54245c0d9c1bd": "2026-12-14T01:06:28+00:00",
     "5580128ea181a999986c": "2026-12-14T01:00:00+00:00",
     "df417ded7b9f125ac48c": "2026-12-13T23:43:30+00:00",
+    "7e2c1cae6969f2825212": "2026-12-13T23:00:53+00:00",
+    "bd2dff519c1961be95e8": "2026-12-13T23:00:05+00:00",
     "25c6310b0593a95c29bc": "2026-12-13T22:31:00+00:00",
     "28e20373fe08d4a3191c": "2026-12-13T22:14:17+00:00",
     "92d1cdf9fbab3f5747f4": "2026-12-13T21:56:23+00:00",
@@ -3032,19 +3035,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "character",
-        "darkness",
-        "dracula",
-        "lord",
-        "marvel",
-        "of",
-        "rivals"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-12T01:17:14+00:00"
-    },
-    {
-      "tokens": [
         "3",
         "characters",
         "guide",
@@ -4698,7 +4688,55 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-13T20:00:06+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "gta",
+        "halifax",
+        "in",
+        "kill",
+        "or",
+        "spare",
+        "you"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-13T23:00:05+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "balsero",
+        "code",
+        "drug",
+        "find",
+        "gta",
+        "kitty",
+        "lab",
+        "labs",
+        "litter",
+        "locations",
+        "north"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-13T23:00:53+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "final",
+        "gta",
+        "kitty",
+        "litter",
+        "mission",
+        "on",
+        "spin",
+        "tyrone",
+        "walkthrough"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-14T01:06:28+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T01:01:00.408696+00:00"
+  "updated_utc": "2026-12-14T01:21:39.669233+00:00"
 }
