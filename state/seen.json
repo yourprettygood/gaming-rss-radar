@@ -1,5 +1,11 @@
 {
   "seen": {
+    "e1bcd2c80cd5a11b1564": "2026-12-14T18:15:50+00:00",
+    "240809664efa57cf1c8d": "2026-12-14T18:13:10+00:00",
+    "8695bc78d11779c28256": "2026-12-14T18:03:24+00:00",
+    "e3444f843305fcead196": "2026-12-14T18:02:49+00:00",
+    "3bdef7a2dfa72e526fd3": "2026-12-14T18:00:12+00:00",
+    "14b256274fa1a532195d": "2026-12-14T18:00:00+00:00",
     "b8912ad7bde13b9d21a8": "2026-12-14T17:57:57+00:00",
     "78e9660dd2e07ec17d3b": "2026-12-14T17:50:53+00:00",
     "601ac954475f15571f00": "2026-12-14T17:45:49+00:00",
@@ -2935,24 +2941,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "100",
-        "crimson",
-        "desert",
-        "fills",
-        "finally",
-        "greymanes",
-        "guests",
-        "hire",
-        "latest",
-        "lets",
-        "update",
-        "wedding"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-12T18:20:20+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "at",
         "day",
@@ -5353,7 +5341,81 @@
       ],
       "source": "RockstarINTEL",
       "first_seen_utc": "2026-12-14T17:57:57+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "but",
+        "captures",
+        "guitar",
+        "hero",
+        "not",
+        "review",
+        "soul",
+        "stage",
+        "tour"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-14T18:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "frostpunk",
+        "surge"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-14T18:00:12+00:00"
+    },
+    {
+      "tokens": [
+        "atlantis",
+        "city",
+        "discovered",
+        "gta",
+        "lost",
+        "of",
+        "players",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-14T18:02:49+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "brink",
+        "on",
+        "witcher",
+        "world"
+      ],
+      "source": "YouTube: NVIDIA GeForce",
+      "first_seen_utc": "2026-12-14T18:03:24+00:00"
+    },
+    {
+      "tokens": [
+        "crack",
+        "down",
+        "eshop",
+        "low",
+        "misleading",
+        "on",
+        "quality",
+        "to"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-14T18:13:10+00:00"
+    },
+    {
+      "tokens": [
+        "coliseum",
+        "duskfade",
+        "free",
+        "update"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-14T18:15:50+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T18:01:43.582960+00:00"
+  "updated_utc": "2026-12-14T18:31:01.152158+00:00"
 }
