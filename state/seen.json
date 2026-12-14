@@ -1,5 +1,8 @@
 {
   "seen": {
+    "077ab19a98fa858eaf4f": "2026-12-14T10:40:00+00:00",
+    "43a031ff0162058457a4": "2026-12-14T10:38:23+00:00",
+    "283b9d27572977eb58cc": "2026-12-14T10:38:16+00:00",
     "64a1237574194e0c2aa1": "2026-12-14T10:13:20+00:00",
     "7b6ef29baf130629dc79": "2026-12-14T10:11:50+00:00",
     "c816509b5c582d6d5e09": "2026-12-14T10:09:31+00:00",
@@ -2866,6 +2869,12 @@
       "summary": "Researcher bypasses HDCP 2.x using firmware keys",
       "source": "VideoCardz",
       "sent_utc": "2026-12-14T10:31:24.725601+00:00"
+    },
+    {
+      "topic": "xbox-gta-6-achievement-bans-walkback",
+      "summary": "Xbox reverses bans for GTA 6 achievement profanity",
+      "source": "Bluesky: Tom Warren",
+      "sent_utc": "2026-12-14T11:01:24.500817+00:00"
     }
   ],
   "reminded_events": {
@@ -2876,39 +2885,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "854",
-        "by",
-        "cpu",
-        "edge",
-        "improves",
-        "mirror",
-        "performance",
-        "physx",
-        "to",
-        "tweaks",
-        "up",
-        "v5"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-12T10:40:50+00:00"
-    },
-    {
-      "tokens": [
-        "combat",
-        "fallout",
-        "is",
-        "of",
-        "original",
-        "person",
-        "real",
-        "time",
-        "unity"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-12T10:57:54+00:00"
-    },
     {
       "tokens": [
         "digimon",
@@ -4595,7 +4571,60 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-14T10:11:50+00:00"
+    },
+    {
+      "tokens": [
+        "192gb",
+        "3",
+        "350",
+        "495",
+        "8",
+        "display",
+        "inch",
+        "max",
+        "mini",
+        "minix",
+        "ram"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-14T10:38:16+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "at",
+        "calling",
+        "cd",
+        "gaga",
+        "her",
+        "kept",
+        "lady",
+        "many",
+        "match",
+        "perfect",
+        "projekt"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-14T10:38:23+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "achievement",
+        "an",
+        "automaticall",
+        "back",
+        "bans",
+        "gta",
+        "incorrectly",
+        "issuing",
+        "microsoft",
+        "moderation",
+        "profanity"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-14T10:40:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T10:31:25.029132+00:00"
+  "updated_utc": "2026-12-14T11:01:24.894867+00:00"
 }
