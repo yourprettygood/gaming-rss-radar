@@ -1,5 +1,8 @@
 {
   "seen": {
+    "f556936ec4a9b4c8c847": "2026-12-15T00:00:00+00:00",
+    "9b19548ec646e9c0a729": "2026-12-14T22:36:33+00:00",
+    "46cafde5aa9c389a8cc6": "2026-12-14T22:30:00+00:00",
     "327c2752899f25f25fda": "2026-12-14T22:00:00+00:00",
     "9bd59ff7a6662a4fccc5": "2026-12-14T21:44:19+00:00",
     "2baf4735e0a3c77512c4": "2026-12-14T21:16:11+00:00",
@@ -2944,20 +2947,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "3",
-        "angry",
-        "birds",
-        "chuck",
-        "in",
-        "movie",
-        "races",
-        "sonic"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-12T22:35:28+00:00"
-    },
-    {
-      "tokens": [
         "firefight",
         "free",
         "halo",
@@ -5511,22 +5500,6 @@
     },
     {
       "tokens": [
-        "campaign",
-        "evolved",
-        "firefight",
-        "free",
-        "halo",
-        "in",
-        "podcast",
-        "returns",
-        "to",
-        "update"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-12T22:36:14+00:00"
-    },
-    {
-      "tokens": [
         "ai",
         "because",
         "beyond",
@@ -5694,7 +5667,49 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-14T22:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "characters",
+        "guide",
+        "injustice",
+        "roster",
+        "rumours"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-14T22:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "deduction",
+        "despite",
+        "escapes",
+        "fc",
+        "group",
+        "open",
+        "points",
+        "pro",
+        "stage",
+        "vejrgang"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-14T22:36:33+00:00"
+    },
+    {
+      "tokens": [
+        "accounts",
+        "codes",
+        "guide",
+        "palace",
+        "redemption",
+        "silver",
+        "tips",
+        "tricks"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-15T00:00:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T22:01:47.349875+00:00"
+  "updated_utc": "2026-12-14T23:01:18.198067+00:00"
 }
