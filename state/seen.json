@@ -1,5 +1,6 @@
 {
   "seen": {
+    "5536bb7fef90f6b5bfce": "2026-12-14T16:26:50+00:00",
     "a84664ab0b983d02b098": "2026-12-14T16:15:00+00:00",
     "9daeb01b43170e454248": "2026-12-14T16:06:56+00:00",
     "389bde701416687d818f": "2026-12-14T16:00:04+00:00",
@@ -5147,7 +5148,25 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-14T16:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "200",
+        "active",
+        "coin",
+        "cutting",
+        "despite",
+        "developer",
+        "jobs",
+        "master",
+        "moon",
+        "record",
+        "revenue",
+        "year"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-14T16:26:50+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T16:22:21.094367+00:00"
+  "updated_utc": "2026-12-14T16:30:58.282411+00:00"
 }
