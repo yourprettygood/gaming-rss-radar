@@ -1,5 +1,8 @@
 {
   "seen": {
+    "169eef36f36c1da0ec47": "2026-12-14T12:18:18+00:00",
+    "9498973667299b3d0983": "2026-12-14T12:11:00+00:00",
+    "c2d105e5aa3422aad1f2": "2026-12-14T12:09:11+00:00",
     "c0dd66645d223ce66b79": "2026-12-14T11:39:21+00:00",
     "5875a0702174bac2cd51": "2026-12-14T11:38:50+00:00",
     "c83ee5a7ed5e67822e2e": "2026-12-14T11:38:40+00:00",
@@ -2898,17 +2901,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "4",
-        "cdpr",
-        "graphics",
-        "match",
-        "witcher"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-12T12:13:03+00:00"
-    },
-    {
-      "tokens": [
         "ali",
         "calls",
         "claiming",
@@ -4656,7 +4648,55 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-14T11:39:21+00:00"
+    },
+    {
+      "tokens": [
+        "administration",
+        "amid",
+        "concerns",
+        "fnatic",
+        "ownership",
+        "secures"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-14T12:09:11+00:00"
+    },
+    {
+      "tokens": [
+        "amidst",
+        "archive",
+        "as",
+        "brutal",
+        "bungie",
+        "comes",
+        "community",
+        "cryo",
+        "endgame",
+        "hostilities",
+        "ice",
+        "map"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-14T12:11:00+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "asking",
+        "classic",
+        "decide",
+        "events",
+        "fans",
+        "ips",
+        "is",
+        "merch",
+        "sega",
+        "selected",
+        "titles"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-14T12:18:18+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T12:01:46.228520+00:00"
+  "updated_utc": "2026-12-14T12:31:12.893026+00:00"
 }
