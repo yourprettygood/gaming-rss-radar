@@ -1,5 +1,11 @@
 {
   "seen": {
+    "082718a9eeb3eed161bd": "2026-12-14T17:00:00+00:00",
+    "36e440e0c2574ad278d0": "2026-12-14T16:56:20+00:00",
+    "8dc418ec664fe75bd0d7": "2026-12-14T16:48:04+00:00",
+    "0350356e835b3be7988b": "2026-12-14T16:43:00+00:00",
+    "98341dc0c11f5735a479": "2026-12-14T16:30:00+00:00",
+    "5680095ecbc7f3543202": "2026-12-14T16:28:53+00:00",
     "5536bb7fef90f6b5bfce": "2026-12-14T16:26:50+00:00",
     "a84664ab0b983d02b098": "2026-12-14T16:15:00+00:00",
     "9daeb01b43170e454248": "2026-12-14T16:06:56+00:00",
@@ -2607,12 +2613,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "witcher-4-trailer-in-game-engine-cdpr",
-      "summary": "CD Projekt Red confirms Witcher 4 trailer was created in-game",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-11T16:31:09.523728+00:00"
-    },
-    {
       "topic": "resident-evil-requiem-echoes-of-spencer-trailer",
       "summary": "New Resident Evil Requiem prequel announced for Xbox",
       "source": "YouTube: Xbox",
@@ -2905,6 +2905,12 @@
       "summary": "Jennifer Hale returns as Bastila in KOTOR remake",
       "source": "Xbox Wire",
       "sent_utc": "2026-12-14T16:01:53.969838+00:00"
+    },
+    {
+      "topic": "black-myth-wukong-ceo-ai-warning",
+      "summary": "Black Myth Wukong CEO calls AI utterly horrific",
+      "source": "MP1st",
+      "sent_utc": "2026-12-14T17:01:19.560810+00:00"
     }
   ],
   "reminded_events": {
@@ -2915,49 +2921,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "before",
-        "finishing",
-        "gamers",
-        "gta",
-        "on",
-        "vi"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-12T16:33:39+00:00"
-    },
-    {
-      "tokens": [
-        "contest",
-        "final",
-        "furia",
-        "grand",
-        "major",
-        "navi",
-        "pgl",
-        "singapore",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-12T16:43:04+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "absolutely",
-        "an",
-        "dawn",
-        "essential",
-        "exclusive",
-        "in",
-        "like",
-        "looks",
-        "until"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-12T17:00:00+00:00"
-    },
     {
       "tokens": [
         "9",
@@ -5166,7 +5129,96 @@
       ],
       "source": "GamesIndustry.biz",
       "first_seen_utc": "2026-12-14T16:26:50+00:00"
+    },
+    {
+      "tokens": [
+        "cdl",
+        "faze",
+        "gentle",
+        "hell",
+        "mates",
+        "of",
+        "one",
+        "standard",
+        "vegas"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-14T16:28:53+00:00"
+    },
+    {
+      "tokens": [
+        "mixed",
+        "received",
+        "reception",
+        "since",
+        "spyro"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-14T16:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "any",
+        "but",
+        "came",
+        "copy",
+        "last",
+        "not",
+        "reviewers",
+        "sent",
+        "sure",
+        "they",
+        "week"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-14T16:43:00+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "biggest",
+        "black",
+        "calls",
+        "come",
+        "creator",
+        "horrific",
+        "is",
+        "myth",
+        "shockwave",
+        "to",
+        "utterly"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-14T16:48:04+00:00"
+    },
+    {
+      "tokens": [
+        "179",
+        "brings",
+        "ips",
+        "mode",
+        "monitor",
+        "msi",
+        "rapid",
+        "technology",
+        "to",
+        "triple"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-14T16:56:20+00:00"
+    },
+    {
+      "tokens": [
+        "discovery",
+        "in",
+        "place",
+        "take",
+        "to",
+        "week"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-14T17:00:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T16:30:58.282411+00:00"
+  "updated_utc": "2026-12-14T17:01:20.137022+00:00"
 }
