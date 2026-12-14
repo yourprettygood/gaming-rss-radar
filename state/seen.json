@@ -1,5 +1,8 @@
 {
   "seen": {
+    "37ccde96381ba36f6dd3": "2026-12-14T13:27:52+00:00",
+    "5d19c31f00b6ac16cf37": "2026-12-14T13:06:15+00:00",
+    "5b9fbe6d7025907d20f7": "2026-12-14T13:00:11+00:00",
     "b675ba3759ef69d3a585": "2026-12-14T12:33:14+00:00",
     "169eef36f36c1da0ec47": "2026-12-14T12:18:18+00:00",
     "9498973667299b3d0983": "2026-12-14T12:11:00+00:00",
@@ -2878,6 +2881,12 @@
       "summary": "ASUS teases next-gen GPUs for CES 2027 event",
       "source": "VideoCardz",
       "sent_utc": "2026-12-14T13:01:36.816883+00:00"
+    },
+    {
+      "topic": "resident-evil-0-remake-rebooted-2028-rumor",
+      "summary": "Capcom reportedly restarted Resident Evil 0 Remake for 2028 release",
+      "source": "MP1st",
+      "sent_utc": "2026-12-14T13:31:28.144393+00:00"
     }
   ],
   "reminded_events": {
@@ -2888,41 +2897,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "despite",
-        "digital",
-        "fallen",
-        "generating",
-        "half",
-        "lords",
-        "of",
-        "physical",
-        "revenue",
-        "sales"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-12T13:18:36+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "32gb",
-        "799",
-        "arc",
-        "as",
-        "asus",
-        "b65",
-        "b70",
-        "price",
-        "pro",
-        "same",
-        "super"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-12T13:13:40+00:00"
-    },
     {
       "tokens": [
         "aaa",
@@ -4680,7 +4654,65 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-14T12:33:14+00:00"
+    },
+    {
+      "tokens": [
+        "administration",
+        "backed",
+        "bought",
+        "by",
+        "deal",
+        "esports",
+        "fnatic",
+        "in",
+        "investors",
+        "of",
+        "organisation",
+        "pack"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-14T11:38:40+00:00"
+    },
+    {
+      "tokens": [
+        "17",
+        "bowling",
+        "onto",
+        "pba",
+        "pro",
+        "rolls"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-14T13:00:11+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "at",
+        "capcom",
+        "evil",
+        "in",
+        "resident",
+        "restarted",
+        "rumor"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-14T13:06:15+00:00"
+    },
+    {
+      "tokens": [
+        "down",
+        "downtime",
+        "escape",
+        "explained",
+        "is",
+        "server",
+        "status",
+        "tarkov"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-14T13:27:52+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T13:01:37.297629+00:00"
+  "updated_utc": "2026-12-14T13:31:28.608823+00:00"
 }
