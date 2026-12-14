@@ -1,5 +1,7 @@
 {
   "seen": {
+    "4252cc7d79674bf39c6b": "2026-12-14T21:01:58+00:00",
+    "37fac1b5f409df6eb4ab": "2026-12-14T21:00:22+00:00",
     "39c56f8bebe69b2c2338": "2026-12-14T20:45:50+00:00",
     "05b9bf9c041826481167": "2026-12-14T20:45:33+00:00",
     "26170c8ab99d4af6d618": "2026-12-14T20:30:18+00:00",
@@ -2927,18 +2929,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "director",
-        "kotor",
-        "original",
-        "stays",
-        "to",
-        "true"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-12T21:27:08+00:00"
-    },
-    {
-      "tokens": [
         "1",
         "4",
         "gaga",
@@ -5618,7 +5608,27 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-14T20:45:50+00:00"
+    },
+    {
+      "tokens": [
+        "escape",
+        "simulator",
+        "titanic"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-14T21:00:22+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "5",
+        "control",
+        "resonant",
+        "update"
+      ],
+      "source": "YouTube: NVIDIA GeForce",
+      "first_seen_utc": "2026-12-14T21:01:58+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T21:01:14.591178+00:00"
+  "updated_utc": "2026-12-14T21:31:48.797067+00:00"
 }
