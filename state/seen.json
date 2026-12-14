@@ -1,6 +1,10 @@
 {
   "seen": {
+    "621c05ee0e7b590d2096": "2026-12-14T19:25:00+00:00",
+    "0486ae979c5b52033050": "2026-12-14T19:24:39+00:00",
+    "4f492d31ea0afc6a01f6": "2026-12-14T19:01:00+00:00",
     "5c40c154636f804beaf3": "2026-12-14T19:00:19+00:00",
+    "60e6ba7c4183941b0bb0": "2026-12-14T19:00:06+00:00",
     "166bce46b281036defc2": "2026-12-14T18:56:30+00:00",
     "d92cd830fd8d74dd43ac": "2026-12-14T18:43:02+00:00",
     "8d15205f0800df3d5731": "2026-12-14T18:35:44+00:00",
@@ -2635,24 +2639,6 @@
     "704e3dc57a6544429178": "2023-06-11T21:41:20+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "cyberpunk-night-city-stories-animated-anthology",
-      "summary": "Cyberpunk Night City Stories animated anthology series announced",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-11T19:31:18.237793+00:00"
-    },
-    {
-      "topic": "until-dawn-2-yoonas-nightmare-trailer",
-      "summary": "Until Dawn 2 Yoona's Nightmare trailer released",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-11T19:31:18.237793+00:00"
-    },
-    {
-      "topic": "resident-evil-requiem-shut-out-tga-2026-gta-6-wins",
-      "summary": "Resident Evil Requiem shut out at TGA 2026 while GTA 6 wins 8",
-      "source": "MP1st",
-      "sent_utc": "2026-12-11T19:31:18.237793+00:00"
-    },
     {
       "topic": "metro-2039-tga-trailer",
       "summary": "Metro 2039 announced with a Game Awards 2026 trailer",
@@ -5502,7 +5488,63 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-14T19:00:19+00:00"
+    },
+    {
+      "tokens": [
+        "capcom",
+        "collectibles",
+        "gift",
+        "lady"
+      ],
+      "source": "YouTube: Capcom USA",
+      "first_seen_utc": "2026-12-14T19:00:06+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "4",
+        "always",
+        "apple",
+        "delaying",
+        "is",
+        "let",
+        "li",
+        "live",
+        "recap",
+        "rewind",
+        "siri"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-14T19:01:00+00:00"
+    },
+    {
+      "tokens": [
+        "arc",
+        "by",
+        "elbaph",
+        "esports",
+        "g2",
+        "inspired",
+        "one",
+        "piece",
+        "streetwear"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-14T19:24:39+00:00"
+    },
+    {
+      "tokens": [
+        "added",
+        "bandai",
+        "digital",
+        "disc",
+        "namco",
+        "titles",
+        "to"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-14T19:25:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T19:01:22.766956+00:00"
+  "updated_utc": "2026-12-14T19:31:28.722130+00:00"
 }
