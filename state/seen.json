@@ -1,6 +1,14 @@
 {
   "seen": {
+    "e26c6ec45323d717af35": "2026-12-14T17:18:30+00:00",
+    "ec1ebd67ca09afdf7409": "2026-12-14T17:15:20+00:00",
+    "f280baeb72209c0f3247": "2026-12-14T17:09:48+00:00",
+    "e5dd29649132d07e3a3a": "2026-12-14T17:06:04+00:00",
+    "eb0b09967a4f8643455f": "2026-12-14T17:02:00+00:00",
+    "dd23dcd5fe3089bd683b": "2026-12-14T17:00:22+00:00",
+    "3994dbe782827dd637e8": "2026-12-14T17:00:10+00:00",
     "082718a9eeb3eed161bd": "2026-12-14T17:00:00+00:00",
+    "40a4ab910eb789848169": "2026-12-14T17:00:00+00:00",
     "36e440e0c2574ad278d0": "2026-12-14T16:56:20+00:00",
     "8dc418ec664fe75bd0d7": "2026-12-14T16:48:04+00:00",
     "0350356e835b3be7988b": "2026-12-14T16:43:00+00:00",
@@ -2613,12 +2621,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "resident-evil-requiem-echoes-of-spencer-trailer",
-      "summary": "New Resident Evil Requiem prequel announced for Xbox",
-      "source": "YouTube: Xbox",
-      "sent_utc": "2026-12-11T17:02:08.127776+00:00"
-    },
-    {
       "topic": "kotor-remake-game-pass-clarification",
       "summary": "Saber clarifies KOTOR remake Game Pass inclusion was likely an error",
       "source": "Bluesky: Tom Warren",
@@ -2911,6 +2913,18 @@
       "summary": "Black Myth Wukong CEO calls AI utterly horrific",
       "source": "MP1st",
       "sent_utc": "2026-12-14T17:01:19.560810+00:00"
+    },
+    {
+      "topic": "nintendo-guidelines-crack-down-eslop",
+      "summary": "Nintendo new guidelines to crack down on low effort eSlop",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-14T17:30:56.950133+00:00"
+    },
+    {
+      "topic": "fnatic-sweeps-g2-valorant-home-ground",
+      "summary": "Fnatic sweeps G2 to win Valorant Home Ground",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-14T17:30:56.950133+00:00"
     }
   ],
   "reminded_events": {
@@ -2921,18 +2935,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "9",
-        "hyped",
-        "plus",
-        "poll",
-        "ps",
-        "you"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-12T17:30:00+00:00"
-    },
     {
       "tokens": [
         "3",
@@ -5218,7 +5220,100 @@
       ],
       "source": "GamesIndustry.biz",
       "first_seen_utc": "2026-12-14T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "crack",
+        "down",
+        "effort",
+        "eslop",
+        "guidelines",
+        "low",
+        "on",
+        "publishes",
+        "to"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-14T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "hudson",
+        "overwatch"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-14T17:00:10+00:00"
+    },
+    {
+      "tokens": [
+        "different",
+        "hit",
+        "holidays",
+        "live",
+        "on",
+        "tv"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-14T17:00:22+00:00"
+    },
+    {
+      "tokens": [
+        "gollum",
+        "hunt",
+        "lord",
+        "of",
+        "rings"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-14T17:02:00+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "baldur",
+        "divinity",
+        "gate",
+        "it",
+        "larian",
+        "like",
+        "linear",
+        "makes",
+        "sets"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-14T17:06:04+00:00"
+    },
+    {
+      "tokens": [
+        "fnatic",
+        "g2",
+        "ground",
+        "home",
+        "sweeps",
+        "to",
+        "valorant",
+        "win"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-14T17:09:48+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "better",
+        "end",
+        "gta",
+        "high",
+        "on",
+        "pcs",
+        "pro",
+        "runs",
+        "than"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-14T17:18:30+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T17:01:20.137022+00:00"
+  "updated_utc": "2026-12-14T17:30:57.358321+00:00"
 }
