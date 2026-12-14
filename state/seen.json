@@ -3031,41 +3031,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "developers",
-        "down",
-        "ipad",
-        "iv",
-        "loaded",
-        "morning",
-        "my",
-        "on",
-        "sat",
-        "senior",
-        "two",
-        "witcher"
-      ],
-      "source": "Bluesky: Stephen Totilo",
-      "first_seen_utc": "2026-12-12T00:20:00+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "batman",
-        "conroy",
-        "craig",
-        "in",
-        "injustice",
-        "is",
-        "kevin",
-        "roger",
-        "smith",
-        "succeeding"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-12T00:21:54+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "complete",
         "find",
@@ -4161,14 +4126,6 @@
     },
     {
       "tokens": [
-        "on",
-        "week"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-12T00:18:13+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "2006",
         "alongside",
@@ -4761,7 +4718,20 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T23:43:30+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "gta",
+        "hidden",
+        "in",
+        "missions",
+        "paranormal",
+        "secret"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-13T20:00:06+00:00"
     }
   ],
-  "updated_utc": "2026-12-14T00:01:18.384973+00:00"
+  "updated_utc": "2026-12-14T00:30:53.670907+00:00"
 }
