@@ -1,5 +1,7 @@
 {
   "seen": {
+    "7e4e619dea2f4e5aec1c": "2026-12-15T12:00:00+00:00",
+    "bb64936737c5bc0b7cf0": "2026-12-15T11:44:43+00:00",
     "b7e420c17b2c67e1049a": "2026-12-15T11:30:10+00:00",
     "e3bf9a783065e12a4458": "2026-12-15T11:28:50+00:00",
     "6514a26272ece208b992": "2026-12-15T11:20:00+00:00",
@@ -2702,12 +2704,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "xbox-employees-confidence-leadership-leaked-survey",
-      "summary": "Leaked internal survey reveals falling employee confidence in Xbox leadership",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-12T12:01:18.856163+00:00"
-    },
-    {
       "topic": "playstation-cto-rising-aaa-costs-dangerous-ai",
       "summary": "PlayStation CTO calls AAA budgets dangerous and supports AI",
       "source": "MP1st",
@@ -3022,39 +3018,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "42",
-        "back",
-        "brings",
-        "edgefield",
-        "final",
-        "krampus",
-        "of",
-        "phasmophobia",
-        "reworks",
-        "road",
-        "update"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-13T12:00:40+00:00"
-    },
-    {
-      "tokens": [
-        "155",
-        "5070",
-        "amazon",
-        "buys",
-        "each",
-        "just",
-        "pcs",
-        "rtx",
-        "shopper",
-        "three"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-13T11:40:00+00:00"
-    },
     {
       "tokens": [
         "12v",
@@ -6129,7 +6092,32 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-15T11:30:10+00:00"
+    },
+    {
+      "tokens": [
+        "beyond",
+        "deserve",
+        "in",
+        "of",
+        "second",
+        "year"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-15T11:44:43+00:00"
+    },
+    {
+      "tokens": [
+        "available",
+        "does",
+        "firmware",
+        "is",
+        "it",
+        "update",
+        "what"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-15T12:00:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T11:31:33.635064+00:00"
+  "updated_utc": "2026-12-15T12:01:58.032724+00:00"
 }
