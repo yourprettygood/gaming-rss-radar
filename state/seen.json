@@ -1,5 +1,7 @@
 {
   "seen": {
+    "fac6381fd2724d22f485": "2026-12-15T01:00:00+00:00",
+    "391644532c5dc0e573cd": "2026-12-15T00:46:27+00:00",
     "96eec2168941b231458d": "2026-12-15T00:19:57+00:00",
     "1052981d787101d11f37": "2026-12-15T00:07:51+00:00",
     "5fd6ccb069a85f42f49b": "2026-12-15T00:05:00+00:00",
@@ -2933,6 +2935,12 @@
       "summary": "Lenovo Legion Go 2 with Intel Arc G3 leaked",
       "source": "VideoCardz",
       "sent_utc": "2026-12-14T22:01:46.795303+00:00"
+    },
+    {
+      "topic": "rahul-kohli-saros-actor-quitting-games-toxic-community",
+      "summary": "Rahul Kohli considers quitting game acting due to toxic gaming community",
+      "source": "Push Square",
+      "sent_utc": "2026-12-15T01:01:40.399073+00:00"
     }
   ],
   "reminded_events": {
@@ -2943,20 +2951,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "firefight",
-        "free",
-        "halo",
-        "hurrah",
-        "last",
-        "massive",
-        "one",
-        "update"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-13T00:45:00+00:00"
-    },
     {
       "tokens": [
         "adds",
@@ -5741,7 +5735,39 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-15T00:07:51+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "bear",
+        "black",
+        "find",
+        "gta",
+        "how",
+        "in",
+        "location",
+        "snapmatic",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-15T00:46:27+00:00"
+    },
+    {
+      "tokens": [
+        "act",
+        "anymore",
+        "community",
+        "don",
+        "he",
+        "in",
+        "like",
+        "not",
+        "saros",
+        "star"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-15T01:00:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T00:31:21.584422+00:00"
+  "updated_utc": "2026-12-15T01:01:40.776633+00:00"
 }
