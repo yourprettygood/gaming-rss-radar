@@ -1,5 +1,7 @@
 {
   "seen": {
+    "9b367f5c72a28452468e": "2026-12-15T08:49:20+00:00",
+    "1b6d1c6e2e22dffdcf4c": "2026-12-15T08:46:40+00:00",
     "74c49dcf6973147f4478": "2026-12-15T08:00:13+00:00",
     "ced3acdb3b0c40a13bcd": "2026-12-15T07:44:13+00:00",
     "697fcb7a680daef2ef57": "2026-12-15T06:16:00+00:00",
@@ -2680,18 +2682,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-hidden-radio-message-easter-egg",
-      "summary": "GTA VI players discover hidden audio message in radio track",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-12T08:31:27.237033+00:00"
-    },
-    {
-      "topic": "gta-6-lucia-actress-tga-speech",
-      "summary": "Lucia actress wins TGA award while opening act spoils ending",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-12T08:31:27.237033+00:00"
-    },
-    {
       "topic": "xbox-employees-confidence-leadership-leaked-survey",
       "summary": "Leaked internal survey reveals falling employee confidence in Xbox leadership",
       "source": "Eurogamer",
@@ -2976,24 +2966,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "bit",
-        "falcons",
-        "limit",
-        "making",
-        "mistakes",
-        "not",
-        "of",
-        "pubg",
-        "re",
-        "scared",
-        "team",
-        "testing"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-13T08:49:29+00:00"
-    },
     {
       "tokens": [
         "280",
@@ -5932,7 +5904,43 @@
       ],
       "source": "YouTube: Xbox",
       "first_seen_utc": "2026-12-15T08:00:13+00:00"
+    },
+    {
+      "tokens": [
+        "ads",
+        "free",
+        "implements",
+        "in",
+        "mobile",
+        "number",
+        "of",
+        "play",
+        "pre",
+        "roblox",
+        "roll",
+        "small"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-15T08:46:40+00:00"
+    },
+    {
+      "tokens": [
+        "3070",
+        "back",
+        "bring",
+        "chips",
+        "ga102",
+        "geforce",
+        "gigabyte",
+        "msi",
+        "palit",
+        "rtx",
+        "ti",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-15T08:49:20+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T08:31:23.031222+00:00"
+  "updated_utc": "2026-12-15T09:01:12.369098+00:00"
 }
