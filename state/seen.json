@@ -1,5 +1,7 @@
 {
   "seen": {
+    "697fcb7a680daef2ef57": "2026-12-15T06:16:00+00:00",
+    "e5caa307391d157dcc6d": "2026-12-15T06:09:00+00:00",
     "45b57463323677d94bb2": "2026-12-15T04:30:00+00:00",
     "4fc83a81d785282f8428": "2026-12-15T03:49:11+00:00",
     "ed47961fa1a2003e947b": "2026-12-15T03:49:00+00:00",
@@ -2956,6 +2958,12 @@
       "summary": "Rahul Kohli considers quitting game acting due to toxic gaming community",
       "source": "Push Square",
       "sent_utc": "2026-12-15T01:01:40.399073+00:00"
+    },
+    {
+      "topic": "microsoft-removes-legacy-bios-support-windows-11",
+      "summary": "Microsoft removing legacy BIOS support in Windows 11 27H2",
+      "source": "Bluesky: Tom Warren",
+      "sent_utc": "2026-12-15T06:30:54.196626+00:00"
     }
   ],
   "reminded_events": {
@@ -5878,7 +5886,38 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-15T04:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "27h2",
+        "bios",
+        "csm",
+        "favor",
+        "in",
+        "is",
+        "largely",
+        "legacy",
+        "microsoft",
+        "mode",
+        "of"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-15T06:09:00+00:00"
+    },
+    {
+      "tokens": [
+        "anywhere",
+        "appear",
+        "movies",
+        "on",
+        "paramount",
+        "starting",
+        "to"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-15T06:16:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T05:01:08.643933+00:00"
+  "updated_utc": "2026-12-15T06:30:54.588361+00:00"
 }
