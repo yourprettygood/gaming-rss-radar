@@ -1,5 +1,7 @@
 {
   "seen": {
+    "98e44c40f9478f3e64a9": "2026-12-15T20:25:00+00:00",
+    "d75cfd1e8f79e8e1d48d": "2026-12-15T20:05:04+00:00",
     "fe399d4c8b84470cff4d": "2026-12-15T19:42:50+00:00",
     "2ab256c4738fbd240cae": "2026-12-15T19:13:52+00:00",
     "562d8dbc87e0133fa0cb": "2026-12-15T18:28:00+00:00",
@@ -3216,52 +3218,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "4",
-        "access",
-        "early",
-        "fallout",
-        "in",
-        "mod",
-        "path",
-        "released",
-        "rtx",
-        "tracing"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-13T20:03:25+00:00"
-    },
-    {
-      "tokens": [
-        "adds",
-        "fame",
-        "hall",
-        "jstn",
-        "kaydop",
-        "league",
-        "of",
-        "rocket",
-        "turbopolsa"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-13T20:15:16+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "1",
-        "2",
-        "682k",
-        "exile",
-        "of",
-        "path",
-        "players",
-        "surpasses"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-13T20:21:53+00:00"
-    },
     {
       "tokens": [
         "buddy",
@@ -6963,7 +6919,59 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-15T19:42:50+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "1",
+        "2",
+        "across",
+        "arrives",
+        "as",
+        "breaks",
+        "concurrent",
+        "exile",
+        "million",
+        "nearly",
+        "of"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-14T10:13:20+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "1",
+        "2",
+        "across",
+        "count",
+        "exile",
+        "of",
+        "other",
+        "path",
+        "platforms",
+        "player",
+        "reaches"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-14T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "certain",
+        "free",
+        "great",
+        "hell",
+        "is",
+        "other",
+        "place",
+        "too",
+        "unlike",
+        "yeah"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-15T20:25:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T20:01:11.017886+00:00"
+  "updated_utc": "2026-12-15T20:31:33.257165+00:00"
 }
