@@ -1,5 +1,10 @@
 {
   "seen": {
+    "562d8dbc87e0133fa0cb": "2026-12-15T18:28:00+00:00",
+    "995d0838d2e4caa8b889": "2026-12-15T18:13:10+00:00",
+    "da9dcc22fa9b24567ccb": "2026-12-15T18:13:00+00:00",
+    "d8e570d83c7cda3c4382": "2026-12-15T18:06:06+00:00",
+    "964303def674af9f582f": "2026-12-15T18:00:37+00:00",
     "d593b22f5eeddf1f7342": "2026-12-15T17:31:07+00:00",
     "4f27326d9cf4ca5e3be1": "2026-12-15T17:30:00+00:00",
     "d088c8a3542e0c8e8e07": "2026-12-15T17:27:33+00:00",
@@ -3221,47 +3226,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "brings",
-        "close",
-        "dplus",
-        "kia",
-        "pmgc",
-        "pubg",
-        "to",
-        "united",
-        "victory"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-13T18:02:32+00:00"
-    },
-    {
-      "tokens": [
-        "10600",
-        "colorful",
-        "ddr5",
-        "igame",
-        "introduces",
-        "motherboard",
-        "oc",
-        "support",
-        "vulcan",
-        "x870e"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-13T18:03:26+00:00"
-    },
-    {
-      "tokens": [
-        "19",
-        "hit",
-        "run",
-        "simpsons"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-13T18:19:07+00:00"
-    },
     {
       "tokens": [
         "acclaimed",
@@ -7041,7 +7005,72 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-15T17:31:07+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "getting",
+        "hit",
+        "in",
+        "is",
+        "run",
+        "simpsons"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-13T23:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "fortnite",
+        "winterfest"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-15T18:00:37+00:00"
+    },
+    {
+      "tokens": [
+        "crisis",
+        "dino",
+        "fan",
+        "hd",
+        "is",
+        "mod",
+        "on",
+        "path",
+        "tracing",
+        "working"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-15T18:06:06+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "9",
+        "aliens",
+        "alongside",
+        "editions",
+        "elite",
+        "fireteam",
+        "physical"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-15T18:13:00+00:00"
+    },
+    {
+      "tokens": [
+        "auto",
+        "future",
+        "grand",
+        "past",
+        "rivals",
+        "theft",
+        "to"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-15T18:28:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T18:01:19.830928+00:00"
+  "updated_utc": "2026-12-15T18:31:27.956818+00:00"
 }
