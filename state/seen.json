@@ -1,5 +1,6 @@
 {
   "seen": {
+    "2ab256c4738fbd240cae": "2026-12-15T19:13:52+00:00",
     "562d8dbc87e0133fa0cb": "2026-12-15T18:28:00+00:00",
     "995d0838d2e4caa8b889": "2026-12-15T18:13:10+00:00",
     "da9dcc22fa9b24567ccb": "2026-12-15T18:13:00+00:00",
@@ -2816,18 +2817,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "halo-campaign-evolved-firefight-update-ps5",
-      "summary": "Halo Campaign Evolved gets free Firefight update trailer on PS5",
-      "source": "YouTube: PlayStation",
-      "sent_utc": "2026-12-12T19:01:15.728267+00:00"
-    },
-    {
-      "topic": "cyberpunk-2077-patch-251-modders-credits",
-      "summary": "CD Projekt Red credits 18 modders in Cyberpunk 2077 patch 2.51",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-12T19:01:15.728267+00:00"
-    },
-    {
       "topic": "kotor-remake-director-story-details",
       "summary": "KOTOR Remake director explains faithful story approach",
       "source": "Insider Gaming",
@@ -3228,87 +3217,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "acclaimed",
-        "any",
-        "asked",
-        "executive",
-        "feeling",
-        "ga",
-        "gorzata",
-        "gta",
-        "iv",
-        "ma",
-        "mitr",
-        "pressure"
-      ],
-      "source": "Bluesky: Stephen Totilo",
-      "first_seen_utc": "2026-12-13T18:34:00+00:00"
-    },
-    {
-      "tokens": [
-        "27",
-        "champion",
-        "crowned",
-        "ea",
-        "eeuro",
-        "fc",
-        "sports",
-        "tekkz",
-        "uefa"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-13T18:50:32+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "back",
-        "is",
-        "japanese",
-        "palace",
-        "retro",
-        "selection",
-        "silver",
-        "sunsoft",
-        "week"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-13T18:57:50+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "clues",
-        "code",
-        "explained",
-        "fire",
-        "gliding",
-        "gta",
-        "locations",
-        "man",
-        "mystery",
-        "shed",
-        "tower"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-13T19:03:45+00:00"
-    },
-    {
-      "tokens": [
-        "4k",
-        "63gb",
-        "elden",
-        "got",
-        "just",
-        "mod",
-        "ring",
-        "texture"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-13T19:18:52+00:00"
-    },
-    {
-      "tokens": [
         "champions",
         "crowned",
         "fallen",
@@ -3319,22 +3227,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T19:43:30+00:00"
-    },
-    {
-      "tokens": [
-        "accelerated",
-        "ban",
-        "cfd",
-        "f1",
-        "finally",
-        "gpu",
-        "in",
-        "lift",
-        "on",
-        "simulations"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-13T19:15:56+00:00"
     },
     {
       "tokens": [
@@ -7070,7 +6962,22 @@
       ],
       "source": "Bluesky: Stephen Totilo",
       "first_seen_utc": "2026-12-15T18:28:00+00:00"
+    },
+    {
+      "tokens": [
+        "15",
+        "26",
+        "71",
+        "bedrock",
+        "bug",
+        "fixes",
+        "hotfix",
+        "minecraft",
+        "on"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-15T19:13:52+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T18:31:27.956818+00:00"
+  "updated_utc": "2026-12-15T19:31:22.844684+00:00"
 }
