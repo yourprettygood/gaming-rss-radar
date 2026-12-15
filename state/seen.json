@@ -1,5 +1,11 @@
 {
   "seen": {
+    "b7e420c17b2c67e1049a": "2026-12-15T11:30:10+00:00",
+    "e3bf9a783065e12a4458": "2026-12-15T11:28:50+00:00",
+    "6514a26272ece208b992": "2026-12-15T11:20:00+00:00",
+    "1385176d1743e6023f48": "2026-12-15T11:11:04+00:00",
+    "b1ebc721a405b628fc54": "2026-12-15T11:07:40+00:00",
+    "65e12c1e74c544770cb1": "2026-12-15T11:06:00+00:00",
     "348dc3e81f67de790dce": "2026-12-15T11:01:00+00:00",
     "d9e993feed11a7954061": "2026-12-15T11:00:58+00:00",
     "dfac526188c8044f23ef": "2026-12-15T10:54:33+00:00",
@@ -2994,6 +3000,18 @@
       "summary": "TV manufacturers caught cheating on RTINGS benchmark tests",
       "source": "VideoCardz",
       "sent_utc": "2026-12-15T10:31:48.564072+00:00"
+    },
+    {
+      "topic": "seagate-destroys-rare-cyberpunk-2077-ssd-rma",
+      "summary": "Seagate destroys rare Cyberpunk 2077 SSD during RMA",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-15T11:31:33.251528+00:00"
+    },
+    {
+      "topic": "epic-games-cco-gta-6-ai-features-comments",
+      "summary": "Epic Games CCO claims GTA 6 features within AI reach",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-15T11:31:33.251528+00:00"
     }
   ],
   "reminded_events": {
@@ -3004,22 +3022,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "changes",
-        "dominance",
-        "meta",
-        "overcoming",
-        "pro",
-        "pubg",
-        "rng",
-        "roster",
-        "speak",
-        "virtus"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-13T11:13:58+00:00"
-    },
     {
       "tokens": [
         "42",
@@ -5490,24 +5492,6 @@
     },
     {
       "tokens": [
-        "1",
-        "4",
-        "day",
-        "gaga",
-        "in",
-        "lady",
-        "less",
-        "million",
-        "racks",
-        "than",
-        "up",
-        "wishlists"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-13T11:29:50+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "arc",
         "ces",
@@ -6091,7 +6075,61 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-15T11:00:58+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "developer",
+        "does",
+        "humans",
+        "knights",
+        "not",
+        "of",
+        "old",
+        "only",
+        "republic",
+        "star",
+        "use"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-15T11:20:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "against",
+        "ai",
+        "as",
+        "auto",
+        "cco",
+        "claims",
+        "community",
+        "epic",
+        "fortnite",
+        "genai",
+        "grand"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-15T11:28:50+00:00"
+    },
+    {
+      "tokens": [
+        "077",
+        "2",
+        "2077",
+        "compensation",
+        "cyberpunk",
+        "destroys",
+        "during",
+        "no",
+        "of",
+        "offers",
+        "one",
+        "only"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-15T11:30:10+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T11:01:37.306326+00:00"
+  "updated_utc": "2026-12-15T11:31:33.635064+00:00"
 }
