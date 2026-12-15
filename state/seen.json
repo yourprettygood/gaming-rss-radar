@@ -1,5 +1,10 @@
 {
   "seen": {
+    "bfc46d5914dfbd171598": "2026-12-15T13:59:00+00:00",
+    "4ef6741caa1f51f4d873": "2026-12-15T13:53:49+00:00",
+    "a9d36d41acf56d025985": "2026-12-15T13:53:00+00:00",
+    "993a7f07ddd14b91d599": "2026-12-15T13:52:00+00:00",
+    "b8602501283ba980f256": "2026-12-15T13:39:46+00:00",
     "0066c168c9b776bfaf72": "2026-12-15T13:29:00+00:00",
     "f94165ba6b274805ca63": "2026-12-15T13:26:00+00:00",
     "596afcaae95be9682a11": "2026-12-15T13:21:21+00:00",
@@ -48,6 +53,7 @@
     "c7e30254192cbdc4330f": "2026-12-15T09:10:37+00:00",
     "02fc7cb00b248714cc7b": "2026-12-15T09:05:10+00:00",
     "4a7df5e893137a2383b8": "2026-12-15T09:00:53+00:00",
+    "8e609a269cbe855a4c70": "2026-12-15T09:00:00+00:00",
     "9b367f5c72a28452468e": "2026-12-15T08:49:20+00:00",
     "1b6d1c6e2e22dffdcf4c": "2026-12-15T08:46:40+00:00",
     "74c49dcf6973147f4478": "2026-12-15T08:00:13+00:00",
@@ -2730,12 +2736,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "playstation-cto-rising-aaa-costs-dangerous-ai",
-      "summary": "PlayStation CTO calls AAA budgets dangerous and supports AI",
-      "source": "MP1st",
-      "sent_utc": "2026-12-12T14:01:28.929496+00:00"
-    },
-    {
       "topic": "valorant-extraction-shooter-exclusive-details",
       "summary": "Riot Games is reportedly developing a VALORANT extraction shooter",
       "source": "Insider Gaming",
@@ -3058,6 +3058,18 @@
       "summary": "VRAMShare enables cross-vendor GPU memory pooling",
       "source": "VideoCardz",
       "sent_utc": "2026-12-15T13:01:12.100755+00:00"
+    },
+    {
+      "topic": "metroid-ravenous-nintendo-direct-announced",
+      "summary": "Nintendo Direct for Metroid Ravenous announced January 7th",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-15T14:01:44.815400+00:00"
+    },
+    {
+      "topic": "nvidia-geforce-rtx-unofficial-vgpu-support",
+      "summary": "Open-IOV-RS enables unofficial vGPU support for GeForce cards",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-15T14:01:44.815400+00:00"
     }
   ],
   "reminded_events": {
@@ -3068,75 +3080,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "behind",
-        "breach",
-        "character",
-        "data",
-        "eve",
-        "exposes",
-        "name",
-        "names",
-        "of",
-        "online",
-        "person",
-        "players"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-13T13:32:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "baby",
-        "explained",
-        "gta",
-        "help",
-        "in",
-        "mattia",
-        "mission",
-        "vc",
-        "you"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-13T13:43:38+00:00"
-    },
-    {
-      "tokens": [
-        "007",
-        "cat",
-        "dlc",
-        "doja",
-        "hit",
-        "huge",
-        "in",
-        "is",
-        "light",
-        "mission",
-        "stars"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-13T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "catching",
-        "feature",
-        "jabu",
-        "link",
-        "malon",
-        "my",
-        "ocarina",
-        "of",
-        "photo",
-        "quest",
-        "saliva",
-        "shipping"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-13T14:00:00+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -6384,7 +6327,43 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-15T13:29:00+00:00"
+    },
+    {
+      "tokens": [
+        "astro",
+        "bot",
+        "collectibles",
+        "guide",
+        "walkthrough"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-15T09:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "3090",
+        "5090",
+        "gain",
+        "geforce",
+        "nvidia",
+        "rtx",
+        "support",
+        "unofficial",
+        "vgpu"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-15T13:39:46+00:00"
+    },
+    {
+      "tokens": [
+        "7th",
+        "direct",
+        "metroid",
+        "ravenous"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-15T13:52:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T13:31:11.414028+00:00"
+  "updated_utc": "2026-12-15T14:01:45.287133+00:00"
 }
