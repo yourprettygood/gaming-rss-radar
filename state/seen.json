@@ -1,6 +1,18 @@
 {
   "seen": {
+    "96786fc7543608814662": "2026-12-15T15:00:00+00:00",
+    "0fcc20a7d03aef292665": "2026-12-15T14:49:11+00:00",
+    "e2b266ee08babe1baa99": "2026-12-15T14:49:00+00:00",
+    "6100bfa590960c70e590": "2026-12-15T14:47:58+00:00",
+    "d3ab6795d32c2ae74edc": "2026-12-15T14:45:27+00:00",
+    "5be2fd90a51c983702dc": "2026-12-15T14:37:00+00:00",
+    "1f87ae104d1c8ba4e5db": "2026-12-15T14:36:44+00:00",
+    "d52d74b2468397dd51f1": "2026-12-15T14:31:23+00:00",
+    "b6adf1a676d45c5f3249": "2026-12-15T14:30:29+00:00",
+    "d5cb84daefd5da094b54": "2026-12-15T14:30:00+00:00",
+    "602667defbec2ddeb334": "2026-12-15T14:30:00+00:00",
     "d99644d8757828ef0683": "2026-12-15T14:29:30+00:00",
+    "5ba6bb610e16f8954610": "2026-12-15T14:29:25+00:00",
     "3730f562ca4cd9e7ad58": "2026-12-15T14:28:00+00:00",
     "ffec8dd271424c7f3eee": "2026-12-15T14:26:37+00:00",
     "1d1dfd50cf13ec70c96f": "2026-12-15T14:23:00+00:00",
@@ -3103,6 +3115,12 @@
       "summary": "GTA 6 Leviathan sea monster Easter egg guide",
       "source": "VGC",
       "sent_utc": "2026-12-15T14:31:56.895346+00:00"
+    },
+    {
+      "topic": "escape-from-tarkov-season-two-winter-update",
+      "summary": "Escape from Tarkov season two winter update coming next week",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-15T15:01:36.260028+00:00"
     }
   ],
   "reminded_events": {
@@ -6532,7 +6550,134 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-15T14:29:30+00:00"
+    },
+    {
+      "tokens": [
+        "escape",
+        "is",
+        "next",
+        "season",
+        "snow",
+        "tarkov",
+        "two",
+        "update",
+        "week"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-15T14:29:25+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "available",
+        "day",
+        "forza",
+        "horizon",
+        "looks",
+        "okinawa",
+        "on",
+        "one",
+        "stunning"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-15T14:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "app",
+        "getting",
+        "huge",
+        "is",
+        "later",
+        "refresh",
+        "today",
+        "week"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-15T14:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "arrangements",
+        "terranigma"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-15T14:30:29+00:00"
+    },
+    {
+      "tokens": [
+        "esports",
+        "exclusive",
+        "head",
+        "interview",
+        "krafton",
+        "of",
+        "on",
+        "pubg",
+        "reflects",
+        "roadmap"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-15T14:31:23+00:00"
+    },
+    {
+      "tokens": [
+        "10th",
+        "anniversary",
+        "flat",
+        "human",
+        "viking"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-15T14:45:27+00:00"
+    },
+    {
+      "tokens": [
+        "007",
+        "amazon",
+        "free",
+        "is",
+        "light",
+        "luna",
+        "on",
+        "prime",
+        "stream",
+        "subscribers",
+        "to"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-15T14:47:58+00:00"
+    },
+    {
+      "tokens": [
+        "available",
+        "brawler",
+        "crushed",
+        "nuts",
+        "one",
+        "party",
+        "robot"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-15T14:49:00+00:00"
+    },
+    {
+      "tokens": [
+        "ensure",
+        "experience",
+        "fun",
+        "holiday",
+        "how",
+        "kids",
+        "on",
+        "safe",
+        "season",
+        "to",
+        "welcoming"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-15T15:00:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T14:31:57.574071+00:00"
+  "updated_utc": "2026-12-15T15:01:36.810101+00:00"
 }
