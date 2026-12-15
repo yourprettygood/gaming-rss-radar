@@ -3221,34 +3221,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2",
-        "campaign",
-        "come",
-        "deliverance",
-        "fan",
-        "got",
-        "kingdom",
-        "post"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-13T21:41:40+00:00"
-    },
-    {
-      "tokens": [
-        "as",
-        "battlestate",
-        "compensation",
-        "down",
-        "escape",
-        "indefinitely",
-        "prepares",
-        "tarkov"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-13T21:56:23+00:00"
-    },
-    {
-      "tokens": [
         "amid",
         "arena",
         "battlestate",
@@ -6902,7 +6874,23 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-15T21:02:34+00:00"
+    },
+    {
+      "tokens": [
+        "codes",
+        "explained",
+        "free",
+        "gacha",
+        "guide",
+        "palace",
+        "pulls",
+        "redemption",
+        "silver",
+        "teams"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-15T21:30:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T21:31:07.858024+00:00"
+  "updated_utc": "2026-12-15T22:01:03.209932+00:00"
 }
