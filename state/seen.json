@@ -1,5 +1,7 @@
 {
   "seen": {
+    "12cdf7c1fc8de8d5e744": "2026-12-15T23:00:00+00:00",
+    "4a4b322e63e9cc104fea": "2026-12-15T22:50:00+00:00",
     "488ad60ba840b4214ade": "2026-12-15T22:22:32+00:00",
     "166ace01cd917279d1c8": "2026-12-15T21:02:34+00:00",
     "98e44c40f9478f3e64a9": "2026-12-15T20:25:00+00:00",
@@ -3204,6 +3206,12 @@
       "summary": "Watch Dogs Legion Director's Cut announced with new content",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-15T21:31:07.324313+00:00"
+    },
+    {
+      "topic": "steam-replay-2026-launches",
+      "summary": "Steam Replay 2026 statistics feature is now available",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-15T23:01:41.421510+00:00"
     }
   ],
   "reminded_events": {
@@ -3227,38 +3235,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T23:43:30+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "gta",
-        "halifax",
-        "in",
-        "kill",
-        "or",
-        "spare",
-        "you"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-13T23:00:05+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "balsero",
-        "code",
-        "drug",
-        "find",
-        "gta",
-        "kitty",
-        "lab",
-        "labs",
-        "litter",
-        "locations",
-        "north"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-13T23:00:53+00:00"
     },
     {
       "tokens": [
@@ -6680,19 +6656,6 @@
     {
       "tokens": [
         "2",
-        "getting",
-        "hit",
-        "in",
-        "is",
-        "run",
-        "simpsons"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-13T23:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
         "fortnite",
         "winterfest"
       ],
@@ -6862,7 +6825,33 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-15T22:22:32+00:00"
+    },
+    {
+      "tokens": [
+        "battle",
+        "developer",
+        "down",
+        "grid",
+        "nway",
+        "power",
+        "rangers",
+        "shuts"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-15T01:05:00+00:00"
+    },
+    {
+      "tokens": [
+        "available",
+        "com",
+        "is",
+        "replay",
+        "steampowered",
+        "store"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-15T22:50:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T22:31:03.271953+00:00"
+  "updated_utc": "2026-12-15T23:01:41.834722+00:00"
 }
