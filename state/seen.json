@@ -1,5 +1,7 @@
 {
   "seen": {
+    "ef4556061c715eb830e9": "2026-12-15T09:28:20+00:00",
+    "c7e30254192cbdc4330f": "2026-12-15T09:10:37+00:00",
     "9b367f5c72a28452468e": "2026-12-15T08:49:20+00:00",
     "1b6d1c6e2e22dffdcf4c": "2026-12-15T08:46:40+00:00",
     "74c49dcf6973147f4478": "2026-12-15T08:00:13+00:00",
@@ -2956,6 +2958,12 @@
       "summary": "Microsoft removing legacy BIOS support in Windows 11 27H2",
       "source": "Bluesky: Tom Warren",
       "sent_utc": "2026-12-15T06:30:54.196626+00:00"
+    },
+    {
+      "topic": "saros-ps5-sales-500k-8-months",
+      "summary": "PS5 exclusive Saros estimated to sell 556k copies in eight months",
+      "source": "MP1st",
+      "sent_utc": "2026-12-15T09:31:43.329082+00:00"
     }
   ],
   "reminded_events": {
@@ -2966,48 +2974,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "280",
-        "grizzly",
-        "ii",
-        "noctua",
-        "pro",
-        "thermal",
-        "wired",
-        "wireview"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-13T09:23:42+00:00"
-    },
-    {
-      "tokens": [
-        "godlike",
-        "guys",
-        "interview",
-        "keep",
-        "pubg",
-        "surprising",
-        "we",
-        "you"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-13T09:30:19+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "achievement",
-        "bans",
-        "face",
-        "gta",
-        "name",
-        "players",
-        "vulgar"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-13T09:29:42+00:00"
-    },
     {
       "tokens": [
         "1281",
@@ -5940,7 +5906,42 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-15T08:49:20+00:00"
+    },
+    {
+      "tokens": [
+        "copies",
+        "despite",
+        "eight",
+        "exclusive",
+        "half",
+        "in",
+        "just",
+        "million",
+        "months",
+        "saros",
+        "sold"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-15T09:10:37+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "able",
+        "as",
+        "back",
+        "be",
+        "but",
+        "doesn",
+        "geralt",
+        "going",
+        "him",
+        "in",
+        "mean"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-15T09:28:20+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T09:01:12.369098+00:00"
+  "updated_utc": "2026-12-15T09:31:43.749735+00:00"
 }
