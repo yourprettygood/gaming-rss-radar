@@ -1,9 +1,30 @@
 {
   "seen": {
+    "d99644d8757828ef0683": "2026-12-15T14:29:30+00:00",
+    "3730f562ca4cd9e7ad58": "2026-12-15T14:28:00+00:00",
+    "ffec8dd271424c7f3eee": "2026-12-15T14:26:37+00:00",
+    "1d1dfd50cf13ec70c96f": "2026-12-15T14:23:00+00:00",
+    "7b445797a2bb32697eef": "2026-12-15T14:21:20+00:00",
+    "c1cc927665a2e752df69": "2026-12-15T14:21:00+00:00",
+    "b3a61069c44f438bdea5": "2026-12-15T14:15:29+00:00",
+    "74e297d7ff738b9d170c": "2026-12-15T14:15:09+00:00",
+    "5bc0f3850c4e2f9da138": "2026-12-15T14:15:00+00:00",
+    "e5a76f9221b4ac3d6632": "2026-12-15T14:11:42+00:00",
+    "01368cedd0ffff271452": "2026-12-15T14:08:33+00:00",
+    "89e50d471b19fa4e2339": "2026-12-15T14:08:00+00:00",
+    "96ead7bdef2e2e4bc762": "2026-12-15T14:07:20+00:00",
+    "9b11ad2803b92a29181a": "2026-12-15T14:03:01+00:00",
+    "1c1ae2db884df272b708": "2026-12-15T14:03:00+00:00",
+    "6425a502fc67abba7ce3": "2026-12-15T14:00:38+00:00",
+    "0aa0dea85ad320032916": "2026-12-15T14:00:27+00:00",
+    "e29faa91c8386fe11b4f": "2026-12-15T14:00:15+00:00",
+    "9210b2f20739029927b0": "2026-12-15T14:00:11+00:00",
+    "0f5adaba329b26670f1e": "2026-12-15T14:00:00+00:00",
     "bfc46d5914dfbd171598": "2026-12-15T13:59:00+00:00",
     "4ef6741caa1f51f4d873": "2026-12-15T13:53:49+00:00",
     "a9d36d41acf56d025985": "2026-12-15T13:53:00+00:00",
     "993a7f07ddd14b91d599": "2026-12-15T13:52:00+00:00",
+    "07bb68d52ffd19385455": "2026-12-15T13:52:00+00:00",
     "b8602501283ba980f256": "2026-12-15T13:39:46+00:00",
     "0066c168c9b776bfaf72": "2026-12-15T13:29:00+00:00",
     "f94165ba6b274805ca63": "2026-12-15T13:26:00+00:00",
@@ -3070,6 +3091,18 @@
       "summary": "Open-IOV-RS enables unofficial vGPU support for GeForce cards",
       "source": "VideoCardz",
       "sent_utc": "2026-12-15T14:01:44.815400+00:00"
+    },
+    {
+      "topic": "the-elder-scrolls-vi-seamless-loading-screens-creation-engine-3",
+      "summary": "TES6 aims for seamless loading with Creation Engine 3",
+      "source": "MP1st",
+      "sent_utc": "2026-12-15T14:31:56.895346+00:00"
+    },
+    {
+      "topic": "gta-6-leviathan-sea-monster-easter-egg",
+      "summary": "GTA 6 Leviathan sea monster Easter egg guide",
+      "source": "VGC",
+      "sent_utc": "2026-12-15T14:31:56.895346+00:00"
     }
   ],
   "reminded_events": {
@@ -3080,42 +3113,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "2006",
-        "alongside",
-        "beta",
-        "early",
-        "half",
-        "leaks",
-        "life",
-        "maps",
-        "original",
-        "portal",
-        "valve"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-13T14:08:08+00:00"
-    },
-    {
-      "tokens": [
-        "blade",
-        "close",
-        "defying",
-        "eye",
-        "fans",
-        "fate",
-        "keep",
-        "on",
-        "stellar",
-        "to",
-        "vindictus",
-        "want"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-13T14:30:00+00:00"
-    },
     {
       "tokens": [
         "9050",
@@ -6363,7 +6360,179 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-15T13:52:00+00:00"
+    },
+    {
+      "tokens": [
+        "delicious",
+        "donkey",
+        "impossible",
+        "kong",
+        "lair",
+        "laylee",
+        "mix",
+        "of",
+        "review",
+        "yooka",
+        "zelda"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-15T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "dlc",
+        "flags",
+        "reanimal",
+        "red"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-15T14:00:15+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "5",
+        "today",
+        "update",
+        "ver"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-15T14:00:27+00:00"
+    },
+    {
+      "tokens": [
+        "atomic",
+        "cube",
+        "heart",
+        "tga26"
+      ],
+      "source": "YouTube: NVIDIA GeForce",
+      "first_seen_utc": "2026-12-15T14:00:38+00:00"
+    },
+    {
+      "tokens": [
+        "102",
+        "138m",
+        "attracts",
+        "daus",
+        "gamefam",
+        "in",
+        "roblox",
+        "three",
+        "up",
+        "years"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-15T14:07:20+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "abyss",
+        "of",
+        "reprise",
+        "tales",
+        "to",
+        "untold"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-15T14:08:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "30",
+        "consoles",
+        "dawn",
+        "fps",
+        "locked",
+        "on",
+        "pro",
+        "to",
+        "until"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-15T14:11:42+00:00"
+    },
+    {
+      "tokens": [
+        "17",
+        "alongside",
+        "attic",
+        "dlc",
+        "trials",
+        "wheelmates"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-15T14:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "date",
+        "wheelmates"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-15T14:15:09+00:00"
+    },
+    {
+      "tokens": [
+        "final",
+        "survivors",
+        "update",
+        "vampire"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-15T14:23:00+00:00"
+    },
+    {
+      "tokens": [
+        "elder",
+        "loading",
+        "make",
+        "screens",
+        "scrolls",
+        "seamless",
+        "transitions",
+        "unnoticeable",
+        "vi",
+        "virtually"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-15T14:26:37+00:00"
+    },
+    {
+      "tokens": [
+        "00",
+        "1",
+        "17",
+        "6",
+        "9",
+        "artplay",
+        "at",
+        "bloodstained",
+        "characters",
+        "engagement",
+        "episode",
+        "on"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-15T14:28:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "easter",
+        "egg",
+        "gta",
+        "leviathan",
+        "monster",
+        "roar",
+        "sea",
+        "walkthrough"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-15T14:29:30+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T14:01:45.287133+00:00"
+  "updated_utc": "2026-12-15T14:31:57.574071+00:00"
 }
