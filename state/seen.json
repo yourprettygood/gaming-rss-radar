@@ -1,5 +1,7 @@
 {
   "seen": {
+    "0fc122c4330b9e6adbda": "2026-12-15T09:48:44+00:00",
+    "283581160521d74504aa": "2026-12-15T09:45:00+00:00",
     "ef4556061c715eb830e9": "2026-12-15T09:28:20+00:00",
     "c7e30254192cbdc4330f": "2026-12-15T09:10:37+00:00",
     "9b367f5c72a28452468e": "2026-12-15T08:49:20+00:00",
@@ -2976,35 +2978,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "1281",
-        "13",
-        "answers",
-        "connections",
-        "hints",
-        "nyt",
-        "sunday",
-        "today"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-13T09:43:23+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "art",
-        "best",
-        "box",
-        "is",
-        "poll",
-        "red",
-        "steel",
-        "which"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-13T10:00:00+00:00"
-    },
-    {
-      "tokens": [
         "8000",
         "chipset",
         "ddr5",
@@ -5941,7 +5914,34 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-15T09:28:20+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "except",
+        "on",
+        "platforms",
+        "stage",
+        "tour",
+        "updated"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-15T09:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "appears",
+        "crack",
+        "down",
+        "eshop",
+        "on",
+        "shovelware",
+        "starting",
+        "to"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-15T09:48:44+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T09:31:43.749735+00:00"
+  "updated_utc": "2026-12-15T10:01:22.333215+00:00"
 }
