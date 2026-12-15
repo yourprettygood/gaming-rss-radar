@@ -1,6 +1,15 @@
 {
   "seen": {
+    "02eaf2ffe593ff95b411": "2026-12-15T15:15:10+00:00",
+    "342b722648baf6d47d2f": "2026-12-15T15:11:05+00:00",
+    "eba15897b5f61055b40c": "2026-12-15T15:05:00+00:00",
+    "7c10e9f4df6a5f92d905": "2026-12-15T15:04:50+00:00",
+    "b3bb6ae0b55496960dfc": "2026-12-15T15:00:44+00:00",
+    "007d3d9ba997d3c9460f": "2026-12-15T15:00:25+00:00",
+    "4913abca5da7ae6825a4": "2026-12-15T15:00:21+00:00",
     "96786fc7543608814662": "2026-12-15T15:00:00+00:00",
+    "d8e1674cad3c65fd702e": "2026-12-15T15:00:00+00:00",
+    "4151df36aa00c57debf3": "2026-12-15T14:58:59+00:00",
     "0fcc20a7d03aef292665": "2026-12-15T14:49:11+00:00",
     "e2b266ee08babe1baa99": "2026-12-15T14:49:00+00:00",
     "6100bfa590960c70e590": "2026-12-15T14:47:58+00:00",
@@ -3121,6 +3130,18 @@
       "summary": "Escape from Tarkov season two winter update coming next week",
       "source": "Insider Gaming",
       "sent_utc": "2026-12-15T15:01:36.260028+00:00"
+    },
+    {
+      "topic": "oblivion-remastered-pc-modders-performance-fix-digital-foundry",
+      "summary": "Digital Foundry tests Oblivion Remastered mod performance improvements",
+      "source": "YouTube: Digital Foundry",
+      "sent_utc": "2026-12-15T15:31:27.289685+00:00"
+    },
+    {
+      "topic": "nvidia-shield-2-leaks-youtube-code-android-16",
+      "summary": "NVIDIA Shield 2 spotted in code with Android 16",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-15T15:31:27.289685+00:00"
     }
   ],
   "reminded_events": {
@@ -3131,23 +3152,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "9050",
-        "fan",
-        "in",
-        "japan",
-        "low",
-        "powercolor",
-        "profile",
-        "radeon",
-        "rx",
-        "showcased",
-        "triple"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-13T15:26:01+00:00"
-    },
     {
       "tokens": [
         "approach",
@@ -6677,7 +6681,122 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-15T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "15",
+        "balancing",
+        "fixes",
+        "on",
+        "operator",
+        "rainbow",
+        "released",
+        "siege",
+        "six",
+        "update",
+        "y11s4"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-15T14:58:59+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "extra",
+        "plus",
+        "ps",
+        "removals"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-15T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "fixed",
+        "improved",
+        "less",
+        "modders",
+        "oblivion",
+        "perf",
+        "remastered",
+        "stutter"
+      ],
+      "source": "YouTube: Digital Foundry",
+      "first_seen_utc": "2026-12-15T15:00:21+00:00"
+    },
+    {
+      "tokens": [
+        "arisen",
+        "force",
+        "vonimir"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-15T15:00:25+00:00"
+    },
+    {
+      "tokens": [
+        "16",
+        "2",
+        "4gb",
+        "android",
+        "appears",
+        "code",
+        "in",
+        "nvidia",
+        "ram",
+        "shield",
+        "youtube"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-15T15:00:44+00:00"
+    },
+    {
+      "tokens": [
+        "18",
+        "2",
+        "co",
+        "one",
+        "op",
+        "platformer",
+        "whisk"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-15T15:04:50+00:00"
+    },
+    {
+      "tokens": [
+        "1000",
+        "6",
+        "bike",
+        "fastest",
+        "gta",
+        "location",
+        "motorcycle",
+        "nagasaki",
+        "sfb"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-15T15:11:05+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "15",
+        "2",
+        "5",
+        "fixes",
+        "goes",
+        "hell",
+        "hotfix",
+        "in",
+        "live",
+        "no",
+        "room"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-15T15:15:10+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T15:01:36.810101+00:00"
+  "updated_utc": "2026-12-15T15:31:27.759358+00:00"
 }
