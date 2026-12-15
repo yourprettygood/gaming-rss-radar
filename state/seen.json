@@ -1,11 +1,22 @@
 {
   "seen": {
+    "d088c8a3542e0c8e8e07": "2026-12-15T17:27:33+00:00",
+    "fddcb964901c919b8071": "2026-12-15T17:24:05+00:00",
+    "b801e923a2235e6aee90": "2026-12-15T17:22:29+00:00",
+    "b9e7605966a2e0d554d4": "2026-12-15T17:22:00+00:00",
+    "638ae0e4e313c3f9d383": "2026-12-15T17:12:00+00:00",
+    "0aa48ad8449033438c51": "2026-12-15T17:04:03+00:00",
+    "de80e38ffeaf253311fd": "2026-12-15T17:00:33+00:00",
     "36cdb6197e3d9d397dd7": "2026-12-15T17:00:30+00:00",
+    "95a45d3aa79657d51fc0": "2026-12-15T17:00:24+00:00",
+    "f3fff717745b7a3eabb0": "2026-12-15T17:00:02+00:00",
     "c21e44d0cb56b2ff9ecd": "2026-12-15T17:00:00+00:00",
+    "02e2f73078d6270bd779": "2026-12-15T17:00:00+00:00",
     "bcd52af83da7dadff127": "2026-12-15T16:45:21+00:00",
     "543699f2779c329d459f": "2026-12-15T16:45:00+00:00",
     "e0916f044762791feff0": "2026-12-15T16:36:23+00:00",
     "d1d8da349905687fd03b": "2026-12-15T16:36:00+00:00",
+    "824e51d9c55d25507647": "2026-12-15T16:33:01+00:00",
     "289639521f16002dfd74": "2026-12-15T16:30:00+00:00",
     "bb95e1bcb6ed00d892d0": "2026-12-15T16:17:27+00:00",
     "43d1ee6a190f19b52e49": "2026-12-15T16:14:11+00:00",
@@ -27,6 +38,7 @@
     "4913abca5da7ae6825a4": "2026-12-15T15:00:21+00:00",
     "96786fc7543608814662": "2026-12-15T15:00:00+00:00",
     "d8e1674cad3c65fd702e": "2026-12-15T15:00:00+00:00",
+    "e1a8fad0c2891f79e815": "2026-12-15T15:00:00+00:00",
     "4151df36aa00c57debf3": "2026-12-15T14:58:59+00:00",
     "0fcc20a7d03aef292665": "2026-12-15T14:49:11+00:00",
     "2c161483fd747e665dee": "2026-12-15T14:49:11+00:00",
@@ -3179,6 +3191,12 @@
       "summary": "No Nintendo titles nominated for GOTY at NY Game Awards",
       "source": "Nintendo Life",
       "sent_utc": "2026-12-15T17:02:04.981720+00:00"
+    },
+    {
+      "topic": "amd-radeon-bios-security-flaws-unpatched",
+      "summary": "AMD details Radeon BIOS flaws, leaves older cards unpatched",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-15T17:31:01.653575+00:00"
     }
   ],
   "reminded_events": {
@@ -3189,40 +3207,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "airport",
-        "gta",
-        "life",
-        "players",
-        "real",
-        "referenced",
-        "rockstar",
-        "shooting",
-        "think",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-13T17:11:19+00:00"
-    },
-    {
-      "tokens": [
-        "100",
-        "6",
-        "as",
-        "boss",
-        "couldn",
-        "everything",
-        "explore",
-        "frustrated",
-        "gta",
-        "he",
-        "hours",
-        "left"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-13T17:19:52+00:00"
-    },
     {
       "tokens": [
         "achievements",
@@ -6909,7 +6893,139 @@
       ],
       "source": "GamesIndustry.biz",
       "first_seen_utc": "2026-12-15T17:00:30+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "7000",
+        "amd",
+        "bios",
+        "finally",
+        "flaws",
+        "leaves",
+        "radeon",
+        "rdna",
+        "rx",
+        "security"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-15T16:33:01+00:00"
+    },
+    {
+      "tokens": [
+        "big",
+        "can",
+        "hypes",
+        "in",
+        "plus",
+        "ps",
+        "sony",
+        "subscribers",
+        "to",
+        "wait",
+        "we",
+        "what"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-15T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "blog",
+        "friends",
+        "greetings",
+        "seasons"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-15T17:00:24+00:00"
+    },
+    {
+      "tokens": [
+        "date",
+        "warhounds"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-15T17:00:33+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "best",
+        "cash",
+        "early",
+        "easy",
+        "explained",
+        "fast",
+        "gta",
+        "in",
+        "locations",
+        "making",
+        "money"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-15T17:04:03+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "aims",
+        "an",
+        "app",
+        "back",
+        "belfiore",
+        "exec",
+        "experimental",
+        "former",
+        "galileo",
+        "his",
+        "is"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-15T17:12:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "best",
+        "ending",
+        "endings",
+        "explained",
+        "gta",
+        "how",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-15T17:22:29+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "auto",
+        "grand",
+        "gta",
+        "how",
+        "in",
+        "theft",
+        "to",
+        "whistle"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-15T17:24:05+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "biker",
+        "code",
+        "gta",
+        "hideout",
+        "location",
+        "safe"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-15T17:27:33+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T17:02:11.915187+00:00"
+  "updated_utc": "2026-12-15T17:31:02.088433+00:00"
 }
