@@ -1,5 +1,7 @@
 {
   "seen": {
+    "74c49dcf6973147f4478": "2026-12-15T08:00:13+00:00",
+    "ced3acdb3b0c40a13bcd": "2026-12-15T07:44:13+00:00",
     "697fcb7a680daef2ef57": "2026-12-15T06:16:00+00:00",
     "e5caa307391d157dcc6d": "2026-12-15T06:09:00+00:00",
     "45b57463323677d94bb2": "2026-12-15T04:30:00+00:00",
@@ -4855,19 +4857,6 @@
     },
     {
       "tokens": [
-        "kingdoms",
-        "koei",
-        "of",
-        "romance",
-        "tecmo",
-        "three",
-        "xv"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-13T08:00:00+00:00"
-    },
-    {
-      "tokens": [
         "100",
         "4",
         "director",
@@ -5917,7 +5906,33 @@
       ],
       "source": "Bluesky: Wario64",
       "first_seen_utc": "2026-12-15T06:16:00+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "bios",
+        "boot",
+        "in",
+        "legacy",
+        "microsoft",
+        "remove",
+        "support",
+        "to",
+        "windows"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-15T07:44:13+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "nile",
+        "of",
+        "warriors"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-15T08:00:13+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T06:30:54.588361+00:00"
+  "updated_utc": "2026-12-15T08:31:23.031222+00:00"
 }
