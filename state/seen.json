@@ -1,6 +1,12 @@
 {
   "seen": {
+    "d59604734fae01288588": "2026-12-15T12:27:59+00:00",
+    "9586ff65e587fca1a5c2": "2026-12-15T12:26:00+00:00",
+    "4f0d9a54e85b9298e868": "2026-12-15T12:19:54+00:00",
+    "93702109a82feca282d8": "2026-12-15T12:13:34+00:00",
+    "2f65b5500a552af0765b": "2026-12-15T12:00:35+00:00",
     "7e4e619dea2f4e5aec1c": "2026-12-15T12:00:00+00:00",
+    "3349195edfa38f4a7aff": "2026-12-15T12:00:00+00:00",
     "bb64936737c5bc0b7cf0": "2026-12-15T11:44:43+00:00",
     "b7e420c17b2c67e1049a": "2026-12-15T11:30:10+00:00",
     "e3bf9a783065e12a4458": "2026-12-15T11:28:50+00:00",
@@ -3008,6 +3014,12 @@
       "summary": "Epic Games CCO claims GTA 6 features within AI reach",
       "source": "Eurogamer",
       "sent_utc": "2026-12-15T11:31:33.251528+00:00"
+    },
+    {
+      "topic": "fromsoftware-duskbloods-switch-2-emulator-pc-4k",
+      "summary": "PC players run The Duskbloods Switch 2 test via emulators",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-15T12:31:50.400084+00:00"
     }
   ],
   "reminded_events": {
@@ -6117,7 +6129,76 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-15T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "5",
+        "despite",
+        "detective",
+        "duo",
+        "layton",
+        "level",
+        "of",
+        "professor",
+        "return",
+        "review",
+        "solid"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-15T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "astro",
+        "at",
+        "back",
+        "bot",
+        "catalog",
+        "in",
+        "joins",
+        "plus",
+        "today",
+        "we"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-15T12:00:35+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "can",
+        "imperfect",
+        "interview",
+        "navi",
+        "pgc",
+        "still",
+        "structure",
+        "together",
+        "we"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-15T12:13:34+00:00"
+    },
+    {
+      "tokens": [
+        "4k",
+        "60",
+        "at",
+        "can",
+        "dlss",
+        "duskbloods",
+        "fps",
+        "fromsoftware",
+        "network",
+        "nvidia",
+        "on",
+        "play"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-15T12:19:54+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T12:01:58.032724+00:00"
+  "updated_utc": "2026-12-15T12:31:50.916751+00:00"
 }
