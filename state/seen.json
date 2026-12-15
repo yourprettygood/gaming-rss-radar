@@ -1,5 +1,8 @@
 {
   "seen": {
+    "8fcbd2ff8261e9ee46e9": "2026-12-15T16:14:00+00:00",
+    "fbabd312da7aa5fc211e": "2026-12-15T16:12:12+00:00",
+    "7330841e5bf0f83e5b79": "2026-12-15T16:02:00+00:00",
     "aa072bea99db2183bb74": "2026-12-15T15:55:57+00:00",
     "26b6550239b0c5e1a97a": "2026-12-15T15:34:34+00:00",
     "e9d404ded8e3d78da1e7": "2026-12-15T15:33:26+00:00",
@@ -2781,12 +2784,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "valorant-extraction-shooter-exclusive-details",
-      "summary": "Riot Games is reportedly developing a VALORANT extraction shooter",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-12T16:30:58.117145+00:00"
-    },
-    {
       "topic": "gta-6-unofficial-pc-port-completed",
       "summary": "Unofficial PC ports of GTA 6 finished by players",
       "source": "VideoCardz",
@@ -3145,6 +3142,24 @@
       "summary": "NVIDIA Shield 2 spotted in code with Android 16",
       "source": "VideoCardz",
       "sent_utc": "2026-12-15T15:31:27.289685+00:00"
+    },
+    {
+      "topic": "8fcbd2ff8261e9ee46e9",
+      "summary": "Tainted Grail: A King Foretold announced for PS5, Xbox Series, and PC https://www.gematsu.",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-15T16:31:00.834667+00:00"
+    },
+    {
+      "topic": "fbabd312da7aa5fc211e",
+      "summary": "GPD WIN Mini Ultra + RTX 5080! How Fast Is USB 4 V2 eGPU Gaming?",
+      "source": "YouTube: The Game Awards",
+      "sent_utc": "2026-12-15T16:31:00.834667+00:00"
+    },
+    {
+      "topic": "7330841e5bf0f83e5b79",
+      "summary": "Monster Jam Mania announced for PS5, Xbox Series, Switch 2, Switch, and PC https://www.gem",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-15T16:31:00.834667+00:00"
     }
   ],
   "reminded_events": {
@@ -3155,34 +3170,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "029",
-        "25",
-        "big",
-        "df",
-        "every",
-        "og",
-        "retro",
-        "super",
-        "tested"
-      ],
-      "source": "YouTube: Digital Foundry",
-      "first_seen_utc": "2026-12-13T16:02:51+00:00"
-    },
-    {
-      "tokens": [
-        "anbernic",
-        "dds",
-        "dual",
-        "handheld",
-        "rg",
-        "screen",
-        "snapdragon"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-13T16:12:24+00:00"
-    },
     {
       "tokens": [
         "but",
@@ -6809,7 +6796,73 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-15T15:34:34+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "goty",
+        "no",
+        "nominations",
+        "there",
+        "year",
+        "york"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-15T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "jam",
+        "mania",
+        "monster"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-15T16:00:15+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "5080",
+        "egpu",
+        "fast",
+        "gpd",
+        "how",
+        "is",
+        "mini",
+        "rtx",
+        "ultra",
+        "usb",
+        "v2"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-15T16:12:12+00:00"
+    },
+    {
+      "tokens": [
+        "foretold",
+        "grail",
+        "king",
+        "tainted"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-15T16:14:00+00:00"
+    },
+    {
+      "tokens": [
+        "008",
+        "1",
+        "15",
+        "2",
+        "blood",
+        "dawnwalker",
+        "hotfix",
+        "of",
+        "on",
+        "version"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-15T16:17:27+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T16:01:42.107912+00:00"
+  "updated_utc": "2026-12-15T16:31:01.249660+00:00"
 }
