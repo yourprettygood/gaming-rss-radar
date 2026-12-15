@@ -1,5 +1,13 @@
 {
   "seen": {
+    "580461ec3559dcc2e8d7": "2026-12-15T12:51:30+00:00",
+    "61b55594ed2efbd90dca": "2026-12-15T12:44:47+00:00",
+    "8d5ceed6a5c1dedf7004": "2026-12-15T12:44:15+00:00",
+    "348bb5c226bee1072789": "2026-12-15T12:38:00+00:00",
+    "eee88b45786b40546ebe": "2026-12-15T12:37:00+00:00",
+    "8eaff83eba6b6ae3ce47": "2026-12-15T12:37:00+00:00",
+    "932940aa00120c9cd973": "2026-12-15T12:32:14+00:00",
+    "1f02957729d1f2db7ebd": "2026-12-15T12:30:00+00:00",
     "d59604734fae01288588": "2026-12-15T12:27:59+00:00",
     "9586ff65e587fca1a5c2": "2026-12-15T12:26:00+00:00",
     "4f0d9a54e85b9298e868": "2026-12-15T12:19:54+00:00",
@@ -16,6 +24,7 @@
     "65e12c1e74c544770cb1": "2026-12-15T11:06:00+00:00",
     "348dc3e81f67de790dce": "2026-12-15T11:01:00+00:00",
     "d9e993feed11a7954061": "2026-12-15T11:00:58+00:00",
+    "e4d3c8e3b1e03b2424e7": "2026-12-15T11:00:17+00:00",
     "dfac526188c8044f23ef": "2026-12-15T10:54:33+00:00",
     "5d339cb4077d72984ed1": "2026-12-15T10:52:20+00:00",
     "197d35b96cd7ca848dd7": "2026-12-15T10:33:41+00:00",
@@ -28,6 +37,8 @@
     "283581160521d74504aa": "2026-12-15T09:45:00+00:00",
     "ef4556061c715eb830e9": "2026-12-15T09:28:20+00:00",
     "c7e30254192cbdc4330f": "2026-12-15T09:10:37+00:00",
+    "02fc7cb00b248714cc7b": "2026-12-15T09:05:10+00:00",
+    "4a7df5e893137a2383b8": "2026-12-15T09:00:53+00:00",
     "9b367f5c72a28452468e": "2026-12-15T08:49:20+00:00",
     "1b6d1c6e2e22dffdcf4c": "2026-12-15T08:46:40+00:00",
     "74c49dcf6973147f4478": "2026-12-15T08:00:13+00:00",
@@ -3020,6 +3031,24 @@
       "summary": "PC players run The Duskbloods Switch 2 test via emulators",
       "source": "DSOGaming",
       "sent_utc": "2026-12-15T12:31:50.400084+00:00"
+    },
+    {
+      "topic": "until-dawn-2-ps5-pro-30fps-lock",
+      "summary": "Until Dawn 2 locked to 30fps on PS5 consoles",
+      "source": "Push Square",
+      "sent_utc": "2026-12-15T13:01:12.100755+00:00"
+    },
+    {
+      "topic": "wow-executive-producer-ends-8-week-patch-cadence",
+      "summary": "WoW ends 8-week patch cycle due to bugs",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-15T13:01:12.100755+00:00"
+    },
+    {
+      "topic": "vramshare-nvidia-amd-vram-pooling",
+      "summary": "VRAMShare enables cross-vendor GPU memory pooling",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-15T13:01:12.100755+00:00"
     }
   ],
   "reminded_events": {
@@ -3030,24 +3059,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "12v",
-        "2",
-        "6",
-        "cable",
-        "current",
-        "grizzly",
-        "imbalance",
-        "reduce",
-        "tester",
-        "thermal",
-        "to",
-        "unveils"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-13T12:49:25+00:00"
-    },
     {
       "tokens": [
         "back",
@@ -6198,7 +6209,124 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-15T12:19:54+00:00"
+    },
+    {
+      "tokens": [
+        "blades",
+        "momohime",
+        "muramasa",
+        "of",
+        "revenant",
+        "tale"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-15T09:00:53+00:00"
+    },
+    {
+      "tokens": [
+        "28",
+        "hyperdelicious",
+        "mago"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-15T09:05:10+00:00"
+    },
+    {
+      "tokens": [
+        "demon",
+        "in",
+        "kengeki",
+        "kimetsu",
+        "mobile",
+        "no",
+        "slayer",
+        "yaiba"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-15T11:00:17+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "30fps",
+        "base",
+        "dawn",
+        "is",
+        "on",
+        "only",
+        "pro",
+        "until"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-15T12:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "amd",
+        "directly",
+        "geforce",
+        "gpus",
+        "lets",
+        "nvidia",
+        "radeon",
+        "share",
+        "vram",
+        "vramshare"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-15T12:32:14+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "dlc",
+        "dogs",
+        "fallout",
+        "mod",
+        "robot",
+        "settlement",
+        "sized",
+        "synths",
+        "talking",
+        "upgrades"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-15T12:44:15+00:00"
+    },
+    {
+      "tokens": [
+        "avengers",
+        "call",
+        "critics",
+        "doomsday",
+        "in",
+        "it",
+        "mcu",
+        "movie",
+        "reviews",
+        "worst"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-15T12:44:47+00:00"
+    },
+    {
+      "tokens": [
+        "cadence",
+        "change",
+        "disastrous",
+        "eight",
+        "executive",
+        "got",
+        "his",
+        "is",
+        "just",
+        "kill",
+        "major",
+        "of"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-15T12:51:30+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T12:31:50.916751+00:00"
+  "updated_utc": "2026-12-15T13:01:12.735501+00:00"
 }
