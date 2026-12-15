@@ -1,5 +1,6 @@
 {
   "seen": {
+    "fe399d4c8b84470cff4d": "2026-12-15T19:42:50+00:00",
     "2ab256c4738fbd240cae": "2026-12-15T19:13:52+00:00",
     "562d8dbc87e0133fa0cb": "2026-12-15T18:28:00+00:00",
     "995d0838d2e4caa8b889": "2026-12-15T18:13:10+00:00",
@@ -3217,19 +3218,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "champions",
-        "crowned",
-        "fallen",
-        "furia",
-        "major",
-        "pgl",
-        "singapore"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-13T19:43:30+00:00"
-    },
-    {
-      "tokens": [
         "4",
         "access",
         "early",
@@ -3435,19 +3423,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-13T23:43:30+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "gta",
-        "hidden",
-        "in",
-        "missions",
-        "paranormal",
-        "secret"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-13T20:00:06+00:00"
     },
     {
       "tokens": [
@@ -6977,7 +6952,18 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-15T19:13:52+00:00"
+    },
+    {
+      "tokens": [
+        "1047",
+        "addresses",
+        "failures",
+        "multiple",
+        "promises"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-15T19:42:50+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T19:31:22.844684+00:00"
+  "updated_utc": "2026-12-15T20:01:11.017886+00:00"
 }
