@@ -1,8 +1,20 @@
 {
   "seen": {
+    "36cdb6197e3d9d397dd7": "2026-12-15T17:00:30+00:00",
+    "c21e44d0cb56b2ff9ecd": "2026-12-15T17:00:00+00:00",
+    "bcd52af83da7dadff127": "2026-12-15T16:45:21+00:00",
+    "543699f2779c329d459f": "2026-12-15T16:45:00+00:00",
+    "e0916f044762791feff0": "2026-12-15T16:36:23+00:00",
+    "d1d8da349905687fd03b": "2026-12-15T16:36:00+00:00",
+    "289639521f16002dfd74": "2026-12-15T16:30:00+00:00",
+    "bb95e1bcb6ed00d892d0": "2026-12-15T16:17:27+00:00",
+    "43d1ee6a190f19b52e49": "2026-12-15T16:14:11+00:00",
     "8fcbd2ff8261e9ee46e9": "2026-12-15T16:14:00+00:00",
     "fbabd312da7aa5fc211e": "2026-12-15T16:12:12+00:00",
+    "2f361fac9884e36986e4": "2026-12-15T16:02:33+00:00",
     "7330841e5bf0f83e5b79": "2026-12-15T16:02:00+00:00",
+    "7ed80e3916bdcf88f426": "2026-12-15T16:00:15+00:00",
+    "edd5591b8aaa2c84fa5c": "2026-12-15T16:00:00+00:00",
     "aa072bea99db2183bb74": "2026-12-15T15:55:57+00:00",
     "26b6550239b0c5e1a97a": "2026-12-15T15:34:34+00:00",
     "e9d404ded8e3d78da1e7": "2026-12-15T15:33:26+00:00",
@@ -17,6 +29,7 @@
     "d8e1674cad3c65fd702e": "2026-12-15T15:00:00+00:00",
     "4151df36aa00c57debf3": "2026-12-15T14:58:59+00:00",
     "0fcc20a7d03aef292665": "2026-12-15T14:49:11+00:00",
+    "2c161483fd747e665dee": "2026-12-15T14:49:11+00:00",
     "e2b266ee08babe1baa99": "2026-12-15T14:49:00+00:00",
     "6100bfa590960c70e590": "2026-12-15T14:47:58+00:00",
     "d3ab6795d32c2ae74edc": "2026-12-15T14:45:27+00:00",
@@ -2784,12 +2797,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-unofficial-pc-port-completed",
-      "summary": "Unofficial PC ports of GTA 6 finished by players",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-12T17:01:59.624023+00:00"
-    },
-    {
       "topic": "halo-campaign-evolved-firefight-update-ps5",
       "summary": "Halo Campaign Evolved gets free Firefight update trailer on PS5",
       "source": "YouTube: PlayStation",
@@ -3160,6 +3167,18 @@
       "summary": "Monster Jam Mania announced for PS5, Xbox Series, Switch 2, Switch, and PC https://www.gem",
       "source": "Bluesky: Gematsu",
       "sent_utc": "2026-12-15T16:31:00.834667+00:00"
+    },
+    {
+      "topic": "ubisoft-creative-house-leadership-shakeup",
+      "summary": "Ubisoft completes Creative House leadership restructure with Roger Collum",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-15T17:02:04.981720+00:00"
+    },
+    {
+      "topic": "nintendo-ny-game-awards-snub",
+      "summary": "No Nintendo titles nominated for GOTY at NY Game Awards",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-15T17:02:04.981720+00:00"
     }
   ],
   "reminded_events": {
@@ -3170,53 +3189,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "but",
-        "fair",
-        "gta",
-        "highest",
-        "is",
-        "longer",
-        "no",
-        "rated",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-13T16:48:56+00:00"
-    },
-    {
-      "tokens": [
-        "alienware",
-        "ces",
-        "intel",
-        "lake",
-        "laptop",
-        "nova",
-        "of",
-        "slim",
-        "teases",
-        "ultra"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-13T16:49:17+00:00"
-    },
-    {
-      "tokens": [
-        "an",
-        "at",
-        "audience",
-        "found",
-        "french",
-        "gta",
-        "home",
-        "retirement",
-        "unexpected",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-13T16:56:02+00:00"
-    },
     {
       "tokens": [
         "airport",
@@ -6862,7 +6834,82 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-15T16:17:27+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "cards",
+        "collectible",
+        "exploit",
+        "gta",
+        "is",
+        "looking",
+        "search",
+        "simple"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-15T16:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "28",
+        "9th",
+        "dragon"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-15T16:36:00+00:00"
+    },
+    {
+      "tokens": [
+        "beyond",
+        "boss",
+        "division",
+        "evil",
+        "good",
+        "hires",
+        "of",
+        "persia",
+        "prince",
+        "rayman",
+        "total",
+        "ubisoft"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-15T16:45:21+00:00"
+    },
+    {
+      "tokens": [
+        "day",
+        "endless",
+        "every",
+        "explore",
+        "introducing",
+        "to",
+        "topics",
+        "trivia",
+        "you"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-15T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "appoints",
+        "as",
+        "collum",
+        "completing",
+        "creative",
+        "general",
+        "house",
+        "leadership",
+        "lineup",
+        "manager",
+        "of"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-15T17:00:30+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T16:31:01.249660+00:00"
+  "updated_utc": "2026-12-15T17:02:11.915187+00:00"
 }
