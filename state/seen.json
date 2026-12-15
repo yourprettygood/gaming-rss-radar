@@ -1,5 +1,13 @@
 {
   "seen": {
+    "a9987f06d47aacb38172": "2026-12-15T01:30:00+00:00",
+    "d1144ab173d747f5cb36": "2026-12-15T01:15:00+00:00",
+    "ec00d97e7784985ba90c": "2026-12-15T01:08:24+00:00",
+    "80f643cf1980d384fe69": "2026-12-15T01:08:00+00:00",
+    "c7b7933e71dc27aef156": "2026-12-15T01:05:00+00:00",
+    "6533a61186594a319e84": "2026-12-15T01:04:00+00:00",
+    "2810baf6234212d91e64": "2026-12-15T01:00:08+00:00",
+    "6a580d19bd7c0d74a22f": "2026-12-15T01:00:04+00:00",
     "fac6381fd2724d22f485": "2026-12-15T01:00:00+00:00",
     "391644532c5dc0e573cd": "2026-12-15T00:46:27+00:00",
     "96eec2168941b231458d": "2026-12-15T00:19:57+00:00",
@@ -2953,22 +2961,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "adds",
-        "ananta",
-        "before",
-        "biggest",
-        "man",
-        "nte",
-        "since",
-        "spider",
-        "teases",
-        "traversal"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-13T01:30:00+00:00"
-    },
-    {
-      "tokens": [
         "12",
         "cup",
         "kart",
@@ -2977,22 +2969,6 @@
       ],
       "source": "YouTube: Nintendo America",
       "first_seen_utc": "2026-12-13T01:42:36+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "according",
-        "activision",
-        "beyond",
-        "card",
-        "is",
-        "key",
-        "realm",
-        "spyro",
-        "to"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-13T01:05:00+00:00"
     },
     {
       "tokens": [
@@ -5767,7 +5743,72 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-15T01:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "action",
+        "beginner",
+        "commentary",
+        "director",
+        "of",
+        "onimusha",
+        "sword",
+        "tips",
+        "way"
+      ],
+      "source": "YouTube: Capcom USA",
+      "first_seen_utc": "2026-12-15T01:00:04+00:00"
+    },
+    {
+      "tokens": [
+        "classics",
+        "nes",
+        "super",
+        "updates"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-15T01:00:08+00:00"
+    },
+    {
+      "tokens": [
+        "adds",
+        "classics",
+        "dragon",
+        "kawase",
+        "mr",
+        "nutz",
+        "snes",
+        "umihara",
+        "view"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-15T01:08:00+00:00"
+    },
+    {
+      "tokens": [
+        "expands",
+        "library",
+        "online",
+        "snes",
+        "three",
+        "titles"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-15T01:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "clank",
+        "platinum",
+        "plus",
+        "premium",
+        "ps",
+        "ratchet",
+        "re"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-15T01:30:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T01:01:40.776633+00:00"
+  "updated_utc": "2026-12-15T01:31:11.217553+00:00"
 }
