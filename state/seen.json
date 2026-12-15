@@ -1,5 +1,6 @@
 {
   "seen": {
+    "488ad60ba840b4214ade": "2026-12-15T22:22:32+00:00",
     "166ace01cd917279d1c8": "2026-12-15T21:02:34+00:00",
     "98e44c40f9478f3e64a9": "2026-12-15T20:25:00+00:00",
     "d75cfd1e8f79e8e1d48d": "2026-12-15T20:05:04+00:00",
@@ -2821,12 +2822,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "witcher-4-1-million-wishlists-lady-gaga",
-      "summary": "The Witcher 4 crosses one million wishlists after trailer",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-12T22:30:55.810192+00:00"
-    },
-    {
       "topic": "gta-6-xbox-achievement-bans",
       "summary": "Xbox players face bans over GTA 6 achievement name",
       "source": "MP1st",
@@ -3219,41 +3214,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "amid",
-        "arena",
-        "battlestate",
-        "esports",
-        "fans",
-        "letter",
-        "open",
-        "pen",
-        "silence",
-        "tarkov",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-13T22:14:17+00:00"
-    },
-    {
-      "tokens": [
-        "battle",
-        "delistings",
-        "down",
-        "following",
-        "grid",
-        "legacy",
-        "nway",
-        "of",
-        "power",
-        "rangers",
-        "shut",
-        "wars"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-13T22:31:00+00:00"
-    },
     {
       "tokens": [
         "championship",
@@ -6890,7 +6850,19 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-15T21:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "25",
+        "everything",
+        "in",
+        "league",
+        "rocket",
+        "season"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-15T22:22:32+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T22:01:03.209932+00:00"
+  "updated_utc": "2026-12-15T22:31:03.271953+00:00"
 }
