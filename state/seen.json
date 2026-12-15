@@ -1,6 +1,10 @@
 {
   "seen": {
+    "10d925afda6eae1f25b7": "2026-12-15T10:30:05+00:00",
+    "d8fdbfb430d3ad633e13": "2026-12-15T10:20:40+00:00",
+    "f8307a5472e01db1c39c": "2026-12-15T10:00:00+00:00",
     "0fc122c4330b9e6adbda": "2026-12-15T09:48:44+00:00",
+    "4698b03713284d38d779": "2026-12-15T09:45:41+00:00",
     "283581160521d74504aa": "2026-12-15T09:45:00+00:00",
     "ef4556061c715eb830e9": "2026-12-15T09:28:20+00:00",
     "c7e30254192cbdc4330f": "2026-12-15T09:10:37+00:00",
@@ -2966,6 +2970,24 @@
       "summary": "PS5 exclusive Saros estimated to sell 556k copies in eight months",
       "source": "MP1st",
       "sent_utc": "2026-12-15T09:31:43.329082+00:00"
+    },
+    {
+      "topic": "gta-6-miami-heat-record-revenue",
+      "summary": "GTA VI launch event generates record revenue for Miami Heat",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-15T10:31:48.564072+00:00"
+    },
+    {
+      "topic": "nvidia-halts-gpu-shipments-china",
+      "summary": "NVIDIA suspends shipments of specific GPUs to China",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-15T10:31:48.564072+00:00"
+    },
+    {
+      "topic": "rtings-exposes-tv-firmware-cheating",
+      "summary": "TV manufacturers caught cheating on RTINGS benchmark tests",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-15T10:31:48.564072+00:00"
     }
   ],
   "reminded_events": {
@@ -5941,7 +5963,70 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-15T09:48:44+00:00"
+    },
+    {
+      "tokens": [
+        "5500",
+        "6000d",
+        "china",
+        "halts",
+        "nvidia",
+        "pro",
+        "rtx",
+        "shipments",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-15T09:45:41+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "available",
+        "download",
+        "extra",
+        "plus",
+        "premium",
+        "ps",
+        "to"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-15T10:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "5",
+        "breaks",
+        "earns",
+        "event",
+        "gta",
+        "heat",
+        "in",
+        "miami",
+        "million",
+        "night",
+        "records"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-15T10:20:40+00:00"
+    },
+    {
+      "tokens": [
+        "designed",
+        "discovers",
+        "firmware",
+        "patterns",
+        "recognize",
+        "review",
+        "rtings",
+        "test",
+        "to",
+        "tv"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-15T10:30:05+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T10:01:22.333215+00:00"
+  "updated_utc": "2026-12-15T10:31:49.081413+00:00"
 }
