@@ -1,5 +1,8 @@
 {
   "seen": {
+    "aa072bea99db2183bb74": "2026-12-15T15:55:57+00:00",
+    "26b6550239b0c5e1a97a": "2026-12-15T15:34:34+00:00",
+    "e9d404ded8e3d78da1e7": "2026-12-15T15:33:26+00:00",
     "02eaf2ffe593ff95b411": "2026-12-15T15:15:10+00:00",
     "342b722648baf6d47d2f": "2026-12-15T15:11:05+00:00",
     "eba15897b5f61055b40c": "2026-12-15T15:05:00+00:00",
@@ -3152,39 +3155,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "approach",
-        "developer",
-        "dog",
-        "following",
-        "former",
-        "naughty",
-        "rockstar",
-        "storytelling",
-        "years"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-13T15:34:26+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "arkham",
-        "batman",
-        "craig",
-        "dark",
-        "in",
-        "injustice",
-        "knight",
-        "next",
-        "rocksteady",
-        "roger",
-        "smith"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-13T15:46:00+00:00"
-    },
     {
       "tokens": [
         "029",
@@ -6796,7 +6766,50 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-15T15:15:10+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "auto",
+        "complete",
+        "grand",
+        "hub",
+        "theft",
+        "walkthrough"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-15T15:30:06+00:00"
+    },
+    {
+      "tokens": [
+        "1284",
+        "16",
+        "answers",
+        "connections",
+        "hints",
+        "nyt",
+        "today",
+        "wednesday"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-15T15:33:26+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "1",
+        "2",
+        "brings",
+        "emulation",
+        "firmware",
+        "original",
+        "ppsspp",
+        "psp",
+        "support"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-15T15:34:34+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T15:31:27.759358+00:00"
+  "updated_utc": "2026-12-15T16:01:42.107912+00:00"
 }
