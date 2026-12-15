@@ -1,5 +1,7 @@
 {
   "seen": {
+    "d593b22f5eeddf1f7342": "2026-12-15T17:31:07+00:00",
+    "4f27326d9cf4ca5e3be1": "2026-12-15T17:30:00+00:00",
     "d088c8a3542e0c8e8e07": "2026-12-15T17:27:33+00:00",
     "fddcb964901c919b8071": "2026-12-15T17:24:05+00:00",
     "b801e923a2235e6aee90": "2026-12-15T17:22:29+00:00",
@@ -3197,6 +3199,18 @@
       "summary": "AMD details Radeon BIOS flaws, leaves older cards unpatched",
       "source": "VideoCardz",
       "sent_utc": "2026-12-15T17:31:01.653575+00:00"
+    },
+    {
+      "topic": "gta-6-ps2-emulator-in-game-mod",
+      "summary": "Modder runs PS2 emulator inside GTA 6 on PS5 Pro",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-15T18:01:19.313757+00:00"
+    },
+    {
+      "topic": "witcher-4-switch-2-too-early-cdpr",
+      "summary": "CDPR says it is too early to discuss Witcher 4 on Switch 2",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-15T18:01:19.313757+00:00"
     }
   ],
   "reminded_events": {
@@ -3207,34 +3221,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "achievements",
-        "found",
-        "gta",
-        "in",
-        "list",
-        "movie",
-        "of",
-        "references",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-13T17:32:58+00:00"
-    },
-    {
-      "tokens": [
-        "he",
-        "in",
-        "lck",
-        "ll",
-        "midlaner",
-        "retire",
-        "showmaker"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-13T17:58:25+00:00"
-    },
     {
       "tokens": [
         "brings",
@@ -7025,7 +7011,37 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-15T17:27:33+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "4",
+        "cd",
+        "early",
+        "it",
+        "on",
+        "projekt",
+        "red",
+        "talk",
+        "to",
+        "too",
+        "witcher"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-15T17:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "emulator",
+        "gta",
+        "on",
+        "vi",
+        "working"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-15T17:31:07+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T17:31:02.088433+00:00"
+  "updated_utc": "2026-12-15T18:01:19.830928+00:00"
 }
