@@ -1,6 +1,12 @@
 {
   "seen": {
+    "348dc3e81f67de790dce": "2026-12-15T11:01:00+00:00",
+    "d9e993feed11a7954061": "2026-12-15T11:00:58+00:00",
+    "dfac526188c8044f23ef": "2026-12-15T10:54:33+00:00",
+    "5d339cb4077d72984ed1": "2026-12-15T10:52:20+00:00",
+    "197d35b96cd7ca848dd7": "2026-12-15T10:33:41+00:00",
     "10d925afda6eae1f25b7": "2026-12-15T10:30:05+00:00",
+    "0a47ec15fc77f18934ac": "2026-12-15T10:30:00+00:00",
     "d8fdbfb430d3ad633e13": "2026-12-15T10:20:40+00:00",
     "f8307a5472e01db1c39c": "2026-12-15T10:00:00+00:00",
     "0fc122c4330b9e6adbda": "2026-12-15T09:48:44+00:00",
@@ -2998,21 +3004,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "8000",
-        "chipset",
-        "ddr5",
-        "intel",
-        "lake",
-        "motherboard",
-        "nova",
-        "q970",
-        "support"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-13T10:38:58+00:00"
-    },
     {
       "tokens": [
         "changes",
@@ -6026,7 +6017,81 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-15T10:30:05+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "cosy",
+        "danganronpa",
+        "in",
+        "island",
+        "mode",
+        "returns",
+        "upcoming"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-15T10:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "arrive",
+        "getting",
+        "including",
+        "japanese",
+        "on",
+        "one",
+        "online",
+        "snes",
+        "three",
+        "western"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-15T10:33:41+00:00"
+    },
+    {
+      "tokens": [
+        "battle",
+        "chronoblade",
+        "closure",
+        "grid",
+        "nway",
+        "power",
+        "rangers",
+        "studio"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-15T10:52:20+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "battle",
+        "be",
+        "closing",
+        "delisted",
+        "down",
+        "grid",
+        "is",
+        "power",
+        "prepares",
+        "rangers",
+        "studio"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-15T10:54:33+00:00"
+    },
+    {
+      "tokens": [
+        "17",
+        "ichi",
+        "lite",
+        "nippon",
+        "software",
+        "untitled"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-15T11:00:58+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T10:31:49.081413+00:00"
+  "updated_utc": "2026-12-15T11:01:37.306326+00:00"
 }
