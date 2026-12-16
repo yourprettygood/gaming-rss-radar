@@ -1,5 +1,12 @@
 {
   "seen": {
+    "9545e8634c158c5f4d5e": "2026-12-16T14:00:00+00:00",
+    "0addf2ea6d16949c99c2": "2026-12-16T13:47:53+00:00",
+    "ad14f9e1257585946ed2": "2026-12-16T13:45:00+00:00",
+    "442f35c4eab4feaeab36": "2026-12-16T13:36:00+00:00",
+    "ae72182c7de5ce9f05b0": "2026-12-16T13:35:13+00:00",
+    "d7e67bc28b04f8a27550": "2026-12-16T13:33:31+00:00",
+    "c452ea9aba116f5bf32f": "2026-12-16T13:32:30+00:00",
     "9d07b4f8e5eb6f06e816": "2026-12-16T13:30:00+00:00",
     "15d80d290b82cf59ffa4": "2026-12-16T13:23:28+00:00",
     "7972bbc21ad72df05b46": "2026-12-16T13:21:34+00:00",
@@ -3316,6 +3323,18 @@
       "summary": "STALKER 2 Redacted Zone gameplay overhaul mod released",
       "source": "DSOGaming",
       "sent_utc": "2026-12-16T12:01:50.395133+00:00"
+    },
+    {
+      "topic": "ea-merges-with-savvy-games-group",
+      "summary": "Electronic Arts to merge into Saudi-backed Savvy Entertainment",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-16T14:01:21.991740+00:00"
+    },
+    {
+      "topic": "nioh-3-bloody-insurrection-dlc-update",
+      "summary": "Nioh 3 update 3.00.01 adds Bloody Insurrection DLC content",
+      "source": "MP1st",
+      "sent_utc": "2026-12-16T14:01:21.991740+00:00"
     }
   ],
   "reminded_events": {
@@ -3326,82 +3345,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "240hz",
-        "4k",
-        "asus",
-        "monitor",
-        "oled",
-        "pg27ucwm",
-        "rog",
-        "swift",
-        "tandem",
-        "white"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-14T13:36:19+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "community",
-        "divinity",
-        "update"
-      ],
-      "source": "YouTube: Larian Studios",
-      "first_seen_utc": "2026-12-14T14:00:22+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "dlc",
-        "hollow",
-        "knight",
-        "mini",
-        "of",
-        "plundering",
-        "review",
-        "sea",
-        "silksong",
-        "sorrow",
-        "worth"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-14T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "dome",
-        "keeper"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-14T14:00:04+00:00"
-    },
-    {
-      "tokens": [
-        "crawler",
-        "demo",
-        "dungeon",
-        "hujinkou",
-        "language",
-        "learning",
-        "today"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-14T14:01:00+00:00"
-    },
-    {
-      "tokens": [
-        "7",
-        "delighted",
-        "independent",
-        "indies",
-        "team"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-14T14:01:03+00:00"
-    },
     {
       "tokens": [
         "22",
@@ -3463,17 +3406,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-14T14:28:26+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "abduction",
-        "alien",
-        "horror",
-        "they"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-14T13:55:04+00:00"
     },
     {
       "tokens": [
@@ -4187,23 +4119,6 @@
       ],
       "source": "YouTube: PlayStation",
       "first_seen_utc": "2026-12-14T18:15:50+00:00"
-    },
-    {
-      "tokens": [
-        "15",
-        "back",
-        "campaign",
-        "evolved",
-        "firefight",
-        "fireteam",
-        "grab",
-        "halo",
-        "in",
-        "is",
-        "on"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-14T14:00:00+00:00"
     },
     {
       "tokens": [
@@ -6269,24 +6184,6 @@
     },
     {
       "tokens": [
-        "0",
-        "1",
-        "2",
-        "across",
-        "count",
-        "exile",
-        "of",
-        "other",
-        "path",
-        "platforms",
-        "player",
-        "reaches"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-14T14:00:00+00:00"
-    },
-    {
-      "tokens": [
         "certain",
         "free",
         "great",
@@ -7148,7 +7045,133 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-16T13:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "abduction",
+        "alien",
+        "date",
+        "horror",
+        "they"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-14T17:15:20+00:00"
+    },
+    {
+      "tokens": [
+        "dome",
+        "keeper"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-15T23:19:03+00:00"
+    },
+    {
+      "tokens": [
+        "campaign",
+        "evolved",
+        "firefight",
+        "halo",
+        "released",
+        "update"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-16T12:04:32+00:00"
+    },
+    {
+      "tokens": [
+        "arts",
+        "backed",
+        "be",
+        "brand",
+        "by",
+        "electronic",
+        "entertainment",
+        "folded",
+        "pif",
+        "saudi",
+        "savvy",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-16T13:32:30+00:00"
+    },
+    {
+      "tokens": [
+        "00",
+        "01",
+        "16",
+        "3",
+        "bloody",
+        "dlc",
+        "insurrection",
+        "nioh",
+        "on",
+        "prepares",
+        "update"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-16T13:33:31+00:00"
+    },
+    {
+      "tokens": [
+        "developer",
+        "in",
+        "interview",
+        "palfarm",
+        "palworld"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-16T13:35:13+00:00"
+    },
+    {
+      "tokens": [
+        "castle",
+        "did",
+        "gate",
+        "hyrule",
+        "in",
+        "know",
+        "ocarina",
+        "of",
+        "random",
+        "secret",
+        "time",
+        "you"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-16T13:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "007",
+        "025",
+        "1",
+        "16",
+        "4",
+        "as",
+        "hotfix",
+        "light",
+        "on",
+        "released",
+        "update",
+        "version"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-16T13:47:53+00:00"
+    },
+    {
+      "tokens": [
+        "arabia",
+        "ea",
+        "group",
+        "merge",
+        "saudi",
+        "savvy",
+        "to"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-16T14:00:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T13:31:27.561575+00:00"
+  "updated_utc": "2026-12-16T14:01:22.445591+00:00"
 }
