@@ -1,5 +1,16 @@
 {
   "seen": {
+    "be7c22da2333544484bd": "2026-12-16T22:00:11+00:00",
+    "990a9fc3a7cfa190526e": "2026-12-16T22:00:08+00:00",
+    "73c28cc3ac905d8806b1": "2026-12-16T21:59:12+00:00",
+    "03a88234ab985c30a865": "2026-12-16T21:58:54+00:00",
+    "c493ab398ba2b3d9ab18": "2026-12-16T21:58:44.499000+00:00",
+    "ef8a3d143288981d45f8": "2026-12-16T21:58:01+00:00",
+    "2db554da7baeb69eb2a1": "2026-12-16T21:57:04+00:00",
+    "9c6ddc494dac4aaf8715": "2026-12-16T21:56:50+00:00",
+    "697a9adb7903ff186c1b": "2026-12-16T21:56:44+00:00",
+    "6c0855f468ff17de18b9": "2026-12-16T21:56:08+00:00",
+    "d27b6d2c5a29ced397d6": "2026-12-16T21:37:21+00:00",
     "4f97a6d2a7336e27df1c": "2026-12-16T21:30:39+00:00",
     "79c7eebc08c7a7c3272f": "2026-12-16T21:30:24+00:00",
     "4a91e88e0f378b81be03": "2026-12-16T21:29:30+00:00",
@@ -53,10 +64,13 @@
     "dd7a38b87b6533f16edf": "2026-12-16T19:27:17+00:00",
     "42738854e3778d00030c": "2026-12-16T19:26:27+00:00",
     "1a999aaff95a6b5f9fe2": "2026-12-16T19:26:00+00:00",
+    "9d8a1500740e04a0af8b": "2026-12-16T19:24:13+00:00",
     "d4d1dfd36dc37a352768": "2026-12-16T19:21:21+00:00",
     "8026689aefdbd940b42e": "2026-12-16T19:20:37+00:00",
     "f640904f251903141ade": "2026-12-16T19:19:35+00:00",
     "3d916b4a76340b46e5ee": "2026-12-16T19:12:26+00:00",
+    "707164bdad1e240dc454": "2026-12-16T19:11:13+00:00",
+    "1b54d8b63e09de01d85c": "2026-12-16T19:05:07+00:00",
     "d68440725f4f227abd77": "2026-12-16T18:59:56+00:00",
     "afb0429c166c1e5dad8b": "2026-12-16T18:59:18+00:00",
     "0818877c98763bb6c807": "2026-12-16T18:59:02+00:00",
@@ -3097,12 +3111,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "escape-from-tarkov-down-indefinitely-compensation",
-      "summary": "Escape from Tarkov goes offline indefinitely for maintenance",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-13T22:01:05.367419+00:00"
-    },
-    {
       "topic": "nway-studio-shutdown-power-rangers-delisted",
       "summary": "nWay studio shuts down after Power Rangers games delisted",
       "source": "Bluesky: Wario64",
@@ -3655,6 +3663,14 @@
       "sent_utc": "2026-12-16T21:31:48.816332+00:00",
       "url": "https://insider-gaming.com/rand-miller-departing-cyan-worlds/",
       "tier": "HOT"
+    },
+    {
+      "topic": "new-york-ag-nvidia-probe",
+      "summary": "New York AG opens probe into Nvidia board and Jensen Huang",
+      "source": "Reddit: r/nvidia",
+      "sent_utc": "2026-12-16T22:01:40.118143+00:00",
+      "url": "https://www.reddit.com/r/nvidia/comments/1ymld53/new_york_attorney_general_letitia_james_opened/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -3665,35 +3681,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1",
-        "7",
-        "app",
-        "in",
-        "just",
-        "rewritten",
-        "rust",
-        "seconds",
-        "starts"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-14T21:44:19+00:00"
-    },
-    {
-      "tokens": [
-        "at",
-        "fresh",
-        "in",
-        "judas",
-        "ken",
-        "levine",
-        "next",
-        "to"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-14T22:00:00+00:00"
-    },
     {
       "tokens": [
         "3",
@@ -8472,9 +8459,345 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-16T21:30:39+00:00"
+    },
+    {
+      "tokens": [
+        "anderson",
+        "as",
+        "ceo",
+        "chief",
+        "creative",
+        "creator",
+        "cyan",
+        "eric",
+        "exclusive",
+        "gamiel",
+        "hannah",
+        "miller"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-16T19:05:07+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "ciri",
+        "dev",
+        "down",
+        "geralt",
+        "important",
+        "in",
+        "it",
+        "prop",
+        "pushing",
+        "really",
+        "to"
+      ],
+      "source": "Reddit: r/PS5",
+      "first_seen_utc": "2026-12-16T19:24:13+00:00"
+    },
+    {
+      "tokens": [
+        "attorney",
+        "general",
+        "james",
+        "letitia",
+        "nvidia",
+        "opened",
+        "probe",
+        "york"
+      ],
+      "source": "Reddit: r/nvidia",
+      "first_seen_utc": "2026-12-16T21:37:21+00:00"
+    },
+    {
+      "tokens": [
+        "17th",
+        "22nd",
+        "christmas",
+        "event",
+        "gta",
+        "online",
+        "update",
+        "week",
+        "weekly"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-16T21:56:08+00:00"
+    },
+    {
+      "tokens": [
+        "got",
+        "guard",
+        "house",
+        "in",
+        "security"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T21:56:44+00:00"
+    },
+    {
+      "tokens": [
+        "action",
+        "film",
+        "jason",
+        "live",
+        "lucia",
+        "see",
+        "starring",
+        "to",
+        "want"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T21:56:50+00:00"
+    },
+    {
+      "tokens": [
+        "care",
+        "don",
+        "ending",
+        "gonna",
+        "good",
+        "in",
+        "literally",
+        "never"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T21:57:04+00:00"
+    },
+    {
+      "tokens": [
+        "happened",
+        "so",
+        "today"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T21:58:01+00:00"
+    },
+    {
+      "tokens": [
+        "39th",
+        "anniversary",
+        "begin",
+        "broadcast",
+        "com",
+        "event",
+        "gematsu",
+        "is",
+        "it",
+        "man",
+        "mega",
+        "special"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-16T21:58:44.499000+00:00"
+    },
+    {
+      "tokens": [
+        "app",
+        "irl",
+        "it",
+        "waink"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T21:58:54+00:00"
+    },
+    {
+      "tokens": [
+        "lady",
+        "poor"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T21:59:12+00:00"
+    },
+    {
+      "tokens": [
+        "bugs",
+        "clothing",
+        "in",
+        "it",
+        "items",
+        "me",
+        "there",
+        "unobtainable"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T22:00:08+00:00"
+    },
+    {
+      "tokens": [
+        "finally",
+        "forward",
+        "move",
+        "ready",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T22:00:11+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "new-york-ag-nvidia-probe",
+      "title": "Генпрокурор Нью-Йорка начала расследование против Nvidia и Дженсена Хуанга",
+      "source": "Reddit: r/nvidia",
+      "url": "https://www.reddit.com/r/nvidia/comments/1ymld53/new_york_attorney_general_letitia_james_opened/",
+      "summary": "Генеральный прокурор Нью-Йорка Летиция Джеймс инициировала расследование в отношении совета директоров Nvidia. Проверка касается того, что руководство знало о внебрачных связях гендиректора Дженсена Хуанга, включая роман с сотрудницей, подозреваемой в связях с китайской разведкой. Отдельные повестки (subpoena) компании направил и генпрокурор Калифорнии Роб Бонта.",
+      "published_utc": "2026-12-16T22:01:40.118143+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 2.5
+      },
+      "verification_ru": "✅ Подтверждено (The New York Times, CNN, The Washington Post, WSJ, NBC News, Politico)"
+    },
+    {
+      "id": "be7c22da2333544484bd",
+      "title": "Finally ready to move forward",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymlvtm/finally_ready_to_move_forward/",
+      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]\nReady to finally move on to Chapter 4 and Lu deserved a new look before we dig deep into major heist territory. I guess it's roller-coaster time again.",
+      "published_utc": "2026-12-16T22:00:11+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "990a9fc3a7cfa190526e",
+      "title": "It bugs me that there are clothing items in the game that are unobtainable",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymlvrw/it_bugs_me_that_there_are_clothing_items_in_the/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nLike these for example. They aren't available in any store, but they are a different colored variant of the shoes im wearing in the mirror reflection above.",
+      "published_utc": "2026-12-16T22:00:08+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "73c28cc3ac905d8806b1",
+      "title": "Poor lady :,)",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymluwv/poor_lady/",
+      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T21:59:12+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "03a88234ab985c30a865",
+      "title": "Waink it app irl",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymluo2/waink_it_app_irl/",
+      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 1 upvotes, 0 comments, 4.0/hr]\nI am building an in real life Waink it app. It is called Jaink it. I am including a video of its features. A demo apk is available. I would like some feedback and input on the app. It allows you to store your collection of places visited and cars scanned and/or collected, and share them. Upcoming features include community creation system, private messagin",
+      "published_utc": "2026-12-16T21:58:54+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "c493ab398ba2b3d9ab18",
+      "title": "The Mega Man 39th Anniversary Special broadcast is about to begin. Watch it here: www.gematsu.com/event/mega-m...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4sxkiwmfs25",
+      "summary": "The Mega Man 39th Anniversary Special broadcast is about to begin. Watch it here: www.gematsu.com/event/mega-m...\n[Bluesky engagement: 3 likes, 2 reposts, 0 replies]",
+      "published_utc": "2026-12-16T21:58:44.499000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 3,
+        "reposts": 2,
+        "replies": 0
+      }
+    },
+    {
+      "id": "ef8a3d143288981d45f8",
+      "title": "So This Happened Today 💀💀",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymltyc/so_this_happened_today/",
+      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]\nDude got launched, the scream at the end got me. 😅",
+      "published_utc": "2026-12-16T21:58:01+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "2db554da7baeb69eb2a1",
+      "title": "I'm literally never gonna get a good ending in this game and I don't care",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymlt6p/im_literally_never_gonna_get_a_good_ending_in/",
+      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 4.0/hr]\nProvoke a pedestrian, they'll pull a gun on you, shoot them first, you're the bad guy. Get in a shootout and throw a grenade? You're the bad guy because someone was incapacitated near the explosion. Anything you do in this game makes you the bad guy. And if a pedestrian rams me out of traffic you better believe I'm committing war crimes, so how the fuck do you ev",
+      "published_utc": "2026-12-16T21:57:04+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "9c6ddc494dac4aaf8715",
+      "title": "I want to see a Live Action Film starring Lucia And Jason",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymlt02/i_want_to_see_a_live_action_film_starring_lucia/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI can’t be the only one wanting this to be a dope Limited time series or maybe a short film with the actual characters by Rockstar. Seeing Dylan Rourke during the Game Awards I definitely see Jason in there. Would be a dope thing to watch imo.",
+      "published_utc": "2026-12-16T21:56:50+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "697a9adb7903ff186c1b",
+      "title": "Got the security guard in the house",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymlsx4/got_the_security_guard_in_the_house/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nShe followed me into the elevator and just got stuck on the stairs\nI was still able to talk to her\nSide note she is so annoying 😂",
+      "published_utc": "2026-12-16T21:56:44+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "rand-miller-myst-creator-departs-cyan-worlds",
       "title": "Создатель культовой Myst Рэнд Миллер покидает Cyan Worlds",
@@ -8601,22 +8924,6 @@
       }
     },
     {
-      "id": "07e223a94fc174393be4",
-      "title": "Game File is 3 years old this week. With it, I'm publishing the site's annual report. Lots of transparency about the site's traffic and reve",
-      "source": "Bluesky: Stephen Totilo",
-      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n4svk7itss2k",
-      "summary": "Game File is 3 years old this week. With it, I'm publishing the site's annual report. Lots of transparency about the site's traffic and revenue, so subscribers can see how I'm spending their money\n\nHappy to report that the Greenland subscriber base rose from 0 to 1\n\nwww.gamefile.news/p/game-file-...\n[Link]: Game File, three years in — Is that a ceiling? It has spikes?? Time for another very transparent update. (https",
-      "published_utc": "2026-12-16T21:22:47.135000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 10,
-        "reposts": 1,
-        "replies": 1
-      }
-    },
-    {
       "id": "8c63e4a51a32c689428b",
       "title": "100% Map Exploration",
       "source": "Reddit: r/GTA6",
@@ -8630,22 +8937,6 @@
         "score": 2,
         "comments": 0,
         "velocity": 8.0
-      }
-    },
-    {
-      "id": "70a8be5ef1b4cff33890",
-      "title": "So did your YT algorithm also recommend this video?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymkud7/so_did_your_yt_algorithm_also_recommend_this_video/",
-      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 3.6/hr]",
-      "published_utc": "2026-12-16T21:14:23+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 3.6
       }
     },
     {
@@ -9241,6 +9532,22 @@
       }
     },
     {
+      "id": "9d8a1500740e04a0af8b",
+      "title": "The Witcher 4 dev says it \"was really important\" to prop up Ciri \"without pushing Geralt down\" in upcoming game",
+      "source": "Reddit: r/PS5",
+      "url": "https://www.reddit.com/r/PS5/comments/1ymi6ox/the_witcher_4_dev_says_it_was_really_important_to/",
+      "summary": "[Flair: Articles & Blogs | 176 upvotes, 37 comments, 67.4/hr]\nExternal link: https://www.retbit.com/2026/12/15/the-witcher-4-devs-promise-they-wont-diminish-geralt-just-to-make-ciri-look-better/",
+      "published_utc": "2026-12-16T19:24:13+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 176,
+        "comments": 37,
+        "velocity": 67.4
+      }
+    },
+    {
       "id": "d4d1dfd36dc37a352768",
       "title": "Valentina got nice parents",
       "source": "Reddit: r/GTA6",
@@ -9254,6 +9561,22 @@
         "score": 2,
         "comments": 0,
         "velocity": 8.0
+      }
+    },
+    {
+      "id": "1b54d8b63e09de01d85c",
+      "title": "‘Myst’ Creator Rand Miller Retires From Cyan; Game Studio Sets Hannah Gamiel as New CEO, Eric A. Anderson as Chief Creative Officer (EXCLUSIVE)",
+      "source": "Reddit: r/Games",
+      "url": "https://www.reddit.com/r/Games/comments/1ymhpse/myst_creator_rand_miller_retires_from_cyan_game/",
+      "summary": "[Flair: Industry News | 95 upvotes, 17 comments, 32.4/hr]\nExternal link: https://variety.com/2026/gaming/news/myst-creator-rand-miller-retires-cyan-worlds-new-ceo-1236975857/?utm_id=97757_v0_s00_e0_tv2&fbclid=IwY2xjawWPv_tleHRuA2FlbQIxMQBwZG9mBWJyaWQRMXRDaHdlN2R6SnpVOGh3a09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfGQb_Rl73PGGtHyR1f6y92T3V_FRWT0Lsr6-VehouN4sUZd8sYwIbJjOIwB4_aem_aDwfJ-cAVueA08KW2ffmvQ",
+      "published_utc": "2026-12-16T19:05:07+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 95,
+        "comments": 17,
+        "velocity": 32.4
       }
     },
     {
@@ -9397,22 +9720,6 @@
       }
     },
     {
-      "id": "4478ac2f70fb1ac4c8b2",
-      "title": "To the people who say \"They are going back to GTA 5\"...",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymh6hn/to_the_people_who_say_they_are_going_back_to_gta_5/",
-      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 3.4/hr]\nWhy is everyone going back to GTA 5 and making it a big deal and then jumping straight to online. GTA 5 online comparing to GTA 6 offline is like comparing apples to oranges. You aren't going back to GTA 5 offline to \"do more stuff\" because offline legitimately has LESS things you can do in general.\nI just don't get it.",
-      "published_utc": "2026-12-16T18:43:30+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 3.4
-      }
-    },
-    {
       "id": "8f881455045560acebdd",
       "title": "Marathon 'Free Starter Edition' announced www.gematsu.com/2026/12/mara...",
       "source": "Bluesky: Gematsu",
@@ -9479,150 +9786,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "94eeb2a0adc80b6a265c",
-      "title": "Mementos tattoos",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymg167/mementos_tattoos/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nMementos seem to be the only decent tattoos to get but they appear to be locked to milestones or achievements? Without getting into spoilers, what's their story? Is there a list of what to aim for? (Google feels unhelpful on the latter)",
-      "published_utc": "2026-12-16T17:57:51+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "84a1801652eb700e8dac",
-      "title": "Can you beat my record? 1.18:621",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymg0bs/can_you_beat_my_record_118621/",
-      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T17:56:56+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "96bac034b5015d0fa3f8",
-      "title": "Can I get the Gunrunner Kamacho back if I never registered it",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymfzpx/can_i_get_the_gunrunner_kamacho_back_if_i_never/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nI raided the location but never bothered to register it as I didn’t think it would be useful but I’d like it to tow atm’s and it’s generally a good getaway vehicle. Any way to get it to respawn or something?",
-      "published_utc": "2026-12-16T17:56:16+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "767611b65e8946af4d02",
-      "title": "Which states plates have you encountered in game?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymfxii/which_states_plates_have_you_encountered_in_game/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nJust noticed New Austin plates on my newly borrowed ride. Wonder which states are also represented in the game bc I didn't pay much attention to the plates before.\nI've seen Leonida (obviously), Gloriana, San Andreas, New Austin, and also Liberty (in a cutscene).\nIs there any more states?",
-      "published_utc": "2026-12-16T17:53:47+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "8066d37a8da6a90d8b66",
-      "title": "Did i download wrong GTA?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymfxcq/did_i_download_wrong_gta/",
-      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T17:53:36+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "194ca72e96beb51130c7",
-      "title": "In memoriam. (Damn I wanted Rockstar to make a DLC for bro so bad🤦🏾‍♂️🤦🏾‍♂️)",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymfwxz/in_memoriam_damn_i_wanted_rockstar_to_make_a_dlc/",
-      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T17:53:10+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "5386cde25645e5b78fc6",
-      "title": "Can the way someone plays GTA 6 reveal how they view real-life relationships?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymfw35/can_the_way_someone_plays_gta_6_reveal_how_they/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nOne interesting thing about GTA 6 is how much attention it gives to Jason and Lucia's relationship. Players can build their bond through small gestures, spending time together and showing consideration for each other.\nBut some of the online reactions have been just as interesting as the game itself. Even the idea of having to put effort into a vi",
-      "published_utc": "2026-12-16T17:52:14+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "2abe3f9d782208cf66bd",
-      "title": "Anybody else wish we could crank up the difficulty a little?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymfvvr/anybody_else_wish_we_could_crank_up_the/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nThe game felt too easy for nearly all of my time with it. Money became useless as soon as I got away with it, I never had to rebuy guns, I took shots to the face and body many times over while killing others in 1 or 2 stray arm shots. I want a hard mode, I don’t need realism but I could use about 2x enemy weapon damage and I’d like to lose any ca",
-      "published_utc": "2026-12-16T17:51:59+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "15669d0aa3732068fc67",
-      "title": "Official PC System Requirements for STRANGER THAN HEAVEN",
-      "source": "Reddit: r/Games",
-      "url": "https://www.reddit.com/r/Games/comments/1ymf6f4/official_pc_system_requirements_for_stranger_than/",
-      "summary": "[Flair: Announcement | 1 upvotes, 0 comments, 1.7/hr]",
-      "published_utc": "2026-12-16T17:23:34+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 1.7
-      }
     },
     {
       "id": "7688acf38612e7e30782",
@@ -9739,7 +9902,7 @@
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"5a9178dd332f4af7a8705a56a3636a21\""
+      "etag": "\"a68707918ce9b54eaa6d951155cf69a4\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"38411990fad8afaf3dd18765f9a3d72c\"",
@@ -9750,7 +9913,7 @@
       "last_modified": "Wed, 16 Dec 2026 19:19:48 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 16 Dec 2026 21:30:00 GMT"
+      "last_modified": "Wed, 16 Dec 2026 21:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"fe18c61d4243eaea9d47aa44d052f51a\"",
@@ -9764,23 +9927,23 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2302f9-9c6\"",
-      "last_modified": "Wed, 16 Dec 2026 21:30:33 GMT"
+      "etag": "W/\"6b230a01-9c6\"",
+      "last_modified": "Wed, 16 Dec 2026 22:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 16 Dec 2026 21:27:06 GMT"
+      "last_modified": "Wed, 16 Dec 2026 22:01:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"c0a3522e54f3c9136621a372d195a308\"",
-      "last_modified": "Wed, 16 Dec 2026 16:17:37 GMT"
+      "etag": "\"6d6187f33a388e51be6a3ad5aef8cdd7\"",
+      "last_modified": "Wed, 16 Dec 2026 21:56:10 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 20:48:20 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-16T21:31:49.191015+00:00"
+  "updated_utc": "2026-12-16T22:01:40.585798+00:00"
 }
