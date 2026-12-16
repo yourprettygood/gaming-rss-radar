@@ -1,6 +1,12 @@
 {
   "seen": {
+    "806219d3fc1fd8fdeec8": "2026-12-16T16:00:00+00:00",
+    "860197496516d0cf4e2c": "2026-12-16T15:32:08+00:00",
+    "7da2e322d9d1e8bb4673": "2026-12-16T15:32:00+00:00",
+    "d36ef4e83ddc588e2336": "2026-12-16T15:30:00+00:00",
     "ab47b7af93a60797ccb0": "2026-12-16T15:24:00+00:00",
+    "03f11118486377699971": "2026-12-16T15:23:50+00:00",
+    "9d80cd15e347ff08cedc": "2026-12-16T15:16:48+00:00",
     "555009f057436b365fe2": "2026-12-16T15:11:00+00:00",
     "f0b05badb548d6f7fcf4": "2026-12-16T15:01:40+00:00",
     "6c10be9572b80f1900f9": "2026-12-16T15:00:26+00:00",
@@ -3397,6 +3403,18 @@
       "summary": "Where Winds Meet Jiangnan expansion gameplay trailer revealed",
       "source": "YouTube: PlayStation",
       "sent_utc": "2026-12-16T15:31:45.867703+00:00"
+    },
+    {
+      "topic": "gta-6-vs-matrix-awakens-digital-foundry",
+      "summary": "Digital Foundry compares GTA 6 to Matrix Awakens demo",
+      "source": "YouTube: Digital Foundry",
+      "sent_utc": "2026-12-16T16:01:56.421663+00:00"
+    },
+    {
+      "topic": "intel-core-ultra-4000-nova-lake-s-leak",
+      "summary": "Intel Nova Lake-S Core Ultra 4000 specs leaked",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-16T16:01:56.421663+00:00"
     }
   ],
   "reminded_events": {
@@ -3407,109 +3425,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "32gb",
-        "35",
-        "6000",
-        "660",
-        "builder",
-        "corsair",
-        "ddr5",
-        "dummy",
-        "instead",
-        "kit",
-        "memory",
-        "of"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-14T15:45:41+00:00"
-    },
-    {
-      "tokens": [
-        "codes",
-        "how",
-        "palace",
-        "redeem",
-        "silver",
-        "them",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-14T15:47:14+00:00"
-    },
-    {
-      "tokens": [
-        "bastila",
-        "hale",
-        "in",
-        "jennifer",
-        "knights",
-        "of",
-        "old",
-        "republic",
-        "returns",
-        "shan",
-        "star",
-        "to"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-14T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "100",
-        "4",
-        "director",
-        "fewer",
-        "gaga",
-        "keeping",
-        "knew",
-        "lady",
-        "on",
-        "people",
-        "secret",
-        "than"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-14T15:45:11+00:00"
-    },
-    {
-      "tokens": [
-        "edged",
-        "guitar",
-        "hero",
-        "how",
-        "knows",
-        "review",
-        "revival",
-        "rock",
-        "rough",
-        "stage",
-        "still",
-        "to"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-14T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "294",
-        "4",
-        "bioshock",
-        "dead",
-        "df",
-        "direct",
-        "god",
-        "judas",
-        "laufey",
-        "of",
-        "rising",
-        "special"
-      ],
-      "source": "YouTube: Digital Foundry",
-      "first_seen_utc": "2026-12-14T16:00:04+00:00"
-    },
     {
       "tokens": [
         "1283",
@@ -7191,7 +7106,77 @@
       ],
       "source": "Bluesky: Stephen Totilo",
       "first_seen_utc": "2026-12-16T15:11:00+00:00"
+    },
+    {
+      "tokens": [
+        "22",
+        "24",
+        "4650kf",
+        "4850k",
+        "5",
+        "7",
+        "configurations",
+        "core",
+        "intel",
+        "leak",
+        "ultra"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-16T15:16:48+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "auto",
+        "awakens",
+        "big",
+        "grand",
+        "head",
+        "matrix",
+        "tech",
+        "theft",
+        "to",
+        "vs"
+      ],
+      "source": "YouTube: Digital Foundry",
+      "first_seen_utc": "2026-12-16T15:23:50+00:00"
+    },
+    {
+      "tokens": [
+        "almost",
+        "close",
+        "kotor",
+        "leak",
+        "led",
+        "meant",
+        "removal",
+        "to"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-16T15:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "adds",
+        "revamp",
+        "versions"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-16T15:32:00+00:00"
+    },
+    {
+      "tokens": [
+        "cup",
+        "esports",
+        "joins",
+        "nations",
+        "rivals",
+        "roblox"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-16T16:00:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T15:31:46.423101+00:00"
+  "updated_utc": "2026-12-16T16:01:56.830560+00:00"
 }
