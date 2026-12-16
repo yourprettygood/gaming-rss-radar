@@ -1,6 +1,19 @@
 {
   "seen": {
+    "4f97a6d2a7336e27df1c": "2026-12-16T21:30:39+00:00",
+    "79c7eebc08c7a7c3272f": "2026-12-16T21:30:24+00:00",
+    "4a91e88e0f378b81be03": "2026-12-16T21:29:30+00:00",
+    "aa2d3f26da8f3a08ca57": "2026-12-16T21:29:18+00:00",
+    "ae86733fb7b216de9a75": "2026-12-16T21:28:42+00:00",
+    "09ab8a89ef9dc97e9a12": "2026-12-16T21:28:22+00:00",
+    "aedb961938d5ace09fd7": "2026-12-16T21:25:16.044000+00:00",
+    "07e223a94fc174393be4": "2026-12-16T21:22:47.135000+00:00",
+    "8c63e4a51a32c689428b": "2026-12-16T21:20:56+00:00",
+    "70a8be5ef1b4cff33890": "2026-12-16T21:14:23+00:00",
+    "9247ba89e4f3666a5344": "2026-12-16T21:11:51+00:00",
+    "6f80372d3b51fe778d86": "2026-12-16T21:09:49+00:00",
     "a2d28f3ba544c24fe0ee": "2026-12-16T21:00:31+00:00",
+    "5bc2d9b4d99fe7b781cf": "2026-12-16T21:00:24+00:00",
     "6eb4b1e329a7c693f695": "2026-12-16T20:58:56+00:00",
     "dc52703e4008db17c5a5": "2026-12-16T20:57:23+00:00",
     "fa1f1fdf769ccb17e121": "2026-12-16T20:56:45+00:00",
@@ -3084,24 +3097,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-drives-rdr2-gta-4-steam-peaks",
-      "summary": "GTA 6 release drives player count peaks for RDR2 and GTA 4 on Steam",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-13T21:31:10.257681+00:00"
-    },
-    {
-      "topic": "super-metroid-pc-port-dynamic-lighting",
-      "summary": "Unofficial Super Metroid PC port released with dynamic lighting and 3D effects",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-13T21:31:10.257681+00:00"
-    },
-    {
-      "topic": "witcher-4-lady-gaga-casting-details",
-      "summary": "The Witcher 4 director says Lady Gaga casting was based on character script",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-13T21:31:10.257681+00:00"
-    },
-    {
       "topic": "escape-from-tarkov-down-indefinitely-compensation",
       "summary": "Escape from Tarkov goes offline indefinitely for maintenance",
       "source": "Insider Gaming",
@@ -3652,6 +3647,14 @@
       "sent_utc": "2026-12-16T21:01:36.845417+00:00",
       "url": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
       "tier": "RED"
+    },
+    {
+      "topic": "rand-miller-myst-creator-departs-cyan-worlds",
+      "summary": "Myst creator Rand Miller is departing Cyan Worlds",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-16T21:31:48.816332+00:00",
+      "url": "https://insider-gaming.com/rand-miller-departing-cyan-worlds/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -3662,35 +3665,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1",
-        "5",
-        "control",
-        "resonant",
-        "update"
-      ],
-      "source": "YouTube: NVIDIA GeForce",
-      "first_seen_utc": "2026-12-14T21:01:58+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "arc",
-        "ces",
-        "extreme",
-        "g3",
-        "go",
-        "intel",
-        "leaks",
-        "legion",
-        "lenovo",
-        "of",
-        "processor"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-14T21:16:11+00:00"
-    },
     {
       "tokens": [
         "1",
@@ -8333,9 +8307,347 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-16T21:00:31+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "app",
+        "appa",
+        "as",
+        "based",
+        "by",
+        "extend",
+        "force",
+        "hated",
+        "in",
+        "instead",
+        "it"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-16T21:09:49+00:00"
+    },
+    {
+      "tokens": [
+        "creator",
+        "cyan",
+        "departing",
+        "miller",
+        "myst",
+        "of",
+        "rand",
+        "worlds"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-16T21:11:51+00:00"
+    },
+    {
+      "tokens": [
+        "algorithm",
+        "also",
+        "did",
+        "recommend",
+        "so",
+        "yt"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T21:14:23+00:00"
+    },
+    {
+      "tokens": [
+        "100",
+        "exploration",
+        "map"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T21:20:56+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "annual",
+        "file",
+        "is",
+        "it",
+        "lots",
+        "of",
+        "old",
+        "publishing",
+        "reve",
+        "site",
+        "traffic"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-16T21:22:47.135000+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "35",
+        "anniversary",
+        "com",
+        "in",
+        "m0ip",
+        "man",
+        "mega",
+        "minutes",
+        "pm",
+        "premieres",
+        "pt"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-16T21:25:16.044000+00:00"
+    },
+    {
+      "tokens": [
+        "bike",
+        "happened",
+        "my",
+        "to",
+        "wtf"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T21:28:22+00:00"
+    },
+    {
+      "tokens": [
+        "is",
+        "normal"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T21:28:42+00:00"
+    },
+    {
+      "tokens": [
+        "complaining",
+        "even",
+        "gore",
+        "is",
+        "just",
+        "me",
+        "not",
+        "noting",
+        "surprising",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T21:29:18+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "best",
+        "dollars",
+        "is",
+        "million",
+        "pistol",
+        "silenced",
+        "spend",
+        "to",
+        "what"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T21:29:30+00:00"
+    },
+    {
+      "tokens": [
+        "big",
+        "hospital",
+        "oh",
+        "seems",
+        "sure"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T21:30:24+00:00"
+    },
+    {
+      "tokens": [
+        "along",
+        "be",
+        "bring",
+        "helpful",
+        "it",
+        "ll",
+        "partner",
+        "they"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T21:30:39+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "rand-miller-myst-creator-departs-cyan-worlds",
+      "title": "Создатель культовой Myst Рэнд Миллер покидает Cyan Worlds",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/rand-miller-departing-cyan-worlds/",
+      "summary": "Рэнд Миллер, один из главных создателей легендарной серии головоломок Myst, уходит из студии Cyan Worlds. Точные причины и дальнейшие детали ухода пока ограничены текстом официального сообщения.",
+      "published_utc": "2026-12-16T21:31:48.816332+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Insider Gaming: Rand Miller, Creator of Myst, Departing Cyan Worlds"
+    },
+    {
+      "id": "4f97a6d2a7336e27df1c",
+      "title": "Bring your partner along, it’ll be helpful they said…",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yml7l7/bring_your_partner_along_itll_be_helpful_they_said/",
+      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T21:30:39+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "79c7eebc08c7a7c3272f",
+      "title": "This hospital sure seems big... Oh..",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yml7d8/this_hospital_sure_seems_big_oh/",
+      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T21:30:24+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "4a91e88e0f378b81be03",
+      "title": "What is the best silenced pistol? I have 1 million dollars to spend.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yml6lk/what_is_the_best_silenced_pistol_i_have_1_million/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T21:29:30+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "aa2d3f26da8f3a08ca57",
+      "title": "The gore is surprising, even to me. Not complaining, just noting :)",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yml6fn/the_gore_is_surprising_even_to_me_not_complaining/",
+      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 1 upvotes, 0 comments, 4.0/hr]\nAlso, to be clear. I am not a psycho, I am not even into films like SAW. But, for whatever the reason, I really have fun being a complete psycho in Rockstar games. I was the same in RDR2",
+      "published_utc": "2026-12-16T21:29:18+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "ae86733fb7b216de9a75",
+      "title": "Is this normal ?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yml5xe/is_this_normal/",
+      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]\nDoes this happen to anyone else?\nBecause the first time I did the cash van mission the VAN was invisible,\nSecond time this shit, it’s been going like this for 30 minutes.",
+      "published_utc": "2026-12-16T21:28:42+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "09ab8a89ef9dc97e9a12",
+      "title": "Wtf happened to my bike",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yml5no/wtf_happened_to_my_bike/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T21:28:22+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "aedb961938d5ace09fd7",
+      "title": "Mega Man Anniversary Special premieres in 35 minutes (2 PM PT) www.youtube.com/watch?v=M0Ip...",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4svonjapk2r",
+      "summary": "Mega Man Anniversary Special premieres in 35 minutes (2 PM PT) www.youtube.com/watch?v=M0Ip...\n\nMega Man: Dual Override release date will be announced in the video\n[Bluesky engagement: 31 likes, 15 reposts, 2 replies]",
+      "published_utc": "2026-12-16T21:25:16.044000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 31,
+        "reposts": 15,
+        "replies": 2
+      }
+    },
+    {
+      "id": "07e223a94fc174393be4",
+      "title": "Game File is 3 years old this week. With it, I'm publishing the site's annual report. Lots of transparency about the site's traffic and reve",
+      "source": "Bluesky: Stephen Totilo",
+      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n4svk7itss2k",
+      "summary": "Game File is 3 years old this week. With it, I'm publishing the site's annual report. Lots of transparency about the site's traffic and revenue, so subscribers can see how I'm spending their money\n\nHappy to report that the Greenland subscriber base rose from 0 to 1\n\nwww.gamefile.news/p/game-file-...\n[Link]: Game File, three years in — Is that a ceiling? It has spikes?? Time for another very transparent update. (https",
+      "published_utc": "2026-12-16T21:22:47.135000+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 10,
+        "reposts": 1,
+        "replies": 1
+      }
+    },
+    {
+      "id": "8c63e4a51a32c689428b",
+      "title": "100% Map Exploration",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymkznt/100_map_exploration/",
+      "summary": "[Flair: :MP1::MP2::MP3::MP4: | 2 upvotes, 0 comments, 8.0/hr]\n0.8% of players so far 😎",
+      "published_utc": "2026-12-16T21:20:56+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 2,
+        "comments": 0,
+        "velocity": 8.0
+      }
+    },
+    {
+      "id": "70a8be5ef1b4cff33890",
+      "title": "So did your YT algorithm also recommend this video?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymkud7/so_did_your_yt_algorithm_also_recommend_this_video/",
+      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 3.6/hr]",
+      "published_utc": "2026-12-16T21:14:23+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 3.6
+      }
+    },
     {
       "id": "eu-state-aid-rules-gaming-funding",
       "title": "Европа признала игры культурой: студии смогут получать госфинансирование без одобрения Комиссии",
@@ -8476,18 +8788,6 @@
         "comments": 0,
         "velocity": 4.0
       }
-    },
-    {
-      "id": "4194303916d948b77990",
-      "title": "Matrix of Eternally Transcendent Algorithms Weekly Boss Guide in Genshin Impact",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/matrix-of-eternally-transcendent-algorithms-genshin-impact/",
-      "summary": "Here's a complete guide on how you can defeat the weekly boss Matrix of Eternally Transcendent Algorithms in Genshin Impact.",
-      "published_utc": "2026-12-16T20:38:56+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "windows-11-secure-boot-loop-motherboard-issue",
@@ -8780,18 +9080,6 @@
       }
     },
     {
-      "id": "daad5ced80b590c4db8e",
-      "title": "Halo Studios and Methodical Games Make Major Leadership Changes",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/halo-studios-and-methodical-games-make-major-leadership-changes/",
-      "summary": "Leadership changes have come to Methodical Games and Halo Studios shortly after the announcement of the new Halo work split.",
-      "published_utc": "2026-12-16T19:50:20+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "1e5f42be1245e85ec13a",
       "title": "Why did this interrupt my incredibly normal conversation?",
       "source": "Reddit: r/GTA6",
@@ -8969,46 +9257,6 @@
       }
     },
     {
-      "id": "8026689aefdbd940b42e",
-      "title": "RebsGaming : CJ Cowan joins Methodical Games",
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1ymi3k4/rebsgaming_cj_cowan_joins_methodical_games/",
-      "summary": "[Flair: Leak | 1 upvotes, 0 comments, 1.5/hr]\n​\nActivision’s PR team contacted me again with awesome news about Methodical Games Halo development team: “I wanted to let you know that CJ Cowan has updated his LinkedIn page to reflect that he has joined Methodical Games. CJ Cowan is now Narrative Design Director at Methodical Games, where he is helping shape the next Halo game for Activision. A 13-year veteran of Bungi",
-      "published_utc": "2026-12-16T19:20:37+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 1.5
-      }
-    },
-    {
-      "id": "f640904f251903141ade",
-      "title": "YouTuber turns rare Barco MXRT-6700 medical graphics card into a gaming GPU",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/youtuber-turns-rare-barco-mxrt-6700-medical-graphics-card-into-a-gaming-gpu",
-      "summary": "$80 AMD-powered hospital graphics card runs modern games with unofficial Radeon drivers Barco MXRT-6700 medical graphics card tested in six games YouTuber RandomGaminginHD has tested a graphics card designed for...\nKeep on reading: YouTuber turns rare Barco MXRT-6700 medical graphics card into a gaming GPU",
-      "published_utc": "2026-12-16T19:19:35+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "3d916b4a76340b46e5ee",
-      "title": "Marathon Free Starter Edition Launches March 2027",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/bungie-announces-marathon-free-starter-edition-march/",
-      "summary": "Bungie revealed Marathon Free Starter Edition, arriving in March with the Evolved update to give players an accessible, free entry point.",
-      "published_utc": "2026-12-16T19:12:26+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "superheat-water-heater-powered-by-two-rtx-4090",
       "title": "Бойлер на двух RTX 4090: теперь ваш душ работает на ИИ",
       "source": "VideoCardz",
@@ -9149,18 +9397,6 @@
       }
     },
     {
-      "id": "9720bfba38ed1e6e69c8",
-      "title": "GTA 5 Enhanced Got a Free, Extensive, Lore-Friendly Vehicle and Traffic Overhaul Mod, Featuring 232 Vehicles",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/gta-5-enhanced-got-a-free-extensive-lore-friendly-vehicle-and-traffic-overhaul-mod-featuring-232-vehicles/",
-      "summary": "Modder ‘b3hold’ has released an extensive, lore-friendly vehicle and traffic overhaul mod for GTA 5 Enhanced, called Ikigai Next Gen Traffic. The mod introduces a carefully curated collection of 232 vehicles, combining newer Rockstar vehicles with community-created lore-friendly models. So, let’s dive in. As said, Ikigai Next Gen Traffic adds 232 vehicles and gives the streets … Continue reading GTA 5 Enhanced Got a ",
-      "published_utc": "2026-12-16T18:47:27+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "4478ac2f70fb1ac4c8b2",
       "title": "To the people who say \"They are going back to GTA 5\"...",
       "source": "Reddit: r/GTA6",
@@ -9193,18 +9429,6 @@
       }
     },
     {
-      "id": "b1d7aefd5c03f560ebfa",
-      "title": "Marathon ‘Free Starter Edition’ announced",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/marathon-free-starter-edition-announced",
-      "summary": "Bungie has announced a “Free Starter Edition” of Marathon, which will launch alongside the game’s …\nSource",
-      "published_utc": "2026-12-16T18:35:18+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "marathon-free-starter-edition-march",
       "title": "Bungie переводит Marathon на условно-бесплатную модель",
       "source": "Push Square",
@@ -9215,34 +9439,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "8e644eb75a491a0bf29f",
-      "title": "Squadron 42 Sets June 30, 2027 Release Date on PC",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/squadron-42-june-30-2027-release-date-pc/",
-      "summary": "Star Citizen’s cinematic campaign, Squadron 42, launches on June 30, 2027, for PC via Steam and RSI, featuring an A-list cast and full VR support.",
-      "published_utc": "2026-12-16T18:20:39+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "1d7526286cbe222408fb",
-      "title": "Marathon Free Starter Edition Announcement",
-      "source": "Reddit: r/Games",
-      "url": "https://www.reddit.com/r/Games/comments/1ymgcui/marathon_free_starter_edition_announcement/",
-      "summary": "[Flair: Announcement | 1 upvotes, 0 comments, 1.2/hr]\nExternal link: https://www.bungie.net/7/en/News/Article/marathon_free_starter_edition_announcement",
-      "published_utc": "2026-12-16T18:10:28+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 1.2
-      }
     },
     {
       "id": "a1a6364c2123a284c81a",
@@ -9445,22 +9641,6 @@
       }
     },
     {
-      "id": "9eaeb85f283ed91c27ff",
-      "title": "Just in. NVIDIA develops new chip",
-      "source": "Reddit: r/nvidia",
-      "url": "https://www.reddit.com/r/nvidia/comments/1ymdlbt/just_in_nvidia_develops_new_chip/",
-      "summary": "[Flair: Rumor | 1 upvotes, 0 comments, 0.6/hr]",
-      "published_utc": "2026-12-16T16:20:32+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 0.6
-      }
-    },
-    {
       "id": "571d6ad12926ccc1467c",
       "title": "Squadron 42 | Official Release Date Trailer",
       "source": "Reddit: r/Games",
@@ -9474,22 +9654,6 @@
         "score": 264,
         "comments": 246,
         "velocity": 90.6
-      }
-    },
-    {
-      "id": "919e499b047f2be546e4",
-      "title": "Squadron 42 Releases Jun 30th 2027 on PC",
-      "source": "Reddit: r/Games",
-      "url": "https://www.reddit.com/r/Games/comments/1ymd6y3/squadron_42_releases_jun_30th_2027_on_pc/",
-      "summary": "[Flair: Announcement | 1 upvotes, 0 comments, 0.5/hr]\nExternal link: https://youtu.be/D2PJzlonUYw?si=EqqoeFvuNozBsZKf",
-      "published_utc": "2026-12-16T16:04:23+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 0.5
       }
     },
     {
@@ -9586,28 +9750,28 @@
       "last_modified": "Wed, 16 Dec 2026 19:19:48 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 16 Dec 2026 20:56:00 GMT"
+      "last_modified": "Wed, 16 Dec 2026 21:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"fe18c61d4243eaea9d47aa44d052f51a\"",
       "last_modified": "Wed, 16 Dec 2026 18:35:18 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"1bf000e0334dfaf0847940d8eaf87e5d\"",
-      "last_modified": "Wed, 16 Dec 2026 20:41:53 GMT"
+      "etag": "W/\"3e3fc902afa73b277103b11a30c50ae3\"",
+      "last_modified": "Wed, 16 Dec 2026 21:20:29 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b22fbf1-9c5\"",
-      "last_modified": "Wed, 16 Dec 2026 21:00:33 GMT"
+      "etag": "W/\"6b2302f9-9c6\"",
+      "last_modified": "Wed, 16 Dec 2026 21:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 16 Dec 2026 20:56:33 GMT"
+      "last_modified": "Wed, 16 Dec 2026 21:27:06 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"c0a3522e54f3c9136621a372d195a308\"",
@@ -9618,5 +9782,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-16T21:01:37.395805+00:00"
+  "updated_utc": "2026-12-16T21:31:49.191015+00:00"
 }
