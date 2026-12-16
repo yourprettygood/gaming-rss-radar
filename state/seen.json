@@ -1,5 +1,14 @@
 {
   "seen": {
+    "f7065014dc718461da11": "2026-12-16T20:29:37+00:00",
+    "5dde1252ccd46c438149": "2026-12-16T20:28:43+00:00",
+    "cbc8d2d397ce165f0882": "2026-12-16T20:27:08+00:00",
+    "6d560d24bacaa4ebdb36": "2026-12-16T20:26:33+00:00",
+    "fb0a283e67ed4d920d0d": "2026-12-16T20:25:28+00:00",
+    "9a6ddc31cdd05635a280": "2026-12-16T20:25:00+00:00",
+    "2cbbb4d8ab0bfdf4c112": "2026-12-16T20:24:31+00:00",
+    "7d25783218637587abd6": "2026-12-16T20:23:53+00:00",
+    "e993c2aab33287d3584b": "2026-12-16T20:17:08+00:00",
     "728e4f88ceb05a04273c": "2026-12-16T20:00:06+00:00",
     "43d41c3cc8d591a3d412": "2026-12-16T19:59:45+00:00",
     "9d8ca5ef388b64f24611": "2026-12-16T19:59:45+00:00",
@@ -49,6 +58,7 @@
     "c221eeb68c0f1b7027c0": "2026-12-16T18:00:00+00:00",
     "94eeb2a0adc80b6a265c": "2026-12-16T17:57:51+00:00",
     "84a1801652eb700e8dac": "2026-12-16T17:56:56+00:00",
+    "6052025f9d5e04aca294": "2026-12-16T17:56:25+00:00",
     "96bac034b5015d0fa3f8": "2026-12-16T17:56:16+00:00",
     "767611b65e8946af4d02": "2026-12-16T17:53:47+00:00",
     "8066d37a8da6a90d8b66": "2026-12-16T17:53:36+00:00",
@@ -63,6 +73,7 @@
     "a593bec1dcfa3ddae1ae": "2026-12-16T17:30:00+00:00",
     "b281a855f750fb3ad809": "2026-12-16T17:30:00+00:00",
     "15669d0aa3732068fc67": "2026-12-16T17:23:34+00:00",
+    "7688acf38612e7e30782": "2026-12-16T17:21:36+00:00",
     "074365914fa702c37de1": "2026-12-16T17:17:00+00:00",
     "7f47849aace3db2160b6": "2026-12-16T17:14:28+00:00",
     "5f809ae5fb6d7b91bee7": "2026-12-16T17:00:22+00:00",
@@ -3063,12 +3074,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "path-of-exile-2-steam-concurrent-record",
-      "summary": "Path of Exile 2 hits 682k Steam peak players",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-13T20:31:00.935926+00:00"
-    },
-    {
       "topic": "gta-6-drives-rdr2-gta-4-steam-peaks",
       "summary": "GTA 6 release drives player count peaks for RDR2 and GTA 4 on Steam",
       "source": "Insider Gaming",
@@ -3621,6 +3626,14 @@
       "sent_utc": "2026-12-16T20:02:25.385392+00:00",
       "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1ymihkl/a_helldivers_ii_prototype_has_seemingly_leaked/",
       "tier": "HOT"
+    },
+    {
+      "topic": "windows-11-secure-boot-loop-motherboard-issue",
+      "summary": "Expired Secure Boot certificates cause Windows 11 boot loops",
+      "source": "Reddit: r/pcmasterrace",
+      "sent_utc": "2026-12-16T20:31:51.439548+00:00",
+      "url": "https://www.reddit.com/r/pcmasterrace/comments/1ymji6w/expired_secure_boot_certificates_trap_pc_gamers/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -3631,15 +3644,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "doomsday",
-        "fortnite",
-        "reload"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-14T20:15:11+00:00"
-    },
     {
       "tokens": [
         "28",
@@ -8093,9 +8097,290 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-16T20:00:06+00:00"
+    },
+    {
+      "tokens": [
+        "campaign",
+        "discussions",
+        "end",
+        "evolved",
+        "halo",
+        "of"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-16T17:21:36+00:00"
+    },
+    {
+      "tokens": [
+        "astrobot",
+        "except",
+        "it",
+        "loving",
+        "playing"
+      ],
+      "source": "Reddit: r/PS5",
+      "first_seen_utc": "2026-12-16T17:56:25+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "asrock",
+        "asus",
+        "boot",
+        "certificates",
+        "expired",
+        "gamers",
+        "gigabyte",
+        "in",
+        "loops",
+        "motherboards",
+        "msi"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-16T20:17:08+00:00"
+    },
+    {
+      "tokens": [
+        "broken",
+        "is",
+        "mechanic",
+        "objectively",
+        "proof",
+        "relationship"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T20:23:53+00:00"
+    },
+    {
+      "tokens": [
+        "beautiful",
+        "just",
+        "so"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T20:24:31+00:00"
+    },
+    {
+      "tokens": [
+        "driving",
+        "today",
+        "whatchu"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T20:25:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "best",
+        "better",
+        "but",
+        "ever",
+        "gta",
+        "it",
+        "made",
+        "much",
+        "of",
+        "one",
+        "review"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T20:25:28+00:00"
+    },
+    {
+      "tokens": [
+        "batmobile",
+        "gta",
+        "in",
+        "recreating",
+        "vi"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T20:26:33+00:00"
+    },
+    {
+      "tokens": [
+        "dear",
+        "gta",
+        "rockstar",
+        "vii"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T20:27:08+00:00"
+    },
+    {
+      "tokens": [
+        "do",
+        "how",
+        "lucia",
+        "make",
+        "thicc",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T20:28:43+00:00"
+    },
+    {
+      "tokens": [
+        "do",
+        "events",
+        "fail",
+        "if",
+        "random",
+        "repeat",
+        "them",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T20:29:37+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "windows-11-secure-boot-loop-motherboard-issue",
+      "title": "Windows 11 не грузится: просроченные сертификаты Secure Boot «окирпичивают» старые ПК",
+      "source": "Reddit: r/pcmasterrace",
+      "url": "https://www.reddit.com/r/pcmasterrace/comments/1ymji6w/expired_secure_boot_certificates_trap_pc_gamers/",
+      "summary": "Из-за истечения срока действия сертификатов Microsoft (от 19 октября) владельцы материнских плат ASUS, MSI, GIGABYTE и ASRock столкнулись с цикличной перезагрузкой Windows 11. Проблема вызвана некорректной обработкой новых сертификатов 2023 года в старых прошивках UEFI, которые при обновлении могут повреждать базу данных или удалять ключи при сбросе настроек BIOS. Это лишает игроков доступа к играм с античитами, треб",
+      "published_utc": "2026-12-16T20:31:51.439548+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      },
+      "verification_ru": "✅ Подтверждено (TweakTown, Windows Latest)"
+    },
+    {
+      "id": "f7065014dc718461da11",
+      "title": "Do random events repeat if you fail them?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymjsxz/do_random_events_repeat_if_you_fail_them/",
+      "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]\nI started on a cool random event that moves you to a special location (begins with you helping to move a couch by the roadside), but I screwed it up and died quickly. To my disappointment I respawned normally back in the open world rather than getting a chance to retry the event, and there was nothing at the location where the event started when ",
+      "published_utc": "2026-12-16T20:29:37+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "5dde1252ccd46c438149",
+      "title": "HOW DO YOU MAKE LUCIA THICC!?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymjs7q/how_do_you_make_lucia_thicc/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nI beat the game, just free roaming and exploring and shit. My Lu is maxed out on all stats. >!Her muscle is at 5/5 “Max Enhanced” if that’s any relevant.!< I’m trying to get to Overweight Muscular but she just can’t seem to gain any fat, wtf??\nAs soon as she wakes up, she eats chocolate bars, I knock out her gym workout and then she eats again until she’s ",
+      "published_utc": "2026-12-16T20:28:43+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "cbc8d2d397ce165f0882",
+      "title": "Dear Rockstar, GTA VII...?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymjqwb/dear_rockstar_gta_vii/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI know GTA VII is probably a decade or more away, but Rockstar, if you're listening? How do you top a game where you play as a couple?\n(leans in, whispers) A family.\nGive us four or more playable members of the same dysfunctional family building a criminal empire together. Different personalities, different loyalties, whole mess of family drama.\n",
+      "published_utc": "2026-12-16T20:27:08+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "6d560d24bacaa4ebdb36",
+      "title": "Recreating the Batmobile in GTA VI",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymjqfo/recreating_the_batmobile_in_gta_vi/",
+      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T20:26:33+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "fb0a283e67ed4d920d0d",
+      "title": "GTA 6 Review: One of the best games ever made, but it could have been so much better",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymjpiu/gta_6_review_one_of_the_best_games_ever_made_but/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\n\\[**Spoiler Alert\\]**\nLet's start with the easy part: the visual presentation is simply breathtaking. The game looks amazing.\nSound and music are amazing too.\nGameplay, whether it's driving, shooting or just generally interacting with the world, feels really nice. They've fixed one of the main complaints about RDR2: the characters don't feel as h",
+      "published_utc": "2026-12-16T20:25:28+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "9a6ddc31cdd05635a280",
+      "title": "whatchu driving today ??",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymjp2b/whatchu_driving_today/",
+      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T20:25:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "2cbbb4d8ab0bfdf4c112",
+      "title": "Just so beautiful",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymjonk/just_so_beautiful/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nMan... This game looks so freaking good... ON CONSOLE! My 4070TI Super is impatiently waiting.",
+      "published_utc": "2026-12-16T20:24:31+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "7d25783218637587abd6",
+      "title": "The relationship mechanic is objectively broken, and I have video proof",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymjo3d/the_relationship_mechanic_is_objectively_broken/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nThis isn't another post complaining about how hard it is to maintain a 4/4 relationship. It's actual proof of how punishing the system is.\nI've spent pretty much every second possible playing with Jason & Lucia together outside of chapters 1 & 2. I've maintained a 4/4 relationship throughout my entire playthrough and play as both characters equally. I think it's f",
+      "published_utc": "2026-12-16T20:23:53+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "halo-studios-boss-pierre-hintze-exits-cj-cowan-methodical",
       "title": "Кадровые перестановки в Halo: Пьер Хинце уходит, ветеран Bungie Си Джей Коуэн меняет вектор",
@@ -8827,6 +9112,22 @@
       }
     },
     {
+      "id": "6052025f9d5e04aca294",
+      "title": "Playing Astrobot and loving it! Except...",
+      "source": "Reddit: r/PS5",
+      "url": "https://www.reddit.com/r/PS5/comments/1ymfzv9/playing_astrobot_and_loving_it_except/",
+      "summary": "[Flair: Discussion | 0 upvotes, 43 comments, 0.0/hr]\nThe music is excruciatingly awful. I wasn't expecting a wonderful score, obviously, but damn. I'm finding it incredibly annoying so far.\nThe fact there's no slider to turn down the music is criminal. A shame, as the rest of the game is presented beautifully so far.",
+      "published_utc": "2026-12-16T17:56:25+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 0,
+        "comments": 43,
+        "velocity": 0.0
+      }
+    },
+    {
       "id": "96bac034b5015d0fa3f8",
       "title": "Can I get the Gunrunner Kamacho back if I never registered it",
       "source": "Reddit: r/GTA6",
@@ -8959,18 +9260,6 @@
       "engagement": {}
     },
     {
-      "id": "b281a855f750fb3ad809",
-      "title": "Silver Palace Tops 11 Million Downloads, Showers Players in Free Pulls",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/silver-palace-tops-11-million-downloads-showers-players-in-free-pulls",
-      "summary": "A successful first day.\nAs a subtle reminder of how big these free-to-play RPGs are, Silver Palace has now topped 11 million downloads across PS5, PC, and mobile. That’s within its first 24-ish hours.\nThe detective game, which blends fairytales with Sherlock Holmes-style deduction, has got off to the strongest possible start, then. It’s been helped by some great character designs and strong marketing.\nRead the full a",
-      "published_utc": "2026-12-16T17:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "15669d0aa3732068fc67",
       "title": "Official PC System Requirements for STRANGER THAN HEAVEN",
       "source": "Reddit: r/Games",
@@ -8984,6 +9273,22 @@
         "score": 1,
         "comments": 0,
         "velocity": 1.7
+      }
+    },
+    {
+      "id": "7688acf38612e7e30782",
+      "title": "Halo: Campaign Evolved - /r/Games End of 2026 Discussions",
+      "source": "Reddit: r/Games",
+      "url": "https://www.reddit.com/r/Games/comments/1ymf4lm/halo_campaign_evolved_rgames_end_of_2026/",
+      "summary": "[Flair: End of 2026 Discussion | 36 upvotes, 61 comments, 11.4/hr]\n# [Halo: Campaign Evolved](https://en.wikipedia.org/wiki/Halo:_Campaign_Evolved)\n---\nPlatforms: PC, PS5, XBS\n> Experience where the legend begins. Battle through Halo’s iconic campaign, then squad up with friends for classic PvE survival in Firefight.\n---\nPrompts\n* Does the game capture the feel of the original? Are the updates smartly done?\n* Are the",
+      "published_utc": "2026-12-16T17:21:36+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 36,
+        "comments": 61,
+        "velocity": 11.4
       }
     },
     {
@@ -9160,28 +9465,28 @@
       "last_modified": "Wed, 16 Dec 2026 19:19:48 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 16 Dec 2026 20:00:00 GMT"
+      "last_modified": "Wed, 16 Dec 2026 20:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"fe18c61d4243eaea9d47aa44d052f51a\"",
       "last_modified": "Wed, 16 Dec 2026 18:35:18 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"a6d447d961fd63c7eddf6d8287d00114\"",
-      "last_modified": "Wed, 16 Dec 2026 19:50:22 GMT"
+      "etag": "W/\"f60aabda23d6a825b25bba08c09afa1c\"",
+      "last_modified": "Wed, 16 Dec 2026 20:20:39 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b22ede1-9c5\"",
-      "last_modified": "Wed, 16 Dec 2026 20:00:33 GMT"
+      "etag": "W/\"6b22f4e9-9c6\"",
+      "last_modified": "Wed, 16 Dec 2026 20:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 16 Dec 2026 20:00:20 GMT"
+      "last_modified": "Wed, 16 Dec 2026 20:30:18 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"c0a3522e54f3c9136621a372d195a308\"",
@@ -9192,5 +9497,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-16T20:02:25.774721+00:00"
+  "updated_utc": "2026-12-16T20:31:51.928444+00:00"
 }
