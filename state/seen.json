@@ -1,5 +1,11 @@
 {
   "seen": {
+    "5699786940baca9e6a3d": "2026-12-16T17:00:21+00:00",
+    "d4a01405bef1153c2498": "2026-12-16T17:00:01+00:00",
+    "eed4b6935e623cc2132b": "2026-12-16T17:00:00+00:00",
+    "2ae4b033b05bd9567c56": "2026-12-16T16:56:40+00:00",
+    "689275ed47ee0251d38a": "2026-12-16T16:51:00+00:00",
+    "3b04786290b96b3becf3": "2026-12-16T16:31:53+00:00",
     "840477f51972b711c54a": "2026-12-16T16:25:33+00:00",
     "913ad495a46ba06c2828": "2026-12-16T16:19:00+00:00",
     "0fb2843a123e285a126a": "2026-12-16T16:17:35+00:00",
@@ -2958,12 +2964,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-loses-metacritic-99-score-drops-to-98",
-      "summary": "GTA VI Metacritic score drops from 99 to 98",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-13T17:01:04.468068+00:00"
-    },
-    {
       "topic": "path-of-exile-2-steam-concurrent-record",
       "summary": "Path of Exile 2 hits 682k Steam peak players",
       "source": "Insider Gaming",
@@ -3464,105 +3464,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "any",
-        "but",
-        "came",
-        "copy",
-        "last",
-        "not",
-        "reviewers",
-        "sent",
-        "sure",
-        "they",
-        "week"
-      ],
-      "source": "Bluesky: Stephen Totilo",
-      "first_seen_utc": "2026-12-14T16:43:00+00:00"
-    },
-    {
-      "tokens": [
-        "ai",
-        "biggest",
-        "black",
-        "calls",
-        "come",
-        "creator",
-        "horrific",
-        "is",
-        "myth",
-        "shockwave",
-        "to",
-        "utterly"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-14T16:48:04+00:00"
-    },
-    {
-      "tokens": [
-        "179",
-        "brings",
-        "ips",
-        "mode",
-        "monitor",
-        "msi",
-        "rapid",
-        "technology",
-        "to",
-        "triple"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-14T16:56:20+00:00"
-    },
-    {
-      "tokens": [
-        "discovery",
-        "in",
-        "place",
-        "take",
-        "to",
-        "week"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-14T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "crack",
-        "down",
-        "effort",
-        "eslop",
-        "guidelines",
-        "low",
-        "on",
-        "publishes",
-        "to"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-14T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "hudson",
-        "overwatch"
-      ],
-      "source": "YouTube: Nintendo America",
-      "first_seen_utc": "2026-12-14T17:00:10+00:00"
-    },
-    {
-      "tokens": [
-        "different",
-        "hit",
-        "holidays",
-        "live",
-        "on",
-        "tv"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-14T17:00:22+00:00"
-    },
     {
       "tokens": [
         "gollum",
@@ -7281,7 +7182,68 @@
       ],
       "source": "RockstarINTEL",
       "first_seen_utc": "2026-12-16T16:17:35+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "12",
+        "26",
+        "adrenalin",
+        "amd",
+        "driver",
+        "radeon",
+        "software"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-16T16:31:53+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "42",
+        "age",
+        "but",
+        "citizen",
+        "date",
+        "hide",
+        "it",
+        "later",
+        "off",
+        "spin",
+        "squadron"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-16T16:56:40+00:00"
+    },
+    {
+      "tokens": [
+        "22",
+        "ful",
+        "in",
+        "it",
+        "most",
+        "of",
+        "plunder",
+        "sea",
+        "season",
+        "thieves",
+        "time"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-16T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "amd",
+        "ces",
+        "devices",
+        "promises",
+        "surprises",
+        "teases"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-16T17:00:21+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T16:31:40.315410+00:00"
+  "updated_utc": "2026-12-16T17:01:49.631139+00:00"
 }
