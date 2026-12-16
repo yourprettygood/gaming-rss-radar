@@ -1,5 +1,18 @@
 {
   "seen": {
+    "728e4f88ceb05a04273c": "2026-12-16T20:00:06+00:00",
+    "43d41c3cc8d591a3d412": "2026-12-16T19:59:45+00:00",
+    "9d8ca5ef388b64f24611": "2026-12-16T19:59:45+00:00",
+    "c38a92939e8d9667619a": "2026-12-16T19:59:37+00:00",
+    "d280b6ce3700ad193c64": "2026-12-16T19:58:14+00:00",
+    "035c824304356e9e3de9": "2026-12-16T19:57:33+00:00",
+    "5476743de6c19426de28": "2026-12-16T19:55:01+00:00",
+    "daad5ced80b590c4db8e": "2026-12-16T19:50:20+00:00",
+    "1e5f42be1245e85ec13a": "2026-12-16T19:48:45+00:00",
+    "691dad14877412706fd0": "2026-12-16T19:38:28+00:00",
+    "3d6c1e4467cb4820e782": "2026-12-16T19:36:41+00:00",
+    "eeed32a8477918c12dc5": "2026-12-16T19:36:40.888000+00:00",
+    "df4257cf8e415729b8b7": "2026-12-16T19:33:34.375000+00:00",
     "16e4b36057f4c5a4ee6a": "2026-12-16T19:30:08+00:00",
     "ed02fba4524e3469a45f": "2026-12-16T19:29:43+00:00",
     "78309ccff31c2def8c35": "2026-12-16T19:28:23+00:00",
@@ -9,6 +22,7 @@
     "42738854e3778d00030c": "2026-12-16T19:26:27+00:00",
     "1a999aaff95a6b5f9fe2": "2026-12-16T19:26:00+00:00",
     "d4d1dfd36dc37a352768": "2026-12-16T19:21:21+00:00",
+    "8026689aefdbd940b42e": "2026-12-16T19:20:37+00:00",
     "f640904f251903141ade": "2026-12-16T19:19:35+00:00",
     "3d916b4a76340b46e5ee": "2026-12-16T19:12:26+00:00",
     "d68440725f4f227abd77": "2026-12-16T18:59:56+00:00",
@@ -3591,6 +3605,22 @@
       "sent_utc": "2026-12-16T19:31:24.203750+00:00",
       "url": "https://www.reddit.com/r/GTA6/comments/1ymi9a7/ive_found_a_glitch_that_lets_me_play_without_cops/",
       "tier": "HOT"
+    },
+    {
+      "topic": "halo-studios-boss-pierre-hintze-exits-cj-cowan-methodical",
+      "summary": "Halo Studios boss Pierre Hintze exits, CJ Cowan joins Methodical",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-16T20:02:25.385392+00:00",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4spgwcj422r",
+      "tier": "HOT"
+    },
+    {
+      "topic": "helldivers-2-prototype-leaked",
+      "summary": "Helldivers 2 prototype screenshots leaked on Reddit",
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "sent_utc": "2026-12-16T20:02:25.385392+00:00",
+      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1ymihkl/a_helldivers_ii_prototype_has_seemingly_leaked/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -3601,49 +3631,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "ai",
-        "because",
-        "beyond",
-        "but",
-        "devs",
-        "didn",
-        "got",
-        "in",
-        "many",
-        "ready",
-        "realm",
-        "spyro"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-14T19:34:00+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "chat",
-        "disclosures",
-        "fee",
-        "million",
-        "sued",
-        "super",
-        "youtube"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-14T19:40:05+00:00"
-    },
-    {
-      "tokens": [
-        "anticipated",
-        "most",
-        "of",
-        "poll",
-        "what"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-14T20:00:00+00:00"
-    },
     {
       "tokens": [
         "doomsday",
@@ -7974,9 +7961,346 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-16T19:30:08+00:00"
+    },
+    {
+      "tokens": [
+        "cj",
+        "cowan",
+        "joins",
+        "methodical",
+        "rebsgaming"
+      ],
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "first_seen_utc": "2026-12-16T19:20:37+00:00"
+    },
+    {
+      "tokens": [
+        "helldivers",
+        "ii",
+        "leaked",
+        "prototype",
+        "seemingly"
+      ],
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "first_seen_utc": "2026-12-16T19:36:41+00:00"
+    },
+    {
+      "tokens": [
+        "conversation",
+        "did",
+        "incredibly",
+        "interrupt",
+        "my",
+        "normal",
+        "why"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T19:48:45+00:00"
+    },
+    {
+      "tokens": [
+        "changes",
+        "halo",
+        "leadership",
+        "major",
+        "make",
+        "methodical",
+        "studios"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-16T19:50:20+00:00"
+    },
+    {
+      "tokens": [
+        "henry",
+        "rollins"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T19:55:01+00:00"
+    },
+    {
+      "tokens": [
+        "bikes",
+        "blue",
+        "boys",
+        "dropped",
+        "fr",
+        "in",
+        "loot",
+        "luckily",
+        "me",
+        "my",
+        "no",
+        "op"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T19:57:33+00:00"
+    },
+    {
+      "tokens": [
+        "in",
+        "jason",
+        "safehouse",
+        "weirdness"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T19:58:14+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "100",
+        "chapter",
+        "circumstances",
+        "do",
+        "ending",
+        "in",
+        "know",
+        "lead",
+        "to",
+        "we",
+        "what"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T19:59:37+00:00"
+    },
+    {
+      "tokens": [
+        "drugs",
+        "lucia",
+        "on"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T19:59:45+00:00"
+    },
+    {
+      "tokens": [
+        "business",
+        "juggernaut",
+        "partners"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T19:59:45+00:00"
+    },
+    {
+      "tokens": [
+        "die",
+        "embarrassing",
+        "most",
+        "possibly",
+        "to",
+        "way"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T20:00:06+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "halo-studios-boss-pierre-hintze-exits-cj-cowan-methodical",
+      "title": "Кадровые перестановки в Halo: Пьер Хинце уходит, ветеран Bungie Си Джей Коуэн меняет вектор",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4spgwcj422r",
+      "summary": "Глава Halo Studios Пьер Хинце покидает свой пост. В то же время бывший сотрудник Bungie Си Джей Коуэн присоединился к новой студии Methodical в качестве ведущего нарративного дизайнера.",
+      "published_utc": "2026-12-16T20:02:25.385392+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 44,
+        "reposts": 6,
+        "replies": 2
+      }
+    },
+    {
+      "id": "helldivers-2-prototype-leaked",
+      "title": "Утечка: в сеть попали скриншоты раннего прототипа Helldivers 2",
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1ymihkl/a_helldivers_ii_prototype_has_seemingly_leaked/",
+      "summary": "Слух: на Reddit появились скриншоты, якобы демонстрирующие раннюю версию Helldivers 2. Официальные игровые издания пока не подтверждали подлинность этих материалов.",
+      "published_utc": "2026-12-16T20:02:25.385392+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 2.5
+      },
+      "verification_ru": "🔎 Первоисточник: Reddit (r/GamingLeaksAndRumours)"
+    },
+    {
+      "id": "728e4f88ceb05a04273c",
+      "title": "Possibly the most embarrassing way to die",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymj2ir/possibly_the_most_embarrassing_way_to_die/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T20:00:06+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "43d41c3cc8d591a3d412",
+      "title": "Lucia on drugs 🌀🍄‍🟫👁️",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymj24b/lucia_on_drugs/",
+      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T19:59:45+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "9d8ca5ef388b64f24611",
+      "title": "Juggernaut Business Partners",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymj24a/juggernaut_business_partners/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nIf these two built a business together it would be so over for everyone.. They're both loveable pieces of shits that will put everything on the line to get shit done.\nManagement, investments, logistic, acquistion, hell, and death. They're both a mess but somehow extremely practical.",
+      "published_utc": "2026-12-16T19:59:45+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "c38a92939e8d9667619a",
+      "title": "Do we know 100% what circumstances lead to the ending in chapter 1?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymj1zn/do_we_know_100_what_circumstances_lead_to_the/",
+      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nIm at 99% so please no ending spoilers but do we know for sure all the details that lead to the ending in chapter 1?\nWe know it was Giorgio’s drive. We know it is dirt on Fuentes and possibly her corrupt associates (Mendez and more). I’ve inferred the Mattia was dropping it off for an exchange with Camilas people (the statue being a crass gift fr",
+      "published_utc": "2026-12-16T19:59:37+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "d280b6ce3700ad193c64",
+      "title": "More weirdness in Jason's safehouse..",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymj0t6/more_weirdness_in_jasons_safehouse/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nSo some random npc was stood in the kitchen? I travelled away from area and he was gone when I got back, kinda spooked me ngl.",
+      "published_utc": "2026-12-16T19:58:14+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "035c824304356e9e3de9",
+      "title": "Them boys in blue set me up fr. Waited till I picked up my dropped loot with no stars. Luckily the bikes OP",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymj05f/them_boys_in_blue_set_me_up_fr_waited_till_i/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nCame back to a different section after dropping a bag there, I was taking my sweet time no worries in sight. And they lit my ass up with their lights as soon as I got back on the bike with it. You can see my map was clear with no red, no knowledge of my outfit or what I looked like. He still skipped all stages of suspicion once I was trying to dr",
+      "published_utc": "2026-12-16T19:57:33+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "5476743de6c19426de28",
+      "title": "Henry Rollins",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymiy0l/henry_rollins/",
+      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 4.0/hr]\nYippie",
+      "published_utc": "2026-12-16T19:55:01+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "daad5ced80b590c4db8e",
+      "title": "Halo Studios and Methodical Games Make Major Leadership Changes",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/halo-studios-and-methodical-games-make-major-leadership-changes/",
+      "summary": "Leadership changes have come to Methodical Games and Halo Studios shortly after the announcement of the new Halo work split.",
+      "published_utc": "2026-12-16T19:50:20+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "1e5f42be1245e85ec13a",
+      "title": "Why did this interrupt my incredibly normal conversation?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymish5/why_did_this_interrupt_my_incredibly_normal/",
+      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T19:48:45+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "691dad14877412706fd0",
+      "title": "Variety: “Xbox’s Halo Studios Boss Pierre Hintze to Exit, Bungie Vet CJ Cowan Joins New ‘Halo’ Game Studio Methodical as Narrative Lead”",
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1ymij39/variety_xboxs_halo_studios_boss_pierre_hintze_to/",
+      "summary": "[Flair: Rumour | 2 upvotes, 0 comments, 5.3/hr]\nSource: https://variety.com/2026/gaming/news/halo-studios-pierre-hintze-exits-new-game-bungie-cj-cowan-1236976097/",
+      "published_utc": "2026-12-16T19:38:28+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 2,
+        "comments": 0,
+        "velocity": 5.3
+      }
+    },
+    {
+      "id": "eeed32a8477918c12dc5",
+      "title": "Xbox’s Halo Studios boss Pierre Hintze to exit, Bungie vet CJ Cowan joins new Halo game studio Methodical as narrative lead",
+      "source": "Bluesky: Shinobi602",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4spmi6jn22h",
+      "summary": "Xbox’s Halo Studios boss Pierre Hintze to exit, Bungie vet CJ Cowan joins new Halo game studio Methodical as narrative lead\n\n➡️ variety.com/2026/gaming/...\n\nCJ Cowan worked on Halo: CE, Halo 2, 3, ODST, Reach as well as Destiny\n[Bluesky engagement: 23 likes, 2 reposts, 1 replies]",
+      "published_utc": "2026-12-16T19:36:40.888000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 23,
+        "reposts": 2,
+        "replies": 1
+      }
+    },
     {
       "id": "gta-6-no-cops-glitch-sugar-factory",
       "title": "Глитч в GTA 6: как играть без полиции",
@@ -8104,6 +8428,22 @@
         "score": 2,
         "comments": 0,
         "velocity": 8.0
+      }
+    },
+    {
+      "id": "8026689aefdbd940b42e",
+      "title": "RebsGaming : CJ Cowan joins Methodical Games",
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1ymi3k4/rebsgaming_cj_cowan_joins_methodical_games/",
+      "summary": "[Flair: Leak | 1 upvotes, 0 comments, 1.5/hr]\n​\nActivision’s PR team contacted me again with awesome news about Methodical Games Halo development team: “I wanted to let you know that CJ Cowan has updated his LinkedIn page to reflect that he has joined Methodical Games. CJ Cowan is now Narrative Design Director at Methodical Games, where he is helping shape the next Halo game for Activision. A 13-year veteran of Bungi",
+      "published_utc": "2026-12-16T19:20:37+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 1.5
       }
     },
     {
@@ -8809,39 +9149,39 @@
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"982bcf1a2a2300b49f4f6b7bfdf07c61\""
+      "etag": "\"1611ccbc87d1ba3e7869c6138cdf7de3\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"7fe54c43ec0348c5e0c60f512eb8636f\"",
-      "last_modified": "Wed, 16 Dec 2026 19:22:35 GMT"
+      "etag": "W/\"38411990fad8afaf3dd18765f9a3d72c\"",
+      "last_modified": "Wed, 16 Dec 2026 19:36:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"57364ffd3d4097af046a3e4feb888702\"",
       "last_modified": "Wed, 16 Dec 2026 19:19:48 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 16 Dec 2026 19:28:00 GMT"
+      "last_modified": "Wed, 16 Dec 2026 20:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"fe18c61d4243eaea9d47aa44d052f51a\"",
       "last_modified": "Wed, 16 Dec 2026 18:35:18 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"3d0fdd7a75b0aa6319773efbcb347f55\"",
-      "last_modified": "Wed, 16 Dec 2026 19:12:28 GMT"
+      "etag": "W/\"a6d447d961fd63c7eddf6d8287d00114\"",
+      "last_modified": "Wed, 16 Dec 2026 19:50:22 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b22e6d8-9c7\"",
-      "last_modified": "Wed, 16 Dec 2026 19:30:32 GMT"
+      "etag": "W/\"6b22ede1-9c5\"",
+      "last_modified": "Wed, 16 Dec 2026 20:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 16 Dec 2026 19:30:56 GMT"
+      "last_modified": "Wed, 16 Dec 2026 20:00:20 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"c0a3522e54f3c9136621a372d195a308\"",
@@ -8852,5 +9192,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-16T19:31:24.821273+00:00"
+  "updated_utc": "2026-12-16T20:02:25.774721+00:00"
 }
