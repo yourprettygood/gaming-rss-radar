@@ -1,5 +1,8 @@
 {
   "seen": {
+    "87bd8e49f4bcd6c210f4": "2026-12-16T11:23:40+00:00",
+    "0db89ab30c93b588573a": "2026-12-16T11:13:49+00:00",
+    "637e40888f3f2cc883b7": "2026-12-16T11:00:22+00:00",
     "96b41311db3ee8953a52": "2026-12-16T10:55:25+00:00",
     "48d3eccdebd50f7f3cdf": "2026-12-16T10:53:48+00:00",
     "4abce0746154e35f71a6": "2026-12-16T10:51:28+00:00",
@@ -3281,22 +3284,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2",
-        "arrives",
-        "as",
-        "fallen",
-        "lords",
-        "of",
-        "orders",
-        "pre",
-        "start",
-        "strong"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-14T11:25:15+00:00"
-    },
-    {
-      "tokens": [
         "administration",
         "borrowing",
         "declining",
@@ -4326,24 +4313,6 @@
       ],
       "source": "YouTube: PlayStation",
       "first_seen_utc": "2026-12-14T18:15:50+00:00"
-    },
-    {
-      "tokens": [
-        "campaign",
-        "co",
-        "evolved",
-        "firefight",
-        "free",
-        "getting",
-        "halo",
-        "is",
-        "op",
-        "pve",
-        "update",
-        "week"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-14T11:17:49+00:00"
     },
     {
       "tokens": [
@@ -6982,7 +6951,91 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-16T10:55:25+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "6",
+        "chapter",
+        "every",
+        "gta",
+        "in",
+        "list",
+        "mission",
+        "no",
+        "of",
+        "order",
+        "point"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-16T10:00:38+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "balsero",
+        "code",
+        "drug",
+        "find",
+        "gta",
+        "kitty",
+        "lab",
+        "labs",
+        "litter",
+        "locations",
+        "north"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-16T10:00:53+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "audacity",
+        "coin",
+        "dacity",
+        "gta",
+        "maximum",
+        "profit",
+        "sell",
+        "to",
+        "when"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-16T11:00:22+00:00"
+    },
+    {
+      "tokens": [
+        "3070",
+        "comeback",
+        "expected",
+        "geforce",
+        "limited",
+        "rtx",
+        "than",
+        "ti"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-16T11:13:49+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "60fps",
+        "at",
+        "better",
+        "dawn",
+        "even",
+        "going",
+        "isn",
+        "it",
+        "least",
+        "on",
+        "pro"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-16T11:23:40+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T11:01:43.401535+00:00"
+  "updated_utc": "2026-12-16T11:31:15.793500+00:00"
 }
