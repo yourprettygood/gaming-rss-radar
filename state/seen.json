@@ -1,6 +1,18 @@
 {
   "seen": {
+    "2b615906d30d0fb94dc5": "2026-12-16T23:00:58+00:00",
+    "fccf2932d58a2340d3e1": "2026-12-16T23:00:32+00:00",
+    "846b615427f89b780f41": "2026-12-16T22:58:19+00:00",
+    "776e53072a812d021e5c": "2026-12-16T22:57:59+00:00",
+    "3dc4c689baad9306447f": "2026-12-16T22:55:06+00:00",
+    "190b45c862f1f2b58d22": "2026-12-16T22:54:29+00:00",
+    "4bf2b49e77a8c561f96b": "2026-12-16T22:52:31+00:00",
+    "3f703b76bbad9d66b2b8": "2026-12-16T22:49:02+00:00",
+    "0b9d45cb4555313f6561": "2026-12-16T22:31:16+00:00",
+    "b725bb7e290924ca581c": "2026-12-16T22:30:38+00:00",
     "61a92bdcd4371aaf8d91": "2026-12-16T22:30:32+00:00",
+    "6faa162b186ba2e22994": "2026-12-16T22:30:15+00:00",
+    "2eb36422252c92962812": "2026-12-16T22:30:00+00:00",
     "5b441bfe2af0640a86ee": "2026-12-16T22:29:45+00:00",
     "8a6a6d85a52487c5dead": "2026-12-16T22:28:32+00:00",
     "85c6e0d93b08fd67f526": "2026-12-16T22:27:08+00:00",
@@ -8,6 +20,7 @@
     "4c75786ab7c650d9ae15": "2026-12-16T22:23:39+00:00",
     "afdeaacf583edb402362": "2026-12-16T22:23:21+00:00",
     "03e8d0c75e61bf48361b": "2026-12-16T22:23:18+00:00",
+    "8584c90bd9a5b4eba017": "2026-12-16T22:23:07+00:00",
     "02722549b9218c02eb65": "2026-12-16T22:22:36.692000+00:00",
     "b429d886fe9b91f9f113": "2026-12-16T22:22:22+00:00",
     "f2c0f009752b60d37e17": "2026-12-16T22:19:04+00:00",
@@ -3128,12 +3141,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "nway-studio-shutdown-power-rangers-delisted",
-      "summary": "nWay studio shuts down after Power Rangers games delisted",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-13T23:01:13.447154+00:00"
-    },
-    {
       "topic": "sapphire-warns-radeon-gpu-price-hikes",
       "summary": "Sapphire advises buyers not to delay purchasing Radeon graphics cards",
       "source": "VideoCardz",
@@ -3706,22 +3713,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "deduction",
-        "despite",
-        "escapes",
-        "fc",
-        "group",
-        "open",
-        "points",
-        "pro",
-        "stage",
-        "vejrgang"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-14T22:36:33+00:00"
-    },
     {
       "tokens": [
         "accounts",
@@ -8799,9 +8790,274 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-16T22:30:32+00:00"
+    },
+    {
+      "tokens": [
+        "date",
+        "dual",
+        "final",
+        "in",
+        "man",
+        "mega",
+        "override"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-16T22:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "39",
+        "celebrating",
+        "history",
+        "man",
+        "mega",
+        "of",
+        "years"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-16T22:30:15+00:00"
+    },
+    {
+      "tokens": [
+        "can",
+        "life",
+        "literally",
+        "me",
+        "of",
+        "violent"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T22:49:02+00:00"
+    },
+    {
+      "tokens": [
+        "chill",
+        "day",
+        "diving",
+        "fishing",
+        "of",
+        "scuba"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T22:52:31+00:00"
+    },
+    {
+      "tokens": [
+        "apr",
+        "ce",
+        "gta",
+        "panneau",
+        "repenses",
+        "tu",
+        "vi"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T22:54:29+00:00"
+    },
+    {
+      "tokens": [
+        "dialogue",
+        "events",
+        "finished",
+        "give",
+        "many",
+        "mystic",
+        "random",
+        "rita",
+        "strange",
+        "unique",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T22:55:06+00:00"
+    },
+    {
+      "tokens": [
+        "bricked",
+        "completely",
+        "exhausted",
+        "feel",
+        "file",
+        "my",
+        "options",
+        "save",
+        "seems",
+        "to",
+        "ve"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T22:57:59+00:00"
+    },
+    {
+      "tokens": [
+        "abuse",
+        "drake",
+        "jason",
+        "like",
+        "making",
+        "on",
+        "tips"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T22:58:19+00:00"
+    },
+    {
+      "tokens": [
+        "anywhere",
+        "billy",
+        "compound",
+        "doesn",
+        "drop",
+        "give",
+        "impaler",
+        "it",
+        "me",
+        "off",
+        "steal",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T23:00:32+00:00"
+    },
+    {
+      "tokens": [
+        "annoying",
+        "bug",
+        "glitch"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T23:00:58+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "2b615906d30d0fb94dc5",
+      "title": "Annoying bug/glitch?:",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymn90a/annoying_bugglitch/",
+      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 1 upvotes, 0 comments, 4.0/hr]\nIt’s a marker for Kirk the skunk ape side mission. However, I can’t seem to start this one. I’ve been parked out here for 3 in gave days lol. What am I doing wrong?",
+      "published_utc": "2026-12-16T23:00:58+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "fccf2932d58a2340d3e1",
+      "title": "When I steal Billy’s impaler from the compound it doesn’t give me anywhere to drop it off",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymn8ko/when_i_steal_billys_impaler_from_the_compound_it/",
+      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 1 upvotes, 0 comments, 4.0/hr]\nWhat am I supposed to do? I have no idea what to do. I repaired it and have been waiting in the car I try calling him nothing happens. Is this a glitch? I parked it in my garage for now",
+      "published_utc": "2026-12-16T23:00:32+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "846b615427f89b780f41",
+      "title": "Tips on making Jason look more like Drake (for abuse)",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymn6s6/tips_on_making_jason_look_more_like_drake_for/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nLucia player here, how do i make my Jason look the most like Drake so i can be emotionally distant and abusive to him? Store recommendations? Shoes? Ice? Anything helps thanks <3",
+      "published_utc": "2026-12-16T22:58:19+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "776e53072a812d021e5c",
+      "title": "My save file seems to have completely bricked and I feel I've exhausted all options.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymn6j6/my_save_file_seems_to_have_completely_bricked_and/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nI was on the \"Dirty Work\" mission and waiting for the call from Andrea that never came. The option to go to the safe house and sleep was blocked. The option to switch to Jason was blocked.\nI reloaded the last save to no avail. After I felt I had tried everything, I reverted to a save that was 10% back in story progression.\nThis time around I was Jason and the firs",
+      "published_utc": "2026-12-16T22:57:59+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "3dc4c689baad9306447f",
+      "title": "Rita the mystic will give unique dialogue about many strange random events that you have finished",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymn4c2/rita_the_mystic_will_give_unique_dialogue_about/",
+      "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]\nShe will talk about the skunk ape, about saving the alien, about the ghost of the serial killer and a warning to not return to his lair (I had killed him) and then talks about the ghost girl in the car and a dialogue about my hands being clean (professional profile) and being in a healthy relationship (4/4) relationship.",
+      "published_utc": "2026-12-16T22:55:06+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "190b45c862f1f2b58d22",
+      "title": "Tu repenses à ce panneau après GTA VI …",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymn3vp/tu_repenses_à_ce_panneau_après_gta_vi/",
+      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nDonc maintenant on sait que CJ a bien existé aussi dans l’univers HD\nMoi je pense ma théorie à l’avenir il y aura un remake dans l’univers HD pour Vice City et San Andreas. Il y a beaucoup de demande pour les retrouver en bonne état. D’abord un remake/remaster de GTA IV ou un DLC Liberty pour le 29/04/2028🙏\nUne autre théorie aussi c’est que Hanga",
+      "published_utc": "2026-12-16T22:54:29+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "4bf2b49e77a8c561f96b",
+      "title": "A chill day of fishing and scuba diving",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymn2cl/a_chill_day_of_fishing_and_scuba_diving/",
+      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 2 upvotes, 0 comments, 8.0/hr]",
+      "published_utc": "2026-12-16T22:52:31+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 2,
+        "comments": 0,
+        "velocity": 8.0
+      }
+    },
+    {
+      "id": "3f703b76bbad9d66b2b8",
+      "title": "Literally can't get out of violent for the life of me",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymmznz/literally_cant_get_out_of_violent_for_the_life_of/",
+      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 4.0/hr]\nTried to make this post earlier and everyone shat themselves and bitched at me so I have to rewrite it lmao\nGet in a fight with a pedestrian, they'll pull a gun on you, shoot them first, you're the bad guy. Get in a shootout and throw a grenade? You're the bad guy because someone was incapacitated near the explosion.\nAnything you do in this game makes you the bad",
+      "published_utc": "2026-12-16T22:49:02+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "mega-man-dual-override-release-date",
       "title": "Анонсирована дата выхода Mega Man: Dual Override",
@@ -9649,134 +9905,6 @@
       "verification_ru": "🔎 Первоисточник: Reddit (r/GamingLeaksAndRumours)"
     },
     {
-      "id": "728e4f88ceb05a04273c",
-      "title": "Possibly the most embarrassing way to die",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymj2ir/possibly_the_most_embarrassing_way_to_die/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T20:00:06+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "43d41c3cc8d591a3d412",
-      "title": "Lucia on drugs 🌀🍄‍🟫👁️",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymj24b/lucia_on_drugs/",
-      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T19:59:45+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "9d8ca5ef388b64f24611",
-      "title": "Juggernaut Business Partners",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymj24a/juggernaut_business_partners/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nIf these two built a business together it would be so over for everyone.. They're both loveable pieces of shits that will put everything on the line to get shit done.\nManagement, investments, logistic, acquistion, hell, and death. They're both a mess but somehow extremely practical.",
-      "published_utc": "2026-12-16T19:59:45+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "c38a92939e8d9667619a",
-      "title": "Do we know 100% what circumstances lead to the ending in chapter 1?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymj1zn/do_we_know_100_what_circumstances_lead_to_the/",
-      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nIm at 99% so please no ending spoilers but do we know for sure all the details that lead to the ending in chapter 1?\nWe know it was Giorgio’s drive. We know it is dirt on Fuentes and possibly her corrupt associates (Mendez and more). I’ve inferred the Mattia was dropping it off for an exchange with Camilas people (the statue being a crass gift fr",
-      "published_utc": "2026-12-16T19:59:37+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "d280b6ce3700ad193c64",
-      "title": "More weirdness in Jason's safehouse..",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymj0t6/more_weirdness_in_jasons_safehouse/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nSo some random npc was stood in the kitchen? I travelled away from area and he was gone when I got back, kinda spooked me ngl.",
-      "published_utc": "2026-12-16T19:58:14+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "035c824304356e9e3de9",
-      "title": "Them boys in blue set me up fr. Waited till I picked up my dropped loot with no stars. Luckily the bikes OP",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymj05f/them_boys_in_blue_set_me_up_fr_waited_till_i/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nCame back to a different section after dropping a bag there, I was taking my sweet time no worries in sight. And they lit my ass up with their lights as soon as I got back on the bike with it. You can see my map was clear with no red, no knowledge of my outfit or what I looked like. He still skipped all stages of suspicion once I was trying to dr",
-      "published_utc": "2026-12-16T19:57:33+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "5476743de6c19426de28",
-      "title": "Henry Rollins",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymiy0l/henry_rollins/",
-      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 4.0/hr]\nYippie",
-      "published_utc": "2026-12-16T19:55:01+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "1e5f42be1245e85ec13a",
-      "title": "Why did this interrupt my incredibly normal conversation?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymish5/why_did_this_interrupt_my_incredibly_normal/",
-      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T19:48:45+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
       "id": "691dad14877412706fd0",
       "title": "Variety: “Xbox’s Halo Studios Boss Pierre Hintze to Exit, Bungie Vet CJ Cowan Joins New ‘Halo’ Game Studio Methodical as Narrative Lead”",
       "source": "Reddit: r/GamingLeaksAndRumours",
@@ -10071,19 +10199,19 @@
       "etag": "\"a68707918ce9b54eaa6d951155cf69a4\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"38411990fad8afaf3dd18765f9a3d72c\"",
-      "last_modified": "Wed, 16 Dec 2026 19:36:00 GMT"
+      "etag": "W/\"359f7495f185619d778065a262f0780a\"",
+      "last_modified": "Wed, 16 Dec 2026 22:51:48 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"2b92e3c8c1d2749ac26d1e4eba3992c2\"",
-      "last_modified": "Wed, 16 Dec 2026 19:19:49 GMT"
+      "etag": "\"0e8b0ef8f90b62ad7d75ae127b79b35e\"",
+      "last_modified": "Wed, 16 Dec 2026 22:31:21 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 16 Dec 2026 22:28:00 GMT"
+      "last_modified": "Wed, 16 Dec 2026 22:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"48b86daa2f5e0984074e7f5e040a7354\"",
-      "last_modified": "Wed, 16 Dec 2026 22:20:02 GMT"
+      "etag": "\"a94d591616252e7e76818fa1543004d4\"",
+      "last_modified": "Wed, 16 Dec 2026 22:58:42 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"3e3fc902afa73b277103b11a30c50ae3\"",
@@ -10093,14 +10221,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b231109-9c6\"",
-      "last_modified": "Wed, 16 Dec 2026 22:30:33 GMT"
+      "etag": "W/\"6b231812-9c6\"",
+      "last_modified": "Wed, 16 Dec 2026 23:00:34 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 16 Dec 2026 22:25:59 GMT"
+      "last_modified": "Wed, 16 Dec 2026 23:01:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -10111,5 +10239,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-16T22:31:51.205133+00:00"
+  "updated_utc": "2026-12-16T23:01:38.453957+00:00"
 }
