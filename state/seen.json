@@ -1,5 +1,9 @@
 {
   "seen": {
+    "44c1364b595d6cb39cd0": "2026-12-16T00:59:00+00:00",
+    "e134e1e0baf0b9c7efa3": "2026-12-16T00:45:06+00:00",
+    "74589b155d5b179a19f3": "2026-12-16T00:45:00+00:00",
+    "80a86e456e0acf75e080": "2026-12-16T00:30:00+00:00",
     "5b13148e205b90b96565": "2026-12-16T00:09:42+00:00",
     "8ad55b17408cec4aa1f9": "2026-12-15T23:42:05+00:00",
     "07d57ae266062afa7e6c": "2026-12-15T23:19:03+00:00",
@@ -3216,6 +3220,12 @@
       "summary": "Steam Replay 2026 statistics feature is now available",
       "source": "Bluesky: Wario64",
       "sent_utc": "2026-12-15T23:01:41.421510+00:00"
+    },
+    {
+      "topic": "warframe-switch-2-40hz-vrr-update",
+      "summary": "Warframe Update Tau adds 40Hz and VRR for Switch 2",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-16T01:01:03.649511+00:00"
     }
   ],
   "reminded_events": {
@@ -3530,19 +3540,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-14T11:25:15+00:00"
-    },
-    {
-      "tokens": [
-        "14th",
-        "20th",
-        "25",
-        "guide",
-        "plus",
-        "ps",
-        "week"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-14T01:00:00+00:00"
     },
     {
       "tokens": [
@@ -6865,7 +6862,52 @@
       ],
       "source": "GitHub DMCA",
       "first_seen_utc": "2026-12-16T00:09:42+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "40hz",
+        "adds",
+        "docked",
+        "mode",
+        "support",
+        "update",
+        "vrr",
+        "warframe"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-16T00:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "4",
+        "change",
+        "costume",
+        "persona",
+        "revival",
+        "vol"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-16T00:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "52",
+        "an",
+        "at",
+        "avengers",
+        "debuts",
+        "doomsday",
+        "film",
+        "lowest",
+        "on",
+        "rotten",
+        "tomatoes"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-16T00:59:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T00:31:03.949323+00:00"
+  "updated_utc": "2026-12-16T01:01:04.028507+00:00"
 }
