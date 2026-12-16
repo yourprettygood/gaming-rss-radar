@@ -46,6 +46,15 @@
       "url": "https://www.nintendo.com/us/nintendo-direct/"
     },
     {
+      "id": "curse-of-the-crimson-stag-release",
+      "title_ru": "Релиз Curse of the Crimson Stag на Switch 2, PS5, Xbox Series, Switch и ПК",
+      "post_target_utc": "2027-01-18T15:00:00+00:00",
+      "remind_hours_before": 5,
+      "angle_ru": "Масштабный мультиплатформенный релиз одновременно на всех актуальных системах, включая Nintendo Switch 2.",
+      "visual_ru": "Официальный арт игры с датой релиза и списком платформ.",
+      "url": "https://www.vgchartz.com"
+    },
+    {
       "id": "forza-horizon-6-ps5-early-access",
       "title_ru": "Ранний доступ Forza Horizon 6 на PS5 и выход DLC Racers Paradise",
       "post_target_utc": "2027-01-21T16:00:00+00:00",
@@ -80,7 +89,16 @@
       "angle_ru": "Крупный эксклюзив Switch 2 от MercurySteam и Nintendo EPD — сиквел Metroid Dread. Отличный инфоповод: оценки, разбор производительности на Switch 2 и баттл релизов одного дня (Until Dawn 2 vs Metroid Ravenous).",
       "visual_ru": "Арт Metroid Ravenous / сравнение оценок двух главных релизов дня",
       "url": "https://www.nintendo.com/"
+    },
+    {
+      "id": "wheelmates-ps5-xbox-series-release",
+      "title_ru": "Релиз WheelMates на PlayStation 5 и Xbox Series X/S",
+      "post_target_utc": "2027-02-17T15:00:00+00:00",
+      "remind_hours_before": 5,
+      "angle_ru": "Новая гоночная аркада выходит на консолях текущего поколения в разгар насыщенного игрового сезона.",
+      "visual_ru": "Геймплейный скриншот с демонстрацией заездов.",
+      "url": "https://cogconnected.com"
     }
   ],
-  "updated_utc": "2026-12-16T18:00:00+00:00"
+  "updated_utc": "2026-12-16T18:04:51.407615+00:00"
 }

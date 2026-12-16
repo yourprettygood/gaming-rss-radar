@@ -3542,31 +3542,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "atlantis",
-        "city",
-        "discovered",
-        "gta",
-        "lost",
-        "of",
-        "players",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-14T18:02:49+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "brink",
-        "on",
-        "witcher",
-        "world"
-      ],
-      "source": "YouTube: NVIDIA GeForce",
-      "first_seen_utc": "2026-12-14T18:03:24+00:00"
-    },
-    {
-      "tokens": [
         "crack",
         "down",
         "eshop",
@@ -8096,6 +8071,6 @@
       "last_modified": "Wed, 16 Dec 2026 17:37:10 GMT"
     }
   },
-  "last_events_sync_utc": "",
-  "updated_utc": "2026-12-16T18:01:28.025282+00:00"
+  "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
+  "updated_utc": "2026-12-16T18:05:00.384389+00:00"
 }
