@@ -1,5 +1,7 @@
 {
   "seen": {
+    "5fc3ad99870d1a6e3bb9": "2026-12-16T09:45:00+00:00",
+    "03e91806a79e3338a6fd": "2026-12-16T09:39:40+00:00",
     "1bb25c104095e0cbd5bf": "2026-12-16T09:17:50+00:00",
     "c9812b0a07bd6718e21a": "2026-12-16T09:08:20+00:00",
     "926d4d4ea395018ac65f": "2026-12-16T09:05:05+00:00",
@@ -2853,12 +2855,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-xbox-achievement-bans",
-      "summary": "Xbox players face bans over GTA 6 achievement name",
-      "source": "MP1st",
-      "sent_utc": "2026-12-13T09:39:52.639687+00:00"
-    },
-    {
       "topic": "eve-online-data-breach-exposes-real-identities",
       "summary": "Eve Online data breach exposes player accounts and real names",
       "source": "Eurogamer",
@@ -3275,98 +3271,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "angered",
-        "chinese",
-        "flag",
-        "gta",
-        "in",
-        "players",
-        "taiwanese",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-14T09:37:48+00:00"
-    },
-    {
-      "tokens": [
-        "back",
-        "brings",
-        "charts",
-        "genre",
-        "rhythm",
-        "stage",
-        "ten",
-        "top",
-        "tour",
-        "uk"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-14T09:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "effect",
-        "gta",
-        "having",
-        "is",
-        "on",
-        "players",
-        "psychological",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-14T09:45:10+00:00"
-    },
-    {
-      "tokens": [
-        "create",
-        "gta",
-        "how",
-        "iconic",
-        "in",
-        "outfits",
-        "to",
-        "tommy",
-        "vercetti",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-14T09:52:23+00:00"
-    },
-    {
-      "tokens": [
-        "20",
-        "buy",
-        "chance",
-        "feature",
-        "in",
-        "last",
-        "ps",
-        "sale",
-        "store",
-        "to"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-14T10:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "4k",
-        "bypassed",
-        "capture",
-        "copy",
-        "demonstrates",
-        "hdcp",
-        "netflix",
-        "protection",
-        "researcher"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-14T09:40:00+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -4523,24 +4427,6 @@
       ],
       "source": "YouTube: PlayStation",
       "first_seen_utc": "2026-12-14T18:15:50+00:00"
-    },
-    {
-      "tokens": [
-        "bit",
-        "but",
-        "by",
-        "campaign",
-        "evolved",
-        "feels",
-        "firefight",
-        "grim",
-        "halo",
-        "history",
-        "it",
-        "mode"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-14T09:43:10+00:00"
     },
     {
       "tokens": [
@@ -7094,7 +6980,39 @@
       ],
       "source": "GamesIndustry.biz",
       "first_seen_utc": "2026-12-16T09:17:50+00:00"
+    },
+    {
+      "tokens": [
+        "aid",
+        "but",
+        "catch",
+        "emblem",
+        "enlist",
+        "fire",
+        "fortunes",
+        "gods",
+        "is",
+        "lets",
+        "live",
+        "of"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-16T09:39:40+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "adds",
+        "arcade",
+        "archives",
+        "classic",
+        "namco",
+        "racer",
+        "ridge"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-16T09:45:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T09:31:30.440294+00:00"
+  "updated_utc": "2026-12-16T10:01:39.928080+00:00"
 }
