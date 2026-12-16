@@ -1,5 +1,10 @@
 {
   "seen": {
+    "96b41311db3ee8953a52": "2026-12-16T10:55:25+00:00",
+    "48d3eccdebd50f7f3cdf": "2026-12-16T10:53:48+00:00",
+    "4abce0746154e35f71a6": "2026-12-16T10:51:28+00:00",
+    "4715debf786608dc0e47": "2026-12-16T10:45:00+00:00",
+    "1ab5c6e19acfa035a3fb": "2026-12-16T10:25:15+00:00",
     "b87ca2ec51b3e5c60b65": "2026-12-16T10:21:55+00:00",
     "b94411b85490f65837fb": "2026-12-16T10:11:45+00:00",
     "5fc3ad99870d1a6e3bb9": "2026-12-16T09:45:00+00:00",
@@ -31,6 +36,7 @@
     "80a86e456e0acf75e080": "2026-12-16T00:30:00+00:00",
     "5b13148e205b90b96565": "2026-12-16T00:09:42+00:00",
     "8ad55b17408cec4aa1f9": "2026-12-15T23:42:05+00:00",
+    "dd5bce10feaa13b6669a": "2026-12-15T23:42:05+00:00",
     "07d57ae266062afa7e6c": "2026-12-15T23:19:03+00:00",
     "12cdf7c1fc8de8d5e744": "2026-12-15T23:00:00+00:00",
     "65576b798e372b08d036": "2026-12-15T22:58:45+00:00",
@@ -3275,59 +3281,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "192gb",
-        "3",
-        "350",
-        "495",
-        "8",
-        "display",
-        "inch",
-        "max",
-        "mini",
-        "minix",
-        "ram"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-14T10:38:16+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "at",
-        "calling",
-        "cd",
-        "gaga",
-        "her",
-        "kept",
-        "lady",
-        "many",
-        "match",
-        "perfect",
-        "projekt"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-14T10:38:23+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "achievement",
-        "an",
-        "automaticall",
-        "back",
-        "bans",
-        "gta",
-        "incorrectly",
-        "issuing",
-        "microsoft",
-        "moderation",
-        "profanity"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-14T10:40:00+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "arrives",
         "as",
@@ -3649,18 +3602,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-14T14:28:26+00:00"
-    },
-    {
-      "tokens": [
-        "combat",
-        "extra",
-        "fate",
-        "guide",
-        "record",
-        "saber"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-14T11:00:19+00:00"
     },
     {
       "tokens": [
@@ -6970,7 +6911,78 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-16T10:11:45+00:00"
+    },
+    {
+      "tokens": [
+        "archer",
+        "combat",
+        "extra",
+        "fate",
+        "guide",
+        "record"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-15T11:05:33+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "alien",
+        "gta",
+        "questline",
+        "ufo",
+        "walkthrough"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-16T10:25:15+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "galaxy",
+        "guardians",
+        "improves",
+        "notes",
+        "of",
+        "patch",
+        "performance",
+        "update"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-16T10:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "ever",
+        "festive",
+        "gray",
+        "in",
+        "jingle",
+        "operation",
+        "shells",
+        "update",
+        "warfare",
+        "zone"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-16T10:53:48+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "4",
+        "cfo",
+        "come",
+        "reach",
+        "studio",
+        "to",
+        "wants",
+        "wide",
+        "witcher"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-16T10:55:25+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T10:31:42.127337+00:00"
+  "updated_utc": "2026-12-16T11:01:43.401535+00:00"
 }
