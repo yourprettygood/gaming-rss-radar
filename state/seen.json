@@ -1,5 +1,8 @@
 {
   "seen": {
+    "08f9fd336e5795348c1e": "2026-12-16T12:15:00+00:00",
+    "07aeab26ac6c2ab10eb1": "2026-12-16T12:09:30+00:00",
+    "6926d0724ad1969c96c5": "2026-12-16T12:04:32+00:00",
     "425c7ad5831d4597ca50": "2026-12-16T11:57:49+00:00",
     "72993108164560433fa8": "2026-12-16T11:40:30+00:00",
     "7f109c617eee8cf05de6": "2026-12-16T11:40:20+00:00",
@@ -8,6 +11,7 @@
     "898716edd448cd1b80e9": "2026-12-16T11:30:02+00:00",
     "87bd8e49f4bcd6c210f4": "2026-12-16T11:23:40+00:00",
     "0db89ab30c93b588573a": "2026-12-16T11:13:49+00:00",
+    "23a65f1d42de9f9e89a4": "2026-12-16T11:00:39+00:00",
     "e63ec195989a94a61630": "2026-12-16T11:00:37+00:00",
     "637e40888f3f2cc883b7": "2026-12-16T11:00:22+00:00",
     "d34ae7c3e87a7ad3d067": "2026-12-16T11:00:10+00:00",
@@ -3302,54 +3306,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "administration",
-        "amid",
-        "concerns",
-        "fnatic",
-        "ownership",
-        "secures"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-14T12:09:11+00:00"
-    },
-    {
-      "tokens": [
-        "amidst",
-        "archive",
-        "as",
-        "brutal",
-        "bungie",
-        "comes",
-        "community",
-        "cryo",
-        "endgame",
-        "hostilities",
-        "ice",
-        "map"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-14T12:11:00+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "asking",
-        "classic",
-        "decide",
-        "events",
-        "fans",
-        "ips",
-        "is",
-        "merch",
-        "sega",
-        "selected",
-        "titles"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-14T12:18:18+00:00"
-    },
     {
       "tokens": [
         "asus",
@@ -7083,7 +7039,35 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-16T11:57:49+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "101",
+        "32",
+        "9263",
+        "arc",
+        "driver",
+        "graphics",
+        "intel"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-16T12:09:30+00:00"
+    },
+    {
+      "tokens": [
+        "action",
+        "best",
+        "on",
+        "plus",
+        "premium",
+        "ps",
+        "try",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-16T12:15:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T12:01:50.853340+00:00"
+  "updated_utc": "2026-12-16T12:31:42.561374+00:00"
 }
