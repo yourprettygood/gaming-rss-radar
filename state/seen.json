@@ -1,12 +1,20 @@
 {
   "seen": {
+    "f1a18101a34c78ccf375": "2026-12-16T15:00:00+00:00",
+    "1d1edbd5bef07a1b7f9c": "2026-12-16T14:49:38+00:00",
+    "996d8da6d00b860320d4": "2026-12-16T14:40:10+00:00",
+    "574e72ef74e1047e5e50": "2026-12-16T14:37:14+00:00",
+    "a6de6c4b0f62e5848533": "2026-12-16T14:36:59+00:00",
+    "cb8329df7b9cc045e638": "2026-12-16T14:33:00+00:00",
     "5acdfbf59f6a83378ec2": "2026-12-16T14:30:23+00:00",
+    "b84cb30c02bbcd0c6a2b": "2026-12-16T14:30:00+00:00",
     "89d0ae8121c30a870f6a": "2026-12-16T14:28:00+00:00",
     "a34998c49a93e601dcc9": "2026-12-16T14:24:00+00:00",
     "dd69abae9a9fa5873e03": "2026-12-16T14:23:52+00:00",
     "057f09bcc86ab68bf48e": "2026-12-16T14:20:11+00:00",
     "d416e7090ebe3573e0fc": "2026-12-16T14:17:28+00:00",
     "0bcb6c18fd5913a38e93": "2026-12-16T14:17:00+00:00",
+    "0f8974b20215e701bbee": "2026-12-16T14:15:09+00:00",
     "977b5c1e5563b39d997f": "2026-12-16T14:15:00+00:00",
     "d173041baba908838f79": "2026-12-16T14:13:00+00:00",
     "8077f674e3ef8bdf9188": "2026-12-16T14:12:37+00:00",
@@ -2919,12 +2927,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "valve-portal-2006-beta-leak-half-life-2",
-      "summary": "Original 2006 Portal beta leaks online with old maps",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-13T15:01:33.010547+00:00"
-    },
-    {
       "topic": "gta-6-loses-metacritic-99-score-drops-to-98",
       "summary": "GTA VI Metacritic score drops from 99 to 98",
       "source": "RockstarINTEL",
@@ -3377,150 +3379,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "5",
-        "bing",
-        "day",
-        "days",
-        "free",
-        "holiday",
-        "microsoft",
-        "movie",
-        "once",
-        "requires",
-        "rewards",
-        "using"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-14T14:38:00+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "90",
-        "baldur",
-        "blowout",
-        "dev",
-        "divinity",
-        "gate",
-        "minute"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-14T14:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "colorful",
-        "intel",
-        "kg",
-        "lake",
-        "laptop",
-        "lunar",
-        "old",
-        "processor",
-        "two",
-        "year"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-14T14:45:44+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "at",
-        "baldur",
-        "divinity",
-        "finally",
-        "gate",
-        "getting",
-        "in",
-        "larian",
-        "of",
-        "re",
-        "runaway"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-14T14:47:00+00:00"
-    },
-    {
-      "tokens": [
-        "25",
-        "adventure",
-        "fanatical",
-        "hela",
-        "is",
-        "limited",
-        "magic",
-        "mice",
-        "mouse",
-        "newly",
-        "of",
-        "off"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-14T14:52:37+00:00"
-    },
-    {
-      "tokens": [
-        "available",
-        "invincible"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-14T14:56:00+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "back",
-        "but",
-        "geralt",
-        "he",
-        "isn",
-        "playable",
-        "welcomes",
-        "witcher"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-14T14:58:19+00:00"
-    },
-    {
-      "tokens": [
-        "ai",
-        "engine",
-        "immens",
-        "initial",
-        "investment",
-        "powered"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-14T14:59:30+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "how",
-        "impossible",
-        "lair",
-        "laylee",
-        "on",
-        "performs",
-        "yooka"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-14T15:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "locals",
-        "meet",
-        "outbound",
-        "update"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-14T15:00:14+00:00"
-    },
     {
       "tokens": [
         "achievements",
@@ -7251,7 +7109,55 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-16T14:30:23+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "brands",
+        "existing",
+        "experienced",
+        "gamediscoverco",
+        "impact",
+        "kotor",
+        "most",
+        "other",
+        "star",
+        "wars",
+        "witcher"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-16T14:40:10+00:00"
+    },
+    {
+      "tokens": [
+        "almost",
+        "knights",
+        "of",
+        "old",
+        "paid",
+        "pulled",
+        "republic",
+        "star",
+        "they",
+        "unless",
+        "wars"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-16T14:49:38+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "build",
+        "controller",
+        "design",
+        "how",
+        "lab",
+        "to"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-16T15:00:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T14:32:07.528546+00:00"
+  "updated_utc": "2026-12-16T15:01:34.278462+00:00"
 }
