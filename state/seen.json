@@ -1,8 +1,15 @@
 {
   "seen": {
+    "a593bec1dcfa3ddae1ae": "2026-12-16T17:30:00+00:00",
+    "074365914fa702c37de1": "2026-12-16T17:17:00+00:00",
+    "7f47849aace3db2160b6": "2026-12-16T17:14:28+00:00",
+    "5f809ae5fb6d7b91bee7": "2026-12-16T17:00:22+00:00",
     "5699786940baca9e6a3d": "2026-12-16T17:00:21+00:00",
+    "961046356d14c2e89171": "2026-12-16T17:00:02+00:00",
     "d4a01405bef1153c2498": "2026-12-16T17:00:01+00:00",
     "eed4b6935e623cc2132b": "2026-12-16T17:00:00+00:00",
+    "5b24afe3545bf9df527c": "2026-12-16T17:00:00+00:00",
+    "84e8926ec035a8cdd1de": "2026-12-16T17:00:00+00:00",
     "2ae4b033b05bd9567c56": "2026-12-16T16:56:40+00:00",
     "689275ed47ee0251d38a": "2026-12-16T16:51:00+00:00",
     "3b04786290b96b3becf3": "2026-12-16T16:31:53+00:00",
@@ -3454,6 +3461,18 @@
       "summary": "Detroit: Become Human hits 20 million sales",
       "source": "Bluesky: Shinobi602",
       "sent_utc": "2026-12-16T16:31:39.983077+00:00"
+    },
+    {
+      "topic": "clair-obscur-paris-concert-sells-out",
+      "summary": "Clair Obscur Expedition 33 Paris concert sells out 80000 tickets in 2 days",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-16T17:31:48.139562+00:00"
+    },
+    {
+      "topic": "rollercoaster-tycoon-3-switch-2-upgrade",
+      "summary": "RollerCoaster Tycoon 3 Complete Edition gets Switch 2 upgrade with 4K and Mouse Mode",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-16T17:31:48.139562+00:00"
     }
   ],
   "reminded_events": {
@@ -3464,63 +3483,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "gollum",
-        "hunt",
-        "lord",
-        "of",
-        "rings"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-14T17:02:00+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "baldur",
-        "divinity",
-        "gate",
-        "it",
-        "larian",
-        "like",
-        "linear",
-        "makes",
-        "sets"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-14T17:06:04+00:00"
-    },
-    {
-      "tokens": [
-        "fnatic",
-        "g2",
-        "ground",
-        "home",
-        "sweeps",
-        "to",
-        "valorant",
-        "win"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-14T17:09:48+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "better",
-        "end",
-        "gta",
-        "high",
-        "on",
-        "pcs",
-        "pro",
-        "runs",
-        "than"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-14T17:18:30+00:00"
-    },
     {
       "tokens": [
         "10",
@@ -6581,17 +6543,6 @@
     },
     {
       "tokens": [
-        "abduction",
-        "alien",
-        "date",
-        "horror",
-        "they"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-14T17:15:20+00:00"
-    },
-    {
-      "tokens": [
         "dome",
         "keeper"
       ],
@@ -7243,7 +7194,98 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-16T17:00:21+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "but",
+        "enjoyable",
+        "layton",
+        "of",
+        "professor",
+        "puzzler",
+        "review",
+        "uneven",
+        "world"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-16T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "3",
+        "complete",
+        "rollercoaster",
+        "surprise",
+        "tycoon",
+        "upgrade"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-16T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "clair",
+        "concert",
+        "days",
+        "in",
+        "just",
+        "obscur",
+        "paris",
+        "sells",
+        "two"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-16T17:00:22+00:00"
+    },
+    {
+      "tokens": [
+        "boss",
+        "chimeric",
+        "defeat",
+        "genshin",
+        "guide",
+        "how",
+        "impact",
+        "in",
+        "location",
+        "shellspinner",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-16T17:14:28+00:00"
+    },
+    {
+      "tokens": [
+        "harassment",
+        "him",
+        "kohli",
+        "minorities",
+        "of",
+        "rahul",
+        "roles",
+        "saros",
+        "star",
+        "stop",
+        "taking",
+        "women"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-16T17:17:00+00:00"
+    },
+    {
+      "tokens": [
+        "achievement",
+        "behind",
+        "fiesta",
+        "on",
+        "online",
+        "unlocked"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-16T17:30:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T17:01:49.631139+00:00"
+  "updated_utc": "2026-12-16T17:31:48.465997+00:00"
 }
