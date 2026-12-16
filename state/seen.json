@@ -1,5 +1,8 @@
 {
   "seen": {
+    "1bb25c104095e0cbd5bf": "2026-12-16T09:17:50+00:00",
+    "c9812b0a07bd6718e21a": "2026-12-16T09:08:20+00:00",
+    "926d4d4ea395018ac65f": "2026-12-16T09:05:05+00:00",
     "83bdd6865ea23d251639": "2026-12-16T07:58:40+00:00",
     "0bf6977ded7636b8bbe9": "2026-12-16T07:32:00+00:00",
     "55d996b27902fd81ccb1": "2026-12-16T07:31:38+00:00",
@@ -3250,6 +3253,18 @@
       "summary": "Capcom's Pragmata surpasses three million units sold worldwide",
       "source": "Gematsu",
       "sent_utc": "2026-12-16T03:01:53.082842+00:00"
+    },
+    {
+      "topic": "gta-6-eight-nominations-new-york-game-awards-2027",
+      "summary": "GTA 6 receives eight New York Game Awards nominations",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-16T09:31:30.003186+00:00"
+    },
+    {
+      "topic": "armored-core-6-quadruples-steam-players-prisoners-vigil",
+      "summary": "Armored Core 6 Steam players quadruple after Prisoner's Vigil reveal",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-16T09:31:30.003186+00:00"
     }
   ],
   "reminded_events": {
@@ -3260,56 +3275,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "buy",
-        "gamers",
-        "gpus",
-        "long",
-        "not",
-        "radeon",
-        "sapphire",
-        "tells",
-        "to",
-        "too",
-        "wait"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-14T08:52:29+00:00"
-    },
-    {
-      "tokens": [
-        "addresses",
-        "breach",
-        "character",
-        "data",
-        "email",
-        "eve",
-        "exposed",
-        "hit",
-        "names",
-        "online",
-        "usernames",
-        "users"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-14T09:13:50+00:00"
-    },
-    {
-      "tokens": [
-        "as",
-        "escape",
-        "extended",
-        "indefinitely",
-        "maintenance",
-        "still",
-        "sudden",
-        "tarkov",
-        "unplayable"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-14T09:15:40+00:00"
-    },
     {
       "tokens": [
         "angered",
@@ -7078,7 +7043,58 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-16T07:58:40+00:00"
+    },
+    {
+      "tokens": [
+        "900",
+        "appears",
+        "but",
+        "chipset",
+        "entry",
+        "h910",
+        "in",
+        "intel",
+        "leaked",
+        "level",
+        "off",
+        "remains"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-16T09:05:05+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "armored",
+        "core",
+        "fires",
+        "following",
+        "numbers",
+        "of",
+        "on",
+        "player",
+        "prisoner",
+        "quadruples",
+        "rubicon"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-16T09:08:20+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "across",
+        "categories",
+        "eight",
+        "gta",
+        "nominations",
+        "receives",
+        "six",
+        "york"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-16T09:17:50+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T08:01:17.250098+00:00"
+  "updated_utc": "2026-12-16T09:31:30.440294+00:00"
 }
