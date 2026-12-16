@@ -1,6 +1,15 @@
 {
   "seen": {
     "fda3886112787cf1f63b": "2026-12-17T00:00:00+00:00",
+    "94c470a664f776e9fd12": "2026-12-17T00:00:00+00:00",
+    "5258910ccb8951666a06": "2026-12-16T23:48:52+00:00",
+    "fe3f42ea65920ed18a83": "2026-12-16T23:48:09+00:00",
+    "b27f00ecbcb441c67f54": "2026-12-16T23:46:09+00:00",
+    "2c905010dc227b60ee1b": "2026-12-16T23:45:29+00:00",
+    "e3f7ee9cd86b8b59af56": "2026-12-16T23:45:22+00:00",
+    "681dad068e613b19f1a6": "2026-12-16T23:43:39+00:00",
+    "77388a7794d3f57cdd24": "2026-12-16T23:43:16+00:00",
+    "5ef7f6db30038a926c25": "2026-12-16T23:42:37+00:00",
     "7c6103dc61a08ae9dfb8": "2026-12-16T23:14:37+00:00",
     "17586363d0aaac192e1c": "2026-12-16T23:10:24+00:00",
     "c2077d58237b3cff034e": "2026-12-16T23:04:32+00:00",
@@ -54,6 +63,7 @@
     "aedb961938d5ace09fd7": "2026-12-16T21:25:16.044000+00:00",
     "07e223a94fc174393be4": "2026-12-16T21:22:47.135000+00:00",
     "8c63e4a51a32c689428b": "2026-12-16T21:20:56+00:00",
+    "0a3f09f6ac3060aedb42": "2026-12-16T21:17:51+00:00",
     "70a8be5ef1b4cff33890": "2026-12-16T21:14:23+00:00",
     "9247ba89e4f3666a5344": "2026-12-16T21:11:51+00:00",
     "6f80372d3b51fe778d86": "2026-12-16T21:09:49+00:00",
@@ -3731,14 +3741,6 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-15T00:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "gta",
-        "parrots"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-14T23:36:00+00:00"
     },
     {
       "tokens": [
@@ -8979,9 +8981,247 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-16T23:14:37+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "bundle",
+        "evil",
+        "great",
+        "humble",
+        "resident",
+        "sale"
+      ],
+      "source": "Reddit: r/NintendoSwitch2",
+      "first_seen_utc": "2026-12-16T21:17:51+00:00"
+    },
+    {
+      "tokens": [
+        "anterior",
+        "does",
+        "is",
+        "it",
+        "just",
+        "lucia",
+        "me",
+        "or",
+        "pelvic",
+        "serious",
+        "tilt"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T23:42:37+00:00"
+    },
+    {
+      "tokens": [
+        "car",
+        "fail",
+        "repairing"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T23:43:16+00:00"
+    },
+    {
+      "tokens": [
+        "because",
+        "controversial",
+        "crime",
+        "criminal",
+        "deemed",
+        "don",
+        "in",
+        "is",
+        "it",
+        "not",
+        "of",
+        "people"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T23:43:39+00:00"
+    },
+    {
+      "tokens": [
+        "chapter",
+        "fucking",
+        "holy",
+        "shit",
+        "spoilers"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T23:45:22+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "but",
+        "cave",
+        "do",
+        "enough",
+        "explore",
+        "gear",
+        "how",
+        "in",
+        "it",
+        "jason",
+        "keep"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T23:45:29+00:00"
+    },
+    {
+      "tokens": [
+        "even",
+        "hairstyle",
+        "is",
+        "where"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T23:46:09+00:00"
+    },
+    {
+      "tokens": [
+        "did",
+        "do",
+        "freeing",
+        "good",
+        "how",
+        "in",
+        "of",
+        "orca",
+        "regardless",
+        "rosebud",
+        "she",
+        "stupid"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T23:48:09+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "explore",
+        "found",
+        "of",
+        "prison",
+        "start",
+        "to",
+        "way",
+        "yard"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T23:48:52+00:00"
+    },
+    {
+      "tokens": [
+        "actors",
+        "dual",
+        "english",
+        "man",
+        "mega",
+        "override",
+        "voice"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-17T00:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "5258910ccb8951666a06",
+      "title": "Found a way to explore the prison yard at the start of the game",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymo9oc/found_a_way_to_explore_the_prison_yard_at_the/",
+      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]\nWhen starting a new game the other day, I found that if you stand between Zoey and the prisoner returning from the toilet, you can be phased through the wall and into the prison yard. I was talking to Zoey as the other lady approached, and it seems like it matters exactly where you stand as it was hard to replicate. But when done right, you can explor",
+      "published_utc": "2026-12-16T23:48:52+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "fe3f42ea65920ed18a83",
+      "title": "Regardless of how stupid she was, do you think Rosebud did a good thing in freeing the orca?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymo93u/regardless_of_how_stupid_she_was_do_you_think/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T23:48:09+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "b27f00ecbcb441c67f54",
+      "title": "Where is this hairstyle even from??",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymo7o0/where_is_this_hairstyle_even_from/",
+      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]\nI can’t find it at all. There is one with straight hair but it isn’t this long at all…",
+      "published_utc": "2026-12-16T23:46:09+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "2c905010dc227b60ee1b",
+      "title": "How do I get Jason and Lucia to keep the scuba gear on?! I want to explore an underwater cave in this spot, but they refuse to keep the gear long enough to get to it!",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymo75i/how_do_i_get_jason_and_lucia_to_keep_the_scuba/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T23:45:29+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "e3f7ee9cd86b8b59af56",
+      "title": "Chapter V .. HOLY FUCKING SHIT [SPOILERS]",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymo72e/chapter_v_holy_fucking_shit_spoilers/",
+      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nI just got to the mission \"Taking Liberties\" in Chapter V, and when I tell you my jaw fucking DROPPED during that cutscene.\n>!NIKO BELLIC IS BACK?! FUCK YES.!<\nOf all the things I expected from GTA VI, I was NOT prepared for this. Anyone else absolutely lose their shit?!",
+      "published_utc": "2026-12-16T23:45:22+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "681dad068e613b19f1a6",
+      "title": "I don’t understand why the “criminal profile” is so controversial and deemed not realistic to people because in the world of crime it is.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymo5q2/i_dont_understand_why_the_criminal_profile_is_so/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nYou guys do know that we are role playing as street level TURNED sophisticated professional criminals right?\nMost major criminal organizations from the italian mobs, russian mobs, cartels and even many shood gangs are not going out of their way to willy nilly shoot and kill random civilians unless absolutely necessary.\nAdditionally, most major cr",
+      "published_utc": "2026-12-16T23:43:39+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "2b615906d30d0fb94dc5",
       "title": "Annoying bug/glitch?:",
@@ -9638,6 +9878,22 @@
       }
     },
     {
+      "id": "0a3f09f6ac3060aedb42",
+      "title": "Great Resident Evil sale at Humble Bundle",
+      "source": "Reddit: r/NintendoSwitch2",
+      "url": "https://www.reddit.com/r/NintendoSwitch2/comments/1ymkx7v/great_resident_evil_sale_at_humble_bundle/",
+      "summary": "[Flair: Discussion | 200 upvotes, 122 comments, 74.7/hr]\nHumble has switch 2 copies of resident evil 2 & 7 for 60-80% off right now, just thought I'd pass along.",
+      "published_utc": "2026-12-16T21:17:51+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 200,
+        "comments": 122,
+        "velocity": 74.7
+      }
+    },
+    {
       "id": "eu-state-aid-rules-gaming-funding",
       "title": "Европа признала игры культурой: студии смогут получать госфинансирование без одобрения Комиссии",
       "source": "GamesIndustry.biz",
@@ -9802,118 +10058,6 @@
       "url": "https://www.reddit.com/r/GTA6/comments/1ymjsxz/do_random_events_repeat_if_you_fail_them/",
       "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]\nI started on a cool random event that moves you to a special location (begins with you helping to move a couch by the roadside), but I screwed it up and died quickly. To my disappointment I respawned normally back in the open world rather than getting a chance to retry the event, and there was nothing at the location where the event started when ",
       "published_utc": "2026-12-16T20:29:37+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "5dde1252ccd46c438149",
-      "title": "HOW DO YOU MAKE LUCIA THICC!?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymjs7q/how_do_you_make_lucia_thicc/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nI beat the game, just free roaming and exploring and shit. My Lu is maxed out on all stats. >!Her muscle is at 5/5 “Max Enhanced” if that’s any relevant.!< I’m trying to get to Overweight Muscular but she just can’t seem to gain any fat, wtf??\nAs soon as she wakes up, she eats chocolate bars, I knock out her gym workout and then she eats again until she’s ",
-      "published_utc": "2026-12-16T20:28:43+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "cbc8d2d397ce165f0882",
-      "title": "Dear Rockstar, GTA VII...?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymjqwb/dear_rockstar_gta_vii/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI know GTA VII is probably a decade or more away, but Rockstar, if you're listening? How do you top a game where you play as a couple?\n(leans in, whispers) A family.\nGive us four or more playable members of the same dysfunctional family building a criminal empire together. Different personalities, different loyalties, whole mess of family drama.\n",
-      "published_utc": "2026-12-16T20:27:08+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "6d560d24bacaa4ebdb36",
-      "title": "Recreating the Batmobile in GTA VI",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymjqfo/recreating_the_batmobile_in_gta_vi/",
-      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T20:26:33+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "fb0a283e67ed4d920d0d",
-      "title": "GTA 6 Review: One of the best games ever made, but it could have been so much better",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymjpiu/gta_6_review_one_of_the_best_games_ever_made_but/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\n\\[**Spoiler Alert\\]**\nLet's start with the easy part: the visual presentation is simply breathtaking. The game looks amazing.\nSound and music are amazing too.\nGameplay, whether it's driving, shooting or just generally interacting with the world, feels really nice. They've fixed one of the main complaints about RDR2: the characters don't feel as h",
-      "published_utc": "2026-12-16T20:25:28+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "9a6ddc31cdd05635a280",
-      "title": "whatchu driving today ??",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymjp2b/whatchu_driving_today/",
-      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T20:25:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "2cbbb4d8ab0bfdf4c112",
-      "title": "Just so beautiful",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymjonk/just_so_beautiful/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nMan... This game looks so freaking good... ON CONSOLE! My 4070TI Super is impatiently waiting.",
-      "published_utc": "2026-12-16T20:24:31+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "7d25783218637587abd6",
-      "title": "The relationship mechanic is objectively broken, and I have video proof",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymjo3d/the_relationship_mechanic_is_objectively_broken/",
-      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nThis isn't another post complaining about how hard it is to maintain a 4/4 relationship. It's actual proof of how punishing the system is.\nI've spent pretty much every second possible playing with Jason & Lucia together outside of chapters 1 & 2. I've maintained a 4/4 relationship throughout my entire playthrough and play as both characters equally. I think it's f",
-      "published_utc": "2026-12-16T20:23:53+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": true,
@@ -10259,7 +10403,7 @@
       "last_modified": "Wed, 16 Dec 2026 22:31:21 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 16 Dec 2026 23:28:00 GMT"
+      "last_modified": "Wed, 16 Dec 2026 23:54:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ac9caf6757f13df611aec2c8c5614fb7\"",
@@ -10273,14 +10417,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b231f1a-9c6\"",
-      "last_modified": "Wed, 16 Dec 2026 23:30:34 GMT"
+      "etag": "W/\"6b2324f4-9c7\"",
+      "last_modified": "Wed, 16 Dec 2026 23:55:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 16 Dec 2026 23:31:08 GMT"
+      "last_modified": "Wed, 16 Dec 2026 23:54:26 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -10291,5 +10435,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-16T23:31:45.440887+00:00"
+  "updated_utc": "2026-12-16T23:59:03.926287+00:00"
 }
