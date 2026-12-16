@@ -1,5 +1,12 @@
 {
   "seen": {
+    "e14b8ca4f5bddd97de50": "2026-12-16T18:30:00+00:00",
+    "c7d9e520e145c11f6024": "2026-12-16T18:27:00+00:00",
+    "8e644eb75a491a0bf29f": "2026-12-16T18:20:39+00:00",
+    "a1a6364c2123a284c81a": "2026-12-16T18:10:08.701000+00:00",
+    "328b3abbc36c49db99cb": "2026-12-16T18:00:30+00:00",
+    "a132ad8710c12083ae52": "2026-12-16T18:00:18+00:00",
+    "c221eeb68c0f1b7027c0": "2026-12-16T18:00:00+00:00",
     "94eeb2a0adc80b6a265c": "2026-12-16T17:57:51+00:00",
     "84a1801652eb700e8dac": "2026-12-16T17:56:56+00:00",
     "96bac034b5015d0fa3f8": "2026-12-16T17:56:16+00:00",
@@ -271,6 +278,7 @@
     "e29faa91c8386fe11b4f": "2026-12-15T14:00:15+00:00",
     "9210b2f20739029927b0": "2026-12-15T14:00:11+00:00",
     "0f5adaba329b26670f1e": "2026-12-15T14:00:00+00:00",
+    "96b5a83cbb7a0b563656": "2026-12-15T13:59:12+00:00",
     "bfc46d5914dfbd171598": "2026-12-15T13:59:00+00:00",
     "4ef6741caa1f51f4d873": "2026-12-15T13:53:49+00:00",
     "a9d36d41acf56d025985": "2026-12-15T13:53:00+00:00",
@@ -3530,6 +3538,14 @@
       "sent_utc": "2026-12-16T17:59:10.221279+00:00",
       "url": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
       "tier": "HOT"
+    },
+    {
+      "topic": "marathon-free-starter-edition-march",
+      "summary": "Bungie announces Marathon Free Starter Edition for March 2027",
+      "source": "Push Square",
+      "sent_utc": "2026-12-16T18:32:29.950709+00:00",
+      "url": "https://www.pushsquare.com/news/2026/12/bungies-next-step-in-saving-marathon-is-to-make-it-free-to-play-kind-of",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -3540,48 +3556,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "crack",
-        "down",
-        "eshop",
-        "low",
-        "misleading",
-        "on",
-        "quality",
-        "to"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-14T18:13:10+00:00"
-    },
-    {
-      "tokens": [
-        "coliseum",
-        "duskfade",
-        "free",
-        "update"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-14T18:15:50+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "aim",
-        "copycat",
-        "effort",
-        "eshop",
-        "guidelines",
-        "low",
-        "on",
-        "seemingly",
-        "shovelware",
-        "tackle",
-        "to"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-14T18:31:00+00:00"
-    },
     {
       "tokens": [
         "amd",
@@ -7695,9 +7669,140 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-16T17:57:51+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "8bitdo",
+        "annoying",
+        "bluetooth",
+        "faithful",
+        "gamepad",
+        "gc",
+        "quirks",
+        "recreation",
+        "review",
+        "some"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-16T18:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "anniversary",
+        "astroneer",
+        "year"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-16T18:00:30+00:00"
+    },
+    {
+      "tokens": [
+        "free",
+        "marathon",
+        "starter"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-16T18:10:08.701000+00:00"
+    },
+    {
+      "tokens": [
+        "bungie",
+        "free",
+        "in",
+        "is",
+        "it",
+        "kind",
+        "make",
+        "marathon",
+        "next",
+        "of",
+        "play",
+        "saving"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-16T18:30:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "marathon-free-starter-edition-march",
+      "title": "Bungie переводит Marathon на условно-бесплатную модель",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/bungies-next-step-in-saving-marathon-is-to-make-it-free-to-play-kind-of",
+      "summary": "В марте 2027 года вместе с обновлением «Evolved» выйдет «Free Starter Edition». Версия позволит бесплатно исследовать Tau Ceti IV, собирать лут и играть с друзьями, с возможностью в любой момент докупить полную версию игры. Детали контента, доступного в бесплатном издании, Bungie раскроет в ближайшие месяцы.",
+      "published_utc": "2026-12-16T18:32:29.950709+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "c7d9e520e145c11f6024",
+      "title": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
+      "summary": "Capcom's generational hot streak reached a boiling point this year. Case in point, the publisher today announced that its action-adventure game Pragmata has sold over 3m copies since its release in April 2026.\nRead more",
+      "published_utc": "2026-12-16T18:27:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "8e644eb75a491a0bf29f",
+      "title": "Squadron 42 Sets June 30, 2027 Release Date on PC",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/squadron-42-june-30-2027-release-date-pc/",
+      "summary": "Star Citizen’s cinematic campaign, Squadron 42, launches on June 30, 2027, for PC via Steam and RSI, featuring an A-list cast and full VR support.",
+      "published_utc": "2026-12-16T18:20:39+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a1a6364c2123a284c81a",
+      "title": "'Marathon Free Starter Edition Announcement' - launching March",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4skrqjgmc2r",
+      "summary": "'Marathon Free Starter Edition Announcement' - launching March\n www.bungie.net/7/en/News/Ar...\n[Bluesky engagement: 134 likes, 28 reposts, 8 replies]",
+      "published_utc": "2026-12-16T18:10:08.701000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 134,
+        "reposts": 28,
+        "replies": 8
+      }
+    },
+    {
+      "id": "328b3abbc36c49db99cb",
+      "title": "Astroneer - 10 Year Anniversary | PS5 & PS4 Games",
+      "source": "YouTube: PlayStation",
+      "url": "https://www.youtube.com/watch?v=PMbtvGhwkXw",
+      "summary": "Interact with strange new worlds in a unique and tactile way, molding the environment itself as if it were clay in your hands. Build your base, master resource management, automate your production lines, and more as you unravel the mysteries of the universe, alone or with friends.\n#ps5 #ps5games #ps4 #ps4games #astroneer",
+      "published_utc": "2026-12-16T18:00:30+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "c221eeb68c0f1b7027c0",
+      "title": "Review: 8BitDo GC Bluetooth Gamepad For Switch 1 & 2 - A Faithful Recreation With Some Annoying Quirks",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/reviews/8bitdo-gc-bluetooth-gamepad-for-switch-1-and-2-a-faithful-recreation-with-some-annoying-quirks",
+      "summary": "Dual functionality.\nAfter Nintendo released its official wireless GameCube pad for NSO, it seemed only a matter of time until third parties started to launch their own. 8BitDo, known for its work in recreating classic controllers with modern features, has just released the GC Bluetooth Gamepad, and I have to admit that I’ve never seen anything quite like it.\nPriced at $49.99, the GC pad is more affordable than Ninten",
+      "published_utc": "2026-12-16T18:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "faker-lck-awards-2026-no-trophies",
       "title": "Впервые в карьере: Faker не получил ни одной награды на LCK Awards 2026",
@@ -8040,28 +8145,28 @@
       "last_modified": "Wed, 16 Dec 2026 02:18:13 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 16 Dec 2026 17:58:00 GMT"
+      "last_modified": "Wed, 16 Dec 2026 18:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"31aab3dfb0293254b3d34b752053be03\"",
       "last_modified": "Wed, 16 Dec 2026 16:07:19 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"eeec0783228091823e6ba334c494f0de\"",
-      "last_modified": "Wed, 16 Dec 2026 17:58:22 GMT"
+      "etag": "W/\"db0b665b872060c45762c81fd1ecb360\"",
+      "last_modified": "Wed, 16 Dec 2026 18:24:28 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"9fc168ba66e013165933a63c3e99f735\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b22d1c1-9c6\"",
-      "last_modified": "Wed, 16 Dec 2026 18:00:33 GMT"
+      "etag": "W/\"6b22d8c8-9c7\"",
+      "last_modified": "Wed, 16 Dec 2026 18:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Wed, 16 Dec 2026 17:34:30 GMT"
+      "last_modified": "Wed, 16 Dec 2026 18:27:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 16 Dec 2026 18:00:31 GMT"
+      "last_modified": "Wed, 16 Dec 2026 18:30:19 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"c0a3522e54f3c9136621a372d195a308\"",
@@ -8072,5 +8177,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-16T18:05:00.384389+00:00"
+  "updated_utc": "2026-12-16T18:32:30.486706+00:00"
 }
