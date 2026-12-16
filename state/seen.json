@@ -1,7 +1,17 @@
 {
   "seen": {
+    "ab47b7af93a60797ccb0": "2026-12-16T15:24:00+00:00",
+    "555009f057436b365fe2": "2026-12-16T15:11:00+00:00",
+    "f0b05badb548d6f7fcf4": "2026-12-16T15:01:40+00:00",
+    "6c10be9572b80f1900f9": "2026-12-16T15:00:26+00:00",
+    "badbb46f5f40f7566e06": "2026-12-16T15:00:17+00:00",
+    "7bc1c00fd5def202ccdd": "2026-12-16T15:00:14+00:00",
+    "671fa4ca23150b5b31cd": "2026-12-16T15:00:09+00:00",
+    "15084e46b9b8c333ffca": "2026-12-16T15:00:03+00:00",
     "f1a18101a34c78ccf375": "2026-12-16T15:00:00+00:00",
+    "459555f357074ed8a354": "2026-12-16T15:00:00+00:00",
     "1d1edbd5bef07a1b7f9c": "2026-12-16T14:49:38+00:00",
+    "4317f9646862689daefd": "2026-12-16T14:48:58+00:00",
     "996d8da6d00b860320d4": "2026-12-16T14:40:10+00:00",
     "574e72ef74e1047e5e50": "2026-12-16T14:37:14+00:00",
     "a6de6c4b0f62e5848533": "2026-12-16T14:36:59+00:00",
@@ -3369,6 +3379,24 @@
       "summary": "Universal mod brings NVIDIA Reflex 2 to DLSS games",
       "source": "DSOGaming",
       "sent_utc": "2026-12-16T14:32:07.029540+00:00"
+    },
+    {
+      "topic": "dokev-2028-release-trailer",
+      "summary": "DokeV gameplay trailer released with 2028 launch window",
+      "source": "Bluesky: Shinobi602",
+      "sent_utc": "2026-12-16T15:31:45.867703+00:00"
+    },
+    {
+      "topic": "kotor-remake-story-details",
+      "summary": "Saber details KOTOR Remake story and romance expansions",
+      "source": "Push Square",
+      "sent_utc": "2026-12-16T15:31:45.867703+00:00"
+    },
+    {
+      "topic": "where-winds-meet-jiangnan-trailer",
+      "summary": "Where Winds Meet Jiangnan expansion gameplay trailer revealed",
+      "source": "YouTube: PlayStation",
+      "sent_utc": "2026-12-16T15:31:45.867703+00:00"
     }
   ],
   "reminded_events": {
@@ -3379,94 +3407,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "achievements",
-        "complete",
-        "how",
-        "list",
-        "palace",
-        "silver",
-        "to",
-        "trophies",
-        "trophy"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-14T15:12:01+00:00"
-    },
-    {
-      "tokens": [
-        "15",
-        "6",
-        "forza",
-        "horizon",
-        "minutes",
-        "of",
-        "paradise",
-        "racers"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-14T15:19:00+00:00"
-    },
-    {
-      "tokens": [
-        "00",
-        "1",
-        "15",
-        "23",
-        "6",
-        "9",
-        "abyss",
-        "at",
-        "et",
-        "jst",
-        "of",
-        "on"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-14T15:24:00+00:00"
-    },
-    {
-      "tokens": [
-        "of",
-        "stardust",
-        "wish",
-        "witch"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-14T15:15:04+00:00"
-    },
-    {
-      "tokens": [
-        "avengers",
-        "before",
-        "best",
-        "big",
-        "doomsday",
-        "fighting",
-        "update"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-14T15:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "action",
-        "combat",
-        "feature",
-        "kotor",
-        "pauses",
-        "real",
-        "reimagined",
-        "star",
-        "system",
-        "tactical",
-        "time",
-        "wars"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-14T15:30:57+00:00"
-    },
     {
       "tokens": [
         "32gb",
@@ -7157,7 +7097,101 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-16T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "192gb",
+        "495",
+        "ai",
+        "amd",
+        "max",
+        "of",
+        "ram",
+        "ryzen",
+        "tiny"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-16T14:48:58+00:00"
+    },
+    {
+      "tokens": [
+        "content",
+        "cut",
+        "doesn",
+        "expands",
+        "knights",
+        "of",
+        "old",
+        "republic",
+        "romance",
+        "star",
+        "wars"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-16T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "city",
+        "faremont",
+        "most",
+        "police",
+        "simulator",
+        "views",
+        "wanted"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-16T15:00:03+00:00"
+    },
+    {
+      "tokens": [
+        "04",
+        "hello",
+        "pikmin",
+        "train"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-16T15:00:09+00:00"
+    },
+    {
+      "tokens": [
+        "beyond",
+        "jiangnan",
+        "meet",
+        "where",
+        "winds"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-16T15:00:14+00:00"
+    },
+    {
+      "tokens": [
+        "championship",
+        "m8",
+        "stage",
+        "start",
+        "to",
+        "wildcard",
+        "world"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-16T15:00:17+00:00"
+    },
+    {
+      "tokens": [
+        "competitors",
+        "future",
+        "gta",
+        "most",
+        "notable",
+        "of",
+        "past",
+        "present",
+        "visualization"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-16T15:11:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T15:01:34.278462+00:00"
+  "updated_utc": "2026-12-16T15:31:46.423101+00:00"
 }
