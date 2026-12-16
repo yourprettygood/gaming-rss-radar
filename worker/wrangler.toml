@@ -1,0 +1,17 @@
+name = "gaming-rss-radar-bot"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+GITHUB_RAW_BASE = "https://raw.githubusercontent.com/yourprettygood/gaming-rss-radar/main"
+LOCAL_UTC_OFFSET = "2"
+SCHEDULER_UTC_OFFSET = "-4"
+GEMINI_MODEL = "gemini-3.5-flash"
+
+# Required encrypted secrets — NEVER commit real values here!
+# Configure via `npx wrangler secret put <NAME>`:
+#   TELEGRAM_BOT_TOKEN  — Telegram Bot API token from @BotFather
+#   TELEGRAM_CHAT_ID    — Authorized owner chat_id (all other chats are ignored)
+#   GEMINI_API_KEY      — Google AI Studio API key for Gemini Flash
+#   WEBHOOK_SECRET      — Random secret string passed to Telegram setWebhook (secret_token)

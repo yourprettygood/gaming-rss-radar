@@ -1,0 +1,228 @@
+name: Deploy Telegram Worker (Cloudflare)
+
+on:
+  workflow_dispatch:
+    inputs:
+      worker_url:
+        description: "Optional custom Worker URL override (auto-detected *.workers.dev if blank)"
+        required: false
+        default: ""
+        type: string
+      skip_webhook:
+        description: "Skip Telegram setWebhook registration (deploy Worker + secrets only)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-gaming-radar-worker
+  cancel-in-progress: false
+
+jobs:
+  deploy-worker:
+    name: Test, Deploy Worker & Configure Telegram Webhook
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run Worker unit tests
+        run: |
+          if [ -f worker/test_worker.mjs ]; then
+            node --test worker/test_worker.mjs
+          else
+            echo "worker/test_worker.mjs not found — running ESM import check"
+            node --input-type=module -e "import w from './worker/worker.js'; if (typeof w.fetch !== 'function') process.exit(1);"
+          fi
+
+      - name: Install Wrangler CLI
+        run: npm install -g wrangler@4
+
+      - name: Deploy Worker, upload secrets, and register Telegram webhook
+        working-directory: worker
+        env:
+          WRANGLER_HIDE_BANNER: "true"
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          WEBHOOK_SECRET: ${{ secrets.WEBHOOK_SECRET }}
+          INPUT_WORKER_URL: ${{ inputs.worker_url }}
+          INPUT_SKIP_WEBHOOK: ${{ inputs.skip_webhook }}
+        run: |
+          set -euo pipefail
+
+          # Ensure unset optional CLOUDFLARE_ACCOUNT_ID does not break Wrangler with an empty string
+          if [ -z "${CLOUDFLARE_ACCOUNT_ID:-}" ]; then
+            unset CLOUDFLARE_ACCOUNT_ID
+          fi
+
+          # Validate required secrets without ever printing their values
+          missing=()
+          [ -n "${CLOUDFLARE_API_TOKEN:-}" ] || missing+=("CLOUDFLARE_API_TOKEN")
+          [ -n "${TELEGRAM_BOT_TOKEN:-}" ]   || missing+=("TELEGRAM_BOT_TOKEN")
+          [ -n "${TELEGRAM_CHAT_ID:-}" ]     || missing+=("TELEGRAM_CHAT_ID")
+          [ -n "${GEMINI_API_KEY:-}" ]       || missing+=("GEMINI_API_KEY")
+          if [ "${#missing[@]}" -gt 0 ]; then
+            echo "::error::Missing required GitHub Actions secret(s): ${missing[*]}"
+            exit 1
+          fi
+
+          # 1. Deploy the Cloudflare Worker and capture its *.workers.dev URL
+          DEPLOY_LOG="$(mktemp)"
+          trap 'rm -f "$DEPLOY_LOG"' EXIT
+
+          echo "Deploying Cloudflare Worker from worker/..."
+          wrangler deploy 2>&1 | tee "$DEPLOY_LOG"
+
+          WORKER_URL="$(printf '%s' "${INPUT_WORKER_URL:-}" | tr -d '[:space:]')"
+          if [ -z "$WORKER_URL" ]; then
+            WORKER_URL="$(grep -Eo 'https://[A-Za-z0-9._-]+\.workers\.dev' "$DEPLOY_LOG" | tail -n 1 || true)"
+          fi
+          if [ -z "$WORKER_URL" ]; then
+            echo "::error::Could not determine deployed *.workers.dev URL from wrangler deploy output. Re-run with the worker_url input or verify workers_dev = true."
+            exit 1
+          fi
+          if [[ ! "$WORKER_URL" =~ ^https://[^[:space:]]+$ ]]; then
+            echo "::error::Invalid Worker URL (must start with https://): $WORKER_URL"
+            exit 1
+          fi
+          echo "Detected Worker URL: $WORKER_URL"
+
+          # 2. Prepare WEBHOOK_SECRET:
+          #    - If repo secret WEBHOOK_SECRET is set, always upload it.
+          #    - If skip_webhook=true and WEBHOOK_SECRET is unset, preserve the existing Worker secret
+          #      so we never rotate it out from under an already-registered Telegram webhook.
+          #    - Otherwise auto-generate a cryptographically strong secret (masked).
+          EFFECTIVE_WEBHOOK_SECRET=""
+          if [ -n "${WEBHOOK_SECRET:-}" ]; then
+            EFFECTIVE_WEBHOOK_SECRET="$WEBHOOK_SECRET"
+            echo "Using repository WEBHOOK_SECRET."
+          elif [ "${INPUT_SKIP_WEBHOOK:-false}" = "true" ]; then
+            echo "skip_webhook=true and repository WEBHOOK_SECRET unset — keeping existing Worker WEBHOOK_SECRET unchanged."
+          else
+            EFFECTIVE_WEBHOOK_SECRET="$(python3 -c 'import secrets; print(secrets.token_urlsafe(36))')"
+            echo "::add-mask::$EFFECTIVE_WEBHOOK_SECRET"
+            echo "Auto-generated fresh cryptographically strong WEBHOOK_SECRET (masked)."
+          fi
+
+          # 3. Upload encrypted secrets via stdin (never passed as CLI args or echoed)
+          echo "Uploading encrypted secrets to Cloudflare Worker..."
+          printf '%s' "$TELEGRAM_BOT_TOKEN" | wrangler secret put TELEGRAM_BOT_TOKEN >/dev/null
+          printf '%s' "$TELEGRAM_CHAT_ID"   | wrangler secret put TELEGRAM_CHAT_ID >/dev/null
+          printf '%s' "$GEMINI_API_KEY"     | wrangler secret put GEMINI_API_KEY >/dev/null
+          if [ -n "$EFFECTIVE_WEBHOOK_SECRET" ]; then
+            printf '%s' "$EFFECTIVE_WEBHOOK_SECRET" | wrangler secret put WEBHOOK_SECRET >/dev/null
+            echo "All 4 Worker secrets uploaded cleanly."
+          else
+            echo "3 Worker secrets uploaded cleanly (existing WEBHOOK_SECRET preserved)."
+          fi
+
+          # 4. Verify Worker health & register Telegram webhook (tokens stay strictly inside Python env)
+          export WORKER_URL EFFECTIVE_WEBHOOK_SECRET
+          python3 - <<'PY'
+          from __future__ import annotations
+
+          import json
+          import os
+          import sys
+          import time
+          import urllib.error
+          import urllib.request
+
+          worker_url = os.environ["WORKER_URL"].rstrip("/")
+          bot_token = os.environ["TELEGRAM_BOT_TOKEN"].strip()
+          webhook_secret = os.environ.get("EFFECTIVE_WEBHOOK_SECRET", "").strip()
+          skip_webhook = os.environ.get("INPUT_SKIP_WEBHOOK", "false").lower() == "true"
+
+          # Health check (GET /) with retry loop for first-time *.workers.dev propagation
+          health_ok = False
+          last_err = ""
+          for attempt in range(1, 6):
+              time.sleep(2 if attempt == 1 else 3)
+              try:
+                  req = urllib.request.Request(
+                      worker_url,
+                      method="GET",
+                      headers={"User-Agent": "GamingRadarDeploy/3.0"},
+                  )
+                  with urllib.request.urlopen(req, timeout=15) as resp:
+                      health_raw = resp.read().decode("utf-8", errors="replace")
+                      health = json.loads(health_raw)
+                  if health.get("ok"):
+                      print(
+                          f"Worker health check OK (attempt {attempt}/5): "
+                          f"service={health.get('service')} version={health.get('version')}"
+                      )
+                      health_ok = True
+                      break
+                  last_err = f"unexpected payload: {health}"
+              except Exception as exc:
+                  last_err = f"{type(exc).__name__}: {exc}"
+              print(f"Health check attempt {attempt}/5 pending ({last_err}); retrying...")
+
+          if not health_ok:
+              print(f"::error::Worker health check failed after 5 attempts ({last_err})")
+              sys.exit(1)
+
+          if skip_webhook:
+              print("skip_webhook=true — skipping Telegram setWebhook registration.")
+              sys.exit(0)
+
+          def tg_request(method: str, payload: dict | None = None) -> dict:
+              url = f"https://api.telegram.org/bot{bot_token}/{method}"
+              data = json.dumps(payload).encode("utf-8") if payload is not None else None
+              headers = {"Content-Type": "application/json"} if data is not None else {}
+              req = urllib.request.Request(url, data=data, headers=headers, method="POST" if data is not None else "GET")
+              try:
+                  with urllib.request.urlopen(req, timeout=20) as resp:
+                      return json.loads(resp.read().decode("utf-8", errors="replace"))
+              except urllib.error.HTTPError as exc:
+                  err_body = exc.read().decode("utf-8", errors="replace")[:200]
+                  # Never include bot_token or URL in printed diagnostics
+                  print(f"::error::Telegram {method} failed with HTTP {exc.code}: {err_body}")
+                  sys.exit(1)
+              except Exception as exc:
+                  print(f"::error::Telegram {method} request error ({type(exc).__name__})")
+                  sys.exit(1)
+
+          set_res = tg_request(
+              "setWebhook",
+              {
+                  "url": worker_url,
+                  "secret_token": webhook_secret,
+                  "allowed_updates": ["message"],
+                  "drop_pending_updates": True,
+              },
+          )
+          if not set_res.get("ok"):
+              print(f"::error::Telegram setWebhook rejected: {set_res.get('description', 'unknown error')}")
+              sys.exit(1)
+          print(f"Telegram setWebhook OK: {set_res.get('description', 'Webhook was set')}")
+
+          info_res = tg_request("getWebhookInfo")
+          if not info_res.get("ok") or not isinstance(info_res.get("result"), dict):
+              print("::error::Telegram getWebhookInfo failed.")
+              sys.exit(1)
+
+          info = info_res["result"]
+          registered_url = str(info.get("url", "")).rstrip("/")
+          print(
+              "Telegram getWebhookInfo verified: "
+              f"url={registered_url} "
+              f"pending_updates={info.get('pending_update_count', 0)} "
+              f"last_error={info.get('last_error_message') or 'none'}"
+          )
+          if registered_url != worker_url:
+              print(f"::error::Webhook URL mismatch: expected {worker_url}, got {registered_url}")
+              sys.exit(1)
+          PY

@@ -1,49 +1,86 @@
 {
   "events": [
     {
-      "id": "tga-2026-players-voice-r3",
-      "title_ru": "Старт финала The Game Awards — Players' Voice (Round 3, Топ-5)",
-      "post_target_utc": "2026-12-07T17:00:00+00:00",
+      "id": "steam-winter-sale-and-awards-2026",
+      "title_ru": "Старт Steam Winter Sale 2026 и финального голосования Steam Awards 2026",
+      "post_target_utc": "2026-12-17T18:00:00+00:00",
       "remind_hours_before": 5,
-      "angle_ru": "Открывается финальный раунд зрительского голосования (Топ-5). Идеальный повод сделать быстрый пост со списком финалистов и холиваром: заберёт ли GTA 6 всухую или кто-то сделает апсет.",
-      "visual_ru": "Скрин финальной сетки Топ-5 с thegameawards.com или Quote Post анонса @thegameawards",
-      "url": "https://thegameawards.com/brackets/players-voice"
+      "angle_ru": "В 10:00 AM PT стартует главная зимняя распродажа Steam и финальный раунд голосования Steam Awards 2026. Хороший повод для поста с громкими номинантами, главными скидками и опросом, что игроки берут на праздники.",
+      "visual_ru": "Скрин главной страницы Steam Winter Sale 2026 / сетки финалистов Steam Awards",
+      "url": "https://store.steampowered.com/steamawards"
     },
     {
-      "id": "guns-of-eschaton-launch",
-      "title_ru": "Релиз Guns of Eschaton — последний проект арт-директора Half-Life 2 и Dishonored Виктора Антонова",
-      "post_target_utc": "2026-12-08T15:00:00+00:00",
+      "id": "steam-awards-2026-winners",
+      "title_ru": "Закрытие голосования и итоги Steam Awards 2026",
+      "post_target_utc": "2027-01-02T18:00:00+00:00",
       "remind_hours_before": 5,
-      "angle_ru": "Оккультный FPS-соулслайк на Диком Западе (PC/PS5/Xbox) и последняя работа покойного Виктора Антонова. Сильный эмоциональный и визуальный пост для геймеров, плюс первые оценки и отзывы в Steam.",
-      "visual_ru": "Чистый HD-кадр мира/арта Guns of Eschaton или скрин первых отзывов игроков",
-      "url": "https://store.steampowered.com/"
+      "angle_ru": "В 10:00 AM PT закрывается финальное голосование Steam Awards 2026 и объявляют победителей. Отличный повод сравнить выбор игроков Steam с итогами The Game Awards 2026 (GTA 6 vs народные фавориты).",
+      "visual_ru": "Коллаж победителей Steam Awards 2026 или сравнение с TGA 2026",
+      "url": "https://store.steampowered.com/steamawards"
     },
     {
-      "id": "overwatch-hudson-launch",
-      "title_ru": "Выход нового героя урона Hudson в Overwatch",
-      "post_target_utc": "2026-12-08T18:00:00+00:00",
+      "id": "nintendo-eshop-anti-slop-rules",
+      "title_ru": "Вступают в силу анти-slop правила Nintendo eShop против asset-flip и AI-shovelware",
+      "post_target_utc": "2027-01-06T15:00:00+00:00",
       "remind_hours_before": 5,
-      "angle_ru": "Выход нового дамагера Hudson — проверь первые реакции игроков на баланс/дизайн и сравни с прошлыми запусками героев Blizzard.",
-      "visual_ru": "Кадр геймплейного трейлера Hudson или Quote Post официального ролика @PlayOverwatch",
-      "url": "https://www.youtube.com/@PlayOverwatch"
+      "angle_ru": "Новые жёсткие правила Nintendo eShop против клонов, рескинов и низкокачественного shovelware (вплоть до бана аккаунта издателя) официально вступают в силу. Сильная тема для реплаев: последуют ли Steam и PS Store примеру Nintendo?",
+      "visual_ru": "Карточка ключевых запретов новых правил Nintendo eShop / скрин новости",
+      "url": "https://www.gamesindustry.biz/"
     },
     {
-      "id": "nvidia-huang-congress-and-dotd",
-      "title_ru": "Закрытые слушания Дженсена Хуанга (NVIDIA) в Конгрессе США + Day of the Devs: TGA",
-      "post_target_utc": "2026-12-09T16:00:00+00:00",
+      "id": "ces-2027-nvidia-hardware-showcase",
+      "title_ru": "Старт CES 2027 и шоукейс NVIDIA / игрового железа в Лас-Вегасе",
+      "post_target_utc": "2027-01-06T17:00:00+00:00",
       "remind_hours_before": 5,
-      "angle_ru": "Закрытые слушания главы NVIDIA в Комитете по разведке Палаты представителей США (идеально под Self-Quote на прошлые посты про Хуанга и падение NVDA), плюс вечерний шоукейс Day of the Devs перед TGA.",
-      "visual_ru": "Self-Quote на прошлый пост про Хуанга/NVIDIA или свежие фото с Капитолийского холма",
-      "url": "https://www.sec.gov/"
+      "angle_ru": "Открытие CES 2027 и шоукейс NVIDIA в Fontainebleau (CES Foundry) плюс анонсы новых видеокарт/ноутбуков и QD-OLED мониторов от партнёров. Следи за заявлениями Дженсена Хуанга и первыми тех-спеками.",
+      "visual_ru": "Кадры со сцены CES 2027 / таблица характеристик нового железа",
+      "url": "https://www.nvidia.com/en-us/events/ces/"
     },
     {
-      "id": "the-game-awards-2026-live",
-      "title_ru": "The Game Awards 2026 — главная ночь года (старт трансляции в 02:30 UTC+2)",
-      "post_target_utc": "2026-12-11T00:30:00+00:00",
+      "id": "metroid-ravenous-nintendo-direct",
+      "title_ru": "Отдельный 15-минутный Nintendo Direct по Metroid Ravenous (Switch 2)",
+      "post_target_utc": "2027-01-07T14:00:00+00:00",
       "remind_hours_before": 5,
-      "angle_ru": "Через 5 часов старт The Game Awards 2026 (GTA 6 с 8 номинациями, Resident Evil Veronica, Witcher 4, Atomic Heart: The Cube, тех-анонс SOUL). Время выложить разогревочный пост с прогнозами и подготовиться к лайв-реплаям!",
-      "visual_ru": "Подборка главных ожидаемых показов или Quote Post на тред обратного отсчёта @thegameawards",
-      "url": "https://thegameawards.com/"
+      "angle_ru": "В 6:00 AM PT / 16:00 UTC+2 Nintendo покажет 15 минут геймплея Metroid Ravenous для Switch 2 от MercurySteam. Подготовь быстрый разбор новых механик, 120 FPS / графики на Switch 2 и реакцию фанатов.",
+      "visual_ru": "Кадры геймплея из Metroid Ravenous Direct или Quote Post @NintendoAmerica",
+      "url": "https://www.nintendo.com/us/nintendo-direct/"
+    },
+    {
+      "id": "forza-horizon-6-ps5-early-access",
+      "title_ru": "Ранний доступ Forza Horizon 6 на PS5 и выход DLC Racers Paradise",
+      "post_target_utc": "2027-01-21T16:00:00+00:00",
+      "remind_hours_before": 5,
+      "angle_ru": "Флагманская гонка Xbox выходит в 5-дневный ранний доступ на PlayStation 5 вместе с дополнением Racers Paradise. Идеальный повод для консольного обсуждения, сравнений PS5 / PS5 Pro vs Xbox и первых разборов DF.",
+      "visual_ru": "Скрин Forza Horizon 6 на PS5 или сравнение версий",
+      "url": "https://blog.playstation.com/"
+    },
+    {
+      "id": "forza-horizon-6-ps5-launch",
+      "title_ru": "Полный релиз Forza Horizon 6 на PlayStation 5",
+      "post_target_utc": "2027-01-26T16:00:00+00:00",
+      "remind_hours_before": 5,
+      "angle_ru": "Полноценный запуск Forza Horizon 6 на PS5 для всех игроков — проверь чарты PS Store и пиковый онлайн, чтобы сделать виральный пост о мультиплатформенной стратегии Microsoft.",
+      "visual_ru": "Официальный арт Forza Horizon 6 с плашкой PS5 / скрин топа PS Store",
+      "url": "https://news.xbox.com/"
+    },
+    {
+      "id": "until-dawn-2-ps5-launch",
+      "title_ru": "Эксклюзивный релиз Until Dawn 2 на PlayStation 5",
+      "post_target_utc": "2027-01-28T15:00:00+00:00",
+      "remind_hours_before": 5,
+      "angle_ru": "Релиз Until Dawn 2 от Firesprite и AdHoc Studio эксклюзивно для PS5 (новая история на острове Акисима). Собери оценки критиков, сравнение с оригиналом 2015 года и первые сцены/оптимизацию на PS5 Pro.",
+      "visual_ru": "Чистый HD-кадр Until Dawn 2 или карточка с оценками Metacritic",
+      "url": "https://blog.playstation.com/"
+    },
+    {
+      "id": "metroid-ravenous-switch-2-launch",
+      "title_ru": "Релиз Metroid Ravenous на Nintendo Switch 2",
+      "post_target_utc": "2027-01-28T17:00:00+00:00",
+      "remind_hours_before": 5,
+      "angle_ru": "Крупный эксклюзив Switch 2 от MercurySteam и Nintendo EPD — сиквел Metroid Dread. Отличный инфоповод: оценки, разбор производительности на Switch 2 и баттл релизов одного дня (Until Dawn 2 vs Metroid Ravenous).",
+      "visual_ru": "Арт Metroid Ravenous / сравнение оценок двух главных релизов дня",
+      "url": "https://www.nintendo.com/"
     }
-  ]
+  ],
+  "updated_utc": "2026-12-16T18:00:00+00:00"
 }

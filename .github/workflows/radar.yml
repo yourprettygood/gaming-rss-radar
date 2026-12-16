@@ -2,9 +2,19 @@ name: First-Source Gaming Radar
 
 on:
   schedule:
-    # Single clean cron line every 30 minutes at off-peak minutes (:13 and :43)
-    - cron: "13,43 * * * *"
+    # Run every 15 minutes at off-peak minutes (:07, :22, :37, :52)
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "Radar run mode"
+        required: false
+        default: "scan"
+        type: choice
+        options:
+          - scan
+          - brief
+          - update_events
 
 permissions:
   contents: write
@@ -32,15 +42,23 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GEMINI_MODEL: "gemini-3.5-flash"
           LOOKBACK_HOURS: "4"
-        run: python radar.py
+          RADAR_MODE: ${{ inputs.mode || 'scan' }}
+        run: |
+          if [ "$RADAR_MODE" = "brief" ]; then
+            python radar.py --brief
+          elif [ "$RADAR_MODE" = "update_events" ]; then
+            python radar.py --update-events
+          else
+            python radar.py
+          fi
 
-      - name: Save updated seen.json
+      - name: Save updated state and events
         run: |
           git config user.name "gaming-radar-bot"
           git config user.email "gaming-radar-bot@users.noreply.github.com"
-          git add state/seen.json
+          git add state/seen.json events.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update radar seen state"
+            git commit -m "chore: update radar state and events"
             git pull --rebase origin main || true
             git push
           fi
