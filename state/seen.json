@@ -1,6 +1,21 @@
 {
   "seen": {
+    "94eeb2a0adc80b6a265c": "2026-12-16T17:57:51+00:00",
+    "84a1801652eb700e8dac": "2026-12-16T17:56:56+00:00",
+    "96bac034b5015d0fa3f8": "2026-12-16T17:56:16+00:00",
+    "767611b65e8946af4d02": "2026-12-16T17:53:47+00:00",
+    "8066d37a8da6a90d8b66": "2026-12-16T17:53:36+00:00",
+    "194ca72e96beb51130c7": "2026-12-16T17:53:10+00:00",
+    "5386cde25645e5b78fc6": "2026-12-16T17:52:14+00:00",
+    "2abe3f9d782208cf66bd": "2026-12-16T17:51:59+00:00",
+    "a127fc84e736a7b6cca5": "2026-12-16T17:45:49+00:00",
+    "5a7543b59693578ec61e": "2026-12-16T17:43:02+00:00",
+    "8d9958ddb71060267f3c": "2026-12-16T17:42:09+00:00",
+    "0f5f12b5b36017194420": "2026-12-16T17:37:10+00:00",
+    "236070e6363a7cc21441": "2026-12-16T17:34:30+00:00",
     "a593bec1dcfa3ddae1ae": "2026-12-16T17:30:00+00:00",
+    "b281a855f750fb3ad809": "2026-12-16T17:30:00+00:00",
+    "15669d0aa3732068fc67": "2026-12-16T17:23:34+00:00",
     "074365914fa702c37de1": "2026-12-16T17:17:00+00:00",
     "7f47849aace3db2160b6": "2026-12-16T17:14:28+00:00",
     "5f809ae5fb6d7b91bee7": "2026-12-16T17:00:22+00:00",
@@ -14,6 +29,7 @@
     "689275ed47ee0251d38a": "2026-12-16T16:51:00+00:00",
     "3b04786290b96b3becf3": "2026-12-16T16:31:53+00:00",
     "840477f51972b711c54a": "2026-12-16T16:25:33+00:00",
+    "9eaeb85f283ed91c27ff": "2026-12-16T16:20:32+00:00",
     "913ad495a46ba06c2828": "2026-12-16T16:19:00+00:00",
     "0fb2843a123e285a126a": "2026-12-16T16:17:35+00:00",
     "b0e625796dc670d2c894": "2026-12-16T16:08:25+00:00",
@@ -21,6 +37,7 @@
     "d2da489b310f3deabc3c": "2026-12-16T16:05:00+00:00",
     "cd68bdd84b39d0cb8455": "2026-12-16T16:05:00+00:00",
     "1cce253be5dc280239e2": "2026-12-16T16:04:56+00:00",
+    "919e499b047f2be546e4": "2026-12-16T16:04:23+00:00",
     "b64462c6ff08f61acbce": "2026-12-16T16:03:13+00:00",
     "57a1e44e8b47c1257056": "2026-12-16T16:01:00+00:00",
     "798bf59cbebf2ddca6a3": "2026-12-16T16:00:34+00:00",
@@ -35,6 +52,7 @@
     "ab47b7af93a60797ccb0": "2026-12-16T15:24:00+00:00",
     "03f11118486377699971": "2026-12-16T15:23:50+00:00",
     "9d80cd15e347ff08cedc": "2026-12-16T15:16:48+00:00",
+    "d862d493d4cfa5acdc72": "2026-12-16T15:12:15+00:00",
     "555009f057436b365fe2": "2026-12-16T15:11:00+00:00",
     "f0b05badb548d6f7fcf4": "2026-12-16T15:01:40+00:00",
     "6c10be9572b80f1900f9": "2026-12-16T15:00:26+00:00",
@@ -52,7 +70,10 @@
     "cb8329df7b9cc045e638": "2026-12-16T14:33:00+00:00",
     "5acdfbf59f6a83378ec2": "2026-12-16T14:30:23+00:00",
     "b84cb30c02bbcd0c6a2b": "2026-12-16T14:30:00+00:00",
+    "39dd32bee2520a7eb1e0": "2026-12-16T14:28:42+00:00",
     "89d0ae8121c30a870f6a": "2026-12-16T14:28:00+00:00",
+    "fd6fe56dc5dea2bcbbd7": "2026-12-16T14:27:57+00:00",
+    "11b1968ee2a348bfb917": "2026-12-16T14:25:12+00:00",
     "a34998c49a93e601dcc9": "2026-12-16T14:24:00+00:00",
     "dd69abae9a9fa5873e03": "2026-12-16T14:23:52+00:00",
     "057f09bcc86ab68bf48e": "2026-12-16T14:20:11+00:00",
@@ -63,12 +84,14 @@
     "d173041baba908838f79": "2026-12-16T14:13:00+00:00",
     "8077f674e3ef8bdf9188": "2026-12-16T14:12:37+00:00",
     "643a7e10bfd31b546816": "2026-12-16T14:12:03+00:00",
+    "ab842865cafc8c987d76": "2026-12-16T14:04:16+00:00",
     "22cf11fcb281a994af4c": "2026-12-16T14:00:42+00:00",
     "e69c5a56e2275b2e80bd": "2026-12-16T14:00:10+00:00",
     "bb5c80a8b9862868538f": "2026-12-16T14:00:04+00:00",
     "9545e8634c158c5f4d5e": "2026-12-16T14:00:00+00:00",
     "0addf2ea6d16949c99c2": "2026-12-16T13:47:53+00:00",
     "ad14f9e1257585946ed2": "2026-12-16T13:45:00+00:00",
+    "0c6cb96b08f4e08b9494": "2026-12-16T13:40:26+00:00",
     "442f35c4eab4feaeab36": "2026-12-16T13:36:00+00:00",
     "ae72182c7de5ce9f05b0": "2026-12-16T13:35:13+00:00",
     "d7e67bc28b04f8a27550": "2026-12-16T13:33:31+00:00",
@@ -99,6 +122,7 @@
     "898716edd448cd1b80e9": "2026-12-16T11:30:02+00:00",
     "87bd8e49f4bcd6c210f4": "2026-12-16T11:23:40+00:00",
     "0db89ab30c93b588573a": "2026-12-16T11:13:49+00:00",
+    "325c48a4ff5d5f46a5f4": "2026-12-16T11:05:15+00:00",
     "88eea6986edbb76507be": "2026-12-16T11:00:56+00:00",
     "23a65f1d42de9f9e89a4": "2026-12-16T11:00:39+00:00",
     "e63ec195989a94a61630": "2026-12-16T11:00:37+00:00",
@@ -119,23 +143,30 @@
     "926d4d4ea395018ac65f": "2026-12-16T09:05:05+00:00",
     "30355a830fa4da3b350c": "2026-12-16T09:00:42+00:00",
     "6319e7d1b53da0153227": "2026-12-16T08:05:37+00:00",
+    "81ba96583559091b8dae": "2026-12-16T08:00:50+00:00",
     "ba77bd7818b11c16393f": "2026-12-16T08:00:18+00:00",
     "83bdd6865ea23d251639": "2026-12-16T07:58:40+00:00",
     "0bf6977ded7636b8bbe9": "2026-12-16T07:32:00+00:00",
     "55d996b27902fd81ccb1": "2026-12-16T07:31:38+00:00",
+    "d39e8b1eb9fcb96e8287": "2026-12-16T06:50:16+00:00",
     "94a3c5c405b23361f4ec": "2026-12-16T05:30:55+00:00",
     "a68e9338be898dfd6183": "2026-12-16T05:05:12+00:00",
     "1e5410a301d86c492f0e": "2026-12-16T05:05:00+00:00",
+    "861d62c8b0bb6238e2ea": "2026-12-16T04:30:46+00:00",
     "33887ff2a887b41b7914": "2026-12-16T04:15:00+00:00",
     "c9c3be411a763f9fd4b4": "2026-12-16T03:15:00+00:00",
     "09016dce760439bfe705": "2026-12-16T03:00:23+00:00",
+    "c7f8d2e7764739fed1b0": "2026-12-16T02:55:45+00:00",
     "77ee5ddd0ce00e826d1a": "2026-12-16T02:31:00+00:00",
     "863b9a8723c2a954670d": "2026-12-16T02:30:56+00:00",
+    "37aaa85a4b48a6bf3c1c": "2026-12-16T02:15:52+00:00",
     "65c96d4c8515860c8112": "2026-12-16T02:15:00+00:00",
     "6abdbbb199f7f29f3c04": "2026-12-16T02:05:00+00:00",
     "4b44037c8d63e7f6c061": "2026-12-16T02:00:00+00:00",
     "560d6f73aaa0a7836792": "2026-12-16T02:00:00+00:00",
+    "4fae6d1a5a21a95545ca": "2026-12-16T01:42:40+00:00",
     "0fa596375222a78355b9": "2026-12-16T01:39:00+00:00",
+    "4b8ffd75ae5b51313ab8": "2026-12-16T01:28:57+00:00",
     "fe6ff777fb1a30e83d85": "2026-12-16T01:25:00+00:00",
     "564f30b195e39f80f4a1": "2026-12-16T01:00:00+00:00",
     "44c1364b595d6cb39cd0": "2026-12-16T00:59:00+00:00",
@@ -146,16 +177,21 @@
     "8ad55b17408cec4aa1f9": "2026-12-15T23:42:05+00:00",
     "dd5bce10feaa13b6669a": "2026-12-15T23:42:05+00:00",
     "07d57ae266062afa7e6c": "2026-12-15T23:19:03+00:00",
+    "e3fe4cef2bf4d043e732": "2026-12-15T23:08:49+00:00",
     "12cdf7c1fc8de8d5e744": "2026-12-15T23:00:00+00:00",
     "65576b798e372b08d036": "2026-12-15T22:58:45+00:00",
+    "e19bd8788d9a866bfc4e": "2026-12-15T22:53:49+00:00",
     "4a4b322e63e9cc104fea": "2026-12-15T22:50:00+00:00",
     "488ad60ba840b4214ade": "2026-12-15T22:22:32+00:00",
+    "37e6a286875b27d02f4b": "2026-12-15T22:11:46+00:00",
     "166ace01cd917279d1c8": "2026-12-15T21:02:34+00:00",
     "98e44c40f9478f3e64a9": "2026-12-15T20:25:00+00:00",
     "d75cfd1e8f79e8e1d48d": "2026-12-15T20:05:04+00:00",
     "fe399d4c8b84470cff4d": "2026-12-15T19:42:50+00:00",
     "2ab256c4738fbd240cae": "2026-12-15T19:13:52+00:00",
+    "4d39e9efe9f6df4b6bee": "2026-12-15T18:43:04+00:00",
     "562d8dbc87e0133fa0cb": "2026-12-15T18:28:00+00:00",
+    "d7b801fd535877d7f0bc": "2026-12-15T18:14:59+00:00",
     "995d0838d2e4caa8b889": "2026-12-15T18:13:10+00:00",
     "da9dcc22fa9b24567ccb": "2026-12-15T18:13:00+00:00",
     "d8e570d83c7cda3c4382": "2026-12-15T18:06:06+00:00",
@@ -195,6 +231,7 @@
     "342b722648baf6d47d2f": "2026-12-15T15:11:05+00:00",
     "eba15897b5f61055b40c": "2026-12-15T15:05:00+00:00",
     "7c10e9f4df6a5f92d905": "2026-12-15T15:04:50+00:00",
+    "00785608894c35daa2a2": "2026-12-15T15:04:22+00:00",
     "b3bb6ae0b55496960dfc": "2026-12-15T15:00:44+00:00",
     "007d3d9ba997d3c9460f": "2026-12-15T15:00:25+00:00",
     "4913abca5da7ae6825a4": "2026-12-15T15:00:21+00:00",
@@ -259,6 +296,7 @@
     "9586ff65e587fca1a5c2": "2026-12-15T12:26:00+00:00",
     "4f0d9a54e85b9298e868": "2026-12-15T12:19:54+00:00",
     "93702109a82feca282d8": "2026-12-15T12:13:34+00:00",
+    "5bec8968d4175390b067": "2026-12-15T12:05:47+00:00",
     "2f65b5500a552af0765b": "2026-12-15T12:00:35+00:00",
     "7e4e619dea2f4e5aec1c": "2026-12-15T12:00:00+00:00",
     "3349195edfa38f4a7aff": "2026-12-15T12:00:00+00:00",
@@ -293,6 +331,7 @@
     "1b6d1c6e2e22dffdcf4c": "2026-12-15T08:46:40+00:00",
     "74c49dcf6973147f4478": "2026-12-15T08:00:13+00:00",
     "ced3acdb3b0c40a13bcd": "2026-12-15T07:44:13+00:00",
+    "59d573831a385014e9ca": "2026-12-15T07:01:37+00:00",
     "697fcb7a680daef2ef57": "2026-12-15T06:16:00+00:00",
     "e5caa307391d157dcc6d": "2026-12-15T06:09:00+00:00",
     "45b57463323677d94bb2": "2026-12-15T04:30:00+00:00",
@@ -313,6 +352,7 @@
     "fac6381fd2724d22f485": "2026-12-15T01:00:00+00:00",
     "391644532c5dc0e573cd": "2026-12-15T00:46:27+00:00",
     "96eec2168941b231458d": "2026-12-15T00:19:57+00:00",
+    "dd486755439eed79df26": "2026-12-15T00:14:48+00:00",
     "1052981d787101d11f37": "2026-12-15T00:07:51+00:00",
     "5fd6ccb069a85f42f49b": "2026-12-15T00:05:00+00:00",
     "f556936ec4a9b4c8c847": "2026-12-15T00:00:00+00:00",
@@ -587,6 +627,7 @@
     "96b79b5b4e0d75f4883e": "2026-12-11T21:07:24+00:00",
     "2433812dad38f18c1227": "2026-12-11T21:00:30+00:00",
     "774cfc819c88a5ba3b3f": "2026-12-11T20:46:40+00:00",
+    "f1cbdcb2fedcf368c0b8": "2026-12-11T20:45:40.280000+00:00",
     "e471b965481f6b07d674": "2026-12-11T20:31:51+00:00",
     "44beedae62425aaf7d9c": "2026-12-11T20:30:00+00:00",
     "013b36d9cd5d889fab86": "2026-12-11T20:24:27+00:00",
@@ -3473,6 +3514,22 @@
       "summary": "RollerCoaster Tycoon 3 Complete Edition gets Switch 2 upgrade with 4K and Mouse Mode",
       "source": "Nintendo Life",
       "sent_utc": "2026-12-16T17:31:48.139562+00:00"
+    },
+    {
+      "topic": "faker-lck-awards-2026-no-trophies",
+      "summary": "Faker wins zero trophies at LCK Awards 2026",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-16T17:59:10.221279+00:00",
+      "url": "https://insider-gaming.com/lck-awards-2026-results-faker-wins-nothing-for-first-time/",
+      "tier": "HOT"
+    },
+    {
+      "topic": "blackbird-interactive-workers-unionize-cwa",
+      "summary": "Blackbird Interactive workers unionize with CWA Canada",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-16T17:59:10.221279+00:00",
+      "url": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -3483,64 +3540,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "10",
-        "announcements",
-        "at",
-        "best",
-        "feature"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-14T17:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "achievement",
-        "an",
-        "banned",
-        "because",
-        "got",
-        "gta",
-        "of",
-        "on",
-        "players",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-14T17:45:49+00:00"
-    },
-    {
-      "tokens": [
-        "beyond",
-        "cards",
-        "expands",
-        "graphics",
-        "mini",
-        "nvidia",
-        "palit",
-        "rtx",
-        "spark"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-14T17:50:53+00:00"
-    },
-    {
-      "tokens": [
-        "across",
-        "discover",
-        "flying",
-        "glitch",
-        "gta",
-        "map",
-        "players",
-        "sends",
-        "them",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-14T17:57:57+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -7285,7 +7284,843 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-16T17:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "atlus",
+        "exactly",
+        "ghost",
+        "is",
+        "leaker",
+        "lolilolalilo",
+        "mascot",
+        "not",
+        "persona",
+        "sega"
+      ],
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "first_seen_utc": "2026-12-15T00:14:48+00:00"
+    },
+    {
+      "tokens": [
+        "annihilation",
+        "be",
+        "of",
+        "part",
+        "tides"
+      ],
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "first_seen_utc": "2026-12-15T07:01:37+00:00"
+    },
+    {
+      "tokens": [
+        "leak",
+        "on",
+        "thoughts"
+      ],
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "first_seen_utc": "2026-12-15T15:04:22+00:00"
+    },
+    {
+      "tokens": [
+        "hearts",
+        "instagram",
+        "kingdom",
+        "last",
+        "night",
+        "posted",
+        "so",
+        "star",
+        "wars"
+      ],
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "first_seen_utc": "2026-12-15T18:14:59+00:00"
+    },
+    {
+      "tokens": [
+        "comeback",
+        "corroborates",
+        "dogs",
+        "insider",
+        "is",
+        "legion",
+        "retooling",
+        "stephen",
+        "totilo",
+        "ubisoft"
+      ],
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "first_seen_utc": "2026-12-15T18:43:04+00:00"
+    },
+    {
+      "tokens": [
+        "dead",
+        "leak",
+        "plot",
+        "rising",
+        "verified",
+        "wreckoning"
+      ],
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "first_seen_utc": "2026-12-15T22:11:46+00:00"
+    },
+    {
+      "tokens": [
+        "exodus",
+        "returns",
+        "salt",
+        "tide",
+        "until"
+      ],
+      "source": "Reddit: r/PS5",
+      "first_seen_utc": "2026-12-15T22:53:49+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "framegen",
+        "reflex"
+      ],
+      "source": "Reddit: r/nvidia",
+      "first_seen_utc": "2026-12-15T23:08:49+00:00"
+    },
+    {
+      "tokens": [
+        "admitted",
+        "ceo",
+        "concerns",
+        "foreign",
+        "huang",
+        "jensen",
+        "nvidia",
+        "prompting",
+        "sex",
+        "women"
+      ],
+      "source": "Reddit: r/nvidia",
+      "first_seen_utc": "2026-12-16T01:28:57+00:00"
+    },
+    {
+      "tokens": [
+        "admitted",
+        "affairs",
+        "foreign",
+        "huang",
+        "nationals",
+        "nvidia",
+        "say",
+        "sources",
+        "to"
+      ],
+      "source": "Reddit: r/nvidia",
+      "first_seen_utc": "2026-12-16T04:30:46+00:00"
+    },
+    {
+      "tokens": [
+        "280",
+        "marketplace",
+        "on",
+        "one",
+        "scored",
+        "still",
+        "surprised"
+      ],
+      "source": "Reddit: r/NintendoSwitch2",
+      "first_seen_utc": "2026-12-16T08:00:50+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "autonomy",
+        "edge",
+        "emerging",
+        "era",
+        "in",
+        "nvidia",
+        "of",
+        "pla",
+        "powers"
+      ],
+      "source": "Reddit: r/nvidia",
+      "first_seen_utc": "2026-12-16T11:05:15+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "17",
+        "2",
+        "arca",
+        "arcade",
+        "archives",
+        "com",
+        "gematsu",
+        "racer",
+        "ridge",
+        "www"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-16T12:40:20.790000+00:00"
+    },
+    {
+      "tokens": [
+        "competing",
+        "despite",
+        "gta",
+        "other",
+        "really",
+        "selling",
+        "still",
+        "well"
+      ],
+      "source": "Reddit: r/PS5",
+      "first_seen_utc": "2026-12-16T13:40:26+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "best",
+        "indie",
+        "of",
+        "on",
+        "some",
+        "what"
+      ],
+      "source": "Reddit: r/NintendoSwitch2",
+      "first_seen_utc": "2026-12-16T14:25:12+00:00"
+    },
+    {
+      "tokens": [
+        "jason",
+        "knights",
+        "leak",
+        "nearly",
+        "of",
+        "old",
+        "pulled",
+        "republic",
+        "schreier",
+        "star",
+        "wars"
+      ],
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "first_seen_utc": "2026-12-16T14:27:57+00:00"
+    },
+    {
+      "tokens": [
+        "199",
+        "back",
+        "drop",
+        "in",
+        "is",
+        "playdate",
+        "price",
+        "receives",
+        "stock",
+        "to"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-16T15:12:15+00:00"
+    },
+    {
+      "tokens": [
+        "30th",
+        "42",
+        "jun",
+        "on",
+        "squadron"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-16T16:04:23+00:00"
+    },
+    {
+      "tokens": [
+        "chip",
+        "develops",
+        "in",
+        "just",
+        "nvidia"
+      ],
+      "source": "Reddit: r/nvidia",
+      "first_seen_utc": "2026-12-16T16:20:32+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "downloads",
+        "free",
+        "in",
+        "million",
+        "palace",
+        "players",
+        "pulls",
+        "showers",
+        "silver",
+        "tops"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-16T17:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "asked",
+        "early",
+        "knights",
+        "leaked",
+        "of",
+        "old",
+        "pay",
+        "publisher",
+        "republic",
+        "rpg",
+        "slot",
+        "star"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-16T17:34:30+00:00"
+    },
+    {
+      "tokens": [
+        "160",
+        "blackbird",
+        "canada",
+        "cwa",
+        "interactive",
+        "than",
+        "unionize",
+        "workers"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-16T17:37:10+00:00"
+    },
+    {
+      "tokens": [
+        "become",
+        "biggest",
+        "ceo",
+        "ever",
+        "hopes",
+        "interactive",
+        "kotor",
+        "saber",
+        "star",
+        "wars"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-16T17:42:09+00:00"
+    },
+    {
+      "tokens": [
+        "faker",
+        "lck",
+        "nothing",
+        "results",
+        "time",
+        "wins"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-16T17:43:02+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "brings",
+        "dlss",
+        "entirely",
+        "it",
+        "modder",
+        "neural",
+        "npu",
+        "nvidia",
+        "on",
+        "rendering",
+        "runs"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-16T17:45:49+00:00"
+    },
+    {
+      "tokens": [
+        "anybody",
+        "crank",
+        "difficulty",
+        "else",
+        "little",
+        "up",
+        "we",
+        "wish"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T17:51:59+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "can",
+        "gta",
+        "how",
+        "life",
+        "plays",
+        "real",
+        "relationships",
+        "someone",
+        "they",
+        "view",
+        "way"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T17:52:14+00:00"
+    },
+    {
+      "tokens": [
+        "bad",
+        "bro",
+        "damn",
+        "dlc",
+        "in",
+        "make",
+        "memoriam",
+        "rockstar",
+        "so",
+        "to",
+        "wanted"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T17:53:10+00:00"
+    },
+    {
+      "tokens": [
+        "did",
+        "download",
+        "gta",
+        "wrong"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T17:53:36+00:00"
+    },
+    {
+      "tokens": [
+        "encountered",
+        "in",
+        "plates",
+        "states",
+        "which",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T17:53:47+00:00"
+    },
+    {
+      "tokens": [
+        "back",
+        "can",
+        "gunrunner",
+        "if",
+        "it",
+        "kamacho",
+        "never",
+        "registered"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T17:56:16+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "18",
+        "621",
+        "beat",
+        "can",
+        "my",
+        "record",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T17:56:56+00:00"
+    },
+    {
+      "tokens": [
+        "mementos",
+        "tattoos"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T17:57:51+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T17:31:48.465997+00:00"
+  "brief_pool": [
+    {
+      "id": "faker-lck-awards-2026-no-trophies",
+      "title": "Впервые в карьере: Faker не получил ни одной награды на LCK Awards 2026",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/lck-awards-2026-results-faker-wins-nothing-for-first-time/",
+      "summary": "На шестой церемонии LCK Awards легендарный Ли «Faker» Сан Хёк впервые остался без наград. Триумфатором вечера стал мидлейнер Gen.G Чон «Chovy» Джи Хун, завоевавший пять наград, включая звание игрока года и MVP регулярки со 148 очками. Единственным представителем T1, забравшим позиционную награду, стал саппорт Keria, выигравший номинацию шестой год подряд.",
+      "published_utc": "2026-12-16T17:59:10.221279+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "blackbird-interactive-workers-unionize-cwa",
+      "title": "Более 160 сотрудников Blackbird Interactive объединились в профсоюз",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
+      "summary": "Более 160 сотрудников разработчика Hardspace: Shipbreaker из Британской Колумбии, Онтарио и Квебека официально вошли в профсоюз CWA Canada. В Онтарио онлайн-голосование прошло с поддержкой более 90%. Профсоюз охватывает QA, художников, инженеров, дизайнеров и аудиоспециалистов.",
+      "published_utc": "2026-12-16T17:59:10.221279+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "94eeb2a0adc80b6a265c",
+      "title": "Mementos tattoos",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymg167/mementos_tattoos/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nMementos seem to be the only decent tattoos to get but they appear to be locked to milestones or achievements? Without getting into spoilers, what's their story? Is there a list of what to aim for? (Google feels unhelpful on the latter)",
+      "published_utc": "2026-12-16T17:57:51+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "84a1801652eb700e8dac",
+      "title": "Can you beat my record? 1.18:621",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymg0bs/can_you_beat_my_record_118621/",
+      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T17:56:56+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "96bac034b5015d0fa3f8",
+      "title": "Can I get the Gunrunner Kamacho back if I never registered it",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymfzpx/can_i_get_the_gunrunner_kamacho_back_if_i_never/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nI raided the location but never bothered to register it as I didn’t think it would be useful but I’d like it to tow atm’s and it’s generally a good getaway vehicle. Any way to get it to respawn or something?",
+      "published_utc": "2026-12-16T17:56:16+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "767611b65e8946af4d02",
+      "title": "Which states plates have you encountered in game?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymfxii/which_states_plates_have_you_encountered_in_game/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nJust noticed New Austin plates on my newly borrowed ride. Wonder which states are also represented in the game bc I didn't pay much attention to the plates before.\nI've seen Leonida (obviously), Gloriana, San Andreas, New Austin, and also Liberty (in a cutscene).\nIs there any more states?",
+      "published_utc": "2026-12-16T17:53:47+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "8066d37a8da6a90d8b66",
+      "title": "Did i download wrong GTA?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymfxcq/did_i_download_wrong_gta/",
+      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T17:53:36+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "194ca72e96beb51130c7",
+      "title": "In memoriam. (Damn I wanted Rockstar to make a DLC for bro so bad🤦🏾‍♂️🤦🏾‍♂️)",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymfwxz/in_memoriam_damn_i_wanted_rockstar_to_make_a_dlc/",
+      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T17:53:10+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "5386cde25645e5b78fc6",
+      "title": "Can the way someone plays GTA 6 reveal how they view real-life relationships?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymfw35/can_the_way_someone_plays_gta_6_reveal_how_they/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nOne interesting thing about GTA 6 is how much attention it gives to Jason and Lucia's relationship. Players can build their bond through small gestures, spending time together and showing consideration for each other.\nBut some of the online reactions have been just as interesting as the game itself. Even the idea of having to put effort into a vi",
+      "published_utc": "2026-12-16T17:52:14+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "2abe3f9d782208cf66bd",
+      "title": "Anybody else wish we could crank up the difficulty a little?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymfvvr/anybody_else_wish_we_could_crank_up_the/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nThe game felt too easy for nearly all of my time with it. Money became useless as soon as I got away with it, I never had to rebuy guns, I took shots to the face and body many times over while killing others in 1 or 2 stray arm shots. I want a hard mode, I don’t need realism but I could use about 2x enemy weapon damage and I’d like to lose any ca",
+      "published_utc": "2026-12-16T17:51:59+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "a127fc84e736a7b6cca5",
+      "title": "Modder brings NVIDIA DLSS 5 Neural Rendering to Snapdragon X2, and it runs entirely on its NPU",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/modder-brings-nvidia-dlss-5-neural-rendering-to-snapdragon-x2-and-it-runs-entirely-on-its-npu",
+      "summary": "HexEn runs DLSS 5 on Qualcomm's Hexagon accelerator instead of a GPU Following unofficial implementations of NVIDIA DLSS 5 Neural Rendering on AMD Radeon GPUs, modders have now brought the...\nKeep on reading: Modder brings NVIDIA DLSS 5 Neural Rendering to Snapdragon X2, and it runs entirely on its NPU",
+      "published_utc": "2026-12-16T17:45:49+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "8d9958ddb71060267f3c",
+      "title": "Saber Interactive CEO Hopes Star Wars: KOTOR Remake Will Become “The Biggest Remake Ever”",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/saber-hopes-star-wars-kotor-become-biggest-remake-ever",
+      "summary": "The Star Wars: Knights of the Old Republic remake finally returned at The Game Awards 2026, after years of silence and reports that it had been cancelled .\nWhile fans are now waiting to see more of the project, Saber Interactive CEO Matthew Karch has shared his hopes for what the studio wants to achieve with the upcoming remake.\nHe also looked back on how long it took the team to bring the project back into the spotl",
+      "published_utc": "2026-12-16T17:42:09+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "236070e6363a7cc21441",
+      "title": "The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak",
+      "summary": "Star Wars: Knights of the Old Republic Remake made a dramatic return at this year's The Game Awards show, but the long-awaited game's big re-re-reveal didn't quite go as planned. A leak before the livestream almost derailed Saber Interactive's trailer slot, and reportedly had event organiser Geoff Keighley asking for payment.\nRead more",
+      "published_utc": "2026-12-16T17:34:30+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "b281a855f750fb3ad809",
+      "title": "Silver Palace Tops 11 Million Downloads, Showers Players in Free Pulls",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/silver-palace-tops-11-million-downloads-showers-players-in-free-pulls",
+      "summary": "A successful first day.\nAs a subtle reminder of how big these free-to-play RPGs are, Silver Palace has now topped 11 million downloads across PS5, PC, and mobile. That’s within its first 24-ish hours.\nThe detective game, which blends fairytales with Sherlock Holmes-style deduction, has got off to the strongest possible start, then. It’s been helped by some great character designs and strong marketing.\nRead the full a",
+      "published_utc": "2026-12-16T17:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "15669d0aa3732068fc67",
+      "title": "Official PC System Requirements for STRANGER THAN HEAVEN",
+      "source": "Reddit: r/Games",
+      "url": "https://www.reddit.com/r/Games/comments/1ymf6f4/official_pc_system_requirements_for_stranger_than/",
+      "summary": "[Flair: Announcement | 1 upvotes, 0 comments, 1.7/hr]",
+      "published_utc": "2026-12-16T17:23:34+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 1.7
+      }
+    },
+    {
+      "id": "9eaeb85f283ed91c27ff",
+      "title": "Just in. NVIDIA develops new chip",
+      "source": "Reddit: r/nvidia",
+      "url": "https://www.reddit.com/r/nvidia/comments/1ymdlbt/just_in_nvidia_develops_new_chip/",
+      "summary": "[Flair: Rumor | 1 upvotes, 0 comments, 0.6/hr]",
+      "published_utc": "2026-12-16T16:20:32+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 0.6
+      }
+    },
+    {
+      "id": "919e499b047f2be546e4",
+      "title": "Squadron 42 Releases Jun 30th 2027 on PC",
+      "source": "Reddit: r/Games",
+      "url": "https://www.reddit.com/r/Games/comments/1ymd6y3/squadron_42_releases_jun_30th_2027_on_pc/",
+      "summary": "[Flair: Announcement | 1 upvotes, 0 comments, 0.5/hr]\nExternal link: https://youtu.be/D2PJzlonUYw?si=EqqoeFvuNozBsZKf",
+      "published_utc": "2026-12-16T16:04:23+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 0.5
+      }
+    },
+    {
+      "id": "d862d493d4cfa5acdc72",
+      "title": "Playdate is now back in stock and receives a price drop to $199",
+      "source": "Reddit: r/Games",
+      "url": "https://www.reddit.com/r/Games/comments/1ymbxun/playdate_is_now_back_in_stock_and_receives_a/",
+      "summary": "[127 upvotes, 87 comments, 45.8/hr]\nExternal link: https://news.play.date/news/better-than-back-in-stock/",
+      "published_utc": "2026-12-16T15:12:15+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 127,
+        "comments": 87,
+        "velocity": 45.8
+      }
+    },
+    {
+      "id": "39dd32bee2520a7eb1e0",
+      "title": "Bloomberg: ‘Star Wars: Knights of the Old Republic’ Was Nearly Pulled From the Game Awards After Leak",
+      "source": "Reddit: r/PS5",
+      "url": "https://www.reddit.com/r/PS5/comments/1ymaxa4/bloomberg_star_wars_knights_of_the_old_republic/",
+      "summary": "[Flair: Articles & Blogs | 222 upvotes, 66 comments, 63.4/hr]\nExternal link: https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQzMTI1MCwiZXhwIjoxNzk4MDM2MDUwLCJhcnRpY2xlSWQiOiJUUTU2T1RSMjRVOVowMCIsImJjb25uZWN0SWQiOiJCMUVBQkI5NjQ2QUM0REZFQ",
+      "published_utc": "2026-12-16T14:28:42+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 222,
+        "comments": 66,
+        "velocity": 63.4
+      }
+    },
+    {
+      "id": "fd6fe56dc5dea2bcbbd7",
+      "title": "Jason Schreier: “‘Star Wars: Knights of the Old Republic’ Was Nearly Pulled From the Game Awards After Leak”",
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1ymawof/jason_schreier_star_wars_knights_of_the_old/",
+      "summary": "[Flair: Leak | 616 upvotes, 262 comments, 175.4/hr]\nSource: https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQzMTE3OCwiZXhwIjoxNzk4MDM1OTc4LCJhcnRpY2xlSWQiOiJUUTU2T1RSMjRVOVowMCIsImJjb25uZWN0SWQiOiJCMUVBQkI5NjQ2QUM0REZFQTJBRkI4MjI1MzgyQT",
+      "published_utc": "2026-12-16T14:27:57+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 616,
+        "comments": 262,
+        "velocity": 175.4
+      }
+    },
+    {
+      "id": "11b1968ee2a348bfb917",
+      "title": "What are some of the best indie games on Switch 2?",
+      "source": "Reddit: r/NintendoSwitch2",
+      "url": "https://www.reddit.com/r/NintendoSwitch2/comments/1ymauke/what_are_some_of_the_best_indie_games_on_switch_2/",
+      "summary": "[Flair: Discussion | 45 upvotes, 124 comments, 12.6/hr]\nReally looking for any kind of suggestion, especially from people who like the same kinds of games as me! Here are the ones I've played so far (some of these are ones I played on PC instead but they are on switch as well so I am counting them):\n\\- Hollow knight\n\\- Hollow knight: Silksong\n\\- Celeste\n\\- Core keeper\n\\- Death's door\n\\- Binding of Isaac\n\\- Ori and th",
+      "published_utc": "2026-12-16T14:25:12+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 45,
+        "comments": 124,
+        "velocity": 12.6
+      }
+    },
+    {
+      "id": "ab842865cafc8c987d76",
+      "title": "RollerCoaster Tycoon 3: Complete Edition Releases Today on Switch 2",
+      "source": "Reddit: r/NintendoSwitch2",
+      "url": "https://www.reddit.com/r/NintendoSwitch2/comments/1ymadpa/rollercoaster_tycoon_3_complete_edition_releases/",
+      "summary": "[Flair: NEWS | 25 upvotes, 23 comments, 6.4/hr]\nExternal link: https://youtu.be/aMAHxAaNN5Y?si=kUCRXPiJnuR3c05o",
+      "published_utc": "2026-12-16T14:04:16+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 25,
+        "comments": 23,
+        "velocity": 6.4
+      }
+    }
+  ],
+  "feed_cache": {
+    "https://github.com/github/dmca/commits/master.atom": {
+      "etag": "\"fd1d6710b20400f784efa11296e5ed07\""
+    },
+    "https://news.xbox.com/en-us/feed/": {
+      "etag": "W/\"b9e79441898ccb913e787f14abbbbfc1\"",
+      "last_modified": "Wed, 16 Dec 2026 17:30:00 GMT"
+    },
+    "https://blog.playstation.com/feed/": {
+      "etag": "\"5ffcd701cbf2a5578682ddf132b33476\"",
+      "last_modified": "Wed, 16 Dec 2026 02:18:13 GMT"
+    },
+    "https://store.steampowered.com/feeds/news.xml": {
+      "last_modified": "Wed, 16 Dec 2026 17:56:00 GMT"
+    },
+    "https://www.gematsu.com/feed": {
+      "etag": "\"31aab3dfb0293254b3d34b752053be03\"",
+      "last_modified": "Wed, 16 Dec 2026 16:07:19 GMT"
+    },
+    "https://insider-gaming.com/feed/": {
+      "etag": "W/\"eeec0783228091823e6ba334c494f0de\"",
+      "last_modified": "Wed, 16 Dec 2026 17:58:22 GMT"
+    },
+    "https://www.dsogaming.com/feed/": {
+      "etag": "W/\"9fc168ba66e013165933a63c3e99f735\""
+    },
+    "https://www.videogameschronicle.com/feed/": {
+      "etag": "W/\"6b22d095-9c7\"",
+      "last_modified": "Wed, 16 Dec 2026 17:55:33 GMT"
+    },
+    "https://www.eurogamer.net/feed/news": {
+      "last_modified": "Wed, 16 Dec 2026 17:34:30 GMT"
+    },
+    "https://mp1st.com/feed": {
+      "last_modified": "Wed, 16 Dec 2026 17:58:44 GMT"
+    },
+    "https://rockstarintel.com/feed/": {
+      "etag": "\"c0a3522e54f3c9136621a372d195a308\"",
+      "last_modified": "Wed, 16 Dec 2026 16:17:37 GMT"
+    },
+    "https://www.gamesindustry.biz/feed/news": {
+      "last_modified": "Wed, 16 Dec 2026 17:37:10 GMT"
+    }
+  },
+  "last_events_sync_utc": "",
+  "updated_utc": "2026-12-16T17:59:10.659851+00:00"
 }
