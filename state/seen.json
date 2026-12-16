@@ -3542,31 +3542,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2",
-        "but",
-        "captures",
-        "guitar",
-        "hero",
-        "not",
-        "review",
-        "soul",
-        "stage",
-        "tour"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-14T18:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "frostpunk",
-        "surge"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-14T18:00:12+00:00"
-    },
-    {
-      "tokens": [
         "atlantis",
         "city",
         "discovered",
@@ -8090,7 +8065,7 @@
       "last_modified": "Wed, 16 Dec 2026 02:18:13 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 16 Dec 2026 17:56:00 GMT"
+      "last_modified": "Wed, 16 Dec 2026 17:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"31aab3dfb0293254b3d34b752053be03\"",
@@ -8104,14 +8079,14 @@
       "etag": "W/\"9fc168ba66e013165933a63c3e99f735\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b22d095-9c7\"",
-      "last_modified": "Wed, 16 Dec 2026 17:55:33 GMT"
+      "etag": "W/\"6b22d1c1-9c6\"",
+      "last_modified": "Wed, 16 Dec 2026 18:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 17:34:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 16 Dec 2026 17:58:44 GMT"
+      "last_modified": "Wed, 16 Dec 2026 18:00:31 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"c0a3522e54f3c9136621a372d195a308\"",
@@ -8122,5 +8097,5 @@
     }
   },
   "last_events_sync_utc": "",
-  "updated_utc": "2026-12-16T17:59:10.659851+00:00"
+  "updated_utc": "2026-12-16T18:01:28.025282+00:00"
 }
