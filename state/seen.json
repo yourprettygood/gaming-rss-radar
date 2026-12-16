@@ -1,7 +1,12 @@
 {
   "seen": {
+    "fda3886112787cf1f63b": "2026-12-17T00:00:00+00:00",
+    "7c6103dc61a08ae9dfb8": "2026-12-16T23:14:37+00:00",
+    "17586363d0aaac192e1c": "2026-12-16T23:10:24+00:00",
+    "c2077d58237b3cff034e": "2026-12-16T23:04:32+00:00",
     "2b615906d30d0fb94dc5": "2026-12-16T23:00:58+00:00",
     "fccf2932d58a2340d3e1": "2026-12-16T23:00:32+00:00",
+    "219ffb55b343323f036e": "2026-12-16T23:00:02+00:00",
     "846b615427f89b780f41": "2026-12-16T22:58:19+00:00",
     "776e53072a812d021e5c": "2026-12-16T22:57:59+00:00",
     "3dc4c689baad9306447f": "2026-12-16T22:55:06+00:00",
@@ -8927,6 +8932,53 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-16T23:00:58+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "346",
+        "gorgemas",
+        "merry",
+        "natural",
+        "selection",
+        "update"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-16T23:04:32+00:00"
+    },
+    {
+      "tokens": [
+        "16",
+        "content",
+        "devs",
+        "earlier",
+        "knights",
+        "major",
+        "mode",
+        "player",
+        "receives",
+        "returned",
+        "since",
+        "spiral"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-16T23:10:24+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "city",
+        "cuban",
+        "find",
+        "gta",
+        "hermes",
+        "how",
+        "in",
+        "to",
+        "vice"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-16T23:14:37+00:00"
     }
   ],
   "brief_pool": [
@@ -10199,36 +10251,36 @@
       "etag": "\"a68707918ce9b54eaa6d951155cf69a4\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"359f7495f185619d778065a262f0780a\"",
-      "last_modified": "Wed, 16 Dec 2026 22:51:48 GMT"
+      "etag": "W/\"77f7069c6b26133d898ce2d660bd8239\"",
+      "last_modified": "Sat, 12 Dec 2026 22:36:15 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"0e8b0ef8f90b62ad7d75ae127b79b35e\"",
       "last_modified": "Wed, 16 Dec 2026 22:31:21 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 16 Dec 2026 22:58:00 GMT"
+      "last_modified": "Wed, 16 Dec 2026 23:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"a94d591616252e7e76818fa1543004d4\"",
-      "last_modified": "Wed, 16 Dec 2026 22:58:42 GMT"
+      "etag": "\"ac9caf6757f13df611aec2c8c5614fb7\"",
+      "last_modified": "Wed, 16 Dec 2026 23:19:46 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"3e3fc902afa73b277103b11a30c50ae3\"",
-      "last_modified": "Wed, 16 Dec 2026 21:20:29 GMT"
+      "etag": "W/\"76cdb805a64f655b147860edb545c711\"",
+      "last_modified": "Wed, 16 Dec 2026 23:14:39 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b231812-9c6\"",
-      "last_modified": "Wed, 16 Dec 2026 23:00:34 GMT"
+      "etag": "W/\"6b231f1a-9c6\"",
+      "last_modified": "Wed, 16 Dec 2026 23:30:34 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 16 Dec 2026 23:01:03 GMT"
+      "last_modified": "Wed, 16 Dec 2026 23:31:08 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -10239,5 +10291,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-16T23:01:38.453957+00:00"
+  "updated_utc": "2026-12-16T23:31:45.440887+00:00"
 }
