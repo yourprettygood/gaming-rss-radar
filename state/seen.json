@@ -1,5 +1,11 @@
 {
   "seen": {
+    "9d07b4f8e5eb6f06e816": "2026-12-16T13:30:00+00:00",
+    "15d80d290b82cf59ffa4": "2026-12-16T13:23:28+00:00",
+    "7972bbc21ad72df05b46": "2026-12-16T13:21:34+00:00",
+    "36ad5e564b9b53ffdf35": "2026-12-16T13:21:00+00:00",
+    "540f54deb07498e14f19": "2026-12-16T13:16:02+00:00",
+    "73ab3104de0d54585f09": "2026-12-16T13:00:00+00:00",
     "9ea80fbf084959b78698": "2026-12-16T12:54:00+00:00",
     "d7482b20aaa91a907228": "2026-12-16T12:45:00+00:00",
     "49d82d61010be1b9478b": "2026-12-16T12:45:00+00:00",
@@ -3320,34 +3326,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "0",
-        "at",
-        "capcom",
-        "evil",
-        "in",
-        "resident",
-        "restarted",
-        "rumor"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-14T13:06:15+00:00"
-    },
-    {
-      "tokens": [
-        "down",
-        "downtime",
-        "escape",
-        "explained",
-        "is",
-        "server",
-        "status",
-        "tarkov"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-14T13:27:52+00:00"
-    },
     {
       "tokens": [
         "240hz",
@@ -7099,7 +7077,78 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-16T12:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "chest",
+        "gbc",
+        "kid",
+        "microvania",
+        "mini",
+        "raider",
+        "review",
+        "ruby",
+        "style",
+        "winning"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-16T13:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "2",
+        "4",
+        "benchmarking",
+        "brings",
+        "browsers",
+        "gpuscore",
+        "to",
+        "web",
+        "webgl",
+        "webgpu"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-16T13:16:02+00:00"
+    },
+    {
+      "tokens": [
+        "9",
+        "rideshare",
+        "stimulator"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-16T13:21:00+00:00"
+    },
+    {
+      "tokens": [
+        "clone",
+        "eshop",
+        "guidelines",
+        "is",
+        "prevent",
+        "slop",
+        "to",
+        "toughening"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-16T13:23:28+00:00"
+    },
+    {
+      "tokens": [
+        "by",
+        "decisions",
+        "domain",
+        "good",
+        "marred",
+        "puzzling",
+        "queen",
+        "reign",
+        "review"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-16T13:30:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T13:01:46.563307+00:00"
+  "updated_utc": "2026-12-16T13:31:27.561575+00:00"
 }
