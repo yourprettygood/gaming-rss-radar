@@ -836,7 +836,7 @@ class TestRadarV3Features(unittest.TestCase):
         # Local corroboration from Jason Schreier injected into prompt
         self.assertIn("Bluesky: Jason Schreier", prompts_seen[0])
 
-    def test_sync_events_calendar_rss_fallback_and_grounded_2_5_flash(self) -> None:
+    def test_sync_events_calendar_rss_fallback_and_grounded_models_policy(self) -> None:
         now = datetime(2026, 12, 16, 18, 0, tzinfo=timezone.utc)
         existing = [
             {
@@ -880,6 +880,14 @@ class TestRadarV3Features(unittest.TestCase):
             ]
         }
 
+        # Prompts must explicitly forbid small/obscure indie releases
+        p_grounded = radar.build_events_sync_prompt(existing, [], now)
+        p_rss = radar.build_events_sync_rss_prompt(existing, [], brief_pool, web_hits, now)
+        self.assertIn("STRICTLY FORBIDDEN", p_grounded)
+        self.assertIn("indie", p_grounded.lower())
+        self.assertIn("STRICTLY FORBIDDEN", p_rss)
+        self.assertIn("indie", p_rss.lower())
+
         with (
             mock.patch.object(radar, "call_gemini_grounded_json", return_value=(None, None)),
             mock.patch.object(radar, "fetch_upcoming_events_web_news", return_value=web_hits),
@@ -905,21 +913,19 @@ class TestRadarV3Features(unittest.TestCase):
             _, _, sync_ok_fail = radar.sync_events_calendar("fake-key", existing, [], now, dry_run=True)
         self.assertFalse(sync_ok_fail)
 
-        # Verify call_gemini_grounded_json tries gemini-2.5-flash and fast-fails on invalid API key 400
+        # Verify call_gemini_grounded_json tries ONLY GEMINI_MODELS (no deprecated gemini-2.5-flash 404)
         models_tried: list[str] = []
 
-        def fake_429_then_25(req, timeout=35):
+        def fake_all_429(req, timeout=35):
             models_tried.append(req.full_url)
-            if "gemini-2.5-flash:generateContent" in req.full_url:
-                return _FakeHTTPResponse(
-                    json.dumps({"candidates": [{"content": {"parts": [{"text": '{"events": []}'}]}}]})
-                )
             raise _http_error(req.full_url, 429, "Quota exceeded", b"RESOURCE_EXHAUSTED")
 
-        with mock.patch("urllib.request.urlopen", side_effect=fake_429_then_25):
+        with mock.patch("urllib.request.urlopen", side_effect=fake_all_429):
             g_res, g_model = radar.call_gemini_grounded_json("fake-key", "test")
-        self.assertEqual(g_model, "gemini-2.5-flash")
-        self.assertEqual(g_res, {"events": []})
+        self.assertIsNone(g_res)
+        self.assertIsNone(g_model)
+        self.assertEqual(len(models_tried), len(radar.GEMINI_MODELS))
+        self.assertTrue(all("gemini-2.5-flash" not in u for u in models_tried))
 
         fast_fail_calls = 0
 

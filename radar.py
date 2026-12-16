@@ -2592,7 +2592,6 @@ def call_gemini_grounded_json(
     Call Gemini API with Google Search Grounding enabled (`tools: [{"google_search": {}}]`).
     CRITICAL: Deliberately omits `responseMimeType: "application/json"` to avoid Gemini v1beta 400 errors;
     instructs strict JSON in prompt and extracts JSON robustly via extract_json_object().
-    Also includes `gemini-2.5-flash` as a final grounding fallback when 3.x free-tier grounding 429s.
     """
     payload = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -2604,8 +2603,6 @@ def call_gemini_grounded_json(
     body = json.dumps(payload).encode("utf-8")
 
     models = list(GEMINI_MODELS)
-    if "gemini-2.5-flash" not in models:
-        models.append("gemini-2.5-flash")
     if preferred_model and preferred_model in models:
         models.remove(preferred_model)
         models.insert(0, preferred_model)
@@ -2864,15 +2861,20 @@ def build_events_sync_prompt(
         f"{r.get('topic', '')}: {r.get('summary', '')}"
         for r in recent_alerts[-40:]
     ]
-    return f"""You are a gaming & tech calendar editor with Google Search.
+    return f"""You are a strictly selective gaming & tech calendar editor with Google Search.
 CURRENT UTC DATE: {now_str}.
 WINDOW: {now_utc.strftime('%Y-%m-%d')} to {horizon_end} (next 30-60 days).
 
-Using Google Search AND the recent radar alerts below, find major VERIFIED upcoming gaming/tech dates in the next 30-60 days that are NOT already in EXISTING EVENTS:
-- Major AAA / Switch 2 / PS5 / PC game releases or huge expansions/patches
-- Official showcases / Nintendo Directs / Xbox Developer_Direct / PlayStation State of Play / CES / GTC keynotes
-- Major review embargoes, gaming/tech court hearings, SEC/earnings milestones, or platform policy effective dates (Steam, Nintendo eShop, PlayStation, NVIDIA).
-ONLY include events with a REAL, VERIFIED exact date. Do NOT invent dates!
+Using Google Search AND the recent radar alerts below, find ONLY HIGH-IMPACT, VERIFIED upcoming gaming/tech dates in the next 30-60 days that are NOT already in EXISTING EVENTS:
+ALLOWED CATEGORIES ONLY:
+- Major AAA / flagship studio releases or huge expansions (e.g. Rockstar/GTA, Nintendo 1st-party, Sony/PlayStation Studios, Xbox/Bethesda/Activision, FromSoftware, CDPR, Capcom, Valve, Larian, Square Enix, EA, Ubisoft, Sega/RGG)
+- Official platform or industry showcases (Nintendo Direct, PlayStation State of Play, Xbox Developer_Direct / Showcase, CES, NVIDIA GTC, Summer Game Fest, The Game Awards)
+- Major hardware launches, flagship platform policy/storefront effective dates (Steam, Nintendo eShop, PlayStation, Xbox, NVIDIA), or major industry court hearings / SEC earnings milestones.
+
+STRICTLY FORBIDDEN (NEVER INCLUDE):
+- Obscure, small, or niche indie releases, minor arcade/cozy/pixel games, unknown AA ports, minor DLCs, or routine Game Pass/PS Plus monthly catalog rotations.
+- Unverified rumors or vague release windows without an exact confirmed calendar date.
+ONLY include events with a REAL, VERIFIED exact date that truly deserve a 5-hour Telegram alarm! If NONE qualify, return strictly {{"events": []}}.
 
 EXISTING EVENTS (do not duplicate):
 {json.dumps(existing_compact, ensure_ascii=False)}
@@ -2894,7 +2896,7 @@ OUTPUT STRICTLY ONE VALID JSON OBJECT (no commentary outside JSON):
     }}
   ]
 }}
-If no new verified dates are found, return {{"events": []}}.
+If no new major verified dates qualify, return {{"events": []}}.
 """
 
 
@@ -2950,16 +2952,26 @@ def build_events_sync_rss_prompt(
         }
         for p in (brief_pool or [])[:35]
     ]
-    return f"""You are a strict gaming & tech calendar editor.
+    return f"""You are a strictly selective gaming & tech calendar editor.
 CURRENT UTC DATE: {now_str}.
 TARGET WINDOW: {now_utc.strftime('%Y-%m-%d')} to {horizon_end} (next 30-60 days ONLY).
 
 Review the LIVE GOOGLE NEWS HEADLINES, RECENT ALERTS, and BRIEF POOL below.
-Extract ONLY major gaming/tech events (AAA/Switch 2/PS5/PC releases, official Nintendo Direct / Xbox / PlayStation showcases, CES/NVIDIA hardware events, major platform policy dates, major court hearings or review embargoes) that:
-1. Have an EXPLICIT, CONCRETE calendar date (exact day + month + year) stated in the inputs below AND fall strictly within {now_utc.strftime('%Y-%m-%d')} .. {horizon_end}.
-2. Are NOT already covered in EXISTING EVENTS (do not duplicate!).
+Extract ONLY HIGH-IMPACT gaming/tech events that truly justify a 5-hour Telegram alarm:
+ALLOWED CATEGORIES ONLY:
+- Major AAA / flagship studio releases or huge expansions (Rockstar/GTA, Nintendo 1st-party, Sony/PlayStation Studios, Xbox/Bethesda/Activision, FromSoftware, CDPR, Capcom, Valve, Larian, Square Enix, EA, Ubisoft, Sega/RGG)
+- Official platform or industry showcases (Nintendo Direct, PlayStation State of Play, Xbox Developer_Direct / Showcase, CES, NVIDIA GTC, Summer Game Fest, The Game Awards)
+- Major hardware launches, major platform policy/storefront dates (Steam, Nintendo eShop, PlayStation, Xbox, NVIDIA), or major legal/court hearings / SEC earnings milestones.
+
+STRICTLY FORBIDDEN (NEVER INCLUDE):
+- Small, obscure, or niche indie game releases, unknown arcade/cozy/pixel titles, minor ports, minor DLCs, or routine Game Pass/PS Plus monthly lists!
+
+HARD VALIDATION RULES:
+1. Must have an EXPLICIT, CONCRETE calendar date (exact day + month + year) stated in the inputs below AND fall strictly within {now_utc.strftime('%Y-%m-%d')} .. {horizon_end}.
+2. Must NOT already be covered in EXISTING EVENTS (do not duplicate!).
 3. NEVER invent or guess dates! Skip vague windows like "early 2027" or "coming soon".
 4. For url: use a direct publisher/official URL (e.g. source_url or brief_pool url), NEVER news.google.com redirect links!
+5. If NO major flagship/showcase/hardware/policy/legal event qualifies, return strictly {{"events": []}}.
 
 EXISTING EVENTS (do not duplicate):
 {json.dumps(existing_compact, ensure_ascii=False)}
@@ -2987,7 +2999,7 @@ OUTPUT STRICTLY VALID JSON:
     }}
   ]
 }}
-If no new concrete dated events appear in the inputs, return {{"events": []}}.
+If no new major concrete dated events qualify, return {{"events": []}}.
 """
 
 
