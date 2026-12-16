@@ -2484,6 +2484,8 @@ def call_gemini_json(
             except urllib.error.HTTPError as exc:
                 err_body = exc.read().decode("utf-8", errors="ignore")[:220].replace("\n", " ")
                 print(f"[WARN] {label} '{model}' HTTP {exc.code}: {err_body}")
+                if exc.code == 400 and "api key" in err_body.lower():
+                    return None, None
                 # On 503 high-demand spikes, immediately fall over to the next healthy model
                 if exc.code in (500, 502, 504) and attempt == 0:
                     time.sleep(1.5)
@@ -2497,6 +2499,89 @@ def call_gemini_json(
     return None, None
 
 
+GOOGLE_NEWS_TIMEOUT = 10
+
+
+def fetch_google_news_rss(query: str, max_items: int = 8) -> list[dict[str, str]]:
+    """
+    100% free, zero-quota live web news search via Google News RSS (stdlib only).
+    Returns normalized list of {title, source, source_url, published_utc, link}.
+    """
+    clean_q = re.sub(r"\s+", " ", (query or "")).strip()
+    if not clean_q:
+        return []
+    url = (
+        "https://news.google.com/rss/search?"
+        + urllib.parse.urlencode({"q": clean_q, "hl": "en-US", "gl": "US", "ceid": "US:en"})
+    )
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=GOOGLE_NEWS_TIMEOUT) as resp:
+            raw_bytes = resp.read(250_000)
+        root = ET.fromstring(raw_bytes)
+    except Exception as exc:
+        print(f"[WARN] Google News RSS search failed ({clean_q[:50]}): {exc}")
+        return []
+
+    results: list[dict[str, str]] = []
+    seen_titles: set[str] = set()
+    channel = root.find("channel")
+    nodes = channel if channel is not None else root
+    for item in nodes:
+        if local_tag(item.tag) != "item":
+            continue
+        title = ""
+        link = ""
+        pub_raw = ""
+        source_name = ""
+        source_url = ""
+        for child in item:
+            ctag = local_tag(child.tag)
+            if ctag == "title":
+                title = strip_tags("".join(child.itertext()))
+            elif ctag == "link" and not link:
+                link = (child.text or "").strip()
+            elif ctag in ("pubDate", "date", "published") and not pub_raw:
+                pub_raw = (child.text or "").strip()
+            elif ctag == "source":
+                source_name = strip_tags("".join(child.itertext()))
+                source_url = (child.attrib.get("url") or "").strip()
+        if not title:
+            continue
+        norm_t = title.lower()
+        if norm_t in seen_titles:
+            continue
+        seen_titles.add(norm_t)
+        pub_dt = parse_dt(pub_raw)
+        results.append(
+            {
+                "title": title[:180],
+                "source": source_name[:60],
+                "source_url": _safe_http_url(source_url),
+                "published_utc": pub_dt.isoformat() if pub_dt else "",
+                "link": _safe_http_url(link),
+            }
+        )
+        if len(results) >= max_items:
+            break
+    return results
+
+
+def build_fact_check_search_query(title: str) -> str:
+    """Build a crisp Google News search query from a pick headline."""
+    cleaned = re.sub(r"https?://\S+", " ", title or "")
+    cleaned = re.sub(r"\[[^\]]{1,32}\]", " ", cleaned)
+    cleaned = re.sub(r"[^\w\s:'\-]", " ", cleaned)
+    words = [w for w in cleaned.split() if len(w) > 1 or w.isdigit()]
+    return " ".join(words[:11]).strip()
+
+
 def call_gemini_grounded_json(
     api_key: str,
     prompt: str,
@@ -2507,6 +2592,7 @@ def call_gemini_grounded_json(
     Call Gemini API with Google Search Grounding enabled (`tools: [{"google_search": {}}]`).
     CRITICAL: Deliberately omits `responseMimeType: "application/json"` to avoid Gemini v1beta 400 errors;
     instructs strict JSON in prompt and extracts JSON robustly via extract_json_object().
+    Also includes `gemini-2.5-flash` as a final grounding fallback when 3.x free-tier grounding 429s.
     """
     payload = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -2518,6 +2604,8 @@ def call_gemini_grounded_json(
     body = json.dumps(payload).encode("utf-8")
 
     models = list(GEMINI_MODELS)
+    if "gemini-2.5-flash" not in models:
+        models.append("gemini-2.5-flash")
     if preferred_model and preferred_model in models:
         models.remove(preferred_model)
         models.insert(0, preferred_model)
@@ -2548,6 +2636,8 @@ def call_gemini_grounded_json(
             except urllib.error.HTTPError as exc:
                 err_body = exc.read().decode("utf-8", errors="ignore")[:220].replace("\n", " ")
                 print(f"[WARN] {label} '{model}' HTTP {exc.code}: {err_body}")
+                if exc.code == 400 and "api key" in err_body.lower():
+                    return None, None
                 if exc.code in (500, 502, 504) and attempt == 0:
                     time.sleep(1.5)
                     continue
@@ -2587,17 +2677,99 @@ OUTPUT STRICTLY ONE VALID JSON OBJECT (no markdown commentary outside JSON):
 """
 
 
+def build_fact_check_rss_prompt(
+    ep: dict[str, Any],
+    news_hits: list[dict[str, str]],
+    debunk_hits: list[dict[str, str]],
+    local_corroboration: list[dict[str, str]],
+    now_utc: datetime,
+) -> str:
+    now_str = now_utc.strftime("%Y-%m-%d %H:%M UTC")
+    return f"""You are a strict gaming & tech fact-checker verifying a claim using live Google News search results and local radar feeds.
+CURRENT DATE/TIME: {now_str}.
+
+CLAIM TO VERIFY:
+- Source: {ep.get('source', '')}
+- Tier: {ep.get('tier', '')}
+- Title: {ep.get('title', '')}
+- URL: {ep.get('url', '')}
+- Text excerpt: {str(ep.get('full_text', ''))[:1500]}
+
+LIVE GOOGLE NEWS SEARCH RESULTS (corroboration & dates):
+{json.dumps(news_hits[:8], ensure_ascii=False)}
+
+LIVE GOOGLE NEWS DEBUNK/HOAX SEARCH RESULTS:
+{json.dumps(debunk_hits[:4], ensure_ascii=False)}
+
+LOCAL RADAR FEED CORROBORATION (last 24h):
+{json.dumps(local_corroboration[:6], ensure_ascii=False)}
+
+VERIFICATION RULES:
+1. If live search results show this claim/leak was officially debunked, proven fake/hoax/satire/AI-generated, or is an OLD recycled story from weeks/months/years ago -> verdict MUST be "DROP".
+2. If corroborated by an official studio/platform announcement OR 2+ reputable gaming/tech outlets (Bloomberg, Reuters, IGN, Eurogamer, VGC, Gematsu, Digital Foundry, Insider Gaming, VideoCardz, official blogs) in the live search/local results -> verdict = "CONFIRMED" and name the corroborating outlet(s) concisely in verification_ru (e.g. "✅ Подтверждено (Bloomberg, Eurogamer)").
+3. If only 1 source / unconfirmed leak with no debunking found -> verdict = "UNVERIFIED_RUMOR" with verification_ru = "⚠️ Слух (1 источник)" or "🔎 Первоисточник: <source>".
+4. Do NOT output news.google.com redirect URLs as primary_url; leave primary_url empty unless a clean direct publisher/official URL is present.
+
+OUTPUT STRICTLY VALID JSON:
+{{
+  "verdict": "CONFIRMED" | "UNVERIFIED_RUMOR" | "DROP",
+  "reason_en": "concise 1-sentence reason",
+  "verification_ru": "✅ Подтверждено (кратко кем)" | "⚠️ Слух (1 источник)" | "🔎 Первоисточник: <название>",
+  "corrected_facts": "any crucial primary facts/dates/clarifications from the live headlines (or empty string)",
+  "primary_url": "direct publisher/official URL (NEVER news.google.com), or empty string"
+}}
+"""
+
+
+def _find_local_corroboration(
+    ep: dict[str, Any],
+    context_items: list[dict[str, Any]] | None,
+) -> list[dict[str, str]]:
+    if not context_items:
+        return []
+    cand_toks = extract_topic_tokens(str(ep.get("title", "")))
+    if len(cand_toks) < 2:
+        return []
+    own_url = str(ep.get("url", "")).strip().lower().rstrip("/")
+    own_source = str(ep.get("source", "")).strip().lower()
+    matches: list[dict[str, str]] = []
+    for item in context_items:
+        if not isinstance(item, dict):
+            continue
+        u = str(item.get("url") or item.get("link") or "").strip()
+        src = str(item.get("source", "")).strip()
+        if (u and u.lower().rstrip("/") == own_url) or (src.lower() == own_source):
+            continue
+        title = str(item.get("title") or item.get("summary") or "").strip()
+        toks = extract_topic_tokens(title)
+        if topics_match(cand_toks, toks):
+            matches.append(
+                {
+                    "title": title[:160],
+                    "source": src[:60],
+                    "published_utc": str(item.get("published_utc") or item.get("sent_utc") or ""),
+                    "url": _safe_http_url(u),
+                }
+            )
+        if len(matches) >= 6:
+            break
+    return matches
+
+
 def fact_check_enriched_picks(
     api_key: str,
     enriched_picks: list[dict[str, Any]],
     now_utc: datetime,
     preferred_model: str | None = None,
+    context_items: list[dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     """
-    Auto Fact-Check Gate using Gemini Google Search Grounding.
-    Runs ONLY on RED picks and ALL Reddit picks.
+    Auto Fact-Check Gate for RED picks and ALL Reddit picks.
+    1. Primary: Gemini Google Search Grounding (`call_gemini_grounded_json`).
+    2. Free zero-quota fallback when grounding hits 429/error: live Google News RSS search
+       (corroboration + debunk check) + local brief_pool/recent context -> standard `call_gemini_json`.
     Drops debunked/fake/old recycled claims silently; attaches Russian verification_ru
-    and corrected primary facts/URL otherwise. Falls back gracefully on API/quota failure.
+    and corrected primary facts/URL otherwise. Falls back gracefully on total API outage.
     """
     if not enriched_picks:
         return []
@@ -2612,13 +2784,33 @@ def fact_check_enriched_picks(
             passed.append(ep)
             continue
 
+        slug_short = str(ep.get("topic_slug", ""))[:30]
         prompt = build_fact_check_prompt(ep, now_utc)
         res, _ = call_gemini_grounded_json(
             api_key,
             prompt,
-            label=f"Gemini Fact-Check ({ep.get('topic_slug', '')[:30]})",
+            label=f"Gemini Fact-Check ({slug_short})",
             preferred_model=preferred_model,
         )
+
+        # Free live Google News RSS + standard JSON Gemini fallback when grounding 429s/fails
+        if not isinstance(res, dict):
+            query = build_fact_check_search_query(str(ep.get("title", "")))
+            news_hits = fetch_google_news_rss(query, max_items=8) if query else []
+            debunk_hits = (
+                fetch_google_news_rss(f"{query} fake OR debunked OR hoax", max_items=4)
+                if query
+                else []
+            )
+            local_corr = _find_local_corroboration(ep, context_items)
+            rss_prompt = build_fact_check_rss_prompt(ep, news_hits, debunk_hits, local_corr, now_utc)
+            res, _ = call_gemini_json(
+                api_key,
+                rss_prompt,
+                label=f"Gemini Fact-Check RSS ({slug_short})",
+                preferred_model=preferred_model,
+            )
+
         if not isinstance(res, dict):
             print(f"[WARN] Fact-check unavailable for '{ep.get('title', '')[:60]}' — passing through safely.")
             passed.append(ep)
@@ -2640,11 +2832,13 @@ def fact_check_enriched_picks(
         updated["verification_ru"] = ver_ru[:160]
 
         corrected = str(res.get("corrected_facts", "")).strip()
-        primary_url = str(res.get("primary_url", "")).strip()
+        primary_url = _safe_http_url(res.get("primary_url"))
+        if "news.google.com" in primary_url.lower():
+            primary_url = ""
         extra_bits: list[str] = []
         if corrected:
             extra_bits.append(f"[Fact-Check Verified Context]: {corrected}")
-        if primary_url.startswith(("http://", "https://")) and primary_url != updated.get("url"):
+        if primary_url and primary_url != updated.get("url"):
             updated["primary_url"] = primary_url
             extra_bits.append(f"[Verified Primary URL]: {primary_url}")
         if extra_bits:
@@ -2704,6 +2898,99 @@ If no new verified dates are found, return {{"events": []}}.
 """
 
 
+def fetch_upcoming_events_web_news(now_utc: datetime) -> list[dict[str, str]]:
+    """Fetch live Google News RSS headlines for upcoming 30-60 day gaming/tech dates."""
+    next_month_dt = now_utc + timedelta(days=25)
+    after_month_dt = now_utc + timedelta(days=52)
+    m1 = next_month_dt.strftime("%B %Y")
+    m2 = after_month_dt.strftime("%B %Y")
+    y1 = next_month_dt.strftime("%Y")
+
+    queries = [
+        f"video game release date {m1}",
+        f"Nintendo Direct OR State of Play OR Xbox Developer Direct {y1}",
+        f"PS5 OR Switch 2 OR Steam OR NVIDIA release date {m1}",
+        f"major game launch OR showcase {m2}" if m2 != m1 else f"CES OR gaming showcase OR Steam sale {y1}",
+    ]
+    combined: list[dict[str, str]] = []
+    seen_titles: set[str] = set()
+    for q in queries:
+        for hit in fetch_google_news_rss(q, max_items=7):
+            norm = hit["title"].lower()
+            if norm in seen_titles:
+                continue
+            seen_titles.add(norm)
+            combined.append(hit)
+    return combined[:28]
+
+
+def build_events_sync_rss_prompt(
+    existing_events: list[dict[str, Any]],
+    recent_alerts: list[dict[str, Any]],
+    brief_pool: list[dict[str, Any]],
+    web_news_hits: list[dict[str, str]],
+    now_utc: datetime,
+) -> str:
+    now_str = now_utc.strftime("%Y-%m-%d %H:%M UTC")
+    horizon_end = (now_utc + timedelta(days=60)).strftime("%Y-%m-%d")
+    existing_compact = [
+        {"id": ev.get("id"), "title_ru": ev.get("title_ru"), "post_target_utc": ev.get("post_target_utc")}
+        for ev in existing_events
+    ]
+    alerts_compact = [
+        f"{r.get('topic', '')}: {r.get('summary', '')}"
+        for r in recent_alerts[-40:]
+    ]
+    pool_compact = [
+        {
+            "title": p.get("title", ""),
+            "source": p.get("source", ""),
+            "summary": str(p.get("summary", ""))[:220],
+            "url": p.get("url", ""),
+        }
+        for p in (brief_pool or [])[:35]
+    ]
+    return f"""You are a strict gaming & tech calendar editor.
+CURRENT UTC DATE: {now_str}.
+TARGET WINDOW: {now_utc.strftime('%Y-%m-%d')} to {horizon_end} (next 30-60 days ONLY).
+
+Review the LIVE GOOGLE NEWS HEADLINES, RECENT ALERTS, and BRIEF POOL below.
+Extract ONLY major gaming/tech events (AAA/Switch 2/PS5/PC releases, official Nintendo Direct / Xbox / PlayStation showcases, CES/NVIDIA hardware events, major platform policy dates, major court hearings or review embargoes) that:
+1. Have an EXPLICIT, CONCRETE calendar date (exact day + month + year) stated in the inputs below AND fall strictly within {now_utc.strftime('%Y-%m-%d')} .. {horizon_end}.
+2. Are NOT already covered in EXISTING EVENTS (do not duplicate!).
+3. NEVER invent or guess dates! Skip vague windows like "early 2027" or "coming soon".
+4. For url: use a direct publisher/official URL (e.g. source_url or brief_pool url), NEVER news.google.com redirect links!
+
+EXISTING EVENTS (do not duplicate):
+{json.dumps(existing_compact, ensure_ascii=False)}
+
+LIVE GOOGLE NEWS HEADLINES:
+{json.dumps(web_news_hits[:28], ensure_ascii=False)}
+
+RECENT ALERTS:
+{json.dumps(alerts_compact, ensure_ascii=False)}
+
+BRIEF POOL (last 24h):
+{json.dumps(pool_compact, ensure_ascii=False)}
+
+OUTPUT STRICTLY VALID JSON:
+{{
+  "events": [
+    {{
+      "id": "short-english-kebab-case-id",
+      "title_ru": "Короткий заголовок события на русском",
+      "post_target_utc": "YYYY-MM-DDTHH:MM:00+00:00",
+      "remind_hours_before": 5,
+      "angle_ru": "1-2 предложения: почему это важно для игрового X-аккаунта и какой угол поста взять",
+      "visual_ru": "Идея визуала / Quote Post",
+      "url": "https://official-or-publisher-url"
+    }}
+  ]
+}}
+If no new concrete dated events appear in the inputs, return {{"events": []}}.
+"""
+
+
 def sync_events_calendar(
     api_key: str,
     existing_events: list[dict[str, Any]],
@@ -2711,10 +2998,13 @@ def sync_events_calendar(
     now_utc: datetime,
     dry_run: bool = False,
     preferred_model: str | None = None,
+    brief_pool: list[dict[str, Any]] | None = None,
 ) -> tuple[list[dict[str, Any]], bool, bool]:
     """
-    Prune expired events (>48h past post_target_utc), optionally discover new verified upcoming
-    30-60 day dates via 1 grounded Gemini Search pass, validate/dedup/cap at 25, and persist events.json.
+    Prune expired events (>48h past post_target_utc), discover new verified upcoming
+    30-60 day dates via grounded Gemini Search (with 100% free Google News RSS +
+    brief_pool/recent_alerts + standard call_gemini_json fallback when grounding 429s),
+    validate/dedup/cap at 25, and persist events.json.
     Returns (merged_events, events_changed, sync_ok).
     """
     candidates: list[dict[str, Any]] = []
@@ -2731,8 +3021,34 @@ def sync_events_calendar(
         if isinstance(res, dict) and isinstance(res.get("events"), list):
             candidates = res["events"]
         else:
-            sync_ok = False
-            print("[WARN] Events sync Gemini grounding failed — keeping pruned existing events.")
+            print("[INFO] Grounded events sync unavailable — falling back to Google News RSS + standard Gemini JSON.")
+            web_hits = fetch_upcoming_events_web_news(now_utc)
+            rss_prompt = build_events_sync_rss_prompt(
+                existing_events,
+                recent_alerts,
+                list(brief_pool or []),
+                web_hits,
+                now_utc,
+            )
+            res_fb, _ = call_gemini_json(
+                api_key,
+                rss_prompt,
+                label="Gemini Events Calendar Sync (RSS Fallback)",
+                preferred_model=preferred_model,
+            )
+            if isinstance(res_fb, dict) and isinstance(res_fb.get("events"), list):
+                candidates = [
+                    {
+                        **ev,
+                        "url": "" if "news.google.com" in str(ev.get("url", "")).lower() else ev.get("url", ""),
+                    }
+                    for ev in res_fb["events"]
+                    if isinstance(ev, dict)
+                ]
+                sync_ok = True
+            else:
+                sync_ok = False
+                print("[WARN] Events sync Gemini grounding and RSS fallback both failed — keeping pruned existing events.")
 
     merged = prune_and_merge_events(existing_events, candidates, now_utc, max_events=MAX_EVENTS)
     changed = merged != existing_events
@@ -3290,6 +3606,7 @@ def main(argv: list[str] | None = None) -> int:
             recent_alerts,
             now_utc_start,
             dry_run=dry_run,
+            brief_pool=brief_pool,
         )
         if dry_run:
             print("\n" + "=" * 60)
@@ -3321,6 +3638,7 @@ def main(argv: list[str] | None = None) -> int:
             recent_alerts,
             now_utc_start,
             dry_run=dry_run,
+            brief_pool=brief_pool,
         )
         if sync_ok and not dry_run:
             updated_last_events_sync_utc = now_utc_start.isoformat()
@@ -3377,12 +3695,13 @@ def main(argv: list[str] | None = None) -> int:
                 if picks:
                     enriched = enrich_picked_items(picks, items_by_id)
                     if enriched:
-                        # Auto Fact-Check Gate (Gemini Google Search Grounding) for RED + Reddit picks
+                        # Auto Fact-Check Gate (Gemini Grounding + free Google News RSS fallback) for RED + Reddit picks
                         verified_enriched = fact_check_enriched_picks(
                             gemini_key,
                             enriched,
                             now_utc_start,
                             preferred_model=working_model,
+                            context_items=brief_pool + recent_alerts[-30:],
                         )
                         if verified_enriched:
                             brief_prompt = build_brief_prompt(verified_enriched)

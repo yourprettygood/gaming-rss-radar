@@ -716,10 +716,223 @@ class TestRadarV3Features(unittest.TestCase):
         self.assertEqual(out[1]["primary_url"], "https://www.eurogamer.net/digitalfoundry-switch2")
         self.assertIn("[Fact-Check Verified Context]: Docked GPU runs at 1007 MHz", out[1]["full_text"])
 
-        # Graceful fallback when Grounding fails (returns None) -> passes through safely
-        with mock.patch.object(radar, "call_gemini_grounded_json", return_value=(None, None)):
+        # Graceful fallback when BOTH Grounding and RSS standard-JSON fallback fail -> passes through safely
+        with (
+            mock.patch.object(radar, "call_gemini_grounded_json", return_value=(None, None)),
+            mock.patch.object(radar, "fetch_google_news_rss", return_value=[]),
+            mock.patch.object(radar, "call_gemini_json", return_value=(None, None)),
+        ):
             fallback_out = radar.fact_check_enriched_picks("fake-key", enriched, now)
         self.assertEqual(len(fallback_out), 3)
+
+    def test_google_news_rss_parser_and_fact_check_rss_fallback(self) -> None:
+        sample_rss = b"""<?xml version="1.0" encoding="UTF-8"?>
+        <rss version="2.0"><channel>
+          <item>
+            <title>Rockstar confirms GTA 6 PC build - Bloomberg</title>
+            <link>https://news.google.com/rss/articles/CBMi123</link>
+            <pubDate>Wed, 16 Dec 2026 17:30:00 GMT</pubDate>
+            <source url="https://www.bloomberg.com">Bloomberg</source>
+          </item>
+          <item>
+            <title>Rockstar confirms GTA 6 PC build - Bloomberg</title>
+            <link>https://news.google.com/rss/articles/CBMiDUP</link>
+            <pubDate>Wed, 16 Dec 2026 17:30:00 GMT</pubDate>
+            <source url="https://www.bloomberg.com">Bloomberg</source>
+          </item>
+          <item>
+            <title>GTA 6 PC build corroborated by Eurogamer</title>
+            <link>https://news.google.com/rss/articles/CBMi456</link>
+            <pubDate>Wed, 16 Dec 2026 17:45:00 GMT</pubDate>
+            <source url="https://www.eurogamer.net">Eurogamer</source>
+          </item>
+        </channel></rss>"""
+
+        with mock.patch("urllib.request.urlopen", return_value=_FakeHTTPResponse(sample_rss)):
+            hits = radar.fetch_google_news_rss("GTA 6 PC build", max_items=5)
+        self.assertEqual(len(hits), 2)
+        self.assertEqual(hits[0]["source"], "Bloomberg")
+        self.assertEqual(hits[0]["source_url"], "https://www.bloomberg.com")
+        self.assertTrue(hits[0]["published_utc"].startswith("2026-12-16T17:30:00"))
+
+        q = radar.build_fact_check_search_query("[Leak] Rockstar confirms GTA 6 PC build https://x.com/foo")
+        self.assertNotIn("[Leak]", q)
+        self.assertNotIn("https://", q)
+        self.assertIn("Rockstar confirms GTA 6 PC build", q)
+
+        # Simulate grounded 429 -> Google News RSS + local corroboration -> standard call_gemini_json
+        now = datetime(2026, 12, 16, 18, 0, tzinfo=timezone.utc)
+        enriched = [
+            {
+                "tier": "RED",
+                "topic_slug": "gta6-pc-build",
+                "source": "Reddit: r/GTA6",
+                "title": "Rockstar confirms GTA 6 PC build testing",
+                "url": "https://www.reddit.com/r/GTA6/comments/1/pc/",
+                "full_text": "Internal launcher strings mention PC build.",
+                "is_reddit": True,
+            },
+            {
+                "tier": "RED",
+                "topic_slug": "fake-half-life-3-hoax",
+                "source": "Reddit: r/GamingLeaksAndRumours",
+                "title": "Half-Life 3 cancelled forever hoax",
+                "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/2/hl3/",
+                "full_text": "Claimed cancellation.",
+                "is_reddit": True,
+            },
+        ]
+        context_items = [
+            # Same source -> must be ignored by _find_local_corroboration
+            {
+                "title": "Rockstar confirms GTA 6 PC build testing",
+                "source": "Reddit: r/GTA6",
+                "url": "https://www.reddit.com/r/GTA6/comments/1/pc/",
+                "published_utc": now.isoformat(),
+            },
+            # Different corroborating source -> must be included
+            {
+                "title": "Rockstar confirms GTA 6 PC build testing internally",
+                "source": "Bluesky: Jason Schreier",
+                "url": "https://bsky.app/profile/jasonschreier.bsky.social/post/555",
+                "published_utc": now.isoformat(),
+            },
+        ]
+        rss_queries_seen: list[str] = []
+        prompts_seen: list[str] = []
+
+        def fake_gnews(query, max_items=8):
+            rss_queries_seen.append(query)
+            return hits[:max_items]
+
+        def fake_std_gemini(api_key, prompt, label="", preferred_model=None):
+            prompts_seen.append(prompt)
+            if "fake-half-life-3-hoax" in label:
+                return ({"verdict": "DROP", "reason_en": "Debunked hoax in Google News"}, "gemini-3.5-flash-lite")
+            return (
+                {
+                    "verdict": "CONFIRMED",
+                    "reason_en": "Corroborated by Bloomberg and Jason Schreier",
+                    "verification_ru": "✅ Подтверждено (Bloomberg, Jason Schreier)",
+                    "corrected_facts": "PC build confirmed in internal QA.",
+                    "primary_url": "https://news.google.com/rss/articles/redirect-must-be-stripped",
+                },
+                "gemini-3.5-flash-lite",
+            )
+
+        with (
+            mock.patch.object(radar, "call_gemini_grounded_json", return_value=(None, None)),
+            mock.patch.object(radar, "fetch_google_news_rss", side_effect=fake_gnews),
+            mock.patch.object(radar, "call_gemini_json", side_effect=fake_std_gemini),
+        ):
+            res = radar.fact_check_enriched_picks("fake-key", enriched, now, context_items=context_items)
+
+        self.assertEqual([x["topic_slug"] for x in res], ["gta6-pc-build"])
+        self.assertEqual(res[0]["verification_ru"], "✅ Подтверждено (Bloomberg, Jason Schreier)")
+        # news.google.com redirect must be stripped from primary_url
+        self.assertNotIn("primary_url", res[0])
+        # Both primary query and debunk query ran for each pick
+        self.assertTrue(any("fake OR debunked OR hoax" in q for q in rss_queries_seen))
+        # Local corroboration from Jason Schreier injected into prompt
+        self.assertIn("Bluesky: Jason Schreier", prompts_seen[0])
+
+    def test_sync_events_calendar_rss_fallback_and_grounded_2_5_flash(self) -> None:
+        now = datetime(2026, 12, 16, 18, 0, tzinfo=timezone.utc)
+        existing = [
+            {
+                "id": "existing-ev",
+                "title_ru": "Существующее событие",
+                "post_target_utc": (now + timedelta(days=5)).isoformat(),
+                "remind_hours_before": 5,
+                "angle_ru": "Angle",
+                "visual_ru": "Visual",
+                "url": "https://example.com/ev",
+            }
+        ]
+        brief_pool = [
+            {
+                "title": "PlayStation State of Play scheduled for January 15, 2027",
+                "source": "PlayStation Blog",
+                "summary": "Sony officially confirmed a 40-minute showcase.",
+                "url": "https://blog.playstation.com/state-of-play-jan-2027/",
+            }
+        ]
+        web_hits = [
+            {
+                "title": "PlayStation State of Play set for January 15, 2027 - IGN",
+                "source": "IGN",
+                "source_url": "https://www.ign.com",
+                "published_utc": now.isoformat(),
+                "link": "https://news.google.com/rss/articles/CBMiSOP",
+            }
+        ]
+        fallback_response = {
+            "events": [
+                {
+                    "id": "playstation-state-of-play-jan-2027",
+                    "title_ru": "PlayStation State of Play (40 минут показов)",
+                    "post_target_utc": (now + timedelta(days=30)).isoformat(),
+                    "remind_hours_before": 5,
+                    "angle_ru": "Новый 40-минутный показ PS5 и PS5 Pro",
+                    "visual_ru": "Постер State of Play",
+                    "url": "https://news.google.com/rss/articles/should-strip",
+                }
+            ]
+        }
+
+        with (
+            mock.patch.object(radar, "call_gemini_grounded_json", return_value=(None, None)),
+            mock.patch.object(radar, "fetch_upcoming_events_web_news", return_value=web_hits),
+            mock.patch.object(radar, "call_gemini_json", return_value=(fallback_response, "gemini-3.5-flash-lite")),
+        ):
+            merged, changed, sync_ok = radar.sync_events_calendar(
+                "fake-key", existing, [], now, dry_run=True, brief_pool=brief_pool
+            )
+
+        self.assertTrue(sync_ok)
+        self.assertTrue(changed)
+        self.assertEqual(len(merged), 2)
+        added = [e for e in merged if e["id"] == "playstation-state-of-play-jan-2027"][0]
+        self.assertEqual(added["remind_hours_before"], 5)
+        self.assertEqual(added["url"], "")
+
+        # When BOTH grounded and RSS fallback fail -> sync_ok must be False
+        with (
+            mock.patch.object(radar, "call_gemini_grounded_json", return_value=(None, None)),
+            mock.patch.object(radar, "fetch_upcoming_events_web_news", return_value=[]),
+            mock.patch.object(radar, "call_gemini_json", return_value=(None, None)),
+        ):
+            _, _, sync_ok_fail = radar.sync_events_calendar("fake-key", existing, [], now, dry_run=True)
+        self.assertFalse(sync_ok_fail)
+
+        # Verify call_gemini_grounded_json tries gemini-2.5-flash and fast-fails on invalid API key 400
+        models_tried: list[str] = []
+
+        def fake_429_then_25(req, timeout=35):
+            models_tried.append(req.full_url)
+            if "gemini-2.5-flash:generateContent" in req.full_url:
+                return _FakeHTTPResponse(
+                    json.dumps({"candidates": [{"content": {"parts": [{"text": '{"events": []}'}]}}]})
+                )
+            raise _http_error(req.full_url, 429, "Quota exceeded", b"RESOURCE_EXHAUSTED")
+
+        with mock.patch("urllib.request.urlopen", side_effect=fake_429_then_25):
+            g_res, g_model = radar.call_gemini_grounded_json("fake-key", "test")
+        self.assertEqual(g_model, "gemini-2.5-flash")
+        self.assertEqual(g_res, {"events": []})
+
+        fast_fail_calls = 0
+
+        def fake_bad_key(req, timeout=35):
+            nonlocal fast_fail_calls
+            fast_fail_calls += 1
+            raise _http_error(req.full_url, 400, "Bad Request", b'{"error": {"message": "API key not valid"}}')
+
+        with mock.patch("urllib.request.urlopen", side_effect=fake_bad_key):
+            bad_res, bad_model = radar.call_gemini_grounded_json("bad-key", "test")
+        self.assertIsNone(bad_res)
+        self.assertIsNone(bad_model)
+        self.assertEqual(fast_fail_calls, 1)
 
     # ---- Feature 5: Self-Updating events.json Prune / Dedup / Validation ----
 
