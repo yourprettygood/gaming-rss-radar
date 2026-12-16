@@ -1,5 +1,7 @@
 {
   "seen": {
+    "b87ca2ec51b3e5c60b65": "2026-12-16T10:21:55+00:00",
+    "b94411b85490f65837fb": "2026-12-16T10:11:45+00:00",
     "5fc3ad99870d1a6e3bb9": "2026-12-16T09:45:00+00:00",
     "03e91806a79e3338a6fd": "2026-12-16T09:39:40+00:00",
     "1bb25c104095e0cbd5bf": "2026-12-16T09:17:50+00:00",
@@ -3273,50 +3275,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "6",
-        "achievement",
-        "earning",
-        "gta",
-        "in",
-        "incorrectly",
-        "players",
-        "suspended",
-        "swearing",
-        "title"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-14T10:02:14+00:00"
-    },
-    {
-      "tokens": [
-        "14",
-        "answer",
-        "contexto",
-        "hints"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-14T10:09:31+00:00"
-    },
-    {
-      "tokens": [
-        "cco",
-        "day",
-        "deal",
-        "despite",
-        "knights",
-        "leaked",
-        "no",
-        "of",
-        "old",
-        "one",
-        "pass",
-        "republic"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-14T10:11:50+00:00"
-    },
-    {
-      "tokens": [
         "192gb",
         "3",
         "350",
@@ -6531,24 +6489,6 @@
         "1",
         "2",
         "across",
-        "arrives",
-        "as",
-        "breaks",
-        "concurrent",
-        "exile",
-        "million",
-        "nearly",
-        "of"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-14T10:13:20+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "1",
-        "2",
-        "across",
         "count",
         "exile",
         "of",
@@ -7012,7 +6952,25 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-16T09:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "128gb",
+        "495",
+        "ai",
+        "black",
+        "geekom",
+        "gold",
+        "laptop",
+        "max",
+        "memory",
+        "prepares",
+        "ryzen",
+        "unified"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-16T10:11:45+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T10:01:39.928080+00:00"
+  "updated_utc": "2026-12-16T10:31:42.127337+00:00"
 }
