@@ -1,6 +1,21 @@
 {
   "seen": {
+    "840477f51972b711c54a": "2026-12-16T16:25:33+00:00",
+    "913ad495a46ba06c2828": "2026-12-16T16:19:00+00:00",
+    "0fb2843a123e285a126a": "2026-12-16T16:17:35+00:00",
+    "b0e625796dc670d2c894": "2026-12-16T16:08:25+00:00",
+    "ec85c66f6db6e7acf46d": "2026-12-16T16:05:14+00:00",
+    "d2da489b310f3deabc3c": "2026-12-16T16:05:00+00:00",
+    "cd68bdd84b39d0cb8455": "2026-12-16T16:05:00+00:00",
+    "1cce253be5dc280239e2": "2026-12-16T16:04:56+00:00",
+    "b64462c6ff08f61acbce": "2026-12-16T16:03:13+00:00",
+    "57a1e44e8b47c1257056": "2026-12-16T16:01:00+00:00",
+    "798bf59cbebf2ddca6a3": "2026-12-16T16:00:34+00:00",
+    "fc13c3676dc62a8550ba": "2026-12-16T16:00:05+00:00",
     "806219d3fc1fd8fdeec8": "2026-12-16T16:00:00+00:00",
+    "eb02f8976ba1688515ce": "2026-12-16T16:00:00+00:00",
+    "6126a645cbebeaf9aa86": "2026-12-16T16:00:00+00:00",
+    "323bf094f447d2c3c5a5": "2026-12-16T15:56:43+00:00",
     "860197496516d0cf4e2c": "2026-12-16T15:32:08+00:00",
     "7da2e322d9d1e8bb4673": "2026-12-16T15:32:00+00:00",
     "d36ef4e83ddc588e2336": "2026-12-16T15:30:00+00:00",
@@ -3415,6 +3430,30 @@
       "summary": "Intel Nova Lake-S Core Ultra 4000 specs leaked",
       "source": "VideoCardz",
       "sent_utc": "2026-12-16T16:01:56.421663+00:00"
+    },
+    {
+      "topic": "squadron-42-release-date-announced",
+      "summary": "Squadron 42 release date confirmed for 2027",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-16T16:31:39.983077+00:00"
+    },
+    {
+      "topic": "nvidia-chips-theft-recovery",
+      "summary": "Полиция нашла украденные чипы NVIDIA на 200 миллионов долларов",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-16T16:31:39.983077+00:00"
+    },
+    {
+      "topic": "gta-6-avenged-sevenfold-missing-content",
+      "summary": "Avenged Sevenfold paid for GTA VI but missing",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-16T16:31:39.983077+00:00"
+    },
+    {
+      "topic": "detroit-become-human-20m-sales",
+      "summary": "Detroit: Become Human hits 20 million sales",
+      "source": "Bluesky: Shinobi602",
+      "sent_utc": "2026-12-16T16:31:39.983077+00:00"
     }
   ],
   "reminded_events": {
@@ -3425,78 +3464,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1283",
-        "15",
-        "answers",
-        "connections",
-        "hints",
-        "nyt",
-        "today",
-        "tuesday"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-14T16:06:56+00:00"
-    },
-    {
-      "tokens": [
-        "drops",
-        "fi",
-        "invincible",
-        "mystery",
-        "on",
-        "sci",
-        "shadow",
-        "today"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-14T16:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "200",
-        "active",
-        "coin",
-        "cutting",
-        "despite",
-        "developer",
-        "jobs",
-        "master",
-        "moon",
-        "record",
-        "revenue",
-        "year"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-14T16:26:50+00:00"
-    },
-    {
-      "tokens": [
-        "cdl",
-        "faze",
-        "gentle",
-        "hell",
-        "mates",
-        "of",
-        "one",
-        "standard",
-        "vegas"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-14T16:28:53+00:00"
-    },
-    {
-      "tokens": [
-        "mixed",
-        "received",
-        "reception",
-        "since",
-        "spyro"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-14T16:30:00+00:00"
-    },
     {
       "tokens": [
         "any",
@@ -7176,7 +7143,145 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-16T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "beyond",
+        "bring",
+        "cards",
+        "cheerful",
+        "festive",
+        "holiday",
+        "ps",
+        "some",
+        "spirit",
+        "studios"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-16T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "almost",
+        "claims",
+        "geoff",
+        "keighley",
+        "kotor",
+        "pulled",
+        "star",
+        "wars"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-16T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "depth",
+        "rideshare",
+        "stimulation",
+        "stimulator"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-16T16:00:05+00:00"
+    },
+    {
+      "tokens": [
+        "20",
+        "become",
+        "detroit",
+        "human",
+        "million",
+        "sold",
+        "units"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-16T16:01:00+00:00"
+    },
+    {
+      "tokens": [
+        "200",
+        "arrested",
+        "california",
+        "chips",
+        "in",
+        "million",
+        "nvidia",
+        "of",
+        "police",
+        "recover",
+        "stolen",
+        "two"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-16T16:03:13+00:00"
+    },
+    {
+      "tokens": [
+        "30",
+        "42",
+        "squadron"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-16T16:04:56+00:00"
+    },
+    {
+      "tokens": [
+        "arts",
+        "become",
+        "electronic",
+        "entertainment",
+        "of",
+        "part",
+        "savvy",
+        "to"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-16T16:05:00+00:00"
+    },
+    {
+      "tokens": [
+        "come",
+        "date",
+        "dokev",
+        "to",
+        "updates"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-16T16:05:14+00:00"
+    },
+    {
+      "tokens": [
+        "back",
+        "brings",
+        "city",
+        "cuban",
+        "gta",
+        "hermes",
+        "legendary",
+        "vi",
+        "vice"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-16T16:08:25+00:00"
+    },
+    {
+      "tokens": [
+        "avenged",
+        "be",
+        "but",
+        "gta",
+        "in",
+        "paid",
+        "rockstar",
+        "sevenfold",
+        "they",
+        "to",
+        "vi",
+        "where"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-16T16:17:35+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T16:01:56.830560+00:00"
+  "updated_utc": "2026-12-16T16:31:40.315410+00:00"
 }
