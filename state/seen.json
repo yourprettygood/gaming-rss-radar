@@ -1,5 +1,7 @@
 {
   "seen": {
+    "8ad55b17408cec4aa1f9": "2026-12-15T23:42:05+00:00",
+    "07d57ae266062afa7e6c": "2026-12-15T23:19:03+00:00",
     "12cdf7c1fc8de8d5e744": "2026-12-15T23:00:00+00:00",
     "65576b798e372b08d036": "2026-12-15T22:58:45+00:00",
     "4a4b322e63e9cc104fea": "2026-12-15T22:50:00+00:00",
@@ -3225,20 +3227,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "championship",
-        "club",
-        "gentle",
-        "kick",
-        "mates",
-        "off",
-        "rlcs",
-        "win"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-13T23:43:30+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "final",
         "gta",
@@ -3252,24 +3240,6 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-14T01:06:28+00:00"
-    },
-    {
-      "tokens": [
-        "before",
-        "crossover",
-        "fills",
-        "honkai",
-        "major",
-        "rail",
-        "star",
-        "time",
-        "update",
-        "zenless",
-        "zero",
-        "zone"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-14T00:00:00+00:00"
     },
     {
       "tokens": [
@@ -6866,7 +6836,23 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-15T22:58:45+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "123",
+        "16",
+        "bug",
+        "diablo",
+        "fixes",
+        "iv",
+        "rolls",
+        "season",
+        "update"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-15T23:42:05+00:00"
     }
   ],
-  "updated_utc": "2026-12-15T23:30:55.281885+00:00"
+  "updated_utc": "2026-12-16T00:01:27.625231+00:00"
 }
