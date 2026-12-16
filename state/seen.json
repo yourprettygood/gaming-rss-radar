@@ -1,8 +1,23 @@
 {
   "seen": {
+    "d68440725f4f227abd77": "2026-12-16T18:59:56+00:00",
+    "afb0429c166c1e5dad8b": "2026-12-16T18:59:18+00:00",
+    "0818877c98763bb6c807": "2026-12-16T18:59:02+00:00",
+    "e71df40796725ca7011b": "2026-12-16T18:56:30+00:00",
+    "85d9bf7e76a842ace761": "2026-12-16T18:56:14+00:00",
+    "9e599b80685112cdc39a": "2026-12-16T18:56:01+00:00",
+    "55334f9e00a83d9f6bb6": "2026-12-16T18:55:28+00:00",
+    "a6cb0d78ff654e714d83": "2026-12-16T18:54:34+00:00",
+    "7f453bb7e5e90bf45f4c": "2026-12-16T18:49:37+00:00",
+    "9720bfba38ed1e6e69c8": "2026-12-16T18:47:27+00:00",
+    "4478ac2f70fb1ac4c8b2": "2026-12-16T18:43:30+00:00",
+    "8f881455045560acebdd": "2026-12-16T18:35:34.919000+00:00",
+    "b1d7aefd5c03f560ebfa": "2026-12-16T18:35:18+00:00",
+    "c2764224b3e8cb023ccf": "2026-12-16T18:30:31+00:00",
     "e14b8ca4f5bddd97de50": "2026-12-16T18:30:00+00:00",
     "c7d9e520e145c11f6024": "2026-12-16T18:27:00+00:00",
     "8e644eb75a491a0bf29f": "2026-12-16T18:20:39+00:00",
+    "1d7526286cbe222408fb": "2026-12-16T18:10:28+00:00",
     "a1a6364c2123a284c81a": "2026-12-16T18:10:08.701000+00:00",
     "328b3abbc36c49db99cb": "2026-12-16T18:00:30+00:00",
     "a132ad8710c12083ae52": "2026-12-16T18:00:18+00:00",
@@ -36,10 +51,12 @@
     "689275ed47ee0251d38a": "2026-12-16T16:51:00+00:00",
     "3b04786290b96b3becf3": "2026-12-16T16:31:53+00:00",
     "840477f51972b711c54a": "2026-12-16T16:25:33+00:00",
+    "adbe6a20cbbe97d3d3d8": "2026-12-16T16:22:10+00:00",
     "9eaeb85f283ed91c27ff": "2026-12-16T16:20:32+00:00",
     "913ad495a46ba06c2828": "2026-12-16T16:19:00+00:00",
     "0fb2843a123e285a126a": "2026-12-16T16:17:35+00:00",
     "b0e625796dc670d2c894": "2026-12-16T16:08:25+00:00",
+    "571d6ad12926ccc1467c": "2026-12-16T16:06:06+00:00",
     "ec85c66f6db6e7acf46d": "2026-12-16T16:05:14+00:00",
     "d2da489b310f3deabc3c": "2026-12-16T16:05:00+00:00",
     "cd68bdd84b39d0cb8455": "2026-12-16T16:05:00+00:00",
@@ -53,6 +70,7 @@
     "eb02f8976ba1688515ce": "2026-12-16T16:00:00+00:00",
     "6126a645cbebeaf9aa86": "2026-12-16T16:00:00+00:00",
     "323bf094f447d2c3c5a5": "2026-12-16T15:56:43+00:00",
+    "f83d24709cea20a1f6dc": "2026-12-16T15:49:39+00:00",
     "860197496516d0cf4e2c": "2026-12-16T15:32:08+00:00",
     "7da2e322d9d1e8bb4673": "2026-12-16T15:32:00+00:00",
     "d36ef4e83ddc588e2336": "2026-12-16T15:30:00+00:00",
@@ -3546,6 +3564,14 @@
       "sent_utc": "2026-12-16T18:32:29.950709+00:00",
       "url": "https://www.pushsquare.com/news/2026/12/bungies-next-step-in-saving-marathon-is-to-make-it-free-to-play-kind-of",
       "tier": "HOT"
+    },
+    {
+      "topic": "superheat-water-heater-powered-by-two-rtx-4090",
+      "summary": "Superheat unveils water heater powered by two RTX 4090s",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-16T19:02:08.780548+00:00",
+      "url": "https://videocardz.com/newz/shower-ready-superheat-unveils-water-heater-powered-by-two-geforce-rtx-4090-gpus",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -3556,97 +3582,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "amd",
-        "be",
-        "better",
-        "bring",
-        "frame",
-        "frames",
-        "gen",
-        "gpus",
-        "intel",
-        "liquid",
-        "lowssless",
-        "multi"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-14T18:35:44+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "4",
-        "adds",
-        "long",
-        "mechs",
-        "underwater",
-        "waves",
-        "worlds",
-        "wuthering",
-        "year"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-14T18:43:02+00:00"
-    },
-    {
-      "tokens": [
-        "73",
-        "by",
-        "compression",
-        "cuts",
-        "intel",
-        "memory",
-        "neural",
-        "open",
-        "sdk",
-        "sources",
-        "texture",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-14T18:56:30+00:00"
-    },
-    {
-      "tokens": [
-        "7",
-        "fantasy",
-        "final",
-        "requirements",
-        "revelation"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-14T19:00:19+00:00"
-    },
-    {
-      "tokens": [
-        "capcom",
-        "collectibles",
-        "gift",
-        "lady"
-      ],
-      "source": "YouTube: Capcom USA",
-      "first_seen_utc": "2026-12-14T19:00:06+00:00"
-    },
-    {
-      "tokens": [
-        "12",
-        "4",
-        "always",
-        "apple",
-        "delaying",
-        "is",
-        "let",
-        "li",
-        "live",
-        "recap",
-        "rewind",
-        "siri"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-14T19:01:00+00:00"
-    },
     {
       "tokens": [
         "arc",
@@ -7724,9 +7659,414 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-16T18:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "250gb",
+        "40gb",
+        "6",
+        "7",
+        "even",
+        "fantasy",
+        "final",
+        "gta",
+        "needs",
+        "or",
+        "revelation",
+        "space"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-15T11:07:40+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "day",
+        "digital",
+        "every",
+        "gamepass",
+        "is",
+        "last",
+        "launched",
+        "moonlighter",
+        "on",
+        "one",
+        "other"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-16T15:49:39+00:00"
+    },
+    {
+      "tokens": [
+        "giving",
+        "gta6",
+        "physical",
+        "up",
+        "worth"
+      ],
+      "source": "Reddit: r/PS5",
+      "first_seen_utc": "2026-12-16T16:22:10+00:00"
+    },
+    {
+      "tokens": [
+        "4090",
+        "by",
+        "geforce",
+        "gpus",
+        "heater",
+        "powered",
+        "ready",
+        "rtx",
+        "shower",
+        "superheat",
+        "two",
+        "unveils"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-16T18:30:31+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "back",
+        "going",
+        "gta",
+        "people",
+        "say",
+        "they",
+        "to",
+        "who"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T18:43:30+00:00"
+    },
+    {
+      "tokens": [
+        "232",
+        "5",
+        "enhanced",
+        "extensive",
+        "free",
+        "friendly",
+        "got",
+        "gta",
+        "lore",
+        "mod",
+        "overhaul",
+        "traffic"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-16T18:47:27+00:00"
+    },
+    {
+      "tokens": [
+        "chinese",
+        "developed",
+        "nvidia",
+        "partner",
+        "satellites",
+        "sensitive",
+        "technology"
+      ],
+      "source": "Reddit: r/nvidia",
+      "first_seen_utc": "2026-12-16T18:49:37+00:00"
+    },
+    {
+      "tokens": [
+        "girlfriend",
+        "gta",
+        "my",
+        "plays",
+        "when"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T18:54:34+00:00"
+    },
+    {
+      "tokens": [
+        "swamp",
+        "trap"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T18:55:28+00:00"
+    },
+    {
+      "tokens": [
+        "actually",
+        "any",
+        "decided",
+        "finally",
+        "instead",
+        "it",
+        "just",
+        "me",
+        "not",
+        "npc",
+        "npcs",
+        "of"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T18:56:01+00:00"
+    },
+    {
+      "tokens": [
+        "can",
+        "check",
+        "in",
+        "my",
+        "partner"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T18:56:14+00:00"
+    },
+    {
+      "tokens": [
+        "appreciate",
+        "especially",
+        "everything",
+        "offer",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T18:59:02+00:00"
+    },
+    {
+      "tokens": [
+        "beyond",
+        "by",
+        "inspired",
+        "is",
+        "no",
+        "pines",
+        "place",
+        "there",
+        "wasnt",
+        "way"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T18:59:18+00:00"
+    },
+    {
+      "tokens": [
+        "fix",
+        "glitch",
+        "outfits",
+        "please",
+        "saved"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T18:59:56+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "superheat-water-heater-powered-by-two-rtx-4090",
+      "title": "Бойлер на двух RTX 4090: теперь ваш душ работает на ИИ",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/shower-ready-superheat-unveils-water-heater-powered-by-two-geforce-rtx-4090-gpus",
+      "summary": "Компания Superheat представила прототип водонагревателя I2C на 189 литров, использующий тепло от двух NVIDIA GeForce RTX 4090 и процессора AMD Ryzen 9 9950X3D. Система с 128 ГБ DDR5-6000 и 6,5 ТБ NVMe-памяти нагревает воду до 60°C, потребляя 4200 Вт. Аренда устройства стоит $799 в месяц, при этом компания обещает до $600 в месяц в виде кредитов за сдачу мощностей в аренду.",
+      "published_utc": "2026-12-16T19:02:08.780548+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "d68440725f4f227abd77",
+      "title": "PLEASE FIX THE SAVED OUTFITS GLITCH!!!",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymhkxa/please_fix_the_saved_outfits_glitch/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nThe masses need to speak up on this for anything to happen! (nothing will happen) If I put together an outfit that requires a cowboy hat, hey Jason!! PUT ON THE FUGGIN COWBOY HAT!! Where do you even find these random baseball caps?!?! Hey Lucia, if I give you a bandana that color matches the rest of the outfit FFS PUT ON THE CORRECT BANDANA!! It’s like the trunk o",
+      "published_utc": "2026-12-16T18:59:56+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "afb0429c166c1e5dad8b",
+      "title": "There is no way this game wasnt inspired by The Place Beyond the Pines",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymhkcq/there_is_no_way_this_game_wasnt_inspired_by_the/",
+      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nAlso if you go to the Ambrosia Raceway you can hear the commentator say \"See the lightning, feel the thunder!\"",
+      "published_utc": "2026-12-16T18:59:18+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "0818877c98763bb6c807",
+      "title": "I appreciate everything this game has to offer especially this",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymhk45/i_appreciate_everything_this_game_has_to_offer/",
+      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]\n**Racing the Gellhorn Track in a supercar. In this video, I set my personal best time with a maxed out Emerus on racing tires.**\n**Overall this game got me in, thank you Rockstar**",
+      "published_utc": "2026-12-16T18:59:02+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "e71df40796725ca7011b",
+      "title": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
+      "summary": "Bungie has just announced Marathon's Free Starter Edition, which is an easy way for newcomers to dip their toes into the game. As Bungie tries to give its struggling extraction shooter a second wind, letting people through the gates for free seems like the best course of action.\nRead more",
+      "published_utc": "2026-12-16T18:56:30+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "85d9bf7e76a842ace761",
+      "title": "I can’t check in with my partner?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymhhqg/i_cant_check_in_with_my_partner/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nI’m currently in early chapter 3, >!I haven’t met Raul yet for reference!<. I’ve noticed that I no longer have the ability to do a check in text with Jason or Lucia when playing solo.\nI was wondering if this is a bug and how to fix it? Or if you just can’t use that feature in chapter 3. Please no spoilers.",
+      "published_utc": "2026-12-16T18:56:14+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "9e599b80685112cdc39a",
+      "title": "Police finally decided to actually shoot npcs instead of me, and it’s not just any npc",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymhhjq/police_finally_decided_to_actually_shoot_npcs/",
+      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T18:56:01+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "55334f9e00a83d9f6bb6",
+      "title": "Swamp trap",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymhh24/swamp_trap/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nBeen filling up my cars this way just so I can keep money pending",
+      "published_utc": "2026-12-16T18:55:28+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "a6cb0d78ff654e714d83",
+      "title": "When my girlfriend plays Gta",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymhg8p/when_my_girlfriend_plays_gta/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T18:54:34+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "7f453bb7e5e90bf45f4c",
+      "title": "Nvidia Partner Developed Sensitive Technology for Chinese Satellites",
+      "source": "Reddit: r/nvidia",
+      "url": "https://www.reddit.com/r/nvidia/comments/1ymhbru/nvidia_partner_developed_sensitive_technology_for/",
+      "summary": "[Flair: News | 1 upvotes, 0 comments, 4.0/hr]\nExternal link: https://thenewsground.com/nvidia-cloudnine-chinese-defense-satellite/",
+      "published_utc": "2026-12-16T18:49:37+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "9720bfba38ed1e6e69c8",
+      "title": "GTA 5 Enhanced Got a Free, Extensive, Lore-Friendly Vehicle and Traffic Overhaul Mod, Featuring 232 Vehicles",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/gta-5-enhanced-got-a-free-extensive-lore-friendly-vehicle-and-traffic-overhaul-mod-featuring-232-vehicles/",
+      "summary": "Modder ‘b3hold’ has released an extensive, lore-friendly vehicle and traffic overhaul mod for GTA 5 Enhanced, called Ikigai Next Gen Traffic. The mod introduces a carefully curated collection of 232 vehicles, combining newer Rockstar vehicles with community-created lore-friendly models. So, let’s dive in. As said, Ikigai Next Gen Traffic adds 232 vehicles and gives the streets … Continue reading GTA 5 Enhanced Got a ",
+      "published_utc": "2026-12-16T18:47:27+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "4478ac2f70fb1ac4c8b2",
+      "title": "To the people who say \"They are going back to GTA 5\"...",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymh6hn/to_the_people_who_say_they_are_going_back_to_gta_5/",
+      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 3.4/hr]\nWhy is everyone going back to GTA 5 and making it a big deal and then jumping straight to online. GTA 5 online comparing to GTA 6 offline is like comparing apples to oranges. You aren't going back to GTA 5 offline to \"do more stuff\" because offline legitimately has LESS things you can do in general.\nI just don't get it.",
+      "published_utc": "2026-12-16T18:43:30+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 3.4
+      }
+    },
+    {
+      "id": "8f881455045560acebdd",
+      "title": "Marathon 'Free Starter Edition' announced www.gematsu.com/2026/12/mara...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4sm77zvus25",
+      "summary": "Marathon 'Free Starter Edition' announced www.gematsu.com/2026/12/mara...\n[Bluesky engagement: 7 likes, 3 reposts, 0 replies]",
+      "published_utc": "2026-12-16T18:35:34.919000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 7,
+        "reposts": 3,
+        "replies": 0
+      }
+    },
+    {
+      "id": "b1d7aefd5c03f560ebfa",
+      "title": "Marathon ‘Free Starter Edition’ announced",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/marathon-free-starter-edition-announced",
+      "summary": "Bungie has announced a “Free Starter Edition” of Marathon, which will launch alongside the game’s …\nSource",
+      "published_utc": "2026-12-16T18:35:18+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "marathon-free-starter-edition-march",
       "title": "Bungie переводит Marathon на условно-бесплатную модель",
@@ -7762,6 +8102,22 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
+    },
+    {
+      "id": "1d7526286cbe222408fb",
+      "title": "Marathon Free Starter Edition Announcement",
+      "source": "Reddit: r/Games",
+      "url": "https://www.reddit.com/r/Games/comments/1ymgcui/marathon_free_starter_edition_announcement/",
+      "summary": "[Flair: Announcement | 1 upvotes, 0 comments, 1.2/hr]\nExternal link: https://www.bungie.net/7/en/News/Article/marathon_free_starter_edition_announcement",
+      "published_utc": "2026-12-16T18:10:28+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 1.2
+      }
     },
     {
       "id": "a1a6364c2123a284c81a",
@@ -8020,6 +8376,22 @@
       }
     },
     {
+      "id": "adbe6a20cbbe97d3d3d8",
+      "title": "Was GTA6 worth giving up Physical games?",
+      "source": "Reddit: r/PS5",
+      "url": "https://www.reddit.com/r/PS5/comments/1ymdms0/was_gta6_worth_giving_up_physical_games/",
+      "summary": "[Flair: Discussion | 0 upvotes, 77 comments, 0.0/hr]\nGreetings Reddit. It's been a few weeks now since the hugely successful, digital only GTA6 has been out. As some of you know, Sony announced during the summer they were discontinuing physical copies and going digital only. A lot of people were upset about this and Sony seemed to be reconsidering their position up until recently.\nGTA6 launched and raked in billions ",
+      "published_utc": "2026-12-16T16:22:10+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 0,
+        "comments": 77,
+        "velocity": 0.0
+      }
+    },
+    {
       "id": "9eaeb85f283ed91c27ff",
       "title": "Just in. NVIDIA develops new chip",
       "source": "Reddit: r/nvidia",
@@ -8036,6 +8408,22 @@
       }
     },
     {
+      "id": "571d6ad12926ccc1467c",
+      "title": "Squadron 42 | Official Release Date Trailer",
+      "source": "Reddit: r/Games",
+      "url": "https://www.reddit.com/r/Games/comments/1ymd8h9/squadron_42_official_release_date_trailer/",
+      "summary": "[Flair: Trailer | 264 upvotes, 246 comments, 90.6/hr]\nExternal link: https://www.youtube.com/watch?v=D2PJzlonUYw",
+      "published_utc": "2026-12-16T16:06:06+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 264,
+        "comments": 246,
+        "velocity": 90.6
+      }
+    },
+    {
       "id": "919e499b047f2be546e4",
       "title": "Squadron 42 Releases Jun 30th 2027 on PC",
       "source": "Reddit: r/Games",
@@ -8049,6 +8437,22 @@
         "score": 1,
         "comments": 0,
         "velocity": 0.5
+      }
+    },
+    {
+      "id": "f83d24709cea20a1f6dc",
+      "title": "Digital Sun is skipping Xbox with their new game ReVamp while launching on every other platform, after their last game Moonlighter 2 launched on Gamepass day one",
+      "source": "Reddit: r/Games",
+      "url": "https://www.reddit.com/r/Games/comments/1ymctvj/digital_sun_is_skipping_xbox_with_their_new_game/",
+      "summary": "[0 upvotes, 56 comments, 0.0/hr]\nThey just announced PS5, Switch 2, and Switch version alongside PC but are leaving out only Xbox.\nThis has been a big problem growing every year, where many games skip Xbox while launching on every other platform or launching on PS5 and PC. It’s often some of the highest rated games of the year too, which makes it incredibly frustrating. In the last 2 years especially it seems like ev",
+      "published_utc": "2026-12-16T15:49:39+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 0,
+        "comments": 56,
+        "velocity": 0.0
       }
     },
     {
@@ -8145,28 +8549,28 @@
       "last_modified": "Wed, 16 Dec 2026 02:18:13 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 16 Dec 2026 18:28:00 GMT"
+      "last_modified": "Wed, 16 Dec 2026 18:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"31aab3dfb0293254b3d34b752053be03\"",
-      "last_modified": "Wed, 16 Dec 2026 16:07:19 GMT"
+      "etag": "\"fe18c61d4243eaea9d47aa44d052f51a\"",
+      "last_modified": "Wed, 16 Dec 2026 18:35:18 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"db0b665b872060c45762c81fd1ecb360\"",
       "last_modified": "Wed, 16 Dec 2026 18:24:28 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"9fc168ba66e013165933a63c3e99f735\""
+      "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b22d8c8-9c7\"",
-      "last_modified": "Wed, 16 Dec 2026 18:30:32 GMT"
+      "etag": "W/\"6b22dfd0-9c6\"",
+      "last_modified": "Wed, 16 Dec 2026 19:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Wed, 16 Dec 2026 18:27:00 GMT"
+      "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 16 Dec 2026 18:30:19 GMT"
+      "last_modified": "Wed, 16 Dec 2026 19:01:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"c0a3522e54f3c9136621a372d195a308\"",
@@ -8177,5 +8581,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-16T18:32:30.486706+00:00"
+  "updated_utc": "2026-12-16T19:02:09.379676+00:00"
 }
