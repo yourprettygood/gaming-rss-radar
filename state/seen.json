@@ -1,5 +1,19 @@
 {
   "seen": {
+    "5acdfbf59f6a83378ec2": "2026-12-16T14:30:23+00:00",
+    "89d0ae8121c30a870f6a": "2026-12-16T14:28:00+00:00",
+    "a34998c49a93e601dcc9": "2026-12-16T14:24:00+00:00",
+    "dd69abae9a9fa5873e03": "2026-12-16T14:23:52+00:00",
+    "057f09bcc86ab68bf48e": "2026-12-16T14:20:11+00:00",
+    "d416e7090ebe3573e0fc": "2026-12-16T14:17:28+00:00",
+    "0bcb6c18fd5913a38e93": "2026-12-16T14:17:00+00:00",
+    "977b5c1e5563b39d997f": "2026-12-16T14:15:00+00:00",
+    "d173041baba908838f79": "2026-12-16T14:13:00+00:00",
+    "8077f674e3ef8bdf9188": "2026-12-16T14:12:37+00:00",
+    "643a7e10bfd31b546816": "2026-12-16T14:12:03+00:00",
+    "22cf11fcb281a994af4c": "2026-12-16T14:00:42+00:00",
+    "e69c5a56e2275b2e80bd": "2026-12-16T14:00:10+00:00",
+    "bb5c80a8b9862868538f": "2026-12-16T14:00:04+00:00",
     "9545e8634c158c5f4d5e": "2026-12-16T14:00:00+00:00",
     "0addf2ea6d16949c99c2": "2026-12-16T13:47:53+00:00",
     "ad14f9e1257585946ed2": "2026-12-16T13:45:00+00:00",
@@ -2905,12 +2919,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "eve-online-data-breach-exposes-real-identities",
-      "summary": "Eve Online data breach exposes player accounts and real names",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-13T14:01:40.153808+00:00"
-    },
-    {
       "topic": "valve-portal-2006-beta-leak-half-life-2",
       "summary": "Original 2006 Portal beta leaks online with old maps",
       "source": "VideoCardz",
@@ -3335,6 +3343,30 @@
       "summary": "Nioh 3 update 3.00.01 adds Bloody Insurrection DLC content",
       "source": "MP1st",
       "sent_utc": "2026-12-16T14:01:21.991740+00:00"
+    },
+    {
+      "topic": "kotor-remake-geoff-keighley-game-awards-leak-controversy",
+      "summary": "Geoff Keighley allegedly demanded payment to keep KOTOR trailer",
+      "source": "Bluesky: Jason Schreier",
+      "sent_utc": "2026-12-16T14:32:07.029540+00:00"
+    },
+    {
+      "topic": "dokev-release-2028-gameplay-trailer",
+      "summary": "DokeV officially launches in 2028 for consoles and PC",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-16T14:32:07.029540+00:00"
+    },
+    {
+      "topic": "mpc-hc-filter-10x-video-frame-generation-rtx-40-50",
+      "summary": "New filter brings 10x frame generation to video playback",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-16T14:32:07.029540+00:00"
+    },
+    {
+      "topic": "nvidia-reflex-2-universal-dx12-mod-frame-warp",
+      "summary": "Universal mod brings NVIDIA Reflex 2 to DLSS games",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-16T14:32:07.029540+00:00"
     }
   ],
   "reminded_events": {
@@ -3345,86 +3377,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "22",
-        "at",
-        "divinity",
-        "east",
-        "pax"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-14T14:20:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "accounts",
-        "achievement",
-        "ai",
-        "banning",
-        "gta",
-        "issues",
-        "mods",
-        "on",
-        "statement"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-14T14:22:00+00:00"
-    },
-    {
-      "tokens": [
-        "also",
-        "between",
-        "control",
-        "different",
-        "of",
-        "reason",
-        "remedy",
-        "resonant",
-        "seem",
-        "so",
-        "than",
-        "there"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-14T14:26:10+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "car",
-        "explained",
-        "fastest",
-        "fathom",
-        "fr36",
-        "gta",
-        "how",
-        "in",
-        "location",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-14T14:28:26+00:00"
-    },
-    {
-      "tokens": [
-        "changes",
-        "dev",
-        "every",
-        "house",
-        "news",
-        "noticed",
-        "of",
-        "on",
-        "order",
-        "staff",
-        "studio",
-        "time"
-      ],
-      "source": "Bluesky: Stephen Totilo",
-      "first_seen_utc": "2026-12-14T14:32:00+00:00"
-    },
     {
       "tokens": [
         "5",
@@ -7171,7 +7123,135 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-16T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "development",
+        "dokev",
+        "update"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-16T14:00:10+00:00"
+    },
+    {
+      "tokens": [
+        "dokev",
+        "in"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-16T14:00:42+00:00"
+    },
+    {
+      "tokens": [
+        "adventure",
+        "again",
+        "date",
+        "ever",
+        "stories"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-16T14:12:03+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "any",
+        "brings",
+        "dlss",
+        "dx12",
+        "mod",
+        "nvidia",
+        "reflex",
+        "supports",
+        "to"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-16T14:12:37+00:00"
+    },
+    {
+      "tokens": [
+        "crimson",
+        "desert",
+        "dev",
+        "dokev",
+        "life",
+        "like",
+        "looks",
+        "next",
+        "rule",
+        "to"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-16T14:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "18",
+        "crimson",
+        "curse",
+        "of",
+        "stag"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-16T14:17:00+00:00"
+    },
+    {
+      "tokens": [
+        "liquid",
+        "roster",
+        "team",
+        "valorant"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-16T14:20:11+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "40",
+        "50",
+        "brings",
+        "filter",
+        "frame",
+        "free",
+        "geforce",
+        "generation",
+        "gpus",
+        "hc",
+        "mpc"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-16T14:23:52+00:00"
+    },
+    {
+      "tokens": [
+        "geoff",
+        "he",
+        "it",
+        "keighley",
+        "knights",
+        "last",
+        "leaked",
+        "of",
+        "old",
+        "pulling",
+        "republic",
+        "star"
+      ],
+      "source": "Bluesky: Jason Schreier",
+      "first_seen_utc": "2026-12-16T14:28:00+00:00"
+    },
+    {
+      "tokens": [
+        "heaven",
+        "requirements",
+        "stranger",
+        "system",
+        "than"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-16T14:30:23+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T14:01:22.445591+00:00"
+  "updated_utc": "2026-12-16T14:32:07.528546+00:00"
 }
