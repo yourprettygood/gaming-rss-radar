@@ -1,5 +1,7 @@
 {
   "seen": {
+    "fe6ff777fb1a30e83d85": "2026-12-16T01:25:00+00:00",
+    "564f30b195e39f80f4a1": "2026-12-16T01:00:00+00:00",
     "44c1364b595d6cb39cd0": "2026-12-16T00:59:00+00:00",
     "e134e1e0baf0b9c7efa3": "2026-12-16T00:45:06+00:00",
     "74589b155d5b179a19f3": "2026-12-16T00:45:00+00:00",
@@ -3236,22 +3238,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "6",
-        "final",
-        "gta",
-        "kitty",
-        "litter",
-        "mission",
-        "on",
-        "spin",
-        "tyrone",
-        "walkthrough"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-14T01:06:28+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -6907,7 +6893,38 @@
       ],
       "source": "Bluesky: Shinobi602",
       "first_seen_utc": "2026-12-16T00:59:00+00:00"
+    },
+    {
+      "tokens": [
+        "axes",
+        "boob",
+        "clank",
+        "easter",
+        "egg",
+        "enlarging",
+        "inexplicably",
+        "ratchet"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-16T01:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "1",
+        "2",
+        "emblem",
+        "fire",
+        "fortune",
+        "live",
+        "notes",
+        "patch",
+        "version",
+        "weave"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-16T01:25:00+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T01:01:04.028507+00:00"
+  "updated_utc": "2026-12-16T01:31:06.729072+00:00"
 }
