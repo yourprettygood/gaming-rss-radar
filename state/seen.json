@@ -1,5 +1,15 @@
 {
   "seen": {
+    "a2d28f3ba544c24fe0ee": "2026-12-16T21:00:31+00:00",
+    "6eb4b1e329a7c693f695": "2026-12-16T20:58:56+00:00",
+    "dc52703e4008db17c5a5": "2026-12-16T20:57:23+00:00",
+    "fa1f1fdf769ccb17e121": "2026-12-16T20:56:45+00:00",
+    "20ba0447ae1f8462355a": "2026-12-16T20:56:43+00:00",
+    "797c5847dded4307a555": "2026-12-16T20:55:37+00:00",
+    "522cd2f024b5688e6dc9": "2026-12-16T20:54:16+00:00",
+    "91e09f3dddfecc2d22be": "2026-12-16T20:53:44+00:00",
+    "9da464c9e750d912a56d": "2026-12-16T20:48:20+00:00",
+    "4194303916d948b77990": "2026-12-16T20:38:56+00:00",
     "f7065014dc718461da11": "2026-12-16T20:29:37+00:00",
     "5dde1252ccd46c438149": "2026-12-16T20:28:43+00:00",
     "cbc8d2d397ce165f0882": "2026-12-16T20:27:08+00:00",
@@ -3634,6 +3644,14 @@
       "sent_utc": "2026-12-16T20:31:51.439548+00:00",
       "url": "https://www.reddit.com/r/pcmasterrace/comments/1ymji6w/expired_secure_boot_certificates_trap_pc_gamers/",
       "tier": "RED"
+    },
+    {
+      "topic": "eu-state-aid-rules-gaming-funding",
+      "summary": "EU updates state aid rules for game development funding",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-16T21:01:36.845417+00:00",
+      "url": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -3644,48 +3662,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "28",
-        "back",
-        "comes",
-        "escape",
-        "hour",
-        "online",
-        "outage",
-        "quietly",
-        "tarkov"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-14T20:45:33+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "already",
-        "but",
-        "cd",
-        "gaga",
-        "going",
-        "if",
-        "in",
-        "lady",
-        "played",
-        "projekt",
-        "re"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-14T20:45:50+00:00"
-    },
-    {
-      "tokens": [
-        "escape",
-        "simulator",
-        "titanic"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-14T21:00:22+00:00"
-    },
     {
       "tokens": [
         "1",
@@ -8233,9 +8209,286 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-16T20:29:37+00:00"
+    },
+    {
+      "tokens": [
+        "algorithms",
+        "boss",
+        "eternally",
+        "genshin",
+        "guide",
+        "impact",
+        "in",
+        "matrix",
+        "of",
+        "transcendent",
+        "weekly"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-16T20:38:56+00:00"
+    },
+    {
+      "tokens": [
+        "aid",
+        "commission",
+        "cover",
+        "eu",
+        "fund",
+        "letting",
+        "member",
+        "off",
+        "rules",
+        "sign",
+        "state",
+        "states"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-16T20:48:20+00:00"
+    },
+    {
+      "tokens": [
+        "drivers",
+        "goats",
+        "rydeme"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T20:53:44+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "characters",
+        "feels",
+        "goes",
+        "got",
+        "it",
+        "like",
+        "on",
+        "side",
+        "worse"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T20:54:16+00:00"
+    },
+    {
+      "tokens": [
+        "it",
+        "just",
+        "myself",
+        "to",
+        "verify"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T20:55:37+00:00"
+    },
+    {
+      "tokens": [
+        "activities",
+        "becoming",
+        "favorite",
+        "hunting",
+        "is",
+        "my",
+        "of",
+        "one",
+        "quickly"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T20:56:43+00:00"
+    },
+    {
+      "tokens": [
+        "away",
+        "blown",
+        "ever",
+        "re",
+        "we"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T20:56:45+00:00"
+    },
+    {
+      "tokens": [
+        "funny",
+        "interaction"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T20:57:23+00:00"
+    },
+    {
+      "tokens": [
+        "do",
+        "jason",
+        "like",
+        "lucia",
+        "what"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T20:58:56+00:00"
+    },
+    {
+      "tokens": [
+        "burnouts",
+        "rolling"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-16T21:00:31+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "eu-state-aid-rules-gaming-funding",
+      "title": "Европа признала игры культурой: студии смогут получать госфинансирование без одобрения Комиссии",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
+      "summary": "С 1 января 2027 года в рамках регламента GBER страны ЕС смогут финансировать разработку игр без долгого согласования с Еврокомиссией. EGDF недовольна лимитом поддержки в €22 млн в год, тогда как для кино он составляет €82,5 млн. Правила распространяются на пре-продакшн, производство и дистрибуцию, при этом лимит господдержки ограничен 50% от бюджета.",
+      "published_utc": "2026-12-16T21:01:36.845417+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (GamesIndustry.biz)"
+    },
+    {
+      "id": "a2d28f3ba544c24fe0ee",
+      "title": "Rolling burnouts",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymki7e/rolling_burnouts/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nIs anyone else bothered by the fact that you are unable to do rolling burnouts? it seems like any time you let go of the brake even slightly the rear wheels catch traction and the engine just revs with stationary wheels. i feel like with how good the driving physics are rolling burnouts should be possible. Thoughts?",
+      "published_utc": "2026-12-16T21:00:31+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "6eb4b1e329a7c693f695",
+      "title": "What do your Lucia and Jason look like?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymkgqv/what_do_your_lucia_and_jason_look_like/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T20:58:56+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "dc52703e4008db17c5a5",
+      "title": "Funny interaction",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymkfhv/funny_interaction/",
+      "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]\nAlso always gets a dip in relationship status after this lol",
+      "published_utc": "2026-12-16T20:57:23+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "fa1f1fdf769ccb17e121",
+      "title": "Our First Ever PS5 Game And We’re Blown Away",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymkezp/our_first_ever_ps5_game_and_were_blown_away/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 2 upvotes, 0 comments, 8.0/hr]\nMy girlfriend and I are extremely casual gamers, up until now all of our gaming has been on a PS4 or random iPad games, but we decided to pick up a PS5 for GTA VI and holy mother of fuck, we are blown away.\nWe are 40hrs into the game and we’ve only just completed Chapter 1. Every inch of this game has had us in awe, we’ve spent hours exploring Gr",
+      "published_utc": "2026-12-16T20:56:45+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 2,
+        "comments": 0,
+        "velocity": 8.0
+      }
+    },
+    {
+      "id": "20ba0447ae1f8462355a",
+      "title": "Hunting is quickly becoming one of my favorite activities.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymkeyv/hunting_is_quickly_becoming_one_of_my_favorite/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI put off Brett’s missions for as long as possible because I didn’t expect it to be much. Oh how I was wrong.\nThe mechanics of each and every animal is so carefully crafted, it’s breathtaking. From their movements, how they interact with the land, with each other…it’s just wow.",
+      "published_utc": "2026-12-16T20:56:43+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "797c5847dded4307a555",
+      "title": "Just had to verify it for myself.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymke2u/just_had_to_verify_it_for_myself/",
+      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]\nThe view was indeed nice. Hit a mid-race trickshot, eliminating all chances of a victory 🥲\nDon't mind the driving at the start- AI were being pure knobs to me the whole time, just wanted some payback.",
+      "published_utc": "2026-12-16T20:55:37+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "522cd2f024b5688e6dc9",
+      "title": "It feels like the side characters got worse and worse as the game goes on",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymkczi/it_feels_like_the_side_characters_got_worse_and/",
+      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 1 upvotes, 0 comments, 4.0/hr]\nMild spoilers\nI immediately really liked Brian and Cal and enjoyed my time spending time with them, especially the scene where Cal and Jason hang out at their home, drinking and shooting the shit. Donnie, who was kind of an asshole had a lot of personality. Even Andy who is a bit annoying gets mildly amusing later on. Second cha",
+      "published_utc": "2026-12-16T20:54:16+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "91e09f3dddfecc2d22be",
+      "title": "Drivers from RydeMe are the GOATS",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymkcj4/drivers_from_rydeme_are_the_goats/",
+      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-16T20:53:44+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "4194303916d948b77990",
+      "title": "Matrix of Eternally Transcendent Algorithms Weekly Boss Guide in Genshin Impact",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/matrix-of-eternally-transcendent-algorithms-genshin-impact/",
+      "summary": "Here's a complete guide on how you can defeat the weekly boss Matrix of Eternally Transcendent Algorithms in Genshin Impact.",
+      "published_utc": "2026-12-16T20:38:56+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "windows-11-secure-boot-loop-motherboard-issue",
       "title": "Windows 11 не грузится: просроченные сертификаты Secure Boot «окирпичивают» старые ПК",
@@ -8816,18 +9069,6 @@
       }
     },
     {
-      "id": "e71df40796725ca7011b",
-      "title": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
-      "summary": "Bungie has just announced Marathon's Free Starter Edition, which is an easy way for newcomers to dip their toes into the game. As Bungie tries to give its struggling extraction shooter a second wind, letting people through the gates for free seems like the best course of action.\nRead more",
-      "published_utc": "2026-12-16T18:56:30+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "85d9bf7e76a842ace761",
       "title": "I can’t check in with my partner?",
       "source": "Reddit: r/GTA6",
@@ -8976,18 +9217,6 @@
       "engagement": {}
     },
     {
-      "id": "c7d9e520e145c11f6024",
-      "title": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
-      "summary": "Capcom's generational hot streak reached a boiling point this year. Case in point, the publisher today announced that its action-adventure game Pragmata has sold over 3m copies since its release in April 2026.\nRead more",
-      "published_utc": "2026-12-16T18:27:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "8e644eb75a491a0bf29f",
       "title": "Squadron 42 Sets June 30, 2027 Release Date on PC",
       "source": "Insider Gaming",
@@ -9030,30 +9259,6 @@
         "reposts": 28,
         "replies": 8
       }
-    },
-    {
-      "id": "328b3abbc36c49db99cb",
-      "title": "Astroneer - 10 Year Anniversary | PS5 & PS4 Games",
-      "source": "YouTube: PlayStation",
-      "url": "https://www.youtube.com/watch?v=PMbtvGhwkXw",
-      "summary": "Interact with strange new worlds in a unique and tactile way, molding the environment itself as if it were clay in your hands. Build your base, master resource management, automate your production lines, and more as you unravel the mysteries of the universe, alone or with friends.\n#ps5 #ps5games #ps4 #ps4games #astroneer",
-      "published_utc": "2026-12-16T18:00:30+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "c221eeb68c0f1b7027c0",
-      "title": "Review: 8BitDo GC Bluetooth Gamepad For Switch 1 & 2 - A Faithful Recreation With Some Annoying Quirks",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/reviews/8bitdo-gc-bluetooth-gamepad-for-switch-1-and-2-a-faithful-recreation-with-some-annoying-quirks",
-      "summary": "Dual functionality.\nAfter Nintendo released its official wireless GameCube pad for NSO, it seemed only a matter of time until third parties started to launch their own. 8BitDo, known for its work in recreating classic controllers with modern features, has just released the GC Bluetooth Gamepad, and I have to admit that I’ve never seen anything quite like it.\nPriced at $49.99, the GC pad is more affordable than Ninten",
-      "published_utc": "2026-12-16T18:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "faker-lck-awards-2026-no-trophies",
@@ -9109,22 +9314,6 @@
         "score": 1,
         "comments": 0,
         "velocity": 4.0
-      }
-    },
-    {
-      "id": "6052025f9d5e04aca294",
-      "title": "Playing Astrobot and loving it! Except...",
-      "source": "Reddit: r/PS5",
-      "url": "https://www.reddit.com/r/PS5/comments/1ymfzv9/playing_astrobot_and_loving_it_except/",
-      "summary": "[Flair: Discussion | 0 upvotes, 43 comments, 0.0/hr]\nThe music is excruciatingly awful. I wasn't expecting a wonderful score, obviously, but damn. I'm finding it incredibly annoying so far.\nThe fact there's no slider to turn down the music is criminal. A shame, as the rest of the game is presented beautifully so far.",
-      "published_utc": "2026-12-16T17:56:25+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 0,
-        "comments": 43,
-        "velocity": 0.0
       }
     },
     {
@@ -9224,42 +9413,6 @@
       }
     },
     {
-      "id": "a127fc84e736a7b6cca5",
-      "title": "Modder brings NVIDIA DLSS 5 Neural Rendering to Snapdragon X2, and it runs entirely on its NPU",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/modder-brings-nvidia-dlss-5-neural-rendering-to-snapdragon-x2-and-it-runs-entirely-on-its-npu",
-      "summary": "HexEn runs DLSS 5 on Qualcomm's Hexagon accelerator instead of a GPU Following unofficial implementations of NVIDIA DLSS 5 Neural Rendering on AMD Radeon GPUs, modders have now brought the...\nKeep on reading: Modder brings NVIDIA DLSS 5 Neural Rendering to Snapdragon X2, and it runs entirely on its NPU",
-      "published_utc": "2026-12-16T17:45:49+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "8d9958ddb71060267f3c",
-      "title": "Saber Interactive CEO Hopes Star Wars: KOTOR Remake Will Become “The Biggest Remake Ever”",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/saber-hopes-star-wars-kotor-become-biggest-remake-ever",
-      "summary": "The Star Wars: Knights of the Old Republic remake finally returned at The Game Awards 2026, after years of silence and reports that it had been cancelled .\nWhile fans are now waiting to see more of the project, Saber Interactive CEO Matthew Karch has shared his hopes for what the studio wants to achieve with the upcoming remake.\nHe also looked back on how long it took the team to bring the project back into the spotl",
-      "published_utc": "2026-12-16T17:42:09+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "236070e6363a7cc21441",
-      "title": "The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak",
-      "summary": "Star Wars: Knights of the Old Republic Remake made a dramatic return at this year's The Game Awards show, but the long-awaited game's big re-re-reveal didn't quite go as planned. A leak before the livestream almost derailed Saber Interactive's trailer slot, and reportedly had event organiser Geoff Keighley asking for payment.\nRead more",
-      "published_utc": "2026-12-16T17:34:30+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "15669d0aa3732068fc67",
       "title": "Official PC System Requirements for STRANGER THAN HEAVEN",
       "source": "Reddit: r/Games",
@@ -9289,22 +9442,6 @@
         "score": 36,
         "comments": 61,
         "velocity": 11.4
-      }
-    },
-    {
-      "id": "adbe6a20cbbe97d3d3d8",
-      "title": "Was GTA6 worth giving up Physical games?",
-      "source": "Reddit: r/PS5",
-      "url": "https://www.reddit.com/r/PS5/comments/1ymdms0/was_gta6_worth_giving_up_physical_games/",
-      "summary": "[Flair: Discussion | 0 upvotes, 77 comments, 0.0/hr]\nGreetings Reddit. It's been a few weeks now since the hugely successful, digital only GTA6 has been out. As some of you know, Sony announced during the summer they were discontinuing physical copies and going digital only. A lot of people were upset about this and Sony seemed to be reconsidering their position up until recently.\nGTA6 launched and raked in billions ",
-      "published_utc": "2026-12-16T16:22:10+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 0,
-        "comments": 77,
-        "velocity": 0.0
       }
     },
     {
@@ -9353,22 +9490,6 @@
         "score": 1,
         "comments": 0,
         "velocity": 0.5
-      }
-    },
-    {
-      "id": "f83d24709cea20a1f6dc",
-      "title": "Digital Sun is skipping Xbox with their new game ReVamp while launching on every other platform, after their last game Moonlighter 2 launched on Gamepass day one",
-      "source": "Reddit: r/Games",
-      "url": "https://www.reddit.com/r/Games/comments/1ymctvj/digital_sun_is_skipping_xbox_with_their_new_game/",
-      "summary": "[0 upvotes, 56 comments, 0.0/hr]\nThey just announced PS5, Switch 2, and Switch version alongside PC but are leaving out only Xbox.\nThis has been a big problem growing every year, where many games skip Xbox while launching on every other platform or launching on PS5 and PC. It’s often some of the highest rated games of the year too, which makes it incredibly frustrating. In the last 2 years especially it seems like ev",
-      "published_utc": "2026-12-16T15:49:39+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 0,
-        "comments": 56,
-        "velocity": 0.0
       }
     },
     {
@@ -9454,7 +9575,7 @@
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"1611ccbc87d1ba3e7869c6138cdf7de3\""
+      "etag": "\"5a9178dd332f4af7a8705a56a3636a21\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"38411990fad8afaf3dd18765f9a3d72c\"",
@@ -9465,37 +9586,37 @@
       "last_modified": "Wed, 16 Dec 2026 19:19:48 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 16 Dec 2026 20:28:00 GMT"
+      "last_modified": "Wed, 16 Dec 2026 20:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"fe18c61d4243eaea9d47aa44d052f51a\"",
       "last_modified": "Wed, 16 Dec 2026 18:35:18 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"f60aabda23d6a825b25bba08c09afa1c\"",
-      "last_modified": "Wed, 16 Dec 2026 20:20:39 GMT"
+      "etag": "W/\"1bf000e0334dfaf0847940d8eaf87e5d\"",
+      "last_modified": "Wed, 16 Dec 2026 20:41:53 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b22f4e9-9c6\"",
-      "last_modified": "Wed, 16 Dec 2026 20:30:33 GMT"
+      "etag": "W/\"6b22fbf1-9c5\"",
+      "last_modified": "Wed, 16 Dec 2026 21:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 16 Dec 2026 20:30:18 GMT"
+      "last_modified": "Wed, 16 Dec 2026 20:56:33 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"c0a3522e54f3c9136621a372d195a308\"",
       "last_modified": "Wed, 16 Dec 2026 16:17:37 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
-      "last_modified": "Wed, 16 Dec 2026 19:28:00 GMT"
+      "last_modified": "Wed, 16 Dec 2026 20:48:20 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-16T20:31:51.928444+00:00"
+  "updated_utc": "2026-12-16T21:01:37.395805+00:00"
 }
