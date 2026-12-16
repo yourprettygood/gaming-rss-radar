@@ -1,8 +1,16 @@
 {
   "seen": {
+    "425c7ad5831d4597ca50": "2026-12-16T11:57:49+00:00",
+    "72993108164560433fa8": "2026-12-16T11:40:30+00:00",
+    "7f109c617eee8cf05de6": "2026-12-16T11:40:20+00:00",
+    "e3da748d82e9cd42a981": "2026-12-16T11:36:11+00:00",
+    "a1c83975bf8f3974994f": "2026-12-16T11:30:40+00:00",
+    "898716edd448cd1b80e9": "2026-12-16T11:30:02+00:00",
     "87bd8e49f4bcd6c210f4": "2026-12-16T11:23:40+00:00",
     "0db89ab30c93b588573a": "2026-12-16T11:13:49+00:00",
+    "e63ec195989a94a61630": "2026-12-16T11:00:37+00:00",
     "637e40888f3f2cc883b7": "2026-12-16T11:00:22+00:00",
+    "d34ae7c3e87a7ad3d067": "2026-12-16T11:00:10+00:00",
     "96b41311db3ee8953a52": "2026-12-16T10:55:25+00:00",
     "48d3eccdebd50f7f3cdf": "2026-12-16T10:53:48+00:00",
     "4abce0746154e35f71a6": "2026-12-16T10:51:28+00:00",
@@ -3272,6 +3280,18 @@
       "summary": "Armored Core 6 Steam players quadruple after Prisoner's Vigil reveal",
       "source": "Eurogamer",
       "sent_utc": "2026-12-16T09:31:30.003186+00:00"
+    },
+    {
+      "topic": "splitgate-developer-1047-games-avoids-closure",
+      "summary": "1047 Games avoids closure after securing new funding",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-16T12:01:50.395133+00:00"
+    },
+    {
+      "topic": "stalker-2-redacted-zone-gameplay-overhaul-mod",
+      "summary": "STALKER 2 Redacted Zone gameplay overhaul mod released",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-16T12:01:50.395133+00:00"
     }
   ],
   "reminded_events": {
@@ -3282,56 +3302,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "administration",
-        "borrowing",
-        "declining",
-        "esports",
-        "faces",
-        "fnatic",
-        "following",
-        "increased",
-        "revenue",
-        "team"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-14T11:38:40+00:00"
-    },
-    {
-      "tokens": [
-        "brutal",
-        "but",
-        "capcom",
-        "caused",
-        "clearly",
-        "delays",
-        "dev",
-        "early",
-        "end",
-        "feedback",
-        "it",
-        "player"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-14T11:38:50+00:00"
-    },
-    {
-      "tokens": [
-        "20th",
-        "5080",
-        "anniversary",
-        "away",
-        "christmas",
-        "geforce",
-        "giving",
-        "is",
-        "rtx",
-        "zotac"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-14T11:39:21+00:00"
-    },
     {
       "tokens": [
         "administration",
@@ -3393,24 +3363,6 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-14T12:33:14+00:00"
-    },
-    {
-      "tokens": [
-        "administration",
-        "backed",
-        "bought",
-        "by",
-        "deal",
-        "esports",
-        "fnatic",
-        "in",
-        "investors",
-        "of",
-        "organisation",
-        "pack"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-14T11:38:40+00:00"
     },
     {
       "tokens": [
@@ -7035,7 +6987,103 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-16T11:23:40+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "city",
+        "easter",
+        "egg",
+        "gta",
+        "retro",
+        "rewards",
+        "vice",
+        "walkthrough"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-16T11:30:02+00:00"
+    },
+    {
+      "tokens": [
+        "1047",
+        "avoids",
+        "closure",
+        "developer",
+        "funding",
+        "investors",
+        "lot",
+        "made",
+        "mistakes",
+        "of",
+        "original",
+        "securing"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-16T11:30:40+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "got",
+        "just",
+        "massive",
+        "mod",
+        "overhaul",
+        "stalker"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-16T11:36:11+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "attaches",
+        "cast",
+        "cdpr",
+        "celebrities",
+        "devs",
+        "don",
+        "elevate",
+        "even",
+        "it",
+        "just",
+        "of"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-16T11:40:20+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "6",
+        "between",
+        "breaking",
+        "cd",
+        "confident",
+        "feels",
+        "gta",
+        "in",
+        "love",
+        "of",
+        "player"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-16T11:40:30+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "arcanum",
+        "classic",
+        "fan",
+        "hd",
+        "mod",
+        "received",
+        "rpg"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-16T11:57:49+00:00"
     }
   ],
-  "updated_utc": "2026-12-16T11:31:15.793500+00:00"
+  "updated_utc": "2026-12-16T12:01:50.853340+00:00"
 }
