@@ -1,5 +1,18 @@
 {
   "seen": {
+    "b067487607f83af28b93": "2026-12-17T10:30:21+00:00",
+    "bbf5a0aa8f7ad329b852": "2026-12-17T10:29:21+00:00",
+    "1fbb48e9f7bafd21a749": "2026-12-17T10:24:25+00:00",
+    "9c9ac59eb187eae8fa74": "2026-12-17T10:22:11+00:00",
+    "d4a576fcf4422c9f790a": "2026-12-17T10:21:41+00:00",
+    "83e2f1b66a74e4f6592a": "2026-12-17T10:19:22+00:00",
+    "0a3cfb863e77af9f2d36": "2026-12-17T10:19:05+00:00",
+    "59ac5601a2b1b30367c8": "2026-12-17T10:18:37+00:00",
+    "622da838af2e92f88d93": "2026-12-17T10:17:19+00:00",
+    "22b450e39837286d8bf9": "2026-12-17T10:16:52+00:00",
+    "d107de912c05e0591e03": "2026-12-17T10:15:00+00:00",
+    "c54f3fa6008f01fdacdf": "2026-12-17T10:14:53+00:00",
+    "e1047d96bc736acfb986": "2026-12-17T10:01:55+00:00",
     "0712defdc7c924056fd0": "2026-12-17T10:00:51+00:00",
     "eb9f5a6b80b5d8f51633": "2026-12-17T09:48:30+00:00",
     "a126f7a58e4ffbf1b8be": "2026-12-17T09:41:30+00:00",
@@ -277,6 +290,7 @@
     "2cbbb4d8ab0bfdf4c112": "2026-12-16T20:24:31+00:00",
     "7d25783218637587abd6": "2026-12-16T20:23:53+00:00",
     "e993c2aab33287d3584b": "2026-12-16T20:17:08+00:00",
+    "9fde081093add78d4e9f": "2026-12-16T20:08:28+00:00",
     "728e4f88ceb05a04273c": "2026-12-16T20:00:06+00:00",
     "43d41c3cc8d591a3d412": "2026-12-16T19:59:45+00:00",
     "9d8ca5ef388b64f24611": "2026-12-16T19:59:45+00:00",
@@ -3346,12 +3360,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "hdcp-2x-copy-protection-bypassed-4k-netflix",
-      "summary": "Researcher bypasses HDCP 2.x using firmware keys",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-14T10:31:24.725601+00:00"
-    },
-    {
       "topic": "xbox-gta-6-achievement-bans-walkback",
       "summary": "Xbox reverses bans for GTA 6 achievement profanity",
       "source": "Bluesky: Tom Warren",
@@ -3928,6 +3936,22 @@
       "sent_utc": "2026-12-17T08:02:20.109135+00:00",
       "url": "https://www.reddit.com/r/PS5/comments/1ymudn3/trails_in_the_sky_the_3rd_and_trails_from_zero/",
       "tier": "HOT"
+    },
+    {
+      "topic": "hideo-kojima-od-refinement-phase",
+      "summary": "Hideo Kojima confirms OD has entered refinement phase",
+      "source": "MP1st",
+      "sent_utc": "2026-12-17T10:31:25.257321+00:00",
+      "url": "https://mp1st.com/news/od-entered-refinement-phase-hideo-kojima-confirms",
+      "tier": "RED"
+    },
+    {
+      "topic": "gigabyte-denies-rtth-4090-warranty-pcb-deformation",
+      "summary": "Gigabyte denies RTX 4090 warranty over PCB deformation",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-17T10:31:25.257321+00:00",
+      "url": "https://videocardz.com/newz/gigabyte-denies-warranty-on-2kg-rtx-4090-over-pcb-deformation-despite-owner-claiming-to-be-using-anti-sag-support",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -3938,54 +3962,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1",
-        "5",
-        "breaks",
-        "earns",
-        "event",
-        "gta",
-        "heat",
-        "in",
-        "miami",
-        "million",
-        "night",
-        "records"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-15T10:20:40+00:00"
-    },
-    {
-      "tokens": [
-        "designed",
-        "discovers",
-        "firmware",
-        "patterns",
-        "recognize",
-        "review",
-        "rtings",
-        "test",
-        "to",
-        "tv"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-15T10:30:05+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "cosy",
-        "danganronpa",
-        "in",
-        "island",
-        "mode",
-        "returns",
-        "upcoming"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-15T10:30:00+00:00"
-    },
     {
       "tokens": [
         "arrive",
@@ -4289,18 +4265,6 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-15T12:51:30+00:00"
-    },
-    {
-      "tokens": [
-        "action",
-        "chinese",
-        "historical",
-        "qing",
-        "rpg",
-        "wei"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-15T10:15:38+00:00"
     },
     {
       "tokens": [
@@ -10882,9 +10846,299 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-17T10:00:51+00:00"
+    },
+    {
+      "tokens": [
+        "cd",
+        "in",
+        "projekt",
+        "red",
+        "review",
+        "year"
+      ],
+      "source": "YouTube: CD PROJEKT RED",
+      "first_seen_utc": "2026-12-17T10:01:55+00:00"
+    },
+    {
+      "tokens": [
+        "2kg",
+        "4090",
+        "anti",
+        "be",
+        "claiming",
+        "deformation",
+        "denies",
+        "despite",
+        "gigabyte",
+        "on",
+        "owner",
+        "pcb"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-17T10:14:53+00:00"
+    },
+    {
+      "tokens": [
+        "next",
+        "remakes",
+        "trails",
+        "two"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-17T10:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "entered",
+        "hideo",
+        "kojima",
+        "od",
+        "phase",
+        "refinement"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-17T10:16:52+00:00"
+    },
+    {
+      "tokens": [
+        "absolutely",
+        "garbage",
+        "jev",
+        "races"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T10:17:19+00:00"
+    },
+    {
+      "tokens": [
+        "jealous",
+        "someone"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T10:18:37+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "chapter",
+        "jason",
+        "lucia",
+        "my"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T10:19:22+00:00"
+    },
+    {
+      "tokens": [
+        "farm",
+        "generic",
+        "indie"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T10:21:41+00:00"
+    },
+    {
+      "tokens": [
+        "17",
+        "answer",
+        "contexto",
+        "hints"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T10:22:11+00:00"
+    },
+    {
+      "tokens": [
+        "balcony",
+        "called",
+        "come",
+        "gym",
+        "herself",
+        "join",
+        "lucia",
+        "me",
+        "off",
+        "she",
+        "threw",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T10:24:25+00:00"
+    },
+    {
+      "tokens": [
+        "carefully",
+        "do",
+        "drive",
+        "how",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T10:29:21+00:00"
+    },
+    {
+      "tokens": [
+        "constantly",
+        "his",
+        "jacket",
+        "jason",
+        "of",
+        "taking"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T10:30:21+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "hideo-kojima-od-refinement-phase",
+      "title": "Хоррор OD от Хидео Кодзимы перешел в стадию полировки",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/od-entered-refinement-phase-hideo-kojima-confirms",
+      "summary": "Хидео Кодзима подтвердил, что проект OD перешел в фазу доработки. Полномасштабное производство началось в июле 2025 года, захват движений стартовал в 2026-м, а запись голосов продлится до 2027 года. Игра является эксклюзивом для Xbox и, по прогнозам, может быть готова к концу следующего года.",
+      "published_utc": "2026-12-17T10:31:25.257321+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (MP1st, Digg)"
+    },
+    {
+      "id": "gigabyte-denies-rtth-4090-warranty-pcb-deformation",
+      "title": "Gigabyte отказывает в гарантии на RTX 4090 из-за изгиба платы",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/gigabyte-denies-warranty-on-2kg-rtx-4090-over-pcb-deformation-despite-owner-claiming-to-be-using-anti-sag-support",
+      "summary": "Пользователь Reddit Flatlinz сообщил, что Gigabyte отказала в ремонте RTX 4090 стоимостью $1700, классифицировав изгиб платы как физическое повреждение, несмотря на использование антипровисающего кронштейна. Компания не предоставила диагностических данных, а делом уже заинтересовался Стив Берк из GamersNexus.",
+      "published_utc": "2026-12-17T10:31:25.257321+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "b067487607f83af28b93",
+      "title": "Jason taking of his jacket constantly",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymzkkz/jason_taking_of_his_jacket_constantly/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI have Jason dressen in a suit with jacket. I have it in m trunk. When I put on a bulletproof vest he afcourse takes of the jacket and thats fine. But he never puts it back on. Not only that. the armour is saved to that outfit.\nI have to drive back home to my clothing customisation. take of the vest. put on the jacket and resave the outfit.\nAm i ",
+      "published_utc": "2026-12-17T10:30:21+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "bbf5a0aa8f7ad329b852",
+      "title": "How carefully do you drive?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymzjyf/how_carefully_do_you_drive/",
+      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]\nLifetime membership for $12,500 is a bargain",
+      "published_utc": "2026-12-17T10:29:21+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "1fbb48e9f7bafd21a749",
+      "title": "Called Lucia to come to the gym with me and she threw herself off the balcony to join me",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymzh9m/called_lucia_to_come_to_the_gym_with_me_and_she/",
+      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]\nI thought she'd take the elevator down since she was in the room but she decided to take the quicker way down",
+      "published_utc": "2026-12-17T10:24:25+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "d4a576fcf4422c9f790a",
+      "title": "Generic Indie Farm game",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymzfu5/generic_indie_farm_game/",
+      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]\nAbsolutely loved the vibes coming off this!",
+      "published_utc": "2026-12-17T10:21:41+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "83e2f1b66a74e4f6592a",
+      "title": "My chapter 2 Jason + Lucia",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymzeik/my_chapter_2_jason_lucia/",
+      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nWe be robbing places together.\nLoved the \"money for nothing\" sequence!",
+      "published_utc": "2026-12-17T10:19:22+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "59ac5601a2b1b30367c8",
+      "title": "Someone’s jealous 😭",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymze5g/someones_jealous/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T10:18:37+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "622da838af2e92f88d93",
+      "title": "Races are absolutely garbage (Jev)",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymzdep/races_are_absolutely_garbage_jev/",
+      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T10:17:19+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "e1047d96bc736acfb986",
+      "title": "CD PROJEKT RED: 2026 Year in Review",
+      "source": "YouTube: CD PROJEKT RED",
+      "url": "https://www.youtube.com/watch?v=N5amzzyn4dE",
+      "summary": "Joint CEO Michał Nowakowski looks back at CD PROJEKT RED’s biggest milestones of 2026.",
+      "published_utc": "2026-12-17T10:01:55+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "2dc8c27dba1f53b5aee8",
       "title": "Does the Police ever leave a crime scene?",
@@ -11187,22 +11441,6 @@
       "verification_ru": "✅ Подтверждено (Gematsu, AUTOMATON, Noisy Pixel, RPG Site)"
     },
     {
-      "id": "aacf8efd8ba8fa7a57b9",
-      "title": "Witchfire | The Final Stretch – Story and Your Save Games",
-      "source": "Reddit: r/Games",
-      "url": "https://www.reddit.com/r/Games/comments/1ymwro5/witchfire_the_final_stretch_story_and_your_save/",
-      "summary": "[Flair: Update | 1 upvotes, 0 comments, 4.0/hr]\nExternal link: https://www.theastronauts.com/2026/12/the-final-stretch-the-quests-and-the-answers/",
-      "published_utc": "2026-12-17T07:22:43+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
       "id": "7f4179e63a0da57fa19b",
       "title": "Gungrave G.O.R.E: Blood Heat launches March 25, 2027 www.gematsu.com/2026/12/gung...",
       "source": "Bluesky: Gematsu",
@@ -11234,150 +11472,6 @@
         "velocity": 1.8
       },
       "verification_ru": "✅ Подтверждено (Gematsu, RPG Site)"
-    },
-    {
-      "id": "ef4006552ce6292b3f90",
-      "title": "I love to drift in this game",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymvx2o/i_love_to_drift_in_this_game/",
-      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 1 upvotes, 0 comments, 4.0/hr]\nI switched my street set up to a drift one and it made a huge difference lol, so much easier and when you get it down it’s so satisfying.",
-      "published_utc": "2026-12-17T06:29:26+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "fdee245fa83f40ba063a",
-      "title": "It says \"Stunt Jump Failed\". I disagree.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymvrmn/it_says_stunt_jump_failed_i_disagree/",
-      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]\nI was just riding around with my stone.",
-      "published_utc": "2026-12-17T06:20:18+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "1c838655ba7030e5814c",
-      "title": "How do I escape cops without killing pedestrians?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymvrf3/how_do_i_escape_cops_without_killing_pedestrians/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI’ve been trying an escape tactic where I park my actual car inside a parking garage, steal a different car, and use that for my heist. Once cops are called I speed to the garage, burn the old car, and swap cars. But inevitably when I drive back down the cops alert to me despite changing my clothes.\nProblem is once I start speeding away it’s like",
-      "published_utc": "2026-12-17T06:19:56+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "d92cd9f511c7d79fe8d8",
-      "title": "Fckng hate this game",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymvqmd/fckng_hate_this_game/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nIt is a complete mess with psychopath cops chasing you nonstop in Vice City, and the partner AI is complete trash it always pisses me off when robbing banks with 5 stars. For me, this was the best game Rockstar made and, at the same time, it is trash; the grinding and gameplay suck. Also, an annoying generic action song keeps booming in my headph",
-      "published_utc": "2026-12-17T06:18:35+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "4c4369b14939a5eccbe6",
-      "title": "Seems like the thing to do.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymvqah/seems_like_the_thing_to_do/",
-      "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T06:18:02+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "a2bf9e06e16006b74a30",
-      "title": "Carlos?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymvp8c/carlos/",
-      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]\nHis frizzy hair reminds me so much of Carlos from resident evil 😭 Jason is such a beautiful boy !!!",
-      "published_utc": "2026-12-17T06:16:13+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "ab0db9e89e1f1f90a896",
-      "title": "Scooter bros isn't gonna believe this one",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymvejb/scooter_bros_isnt_gonna_believe_this_one/",
-      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]\nJust take the car out back at this point",
-      "published_utc": "2026-12-17T05:59:56+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "7d58e4aae2166badae28",
-      "title": "R* decided that cars turning into your lane for no reason when you're going fast wasn't enough to enrage you.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymveik/r_decided_that_cars_turning_into_your_lane_for_no/",
-      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T05:59:54+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "151e46bf529ccc58b39b",
-      "title": "LC?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymvehk/lc/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nIn chapter two you can come across this account on snapmatic, it’s a dude who climbs buildings and various urbexing. Does this mean there is a build of liberty city? And I’m not talking about that top down zombie game that seems to be assets for LC but a somewhat full build?",
-      "published_utc": "2026-12-17T05:59:51+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
     },
     {
       "id": "01ad4aaedaacbc5fa558",
@@ -12161,28 +12255,28 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 10:00:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 10:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"b02b8638feb497b06f873f9e280f4516\"",
       "last_modified": "Thu, 17 Dec 2026 07:17:04 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"76cdb805a64f655b147860edb545c711\"",
-      "last_modified": "Wed, 16 Dec 2026 23:14:39 GMT"
+      "etag": "W/\"917058dcf8bda6d912e5992cdfe6634c\"",
+      "last_modified": "Thu, 17 Dec 2026 10:22:12 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"f223c5059550926afcb8458b5aca7cf7\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b23b2e1-9d9\"",
-      "last_modified": "Thu, 17 Dec 2026 10:01:05 GMT"
+      "etag": "W/\"6b23b9ca-9dc\"",
+      "last_modified": "Thu, 17 Dec 2026 10:30:34 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 09:48:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 10:01:07 GMT"
+      "last_modified": "Thu, 17 Dec 2026 10:31:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -12193,5 +12287,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T10:01:48.495681+00:00"
+  "updated_utc": "2026-12-17T10:31:25.821835+00:00"
 }
