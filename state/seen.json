@@ -1,6 +1,23 @@
 {
   "seen": {
+    "4711bb0fb763305acec4": "2026-12-17T13:25:23+00:00",
+    "ffb4ebab1a73a0a85d8a": "2026-12-17T13:24:29+00:00",
+    "1c4b3ef4f4b48ff7ddf8": "2026-12-17T13:23:11+00:00",
+    "19a1ed2a11175fe455bb": "2026-12-17T13:22:10+00:00",
+    "8783fa545ab8919614ae": "2026-12-17T13:21:57+00:00",
+    "f6c7c377d63d51e1c9b5": "2026-12-17T13:21:40+00:00",
+    "0406df3beee2b2d79289": "2026-12-17T13:20:54+00:00",
+    "ae162d69646395ee4de6": "2026-12-17T13:20:51+00:00",
+    "43ee6f49bc57f3b6ee55": "2026-12-17T13:16:30+00:00",
+    "3d58bb9a717d3074a9d4": "2026-12-17T13:15:56+00:00",
+    "af75229a36d8f131f9f6": "2026-12-17T13:15:22+00:00",
+    "8ffd9efb2204aa3cac6e": "2026-12-17T13:15:00+00:00",
+    "9597e6884fe3445a1d9b": "2026-12-17T13:06:49+00:00",
+    "ba754d9ce6cec4570e8e": "2026-12-17T13:06:32.417000+00:00",
+    "f8e3592cecbc9959c7d7": "2026-12-17T13:06:20+00:00",
+    "c8791fc691429b7ca960": "2026-12-17T13:06:10+00:00",
     "156314ba54dee13bf802": "2026-12-17T13:00:24.519000+00:00",
+    "52a84c4bb5d7701a964b": "2026-12-17T13:00:05+00:00",
     "63cc6c7beb34e234ae14": "2026-12-17T12:59:56.199000+00:00",
     "d2ce96802264a496c44e": "2026-12-17T12:59:31.553000+00:00",
     "ff2602d1ded029ce305c": "2026-12-17T12:59:09.930000+00:00",
@@ -77,6 +94,7 @@
     "939d3e2483890bb6f485": "2026-12-17T10:33:59+00:00",
     "b067487607f83af28b93": "2026-12-17T10:30:21+00:00",
     "bbf5a0aa8f7ad329b852": "2026-12-17T10:29:21+00:00",
+    "ffdcc9df392ee2038357": "2026-12-17T10:27:42+00:00",
     "1fbb48e9f7bafd21a749": "2026-12-17T10:24:25+00:00",
     "9c9ac59eb187eae8fa74": "2026-12-17T10:22:11+00:00",
     "d4a576fcf4422c9f790a": "2026-12-17T10:21:41+00:00",
@@ -3439,12 +3457,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "resident-evil-0-remake-rebooted-2028-rumor",
-      "summary": "Capcom reportedly restarted Resident Evil 0 Remake for 2028 release",
-      "source": "MP1st",
-      "sent_utc": "2026-12-14T13:31:28.144393+00:00"
-    },
-    {
       "topic": "xbox-gta-6-achievement-ban-statement",
       "summary": "XBOX Issues Statement on AI Mods Banning Accounts Over GTA 6 Achievement",
       "source": "Insider Gaming",
@@ -4111,6 +4123,30 @@
       "sent_utc": "2026-12-17T13:03:04.034999+00:00",
       "url": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
       "tier": "RED"
+    },
+    {
+      "topic": "methodical-games-hires-bungie-veteran-cj-cowan-halo",
+      "summary": "Bungie veteran CJ Cowan joins Methodical Games for Halo",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-17T13:32:10.719129+00:00",
+      "url": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
+      "tier": "HOT"
+    },
+    {
+      "topic": "super-mario-galaxy-2-remastered-pc-path-tracing",
+      "summary": "Super Mario Galaxy 2 unofficial PC port released with path tracing",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-17T13:32:10.719129+00:00",
+      "url": "https://www.dsogaming.com/news/super-mario-galaxy-2-remastered-on-pc-with-path-tracing/",
+      "tier": "HOT"
+    },
+    {
+      "topic": "gigabyte-aorus-master-intel-nova-lake-laptop-ces-2027",
+      "summary": "GIGABYTE teases ultra-thin AORUS MASTER laptop with Intel Nova Lake",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-17T13:32:10.719129+00:00",
+      "url": "https://videocardz.com/newz/gigabyte-teases-ultra-thin-aorus-master-gaming-laptop-with-intel-nova-lake",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4122,49 +4158,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "4",
-        "arcade",
-        "crisis",
-        "cruis",
-        "of",
-        "perfect",
-        "ports",
-        "racer",
-        "released",
-        "star",
-        "time",
-        "wars"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-15T13:19:39+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "ai",
-        "coo",
-        "epic",
-        "gta",
-        "not",
-        "of",
-        "reach"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-15T13:21:21+00:00"
-    },
-    {
-      "tokens": [
-        "definitive",
-        "esrb",
-        "golf",
-        "powerstar",
-        "rated"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-15T13:29:00+00:00"
-    },
     {
       "tokens": [
         "3090",
@@ -11542,9 +11535,249 @@
       ],
       "source": "Reddit: r/GamingLeaksAndRumours",
       "first_seen_utc": "2026-12-17T12:57:50+00:00"
+    },
+    {
+      "tokens": [
+        "am",
+        "hasn",
+        "huang",
+        "jensen",
+        "nvidia",
+        "one",
+        "only",
+        "sex"
+      ],
+      "source": "Reddit: r/nvidia",
+      "first_seen_utc": "2026-12-17T10:27:42+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "at",
+        "how",
+        "inside",
+        "is",
+        "quality",
+        "reliability",
+        "tested"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-17T13:00:05+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "13",
+        "26",
+        "7",
+        "famitsu",
+        "sales"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T13:06:20+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "galaxy",
+        "mario",
+        "on",
+        "path",
+        "remastered",
+        "super",
+        "tracing"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-17T13:06:49+00:00"
+    },
+    {
+      "tokens": [
+        "another",
+        "at",
+        "hints",
+        "lies",
+        "of",
+        "protagonist",
+        "setting",
+        "trademark"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-17T13:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "aurora",
+        "d3nz",
+        "mepeezy",
+        "rarga",
+        "testing",
+        "valorant"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T13:15:22+00:00"
+    },
+    {
+      "tokens": [
+        "aorus",
+        "gigabyte",
+        "intel",
+        "lake",
+        "laptop",
+        "master",
+        "nova",
+        "teases",
+        "thin",
+        "ultra"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-17T13:15:56+00:00"
+    },
+    {
+      "tokens": [
+        "13",
+        "as",
+        "bungie",
+        "halo",
+        "hire",
+        "lead",
+        "leadership",
+        "methodical",
+        "of",
+        "sees",
+        "shake",
+        "stewards"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-17T13:16:30+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "back",
+        "feedback",
+        "forward",
+        "gta",
+        "honest",
+        "my",
+        "on",
+        "one",
+        "step",
+        "steps",
+        "thoughts"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T13:20:51+00:00"
+    },
+    {
+      "tokens": [
+        "bridge",
+        "stunts",
+        "under"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T13:20:54+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "just",
+        "planned"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T13:21:57+00:00"
+    },
+    {
+      "tokens": [
+        "diving",
+        "noise",
+        "strange",
+        "while",
+        "wreck"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T13:22:10+00:00"
+    },
+    {
+      "tokens": [
+        "bed",
+        "can",
+        "chill",
+        "of",
+        "truck",
+        "way",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T13:24:29+00:00"
+    },
+    {
+      "tokens": [
+        "before",
+        "happened",
+        "lucia",
+        "prologue",
+        "remember",
+        "to",
+        "trying",
+        "what"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T13:25:23+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gigabyte-aorus-master-intel-nova-lake-laptop-ces-2027",
+      "title": "GIGABYTE тизерит ультратонкий ноутбук AORUS MASTER на базе Intel Nova Lake",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/gigabyte-teases-ultra-thin-aorus-master-gaming-laptop-with-intel-nova-lake",
+      "summary": "GIGABYTE показала тизер нового ультратонкого ноутбука AORUS MASTER с процессорами Intel Core Ultra Series 4 (Nova Lake) для выставки CES 2027. Ранее компания зарегистрировала в ЕЭК шесть конфигураций линейки GEN 3 (варианты JXK, JYK, JZK, QXK, QYK и QZK). Презентация состоится 5 января 2027 года.",
+      "published_utc": "2026-12-17T13:32:10.719129+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "super-mario-galaxy-2-remastered-pc-path-tracing",
+      "title": "Вышел неофициальный ПК-порт Super Mario Galaxy 2 с пантрэсингом",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/super-mario-galaxy-2-remastered-on-pc-with-path-tracing/",
+      "summary": "Состоялся релиз неофициального ПК-порта Super Mario Galaxy 2. Проект поддерживает трассировку путей (Path Tracing), управление с клавиатуры и мыши, неограниченную частоту кадров и любые соотношения сторон экрана, включая 16:9, 21:9 и 32:9.",
+      "published_utc": "2026-12-17T13:32:10.719129+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "methodical-games-hires-bungie-veteran-cj-cowan-halo",
+      "title": "Ветеран Bungie Си Джей Коуэн возглавит сюжет нового Halo в Methodical Games",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
+      "summary": "Ветеран Bungie с 13-летним стажем Си Джей Коуэн (работал над Halo 2, 3, ODST, Reach и Destiny) стал директором по нарративному дизайну в студии Methodical Games для работы над новой неанонсированной игрой по Halo. На фоне этого босс Halo Studios Пьер Хинтце покинул свой пост, а Дэймон Конн стал исполнительным продюсером студии.",
+      "published_utc": "2026-12-17T13:32:10.719129+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "ba754d9ce6cec4570e8e",
+      "title": "Famitsu Sales: 12/7/26 - 12/13/26 www.gematsu.com/2026/12/fami...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4ukbrlcrc25",
+      "summary": "Famitsu Sales: 12/7/26 - 12/13/26 www.gematsu.com/2026/12/fami...\n[Bluesky engagement: 3 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-17T13:06:32.417000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
     {
       "id": "the-witcher-4-iorveth-key-character",
       "title": "Йорвет возвращается! Культовый эльф станет ключевым героем The Witcher 4",
@@ -11672,22 +11905,6 @@
       }
     },
     {
-      "id": "98fe6e75872f2b831352",
-      "title": "Put this creep where he belong",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yn1zvv/put_this_creep_where_he_belong/",
-      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T12:54:40+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
       "id": "ea-2k-remove-denuvo-star-wars-midnight-suns",
       "title": "EA и 2K массово удаляют Denuvo из своих игр",
       "source": "DSOGaming",
@@ -11782,22 +11999,6 @@
         "score": 33,
         "comments": 8,
         "velocity": 91.6
-      }
-    },
-    {
-      "id": "eaf602ff23ef9bfc0073",
-      "title": "What's the mission you struggled the most on?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yn0krv/whats_the_mission_you_struggled_the_most_on/",
-      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 2 upvotes, 44 comments, 5.2/hr]\nFor me personally, this GTA didn't feel challenging enough. Don't get me wrong, I loved it and it's the best game I've ever played, but I feel that other GTAs had harder missions that took me much more attempts to get past.",
-      "published_utc": "2026-12-17T11:34:45+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 2,
-        "comments": 44,
-        "velocity": 5.2
       }
     },
     {
@@ -11909,6 +12110,22 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
+    },
+    {
+      "id": "ffdcc9df392ee2038357",
+      "title": "Am I the only one Nvidia's Jensen Huang hasn’t had sex with?",
+      "source": "Reddit: r/nvidia",
+      "url": "https://www.reddit.com/r/nvidia/comments/1ymzj1o/am_i_the_only_one_nvidias_jensen_huang_hasnt_had/",
+      "summary": "[Flair: Discussion | 95 upvotes, 15 comments, 31.1/hr]\nExternal link: https://www.usatoday.com/story/opinion/columnist/2026/12/16/jensen-huang-more-affairs-congress/93265748007/",
+      "published_utc": "2026-12-17T10:27:42+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 95,
+        "comments": 15,
+        "velocity": 31.1
+      }
     },
     {
       "id": "e1047d96bc736acfb986",
@@ -12398,22 +12615,6 @@
       "verification_ru": "✅ Подтверждено (GamesIndustry.biz)"
     },
     {
-      "id": "fa1f1fdf769ccb17e121",
-      "title": "Our First Ever PS5 Game And We’re Blown Away",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymkezp/our_first_ever_ps5_game_and_were_blown_away/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 2 upvotes, 0 comments, 8.0/hr]\nMy girlfriend and I are extremely casual gamers, up until now all of our gaming has been on a PS4 or random iPad games, but we decided to pick up a PS5 for GTA VI and holy mother of fuck, we are blown away.\nWe are 40hrs into the game and we’ve only just completed Chapter 1. Every inch of this game has had us in awe, we’ve spent hours exploring Gr",
-      "published_utc": "2026-12-16T20:56:45+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 2,
-        "comments": 0,
-        "velocity": 8.0
-      }
-    },
-    {
       "id": "windows-11-secure-boot-loop-motherboard-issue",
       "title": "Windows 11 не грузится: просроченные сертификаты Secure Boot «окирпичивают» старые ПК",
       "source": "Reddit: r/pcmasterrace",
@@ -12464,22 +12665,6 @@
       "verification_ru": "🔎 Первоисточник: Reddit (r/GamingLeaksAndRumours)"
     },
     {
-      "id": "691dad14877412706fd0",
-      "title": "Variety: “Xbox’s Halo Studios Boss Pierre Hintze to Exit, Bungie Vet CJ Cowan Joins New ‘Halo’ Game Studio Methodical as Narrative Lead”",
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1ymij39/variety_xboxs_halo_studios_boss_pierre_hintze_to/",
-      "summary": "[Flair: Rumour | 2 upvotes, 0 comments, 5.3/hr]\nSource: https://variety.com/2026/gaming/news/halo-studios-pierre-hintze-exits-new-game-bungie-cj-cowan-1236976097/",
-      "published_utc": "2026-12-16T19:38:28+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 2,
-        "comments": 0,
-        "velocity": 5.3
-      }
-    },
-    {
       "id": "eeed32a8477918c12dc5",
       "title": "Xbox’s Halo Studios boss Pierre Hintze to exit, Bungie vet CJ Cowan joins new Halo game studio Methodical as narrative lead",
       "source": "Bluesky: Shinobi602",
@@ -12526,22 +12711,6 @@
         "score": 176,
         "comments": 37,
         "velocity": 67.4
-      }
-    },
-    {
-      "id": "d4d1dfd36dc37a352768",
-      "title": "Valentina got nice parents",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymi49b/valentina_got_nice_parents/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 2 upvotes, 0 comments, 8.0/hr]\nSaw this in her account , i can't wait to meet them in person",
-      "published_utc": "2026-12-16T19:21:21+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 2,
-        "comments": 0,
-        "velocity": 8.0
       }
     },
     {
@@ -12762,32 +12931,32 @@
       "last_modified": "Thu, 17 Dec 2026 02:51:13 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"e5715475e0c25347948efb02bab79cee\"",
-      "last_modified": "Thu, 17 Dec 2026 12:00:59 GMT"
+      "etag": "\"de08adb6b23757e2597d843687142861\"",
+      "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 12:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 13:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"8aba0bd16507df1857bcd921b2c702f9\"",
-      "last_modified": "Thu, 17 Dec 2026 13:00:07 GMT"
+      "etag": "\"c79dade45410697cfd452fc9a15fc53a\"",
+      "last_modified": "Thu, 17 Dec 2026 13:06:20 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"fb66e911c0ced3df2086cb5b7c92f983\"",
-      "last_modified": "Thu, 17 Dec 2026 12:54:48 GMT"
+      "etag": "W/\"1959e541895799b8ade4ff3fe624c4b5\"",
+      "last_modified": "Thu, 17 Dec 2026 13:15:24 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"86369c92a46f5b6fc5b593a1d4360d64\""
+      "etag": "W/\"33e4f22056426166b54b824c0ecb5127\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b23dcf1-9d8\"",
-      "last_modified": "Thu, 17 Dec 2026 13:00:33 GMT"
+      "etag": "W/\"6b23e3f9-9d8\"",
+      "last_modified": "Thu, 17 Dec 2026 13:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Thu, 17 Dec 2026 12:39:30 GMT"
+      "last_modified": "Thu, 17 Dec 2026 13:16:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 12:56:43 GMT"
+      "last_modified": "Thu, 17 Dec 2026 13:30:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -12798,5 +12967,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T13:03:04.457795+00:00"
+  "updated_utc": "2026-12-17T13:32:11.457801+00:00"
 }
