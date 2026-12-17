@@ -3730,20 +3730,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "accounts",
-        "codes",
-        "guide",
-        "palace",
-        "redemption",
-        "silver",
-        "tips",
-        "tricks"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-15T00:00:00+00:00"
-    },
-    {
-      "tokens": [
         "hollow",
         "knight",
         "notes",
@@ -10403,7 +10389,7 @@
       "last_modified": "Wed, 16 Dec 2026 22:31:21 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 16 Dec 2026 23:54:00 GMT"
+      "last_modified": "Wed, 16 Dec 2026 23:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ac9caf6757f13df611aec2c8c5614fb7\"",
@@ -10417,14 +10403,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2324f4-9c7\"",
-      "last_modified": "Wed, 16 Dec 2026 23:55:32 GMT"
+      "etag": "W/\"6b232622-9c6\"",
+      "last_modified": "Thu, 17 Dec 2026 00:00:34 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 16 Dec 2026 23:54:26 GMT"
+      "last_modified": "Thu, 17 Dec 2026 00:01:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -10435,5 +10421,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-16T23:59:03.926287+00:00"
+  "updated_utc": "2026-12-17T00:01:16.248514+00:00"
 }
