@@ -1,6 +1,26 @@
 {
   "seen": {
+    "fa48cd373b65e8645fa7": "2026-12-17T15:30:09+00:00",
+    "8070a0a3277b4010325f": "2026-12-17T15:29:46+00:00",
+    "5a9b8378371364e6b2de": "2026-12-17T15:29:02+00:00",
+    "781b53742f303f45ed7c": "2026-12-17T15:28:44+00:00",
+    "ab239209d901eb93d385": "2026-12-17T15:27:08+00:00",
+    "8ffb6b163a11417c7f32": "2026-12-17T15:25:04+00:00",
+    "1760c553b00ee2da051d": "2026-12-17T15:25:04+00:00",
+    "8732ad89495aebcab184": "2026-12-17T15:24:35+00:00",
+    "66e3f864704492a3cafa": "2026-12-17T15:22:53+00:00",
+    "ec7b68ee1875732120f5": "2026-12-17T15:22:40+00:00",
+    "e65131c101160c78d51f": "2026-12-17T15:14:04.277000+00:00",
+    "d73988c2987fa33442ff": "2026-12-17T15:12:10+00:00",
+    "0affe4894d30b2e20009": "2026-12-17T15:08:57.574000+00:00",
+    "a0f0974ca79e8937f078": "2026-12-17T15:08:36+00:00",
+    "8be587e2def3e287dad5": "2026-12-17T15:07:20.504000+00:00",
+    "d46b834b57c710643a6f": "2026-12-17T15:05:10+00:00",
+    "c45ffef745863935b962": "2026-12-17T15:04:18+00:00",
+    "bcac2e4e2250750fb807": "2026-12-17T15:02:00+00:00",
+    "98a2c38246c1438bbe1f": "2026-12-17T15:00:54+00:00",
     "0e562501fc7638f8daab": "2026-12-17T15:00:00+00:00",
+    "f30c4bb7a470a403c684": "2026-12-17T15:00:00+00:00",
     "3df9ab9ebbd977b0ec39": "2026-12-17T14:59:35.835000+00:00",
     "7e0f57cf9cc56e9bc794": "2026-12-17T14:49:10+00:00",
     "3fe7c642690a49328c51": "2026-12-17T14:45:01+00:00",
@@ -90,6 +110,7 @@
     "832fbda558e040a375c2": "2026-12-17T12:48:51+00:00",
     "f7c68fa9c55d830c7642": "2026-12-17T12:48:07+00:00",
     "cbb5ab22c7f3c2bac4bb": "2026-12-17T12:47:52+00:00",
+    "16c9210d61d0c594799b": "2026-12-17T12:45:52+00:00",
     "edf7760b91a3254ca4b1": "2026-12-17T12:39:30+00:00",
     "93f40f266797a934dd82": "2026-12-17T12:30:36+00:00",
     "43971aa9903817eaf6ff": "2026-12-17T12:30:07+00:00",
@@ -3514,12 +3535,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "witcher-4-geralt-not-playable",
-      "summary": "Geralt of Rivia is not playable in Witcher 4",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-14T15:32:01.592606+00:00"
-    },
-    {
       "topic": "kotor-remake-jennifer-hale-bastila-return",
       "summary": "Jennifer Hale returns as Bastila in KOTOR remake",
       "source": "Xbox Wire",
@@ -4206,6 +4221,30 @@
       "sent_utc": "2026-12-17T14:32:02.481905+00:00",
       "url": "https://bsky.app/profile/gematsu.com/post/3n4uowawkkk2b",
       "tier": "HOT"
+    },
+    {
+      "topic": "witcher-4-devs-on-gta-6-innovation",
+      "summary": "Witcher 4 developers discuss GTA VI and innovation",
+      "source": "Bluesky: Jason Schreier",
+      "sent_utc": "2026-12-17T15:32:19.161250+00:00",
+      "url": "https://bsky.app/profile/jasonschreier.bsky.social/post/3n4ur4ohqms25",
+      "tier": "HOT"
+    },
+    {
+      "topic": "amd-ces-2027-teaser-not-rdna-5",
+      "summary": "AMD на CES 2027: RDNA 5 не будет, зато готовят апгрейд апскейлинга",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-17T15:32:19.161250+00:00",
+      "url": "https://videocardz.com/newz/amd-ces-2027-gaming-teaser-is-not-about-rdna-5-according-to-leaker",
+      "tier": "HOT"
+    },
+    {
+      "topic": "windows-11-secure-boot-block-update",
+      "summary": "Microsoft to block Windows 11 updates without Secure Boot cert",
+      "source": "Reddit: r/pcmasterrace",
+      "sent_utc": "2026-12-17T15:32:19.161250+00:00",
+      "url": "https://www.reddit.com/r/pcmasterrace/comments/1yn4sho/microsoft_confirms_itll_block_future_windows_11/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4217,65 +4256,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "18",
-        "2",
-        "co",
-        "one",
-        "op",
-        "platformer",
-        "whisk"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-15T15:04:50+00:00"
-    },
-    {
-      "tokens": [
-        "1000",
-        "6",
-        "bike",
-        "fastest",
-        "gta",
-        "location",
-        "motorcycle",
-        "nagasaki",
-        "sfb"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-15T15:11:05+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "15",
-        "2",
-        "5",
-        "fixes",
-        "goes",
-        "hell",
-        "hotfix",
-        "in",
-        "live",
-        "no",
-        "room"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-15T15:15:10+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "auto",
-        "complete",
-        "grand",
-        "hub",
-        "theft",
-        "walkthrough"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-15T15:30:06+00:00"
-    },
     {
       "tokens": [
         "1284",
@@ -6251,15 +6231,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-16T17:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "leak",
-        "on",
-        "thoughts"
-      ],
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "first_seen_utc": "2026-12-15T15:04:22+00:00"
     },
     {
       "tokens": [
@@ -11980,9 +11951,308 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-17T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "files",
+        "miracles",
+        "neowiz",
+        "of",
+        "trademark"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-17T12:45:52+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "already",
+        "best",
+        "gta",
+        "in",
+        "is",
+        "selling",
+        "usa"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-17T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "dlc",
+        "in",
+        "invasive",
+        "shade",
+        "species",
+        "village"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T15:00:54+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "6",
+        "charts",
+        "console",
+        "days",
+        "gta",
+        "mau",
+        "newzoo",
+        "on",
+        "revenue",
+        "sale",
+        "tops"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-17T15:02:00+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "already",
+        "as",
+        "block",
+        "boot",
+        "builds",
+        "certificates",
+        "finall",
+        "fully",
+        "future",
+        "in",
+        "it"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-17T15:04:18+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "according",
+        "amd",
+        "ces",
+        "is",
+        "leaker",
+        "not",
+        "rdna",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-17T15:05:10+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "biggest",
+        "fuelling",
+        "gta",
+        "industry",
+        "on",
+        "record",
+        "records",
+        "sales",
+        "smashes",
+        "us"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-17T15:08:36+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "exploration",
+        "gta",
+        "important",
+        "innovations",
+        "makers",
+        "most",
+        "natural",
+        "of",
+        "question",
+        "spoke",
+        "to"
+      ],
+      "source": "Bluesky: Jason Schreier",
+      "first_seen_utc": "2026-12-17T15:08:57.574000+00:00"
+    },
+    {
+      "tokens": [
+        "heaven",
+        "lyric",
+        "main",
+        "stranger",
+        "than",
+        "theme"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-17T15:12:10+00:00"
+    },
+    {
+      "tokens": [
+        "can",
+        "car",
+        "like",
+        "mod",
+        "want",
+        "why"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T15:25:04+00:00"
+    },
+    {
+      "tokens": [
+        "doesn",
+        "favorite",
+        "lyrics",
+        "ost",
+        "possible",
+        "song",
+        "spoilers",
+        "use",
+        "whats"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T15:25:04+00:00"
+    },
+    {
+      "tokens": [
+        "disappointing",
+        "pretty"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T15:27:08+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "insults",
+        "realistic"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T15:28:44+00:00"
+    },
+    {
+      "tokens": [
+        "1500",
+        "2",
+        "cars",
+        "declasse",
+        "deviant",
+        "favorite",
+        "in",
+        "my",
+        "schyster",
+        "yosemite"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T15:29:02+00:00"
+    },
+    {
+      "tokens": [
+        "not",
+        "registering",
+        "stickups"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T15:29:46+00:00"
+    },
+    {
+      "tokens": [
+        "ability",
+        "an",
+        "be",
+        "buddy",
+        "criminal",
+        "idea",
+        "make",
+        "my",
+        "profile",
+        "special",
+        "tied",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T15:30:09+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "witcher-4-devs-on-gta-6-innovation",
+      "title": "Авторы The Witcher 4 в восторге от GTA VI: что ждать от новой игры?",
+      "source": "Bluesky: Jason Schreier",
+      "url": "https://bsky.app/profile/jasonschreier.bsky.social/post/3n4ur4ohqms25",
+      "summary": "Разработчики The Witcher 4 открыто признались, что вдохновляются GTA VI при создании своей новой RPG. Команда планирует внедрить инновации в геймплей и сделать исследование мира более естественным, однако Леди Гага в саундтреке игры не появится.",
+      "published_utc": "2026-12-17T15:32:19.161250+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 96,
+        "reposts": 8,
+        "replies": 6
+      }
+    },
+    {
+      "id": "amd-ces-2027-teaser-not-rdna-5",
+      "title": "AMD на CES 2027: RDNA 5 не будет, зато готовят апгрейд апскейлинга",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/amd-ces-2027-gaming-teaser-is-not-about-rdna-5-according-to-leaker",
+      "summary": "Инсайдер Kepler_L2 опроверг слухи о показе архитектуры RDNA 5 на CES 2027. Ожидается анонс процессоров Zen 6 (Medusa Point) и новой технологии Multi Frame Generation, которая может поддерживать до 8X генерации кадров на картах RDNA 4.",
+      "published_utc": "2026-12-17T15:32:19.161250+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "windows-11-secure-boot-block-update",
+      "title": "Windows 11 начнет блокировать обновления на старых сертификатах",
+      "source": "Reddit: r/pcmasterrace",
+      "url": "https://www.reddit.com/r/pcmasterrace/comments/1yn4sho/microsoft_confirms_itll_block_future_windows_11/",
+      "summary": "Microsoft подтвердила, что будущие версии Windows 11 (начиная с 27H2) будут блокировать установку на ПК без сертификата Windows UEFI CA 2023. Даже если ваш компьютер официально поддерживает ОС, отсутствие этого сертификата сделает невозможным обновление через ISO или установщик.",
+      "published_utc": "2026-12-17T15:32:19.161250+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 2.3
+      },
+      "verification_ru": "🔎 Первоисточник: Windows Latest"
+    },
+    {
+      "id": "e65131c101160c78d51f",
+      "title": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced www.gematsu.com/2026/12/disg...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4urfsxyx22v",
+      "summary": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced www.gematsu.com/2026/12/disg...\n[Bluesky engagement: 2 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-17T15:14:04.277000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "8be587e2def3e287dad5",
+      "title": "Village in the Shade DLC 'Invasive Species' announced www.gematsu.com/2026/12/vill...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4uqzrvue225",
+      "summary": "Village in the Shade DLC 'Invasive Species' announced www.gematsu.com/2026/12/vill...\n[Bluesky engagement: 9 likes, 4 reposts, 0 replies]",
+      "published_utc": "2026-12-17T15:07:20.504000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 9,
+        "reposts": 4,
+        "replies": 0
+      }
+    },
     {
       "id": "witcher-4-lady-gaga-villain-reveal",
       "title": "Леди Гага — главный злодей The Witcher 4: персонажа Аурелию писали специально под неё",
@@ -12518,22 +12788,6 @@
       "engagement": {}
     },
     {
-      "id": "ffdcc9df392ee2038357",
-      "title": "Am I the only one Nvidia's Jensen Huang hasn’t had sex with?",
-      "source": "Reddit: r/nvidia",
-      "url": "https://www.reddit.com/r/nvidia/comments/1ymzj1o/am_i_the_only_one_nvidias_jensen_huang_hasnt_had/",
-      "summary": "[Flair: Discussion | 95 upvotes, 15 comments, 31.1/hr]\nExternal link: https://www.usatoday.com/story/opinion/columnist/2026/12/16/jensen-huang-more-affairs-congress/93265748007/",
-      "published_utc": "2026-12-17T10:27:42+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 95,
-        "comments": 15,
-        "velocity": 31.1
-      }
-    },
-    {
       "id": "e1047d96bc736acfb986",
       "title": "CD PROJEKT RED: 2026 Year in Review",
       "source": "YouTube: CD PROJEKT RED",
@@ -12672,22 +12926,6 @@
       }
     },
     {
-      "id": "ddb193facf158eef0bcb",
-      "title": "Trails in the Sky the 3rd and Trails from Zero full 3D remakes officially in development, Nihon Falcom announces",
-      "source": "Reddit: r/Games",
-      "url": "https://www.reddit.com/r/Games/comments/1ymud9y/trails_in_the_sky_the_3rd_and_trails_from_zero/",
-      "summary": "[127 upvotes, 19 comments, 36.3/hr]\nExternal link: https://automaton-media.com/en/news/trails-in-the-sky-the-3rd-and-trails-from-zero-full-3d-remakes-officially-in-development-nihon-falcom-announces/",
-      "published_utc": "2026-12-17T05:00:55+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 127,
-        "comments": 19,
-        "velocity": 36.3
-      }
-    },
-    {
       "id": "3150f3e92dee33e180f5",
       "title": "Melty Blood: Type Lumina shipments and digital sales top 700,000 www.gematsu.com/2026/12/melt...",
       "source": "Bluesky: Gematsu",
@@ -12768,22 +13006,6 @@
         "replies": 0
       },
       "verification_ru": "Подтверждено Gematsu"
-    },
-    {
-      "id": "b3edb1daa6485b388066",
-      "title": "Dressmaker | Fully Ramblomatic",
-      "source": "Reddit: r/Games",
-      "url": "https://www.reddit.com/r/Games/comments/1ymmffw/dressmaker_fully_ramblomatic/",
-      "summary": "[Flair: Review | 129 upvotes, 69 comments, 49.2/hr]\nExternal link: https://www.youtube.com/watch?v=zqM59XuCaOU",
-      "published_utc": "2026-12-16T22:23:42+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 129,
-        "comments": 69,
-        "velocity": 49.2
-      }
     },
     {
       "id": "02722549b9218c02eb65",
@@ -13040,22 +13262,6 @@
       }
     },
     {
-      "id": "1b54d8b63e09de01d85c",
-      "title": "‘Myst’ Creator Rand Miller Retires From Cyan; Game Studio Sets Hannah Gamiel as New CEO, Eric A. Anderson as Chief Creative Officer (EXCLUSIVE)",
-      "source": "Reddit: r/Games",
-      "url": "https://www.reddit.com/r/Games/comments/1ymhpse/myst_creator_rand_miller_retires_from_cyan_game/",
-      "summary": "[Flair: Industry News | 95 upvotes, 17 comments, 32.4/hr]\nExternal link: https://variety.com/2026/gaming/news/myst-creator-rand-miller-retires-cyan-worlds-new-ceo-1236975857/?utm_id=97757_v0_s00_e0_tv2&fbclid=IwY2xjawWPv_tleHRuA2FlbQIxMQBwZG9mBWJyaWQRMXRDaHdlN2R6SnpVOGh3a09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfGQb_Rl73PGGtHyR1f6y92T3V_FRWT0Lsr6-VehouN4sUZd8sYwIbJjOIwB4_aem_aDwfJ-cAVueA08KW2ffmvQ",
-      "published_utc": "2026-12-16T19:05:07+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 95,
-        "comments": 17,
-        "velocity": 32.4
-      }
-    },
-    {
       "id": "superheat-water-heater-powered-by-two-rtx-4090",
       "title": "Бойлер на двух RTX 4090: теперь ваш душ работает на ИИ",
       "source": "VideoCardz",
@@ -13150,22 +13356,6 @@
         "comments": 246,
         "velocity": 90.6
       }
-    },
-    {
-      "id": "d862d493d4cfa5acdc72",
-      "title": "Playdate is now back in stock and receives a price drop to $199",
-      "source": "Reddit: r/Games",
-      "url": "https://www.reddit.com/r/Games/comments/1ymbxun/playdate_is_now_back_in_stock_and_receives_a/",
-      "summary": "[127 upvotes, 87 comments, 45.8/hr]\nExternal link: https://news.play.date/news/better-than-back-in-stock/",
-      "published_utc": "2026-12-16T15:12:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 127,
-        "comments": 87,
-        "velocity": 45.8
-      }
     }
   ],
   "feed_cache": {
@@ -13181,37 +13371,37 @@
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 15:00:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 15:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"0fb4022ead913cde2a2befbe558d955b\"",
-      "last_modified": "Thu, 17 Dec 2026 14:49:55 GMT"
+      "etag": "\"62b069fc23931caed12c1270b860d0a8\"",
+      "last_modified": "Thu, 17 Dec 2026 15:07:29 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"acd9030c7c6e71fc8b28185b5c4f6c3c\"",
-      "last_modified": "Thu, 17 Dec 2026 14:58:24 GMT"
+      "etag": "W/\"791dd3a3a71d6d4730e9fd5f6d0c6ee9\"",
+      "last_modified": "Thu, 17 Dec 2026 15:23:30 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"33e4f22056426166b54b824c0ecb5127\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b23f913-9b1\"",
-      "last_modified": "Thu, 17 Dec 2026 15:00:35 GMT"
+      "etag": "W/\"6b24001c-a46\"",
+      "last_modified": "Thu, 17 Dec 2026 15:30:36 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 14:00:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 15:00:59 GMT"
+      "last_modified": "Thu, 17 Dec 2026 15:28:18 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
       "last_modified": "Thu, 17 Dec 2026 09:09:04 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
-      "last_modified": "Thu, 17 Dec 2026 14:00:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 15:02:00 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T15:02:05.242929+00:00"
+  "updated_utc": "2026-12-17T15:32:19.573380+00:00"
 }
