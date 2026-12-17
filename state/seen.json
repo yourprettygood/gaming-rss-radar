@@ -1,5 +1,17 @@
 {
   "seen": {
+    "9a3708460ee5cd6ad92f": "2026-12-17T11:00:32+00:00",
+    "549aeec61a75e1e0b266": "2026-12-17T10:57:36+00:00",
+    "65b944ae5d3767a26c36": "2026-12-17T10:56:50+00:00",
+    "6b843c8d420904e86abe": "2026-12-17T10:54:03+00:00",
+    "81314d2ca696661f3cb0": "2026-12-17T10:52:32+00:00",
+    "b9a5a5325dd8fee5c4dd": "2026-12-17T10:48:27+00:00",
+    "47672082ddf2053b96a5": "2026-12-17T10:39:41+00:00",
+    "63c497a6552eb8d4ab90": "2026-12-17T10:38:40+00:00",
+    "4685aa65600d07d11374": "2026-12-17T10:38:28+00:00",
+    "a17a5d0ddad1e11c3860": "2026-12-17T10:38:03+00:00",
+    "251011b0964a3c4aeead": "2026-12-17T10:37:29+00:00",
+    "939d3e2483890bb6f485": "2026-12-17T10:33:59+00:00",
     "b067487607f83af28b93": "2026-12-17T10:30:21+00:00",
     "bbf5a0aa8f7ad329b852": "2026-12-17T10:29:21+00:00",
     "1fbb48e9f7bafd21a749": "2026-12-17T10:24:25+00:00",
@@ -36,6 +48,7 @@
     "29f0ad3a8cb2e8e109e1": "2026-12-17T08:38:16+00:00",
     "7b8a30d2e8ce5e633505": "2026-12-17T08:35:25+00:00",
     "81fa24c0cd18b02b1df2": "2026-12-17T08:30:13+00:00",
+    "8fed758b379c046dea96": "2026-12-17T08:30:11+00:00",
     "0bb82b09d64245b9cb1c": "2026-12-17T08:29:38+00:00",
     "17c23aa4c79a855a2c21": "2026-12-17T08:25:38+00:00",
     "485b906c5535077b156c": "2026-12-17T08:22:27+00:00",
@@ -3360,12 +3373,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "xbox-gta-6-achievement-bans-walkback",
-      "summary": "Xbox reverses bans for GTA 6 achievement profanity",
-      "source": "Bluesky: Tom Warren",
-      "sent_utc": "2026-12-14T11:01:24.500817+00:00"
-    },
-    {
       "topic": "capcom-pragmata-brutal-playtest-feedback-delays",
       "summary": "Capcom Pragmata faced brutal early playtest feedback",
       "source": "Eurogamer",
@@ -3952,6 +3959,38 @@
       "sent_utc": "2026-12-17T10:31:25.257321+00:00",
       "url": "https://videocardz.com/newz/gigabyte-denies-warranty-on-2kg-rtx-4090-over-pcb-deformation-despite-owner-claiming-to-be-using-anti-sag-support",
       "tier": "HOT"
+    },
+    {
+      "topic": "gta-6-nsfw-real-dimez-song-lyrics",
+      "summary": "GTA 6 Real Dimez song lyrics officially confirmed",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-17T11:02:36.309029+00:00",
+      "url": "https://insider-gaming.com/gta-6-nsfw-real-dimez-song-out-now-true-lyrics-confirmed/",
+      "tier": "HOT"
+    },
+    {
+      "topic": "fortnite-update-v44-10-winterfest-post-malone",
+      "summary": "Fortnite v44.10 update adds Winterfest and Post Malone",
+      "source": "MP1st",
+      "sent_utc": "2026-12-17T11:02:36.309029+00:00",
+      "url": "https://mp1st.com/title-updates-and-patches/fortnite-update-v44-10-released-as-patch-1-000-242",
+      "tier": "HOT"
+    },
+    {
+      "topic": "world-of-warcraft-forever-raids-nerfed",
+      "summary": "WoW: Forever raids nerfed after low clear rates",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-17T11:02:36.309029+00:00",
+      "url": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
+      "tier": "HOT"
+    },
+    {
+      "topic": "tekken-king-nike-sneaker-collab",
+      "summary": "Tekken x Nike Air Max 1 King collaboration announced",
+      "source": "VGC",
+      "sent_utc": "2026-12-17T11:02:36.309029+00:00",
+      "url": "https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -3962,66 +4001,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "arrive",
-        "getting",
-        "including",
-        "japanese",
-        "on",
-        "one",
-        "online",
-        "snes",
-        "three",
-        "western"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-15T10:33:41+00:00"
-    },
-    {
-      "tokens": [
-        "battle",
-        "chronoblade",
-        "closure",
-        "grid",
-        "nway",
-        "power",
-        "rangers",
-        "studio"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-15T10:52:20+00:00"
-    },
-    {
-      "tokens": [
-        "as",
-        "battle",
-        "be",
-        "closing",
-        "delisted",
-        "down",
-        "grid",
-        "is",
-        "power",
-        "prepares",
-        "rangers",
-        "studio"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-15T10:54:33+00:00"
-    },
-    {
-      "tokens": [
-        "17",
-        "ichi",
-        "lite",
-        "nippon",
-        "software",
-        "untitled"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-15T11:00:58+00:00"
-    },
     {
       "tokens": [
         "ai",
@@ -4169,20 +4148,6 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-15T12:19:54+00:00"
-    },
-    {
-      "tokens": [
-        "demon",
-        "in",
-        "kengeki",
-        "kimetsu",
-        "mobile",
-        "no",
-        "slayer",
-        "yaiba"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-15T11:00:17+00:00"
     },
     {
       "tokens": [
@@ -10987,9 +10952,292 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T10:30:21+00:00"
+    },
+    {
+      "tokens": [
+        "curious",
+        "date",
+        "just",
+        "nobody",
+        "sq42",
+        "talks",
+        "why"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-17T08:30:11+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "air",
+        "collab",
+        "king",
+        "low",
+        "max",
+        "nike",
+        "poly",
+        "sneaker",
+        "tekken",
+        "trainers"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-17T10:33:59+00:00"
+    },
+    {
+      "tokens": [
+        "acham",
+        "do",
+        "gta",
+        "meu",
+        "que"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T10:37:29+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "100",
+        "4",
+        "challenges",
+        "done",
+        "hardest",
+        "ing",
+        "is",
+        "no",
+        "of",
+        "one",
+        "only"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T10:38:03+00:00"
+    },
+    {
+      "tokens": [
+        "aggro",
+        "getting",
+        "not",
+        "police",
+        "stolen",
+        "using",
+        "vehicles",
+        "when"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T10:38:28+00:00"
+    },
+    {
+      "tokens": [
+        "couldn",
+        "easier",
+        "forever",
+        "handle",
+        "made",
+        "majority",
+        "of",
+        "players",
+        "raids",
+        "significantly",
+        "them",
+        "vast"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-17T10:38:40+00:00"
+    },
+    {
+      "tokens": [
+        "000",
+        "1",
+        "10",
+        "242",
+        "31",
+        "5",
+        "as",
+        "content",
+        "fortnite",
+        "patch",
+        "released",
+        "update"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-17T10:39:41+00:00"
+    },
+    {
+      "tokens": [
+        "change",
+        "dynamic",
+        "everybody",
+        "weather",
+        "working"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T10:48:27+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "dimez",
+        "gta",
+        "is",
+        "lyrics",
+        "nsfw",
+        "real",
+        "song",
+        "true"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T10:52:32+00:00"
+    },
+    {
+      "tokens": [
+        "anyone",
+        "does",
+        "know",
+        "up",
+        "whats"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T10:54:03+00:00"
+    },
+    {
+      "tokens": [
+        "optimistic",
+        "perhaps",
+        "too"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T10:56:50+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-nsfw-real-dimez-song-lyrics",
+      "title": "Rockstar официально подтвердили самые пошлые тексты песен в GTA 6",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gta-6-nsfw-real-dimez-song-out-now-true-lyrics-confirmed/",
+      "summary": "Rockstar Games выпустили трек «F*CK THESE HOES» от дуэта Real Dimez на стриминговых сервисах. Релиз официально подтвердил, что каноничной версией текста является наиболее откровенный вариант с упоминанием «booty hole» и «coochie», который можно выбрать в миссии «Dealer’s Choice».",
+      "published_utc": "2026-12-17T11:02:36.309029+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "fortnite-update-v44-10-winterfest-post-malone",
+      "title": "В Fortnite начался Winterfest 2026: Post Malone стал боссом",
+      "source": "MP1st",
+      "url": "https://mp1st.com/title-updates-and-patches/fortnite-update-v44-10-released-as-patch-1-000-242",
+      "summary": "Обновление v44.10 (Patch 1.000.242) добавило в игру событие Winterfest 2026, новые виды оружия, такие как арбалет Hailstorm, и босса Post Malone в локации Barrier Bay. Также в игру вернулись подарки, праздничный боевой автобус и новые спрайты с уникальными эффектами.",
+      "published_utc": "2026-12-17T11:02:36.309029+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "world-of-warcraft-forever-raids-nerfed",
+      "title": "Blizzard экстренно ослабили рейды в WoW: Forever из-за сложности",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
+      "summary": "Разработчики снизили здоровье и урон боссов в рейдах Barrow Deeps и Hyjal Summit на 10–40%. Решение принято после того, как лишь 1,3% из 2600 зафиксированных попыток смогли пройти гору Хиджал, а босс Onyxia получил нерф здоровья на 33%.",
+      "published_utc": "2026-12-17T11:02:36.309029+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "tekken-king-nike-sneaker-collab",
+      "title": "Nike выпускает кроссовки в стиле Кинга из Tekken",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/",
+      "summary": "Коллаборация Nike и Bandai Namco включает две пары Air Max 1, вдохновленные Кингом из Tekken 3 и Tekken 8. Модель в стиле Tekken 3 выполнена с «низкополигональным» логотипом и выйдет 18 декабря в США, Европе и Японии через приложение SNKRS.",
+      "published_utc": "2026-12-17T11:02:36.309029+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "9a3708460ee5cd6ad92f",
+      "title": "Their relationship ❤️",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yn01dp/their_relationship/",
+      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T11:00:32+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "549aeec61a75e1e0b266",
+      "title": "My Jason and Lucia!!",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymzzof/my_jason_and_lucia/",
+      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]\ni used instagram disposable effect for the filter 😍",
+      "published_utc": "2026-12-17T10:57:36+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "65b944ae5d3767a26c36",
+      "title": "Perhaps i was too optimistic",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymzz9c/perhaps_i_was_too_optimistic/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI thought we would have had much more options in the open world. Buying cars and properties was something i would’ve bet my money on gta 6 having but it doesn’t.\nWas there anything you would have thought gta 6 was going to have but ended up not having?",
+      "published_utc": "2026-12-17T10:56:50+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "6b843c8d420904e86abe",
+      "title": "Does anyone know whats up with that?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymzxss/does_anyone_know_whats_up_with_that/",
+      "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]\nA homeless guy behind a jewerly store started to talk to me, that \"they\"would follow and hunt him. At some point you could See a Red laser on his head, you could seither oush him or warn him. Did the last. He Got shot in the head and dropped a card (the one on my pictures)",
+      "published_utc": "2026-12-17T10:54:03+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "b9a5a5325dd8fee5c4dd",
+      "title": "Working dynamic weather change everybody",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymzuow/working_dynamic_weather_change_everybody/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T10:48:27+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "hideo-kojima-od-refinement-phase",
       "title": "Хоррор OD от Хидео Кодзимы перешел в стадию полировки",
@@ -11258,150 +11506,6 @@
       "url": "https://www.reddit.com/r/GTA6/comments/1ymy68j/guns_and_clothes_two_of_the_few_things_we_can/",
       "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nEveryone has already brought up how there is nothing to really spend money on, I won’t rant on that further. However, it’s infuriating that I have spent time and money buying/customizing my guns and shopping for clothes, and then main missions (seems very heavy in chapter 4) pick your clothes and guns for you!?!\nExamples: Running security for D’s",
       "published_utc": "2026-12-17T08:57:22+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "a67793767063d82ceca3",
-      "title": "Do yall think the wanted system is very broken?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymy62h/do_yall_think_the_wanted_system_is_very_broken/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nLets start with robberies....\nIv been practicing trying to get my store robberies alot cleaner with no alarm sound and no cops being alerted, but i find it to be almost impossible, because after threatening the store NPCs they alert the police the second i go into the back room to clean out the safe.\nIts so rewarding getting that \"clean getaway\" ",
-      "published_utc": "2026-12-17T08:57:01+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "67ebb2b4252d163c8535",
-      "title": "She's goin' thru trainin'",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymy5qy/shes_goin_thru_trainin/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T08:56:23+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "deb8d060b6ebfb7ff3b8",
-      "title": "Damn..sorry for playing your game Jason",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymy50f/damnsorry_for_playing_your_game_jason/",
-      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T08:54:58+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "15667db2fd74a20ae8c3",
-      "title": "Do yall think the wanted system and police Ai is very broken?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymy47c/do_yall_think_the_wanted_system_and_police_ai_is/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nLets start with robberies....\nIv been practicing trying to get my store robberies alot cleaner with no alarm sound and no cops being alerted, but i find it to be almost impossible, because after threatening the store NPCs they alert the police the second i go into the back room to clean out the safe.\nIts so rewarding getting that \"clean getaway\" ",
-      "published_utc": "2026-12-17T08:53:26+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "0bb82b09d64245b9cb1c",
-      "title": "Who can beat the master.of dance?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymxrnx/who_can_beat_the_masterof_dance/",
-      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 1 upvotes, 0 comments, 4.0/hr]\n​",
-      "published_utc": "2026-12-17T08:29:38+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "17c23aa4c79a855a2c21",
-      "title": "Photo mode is so dope. I was doing the final Randy mission",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymxpmf/photo_mode_is_so_dope_i_was_doing_the_final_randy/",
-      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T08:25:38+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "485b906c5535077b156c",
-      "title": "Platinumed in 256 hours",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymxnyp/platinumed_in_256_hours/",
-      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]\nCollecting all 15 collectible card sets was the most tedious, but also a breeze since I got to explore Leonida and its 1000+ unique interiors while listening to hilarious in-game podcasts like Vice City True Stories and F\\*ck, Marry, Murder for hours.\nThe ones I found most difficult were Drones, 300 Stunts like Knife Flights and Under the Bridge, and the 70 Cha",
-      "published_utc": "2026-12-17T08:22:27+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "a606558f3bda28b1b912",
-      "title": "[oc] the hottest couple in leonida 🗣️",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymxmdf/oc_the_hottest_couple_in_leonida/",
-      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T08:19:32+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "2b0f2afd7ae8c0687d78",
-      "title": "Ryde me",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymxkmc/ryde_me/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nSo we all agree that anything +2m is a Ryde me skip trip and not a drive? Hell sometimes I start on a big drive and the second someone swerves at me and I scratch my whip I just hop on a Ryde me from there.",
-      "published_utc": "2026-12-17T08:16:12+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": true,
@@ -12255,28 +12359,28 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 10:28:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 10:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"b02b8638feb497b06f873f9e280f4516\"",
       "last_modified": "Thu, 17 Dec 2026 07:17:04 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"917058dcf8bda6d912e5992cdfe6634c\"",
-      "last_modified": "Thu, 17 Dec 2026 10:22:12 GMT"
+      "etag": "W/\"e296e1d0e7dcaae197bd7323ec6a9da5\"",
+      "last_modified": "Thu, 17 Dec 2026 10:52:33 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"f223c5059550926afcb8458b5aca7cf7\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b23b9ca-9dc\"",
-      "last_modified": "Thu, 17 Dec 2026 10:30:34 GMT"
+      "etag": "W/\"6b23c0d1-991\"",
+      "last_modified": "Thu, 17 Dec 2026 11:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Thu, 17 Dec 2026 09:48:30 GMT"
+      "last_modified": "Thu, 17 Dec 2026 10:38:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 10:31:11 GMT"
+      "last_modified": "Thu, 17 Dec 2026 10:56:24 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -12287,5 +12391,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T10:31:25.821835+00:00"
+  "updated_utc": "2026-12-17T11:02:39.299267+00:00"
 }
