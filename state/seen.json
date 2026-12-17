@@ -1,5 +1,13 @@
 {
   "seen": {
+    "78ced9d580f4373bbdf3": "2026-12-17T19:30:21.447000+00:00",
+    "c6b386fd95c71eab12f5": "2026-12-17T19:30:00+00:00",
+    "a29c9f44fef9e63b0d8c": "2026-12-17T19:29:20.519000+00:00",
+    "83c2e1d3278016dabd4d": "2026-12-17T19:26:25+00:00",
+    "0e6159e8938a9600ff16": "2026-12-17T19:24:14+00:00",
+    "6e68255f3e44e98a034e": "2026-12-17T19:09:48+00:00",
+    "85a9e60f296ae26bf0f1": "2026-12-17T19:00:20+00:00",
+    "08714826c6dc5d01b91e": "2026-12-17T19:00:00+00:00",
     "cb7c6d335726338e489e": "2026-12-17T18:57:54.780000+00:00",
     "dfa079b084da391a40e7": "2026-12-17T18:57:36+00:00",
     "1f644ddd0df882467daf": "2026-12-17T18:38:04+00:00",
@@ -4456,6 +4464,14 @@
       "sent_utc": "2026-12-17T19:01:45.438999+00:00",
       "url": "https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
       "tier": "HOT"
+    },
+    {
+      "topic": "outlast-live-action-film-neon",
+      "summary": "Live-action Outlast film in development by NEON",
+      "source": "Bluesky: Shinobi602",
+      "sent_utc": "2026-12-17T19:31:48.440493+00:00",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4v7obobrs2v",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4467,21 +4483,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "15",
-        "26",
-        "71",
-        "bedrock",
-        "bug",
-        "fixes",
-        "hotfix",
-        "minecraft",
-        "on"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-15T19:13:52+00:00"
-    },
     {
       "tokens": [
         "1047",
@@ -13381,9 +13382,133 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-17T18:57:36+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "distract",
+        "dlc",
+        "don",
+        "let",
+        "metroidvania",
+        "of",
+        "opinion",
+        "silksong",
+        "year",
+        "you"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-17T19:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "fireworks",
+        "mania"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-17T19:00:20+00:00"
+    },
+    {
+      "tokens": [
+        "cyclops",
+        "date",
+        "doctor",
+        "doom",
+        "fortnite",
+        "how",
+        "in",
+        "price",
+        "skin",
+        "time",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T19:24:14+00:00"
+    },
+    {
+      "tokens": [
+        "action",
+        "by",
+        "film",
+        "in",
+        "jt",
+        "live",
+        "neon",
+        "original",
+        "outlast",
+        "petty",
+        "who",
+        "works"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-17T19:29:20.519000+00:00"
+    },
+    {
+      "tokens": [
+        "brings",
+        "console",
+        "driven",
+        "fell",
+        "player",
+        "sell",
+        "updates"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-17T19:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "2024",
+        "back",
+        "corporate",
+        "dev",
+        "dragon",
+        "he",
+        "in",
+        "interview",
+        "investors",
+        "leadership",
+        "like",
+        "of"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-17T19:30:21.447000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "outlast-live-action-film-neon",
+      "title": "По Outlast снимают фильм! Сценарий пишет автор оригинальной игры",
+      "source": "Bluesky: Shinobi602",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4v7obobrs2v",
+      "summary": "Кинокомпания NEON работает над экранизацией хоррора Outlast в формате полнометражного игрового фильма. Сценаристом картины выступает Дж. Т. Петти (JT Petty), который написал сюжет для оригинальной игры.",
+      "published_utc": "2026-12-17T19:31:48.440493+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0
+      },
+      "verification_ru": "🔎 Первоисточник: Shinobi602 (Bluesky)"
+    },
+    {
+      "id": "78ced9d580f4373bbdf3",
+      "title": "Back in 2024, Sega posted a two-part interview with the leadership of their Like a Dragon dev team on their corporate site for investors. He",
+      "source": "Bluesky: Stephen Totilo",
+      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n4v7q3rku22k",
+      "summary": "Back in 2024, Sega posted a two-part interview with the leadership of their Like a Dragon dev team on their corporate site for investors. Here's what the studio's boss, Masayoshi Yokoyama, said at the time about the Like A Dragon's growing female fanbase:\n\nweb.archive.org/web/20250929...\n[Quoted @duckvalentine.bsky.social]: I'm like actually fuming about this one!! what the fuck!!! fine then! I've got enough other th",
+      "published_utc": "2026-12-17T19:30:21.447000+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
     {
       "id": "lords-of-the-fallen-2-aggression-system-gameplay-trailer",
       "title": "Lords of the Fallen II выйдет 29 апреля 2027 года — анонсированы новые механики",
@@ -14498,35 +14623,6 @@
         "reposts": 2,
         "replies": 1
       }
-    },
-    {
-      "id": "gta-6-no-cops-glitch-sugar-factory",
-      "title": "Глитч в GTA 6: как играть без полиции",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymi9a7/ive_found_a_glitch_that_lets_me_play_without_cops/",
-      "summary": "Игрок обнаружил баг в задании «Billy's Ambrosia». Если не садиться на мотоцикл, а расстрелять байкеров и отойти в сторону, Билли позвонит и отправит вас на сахарный завод, но вы сможете проигнорировать цель и остаться в свободном режиме без преследования копов.",
-      "published_utc": "2026-12-16T19:31:24.203750+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      },
-      "verification_ru": "🔎 Первоисточник: Reddit (r/GTA6)"
-    },
-    {
-      "id": "superheat-water-heater-powered-by-two-rtx-4090",
-      "title": "Бойлер на двух RTX 4090: теперь ваш душ работает на ИИ",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/shower-ready-superheat-unveils-water-heater-powered-by-two-geforce-rtx-4090-gpus",
-      "summary": "Компания Superheat представила прототип водонагревателя I2C на 189 литров, использующий тепло от двух NVIDIA GeForce RTX 4090 и процессора AMD Ryzen 9 9950X3D. Система с 128 ГБ DDR5-6000 и 6,5 ТБ NVMe-памяти нагревает воду до 60°C, потребляя 4200 Вт. Аренда устройства стоит $799 в месяц, при этом компания обещает до $600 в месяц в виде кредитов за сдачу мощностей в аренду.",
-      "published_utc": "2026-12-16T19:02:08.780548+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -14534,36 +14630,36 @@
       "etag": "\"a68707918ce9b54eaa6d951155cf69a4\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"b57b61a43eee940072b8a2738f8ae0b7\"",
-      "last_modified": "Thu, 17 Dec 2026 18:34:30 GMT"
+      "etag": "W/\"3c3a378cc12e1a00722100f104f53856\"",
+      "last_modified": "Thu, 17 Dec 2026 19:30:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"de08adb6b23757e2597d843687142861\"",
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 19:00:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 19:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ff99044cdc20a1e7ceedc242de3a79c0\"",
       "last_modified": "Thu, 17 Dec 2026 18:57:36 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"676e27707cafd2111ed2724547b998e5\"",
-      "last_modified": "Thu, 17 Dec 2026 18:38:06 GMT"
+      "etag": "W/\"2b571b472667d80536aa7a7df4379ce9\"",
+      "last_modified": "Thu, 17 Dec 2026 19:27:11 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"1763283e5132ac875d3ec1a436d0d909\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b243151-a80\"",
-      "last_modified": "Thu, 17 Dec 2026 19:00:33 GMT"
+      "etag": "W/\"6b24385a-a81\"",
+      "last_modified": "Thu, 17 Dec 2026 19:30:34 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 19:01:02 GMT"
+      "last_modified": "Thu, 17 Dec 2026 19:28:22 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14574,5 +14670,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-17T19:01:45.980202+00:00"
+  "updated_utc": "2026-12-17T19:31:48.816379+00:00"
 }
