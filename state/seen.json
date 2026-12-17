@@ -1,6 +1,22 @@
 {
   "seen": {
+    "b59f0f23e0f4607badf1": "2026-12-17T18:19:18+00:00",
+    "6210c491a282c6e17faa": "2026-12-17T18:09:27+00:00",
+    "62e3a4f8b43690f78dcf": "2026-12-17T18:08:51+00:00",
+    "2a9c2383c60ae0ac9dce": "2026-12-17T18:08:46+00:00",
+    "7d3236e644fd7699162f": "2026-12-17T18:07:35+00:00",
+    "11fde4673140e16d3b7b": "2026-12-17T18:07:08+00:00",
+    "5048d6d4d2e03c15e31e": "2026-12-17T18:06:10+00:00",
+    "b1e42764c9bb1ae35be7": "2026-12-17T18:06:00+00:00",
+    "cadc1c8a7c6e393511e7": "2026-12-17T18:04:58+00:00",
+    "b0ba764eacbf8083ffa3": "2026-12-17T18:04:45.508000+00:00",
+    "3a44b6f7499b3bb73aad": "2026-12-17T18:03:59+00:00",
+    "85e91ac06bfe99880f82": "2026-12-17T18:03:01+00:00",
+    "55bd8941605419389cfb": "2026-12-17T18:02:32.351000+00:00",
+    "25d67de1a1701d4d268c": "2026-12-17T18:02:11+00:00",
     "8606e165140e33429e4a": "2026-12-17T18:00:33+00:00",
+    "3623abf2ae2182a9f27d": "2026-12-17T18:00:21+00:00",
+    "05427931357855f97488": "2026-12-17T18:00:18+00:00",
     "8950e3ba4e821fc31d11": "2026-12-17T18:00:14+00:00",
     "06b87235eb34df21de6b": "2026-12-17T18:00:00+00:00",
     "98c0a352b4f9cf3c9ed5": "2026-12-17T17:58:00+00:00",
@@ -3633,18 +3649,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "xbox-gta-6-achievement-ban-update",
-      "summary": "Xbox players banned over GTA VI achievement profanity",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-14T18:01:43.121264+00:00"
-    },
-    {
-      "topic": "gta-6-scooter-physics-glitch",
-      "summary": "GTA VI electric scooter physics launch glitch discovered",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-14T18:01:43.121264+00:00"
-    },
-    {
       "topic": "intel-neural-texture-compression-sdk",
       "summary": "Intel open sources Neural Texture Compression SDK 1.0",
       "source": "VideoCardz",
@@ -4423,6 +4427,30 @@
       "sent_utc": "2026-12-17T17:54:37.918724+00:00",
       "url": "https://videocardz.com/newz/msi-4k-360hz-qd-oled-dream-spec-gaming-monitor-is-launching-in-late-q1-2027",
       "tier": "HOT"
+    },
+    {
+      "topic": "amd-fsr-4-1-2-unity-plugin-radeon",
+      "summary": "AMD releases open-source FSR 4.1.2 plugin for Unity",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-17T18:31:40.700237+00:00",
+      "url": "https://videocardz.com/newz/amd-brings-fsr-4-1-2-to-unity-with-support-for-radeon-rx-6000-7000-and-9000-gpus",
+      "tier": "HOT"
+    },
+    {
+      "topic": "destiny-2-preservation-projects-shut-down-bungie",
+      "summary": "Destiny 2 preservation projects shut down after Bungie meeting",
+      "source": "Reddit: r/pcmasterrace",
+      "sent_utc": "2026-12-17T18:31:40.700237+00:00",
+      "url": "https://www.reddit.com/r/pcmasterrace/comments/1yn9cju/destiny_2_preservation_projects_shut-down_after/",
+      "tier": "HOT"
+    },
+    {
+      "topic": "china-ai-giants-memory-deals-ram-ssd-prices",
+      "summary": "China AI giants shrink memory deals, bringing hope for RAM",
+      "source": "Reddit: r/pcmasterrace",
+      "sent_utc": "2026-12-17T18:31:40.700237+00:00",
+      "url": "https://www.reddit.com/r/pcmasterrace/comments/1yn96oh/chinas_ai_giants_are_trying_to_back_out_of/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4434,49 +4462,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "crisis",
-        "dino",
-        "fan",
-        "hd",
-        "is",
-        "mod",
-        "on",
-        "path",
-        "tracing",
-        "working"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-15T18:06:06+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "9",
-        "aliens",
-        "alongside",
-        "editions",
-        "elite",
-        "fireteam",
-        "physical"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-15T18:13:00+00:00"
-    },
-    {
-      "tokens": [
-        "auto",
-        "future",
-        "grand",
-        "past",
-        "rivals",
-        "theft",
-        "to"
-      ],
-      "source": "Bluesky: Stephen Totilo",
-      "first_seen_utc": "2026-12-15T18:28:00+00:00"
-    },
     {
       "tokens": [
         "15",
@@ -6067,21 +6052,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-16T17:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "hearts",
-        "instagram",
-        "kingdom",
-        "last",
-        "night",
-        "posted",
-        "so",
-        "star",
-        "wars"
-      ],
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "first_seen_utc": "2026-12-15T18:14:59+00:00"
     },
     {
       "tokens": [
@@ -13187,23 +13157,244 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T18:00:14+00:00"
+    },
+    {
+      "tokens": [
+        "aggression",
+        "fallen",
+        "ii",
+        "lords",
+        "of",
+        "order",
+        "pre",
+        "system"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-17T18:00:21+00:00"
+    },
+    {
+      "tokens": [
+        "500k",
+        "copies",
+        "domain",
+        "queen",
+        "sold"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-17T18:02:32.351000+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "back",
+        "cheaper",
+        "china",
+        "deals",
+        "gamers",
+        "giants",
+        "hope",
+        "hynix",
+        "memory",
+        "of",
+        "ram"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-17T18:03:01+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "based",
+        "com",
+        "deadline",
+        "horror",
+        "in",
+        "movie",
+        "neon",
+        "on",
+        "outl",
+        "outlast",
+        "works"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-17T18:04:45.508000+00:00"
+    },
+    {
+      "tokens": [
+        "car",
+        "favorite",
+        "fits",
+        "good",
+        "some"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T18:04:58+00:00"
+    },
+    {
+      "tokens": [
+        "didn",
+        "expect",
+        "happen",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T18:06:00+00:00"
+    },
+    {
+      "tokens": [
+        "do",
+        "interesting",
+        "stuff",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T18:06:10+00:00"
+    },
+    {
+      "tokens": [
+        "drug",
+        "house",
+        "infiltrate",
+        "lucia",
+        "need",
+        "okay",
+        "quiet",
+        "stay",
+        "to",
+        "we",
+        "while"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T18:07:08+00:00"
+    },
+    {
+      "tokens": [
+        "shit",
+        "welp"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T18:08:46+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "gta",
+        "itch",
+        "scratches"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T18:08:51+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "actually",
+        "best",
+        "bungie",
+        "destiny",
+        "down",
+        "is",
+        "meeting",
+        "outcome",
+        "possible",
+        "preservation",
+        "projects"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-17T18:09:27+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "4",
+        "6000",
+        "7000",
+        "9000",
+        "amd",
+        "brings",
+        "fsr",
+        "gpus",
+        "radeon",
+        "rx"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-17T18:19:18+00:00"
     }
   ],
   "brief_pool": [
     {
-      "id": "8950e3ba4e821fc31d11",
-      "title": "AudaCity scam QR code leads to an actual website",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yn93tv/audacity_scam_qr_code_leads_to_an_actual_website/",
-      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T18:00:14+00:00",
-      "tier": "T1",
-      "is_alert": false,
+      "id": "amd-fsr-4-1-2-unity-plugin-radeon",
+      "title": "AMD выпустила плагин FSR 4.1.2 для Unity с поддержкой Radeon RX 6000, 7000 и 9000",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/amd-brings-fsr-4-1-2-to-unity-with-support-for-radeon-rx-6000-7000-and-9000-gpus",
+      "summary": "AMD возобновила разработку плагина для Unity и выпустила с открытым исходным кодом FSR 4.1.2 на базе машинного обучения. Плагин поддерживает видеокарты Radeon RX 6000, 7000 и 9000, процессоры Ryzen AI Max и Ryzen AI 300/400, а также портативные консоли на Ryzen Z2. Поддерживаются DirectX 12 и Vulkan, но генерация кадров (Frame Generation) в этой версии отсутствует.",
+      "published_utc": "2026-12-17T18:31:40.700237+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "china-ai-giants-memory-deals-ram-ssd-prices",
+      "title": "Утечка: Китайские ИИ-гиганты сворачивают контракты на память с Samsung и SK Hynix",
+      "source": "Reddit: r/pcmasterrace",
+      "url": "https://www.reddit.com/r/pcmasterrace/comments/1yn96oh/chinas_ai_giants_are_trying_to_back_out_of/",
+      "summary": "Утечка: Alibaba, ByteDance и Tencent пытаются сократить многолетние контракты на поставку памяти DRAM и NAND с Samsung и SK Hynix на фоне охлаждения ИИ-рынка. Alibaba и Tencent ведут переговоры с SK Hynix, а ByteDance — с Samsung, одновременно переключаясь на китайских производителей YMTC и CXMT. Это создает предпосылки для снижения цен на оперативную память и SSD для ПК-геймеров.",
+      "published_utc": "2026-12-17T18:31:40.700237+00:00",
+      "tier": "HOT",
+      "is_alert": true,
       "is_reddit": true,
       "engagement": {
         "score": 1,
         "comments": 0,
-        "velocity": 4.0
+        "velocity": 2.1
+      },
+      "verification_ru": "✅ Подтверждено (The Information, BigGo Finance)"
+    },
+    {
+      "id": "destiny-2-preservation-projects-shut-down-bungie",
+      "title": "Проекты по сохранению Destiny 2 закрылись после встречи с Bungie",
+      "source": "Reddit: r/pcmasterrace",
+      "url": "https://www.reddit.com/r/pcmasterrace/comments/1yn9cju/destiny_2_preservation_projects_shut-down_after/",
+      "summary": "Проекты по сохранению игры Project Dawn, Project Sunrise и Project Golden Age официально прекратили свою работу. Это произошло после того, как авторов проектов лично пригласили на встречу с Bungie. Организаторы назвали случившееся «лучшим из возможных исходов».",
+      "published_utc": "2026-12-17T18:31:40.700237+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": true,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (GamesRadar+, 80 Level)"
+    },
+    {
+      "id": "b0ba764eacbf8083ffa3",
+      "title": "'‘Outlast’ Movie From Neon Based On Horror Video Game Series In Works' deadline.com/2026/12/outl...",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4v2wzr4h22w",
+      "summary": "'‘Outlast’ Movie From Neon Based On Horror Video Game Series In Works' deadline.com/2026/12/outl...\n[Bluesky engagement: 23 likes, 3 reposts, 2 replies]",
+      "published_utc": "2026-12-17T18:04:45.508000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 23,
+        "reposts": 3,
+        "replies": 2
+      }
+    },
+    {
+      "id": "55bd8941605419389cfb",
+      "title": "Queen's Domain has sold over 500K copies",
+      "source": "Bluesky: Shinobi602",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4v2t2rs3c2v",
+      "summary": "Queen's Domain has sold over 500K copies\n\n➡️ store.steampowered.com/news/app/179...\n\n#QueensDomain #PS5 #Xbox #Steam #Switch2\n[Bluesky engagement: 23 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-17T18:02:32.351000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 23,
+        "reposts": 1,
+        "replies": 0
       }
     },
     {
@@ -13450,22 +13641,6 @@
         "velocity": 2.3
       },
       "verification_ru": "🔎 Первоисточник: Windows Latest"
-    },
-    {
-      "id": "93f08984a2c4dc3f5bf2",
-      "title": "‘Witcher IV’ Makers Say They’re in Awe of ‘GTA VI’. Top Directors Discuss Their Plans For The Open-World Fantasy Game, How They Plan To Innovate From The Witcher III And GTA Inspir",
-      "source": "Reddit: r/Games",
-      "url": "https://www.reddit.com/r/Games/comments/1yn5dv0/witcher_iv_makers_say_theyre_in_awe_of_gta_vi_top/",
-      "summary": "[273 upvotes, 151 comments, 108.1/hr]\nExternal link: https://www.bloomberg.com/news/articles/2026-12-17/-witcher-iv-makers-say-they-re-in-awe-of-gta-vi?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzUxOTkzNywiZXhwIjoxNzk4MTI0NzM3LCJhcnRpY2xlSWQiOiJUUTcyTFlOM04wOTgwMCIsImJjb25uZWN0SWQiOiJCMUVBQkI5NjQ2QUM0REZFQTJBRkI4MjI1MzgyQTJFQSJ9.mYwCyM7McA8BD_zqhXr8LK",
-      "published_utc": "2026-12-17T15:29:28+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 273,
-        "comments": 151,
-        "velocity": 108.1
-      }
     },
     {
       "id": "8be587e2def3e287dad5",
@@ -13903,22 +14078,6 @@
       "verification_ru": "✅ Подтверждено (Gematsu, AUTOMATON, Noisy Pixel, RPG Site)"
     },
     {
-      "id": "7f4179e63a0da57fa19b",
-      "title": "Gungrave G.O.R.E: Blood Heat launches March 25, 2027 www.gematsu.com/2026/12/gung...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4twgv4yrk25",
-      "summary": "Gungrave G.O.R.E: Blood Heat launches March 25, 2027 www.gematsu.com/2026/12/gung...\n[Bluesky engagement: 5 likes, 1 reposts, 0 replies]",
-      "published_utc": "2026-12-17T07:11:29.077000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 5,
-        "reposts": 1,
-        "replies": 0
-      }
-    },
-    {
       "id": "the-legend-of-heroes-trails-beyond-the-horizon-2-announced",
       "title": "Анонсирована The Legend of Heroes: Trails beyond the Horizon II",
       "source": "Reddit: r/Games",
@@ -14147,22 +14306,6 @@
       "verification_ru": "✅ Подтверждено (The New York Times, CNN, The Washington Post, WSJ, NBC News, Politico)"
     },
     {
-      "id": "c493ab398ba2b3d9ab18",
-      "title": "The Mega Man 39th Anniversary Special broadcast is about to begin. Watch it here: www.gematsu.com/event/mega-m...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4sxkiwmfs25",
-      "summary": "The Mega Man 39th Anniversary Special broadcast is about to begin. Watch it here: www.gematsu.com/event/mega-m...\n[Bluesky engagement: 3 likes, 2 reposts, 0 replies]",
-      "published_utc": "2026-12-16T21:58:44.499000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 3,
-        "reposts": 2,
-        "replies": 0
-      }
-    },
-    {
       "id": "rand-miller-myst-creator-departs-cyan-worlds",
       "title": "Создатель культовой Myst Рэнд Миллер покидает Cyan Worlds",
       "source": "Insider Gaming",
@@ -14326,22 +14469,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "a1a6364c2123a284c81a",
-      "title": "'Marathon Free Starter Edition Announcement' - launching March",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4skrqjgmc2r",
-      "summary": "'Marathon Free Starter Edition Announcement' - launching March\n www.bungie.net/7/en/News/Ar...\n[Bluesky engagement: 134 likes, 28 reposts, 8 replies]",
-      "published_utc": "2026-12-16T18:10:08.701000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 134,
-        "reposts": 28,
-        "replies": 8
-      }
     }
   ],
   "feed_cache": {
@@ -14357,7 +14484,7 @@
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 18:00:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 18:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"79a77489cf9fb7c1ee3d25ead1aefca5\"",
@@ -14371,14 +14498,14 @@
       "etag": "W/\"1763283e5132ac875d3ec1a436d0d909\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b242341-a80\"",
-      "last_modified": "Thu, 17 Dec 2026 18:00:33 GMT"
+      "etag": "W/\"6b242a48-a81\"",
+      "last_modified": "Thu, 17 Dec 2026 18:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 18:01:08 GMT"
+      "last_modified": "Thu, 17 Dec 2026 18:27:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14388,6 +14515,6 @@
       "last_modified": "Thu, 17 Dec 2026 17:51:10 GMT"
     }
   },
-  "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T18:01:38.128102+00:00"
+  "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
+  "updated_utc": "2026-12-17T18:31:41.385878+00:00"
 }
