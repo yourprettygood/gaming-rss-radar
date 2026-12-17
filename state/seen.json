@@ -1,6 +1,30 @@
 {
   "seen": {
+    "83419dbe82cf4d8639dd": "2026-12-17T17:30:09+00:00",
+    "6ffc98dd569678410c4a": "2026-12-17T17:30:00+00:00",
+    "5298d85834e45047680a": "2026-12-17T17:29:50+00:00",
+    "935c0cc3ce73cff84277": "2026-12-17T17:28:37+00:00",
+    "64a642e4d9d4735015b7": "2026-12-17T17:28:28+00:00",
+    "ebb70b9e7ff9ca94299c": "2026-12-17T17:28:06+00:00",
+    "a55f5a72672acb5a1ab4": "2026-12-17T17:27:30+00:00",
+    "45015422e09f3b3809e1": "2026-12-17T17:27:19+00:00",
+    "34df637b16cde7aa4c91": "2026-12-17T17:25:01+00:00",
+    "21bf3c6f1f49aa59fd79": "2026-12-17T17:24:14+00:00",
+    "436261028c2991d65c21": "2026-12-17T17:23:35+00:00",
+    "e8d87112bdc78b677b28": "2026-12-17T17:20:12.311000+00:00",
+    "d3288c37cc17d4df47b5": "2026-12-17T17:14:10+00:00",
+    "3c775e5a38de93dd363e": "2026-12-17T17:11:45+00:00",
+    "447522a7a2974cd07b2f": "2026-12-17T17:11:04+00:00",
+    "d64ec68192e91cf1cb49": "2026-12-17T17:09:10+00:00",
+    "75b755a5b29ff2261eac": "2026-12-17T17:08:30+00:00",
+    "4574cfce1fcacfc727a8": "2026-12-17T17:08:05.041000+00:00",
+    "401fb07065e73b08cfd6": "2026-12-17T17:07:49+00:00",
+    "cce0cff63226463ed25c": "2026-12-17T17:03:34.578000+00:00",
+    "99d0dbc17b544b91114b": "2026-12-17T17:00:38+00:00",
+    "ce3fb71a00ddcfe55568": "2026-12-17T17:00:26+00:00",
     "d5bb5bed46ac52a75b8e": "2026-12-17T17:00:00+00:00",
+    "04f6f653d2915f17d29d": "2026-12-17T17:00:00+00:00",
+    "bb7a7762992760f362a9": "2026-12-17T17:00:00+00:00",
     "cd7916c199b383d99aba": "2026-12-17T16:59:47+00:00",
     "201038e19eafde5b195e": "2026-12-17T16:58:20+00:00",
     "36c2cf74e5ca814747d8": "2026-12-17T16:58:07+00:00",
@@ -21,6 +45,7 @@
     "7d3bb3d8b3e7f56167ee": "2026-12-17T16:25:14+00:00",
     "693c11e45455ff00614b": "2026-12-17T16:22:20+00:00",
     "4bdecd06652f52784942": "2026-12-17T16:20:34+00:00",
+    "ee9c7c89bf4e42afa3c6": "2026-12-17T16:18:19+00:00",
     "dd17ea1e90f5d5678865": "2026-12-17T16:15:32+00:00",
     "4c9152da7f747dd4ac84": "2026-12-17T16:14:33+00:00",
     "62fb914c488c047a08af": "2026-12-17T16:14:19+00:00",
@@ -67,6 +92,8 @@
     "0e562501fc7638f8daab": "2026-12-17T15:00:00+00:00",
     "f30c4bb7a470a403c684": "2026-12-17T15:00:00+00:00",
     "3df9ab9ebbd977b0ec39": "2026-12-17T14:59:35.835000+00:00",
+    "439675fa1c7f31f62499": "2026-12-17T14:57:01+00:00",
+    "92cdf9290b06a8e50c16": "2026-12-17T14:50:41+00:00",
     "7e0f57cf9cc56e9bc794": "2026-12-17T14:49:10+00:00",
     "3fe7c642690a49328c51": "2026-12-17T14:45:01+00:00",
     "8ec1277b7525c0e0b560": "2026-12-17T14:45:00+00:00",
@@ -202,6 +229,7 @@
     "6b5d60c4948b1cc23877": "2026-12-17T11:21:28+00:00",
     "1289321bf2c685d0a191": "2026-12-17T11:21:20+00:00",
     "ef8ed939e93ba6b58725": "2026-12-17T11:20:40+00:00",
+    "30e9350ddf76da1b28b4": "2026-12-17T11:20:39+00:00",
     "cbdf78aadc4c2b3aaef5": "2026-12-17T11:20:25+00:00",
     "e9541aa02828b28460df": "2026-12-17T11:15:00+00:00",
     "c7b501aa4b82c770dd41": "2026-12-17T11:10:53+00:00",
@@ -3585,18 +3613,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "nintendo-guidelines-crack-down-eslop",
-      "summary": "Nintendo new guidelines to crack down on low effort eSlop",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-14T17:30:56.950133+00:00"
-    },
-    {
-      "topic": "fnatic-sweeps-g2-valorant-home-ground",
-      "summary": "Fnatic sweeps G2 to win Valorant Home Ground",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-14T17:30:56.950133+00:00"
-    },
-    {
       "topic": "xbox-gta-6-achievement-ban-update",
       "summary": "Xbox players banned over GTA VI achievement profanity",
       "source": "RockstarINTEL",
@@ -4339,6 +4355,30 @@
       "sent_utc": "2026-12-17T17:02:04.282069+00:00",
       "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
       "tier": "HOT"
+    },
+    {
+      "topic": "the-game-awards-2026-record-205m-livestreams",
+      "summary": "The Game Awards 2026 hits 205 million global livestreams",
+      "source": "Bluesky: Shinobi602",
+      "sent_utc": "2026-12-17T17:32:26.495966+00:00",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4uyheftdk2a",
+      "tier": "HOT"
+    },
+    {
+      "topic": "mega-man-legends-remaster-collection-tease",
+      "summary": "Mega Man Legends remaster teased in 40th anniversary video",
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "sent_utc": "2026-12-17T17:32:26.495966+00:00",
+      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1yn7ywp/a_mega_man_legends_remaster_tease_may_have_been/",
+      "tier": "HOT"
+    },
+    {
+      "topic": "caves-of-qud-switch-2-free-upgrade-pack",
+      "summary": "Caves of Qud gets free Switch 2 performance update",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-17T17:32:26.495966+00:00",
+      "url": "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4350,114 +4390,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "6",
-        "best",
-        "cash",
-        "early",
-        "easy",
-        "explained",
-        "fast",
-        "gta",
-        "in",
-        "locations",
-        "making",
-        "money"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-15T17:04:03+00:00"
-    },
-    {
-      "tokens": [
-        "ai",
-        "aims",
-        "an",
-        "app",
-        "back",
-        "belfiore",
-        "exec",
-        "experimental",
-        "former",
-        "galileo",
-        "his",
-        "is"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-15T17:12:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "best",
-        "ending",
-        "endings",
-        "explained",
-        "gta",
-        "how",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-15T17:22:29+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "auto",
-        "grand",
-        "gta",
-        "how",
-        "in",
-        "theft",
-        "to",
-        "whistle"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-15T17:24:05+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "biker",
-        "code",
-        "gta",
-        "hideout",
-        "location",
-        "safe"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-15T17:27:33+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "4",
-        "cd",
-        "early",
-        "it",
-        "on",
-        "projekt",
-        "red",
-        "talk",
-        "to",
-        "too",
-        "witcher"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-15T17:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "emulator",
-        "gta",
-        "on",
-        "vi",
-        "working"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-15T17:31:07+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -12651,9 +12583,412 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "actually",
+        "because",
+        "final",
+        "getting",
+        "going",
+        "it",
+        "keep",
+        "not",
+        "stuff",
+        "survivors",
+        "throughout",
+        "to"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-17T09:48:30+00:00"
+    },
+    {
+      "tokens": [
+        "30",
+        "8",
+        "days",
+        "dlcs",
+        "eshop",
+        "gifting",
+        "in",
+        "is",
+        "limit"
+      ],
+      "source": "Reddit: r/NintendoSwitch2",
+      "first_seen_utc": "2026-12-17T11:20:39+00:00"
+    },
+    {
+      "tokens": [
+        "capcom",
+        "company",
+        "feat",
+        "forget",
+        "is",
+        "james",
+        "lucy",
+        "of",
+        "rockstar",
+        "year"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-17T14:50:41+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "1",
+        "deep",
+        "dive",
+        "ii",
+        "quest",
+        "titan"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-17T14:57:01+00:00"
+    },
+    {
+      "tokens": [
+        "be",
+        "capcom",
+        "collection",
+        "legends",
+        "man",
+        "mega",
+        "might",
+        "on",
+        "working"
+      ],
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "first_seen_utc": "2026-12-17T16:18:19+00:00"
+    },
+    {
+      "tokens": [
+        "7",
+        "clutch",
+        "driving",
+        "in",
+        "is",
+        "lane",
+        "on",
+        "open",
+        "own",
+        "preview",
+        "racer",
+        "ways"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "caves",
+        "free",
+        "of",
+        "qud",
+        "surprise",
+        "upgrade"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "dlc",
+        "gastronom",
+        "kletka"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-17T17:00:26+00:00"
+    },
+    {
+      "tokens": [
+        "final",
+        "jumanji",
+        "open",
+        "world"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-17T17:00:38+00:00"
+    },
+    {
+      "tokens": [
+        "app",
+        "com",
+        "membership",
+        "mobile",
+        "on",
+        "rewards",
+        "try",
+        "www",
+        "xfinity"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-17T17:03:34.578000+00:00"
+    },
+    {
+      "tokens": [
+        "11th",
+        "2",
+        "brokenlore",
+        "don",
+        "jan",
+        "on"
+      ],
+      "source": "Reddit: r/NintendoSwitch2",
+      "first_seen_utc": "2026-12-17T17:09:10+00:00"
+    },
+    {
+      "tokens": [
+        "000",
+        "089",
+        "1",
+        "12",
+        "17",
+        "2",
+        "3",
+        "as",
+        "drops",
+        "hotfix",
+        "on",
+        "payday"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-17T17:11:45+00:00"
+    },
+    {
+      "tokens": [
+        "40th",
+        "anniversary",
+        "in",
+        "legends",
+        "man",
+        "mega",
+        "shown",
+        "tease"
+      ],
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "first_seen_utc": "2026-12-17T17:14:10+00:00"
+    },
+    {
+      "tokens": [
+        "205",
+        "global",
+        "hit",
+        "livestreams",
+        "million",
+        "record"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-17T17:20:12.311000+00:00"
+    },
+    {
+      "tokens": [
+        "but",
+        "cheeks",
+        "clip",
+        "hit",
+        "races",
+        "sick",
+        "total"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:24:14+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "back",
+        "car",
+        "getting",
+        "gifted",
+        "indoors",
+        "inside",
+        "jason",
+        "lucia",
+        "right",
+        "switched",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:25:01+00:00"
+    },
+    {
+      "tokens": [
+        "aim",
+        "assist",
+        "close",
+        "free",
+        "getting",
+        "online",
+        "practice",
+        "range",
+        "ready"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:27:19+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "epic",
+        "is",
+        "my",
+        "mystery",
+        "sandrock",
+        "second",
+        "time"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-17T17:28:06+00:00"
+    },
+    {
+      "tokens": [
+        "back",
+        "come",
+        "later",
+        "ll",
+        "think",
+        "yea"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:28:28+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "duval",
+        "good",
+        "grand",
+        "jason",
+        "man",
+        "re",
+        "redemption",
+        "theft",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:28:37+00:00"
+    },
+    {
+      "tokens": [
+        "disappearing",
+        "items",
+        "keep",
+        "ultimate",
+        "wardrobe"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:29:50+00:00"
+    },
+    {
+      "tokens": [
+        "everything",
+        "heaven",
+        "know",
+        "need",
+        "special",
+        "stranger",
+        "than",
+        "to",
+        "you"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-17T17:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "cars",
+        "cutscene",
+        "during",
+        "funniest",
+        "in",
+        "my",
+        "teleported",
+        "way"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:30:09+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "the-game-awards-2026-record-205m-livestreams",
+      "title": "The Game Awards 2026 установили рекорд: 205 миллионов зрителей",
+      "source": "Bluesky: Shinobi602",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4uyheftdk2a",
+      "summary": "Церемония The Game Awards 2026 достигла исторического максимума, собрав 205 миллионов глобальных трансляций. Данные подтверждают статус шоу как крупнейшего игрового события года.",
+      "published_utc": "2026-12-17T17:32:26.495966+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 13,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "mega-man-legends-remaster-collection-tease",
+      "title": "Слух: Capcom намекнула на ремастер Mega Man Legends",
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1yn7ywp/a_mega_man_legends_remaster_tease_may_have_been/",
+      "summary": "В видео к 40-летию Mega Man фанаты заметили обновленные текстуры и новый скайбокс в Mega Man Legends 1. Облака в ролике выглядят реалистичнее и не вращаются вместе с камерой, что невозможно в оригинальных версиях для PS1, N64, PC и PSP.",
+      "published_utc": "2026-12-17T17:32:26.495966+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 3.6
+      },
+      "verification_ru": "🔎 Первоисточник: Rockman Corner / Reddit (r/GamingLeaksAndRumours)"
+    },
+    {
+      "id": "caves-of-qud-switch-2-free-upgrade-pack",
+      "title": "Caves of Qud получит бесплатный апгрейд для Switch 2",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
+      "summary": "Kitfox Games выпустила бесплатное обновление для Switch 2 в Америке (в Европе — в начале 2027 года), добавляющее поддержку мыши и улучшенную производительность. Отдельного цифрового порта не будет, но Lost in Cult открыла предзаказы на физическое издание за £34.99 и £59.99 с доставкой в Q1/Q2 2027.",
+      "published_utc": "2026-12-17T17:32:26.495966+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "4574cfce1fcacfc727a8",
+      "title": "PS5 \"is doing very well right now\", and Sony is in no rush to push a new generation, says Sony CEO Hiroki Totoki talking with Mizuho Securit",
+      "source": "Bluesky: Shinobi602",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4uxrot4uk2h",
+      "summary": "PS5 \"is doing very well right now\", and Sony is in no rush to push a new generation, says Sony CEO Hiroki Totoki talking with Mizuho Securities\n\n➡️ www.irwebmeeting.com/sony/vod/202...\n\n#PS5\n[Bluesky engagement: 29 likes, 6 reposts, 2 replies]",
+      "published_utc": "2026-12-17T17:08:05.041000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 29,
+        "reposts": 6,
+        "replies": 2
+      }
+    },
+    {
+      "id": "cce0cff63226463ed25c",
+      "title": "On Xfinity Rewards (try on mobile app): www.xfinity.com/membership",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4uxjmvbt22w",
+      "summary": "On Xfinity Rewards (try on mobile app): www.xfinity.com/membership\n\n-$10 Chipotle gift Card\n-$10 off movie ticket for Mr. Irrelevant\n[Bluesky engagement: 4 likes, 0 reposts, 1 replies]",
+      "published_utc": "2026-12-17T17:03:34.578000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 1
+      }
+    },
     {
       "id": "digital-foundry-nintendo-switch-2-ndsr-upscaler",
       "title": "Digital Foundry раскрыли секрет апскейлера NDSR для Nintendo Switch 2",
@@ -12745,18 +13080,6 @@
       "engagement": {}
     },
     {
-      "id": "2a5f7e678b8f6c89ebb8",
-      "title": "I Turned an AI Workstation Into a SteamOS Console With 192GB of RAM!",
-      "source": "YouTube: The Game Awards",
-      "url": "https://www.youtube.com/watch?v=ItvMCGTWt9w",
-      "summary": "Can a mini PC run Cyberpunk 2077 at 1440p Ultra without a dedicated graphics card? I installed SteamOS on the Beelink GTR9 Pro to find out!\nLearn More Here:\nBuy Beelink On Amzon:\nThis little PC packs AMD’s Ryzen AI Max+ PRO 495 with 16 Zen 5 cores, 32 threads, and Radeon 8065S integrated graphics. Out of the massive 192GB of unified memory, I allocated 160GB to the iGPU in the BIOS!\nIn this video, we check out SteamO",
-      "published_utc": "2026-12-17T16:30:39+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "stalker-shadow-of-chernobyl-path-tracing-mod",
       "title": "S.T.A.L.K.E.R. с RTX: вышел мод X-Ray DXR с полноценным Path Tracing",
       "source": "DSOGaming",
@@ -12812,22 +13135,6 @@
         "velocity": 2.3
       },
       "verification_ru": "🔎 Первоисточник: Windows Latest"
-    },
-    {
-      "id": "e65131c101160c78d51f",
-      "title": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced www.gematsu.com/2026/12/disg...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4urfsxyx22v",
-      "summary": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced www.gematsu.com/2026/12/disg...\n[Bluesky engagement: 2 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-17T15:14:04.277000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 2,
-        "reposts": 0,
-        "replies": 0
-      }
     },
     {
       "id": "8be587e2def3e287dad5",
@@ -13027,22 +13334,6 @@
       }
     },
     {
-      "id": "fb0831a1427cce5e9f15",
-      "title": "Toxic Crusaders launches April 1, 2027 www.gematsu.com/2026/12/toxi...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4unbq776c25",
-      "summary": "Toxic Crusaders launches April 1, 2027 www.gematsu.com/2026/12/toxi...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-17T14:00:12.126000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
       "id": "gigabyte-aorus-master-intel-nova-lake-laptop-ces-2027",
       "title": "GIGABYTE тизерит ультратонкий ноутбук AORUS MASTER на базе Intel Nova Lake",
       "source": "VideoCardz",
@@ -13123,22 +13414,6 @@
         "velocity": 4.0
       },
       "verification_ru": "🔎 Первоисточник: Inven Global"
-    },
-    {
-      "id": "f5d1c190b3df4bab4bd7",
-      "title": "Fate/EXTRA Record characters trailer - Tohsaka Faction www.gematsu.com/2026/12/fate...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4ujtx2ees25",
-      "summary": "Fate/EXTRA Record characters trailer - Tohsaka Faction www.gematsu.com/2026/12/fate...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-17T12:58:48.391000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 1,
-        "reposts": 0,
-        "replies": 0
-      }
     },
     {
       "id": "ea-2k-remove-denuvo-star-wars-midnight-suns",
@@ -13438,22 +13713,6 @@
       "engagement": {
         "likes": 2,
         "reposts": 4,
-        "replies": 0
-      }
-    },
-    {
-      "id": "f5e4bff4d94f8ec430c6",
-      "title": "Anime Rilakkuma Goyururi Chara Cross announced for Switch 2, Switch www.gematsu.com/2026/12/anim...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4thwyjhw225",
-      "summary": "Anime Rilakkuma Goyururi Chara Cross announced for Switch 2, Switch www.gematsu.com/2026/12/anim...\n[Bluesky engagement: 2 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-17T02:52:03.375000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 2,
-        "reposts": 0,
         "replies": 0
       }
     },
@@ -13815,15 +14074,15 @@
       "etag": "\"a68707918ce9b54eaa6d951155cf69a4\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"2ba276cb0920acca656837ad199a4995\"",
-      "last_modified": "Thu, 17 Dec 2026 17:00:00 GMT"
+      "etag": "W/\"16bf62cd12bfc2cdb4cf01fc512e4316\"",
+      "last_modified": "Thu, 17 Dec 2026 17:30:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"de08adb6b23757e2597d843687142861\"",
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 16:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 17:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"79a77489cf9fb7c1ee3d25ead1aefca5\"",
@@ -13837,14 +14096,14 @@
       "etag": "W/\"1763283e5132ac875d3ec1a436d0d909\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b241531-a80\"",
-      "last_modified": "Thu, 17 Dec 2026 17:00:33 GMT"
+      "etag": "W/\"6b241c39-a81\"",
+      "last_modified": "Thu, 17 Dec 2026 17:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Thu, 17 Dec 2026 14:00:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 16:58:47 GMT"
+      "last_modified": "Thu, 17 Dec 2026 17:28:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -13855,5 +14114,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T17:02:04.797697+00:00"
+  "updated_utc": "2026-12-17T17:32:27.103817+00:00"
 }
