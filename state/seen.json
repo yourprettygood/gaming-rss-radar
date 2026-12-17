@@ -1,5 +1,8 @@
 {
   "seen": {
+    "eafd363a4b9fd30558db": "2026-12-17T22:36:43+00:00",
+    "a63b3fb9f2fc0d48fa56": "2026-12-17T22:34:46.598000+00:00",
+    "5dd057feb50bae926f06": "2026-12-17T22:31:15.119000+00:00",
     "191563c8c244048c01c4": "2026-12-17T21:58:43+00:00",
     "4990c1dc562e52d30986": "2026-12-17T21:53:28+00:00",
     "85378127bb4098b391eb": "2026-12-17T21:41:59.692000+00:00",
@@ -4493,6 +4496,14 @@
       "sent_utc": "2026-12-17T21:32:16.747969+00:00",
       "url": "https://www.dsogaming.com/news/dune-2-gets-an-amazing-3d-fan-remake-available-now/",
       "tier": "HOT"
+    },
+    {
+      "topic": "paradox-interactive-mandatory-generative-ai-development",
+      "summary": "Paradox makes generative AI mandatory for internal development",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-17T23:01:25.854725+00:00",
+      "url": "https://insider-gaming.com/paradox-makes-generative-ai-mandatory/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4504,32 +4515,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "available",
-        "com",
-        "is",
-        "replay",
-        "steampowered",
-        "store"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-15T22:50:00+00:00"
-    },
-    {
-      "tokens": [
-        "50",
-        "back",
-        "bundle",
-        "charities",
-        "give",
-        "helped",
-        "riot",
-        "valorant"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-15T22:58:45+00:00"
-    },
     {
       "tokens": [
         "1",
@@ -6009,17 +5994,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-16T17:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "exodus",
-        "returns",
-        "salt",
-        "tide",
-        "until"
-      ],
-      "source": "Reddit: r/PS5",
-      "first_seen_utc": "2026-12-15T22:53:49+00:00"
     },
     {
       "tokens": [
@@ -11583,21 +11557,6 @@
     {
       "tokens": [
         "2",
-        "course",
-        "crash",
-        "egyptian",
-        "in",
-        "nile",
-        "of",
-        "tactics",
-        "warriors"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-15T23:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
         "hunter",
         "mountains",
         "of",
@@ -13568,9 +13527,96 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-17T21:53:28+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "dispatch",
+        "finally",
+        "getting",
+        "is",
+        "on",
+        "uncensored"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-17T22:31:15.119000+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "americas",
+        "australia",
+        "dispatch",
+        "europe",
+        "holidays",
+        "sometime",
+        "uncensored",
+        "zealand"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-17T22:34:46.598000+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "claimed",
+        "development",
+        "forcing",
+        "generative",
+        "it",
+        "paradox"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T22:36:43+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "paradox-interactive-mandatory-generative-ai-development",
+      "title": "Paradox Interactive сделала генеративный ИИ обязательным для разработчиков",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/paradox-makes-generative-ai-mandatory/",
+      "summary": "В ходе внутреннего собрания издательства Paradox Interactive сотрудникам объявили, что использование генеративного ИИ теперь является обязательным корпоративным направлением, а не личным выбором. Глава отдела данных и аналитики Серж де Госсон де Варенн предупредил персонал о «последствиях» в случае несоблюдения новых правил. Ранее упоминания об использовании ИИ уже замечали на страницах игр вроде Crusader Kings 3 и S",
+      "published_utc": "2026-12-17T23:01:25.854725+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: Insider Gaming"
+    },
+    {
+      "id": "a63b3fb9f2fc0d48fa56",
+      "title": "Dispatch uncensored for Switch/Switch 2 coming sometime after the holidays (Americas, Europe, Australia, and New Zealand)",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4vjzud6es2w",
+      "summary": "Dispatch uncensored for Switch/Switch 2 coming sometime after the holidays (Americas, Europe, Australia, and New Zealand)\n[Bluesky engagement: 149 likes, 29 reposts, 5 replies]",
+      "published_utc": "2026-12-17T22:34:46.598000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 149,
+        "reposts": 29,
+        "replies": 5
+      }
+    },
+    {
+      "id": "5dd057feb50bae926f06",
+      "title": "Dispatch is finally getting uncensored on Nintendo Switch 1 and 2",
+      "source": "Bluesky: Shinobi602",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4vjtkndw22o",
+      "summary": "Dispatch is finally getting uncensored on Nintendo Switch 1 and 2\n\n➡️ www.reddit.com/r/DispatchAd...\n\n#Dispatch #NintendoSwitch #Switch2\n[Bluesky engagement: 23 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-17T22:31:15.119000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 23,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
     {
       "id": "4990c1dc562e52d30986",
       "title": "Best GTA 6 Mods on PS5, XBOX & PC",
@@ -14598,28 +14644,11 @@
         "reposts": 2,
         "replies": 0
       }
-    },
-    {
-      "id": "mega-man-dual-override-release-date",
-      "title": "Анонсирована дата выхода Mega Man: Dual Override",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4sycdugls25",
-      "summary": "Новая игра Mega Man: Dual Override официально выйдет 23 апреля 2027 года. Информацию об этом распространило издание Gematsu со ссылкой на анонс.",
-      "published_utc": "2026-12-16T22:31:50.823290+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 34,
-        "reposts": 18,
-        "replies": 0
-      },
-      "verification_ru": "Подтверждено Gematsu"
     }
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"c50c196bcfa57a2d730fbcc776e4dbee\""
+      "etag": "\"f5762a28e5361a82feeb817e0a319f93\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"1cab2698927c35ef2b1c0b5030038537\"",
@@ -14630,28 +14659,28 @@
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 22:28:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 22:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ff99044cdc20a1e7ceedc242de3a79c0\"",
       "last_modified": "Thu, 17 Dec 2026 18:57:36 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"f18a9fe4d52f77504044746fe02fbd7f\"",
-      "last_modified": "Thu, 17 Dec 2026 21:55:24 GMT"
+      "etag": "W/\"b4d90000de611bec6713ce1d864dea51\"",
+      "last_modified": "Thu, 17 Dec 2026 22:38:31 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b246288-a80\"",
-      "last_modified": "Thu, 17 Dec 2026 22:30:32 GMT"
+      "etag": "W/\"6b246990-a80\"",
+      "last_modified": "Thu, 17 Dec 2026 23:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 22:30:49 GMT"
+      "last_modified": "Thu, 17 Dec 2026 23:01:01 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14662,5 +14691,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-17T22:31:02.281915+00:00"
+  "updated_utc": "2026-12-17T23:01:26.296094+00:00"
 }
