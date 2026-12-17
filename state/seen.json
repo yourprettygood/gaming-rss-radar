@@ -1,5 +1,13 @@
 {
   "seen": {
+    "0e562501fc7638f8daab": "2026-12-17T15:00:00+00:00",
+    "3df9ab9ebbd977b0ec39": "2026-12-17T14:59:35.835000+00:00",
+    "7e0f57cf9cc56e9bc794": "2026-12-17T14:49:10+00:00",
+    "3fe7c642690a49328c51": "2026-12-17T14:45:01+00:00",
+    "8ec1277b7525c0e0b560": "2026-12-17T14:45:00+00:00",
+    "ad44b0d6bb9dc6b6d51d": "2026-12-17T14:36:54+00:00",
+    "e60927061c369eaaaca1": "2026-12-17T14:30:33+00:00",
+    "77ddb179f730bd170377": "2026-12-17T14:30:00+00:00",
     "58737b48c3d7dcbfdd3e": "2026-12-17T14:29:34.571000+00:00",
     "9b18892532496a4b0562": "2026-12-17T14:29:09+00:00",
     "9ed23a185f8f70dccc2f": "2026-12-17T14:26:53+00:00",
@@ -3506,30 +3514,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "52fe2bfaae8dc8ed9b93",
-      "summary": "The Invincible now available for Switch https://www.gematsu.com/2026/12/the-invincible-now",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-14T15:01:12.387642+00:00"
-    },
-    {
-      "topic": "c3a2efbf1638d4ce9cc7",
-      "summary": "Free holiday movie via Microsoft Rewards (requires using Bing once a day for 5 days) https",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-14T15:01:12.387642+00:00"
-    },
-    {
-      "topic": "842ceff9425f9a1ac8e9",
-      "summary": "Divinity gameplay reveal set for PAX East 2027 https://www.gematsu.com/2026/12/divinity-ga",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-14T15:01:12.387642+00:00"
-    },
-    {
-      "topic": "d2a6d95f9e5c028e84c9",
-      "summary": "They Are Here: Alien Abduction Horror launches February 4, 2027 https://www.gematsu.com/20",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-14T15:01:12.387642+00:00"
-    },
-    {
       "topic": "witcher-4-geralt-not-playable",
       "summary": "Geralt of Rivia is not playable in Witcher 4",
       "source": "Insider Gaming",
@@ -4233,133 +4217,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "10th",
-        "anniversary",
-        "flat",
-        "human",
-        "viking"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-15T14:45:27+00:00"
-    },
-    {
-      "tokens": [
-        "007",
-        "amazon",
-        "free",
-        "is",
-        "light",
-        "luna",
-        "on",
-        "prime",
-        "stream",
-        "subscribers",
-        "to"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-15T14:47:58+00:00"
-    },
-    {
-      "tokens": [
-        "available",
-        "brawler",
-        "crushed",
-        "nuts",
-        "one",
-        "party",
-        "robot"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-15T14:49:00+00:00"
-    },
-    {
-      "tokens": [
-        "ensure",
-        "experience",
-        "fun",
-        "holiday",
-        "how",
-        "kids",
-        "on",
-        "safe",
-        "season",
-        "to",
-        "welcoming"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-15T15:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "15",
-        "balancing",
-        "fixes",
-        "on",
-        "operator",
-        "rainbow",
-        "released",
-        "siege",
-        "six",
-        "update",
-        "y11s4"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-15T14:58:59+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "extra",
-        "plus",
-        "ps",
-        "removals"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-15T15:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "fixed",
-        "improved",
-        "less",
-        "modders",
-        "oblivion",
-        "perf",
-        "remastered",
-        "stutter"
-      ],
-      "source": "YouTube: Digital Foundry",
-      "first_seen_utc": "2026-12-15T15:00:21+00:00"
-    },
-    {
-      "tokens": [
-        "arisen",
-        "force",
-        "vonimir"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-15T15:00:25+00:00"
-    },
-    {
-      "tokens": [
-        "16",
-        "2",
-        "4gb",
-        "android",
-        "appears",
-        "code",
-        "in",
-        "nvidia",
-        "ram",
-        "shield",
-        "youtube"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-15T15:00:44+00:00"
-    },
     {
       "tokens": [
         "18",
@@ -12031,6 +11888,98 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-17T14:29:34.571000+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "course",
+        "crash",
+        "egyptian",
+        "in",
+        "nile",
+        "of",
+        "tactics",
+        "warriors"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-15T23:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "hunter",
+        "mountains",
+        "of",
+        "sampurna",
+        "way"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-17T14:30:33+00:00"
+    },
+    {
+      "tokens": [
+        "charts",
+        "gold",
+        "japanese",
+        "layton",
+        "medal",
+        "professor",
+        "steams",
+        "to",
+        "way"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-17T14:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "beyond",
+        "carx",
+        "limits",
+        "street",
+        "update"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-17T14:45:01+00:00"
+    },
+    {
+      "tokens": [
+        "changes",
+        "date",
+        "forever",
+        "hardcore",
+        "mode",
+        "start",
+        "times",
+        "wow"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T14:49:10+00:00"
+    },
+    {
+      "tokens": [
+        "file",
+        "find",
+        "map",
+        "on",
+        "region",
+        "subscriber"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-17T14:59:35.835000+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "buy",
+        "digital",
+        "gift",
+        "holiday",
+        "how",
+        "to"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-17T15:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -13224,36 +13173,36 @@
       "etag": "\"a68707918ce9b54eaa6d951155cf69a4\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"426389f04a682b452eeeb40fdb11f516\"",
-      "last_modified": "Thu, 17 Dec 2026 02:51:13 GMT"
+      "etag": "W/\"3c499dd2627eadfdf7372414a85efc61\"",
+      "last_modified": "Thu, 17 Dec 2026 15:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"de08adb6b23757e2597d843687142861\"",
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 14:30:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 15:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"2951ef968955b1c9e284dcb1d37851b9\"",
-      "last_modified": "Thu, 17 Dec 2026 14:24:25 GMT"
+      "etag": "\"0fb4022ead913cde2a2befbe558d955b\"",
+      "last_modified": "Thu, 17 Dec 2026 14:49:55 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"3bf6bf57fdb0d08bc9dd84eae438b827\"",
-      "last_modified": "Thu, 17 Dec 2026 14:07:54 GMT"
+      "etag": "W/\"acd9030c7c6e71fc8b28185b5c4f6c3c\"",
+      "last_modified": "Thu, 17 Dec 2026 14:58:24 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"33e4f22056426166b54b824c0ecb5127\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b23f20a-9b1\"",
-      "last_modified": "Thu, 17 Dec 2026 14:30:34 GMT"
+      "etag": "W/\"6b23f913-9b1\"",
+      "last_modified": "Thu, 17 Dec 2026 15:00:35 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 14:00:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 14:27:43 GMT"
+      "last_modified": "Thu, 17 Dec 2026 15:00:59 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -13264,5 +13213,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T14:32:03.171334+00:00"
+  "updated_utc": "2026-12-17T15:02:05.242929+00:00"
 }
