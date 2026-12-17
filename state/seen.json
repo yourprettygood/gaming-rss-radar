@@ -1,5 +1,20 @@
 {
   "seen": {
+    "0af50ce0e10680b33f3b": "2026-12-17T05:30:24+00:00",
+    "9a4562cfa864f34623ee": "2026-12-17T05:25:15+00:00",
+    "9ac5c0a546efa398982c": "2026-12-17T05:24:57+00:00",
+    "f206dd80dc34724c58f0": "2026-12-17T05:23:11+00:00",
+    "276293dc618787d37bb7": "2026-12-17T05:20:46+00:00",
+    "b7cc2d49481a9a109576": "2026-12-17T05:20:20+00:00",
+    "20c53a58f0f92b8085dc": "2026-12-17T05:20:01+00:00",
+    "dc5833b54eb27eed23ed": "2026-12-17T05:19:21+00:00",
+    "28c737da51d648294a49": "2026-12-17T05:15:18+00:00",
+    "3c1b861bf3f3edfc7df5": "2026-12-17T05:12:05.415000+00:00",
+    "96a1b01a9e55a52c31ec": "2026-12-17T05:06:27.081000+00:00",
+    "5fb6cd6578c92c1d5b86": "2026-12-17T05:04:02.870000+00:00",
+    "4be39620083208e0edab": "2026-12-17T05:03:37.752000+00:00",
+    "2d7fc84c910a5a78f4f6": "2026-12-17T05:01:32+00:00",
+    "88d60a8fba3a3b3ac48d": "2026-12-17T05:00:11+00:00",
     "fb9185e4eae81a6a3af2": "2026-12-17T04:59:40+00:00",
     "ecb681845f06b8959f60": "2026-12-17T04:58:40+00:00",
     "b96e57c22feaf8d98c70": "2026-12-17T04:56:48+00:00",
@@ -10164,9 +10179,319 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T04:59:40+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "beyond",
+        "heroes",
+        "horizon",
+        "ii",
+        "legend",
+        "of",
+        "trails"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T05:00:11+00:00"
+    },
+    {
+      "tokens": [
+        "3rd",
+        "heroes",
+        "in",
+        "legend",
+        "of",
+        "remakes",
+        "sky",
+        "trails",
+        "zero"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T05:01:32+00:00"
+    },
+    {
+      "tokens": [
+        "bear",
+        "necessities"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:19:21+00:00"
+    },
+    {
+      "tokens": [
+        "better",
+        "dislike",
+        "done",
+        "endings",
+        "feel",
+        "really",
+        "they",
+        "ve"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:20:01+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "glitchy",
+        "global",
+        "goliath",
+        "hell",
+        "is",
+        "roof"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:20:20+00:00"
+    },
+    {
+      "tokens": [
+        "lux",
+        "on",
+        "phone",
+        "puzzle",
+        "stuck",
+        "tenebrae"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:20:46+00:00"
+    },
+    {
+      "tokens": [
+        "be",
+        "gta",
+        "next",
+        "think",
+        "where"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:23:11+00:00"
+    },
+    {
+      "tokens": [
+        "date",
+        "funny",
+        "golf",
+        "moment"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:24:57+00:00"
+    },
+    {
+      "tokens": [
+        "30k",
+        "earn",
+        "or",
+        "spend"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:25:15+00:00"
+    },
+    {
+      "tokens": [
+        "can",
+        "groceries",
+        "in",
+        "kitchen",
+        "leave"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:30:24+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "0af50ce0e10680b33f3b",
+      "title": "Can’t leave groceries in the Kitchen (Xbox)",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymuw8t/cant_leave_groceries_in_the_kitchen_xbox/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nAs the title says, I’m currently doing Lucia’s errands before she gets out of jail. Want for the groceries but now I can’t get rid of them. Can’t leave them in the trunk of my car and I can’t leave them in the kitchen. Doing some research it says that a cutscene should be triggered once you enter the kitchen, but nothing happens. Has anyone encountered a similar p",
+      "published_utc": "2026-12-17T05:30:24+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "9a4562cfa864f34623ee",
+      "title": "Spend 30k or earn 30k",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymut4y/spend_30k_or_earn_30k/",
+      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]\nFound the royal ruby emerus and I’m having trouble deciding if I wanna register it for 30k or sell it for 30k. Looks amazing but has no trunk space.",
+      "published_utc": "2026-12-17T05:25:15+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "9ac5c0a546efa398982c",
+      "title": "Funny Moment - Golf Date",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymusxe/funny_moment_golf_date/",
+      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 1 upvotes, 0 comments, 4.0/hr]\nSry, Looooo x)",
+      "published_utc": "2026-12-17T05:24:57+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "f206dd80dc34724c58f0",
+      "title": "Where y’all think the next gta should be?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymurwl/where_yall_think_the_next_gta_should_be/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T05:23:11+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "276293dc618787d37bb7",
+      "title": "Stuck On Phone Puzzle (Tenebrae Lux)",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymuqd6/stuck_on_phone_puzzle_tenebrae_lux/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nI can't for the life of me figure out how to progress or what to do with the numbers I've been given, what order etc.\nThese are my notes (spoilered):\n>!Oct 11 - phone rung 4 times instead of 6\nOct 14 - recording says 1924 instead of 1926\nOct 20 - slow music, 33 rpm\nOct 23 - 42 the protocol code was unredacted\nOct 27 - xiii instead of viii\nOct 30 - clock lo",
+      "published_utc": "2026-12-17T05:20:46+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "b7cc2d49481a9a109576",
+      "title": "Goliath Global roof is glitchy as hell",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymuq30/goliath_global_roof_is_glitchy_as_hell/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nThis is the second time this happened to me. First time was moments before and my bike glitched through the roof forcing me to respawn it",
+      "published_utc": "2026-12-17T05:20:20+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "20c53a58f0f92b8085dc",
+      "title": "I really dislike the endings. I feel they could’ve done better.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymupvn/i_really_dislike_the_endings_i_feel_they_couldve/",
+      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nI don’t see why we couldn’t have a small part of the map up north open up and be a small neighbourhood or street in LC , or a fast travel option even to a neighbourhood. Lucia’s mother could live with them and watches Tomas, allowing us to still go off as Jason and Lucia and do exactly what they did in the end of rdr2 where there’s still a logica",
+      "published_utc": "2026-12-17T05:20:01+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "dc5833b54eb27eed23ed",
+      "title": "Here's your Bear-necessities!",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymupfn/heres_your_bearnecessities/",
+      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T05:19:21+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "3c1b861bf3f3edfc7df5",
+      "title": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced www.gematsu.com/2026/12/the-...",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4tprfdiz22p",
+      "summary": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced www.gematsu.com/2026/12/the-...\n[Bluesky engagement: 94 likes, 25 reposts, 4 replies]",
+      "published_utc": "2026-12-17T05:12:05.415000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 94,
+        "reposts": 25,
+        "replies": 4
+      }
+    },
+    {
+      "id": "96a1b01a9e55a52c31ec",
+      "title": "The Legend of Heroes: Trails beyond the Horizon II announced for PS5, Switch 2, and PC (releasing 2027 in Japan) www.gematsu.com/2026/12/the",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4tphcoask2p",
+      "summary": "The Legend of Heroes: Trails beyond the Horizon II announced for PS5, Switch 2, and PC (releasing 2027 in Japan) www.gematsu.com/2026/12/the-...\n[Bluesky engagement: 67 likes, 24 reposts, 0 replies]",
+      "published_utc": "2026-12-17T05:06:27.081000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 67,
+        "reposts": 24,
+        "replies": 0
+      }
+    },
+    {
+      "id": "5fb6cd6578c92c1d5b86",
+      "title": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced www.gematsu.com/2026/12/the-...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4tpcz5bqs25",
+      "summary": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced www.gematsu.com/2026/12/the-...\n[Bluesky engagement: 52 likes, 32 reposts, 2 replies]",
+      "published_utc": "2026-12-17T05:04:02.870000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 52,
+        "reposts": 32,
+        "replies": 2
+      }
+    },
+    {
+      "id": "4be39620083208e0edab",
+      "title": "The Legend of Heroes: Trails beyond the Horizon II announced for PS5, Switch 2, and PC www.gematsu.com/2026/12/the-...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4tpcb6sfs25",
+      "summary": "The Legend of Heroes: Trails beyond the Horizon II announced for PS5, Switch 2, and PC www.gematsu.com/2026/12/the-...\n[Bluesky engagement: 29 likes, 23 reposts, 0 replies]",
+      "published_utc": "2026-12-17T05:03:37.752000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 29,
+        "reposts": 23,
+        "replies": 0
+      }
+    },
     {
       "id": "fb9185e4eae81a6a3af2",
       "title": "Details: Weather changes how dark the sky looks at night",
@@ -10574,198 +10899,6 @@
       "url": "https://www.reddit.com/r/GTA6/comments/1ymsp8e/when_you_gotta_go_you_gotta_go/",
       "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nJason was really in a hurry here 😔",
       "published_utc": "2026-12-17T03:28:50+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "65fe54295d27a921a2a7",
-      "title": "Did you know you can find Scoop Containers in the middle of the Ocean?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymsow7/did_you_know_you_can_find_scoop_containers_in_the/",
-      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]\nIam the Captain now.",
-      "published_utc": "2026-12-17T03:28:18+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "ca60761c4a35e195b70f",
-      "title": "Can you get this hairstyle? I don’t see it in any posts about Lucia’s hair",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymsmjt/can_you_get_this_hairstyle_i_dont_see_it_in_any/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nSorry for the bad picture",
-      "published_utc": "2026-12-17T03:24:37+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "c46107f9b1341cbff330",
-      "title": "I was pissed at his death. How did y'all kill Cisco after this?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymsm5y/i_was_pissed_at_his_death_how_did_yall_kill_cisco/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI got upset when Karim died, so I made sure to paralyze Francisco and crush him under the truck",
-      "published_utc": "2026-12-17T03:24:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "57a56e0b84ac7afe531e",
-      "title": "The GTA 6 System is a sore loser when it wants you to fail, I just got away from the police after stealing the nightblade for Moses, and I make one slight bit of contact with the p",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymsljh/the_gta_6_system_is_a_sore_loser_when_it_wants/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nThe GTA 6 System is a sore loser when it wants you to fail, I just got away from the police after stealing the nightblade for Moses, and I make one slight bit of contact with the pole and it kills me",
-      "published_utc": "2026-12-17T03:23:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "15b2ac8b520d9bff1027",
-      "title": "Unregistered, unsold firebug has never respawned",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymslfc/unregistered_unsold_firebug_has_never_respawned/",
-      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nSo one of the first things I did when I got to chapter was steal the firebug. I put it in my garage and I left it there for about a human week (so many many in game days) And then I decided that I would rather get it later when I had more garage space and more money and so I took it out on the road and got into a car wreck and it was flipped over and I left it on ",
-      "published_utc": "2026-12-17T03:22:50+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "098f2dfbd44cd2240d2d",
-      "title": "Most difficult play style?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymsl4k/most_difficult_play_style/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI imagine it’s professional or irredeemable? I know this game isn’t really focused around difficulty, but wanna make the most challenge I can out of it. Which criminal style do you think makes the game the most difficult?",
-      "published_utc": "2026-12-17T03:22:23+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "b413dba58a3c533360bf",
-      "title": "Am I the only one with fatty Jason and muscle mommy Lucia? Most people do the other way around",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yms5w2/am_i_the_only_one_with_fatty_jason_and_muscle/",
-      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T03:00:24+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "a9e0d94b84ec1cb64a39",
-      "title": "Is this a reference to anything?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yms5lm/is_this_a_reference_to_anything/",
-      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]\nFound this Phoenix in a random warehouse. Had to sneak around and get a code from a bulletin board. Wondering if its from something i haven’t seen.",
-      "published_utc": "2026-12-17T03:00:01+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "279659b82d68dc626484",
-      "title": "The game allows you to save certain outfits under certain names, one of which being “Workout Gear”.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yms480/the_game_allows_you_to_save_certain_outfits_under/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nEverytime I go to a gym I have to either change at a safe house or out of the trunk of my car, because whenever I get changed in the gym locker room, it always puts me in the “default” workout outfit. Is there a way to set it so that I can change into my customised workout outfit in the locker room?",
-      "published_utc": "2026-12-17T02:57:52+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "2b166a73e4f789edc6aa",
-      "title": "Naughty Gnome",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yms337/naughty_gnome/",
-      "summary": "[Flair: Debunking | 1 upvotes, 0 comments, 4.0/hr]\ncan’t find anything online. if our hitboxes collided why would it move that way? then returned 10 minutes later and the gnomes gone? at the wreck of the meerwunder.",
-      "published_utc": "2026-12-17T02:56:11+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "c1c5c8877fb97981ac5c",
-      "title": "600 hours in and im still in 2002",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yms2sw/600_hours_in_and_im_still_in_2002/",
-      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T02:55:47+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "b50189887a83972d2d62",
-      "title": "Story DLC is a no-brainer",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yms1ez/story_dlc_is_a_nobrainer/",
-      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 1 upvotes, 0 comments, 4.0/hr]\nI know it's been discussed to death, but after the reveal of sideways DLC and such I think that Raúl is a no brainer for an EFLC style story expansion. It could be to VI what TBOGT was to IV, with a more out there, lighthearted sort of vibe.\nAs much as I love J&L it'd be cool to go back to one playable protagonist, who is actually doing crime and robberies",
-      "published_utc": "2026-12-17T02:53:48+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": true,
@@ -11445,11 +11578,11 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 04:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 05:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"843f01a3cc27df6b268d71f0c96b8880\"",
-      "last_modified": "Thu, 17 Dec 2026 04:21:28 GMT"
+      "etag": "\"243d02113cde7e7e2cc3248e115feb29\"",
+      "last_modified": "Thu, 17 Dec 2026 05:24:04 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"76cdb805a64f655b147860edb545c711\"",
@@ -11459,14 +11592,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b236c71-9c6\"",
-      "last_modified": "Thu, 17 Dec 2026 05:00:33 GMT"
+      "etag": "W/\"6b23724d-9c7\"",
+      "last_modified": "Thu, 17 Dec 2026 05:25:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 05:01:06 GMT"
+      "last_modified": "Thu, 17 Dec 2026 05:30:45 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -11477,5 +11610,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T05:02:04.670795+00:00"
+  "updated_utc": "2026-12-17T05:31:13.994051+00:00"
 }
