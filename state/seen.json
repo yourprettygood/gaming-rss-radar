@@ -1,11 +1,22 @@
 {
   "seen": {
+    "b413dba58a3c533360bf": "2026-12-17T03:00:24+00:00",
+    "a9e0d94b84ec1cb64a39": "2026-12-17T03:00:01+00:00",
+    "279659b82d68dc626484": "2026-12-17T02:57:52+00:00",
+    "2b166a73e4f789edc6aa": "2026-12-17T02:56:11+00:00",
+    "c1c5c8877fb97981ac5c": "2026-12-17T02:55:47+00:00",
+    "b50189887a83972d2d62": "2026-12-17T02:53:48+00:00",
+    "f5e4bff4d94f8ec430c6": "2026-12-17T02:52:03.375000+00:00",
+    "283335f02b7beb76a284": "2026-12-17T02:51:49+00:00",
+    "c8f7e612e7256c2d5625": "2026-12-17T02:51:03+00:00",
+    "cd888effc9a01c2cdc24": "2026-12-17T02:50:57+00:00",
     "2f98898e71a0715d9875": "2026-12-17T02:30:40+00:00",
     "5d229f46fc6969f16bef": "2026-12-17T02:29:13+00:00",
     "c8f6364534a273293656": "2026-12-17T02:29:02+00:00",
     "117bff0a66a4a3534c9b": "2026-12-17T02:25:56+00:00",
     "30c4733cf1a6eeda2f62": "2026-12-17T02:25:06+00:00",
     "2bdcc736237b3d11ba29": "2026-12-17T02:21:51+00:00",
+    "17f75e2a49d1a9269f5e": "2026-12-17T02:20:14+00:00",
     "4f58b4d35b0841f8054a": "2026-12-17T02:19:24+00:00",
     "1db041fabbebd32c3c32": "2026-12-17T02:18:01+00:00",
     "e21dc30b8ca7b2000cbc": "2026-12-17T02:05:00+00:00",
@@ -9545,9 +9556,277 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T02:30:40+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "22",
+        "ai",
+        "among",
+        "ban",
+        "bills",
+        "centers",
+        "city",
+        "concerns",
+        "council",
+        "data"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-17T02:20:14+00:00"
+    },
+    {
+      "tokens": [
+        "house",
+        "missed",
+        "potential"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T02:50:57+00:00"
+    },
+    {
+      "tokens": [
+        "hole",
+        "in",
+        "one"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T02:51:03+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "anime",
+        "chara",
+        "cross",
+        "goyururi",
+        "rilakkuma"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T02:51:49+00:00"
+    },
+    {
+      "tokens": [
+        "brainer",
+        "dlc",
+        "is",
+        "no"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T02:53:48+00:00"
+    },
+    {
+      "tokens": [
+        "2002",
+        "600",
+        "hours",
+        "im",
+        "in",
+        "still"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T02:55:47+00:00"
+    },
+    {
+      "tokens": [
+        "gnome",
+        "naughty"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T02:56:11+00:00"
+    },
+    {
+      "tokens": [
+        "allows",
+        "certain",
+        "gear",
+        "names",
+        "of",
+        "one",
+        "outfits",
+        "save",
+        "to",
+        "under",
+        "which",
+        "workout"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T02:57:52+00:00"
+    },
+    {
+      "tokens": [
+        "anything",
+        "is",
+        "reference",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:00:01+00:00"
+    },
+    {
+      "tokens": [
+        "am",
+        "around",
+        "do",
+        "fatty",
+        "jason",
+        "lucia",
+        "mommy",
+        "most",
+        "muscle",
+        "one",
+        "only",
+        "other"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:00:24+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "b413dba58a3c533360bf",
+      "title": "Am I the only one with fatty Jason and muscle mommy Lucia? Most people do the other way around",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yms5w2/am_i_the_only_one_with_fatty_jason_and_muscle/",
+      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T03:00:24+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "a9e0d94b84ec1cb64a39",
+      "title": "Is this a reference to anything?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yms5lm/is_this_a_reference_to_anything/",
+      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]\nFound this Phoenix in a random warehouse. Had to sneak around and get a code from a bulletin board. Wondering if its from something i haven’t seen.",
+      "published_utc": "2026-12-17T03:00:01+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "279659b82d68dc626484",
+      "title": "The game allows you to save certain outfits under certain names, one of which being “Workout Gear”.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yms480/the_game_allows_you_to_save_certain_outfits_under/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nEverytime I go to a gym I have to either change at a safe house or out of the trunk of my car, because whenever I get changed in the gym locker room, it always puts me in the “default” workout outfit. Is there a way to set it so that I can change into my customised workout outfit in the locker room?",
+      "published_utc": "2026-12-17T02:57:52+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "2b166a73e4f789edc6aa",
+      "title": "Naughty Gnome",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yms337/naughty_gnome/",
+      "summary": "[Flair: Debunking | 1 upvotes, 0 comments, 4.0/hr]\ncan’t find anything online. if our hitboxes collided why would it move that way? then returned 10 minutes later and the gnomes gone? at the wreck of the meerwunder.",
+      "published_utc": "2026-12-17T02:56:11+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "c1c5c8877fb97981ac5c",
+      "title": "600 hours in and im still in 2002",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yms2sw/600_hours_in_and_im_still_in_2002/",
+      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T02:55:47+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "b50189887a83972d2d62",
+      "title": "Story DLC is a no-brainer",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yms1ez/story_dlc_is_a_nobrainer/",
+      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 1 upvotes, 0 comments, 4.0/hr]\nI know it's been discussed to death, but after the reveal of sideways DLC and such I think that Raúl is a no brainer for an EFLC style story expansion. It could be to VI what TBOGT was to IV, with a more out there, lighthearted sort of vibe.\nAs much as I love J&L it'd be cool to go back to one playable protagonist, who is actually doing crime and robberies",
+      "published_utc": "2026-12-17T02:53:48+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "f5e4bff4d94f8ec430c6",
+      "title": "Anime Rilakkuma Goyururi Chara Cross announced for Switch 2, Switch www.gematsu.com/2026/12/anim...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4thwyjhw225",
+      "summary": "Anime Rilakkuma Goyururi Chara Cross announced for Switch 2, Switch www.gematsu.com/2026/12/anim...\n[Bluesky engagement: 2 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-17T02:52:03.375000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "c8f7e612e7256c2d5625",
+      "title": "Hole in One",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymrzhe/hole_in_one/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T02:51:03+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "cd888effc9a01c2cdc24",
+      "title": "Missed potential for J&L’s house.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymrzev/missed_potential_for_jls_house/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nJust finished the mission with Lucia’s ma and the house she bought, and I feel like it would have been legendary for Lucia to offer to buy the house off of her mom to relieve her of the stress, and then Jason helps clean up the place over the course of the next chapter, leading up to it being fully finished in chapter 5. Could’ve been neat.",
+      "published_utc": "2026-12-17T02:50:57+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "2f98898e71a0715d9875",
       "title": "My man arthur is back😭😭😭😭",
@@ -10062,134 +10341,6 @@
       }
     },
     {
-      "id": "033c2a944f4ffd208473",
-      "title": "Violent Criminals",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ympo2o/violent_criminals/",
-      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]\nLucia lookin straight up evil in some of these. Love it.",
-      "published_utc": "2026-12-17T00:52:28+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "f43d13e72bea6bcbed5e",
-      "title": "Loving GTA 6 so far, just have one small nitpick about the police",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ympnwp/loving_gta_6_so_far_just_have_one_small_nitpick/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nHonestly, Rockstar knocked it out of the park with GTA 6. The world, the details, and the overall gameplay are insane and I’m having a blast.\nThat said, I do have one small nitpick with the police system that I hope gets tweaked in a future update:\n• No self-defense: If an NPC randomly attacks me or starts shooting at me, they get away with it—bu",
-      "published_utc": "2026-12-17T00:52:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "5258910ccb8951666a06",
-      "title": "Found a way to explore the prison yard at the start of the game",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymo9oc/found_a_way_to_explore_the_prison_yard_at_the/",
-      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]\nWhen starting a new game the other day, I found that if you stand between Zoey and the prisoner returning from the toilet, you can be phased through the wall and into the prison yard. I was talking to Zoey as the other lady approached, and it seems like it matters exactly where you stand as it was hard to replicate. But when done right, you can explor",
-      "published_utc": "2026-12-16T23:48:52+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "fe3f42ea65920ed18a83",
-      "title": "Regardless of how stupid she was, do you think Rosebud did a good thing in freeing the orca?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymo93u/regardless_of_how_stupid_she_was_do_you_think/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T23:48:09+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "b27f00ecbcb441c67f54",
-      "title": "Where is this hairstyle even from??",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymo7o0/where_is_this_hairstyle_even_from/",
-      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]\nI can’t find it at all. There is one with straight hair but it isn’t this long at all…",
-      "published_utc": "2026-12-16T23:46:09+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "2c905010dc227b60ee1b",
-      "title": "How do I get Jason and Lucia to keep the scuba gear on?! I want to explore an underwater cave in this spot, but they refuse to keep the gear long enough to get to it!",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymo75i/how_do_i_get_jason_and_lucia_to_keep_the_scuba/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T23:45:29+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "e3f7ee9cd86b8b59af56",
-      "title": "Chapter V .. HOLY FUCKING SHIT [SPOILERS]",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymo72e/chapter_v_holy_fucking_shit_spoilers/",
-      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nI just got to the mission \"Taking Liberties\" in Chapter V, and when I tell you my jaw fucking DROPPED during that cutscene.\n>!NIKO BELLIC IS BACK?! FUCK YES.!<\nOf all the things I expected from GTA VI, I was NOT prepared for this. Anyone else absolutely lose their shit?!",
-      "published_utc": "2026-12-16T23:45:22+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "681dad068e613b19f1a6",
-      "title": "I don’t understand why the “criminal profile” is so controversial and deemed not realistic to people because in the world of crime it is.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymo5q2/i_dont_understand_why_the_criminal_profile_is_so/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nYou guys do know that we are role playing as street level TURNED sophisticated professional criminals right?\nMost major criminal organizations from the italian mobs, russian mobs, cartels and even many shood gangs are not going out of their way to willy nilly shoot and kill random civilians unless absolutely necessary.\nAdditionally, most major cr",
-      "published_utc": "2026-12-16T23:43:39+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
       "id": "ceeda32e07ebf1918a38",
       "title": "As someone who has never played either, which one do I play first?",
       "source": "Reddit: r/NintendoSwitch2",
@@ -10203,22 +10354,6 @@
         "score": 81,
         "comments": 173,
         "velocity": 27.1
-      }
-    },
-    {
-      "id": "2b615906d30d0fb94dc5",
-      "title": "Annoying bug/glitch?:",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymn90a/annoying_bugglitch/",
-      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 1 upvotes, 0 comments, 4.0/hr]\nIt’s a marker for Kirk the skunk ape side mission. However, I can’t seem to start this one. I’ve been parked out here for 3 in gave days lol. What am I doing wrong?",
-      "published_utc": "2026-12-16T23:00:58+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
       }
     },
     {
@@ -10818,19 +10953,19 @@
       "etag": "\"a68707918ce9b54eaa6d951155cf69a4\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"bd5b4bfbe10457c82e4cc791c6df8d94\"",
-      "last_modified": "Wed, 16 Dec 2026 15:00:00 GMT"
+      "etag": "W/\"426389f04a682b452eeeb40fdb11f516\"",
+      "last_modified": "Thu, 17 Dec 2026 02:51:13 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"a67fa6f2428ca35ec0c14ca55744df5d\"",
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 02:28:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 02:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"53314717c9839f573121febdc3145add\"",
-      "last_modified": "Thu, 17 Dec 2026 02:26:19 GMT"
+      "etag": "\"5facec8a29a2b5b8c91b54392d34941d\"",
+      "last_modified": "Thu, 17 Dec 2026 02:51:49 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"76cdb805a64f655b147860edb545c711\"",
@@ -10840,14 +10975,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b23494b-9c7\"",
-      "last_modified": "Thu, 17 Dec 2026 02:30:35 GMT"
+      "etag": "W/\"6b235050-9c6\"",
+      "last_modified": "Thu, 17 Dec 2026 03:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 02:26:27 GMT"
+      "last_modified": "Thu, 17 Dec 2026 02:56:37 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -10858,5 +10993,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T02:31:49.791678+00:00"
+  "updated_utc": "2026-12-17T03:01:35.323505+00:00"
 }
