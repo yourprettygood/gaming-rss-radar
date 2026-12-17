@@ -1,5 +1,11 @@
 {
   "seen": {
+    "aacf8efd8ba8fa7a57b9": "2026-12-17T07:22:43+00:00",
+    "7f4179e63a0da57fa19b": "2026-12-17T07:11:29.077000+00:00",
+    "2364b67adbf5385b62a1": "2026-12-17T07:11:19+00:00",
+    "7e15e1631b26eca201df": "2026-12-17T07:11:14+00:00",
+    "52b4c17a962d3661244a": "2026-12-17T07:00:24+00:00",
+    "054961652a2a3a25f979": "2026-12-17T07:00:15+00:00",
     "c6a970587f29412626be": "2026-12-17T06:45:45+00:00",
     "ef4006552ce6292b3f90": "2026-12-17T06:29:26+00:00",
     "fdee245fa83f40ba063a": "2026-12-17T06:20:18+00:00",
@@ -10535,9 +10541,74 @@
       ],
       "source": "Reddit: r/Games",
       "first_seen_utc": "2026-12-17T06:45:45+00:00"
+    },
+    {
+      "tokens": [
+        "blood",
+        "date",
+        "gungrave",
+        "heat"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-17T07:00:15+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "35",
+        "cold",
+        "front",
+        "nuclear",
+        "option",
+        "update"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-17T07:11:19+00:00"
+    },
+    {
+      "tokens": [
+        "final",
+        "save",
+        "stretch",
+        "witchfire"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-17T07:22:43+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "aacf8efd8ba8fa7a57b9",
+      "title": "Witchfire | The Final Stretch – Story and Your Save Games",
+      "source": "Reddit: r/Games",
+      "url": "https://www.reddit.com/r/Games/comments/1ymwro5/witchfire_the_final_stretch_story_and_your_save/",
+      "summary": "[Flair: Update | 1 upvotes, 0 comments, 4.0/hr]\nExternal link: https://www.theastronauts.com/2026/12/the-final-stretch-the-quests-and-the-answers/",
+      "published_utc": "2026-12-17T07:22:43+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "7f4179e63a0da57fa19b",
+      "title": "Gungrave G.O.R.E: Blood Heat launches March 25, 2027 www.gematsu.com/2026/12/gung...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4twgv4yrk25",
+      "summary": "Gungrave G.O.R.E: Blood Heat launches March 25, 2027 www.gematsu.com/2026/12/gung...\n[Bluesky engagement: 5 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-17T07:11:29.077000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 5,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
     {
       "id": "the-legend-of-heroes-trails-beyond-the-horizon-2-announced",
       "title": "Анонсирована The Legend of Heroes: Trails beyond the Horizon II",
@@ -11090,38 +11161,6 @@
       "url": "https://www.reddit.com/r/GTA6/comments/1ymuc8e/details_weather_changes_how_dark_the_sky_looks_at/",
       "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]",
       "published_utc": "2026-12-17T04:59:40+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "ecb681845f06b8959f60",
-      "title": "STOP PUTTING CHICKEN DOWN THE TOILET",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymubkp/stop_putting_chicken_down_the_toilet/",
-      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T04:58:40+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "b96e57c22feaf8d98c70",
-      "title": "My god that was actual torture",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymuadp/my_god_that_was_actual_torture/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nTo anyone still trying to get this trial done. Keep at it and don't lose hope! It is possible! Finished in fully upgraded Emirus if anyone was wondering. Seems to be the best for the job 👍👍",
-      "published_utc": "2026-12-17T04:56:48+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": true,
@@ -11817,11 +11856,11 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 06:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 07:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"74674666ae1c0bffaa3cb36d2eee427b\"",
-      "last_modified": "Thu, 17 Dec 2026 06:02:42 GMT"
+      "etag": "\"b02b8638feb497b06f873f9e280f4516\"",
+      "last_modified": "Thu, 17 Dec 2026 07:17:04 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"76cdb805a64f655b147860edb545c711\"",
@@ -11831,14 +11870,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b238891-9c7\"",
-      "last_modified": "Thu, 17 Dec 2026 07:00:33 GMT"
+      "etag": "W/\"6b238f9a-9c7\"",
+      "last_modified": "Thu, 17 Dec 2026 07:30:34 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 07:00:04 GMT"
+      "last_modified": "Thu, 17 Dec 2026 07:30:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -11849,5 +11888,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T07:01:57.485218+00:00"
+  "updated_utc": "2026-12-17T07:31:13.319892+00:00"
 }
