@@ -1,5 +1,9 @@
 {
   "seen": {
+    "6c05a6ff1e19a4b8f599": "2026-12-17T21:23:07.806000+00:00",
+    "38d28bd0b549f8182a61": "2026-12-17T21:14:15+00:00",
+    "bbc9d201ed3975c47bff": "2026-12-17T21:03:12+00:00",
+    "74b7b78a843d9174095b": "2026-12-17T21:02:00+00:00",
     "08ad755e90df1e0fc950": "2026-12-17T21:00:00+00:00",
     "e3598362a7053d664667": "2026-12-17T20:47:25+00:00",
     "98b5988f423abbe62459": "2026-12-17T20:42:35+00:00",
@@ -4481,6 +4485,22 @@
       "sent_utc": "2026-12-17T21:01:58.418149+00:00",
       "url": "https://insider-gaming.com/guild-wars-3-unveils-new-playable-species/",
       "tier": "RED"
+    },
+    {
+      "topic": "sideshow-rockstar-official-gta-6-figures",
+      "summary": "Rockstar and Sideshow announce official GTA 6 figures",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-17T21:32:16.747969+00:00",
+      "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures/",
+      "tier": "RED"
+    },
+    {
+      "topic": "dune-20k-3d-fan-remake-released",
+      "summary": "Dune 2 gets a 3D fan remake DUNE 20K",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-17T21:32:16.747969+00:00",
+      "url": "https://www.dsogaming.com/news/dune-2-gets-an-amazing-3d-fan-remake-available-now/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4492,37 +4512,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "content",
-        "cut",
-        "director",
-        "dogs",
-        "including",
-        "is",
-        "legion",
-        "return",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-15T21:02:34+00:00"
-    },
-    {
-      "tokens": [
-        "codes",
-        "explained",
-        "free",
-        "gacha",
-        "guide",
-        "palace",
-        "pulls",
-        "redemption",
-        "silver",
-        "teams"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-15T21:30:00+00:00"
-    },
     {
       "tokens": [
         "25",
@@ -13535,9 +13524,82 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-17T21:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "figures",
+        "gta",
+        "rockstar",
+        "sideshow"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T21:02:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "3d",
+        "amazing",
+        "an",
+        "available",
+        "dune",
+        "fan"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-17T21:03:12+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "combat",
+        "fallen",
+        "focused",
+        "lords",
+        "of"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-17T21:14:15+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "sideshow-rockstar-official-gta-6-figures",
+      "title": "Rockstar анонсировала официальные фигурки по GTA 6",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures/",
+      "summary": "Sideshow Collectibles в партнерстве с Rockstar Games создадут линейку коллекционных фигурок по GTA 6 в масштабе 1/6. На данный момент дата релиза и внешний вид изделий не раскрываются, фанатам предлагают оформить RSVP на сайте для получения обновлений.",
+      "published_utc": "2026-12-17T21:32:16.747969+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Insider Gaming, GTA BOOM, GameRant, OpenCritic)"
+    },
+    {
+      "id": "dune-20k-3d-fan-remake-released",
+      "title": "Вышел фанатский 3D-ремейк классики Dune 2",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/dune-2-gets-an-amazing-3d-fan-remake-available-now/",
+      "summary": "Команда моддеров выпустила первую версию DUNE 20K — полноценный 3D-ремейк стратегии Dune 2 от Westwood 1992 года. Проект использует движок Dune Legacy, в котором все здания, техника и ландшафт пустыни были переработаны в трехмерную графику.",
+      "published_utc": "2026-12-17T21:32:16.747969+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "38d28bd0b549f8182a61",
+      "title": "Lords of the Fallen 2 Gets a Combat-Focused Gameplay Trailer",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/videotrailer-news/lords-of-the-fallen-2-gets-a-combat-focused-gameplay-trailer/",
+      "summary": "CI Games has released a new gameplay trailer for Lords of the Fallen 2 that focuses on its combat mechanics. The game promises to offer visceral executions and devastating Umbral Rites, as well as perfectly timed dodges and the all-new Umbral Grapple. Lords of the Fallen 2 is, as you may have guessed, a new … Continue reading Lords of the Fallen 2 Gets a Combat-Focused Gameplay Trailer →",
+      "published_utc": "2026-12-17T21:14:15+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "guild-wars-3-vahti-playable-species",
       "title": "В Guild Wars 3 анонсировали новую расу — вахти",
@@ -13615,22 +13677,6 @@
         "replies": 0
       },
       "verification_ru": "🔎 Первоисточник: Shinobi602 (Bluesky)"
-    },
-    {
-      "id": "78ced9d580f4373bbdf3",
-      "title": "Back in 2024, Sega posted a two-part interview with the leadership of their Like a Dragon dev team on their corporate site for investors. He",
-      "source": "Bluesky: Stephen Totilo",
-      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n4v7q3rku22k",
-      "summary": "Back in 2024, Sega posted a two-part interview with the leadership of their Like a Dragon dev team on their corporate site for investors. Here's what the studio's boss, Masayoshi Yokoyama, said at the time about the Like A Dragon's growing female fanbase:\n\nweb.archive.org/web/20250929...\n[Quoted @duckvalentine.bsky.social]: I'm like actually fuming about this one!! what the fuck!!! fine then! I've got enough other th",
-      "published_utc": "2026-12-17T19:30:21.447000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
     },
     {
       "id": "lords-of-the-fallen-2-aggression-system-gameplay-trailer",
@@ -14638,40 +14684,11 @@
         "velocity": 2.5
       },
       "verification_ru": "✅ Подтверждено (The New York Times, CNN, The Washington Post, WSJ, NBC News, Politico)"
-    },
-    {
-      "id": "rand-miller-myst-creator-departs-cyan-worlds",
-      "title": "Создатель культовой Myst Рэнд Миллер покидает Cyan Worlds",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/rand-miller-departing-cyan-worlds/",
-      "summary": "Рэнд Миллер, один из главных создателей легендарной серии головоломок Myst, уходит из студии Cyan Worlds. Точные причины и дальнейшие детали ухода пока ограничены текстом официального сообщения.",
-      "published_utc": "2026-12-16T21:31:48.816332+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Insider Gaming: Rand Miller, Creator of Myst, Departing Cyan Worlds"
-    },
-    {
-      "id": "aedb961938d5ace09fd7",
-      "title": "Mega Man Anniversary Special premieres in 35 minutes (2 PM PT) www.youtube.com/watch?v=M0Ip...",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4svonjapk2r",
-      "summary": "Mega Man Anniversary Special premieres in 35 minutes (2 PM PT) www.youtube.com/watch?v=M0Ip...\n\nMega Man: Dual Override release date will be announced in the video\n[Bluesky engagement: 31 likes, 15 reposts, 2 replies]",
-      "published_utc": "2026-12-16T21:25:16.044000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 31,
-        "reposts": 15,
-        "replies": 2
-      }
     }
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"d177e1ffdbf8271fd0c46b98e8639088\""
+      "etag": "\"04452df1faedbaba5e0f070efa47bfff\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"cf99765e300bb82dadfccb655158bbae\"",
@@ -14682,28 +14699,28 @@
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 20:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 21:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ff99044cdc20a1e7ceedc242de3a79c0\"",
       "last_modified": "Thu, 17 Dec 2026 18:57:36 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"b1935ed360000342f6f96f3be50b257d\"",
-      "last_modified": "Thu, 17 Dec 2026 20:44:58 GMT"
+      "etag": "W/\"e94574fc035cb704eb09f37f2c2d56a1\"",
+      "last_modified": "Thu, 17 Dec 2026 21:02:01 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"58f765687e970f22fcf1617f8c281cba\""
+      "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b244d70-a7f\"",
-      "last_modified": "Thu, 17 Dec 2026 21:00:32 GMT"
+      "etag": "W/\"6b245478-a80\"",
+      "last_modified": "Thu, 17 Dec 2026 21:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 21:00:44 GMT"
+      "last_modified": "Thu, 17 Dec 2026 21:30:10 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14714,5 +14731,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-17T21:01:58.958614+00:00"
+  "updated_utc": "2026-12-17T21:32:17.064635+00:00"
 }
