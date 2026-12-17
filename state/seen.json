@@ -1,5 +1,23 @@
 {
   "seen": {
+    "156314ba54dee13bf802": "2026-12-17T13:00:24.519000+00:00",
+    "63cc6c7beb34e234ae14": "2026-12-17T12:59:56.199000+00:00",
+    "d2ce96802264a496c44e": "2026-12-17T12:59:31.553000+00:00",
+    "ff2602d1ded029ce305c": "2026-12-17T12:59:09.930000+00:00",
+    "f5d1c190b3df4bab4bd7": "2026-12-17T12:58:48.391000+00:00",
+    "7367ba8c9b0c1d67f3ca": "2026-12-17T12:58:24.196000+00:00",
+    "3711f90001e9a748a24a": "2026-12-17T12:58:02.783000+00:00",
+    "4a4653770577f2a23ed8": "2026-12-17T12:57:50+00:00",
+    "84d11ef6413f1ae05509": "2026-12-17T12:56:52+00:00",
+    "98fe6e75872f2b831352": "2026-12-17T12:54:40+00:00",
+    "cebeb7a988c1278ccf6a": "2026-12-17T12:54:26+00:00",
+    "382c7850185fd4e876b2": "2026-12-17T12:51:43+00:00",
+    "ecf8c6e837a0279f55ad": "2026-12-17T12:51:09+00:00",
+    "832fbda558e040a375c2": "2026-12-17T12:48:51+00:00",
+    "f7c68fa9c55d830c7642": "2026-12-17T12:48:07+00:00",
+    "cbb5ab22c7f3c2bac4bb": "2026-12-17T12:47:52+00:00",
+    "edf7760b91a3254ca4b1": "2026-12-17T12:39:30+00:00",
+    "93f40f266797a934dd82": "2026-12-17T12:30:36+00:00",
     "43971aa9903817eaf6ff": "2026-12-17T12:30:07+00:00",
     "01c6c56561ff71fdf6ee": "2026-12-17T12:28:54+00:00",
     "99ce8acdd3970d742ba1": "2026-12-17T12:26:22+00:00",
@@ -11,8 +29,11 @@
     "c4414051b7bfc5e7de76": "2026-12-17T12:15:30+00:00",
     "b0748e1200087034e166": "2026-12-17T12:14:42+00:00",
     "7677a25478475a5f1001": "2026-12-17T12:09:53+00:00",
+    "cd8c7574a0b4274dcd9f": "2026-12-17T12:05:28+00:00",
+    "ec3955a0036e13ddf9e8": "2026-12-17T12:02:40+00:00",
     "f95a376b46bf7fc8d87b": "2026-12-17T12:00:55+00:00",
     "03ba2d366542f36c04b0": "2026-12-17T12:00:13+00:00",
+    "4a23529643cb7a9d8d41": "2026-12-17T12:00:11+00:00",
     "924d08d9fcff06e707f6": "2026-12-17T12:00:00+00:00",
     "dc25e55ec9a85a805f28": "2026-12-17T12:00:00+00:00",
     "ee01c0f3c9f8c6b3fcfb": "2026-12-17T11:52:32+00:00",
@@ -39,6 +60,9 @@
     "cbdf78aadc4c2b3aaef5": "2026-12-17T11:20:25+00:00",
     "e9541aa02828b28460df": "2026-12-17T11:15:00+00:00",
     "c7b501aa4b82c770dd41": "2026-12-17T11:10:53+00:00",
+    "1b91b3308545c9e3a9fe": "2026-12-17T11:05:26+00:00",
+    "201c5297b3adc8911949": "2026-12-17T11:02:57+00:00",
+    "651964a23f5c91a38679": "2026-12-17T11:00:49+00:00",
     "9a3708460ee5cd6ad92f": "2026-12-17T11:00:32+00:00",
     "549aeec61a75e1e0b266": "2026-12-17T10:57:36+00:00",
     "65b944ae5d3767a26c36": "2026-12-17T10:56:50+00:00",
@@ -76,6 +100,7 @@
     "24e8a2a6add47b22f246": "2026-12-17T09:11:52+00:00",
     "e6c2d5a65a4307c92cce": "2026-12-17T09:09:02+00:00",
     "2771dbc4316823b3efe0": "2026-12-17T09:08:19+00:00",
+    "9c844742b26cdd56b404": "2026-12-17T09:00:18+00:00",
     "f229370184a34ca673e6": "2026-12-17T09:00:15+00:00",
     "7ea6ede6906558be518b": "2026-12-17T09:00:06+00:00",
     "b6b7df2b7b89ca0f79ce": "2026-12-17T08:57:44+00:00",
@@ -100,6 +125,7 @@
     "882e5565723a18f427d9": "2026-12-17T08:11:32+00:00",
     "c8d16a855c456f4eb127": "2026-12-17T08:09:22+00:00",
     "c1db55f9d81205be2f6f": "2026-12-17T08:03:25+00:00",
+    "bc2d75e1e1296a7bd994": "2026-12-17T08:00:46+00:00",
     "0b8ccbcbb30cf96ce878": "2026-12-17T07:47:50+00:00",
     "aacf8efd8ba8fa7a57b9": "2026-12-17T07:22:43+00:00",
     "4bf126eade06027bede4": "2026-12-17T07:14:12+00:00",
@@ -3413,12 +3439,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "asus-next-gen-gpu-ces-2027",
-      "summary": "ASUS teases next-gen GPUs for CES 2027 event",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-14T13:01:36.816883+00:00"
-    },
-    {
       "topic": "resident-evil-0-remake-rebooted-2028-rumor",
       "summary": "Capcom reportedly restarted Resident Evil 0 Remake for 2028 release",
       "source": "MP1st",
@@ -4075,6 +4095,22 @@
       "sent_utc": "2026-12-17T12:32:22.413590+00:00",
       "url": "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
       "tier": "HOT"
+    },
+    {
+      "topic": "neowiz-lies-of-p-miracles-of-o-trademark",
+      "summary": "Neowiz trademarks Miracles of O for potential sequel",
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "sent_utc": "2026-12-17T13:03:04.034999+00:00",
+      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1yn221l/neowiz_lies_of_p_trademarks_miracles_of_o/",
+      "tier": "HOT"
+    },
+    {
+      "topic": "the-witcher-4-iorveth-key-character",
+      "summary": "Iorveth confirmed as key character in The Witcher 4",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-17T13:03:04.034999+00:00",
+      "url": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4082,84 +4118,10 @@
     "guns-of-eschaton-launch": "2026-12-08T10:00:54.212715+00:00",
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
-    "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
+    "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00",
+    "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "4",
-        "dlc",
-        "dogs",
-        "fallout",
-        "mod",
-        "robot",
-        "settlement",
-        "sized",
-        "synths",
-        "talking",
-        "upgrades"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-15T12:44:15+00:00"
-    },
-    {
-      "tokens": [
-        "avengers",
-        "call",
-        "critics",
-        "doomsday",
-        "in",
-        "it",
-        "mcu",
-        "movie",
-        "reviews",
-        "worst"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-15T12:44:47+00:00"
-    },
-    {
-      "tokens": [
-        "cadence",
-        "change",
-        "disastrous",
-        "eight",
-        "executive",
-        "got",
-        "his",
-        "is",
-        "just",
-        "kill",
-        "major",
-        "of"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-15T12:51:30+00:00"
-    },
-    {
-      "tokens": [
-        "21",
-        "back",
-        "brings",
-        "cast",
-        "chill",
-        "fishing",
-        "laid",
-        "on",
-        "to"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-15T13:00:10+00:00"
-    },
-    {
-      "tokens": [
-        "cast",
-        "chill",
-        "date"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-15T13:00:14+00:00"
-    },
     {
       "tokens": [
         "4",
@@ -11389,9 +11351,342 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T12:30:07+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "1",
+        "drapline",
+        "in",
+        "to",
+        "update",
+        "version"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T08:00:46+00:00"
+    },
+    {
+      "tokens": [
+        "bakaneko",
+        "blades",
+        "muramasa",
+        "of",
+        "revenant",
+        "snake",
+        "tale",
+        "white"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T09:00:18+00:00"
+    },
+    {
+      "tokens": [
+        "characters",
+        "extra",
+        "faction",
+        "fate",
+        "record",
+        "tohsaka"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T11:00:49+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "abyss",
+        "alongside",
+        "curse",
+        "echoes",
+        "in",
+        "on",
+        "to",
+        "update",
+        "warrior"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T11:02:57+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "cruel",
+        "king",
+        "liar",
+        "princess",
+        "storybook"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T11:05:26+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "company",
+        "definitive",
+        "heroes",
+        "of"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T12:00:11+00:00"
+    },
+    {
+      "tokens": [
+        "bunny",
+        "garden",
+        "mahjong",
+        "night"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T12:05:28+00:00"
+    },
+    {
+      "tokens": [
+        "any",
+        "doesn",
+        "karma",
+        "make",
+        "professionalism",
+        "proof",
+        "sense",
+        "system"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T12:47:52+00:00"
+    },
+    {
+      "tokens": [
+        "bazookas",
+        "eacharm",
+        "fcking",
+        "final",
+        "friend",
+        "hello",
+        "is",
+        "little",
+        "my",
+        "say",
+        "scarface",
+        "scene"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T12:48:07+00:00"
+    },
+    {
+      "tokens": [
+        "instincts",
+        "lucia"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T12:48:51+00:00"
+    },
+    {
+      "tokens": [
+        "bugstars",
+        "gta",
+        "van"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T12:51:09+00:00"
+    },
+    {
+      "tokens": [
+        "buck",
+        "fuckin"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T12:51:43+00:00"
+    },
+    {
+      "tokens": [
+        "me",
+        "my",
+        "playthrough",
+        "second",
+        "starting"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T12:54:26+00:00"
+    },
+    {
+      "tokens": [
+        "belong",
+        "creep",
+        "he",
+        "put",
+        "where"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T12:54:40+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "doing",
+        "epic",
+        "gang",
+        "lucia",
+        "shootout",
+        "work"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T12:56:52+00:00"
+    },
+    {
+      "tokens": [
+        "lies",
+        "miracles",
+        "neowiz",
+        "of",
+        "trademarks"
+      ],
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "first_seen_utc": "2026-12-17T12:57:50+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "the-witcher-4-iorveth-key-character",
+      "title": "Йорвет возвращается! Культовый эльф станет ключевым героем The Witcher 4",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
+      "summary": "Геймдиректор Себастьян Калемба подтвердил, что Йорвет вернется в The Witcher 4 как важный персонаж. По сюжету он будет конфликтовать с правительницей Цинтры Ореллией, пытаясь вернуть эльфийские земли. Релиз игры запланирован на 2028 год для PC, PS5 и Xbox Series X/S.",
+      "published_utc": "2026-12-17T13:03:04.034999+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Eurogamer)"
+    },
+    {
+      "id": "neowiz-lies-of-p-miracles-of-o-trademark",
+      "title": "Neowiz готовит сиквел Lies of P? Зарегистрирован новый товарный знак",
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1yn221l/neowiz_lies_of_p_trademarks_miracles_of_o/",
+      "summary": "Компания Neowiz подала заявку на регистрацию товарного знака «Miracles of O» 14 декабря 2026 года. Ранее, в сентябре 2026 года, студия уже регистрировала бренд «Wonders of O», что может указывать на активную разработку продолжения Lies of P.",
+      "published_utc": "2026-12-17T13:03:04.034999+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      },
+      "verification_ru": "🔎 Первоисточник: Inven Global"
+    },
+    {
+      "id": "156314ba54dee13bf802",
+      "title": "Storybook Series: The Liar Princess / The Cruel King announced for PS5, Switch 2, and Switch www.gematsu.com/2026/12/stor...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4ujwsqoss25",
+      "summary": "Storybook Series: The Liar Princess / The Cruel King announced for PS5, Switch 2, and Switch www.gematsu.com/2026/12/stor...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-17T13:00:24.519000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "63cc6c7beb34e234ae14",
+      "title": "Curse Warrior coming to PC on February 4, 2027 alongside 'Echoes in Abyss' update www.gematsu.com/2026/12/curs...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4ujvxqbok25",
+      "summary": "Curse Warrior coming to PC on February 4, 2027 alongside 'Echoes in Abyss' update www.gematsu.com/2026/12/curs...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-17T12:59:56.199000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "d2ce96802264a496c44e",
+      "title": "All Night Mahjong Bunny Garden announced for Switch, PC www.gematsu.com/2026/12/all-...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4ujva7lqk25",
+      "summary": "All Night Mahjong Bunny Garden announced for Switch, PC www.gematsu.com/2026/12/all-...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-17T12:59:31.553000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "ff2602d1ded029ce305c",
+      "title": "Company of Heroes: Definitive Edition launches February 11, 2027 www.gematsu.com/2026/12/comp...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4ujullokk25",
+      "summary": "Company of Heroes: Definitive Edition launches February 11, 2027 www.gematsu.com/2026/12/comp...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-17T12:59:09.930000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "f5d1c190b3df4bab4bd7",
+      "title": "Fate/EXTRA Record characters trailer - Tohsaka Faction www.gematsu.com/2026/12/fate...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4ujtx2ees25",
+      "summary": "Fate/EXTRA Record characters trailer - Tohsaka Faction www.gematsu.com/2026/12/fate...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-17T12:58:48.391000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "84d11ef6413f1ae05509",
+      "title": "Epic Gang Shootout/AI Lucia doing work…",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yn21d1/epic_gang_shootoutai_lucia_doing_work/",
+      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 2 upvotes, 0 comments, 8.0/hr]\nYou will notice in the chaos I still managed to get some ground shots on the dog to scare him off without killing",
+      "published_utc": "2026-12-17T12:56:52+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 2,
+        "comments": 0,
+        "velocity": 8.0
+      }
+    },
+    {
+      "id": "98fe6e75872f2b831352",
+      "title": "Put this creep where he belong",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yn1zvv/put_this_creep_where_he_belong/",
+      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T12:54:40+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "ea-2k-remove-denuvo-star-wars-midnight-suns",
       "title": "EA и 2K массово удаляют Denuvo из своих игр",
@@ -11429,102 +11724,6 @@
       "engagement": {}
     },
     {
-      "id": "43971aa9903817eaf6ff",
-      "title": "After the ending (Spoiler kinda)",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yn1ji8/after_the_ending_spoiler_kinda/",
-      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nI just finished the game and got a good ending but I’m so bummed out that it just takes u back to before the finale lol, all that talk about leaving with tommy for there to not be a free roam after the ending is kind of disappointing. They could’ve at made something similar like what they did in rdr 2 like a prologue.",
-      "published_utc": "2026-12-17T12:30:07+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "01c6c56561ff71fdf6ee",
-      "title": "The piss filter is based on the weather",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yn1iq8/the_piss_filter_is_based_on_the_weather/",
-      "summary": "[Flair: Debunking | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T12:28:54+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "99ce8acdd3970d742ba1",
-      "title": "The late night drives in Vice City we all dreamed about",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yn1h7b/the_late_night_drives_in_vice_city_we_all_dreamed/",
-      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T12:26:22+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "950fa0f1dc8309a4fab2",
-      "title": "yeah bro she wants you",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yn1fiy/yeah_bro_she_wants_you/",
-      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T12:23:49+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "1a1bfd25c2f368a87f00",
-      "title": "They might need some help (part 2), they somehow got airborne again?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yn1bf2/they_might_need_some_help_part_2_they_somehow_got/",
-      "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]\nI don't even know what to say",
-      "published_utc": "2026-12-17T12:17:33+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "c59466199469e2d564e4",
-      "title": "They might need some help...",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yn1abg/they_might_need_some_help/",
-      "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]\nHow haven't they exploded",
-      "published_utc": "2026-12-17T12:15:46+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
       "id": "original-halo-veteran-joins-activision-halo-studio",
       "title": "Ветеран оригинальной трилогии Halo возглавит сюжет нового спин-оффа от Activision",
       "source": "VGC",
@@ -11536,22 +11735,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Факты подтверждены текстом VGC и отчетом Variety."
-    },
-    {
-      "id": "ee01c0f3c9f8c6b3fcfb",
-      "title": "Strange ball found near Kalaga reservoir?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yn0v4z/strange_ball_found_near_kalaga_reservoir/",
-      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]\nWe found this strange looking thing right here on the map, we were wondering if it's an inflatable ball, but shooting at it did nothing, and I'd figure they'd let us pop it. It was found while tracing the rivers and finding a bunch of meteorites along the way. We naturally found it stuck between two trees like that, but it can easily be bumped out.",
-      "published_utc": "2026-12-17T11:52:32+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
     },
     {
       "id": "6e987b82e1b2750e83aa",
@@ -11653,38 +11836,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "437acee88772cd5c3d4a",
-      "title": "Okay, so what’s actually the deal with weather?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yn0hrv/okay_so_whats_actually_the_deal_with_weather/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nI like many others haven’t been satisfied with how it’s always sunny (in Philadelphia), I’ve seen several theories and several “fixes” but it seems like nobody knows for sure why the weather is bugged or if it’s bugged at all, I say that because I just got back to Chapter 4 in my second playthrough and now I’m suddenly getting rain and storms at a reasonab",
-      "published_utc": "2026-12-17T11:29:26+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "5b9bc77ad4e2b8af29fc",
-      "title": "Hoarding loot earned in chapter 2 to sell in chapter 3",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yn0hny/hoarding_loot_earned_in_chapter_2_to_sell_in/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nHas anybody done this successfully.? AI Gemini has told me on two or three different chat occasions that I can and later told me that I can't. what it told me I could do was save loot stash bags that I earned in chapter 2 in registered vehicle trunks in purchased garages and they would survive transition to chapter 3 . Then I could sell that loot for highe",
-      "published_utc": "2026-12-17T11:29:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
     },
     {
       "id": "gta-6-nsfw-real-dimez-song-lyrics",
@@ -12615,28 +12766,28 @@
       "last_modified": "Thu, 17 Dec 2026 12:00:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 12:28:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 12:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"b02b8638feb497b06f873f9e280f4516\"",
-      "last_modified": "Thu, 17 Dec 2026 07:17:04 GMT"
+      "etag": "\"8aba0bd16507df1857bcd921b2c702f9\"",
+      "last_modified": "Thu, 17 Dec 2026 13:00:07 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"c53b7f3c0caa94fca2ca256996b368bb\"",
-      "last_modified": "Thu, 17 Dec 2026 11:41:31 GMT"
+      "etag": "W/\"fb66e911c0ced3df2086cb5b7c92f983\"",
+      "last_modified": "Thu, 17 Dec 2026 12:54:48 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"86369c92a46f5b6fc5b593a1d4360d64\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b23d5e8-9d9\"",
-      "last_modified": "Thu, 17 Dec 2026 12:30:32 GMT"
+      "etag": "W/\"6b23dcf1-9d8\"",
+      "last_modified": "Thu, 17 Dec 2026 13:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Thu, 17 Dec 2026 10:38:40 GMT"
+      "last_modified": "Thu, 17 Dec 2026 12:39:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 12:30:53 GMT"
+      "last_modified": "Thu, 17 Dec 2026 12:56:43 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -12647,5 +12798,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T12:32:22.904269+00:00"
+  "updated_utc": "2026-12-17T13:03:04.457795+00:00"
 }
