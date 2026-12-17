@@ -1,5 +1,13 @@
 {
   "seen": {
+    "ab0db9e89e1f1f90a896": "2026-12-17T05:59:56+00:00",
+    "7d58e4aae2166badae28": "2026-12-17T05:59:54+00:00",
+    "151e46bf529ccc58b39b": "2026-12-17T05:59:51+00:00",
+    "a6f05696bd46c7bbc86a": "2026-12-17T05:56:04+00:00",
+    "f1d3c9f11e7104927f5a": "2026-12-17T05:54:55+00:00",
+    "9bbf4f3c15ac22b32168": "2026-12-17T05:53:47+00:00",
+    "5256cae4398877fede55": "2026-12-17T05:53:15+00:00",
+    "54978775abd4af34f4c7": "2026-12-17T05:51:13+00:00",
     "9a05ce5436dcf27bfccd": "2026-12-17T05:42:02+00:00",
     "59c7ea80566ba76bb0fd": "2026-12-17T05:41:17+00:00",
     "2a9e7f3331b3461b2885": "2026-12-17T05:40:37+00:00",
@@ -10362,9 +10370,194 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T05:42:02+00:00"
+    },
+    {
+      "tokens": [
+        "completed",
+        "having",
+        "say",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:53:15+00:00"
+    },
+    {
+      "tokens": [
+        "character",
+        "crash",
+        "disfigure",
+        "dynamic",
+        "effects",
+        "love",
+        "or",
+        "otherwise",
+        "when",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:53:47+00:00"
+    },
+    {
+      "tokens": [
+        "mode",
+        "photo"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:54:55+00:00"
+    },
+    {
+      "tokens": [
+        "peggy",
+        "right",
+        "shirley"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:56:04+00:00"
+    },
+    {
+      "tokens": [
+        "cars",
+        "decided",
+        "enough",
+        "enrage",
+        "fast",
+        "going",
+        "lane",
+        "no",
+        "re",
+        "reason",
+        "to",
+        "turning"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:59:54+00:00"
+    },
+    {
+      "tokens": [
+        "believe",
+        "bros",
+        "gonna",
+        "isn",
+        "one",
+        "scooter"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:59:56+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ab0db9e89e1f1f90a896",
+      "title": "Scooter bros isn't gonna believe this one",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymvejb/scooter_bros_isnt_gonna_believe_this_one/",
+      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]\nJust take the car out back at this point",
+      "published_utc": "2026-12-17T05:59:56+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "7d58e4aae2166badae28",
+      "title": "R* decided that cars turning into your lane for no reason when you're going fast wasn't enough to enrage you.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymveik/r_decided_that_cars_turning_into_your_lane_for_no/",
+      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T05:59:54+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "151e46bf529ccc58b39b",
+      "title": "LC?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymvehk/lc/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nIn chapter two you can come across this account on snapmatic, it’s a dude who climbs buildings and various urbexing. Does this mean there is a build of liberty city? And I’m not talking about that top down zombie game that seems to be assets for LC but a somewhat full build?",
+      "published_utc": "2026-12-17T05:59:51+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "a6f05696bd46c7bbc86a",
+      "title": "Shirley was right about Peggy after all",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymvc7i/shirley_was_right_about_peggy_after_all/",
+      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]\nMakes you not feel so bad about taking her scooter",
+      "published_utc": "2026-12-17T05:56:04+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "f1d3c9f11e7104927f5a",
+      "title": "Photo Mode",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymvbhh/photo_mode/",
+      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 1 upvotes, 0 comments, 4.0/hr]\nMore recent photos",
+      "published_utc": "2026-12-17T05:54:55+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "9bbf4f3c15ac22b32168",
+      "title": "i love the dynamic effects when you crash or otherwise disfigure your character",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymvari/i_love_the_dynamic_effects_when_you_crash_or/",
+      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]\nthis is right after a dirtbike crash. the scrapes, cuts, swollen eyes, messed up hair, facial expressions, grass stains. it’s all so good. Jason even has blood on his teeth",
+      "published_utc": "2026-12-17T05:53:47+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "5256cae4398877fede55",
+      "title": "Having now completed the game, I have to say…",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymvafi/having_now_completed_the_game_i_have_to_say/",
+      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nSPOILERS!!!!!!!!!\nI’m not impressed by the story, or at least the main narrative. It starts off strong, with Lucia’s incarceration, Tomas, and then Jason working with Brian’s crew. I thought the missions were interesting, even the home remodeling. I LOVED the side characters, especially Donnie and Cal. Rebuilding their lives after Lucia gets rele",
+      "published_utc": "2026-12-17T05:53:15+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "9a05ce5436dcf27bfccd",
       "title": "Later chapters thoughts after the game",
@@ -10846,54 +11039,6 @@
       }
     },
     {
-      "id": "4e516148d128f21792c1",
-      "title": "If you know you know 😂",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymtrt7/if_you_know_you_know/",
-      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]\n(I made this)",
-      "published_utc": "2026-12-17T04:27:36+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "717363a18c2bec58af3f",
-      "title": "The upgraded Nagasaki SFB 1000 is scary fast. I attempted to go full Trinity from Matrix Reloaded on the highway with it",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymtq7p/the_upgraded_nagasaki_sfb_1000_is_scary_fast_i/",
-      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T04:25:10+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "87c67efa4ea4fb4d0906",
-      "title": "GTA 6 Chapter 1 missable missions and easter eggs",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymtpzj/gta_6_chapter_1_missable_missions_and_easter_eggs/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\ncurrently on chapter one. what things should i grind and explore before moving to chapter 2? i assume like RDR2 once chapters end there’s certain missions and easter eggs not available anymore.",
-      "published_utc": "2026-12-17T04:24:49+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
       "id": "3150f3e92dee33e180f5",
       "title": "Melty Blood: Type Lumina shipments and digital sales top 700,000 www.gematsu.com/2026/12/melt...",
       "source": "Bluesky: Gematsu",
@@ -10907,70 +11052,6 @@
         "likes": 2,
         "reposts": 4,
         "replies": 0
-      }
-    },
-    {
-      "id": "398cec7d40876628b7ae",
-      "title": "All clothing cost",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymtmtf/all_clothing_cost/",
-      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]\nNow take it with a grain of salt since I might have missed something, but after going to what I believe was every store/ garage sale, the amount spent is $621,676.",
-      "published_utc": "2026-12-17T04:19:51+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "2eb54695785a5e9e5024",
-      "title": "I just wanted to be nice... why...?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymtkva/i_just_wanted_to_be_nice_why/",
-      "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T04:16:49+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "3f0ab50650af6e474cf2",
-      "title": "Me glazing chapter 5 (minimum spoilers)",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymt8yg/me_glazing_chapter_5_minimum_spoilers/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nThe special forces missions are absolutely amazing! I almost wish rockstar would make a open world spec op game cause man they were so fun. Its a real shame night vision isnt an option in free roaming. I came into gta 6 ready to hate it because all the memes of feminist women making it and all the og creators gone but I cant help but to admit thi",
-      "published_utc": "2026-12-17T03:59:05+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "65fac8a667bc8399dd20",
-      "title": "Perfect mix of strength x speed for vault jobs?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymt8u1/perfect_mix_of_strength_x_speed_for_vault_jobs/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nJust lost 205k, my biggest take ever, on a 5\\* chase from vault job. Usually my sultan does everything I need of it but realised on this one I might be relying on speed and handling more than brute strength.\nIs there any way to bolster the sultan, or if not, what else should I be looking at?",
-      "published_utc": "2026-12-17T03:58:52+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
       }
     },
     {
@@ -11643,11 +11724,11 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 05:40:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 05:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"243d02113cde7e7e2cc3248e115feb29\"",
-      "last_modified": "Thu, 17 Dec 2026 05:24:04 GMT"
+      "etag": "\"0d868413088f6710905390e483a06285\"",
+      "last_modified": "Thu, 17 Dec 2026 06:00:50 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"76cdb805a64f655b147860edb545c711\"",
@@ -11657,14 +11738,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2375d1-9c8\"",
-      "last_modified": "Thu, 17 Dec 2026 05:40:33 GMT"
+      "etag": "W/\"6b237a82-9c6\"",
+      "last_modified": "Thu, 17 Dec 2026 06:00:34 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 05:42:29 GMT"
+      "last_modified": "Thu, 17 Dec 2026 06:01:01 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -11675,5 +11756,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T05:43:16.470593+00:00"
+  "updated_utc": "2026-12-17T06:01:37.926643+00:00"
 }
