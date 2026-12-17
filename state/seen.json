@@ -1,7 +1,21 @@
 {
   "seen": {
+    "7d3bb3d8b3e7f56167ee": "2026-12-17T16:25:14+00:00",
+    "693c11e45455ff00614b": "2026-12-17T16:22:20+00:00",
+    "4bdecd06652f52784942": "2026-12-17T16:20:34+00:00",
+    "dd17ea1e90f5d5678865": "2026-12-17T16:15:32+00:00",
+    "4c9152da7f747dd4ac84": "2026-12-17T16:14:33+00:00",
+    "62fb914c488c047a08af": "2026-12-17T16:14:19+00:00",
+    "9253a3f2a89f0cd15243": "2026-12-17T16:13:56+00:00",
+    "2123e0484118887b5d22": "2026-12-17T16:04:44+00:00",
+    "87c8c79af3aecc412338": "2026-12-17T16:00:29+00:00",
+    "11198be9ace11eeed4fb": "2026-12-17T16:00:29+00:00",
+    "60fa6782aa7e167eb41f": "2026-12-17T16:00:15+00:00",
+    "88de4c99a453b8fce636": "2026-12-17T16:00:00+00:00",
+    "f94963d6266d55e8fe20": "2026-12-17T16:00:00+00:00",
     "41ea9b2f09d878604758": "2026-12-17T15:59:56+00:00",
     "0a86a36050ec3ddae6d9": "2026-12-17T15:59:42+00:00",
+    "8a3774620312965f7dd7": "2026-12-17T15:56:28+00:00",
     "4d1b31bbef30c83ff8a9": "2026-12-17T15:55:07+00:00",
     "ba386186b689658e090d": "2026-12-17T15:53:23+00:00",
     "c2d8da4ee280ae58297b": "2026-12-17T15:52:19+00:00",
@@ -70,6 +84,7 @@
     "995996f368f099131a5d": "2026-12-17T14:04:08+00:00",
     "6867ce1dec819f99106b": "2026-12-17T14:03:23.962000+00:00",
     "25a02bb4eeea53b161d2": "2026-12-17T14:01:19+00:00",
+    "62ea552806470d925533": "2026-12-17T14:00:51+00:00",
     "6539f95e52f1da2e5d2e": "2026-12-17T14:00:41+00:00",
     "dc711f1ec994e0336ca1": "2026-12-17T14:00:22+00:00",
     "2f461d7152bfeca31d44": "2026-12-17T14:00:22+00:00",
@@ -79,6 +94,7 @@
     "c2498215f9aa847dcfa5": "2026-12-17T14:00:00+00:00",
     "0f9dd5d8b3dae71ba32b": "2026-12-17T14:00:00+00:00",
     "b3ff3e9373b2e8e28a51": "2026-12-17T13:59:28+00:00",
+    "3f7ec51f83317f401ec7": "2026-12-17T13:59:25+00:00",
     "4d957762f7079945c1f9": "2026-12-17T13:59:02+00:00",
     "6a8ee93585a338b3ce48": "2026-12-17T13:58:52+00:00",
     "15debafdd61c4765091e": "2026-12-17T13:56:51+00:00",
@@ -4261,6 +4277,22 @@
       "sent_utc": "2026-12-17T16:02:44.071591+00:00",
       "url": "https://www.dsogaming.com/mods/s-t-a-l-k-e-r-shadow-of-chernobyl-mod-adds-path-tracing/",
       "tier": "HOT"
+    },
+    {
+      "topic": "gta-6-november-2026-us-spending-boost",
+      "summary": "GTA 6 and Zelda boost US spending to $7.14bn",
+      "source": "Reddit: r/Games",
+      "sent_utc": "2026-12-17T16:32:30.447382+00:00",
+      "url": "https://www.reddit.com/r/Games/comments/1yn3cgo/gta-6-and-ocarina_of_time_boost_us_video_game/",
+      "tier": "RED"
+    },
+    {
+      "topic": "amd-ryzen-ai-500-medusa-point-zen6-apu",
+      "summary": "AMD Medusa Point 22-core Zen6 APU spotted",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-17T16:32:30.447382+00:00",
+      "url": "https://videocardz.com/newz/amd-ryzen-ai-500-medusa-point-22-core-zen6-apu-spotted-with-radeon-960m-graphics",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4272,65 +4304,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "4",
-        "5080",
-        "egpu",
-        "fast",
-        "gpd",
-        "how",
-        "is",
-        "mini",
-        "rtx",
-        "ultra",
-        "usb",
-        "v2"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-15T16:12:12+00:00"
-    },
-    {
-      "tokens": [
-        "foretold",
-        "grail",
-        "king",
-        "tainted"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-15T16:14:00+00:00"
-    },
-    {
-      "tokens": [
-        "008",
-        "1",
-        "15",
-        "2",
-        "blood",
-        "dawnwalker",
-        "hotfix",
-        "of",
-        "on",
-        "version"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-15T16:17:27+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "cards",
-        "collectible",
-        "exploit",
-        "gta",
-        "is",
-        "looking",
-        "search",
-        "simple"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-15T16:30:00+00:00"
-    },
     {
       "tokens": [
         "28",
@@ -12339,9 +12312,225 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T15:59:56+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "dawn",
+        "excited",
+        "firesprite",
+        "gold",
+        "gone",
+        "re",
+        "share",
+        "so",
+        "to",
+        "today",
+        "until"
+      ],
+      "source": "Reddit: r/PS5",
+      "first_seen_utc": "2026-12-17T13:59:25+00:00"
+    },
+    {
+      "tokens": [
+        "bloodline",
+        "da",
+        "demo",
+        "echoes",
+        "solitude",
+        "today"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T15:56:28+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "2k27",
+        "4",
+        "call",
+        "collection",
+        "days",
+        "duty",
+        "free",
+        "legacy",
+        "man",
+        "mega",
+        "modern"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-17T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "favourite",
+        "rate",
+        "reminder",
+        "still",
+        "there",
+        "time",
+        "to",
+        "year"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-17T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "ferrari",
+        "hot",
+        "infinite",
+        "pack",
+        "rush",
+        "wheels"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-17T16:00:15+00:00"
+    },
+    {
+      "tokens": [
+        "box",
+        "capcom",
+        "collectibles",
+        "in",
+        "still"
+      ],
+      "source": "YouTube: Capcom USA",
+      "first_seen_utc": "2026-12-17T16:00:29+00:00"
+    },
+    {
+      "tokens": [
+        "22",
+        "500",
+        "960m",
+        "ai",
+        "amd",
+        "apu",
+        "core",
+        "graphics",
+        "medusa",
+        "point",
+        "radeon",
+        "ryzen"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-17T16:04:44+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "6",
+        "best",
+        "breaks",
+        "gta",
+        "in",
+        "record",
+        "seller",
+        "us"
+      ],
+      "source": "Reddit: r/NintendoSwitch2",
+      "first_seen_utc": "2026-12-17T16:13:56+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "candy",
+        "fish",
+        "fishing",
+        "gta",
+        "location",
+        "lure",
+        "secret"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-17T16:14:19+00:00"
+    },
+    {
+      "tokens": [
+        "available",
+        "crusaders",
+        "date",
+        "demo",
+        "sets",
+        "toxic"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T16:14:33+00:00"
+    },
+    {
+      "tokens": [
+        "creme",
+        "in",
+        "jd",
+        "lpl",
+        "sign",
+        "tarzan"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T16:20:34+00:00"
+    },
+    {
+      "tokens": [
+        "counter",
+        "furia",
+        "major",
+        "most",
+        "of",
+        "one",
+        "opinion",
+        "pgl",
+        "romantic",
+        "singapore",
+        "strike",
+        "triumph"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T16:22:20+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "auto",
+        "best",
+        "cheat",
+        "cheats",
+        "codes",
+        "grand",
+        "gta",
+        "theft"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T16:25:14+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-november-2026-us-spending-boost",
+      "title": "GTA 6 и ремейк Ocarina of Time подняли расходы на игры в США до $7.14 млрд в ноябре 2026 года",
+      "source": "Reddit: r/Games",
+      "url": "https://www.reddit.com/r/Games/comments/1yn3cgo/gta-6-and-ocarina_of_time_boost_us_video_game/",
+      "summary": "В ноябре 2026 года расходы на видеоигры в США выросли на 31% и достигли рекордных $7.14 млрд по данным Circana. GTA 6 стала крупнейшим релизом в истории США за первый месяц и лидером продаж на PS5 и Xbox Series, а ремейк The Legend of Zelda: Ocarina of Time обошел Donkey Kong Bananza на Nintendo Switch 2. Общие продажи консолей выросли на 56% до $1.1 млрд, причем Switch 2 лидирует по продажам с базой на 19% выше ориг",
+      "published_utc": "2026-12-17T16:32:30.447382+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": true,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (IGN, GameSpot, VGC, Eurogamer)"
+    },
+    {
+      "id": "amd-ryzen-ai-500-medusa-point-zen6-apu",
+      "title": "Утечка: 22-ядерный гибридный процессор AMD Medusa Point на архитектуре Zen 6 замечен в Geekbench",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/amd-ryzen-ai-500-medusa-point-22-core-zen6-apu-spotted-with-radeon-960m-graphics",
+      "summary": "Инженерный сэмпл 22-ядерного и 44-поточного процессора AMD Medusa Point (платформа MDS28) отметился в Geekbench с базовой частотой 2.4 ГГц и разгоном до 3.95 ГГц. Чип объединяет 10-ядерный APU и дополнительный 12-ядерный Zen6 CCD с суммарным объемом L3-кэша 64 МБ. В тестах он набрал 3,105 баллов в одноядерном и 21,277 баллов в многоядерном режимах, а графика Radeon 960M (RDNA 3.5) выдала 27,046 баллов в OpenCL.",
+      "published_utc": "2026-12-17T16:32:30.447382+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "stalker-shadow-of-chernobyl-path-tracing-mod",
       "title": "S.T.A.L.K.E.R. с RTX: вышел мод X-Ray DXR с полноценным Path Tracing",
@@ -12613,6 +12802,22 @@
       }
     },
     {
+      "id": "62ea552806470d925533",
+      "title": "GTA 6 and Ocarina of Time boost US video game spending 31% to $7.14bn in November 2026",
+      "source": "Reddit: r/Games",
+      "url": "https://www.reddit.com/r/Games/comments/1yn3cgo/gta_6_and_ocarina_of_time_boost_us_video_game/",
+      "summary": "[475 upvotes, 99 comments, 189.9/hr]\nExternal link: https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
+      "published_utc": "2026-12-17T14:00:51+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 475,
+        "comments": 99,
+        "velocity": 189.9
+      }
+    },
+    {
       "id": "fb0831a1427cce5e9f15",
       "title": "Toxic Crusaders launches April 1, 2027 www.gematsu.com/2026/12/toxi...",
       "source": "Bluesky: Gematsu",
@@ -12838,22 +13043,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Факты подтверждены текстом VGC и отчетом Variety."
-    },
-    {
-      "id": "f28e3e667930cf85739c",
-      "title": "Somewhere in the Grassrivers",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yn0lhy/somewhere_in_the_grassrivers/",
-      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 33 upvotes, 8 comments, 91.6/hr]\nAs if on cue, I found this prosthetic leg after fighting a crocodile. I wish I put a marker down lol",
-      "published_utc": "2026-12-17T11:36:04+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 33,
-        "comments": 8,
-        "velocity": 91.6
-      }
     },
     {
       "id": "gta-6-22-hour-speedrun-world-record",
@@ -13312,22 +13501,6 @@
       }
     },
     {
-      "id": "0a3f09f6ac3060aedb42",
-      "title": "Great Resident Evil sale at Humble Bundle",
-      "source": "Reddit: r/NintendoSwitch2",
-      "url": "https://www.reddit.com/r/NintendoSwitch2/comments/1ymkx7v/great_resident_evil_sale_at_humble_bundle/",
-      "summary": "[Flair: Discussion | 200 upvotes, 122 comments, 74.7/hr]\nHumble has switch 2 copies of resident evil 2 & 7 for 60-80% off right now, just thought I'd pass along.",
-      "published_utc": "2026-12-16T21:17:51+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 200,
-        "comments": 122,
-        "velocity": 74.7
-      }
-    },
-    {
       "id": "eu-state-aid-rules-gaming-funding",
       "title": "Европа признала игры культурой: студии смогут получать госфинансирование без одобрения Комиссии",
       "source": "GamesIndustry.biz",
@@ -13502,22 +13675,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "571d6ad12926ccc1467c",
-      "title": "Squadron 42 | Official Release Date Trailer",
-      "source": "Reddit: r/Games",
-      "url": "https://www.reddit.com/r/Games/comments/1ymd8h9/squadron_42_official_release_date_trailer/",
-      "summary": "[Flair: Trailer | 264 upvotes, 246 comments, 90.6/hr]\nExternal link: https://www.youtube.com/watch?v=D2PJzlonUYw",
-      "published_utc": "2026-12-16T16:06:06+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 264,
-        "comments": 246,
-        "velocity": 90.6
-      }
     }
   ],
   "feed_cache": {
@@ -13525,36 +13682,36 @@
       "etag": "\"a68707918ce9b54eaa6d951155cf69a4\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"3c499dd2627eadfdf7372414a85efc61\"",
-      "last_modified": "Thu, 17 Dec 2026 15:00:00 GMT"
+      "etag": "W/\"eb375d89bcd92402e9e399eb25649480\"",
+      "last_modified": "Thu, 17 Dec 2026 16:13:11 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"de08adb6b23757e2597d843687142861\"",
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 15:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 16:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"6b9a25dedbe2473822adeb2d12b206ac\"",
-      "last_modified": "Thu, 17 Dec 2026 15:34:18 GMT"
+      "etag": "\"79a77489cf9fb7c1ee3d25ead1aefca5\"",
+      "last_modified": "Thu, 17 Dec 2026 16:10:34 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"791dd3a3a71d6d4730e9fd5f6d0c6ee9\"",
-      "last_modified": "Thu, 17 Dec 2026 15:23:30 GMT"
+      "etag": "W/\"0d675ac3f3a115b5563b51efb34a3e1d\"",
+      "last_modified": "Thu, 17 Dec 2026 16:25:15 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"1763283e5132ac875d3ec1a436d0d909\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b240721-a43\"",
-      "last_modified": "Thu, 17 Dec 2026 16:00:33 GMT"
+      "etag": "W/\"6b240e29-a81\"",
+      "last_modified": "Thu, 17 Dec 2026 16:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 14:00:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 15:59:23 GMT"
+      "last_modified": "Thu, 17 Dec 2026 16:29:08 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -13565,5 +13722,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T16:02:44.582162+00:00"
+  "updated_utc": "2026-12-17T16:32:30.997202+00:00"
 }
