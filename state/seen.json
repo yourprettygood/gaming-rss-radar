@@ -1,5 +1,15 @@
 {
   "seen": {
+    "f229370184a34ca673e6": "2026-12-17T09:00:15+00:00",
+    "7ea6ede6906558be518b": "2026-12-17T09:00:06+00:00",
+    "1c9b0d2bb94bf2581432": "2026-12-17T08:57:22+00:00",
+    "a67793767063d82ceca3": "2026-12-17T08:57:01+00:00",
+    "67ebb2b4252d163c8535": "2026-12-17T08:56:23+00:00",
+    "deb8d060b6ebfb7ff3b8": "2026-12-17T08:54:58+00:00",
+    "15667db2fd74a20ae8c3": "2026-12-17T08:53:26+00:00",
+    "b47f31102c4052ed13b0": "2026-12-17T08:39:41+00:00",
+    "29f0ad3a8cb2e8e109e1": "2026-12-17T08:38:16+00:00",
+    "7b8a30d2e8ce5e633505": "2026-12-17T08:35:25+00:00",
     "81fa24c0cd18b02b1df2": "2026-12-17T08:30:13+00:00",
     "0bb82b09d64245b9cb1c": "2026-12-17T08:29:38+00:00",
     "17c23aa4c79a855a2c21": "2026-12-17T08:25:38+00:00",
@@ -3324,12 +3334,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "sapphire-warns-radeon-gpu-price-hikes",
-      "summary": "Sapphire advises buyers not to delay purchasing Radeon graphics cards",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-14T09:01:12.791183+00:00"
-    },
-    {
       "topic": "gta-6-taiwanese-flag-china-controversy",
       "summary": "Taiwanese flag in GTA VI sparks controversy in China",
       "source": "RockstarINTEL",
@@ -3930,42 +3934,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "ads",
-        "free",
-        "implements",
-        "in",
-        "mobile",
-        "number",
-        "of",
-        "play",
-        "pre",
-        "roblox",
-        "roll",
-        "small"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-15T08:46:40+00:00"
-    },
-    {
-      "tokens": [
-        "3070",
-        "back",
-        "bring",
-        "chips",
-        "ga102",
-        "geforce",
-        "gigabyte",
-        "msi",
-        "palit",
-        "rtx",
-        "ti",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-15T08:49:20+00:00"
-    },
-    {
-      "tokens": [
         "copies",
         "despite",
         "eight",
@@ -4313,18 +4281,6 @@
     },
     {
       "tokens": [
-        "blades",
-        "momohime",
-        "muramasa",
-        "of",
-        "revenant",
-        "tale"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-15T09:00:53+00:00"
-    },
-    {
-      "tokens": [
         "28",
         "hyperdelicious",
         "mago"
@@ -4522,17 +4478,6 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-15T13:29:00+00:00"
-    },
-    {
-      "tokens": [
-        "astro",
-        "bot",
-        "collectibles",
-        "guide",
-        "walkthrough"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-15T09:00:00+00:00"
     },
     {
       "tokens": [
@@ -10769,9 +10714,223 @@
       ],
       "source": "Reddit: r/pcmasterrace",
       "first_seen_utc": "2026-12-17T08:30:13+00:00"
+    },
+    {
+      "tokens": [
+        "is",
+        "necessary",
+        "officer",
+        "really"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T08:35:25+00:00"
+    },
+    {
+      "tokens": [
+        "bills",
+        "cocaine",
+        "in",
+        "inside",
+        "it",
+        "jewelry",
+        "marked",
+        "miss",
+        "my",
+        "nepal",
+        "or",
+        "saw"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T08:38:16+00:00"
+    },
+    {
+      "tokens": [
+        "by",
+        "huang",
+        "jensen",
+        "no",
+        "type"
+      ],
+      "source": "Reddit: r/nvidia",
+      "first_seen_utc": "2026-12-17T08:39:41+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "broken",
+        "do",
+        "is",
+        "police",
+        "system",
+        "think",
+        "very",
+        "wanted",
+        "yall"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T08:53:26+00:00"
+    },
+    {
+      "tokens": [
+        "damn",
+        "jason",
+        "playing",
+        "sorry"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T08:54:58+00:00"
+    },
+    {
+      "tokens": [
+        "goin",
+        "she",
+        "thru",
+        "trainin"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T08:56:23+00:00"
+    },
+    {
+      "tokens": [
+        "actually",
+        "but",
+        "can",
+        "clothes",
+        "during",
+        "few",
+        "guns",
+        "missions",
+        "money",
+        "of",
+        "on",
+        "restricted"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T08:57:22+00:00"
+    },
+    {
+      "tokens": [
+        "165hz",
+        "45gx950c",
+        "5k2k",
+        "lg",
+        "monitor",
+        "panel",
+        "rate",
+        "refresh",
+        "tandem",
+        "woled"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-17T09:00:06+00:00"
+    },
+    {
+      "tokens": [
+        "gator",
+        "giant",
+        "reference"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T09:00:15+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "f229370184a34ca673e6",
+      "title": "Giant Gator Reference",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymy7sf/giant_gator_reference/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nIn Leaf Links you can find a massive alligator chilling near one of the holes. I may be wrong but I think this was a deliberate reference to this viral footage from around a decade ago showing the infamous giant gator roaming around a golf course.",
+      "published_utc": "2026-12-17T09:00:15+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "1c9b0d2bb94bf2581432",
+      "title": "Guns and clothes: two of the few things we can actually spend money on, but restricted during missions.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymy68j/guns_and_clothes_two_of_the_few_things_we_can/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nEveryone has already brought up how there is nothing to really spend money on, I won’t rant on that further. However, it’s infuriating that I have spent time and money buying/customizing my guns and shopping for clothes, and then main missions (seems very heavy in chapter 4) pick your clothes and guns for you!?!\nExamples: Running security for D’s",
+      "published_utc": "2026-12-17T08:57:22+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "a67793767063d82ceca3",
+      "title": "Do yall think the wanted system is very broken?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymy62h/do_yall_think_the_wanted_system_is_very_broken/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nLets start with robberies....\nIv been practicing trying to get my store robberies alot cleaner with no alarm sound and no cops being alerted, but i find it to be almost impossible, because after threatening the store NPCs they alert the police the second i go into the back room to clean out the safe.\nIts so rewarding getting that \"clean getaway\" ",
+      "published_utc": "2026-12-17T08:57:01+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "67ebb2b4252d163c8535",
+      "title": "She's goin' thru trainin'",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymy5qy/shes_goin_thru_trainin/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T08:56:23+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "deb8d060b6ebfb7ff3b8",
+      "title": "Damn..sorry for playing your game Jason",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymy50f/damnsorry_for_playing_your_game_jason/",
+      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T08:54:58+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "15667db2fd74a20ae8c3",
+      "title": "Do yall think the wanted system and police Ai is very broken?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymy47c/do_yall_think_the_wanted_system_and_police_ai_is/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nLets start with robberies....\nIv been practicing trying to get my store robberies alot cleaner with no alarm sound and no cops being alerted, but i find it to be almost impossible, because after threatening the store NPCs they alert the police the second i go into the back room to clean out the safe.\nIts so rewarding getting that \"clean getaway\" ",
+      "published_utc": "2026-12-17T08:53:26+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "0bb82b09d64245b9cb1c",
       "title": "Who can beat the master.of dance?",
@@ -11177,102 +11336,6 @@
       "url": "https://www.reddit.com/r/GTA6/comments/1ymv331/cant_solve_phone_puzzle_tenebrae_lux/",
       "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nI cannot for the life of me seem to figure out how to order the numbers I get from this puzzle, I've tried tons of different sequences but I cannot figure it out for the life of me. Any help at this point would be greatly appreciated. Here are my notes:\n>!Oct 11 - phone rung 4 times instead of 6\nOct 14 - recording says 1924 instead of 1926\nOct 20 - slowed ",
       "published_utc": "2026-12-17T05:41:17+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "2a9e7f3331b3461b2885",
-      "title": "These are the small details that make this game so good!",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymv2nd/these_are_the_small_details_that_make_this_game/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nThis is just one of the little things that make this game feel so good in GTA 5 I could’ve teleported to the roof of the building and the cops would still know where I was at. I was running out of the building and instinctively thought to crouch down and hide behind a car as I ran past because that’s just a logical thing to do, and it worked to p",
-      "published_utc": "2026-12-17T05:40:37+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "c7d1410e7ca695fc4cd6",
-      "title": "Frustrations in Chapter 4",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymv0pp/frustrations_in_chapter_4/",
-      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 4.0/hr]\nChapter four sucks. I really am sick of the separation of these two.\nHeists I got good at in Chp 3 doing it together. But now we’re apart and it’s 10x harder.\nThe Y is not a fun place. Too much effort to sleep each day.\nQuality of life kind of goes down hill as their “quality of life” might go up.\nJust venting but damn.\nI’m also convinced my save is cursed. I’m w",
-      "published_utc": "2026-12-17T05:37:25+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "077237e1df72a71a27f7",
-      "title": "Flipping a yacht with a fishing rod",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymv0gv/flipping_a_yacht_with_a_fishing_rod/",
-      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nSome weird glitch with the collision between the fishing rod and this yacht. Don't know if this happens with every yacht or if this was a one-off thing, I didn't bother testing it again. It only happened while changing lures.",
-      "published_utc": "2026-12-17T05:37:01+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "e05c081c58bb7b30b57b",
-      "title": "Mattia",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymv060/mattia/",
-      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\ndid anyone feel bad for Mattia after finishing the story? he made a decision to protect his family that whole Yacht mission was just him coping a facade trying to make his life seem better than it actually is especially after seeing how humiliated him and Kat were in chapter 5 just being Giorgios lap dogs, i just kinda pity him he said he came to",
-      "published_utc": "2026-12-17T05:36:35+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "ac0ace40c9ce9396fa0f",
-      "title": "She's an angel🪽",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymuyie/shes_an_angel/",
-      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T05:33:58+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "0ca6b35a5d7cb3e8008a",
-      "title": "I HATE THE AIRPORT HEIST",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymuy9p/i_hate_the_airport_heist/",
-      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 1 upvotes, 0 comments, 4.0/hr]\nLATE CHAPTER 4 SPOILERS! Why at no point does no one shoot their main enemy. They go from shooting 50 cops without a thought to watching one of their closest friends get threatened with a gun and doing nothing. All the corny ass lines while the plane is crashing and multiple characters dying for absolutely no reason. >!WHY DOES ",
-      "published_utc": "2026-12-17T05:33:33+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": true,
@@ -12048,7 +12111,7 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 08:28:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 08:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"b02b8638feb497b06f873f9e280f4516\"",
@@ -12062,14 +12125,14 @@
       "etag": "W/\"f223c5059550926afcb8458b5aca7cf7\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b239da9-9c7\"",
-      "last_modified": "Thu, 17 Dec 2026 08:30:33 GMT"
+      "etag": "W/\"6b23a4b0-9c6\"",
+      "last_modified": "Thu, 17 Dec 2026 09:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 08:30:03 GMT"
+      "last_modified": "Thu, 17 Dec 2026 08:59:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -12080,5 +12143,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T08:31:53.199991+00:00"
+  "updated_utc": "2026-12-17T09:01:31.168794+00:00"
 }
