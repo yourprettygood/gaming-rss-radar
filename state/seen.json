@@ -1,5 +1,8 @@
 {
   "seen": {
+    "4990c1dc562e52d30986": "2026-12-17T21:53:28+00:00",
+    "85378127bb4098b391eb": "2026-12-17T21:41:59.692000+00:00",
+    "da9d3453115ca441a188": "2026-12-17T21:35:13+00:00",
     "6c05a6ff1e19a4b8f599": "2026-12-17T21:23:07.806000+00:00",
     "38d28bd0b549f8182a61": "2026-12-17T21:14:15+00:00",
     "bbc9d201ed3975c47bff": "2026-12-17T21:03:12+00:00",
@@ -13560,9 +13563,89 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-17T21:14:15+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "2",
+        "ai",
+        "assets",
+        "bomb",
+        "claims",
+        "during",
+        "review",
+        "simulator",
+        "tabletop",
+        "used",
+        "zero"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T21:35:13+00:00"
+    },
+    {
+      "tokens": [
+        "blends",
+        "in",
+        "it",
+        "on",
+        "well"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-17T21:41:59.692000+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "best",
+        "gta",
+        "mods",
+        "on"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T21:53:28+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "4990c1dc562e52d30986",
+      "title": "Best GTA 6 Mods on PS5, XBOX & PC",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/best-gta-6-mods/",
+      "summary": "This detailed guide provides a list of mods that are available online for GTA 6, and the possibilities seem endless.",
+      "published_utc": "2026-12-17T21:53:28+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "85378127bb4098b391eb",
+      "title": "it blends in well on the 🌲",
+      "source": "Bluesky: Tom Warren",
+      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n4vh3i4xo22k",
+      "summary": "it blends in well on the 🌲\n[Bluesky engagement: 27 likes, 1 reposts, 1 replies]",
+      "published_utc": "2026-12-17T21:41:59.692000+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 27,
+        "reposts": 1,
+        "replies": 1
+      }
+    },
+    {
+      "id": "da9d3453115ca441a188",
+      "title": "Tabletop Simulator Claims Zero AI Assets Used During 2.0 Review Bomb",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/tabletop-simulator-claims-zero-ai-assets/",
+      "summary": "Tabletop Simulator has been largely adored since it first came out. Now, the 2.0 update is making players question how it was made.",
+      "published_utc": "2026-12-17T21:35:13+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "sideshow-rockstar-official-gta-6-figures",
       "title": "Rockstar анонсировала официальные фигурки по GTA 6",
@@ -13620,42 +13703,6 @@
       "url": "https://news.xbox.com/en-us/2026/12/17/pba-pro-bowling-2027-is-here/",
       "summary": "Summary Out now on XBOX Series X|S and Windows. Learn about new features in the game in the updated version. New career mode, new pros, new venues, and more.\nIf you’ve been chasing strikes in PBA Pro Bowling 2026 since it was released with XBOX Game Pass last summer, you won’t want to miss out on PBA Pro Bowling 2027 . The new game feels completely different from last year’s edition in the best way. This year’s game ",
       "published_utc": "2026-12-17T21:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "e3598362a7053d664667",
-      "title": "Where Winds Meet Will Get Ray Tracing for Shadows, Reflections, and Lighting on December 25",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/where-winds-meet-will-get-ray-tracing-for-shadows-reflections-and-lighting-on-december-25/",
-      "summary": "NetEase Games has announced that Where Winds Meet will get ray-traced shadows, reflections, and lighting on December 25. The game will also support NVIDIA Ray Reconstruction. This should make its ray-traced effects look even better. Last month, NetEase added support for NVIDIA DLSS 5. As I said in my article, this is the best use … Continue reading Where Winds Meet Will Get Ray Tracing for Shadows, Reflections, and L",
-      "published_utc": "2026-12-17T20:47:25+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "dda47b848f0eee755fa8",
-      "title": "Invincible VS Update 1.024.000 Goes Live on December 17",
-      "source": "MP1st",
-      "url": "https://mp1st.com/title-updates-and-patches/invincible-vs-update-1-024-000-goes-live-on-december-17",
-      "summary": "An Invincible VS hotfix is now available across all platforms on December 17. Console gamers will see the update listed as Version 1.024 | 1.024.000.\nThis is a small emergency hotfix rather than a major content update. It addresses two specific issues affecting Agent Spider, including an infinite loop with his Super 1 and unintended damage from his Auto Combo.\nHere are the complete patch notes for the latest Invincib",
-      "published_utc": "2026-12-17T20:20:12+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "88768e2eaf61ea3d87ee",
-      "title": "Tiny Bookshop: Arts & Crafts Expansion – Launch Trailer – Nintendo Switch",
-      "source": "YouTube: Nintendo America",
-      "url": "https://www.youtube.com/watch?v=Rna-aIqOpd4",
-      "summary": "Play Tiny Bookshop: Arts & Crafts Expansion now on Nintendo Switch:\nYour tiny bookshop is going somewhere new! The Arts & Crafts Expansion for Tiny Bookshop includes two new places to sell books, 24 wagon parts, a stolen painting mystery, and a secret new pet.\n#TinyBookshop\nVisit Nintendo.com for more info:\nFollow Nintendo of America",
-      "published_utc": "2026-12-17T20:00:18+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -14691,36 +14738,36 @@
       "etag": "\"04452df1faedbaba5e0f070efa47bfff\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"cf99765e300bb82dadfccb655158bbae\"",
-      "last_modified": "Thu, 17 Dec 2026 21:00:00 GMT"
+      "etag": "W/\"476da115b979d6e386e9fe2f7ba7be2c\"",
+      "last_modified": "Thu, 17 Dec 2026 21:35:18 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"de08adb6b23757e2597d843687142861\"",
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 21:28:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 21:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ff99044cdc20a1e7ceedc242de3a79c0\"",
       "last_modified": "Thu, 17 Dec 2026 18:57:36 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"e94574fc035cb704eb09f37f2c2d56a1\"",
-      "last_modified": "Thu, 17 Dec 2026 21:02:01 GMT"
+      "etag": "W/\"f18a9fe4d52f77504044746fe02fbd7f\"",
+      "last_modified": "Thu, 17 Dec 2026 21:55:24 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b245478-a80\"",
-      "last_modified": "Thu, 17 Dec 2026 21:30:32 GMT"
+      "etag": "W/\"6b245a54-a82\"",
+      "last_modified": "Thu, 17 Dec 2026 21:55:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 21:30:10 GMT"
+      "last_modified": "Thu, 17 Dec 2026 21:54:06 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14731,5 +14778,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-17T21:32:17.064635+00:00"
+  "updated_utc": "2026-12-17T21:59:21.965905+00:00"
 }
