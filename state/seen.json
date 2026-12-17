@@ -1,9 +1,42 @@
 {
   "seen": {
+    "58737b48c3d7dcbfdd3e": "2026-12-17T14:29:34.571000+00:00",
+    "9b18892532496a4b0562": "2026-12-17T14:29:09+00:00",
+    "9ed23a185f8f70dccc2f": "2026-12-17T14:26:53+00:00",
+    "24d897a25ec42496fbfc": "2026-12-17T14:26:36+00:00",
+    "334d9acf8d4cedd9928c": "2026-12-17T14:25:45+00:00",
+    "4d45f924fa79c9bb9f8a": "2026-12-17T14:24:19+00:00",
+    "7e41a7ccd748459c8e33": "2026-12-17T14:24:16+00:00",
+    "e2cba39559c0b3cf1d81": "2026-12-17T14:23:55+00:00",
+    "8eec9fdbb6cad152e73f": "2026-12-17T14:23:27.853000+00:00",
+    "498f8c00acbe0dae553d": "2026-12-17T14:22:39+00:00",
+    "9e3cdfc2b0e2b8f40db5": "2026-12-17T14:20:18+00:00",
+    "407d54d60e14a338d2cb": "2026-12-17T14:20:11+00:00",
+    "d3bef174f527ab273e93": "2026-12-17T14:16:53.189000+00:00",
+    "0e59084eff866ff6d850": "2026-12-17T14:15:36.009000+00:00",
+    "03db43ff3e9755072ca3": "2026-12-17T14:15:26+00:00",
+    "f4d3560deec293d2b27f": "2026-12-17T14:15:22+00:00",
+    "8fd7607449351c6b23d6": "2026-12-17T14:14:32+00:00",
+    "668402df1250fe4ea6dc": "2026-12-17T14:14:19.892000+00:00",
+    "e86df41006e0064f7f2f": "2026-12-17T14:11:52+00:00",
+    "a714c3c18117f05b6ad1": "2026-12-17T14:11:41+00:00",
+    "1a5dac8ffb2fac21f476": "2026-12-17T14:09:58.996000+00:00",
+    "c759f9676700bad97c8d": "2026-12-17T14:09:32+00:00",
+    "b09e400618dcf3695ef5": "2026-12-17T14:09:01.967000+00:00",
+    "3415f13ac45773e42d6e": "2026-12-17T14:08:48+00:00",
+    "b2ed425bb19f7a02eb44": "2026-12-17T14:07:52+00:00",
+    "153d1fa0bf6fef0509a5": "2026-12-17T14:04:35.270000+00:00",
+    "995996f368f099131a5d": "2026-12-17T14:04:08+00:00",
+    "6867ce1dec819f99106b": "2026-12-17T14:03:23.962000+00:00",
+    "25a02bb4eeea53b161d2": "2026-12-17T14:01:19+00:00",
     "6539f95e52f1da2e5d2e": "2026-12-17T14:00:41+00:00",
+    "dc711f1ec994e0336ca1": "2026-12-17T14:00:22+00:00",
+    "2f461d7152bfeca31d44": "2026-12-17T14:00:22+00:00",
     "fb0831a1427cce5e9f15": "2026-12-17T14:00:12.126000+00:00",
     "2b8738567eaf016aacdf": "2026-12-17T14:00:00+00:00",
     "d09818c17d3ed03c0842": "2026-12-17T14:00:00+00:00",
+    "c2498215f9aa847dcfa5": "2026-12-17T14:00:00+00:00",
+    "0f9dd5d8b3dae71ba32b": "2026-12-17T14:00:00+00:00",
     "b3ff3e9373b2e8e28a51": "2026-12-17T13:59:28+00:00",
     "4d957762f7079945c1f9": "2026-12-17T13:59:02+00:00",
     "6a8ee93585a338b3ce48": "2026-12-17T13:58:52+00:00",
@@ -3473,12 +3506,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "xbox-gta-6-achievement-ban-statement",
-      "summary": "XBOX Issues Statement on AI Mods Banning Accounts Over GTA 6 Achievement",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-14T14:31:36.157412+00:00"
-    },
-    {
       "topic": "52fe2bfaae8dc8ed9b93",
       "summary": "The Invincible now available for Switch https://www.gematsu.com/2026/12/the-invincible-now",
       "source": "Bluesky: Gematsu",
@@ -4163,6 +4190,38 @@
       "sent_utc": "2026-12-17T13:32:10.719129+00:00",
       "url": "https://videocardz.com/newz/gigabyte-teases-ultra-thin-aorus-master-gaming-laptop-with-intel-nova-lake",
       "tier": "HOT"
+    },
+    {
+      "topic": "witcher-4-lady-gaga-villain-reveal",
+      "summary": "Lady Gaga designed as main villain for Witcher 4",
+      "source": "MP1st",
+      "sent_utc": "2026-12-17T14:32:02.481905+00:00",
+      "url": "https://mp1st.com/news/the-witcher-4-villain-designed-for-lady-gaga-rewritten-if-declined",
+      "tier": "RED"
+    },
+    {
+      "topic": "stranger-than-heaven-prologue-demo",
+      "summary": "Stranger Than Heaven prologue demo now available",
+      "source": "Gematsu",
+      "sent_utc": "2026-12-17T14:32:02.481905+00:00",
+      "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series",
+      "tier": "HOT"
+    },
+    {
+      "topic": "conscript-directors-cut-update",
+      "summary": "Conscript Director's Cut update released on PlayStation",
+      "source": "YouTube: PlayStation",
+      "sent_utc": "2026-12-17T14:32:02.481905+00:00",
+      "url": "https://www.youtube.com/watch?v=e_M-PPGybSc",
+      "tier": "HOT"
+    },
+    {
+      "topic": "until-dawn-2-gone-gold",
+      "summary": "Until Dawn 2 has officially gone gold",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-17T14:32:02.481905+00:00",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4uowawkkk2b",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4174,199 +4233,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "102",
-        "138m",
-        "attracts",
-        "daus",
-        "gamefam",
-        "in",
-        "roblox",
-        "three",
-        "up",
-        "years"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-15T14:07:20+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "abyss",
-        "of",
-        "reprise",
-        "tales",
-        "to",
-        "untold"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-15T14:08:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "30",
-        "consoles",
-        "dawn",
-        "fps",
-        "locked",
-        "on",
-        "pro",
-        "to",
-        "until"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-15T14:11:42+00:00"
-    },
-    {
-      "tokens": [
-        "17",
-        "alongside",
-        "attic",
-        "dlc",
-        "trials",
-        "wheelmates"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-15T14:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "date",
-        "wheelmates"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-15T14:15:09+00:00"
-    },
-    {
-      "tokens": [
-        "final",
-        "survivors",
-        "update",
-        "vampire"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-15T14:23:00+00:00"
-    },
-    {
-      "tokens": [
-        "elder",
-        "loading",
-        "make",
-        "screens",
-        "scrolls",
-        "seamless",
-        "transitions",
-        "unnoticeable",
-        "vi",
-        "virtually"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-15T14:26:37+00:00"
-    },
-    {
-      "tokens": [
-        "00",
-        "1",
-        "17",
-        "6",
-        "9",
-        "artplay",
-        "at",
-        "bloodstained",
-        "characters",
-        "engagement",
-        "episode",
-        "on"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-15T14:28:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "easter",
-        "egg",
-        "gta",
-        "leviathan",
-        "monster",
-        "roar",
-        "sea",
-        "walkthrough"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-15T14:29:30+00:00"
-    },
-    {
-      "tokens": [
-        "escape",
-        "is",
-        "next",
-        "season",
-        "snow",
-        "tarkov",
-        "two",
-        "update",
-        "week"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-15T14:29:25+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "available",
-        "day",
-        "forza",
-        "horizon",
-        "looks",
-        "okinawa",
-        "on",
-        "one",
-        "stunning"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-15T14:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "app",
-        "getting",
-        "huge",
-        "is",
-        "later",
-        "refresh",
-        "today",
-        "week"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-15T14:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "arrangements",
-        "terranigma"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-15T14:30:29+00:00"
-    },
-    {
-      "tokens": [
-        "esports",
-        "exclusive",
-        "head",
-        "interview",
-        "krafton",
-        "of",
-        "on",
-        "pubg",
-        "reflects",
-        "roadmap"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-15T14:31:23+00:00"
-    },
     {
       "tokens": [
         "10th",
@@ -11850,9 +11716,505 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T14:00:41+00:00"
+    },
+    {
+      "tokens": [
+        "biggus",
+        "discus",
+        "is",
+        "live",
+        "notes",
+        "patch",
+        "survivors",
+        "update",
+        "vampire"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-15T16:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "co",
+        "delightfully",
+        "feels",
+        "fright",
+        "like",
+        "op",
+        "preview",
+        "stage",
+        "unique"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "dev",
+        "escape",
+        "feeling",
+        "hands",
+        "is",
+        "like",
+        "on",
+        "overcooked",
+        "puzzler",
+        "room",
+        "something",
+        "special"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-17T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "7",
+        "content",
+        "disgaea",
+        "of",
+        "virtueless",
+        "vows"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-17T14:00:22+00:00"
+    },
+    {
+      "tokens": [
+        "conscript",
+        "cut",
+        "director",
+        "update"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-17T14:00:22+00:00"
+    },
+    {
+      "tokens": [
+        "demo",
+        "heaven",
+        "prologue",
+        "stranger",
+        "than"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-17T14:03:23.962000+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "blender",
+        "format",
+        "phase",
+        "project",
+        "schedule",
+        "teams"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T14:07:52+00:00"
+    },
+    {
+      "tokens": [
+        "25",
+        "detectorist",
+        "guild"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T14:08:48+00:00"
+    },
+    {
+      "tokens": [
+        "1st",
+        "2",
+        "apr",
+        "crusaders",
+        "on",
+        "one",
+        "toxic"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-17T14:09:32+00:00"
+    },
+    {
+      "tokens": [
+        "5udcug",
+        "ado",
+        "album",
+        "com",
+        "dogg",
+        "fujihara",
+        "heaven",
+        "kelly",
+        "open",
+        "satoshi",
+        "single",
+        "snoop"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-17T14:09:58.996000+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "declined",
+        "designed",
+        "gaga",
+        "if",
+        "lady",
+        "rewritten",
+        "she",
+        "specifically",
+        "villain",
+        "witcher"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-17T14:11:41+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "box",
+        "but",
+        "enable",
+        "ever",
+        "it",
+        "run",
+        "see",
+        "setting",
+        "unless",
+        "windows",
+        "won"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-17T14:11:52+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "adds",
+        "available",
+        "control",
+        "demo",
+        "dlss",
+        "free",
+        "geforce",
+        "meet",
+        "ray",
+        "reconstruction",
+        "resonant"
+      ],
+      "source": "Reddit: r/nvidia",
+      "first_seen_utc": "2026-12-17T14:14:32+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "artplay",
+        "bloodstained",
+        "characters",
+        "engagement",
+        "episode",
+        "presents",
+        "scarlet"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T14:15:22+00:00"
+    },
+    {
+      "tokens": [
+        "bugs",
+        "default",
+        "don",
+        "it",
+        "me",
+        "on",
+        "outfits",
+        "socks"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T14:20:11+00:00"
+    },
+    {
+      "tokens": [
+        "john",
+        "joker",
+        "speed",
+        "wick"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T14:20:18+00:00"
+    },
+    {
+      "tokens": [
+        "apu",
+        "comes",
+        "deck",
+        "mini",
+        "ryzen",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-17T14:23:55+00:00"
+    },
+    {
+      "tokens": [
+        "compilation",
+        "during",
+        "happened",
+        "my",
+        "of",
+        "races",
+        "ridiculous",
+        "things"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T14:24:16+00:00"
+    },
+    {
+      "tokens": [
+        "comparisons",
+        "size"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T14:24:19+00:00"
+    },
+    {
+      "tokens": [
+        "jason",
+        "sarcastic"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T14:25:45+00:00"
+    },
+    {
+      "tokens": [
+        "beach",
+        "beat",
+        "blast",
+        "finally"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T14:26:36+00:00"
+    },
+    {
+      "tokens": [
+        "character",
+        "intelligence",
+        "is",
+        "like",
+        "not",
+        "really",
+        "stupid",
+        "wise",
+        "writing"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T14:26:53+00:00"
+    },
+    {
+      "tokens": [
+        "gimmicky",
+        "is",
+        "too"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T14:29:09+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "com",
+        "dawn",
+        "firespritega",
+        "gold",
+        "gone",
+        "twitter",
+        "until"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-17T14:29:34.571000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "witcher-4-lady-gaga-villain-reveal",
+      "title": "Леди Гага — главный злодей The Witcher 4: персонажа Аурелию писали специально под неё",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/the-witcher-4-villain-designed-for-lady-gaga-rewritten-if-declined",
+      "summary": "CD Projekt Red подтвердили, что роль Аурелии, нильфгаардского губернатора Цинтры, создавалась эксклюзивно под Леди Гагу. Геймдиректор Себастьян Калемба заявил, что студия была готова полностью переписать персонажа, если бы певица отказалась от участия. Гага активно участвовала в проработке образа, предлагая идеи по «существу» внутри человеческой формы.",
+      "published_utc": "2026-12-17T14:32:02.481905+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (GamesRadar+, Variety, GamingBolt)"
+    },
+    {
+      "id": "until-dawn-2-gone-gold",
+      "title": "Until Dawn 2 ушла на золото: разработка завершена",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4uowawkkk2b",
+      "summary": "Студия Firesprite официально подтвердила, что разработка Until Dawn 2 завершена — игра ушла на золото. Это означает, что мастер-диск готов к тиражированию и переносов даты релиза не ожидается.",
+      "published_utc": "2026-12-17T14:32:02.481905+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "stranger-than-heaven-prologue-demo",
+      "title": "Демо-версия Stranger Than Heaven уже доступна на PS5 и Xbox Series",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series",
+      "summary": "RGG Studio выпустила «Prologue Demo» для игры Stranger Than Heaven. Игроки могут перенести прогресс в полную версию и получить эксклюзивное оружие «Бамбуковый бокуто». Демо позволяет опробовать уникальную боевую систему с раздельным управлением левой и правой сторонами тела героя Макото Дайто.",
+      "published_utc": "2026-12-17T14:32:02.481905+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "conscript-directors-cut-update",
+      "title": "Conscript: Director's Cut — масштабное бесплатное обновление уже в сети",
+      "source": "YouTube: PlayStation",
+      "url": "https://www.youtube.com/watch?v=e_M-PPGybSc",
+      "summary": "Обновление Director's Cut для Conscript доступно на PS4 и PS5. Апдейт включает новые уровни сложности, дополнительные предметы, достижения, а также улучшения качества жизни (QOL) и расширенные настройки доступности.",
+      "published_utc": "2026-12-17T14:32:02.481905+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "8eec9fdbb6cad152e73f",
+      "title": "STRANGER THAN HEAVEN 'Prologue Demo' now available for PS5, Xbox Series www.gematsu.com/2026/12/stra...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4uold7p5225",
+      "summary": "STRANGER THAN HEAVEN 'Prologue Demo' now available for PS5, Xbox Series www.gematsu.com/2026/12/stra...\n[Bluesky engagement: 6 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-17T14:23:27.853000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 6,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
+    {
+      "id": "d3bef174f527ab273e93",
+      "title": "ArtPlay Presents - Episode 1 - Bloodstained: The Scarlet Engagement - Story and Characters (releasing 2027) www.youtube.com/watch?v=1fdS...",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4uo7ktk2c2g",
+      "summary": "ArtPlay Presents - Episode 1 - Bloodstained: The Scarlet Engagement - Story and Characters (releasing 2027) www.youtube.com/watch?v=1fdS...\n[Bluesky engagement: 50 likes, 9 reposts, 2 replies]",
+      "published_utc": "2026-12-17T14:16:53.189000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 50,
+        "reposts": 9,
+        "replies": 2
+      }
+    },
+    {
+      "id": "0e59084eff866ff6d850",
+      "title": "Bloodstained: The Scarlet Engagement 'ArtPlay Presents Episode 1: Story and Characters' video www.gematsu.com/2026/12/bloo...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4uo5b7u7k25",
+      "summary": "Bloodstained: The Scarlet Engagement 'ArtPlay Presents Episode 1: Story and Characters' video www.gematsu.com/2026/12/bloo...\n[Bluesky engagement: 6 likes, 3 reposts, 0 replies]",
+      "published_utc": "2026-12-17T14:15:36.009000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 6,
+        "reposts": 3,
+        "replies": 0
+      }
+    },
+    {
+      "id": "668402df1250fe4ea6dc",
+      "title": "Stranger Than Heaven Steam demo will be out at game launch on Jan 15",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4uo2ymubk2g",
+      "summary": "Stranger Than Heaven Steam demo will be out at game launch on Jan 15\n[Quoted @wario64.bsky.social]: STRANGER THAN HEAVEN Prologue Demo out:\nUS PSN store.playstation.com/en-us/produc...\nXbox www.xbox.com/en-us/games/...\n\nSave data carries to full version of the game and offers exclusive Bamboo Bokuto weapon in the full version of the game.\n[Bluesky engagement: 20 likes, 8 reposts, 2 replies]",
+      "published_utc": "2026-12-17T14:14:19.892000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 20,
+        "reposts": 8,
+        "replies": 2
+      }
+    },
+    {
+      "id": "1a5dac8ffb2fac21f476",
+      "title": "Stranger Than Heaven Single - Snoop Dogg, Tori Kelly, Satoshi Fujihara & ADO open.spotify.com/album/5UDCUG...",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4unt7su3s2g",
+      "summary": "Stranger Than Heaven Single - Snoop Dogg, Tori Kelly, Satoshi Fujihara & ADO open.spotify.com/album/5UDCUG...\n\nwww.youtube.com/watch?v=rq1S...\n[Bluesky engagement: 37 likes, 15 reposts, 1 replies]",
+      "published_utc": "2026-12-17T14:09:58.996000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 37,
+        "reposts": 15,
+        "replies": 1
+      }
+    },
+    {
+      "id": "b09e400618dcf3695ef5",
+      "title": "The Detectorist Guild launches February 25, 2027 www.gematsu.com/2026/12/the-...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4unrjgknc25",
+      "summary": "The Detectorist Guild launches February 25, 2027 www.gematsu.com/2026/12/the-...\n[Bluesky engagement: 6 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-17T14:09:01.967000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 6,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
+    {
+      "id": "153d1fa0bf6fef0509a5",
+      "title": "CONSCRIPT 'Director's Cut' now available for PS5, Xbox Series, PS4, Xbox One, Switch, Epic Games Store, and GOG www.gematsu.com/2026/12/cons",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4unjl4vek25",
+      "summary": "CONSCRIPT 'Director's Cut' now available for PS5, Xbox Series, PS4, Xbox One, Switch, Epic Games Store, and GOG www.gematsu.com/2026/12/cons...\n[Bluesky engagement: 5 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-17T14:04:35.270000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 5,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "6867ce1dec819f99106b",
+      "title": "STRANGER THAN HEAVEN Prologue Demo out:",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4unhh3hn22g",
+      "summary": "STRANGER THAN HEAVEN Prologue Demo out:\nUS PSN store.playstation.com/en-us/produc...\nXbox www.xbox.com/en-us/games/...\n\nSave data carries to full version of the game and offers exclusive Bamboo Bokuto weapon in the full version of the game.\n[Bluesky engagement: 44 likes, 12 reposts, 5 replies]",
+      "published_utc": "2026-12-17T14:03:23.962000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 44,
+        "reposts": 12,
+        "replies": 5
+      }
+    },
     {
       "id": "fb0831a1427cce5e9f15",
       "title": "Toxic Crusaders launches April 1, 2027 www.gematsu.com/2026/12/toxi...",
@@ -12032,22 +12394,6 @@
       }
     },
     {
-      "id": "84d11ef6413f1ae05509",
-      "title": "Epic Gang Shootout/AI Lucia doing work…",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yn21d1/epic_gang_shootoutai_lucia_doing_work/",
-      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 2 upvotes, 0 comments, 8.0/hr]\nYou will notice in the chaos I still managed to get some ground shots on the dog to scare him off without killing",
-      "published_utc": "2026-12-17T12:56:52+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 2,
-        "comments": 0,
-        "velocity": 8.0
-      }
-    },
-    {
       "id": "ea-2k-remove-denuvo-star-wars-midnight-suns",
       "title": "EA и 2K массово удаляют Denuvo из своих игр",
       "source": "DSOGaming",
@@ -12095,38 +12441,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Факты подтверждены текстом VGC и отчетом Variety."
-    },
-    {
-      "id": "6e987b82e1b2750e83aa",
-      "title": "You’ve gotta be kidding me",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yn0rhc/youve_gotta_be_kidding_me/",
-      "summary": "[Flair: :FL1::FL2: | 5 upvotes, 4 comments, 20.0/hr]\nI wanted to to do the red hulk side mission and the bloody happened. Is there a way for me to get it to come back or would I have to reload a save?",
-      "published_utc": "2026-12-17T11:46:27+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 5,
-        "comments": 4,
-        "velocity": 20.0
-      }
-    },
-    {
-      "id": "64e1a334418fd060a0df",
-      "title": "Earbuds in FPP is a vibe",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yn0py1/earbuds_in_fpp_is_a_vibe/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 2 upvotes, 0 comments, 8.0/hr]",
-      "published_utc": "2026-12-17T11:43:52+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 2,
-        "comments": 0,
-        "velocity": 8.0
-      }
     },
     {
       "id": "f28e3e667930cf85739c",
@@ -12345,22 +12659,6 @@
       "verification_ru": "✅ Подтверждено (Gematsu, RPG Site)"
     },
     {
-      "id": "01ad4aaedaacbc5fa558",
-      "title": "The Legend of Heroes: Trails beyond the Horizon II announced for PS5, Switch 2, and PC",
-      "source": "Reddit: r/PS5",
-      "url": "https://www.reddit.com/r/PS5/comments/1ymve27/the_legend_of_heroes_trails_beyond_the_horizon_ii/",
-      "summary": "[Flair: News & Announcements | 38 upvotes, 27 comments, 15.0/hr]\nExternal link: https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc",
-      "published_utc": "2026-12-17T05:59:07+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 38,
-        "comments": 27,
-        "velocity": 15.0
-      }
-    },
-    {
       "id": "3c1b861bf3f3edfc7df5",
       "title": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced www.gematsu.com/2026/12/the-...",
       "source": "Bluesky: Wario64",
@@ -12503,54 +12801,6 @@
         "likes": 8,
         "reposts": 2,
         "replies": 0
-      }
-    },
-    {
-      "id": "ceeda32e07ebf1918a38",
-      "title": "As someone who has never played either, which one do I play first?",
-      "source": "Reddit: r/NintendoSwitch2",
-      "url": "https://www.reddit.com/r/NintendoSwitch2/comments/1ymn9gu/as_someone_who_has_never_played_either_which_one/",
-      "summary": "[Flair: Discussion | 81 upvotes, 173 comments, 27.1/hr]\nGot these two games on sale for the holidays. But which do I play first and why? (For reference my favorite series is Zelda, which I probably love more than life itself. Does that steer me in either direction more?)",
-      "published_utc": "2026-12-16T23:01:27+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 81,
-        "comments": 173,
-        "velocity": 27.1
-      }
-    },
-    {
-      "id": "4bf2b49e77a8c561f96b",
-      "title": "A chill day of fishing and scuba diving",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymn2cl/a_chill_day_of_fishing_and_scuba_diving/",
-      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 2 upvotes, 0 comments, 8.0/hr]",
-      "published_utc": "2026-12-16T22:52:31+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 2,
-        "comments": 0,
-        "velocity": 8.0
-      }
-    },
-    {
-      "id": "58a92453b1143abd7cbe",
-      "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
-      "source": "Reddit: r/PS5",
-      "url": "https://www.reddit.com/r/PS5/comments/1ymmmlk/mega_man_dual_override_launches_april_23_on_ps5/",
-      "summary": "[Flair: :ps: Official | 101 upvotes, 24 comments, 25.4/hr]\nExternal link: https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
-      "published_utc": "2026-12-16T22:32:45+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 101,
-        "comments": 24,
-        "velocity": 25.4
       }
     },
     {
@@ -12937,22 +13187,6 @@
       "engagement": {}
     },
     {
-      "id": "7688acf38612e7e30782",
-      "title": "Halo: Campaign Evolved - /r/Games End of 2026 Discussions",
-      "source": "Reddit: r/Games",
-      "url": "https://www.reddit.com/r/Games/comments/1ymf4lm/halo_campaign_evolved_rgames_end_of_2026/",
-      "summary": "[Flair: End of 2026 Discussion | 36 upvotes, 61 comments, 11.4/hr]\n# [Halo: Campaign Evolved](https://en.wikipedia.org/wiki/Halo:_Campaign_Evolved)\n---\nPlatforms: PC, PS5, XBS\n> Experience where the legend begins. Battle through Halo’s iconic campaign, then squad up with friends for classic PvE survival in Firefight.\n---\nPrompts\n* Does the game capture the feel of the original? Are the updates smartly done?\n* Are the",
-      "published_utc": "2026-12-16T17:21:36+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 36,
-        "comments": 61,
-        "velocity": 11.4
-      }
-    },
-    {
       "id": "571d6ad12926ccc1467c",
       "title": "Squadron 42 | Official Release Date Trailer",
       "source": "Reddit: r/Games",
@@ -12983,70 +13217,6 @@
         "comments": 87,
         "velocity": 45.8
       }
-    },
-    {
-      "id": "39dd32bee2520a7eb1e0",
-      "title": "Bloomberg: ‘Star Wars: Knights of the Old Republic’ Was Nearly Pulled From the Game Awards After Leak",
-      "source": "Reddit: r/PS5",
-      "url": "https://www.reddit.com/r/PS5/comments/1ymaxa4/bloomberg_star_wars_knights_of_the_old_republic/",
-      "summary": "[Flair: Articles & Blogs | 222 upvotes, 66 comments, 63.4/hr]\nExternal link: https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQzMTI1MCwiZXhwIjoxNzk4MDM2MDUwLCJhcnRpY2xlSWQiOiJUUTU2T1RSMjRVOVowMCIsImJjb25uZWN0SWQiOiJCMUVBQkI5NjQ2QUM0REZFQ",
-      "published_utc": "2026-12-16T14:28:42+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 222,
-        "comments": 66,
-        "velocity": 63.4
-      }
-    },
-    {
-      "id": "fd6fe56dc5dea2bcbbd7",
-      "title": "Jason Schreier: “‘Star Wars: Knights of the Old Republic’ Was Nearly Pulled From the Game Awards After Leak”",
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1ymawof/jason_schreier_star_wars_knights_of_the_old/",
-      "summary": "[Flair: Leak | 616 upvotes, 262 comments, 175.4/hr]\nSource: https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQzMTE3OCwiZXhwIjoxNzk4MDM1OTc4LCJhcnRpY2xlSWQiOiJUUTU2T1RSMjRVOVowMCIsImJjb25uZWN0SWQiOiJCMUVBQkI5NjQ2QUM0REZFQTJBRkI4MjI1MzgyQT",
-      "published_utc": "2026-12-16T14:27:57+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 616,
-        "comments": 262,
-        "velocity": 175.4
-      }
-    },
-    {
-      "id": "11b1968ee2a348bfb917",
-      "title": "What are some of the best indie games on Switch 2?",
-      "source": "Reddit: r/NintendoSwitch2",
-      "url": "https://www.reddit.com/r/NintendoSwitch2/comments/1ymauke/what_are_some_of_the_best_indie_games_on_switch_2/",
-      "summary": "[Flair: Discussion | 45 upvotes, 124 comments, 12.6/hr]\nReally looking for any kind of suggestion, especially from people who like the same kinds of games as me! Here are the ones I've played so far (some of these are ones I played on PC instead but they are on switch as well so I am counting them):\n\\- Hollow knight\n\\- Hollow knight: Silksong\n\\- Celeste\n\\- Core keeper\n\\- Death's door\n\\- Binding of Isaac\n\\- Ori and th",
-      "published_utc": "2026-12-16T14:25:12+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 45,
-        "comments": 124,
-        "velocity": 12.6
-      }
-    },
-    {
-      "id": "ab842865cafc8c987d76",
-      "title": "RollerCoaster Tycoon 3: Complete Edition Releases Today on Switch 2",
-      "source": "Reddit: r/NintendoSwitch2",
-      "url": "https://www.reddit.com/r/NintendoSwitch2/comments/1ymadpa/rollercoaster_tycoon_3_complete_edition_releases/",
-      "summary": "[Flair: NEWS | 25 upvotes, 23 comments, 6.4/hr]\nExternal link: https://youtu.be/aMAHxAaNN5Y?si=kUCRXPiJnuR3c05o",
-      "published_utc": "2026-12-16T14:04:16+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 25,
-        "comments": 23,
-        "velocity": 6.4
-      }
     }
   ],
   "feed_cache": {
@@ -13062,28 +13232,28 @@
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 13:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 14:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"f605130b06ff3a3b48772ebdb3c2460e\"",
-      "last_modified": "Thu, 17 Dec 2026 13:59:28 GMT"
+      "etag": "\"2951ef968955b1c9e284dcb1d37851b9\"",
+      "last_modified": "Thu, 17 Dec 2026 14:24:25 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"24a335cab2f47edef9fdae2e8847fc93\"",
-      "last_modified": "Thu, 17 Dec 2026 13:56:52 GMT"
+      "etag": "W/\"3bf6bf57fdb0d08bc9dd84eae438b827\"",
+      "last_modified": "Thu, 17 Dec 2026 14:07:54 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"33e4f22056426166b54b824c0ecb5127\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b23eb01-9b0\"",
-      "last_modified": "Thu, 17 Dec 2026 14:00:33 GMT"
+      "etag": "W/\"6b23f20a-9b1\"",
+      "last_modified": "Thu, 17 Dec 2026 14:30:34 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 14:00:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 13:59:47 GMT"
+      "last_modified": "Thu, 17 Dec 2026 14:27:43 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -13094,5 +13264,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T14:01:42.935795+00:00"
+  "updated_utc": "2026-12-17T14:32:03.171334+00:00"
 }
