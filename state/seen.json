@@ -1,5 +1,15 @@
 {
   "seen": {
+    "3f0ab50650af6e474cf2": "2026-12-17T03:59:05+00:00",
+    "65fac8a667bc8399dd20": "2026-12-17T03:58:52+00:00",
+    "c11ee5c3be3498704b50": "2026-12-17T03:57:26+00:00",
+    "a181da0b184ea8d9674c": "2026-12-17T03:57:22+00:00",
+    "257b52241d90843ab025": "2026-12-17T03:57:15+00:00",
+    "7081394132aabf50447c": "2026-12-17T03:54:18+00:00",
+    "bd00f477f462434ddadb": "2026-12-17T03:53:19+00:00",
+    "d9168e15d4a8f8f868ba": "2026-12-17T03:53:04+00:00",
+    "dbf12a93059ed8340a12": "2026-12-17T03:37:37+00:00",
+    "99125cc91f1252a21328": "2026-12-17T03:35:00+00:00",
     "f13fab98d523f3a4ceb4": "2026-12-17T03:30:21+00:00",
     "bf412c7d4ebcf7292b99": "2026-12-17T03:28:50+00:00",
     "65fe54295d27a921a2a7": "2026-12-17T03:28:18+00:00",
@@ -60,6 +70,7 @@
     "9c7bf26483d4df3d065b": "2026-12-17T00:52:38+00:00",
     "033c2a944f4ffd208473": "2026-12-17T00:52:28+00:00",
     "f43d13e72bea6bcbed5e": "2026-12-17T00:52:15+00:00",
+    "2e09cb3047dd96c283b6": "2026-12-17T00:49:36+00:00",
     "9053492ff9fca940808c": "2026-12-17T00:44:56+00:00",
     "032cf25fd2d57a8a9645": "2026-12-17T00:41:32+00:00",
     "111f0e2c34b35131f71c": "2026-12-17T00:38:07+00:00",
@@ -3805,31 +3816,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "danganronpa",
-        "events",
-        "free",
-        "island",
-        "mode",
-        "time"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-15T03:33:39+00:00"
-    },
-    {
-      "tokens": [
-        "available",
-        "classics",
-        "in",
-        "japan",
-        "medabots",
-        "plus"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-15T03:49:00+00:00"
-    },
     {
       "tokens": [
         "capcom",
@@ -9832,9 +9818,260 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T03:30:21+00:00"
+    },
+    {
+      "tokens": [
+        "any",
+        "avoid",
+        "card",
+        "pny",
+        "reason",
+        "to"
+      ],
+      "source": "Reddit: r/nvidia",
+      "first_seen_utc": "2026-12-17T00:49:36+00:00"
+    },
+    {
+      "tokens": [
+        "co",
+        "ger",
+        "op",
+        "sturmj"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-17T03:35:00+00:00"
+    },
+    {
+      "tokens": [
+        "beast",
+        "but",
+        "daily",
+        "in",
+        "it",
+        "picked",
+        "press",
+        "reported",
+        "slovenian",
+        "up"
+      ],
+      "source": "Reddit: r/nvidia",
+      "first_seen_utc": "2026-12-17T03:37:37+00:00"
+    },
+    {
+      "tokens": [
+        "clean",
+        "do",
+        "ending",
+        "getting",
+        "hands",
+        "of",
+        "re",
+        "really",
+        "spoilers",
+        "think",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:53:04+00:00"
+    },
+    {
+      "tokens": [
+        "dude",
+        "understand",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:53:19+00:00"
+    },
+    {
+      "tokens": [
+        "around",
+        "capri",
+        "walking"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:54:18+00:00"
+    },
+    {
+      "tokens": [
+        "ambrosia",
+        "candidates",
+        "democratic",
+        "each",
+        "headquarters",
+        "in",
+        "next",
+        "other",
+        "republican",
+        "right",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:57:22+00:00"
+    },
+    {
+      "tokens": [
+        "photo",
+        "studio"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:57:26+00:00"
+    },
+    {
+      "tokens": [
+        "jobs",
+        "mix",
+        "of",
+        "perfect",
+        "speed",
+        "strength",
+        "vault"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:58:52+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "chapter",
+        "glazing",
+        "me",
+        "minimum",
+        "spoilers"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:59:05+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "3f0ab50650af6e474cf2",
+      "title": "Me glazing chapter 5 (minimum spoilers)",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymt8yg/me_glazing_chapter_5_minimum_spoilers/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nThe special forces missions are absolutely amazing! I almost wish rockstar would make a open world spec op game cause man they were so fun. Its a real shame night vision isnt an option in free roaming. I came into gta 6 ready to hate it because all the memes of feminist women making it and all the og creators gone but I cant help but to admit thi",
+      "published_utc": "2026-12-17T03:59:05+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "65fac8a667bc8399dd20",
+      "title": "Perfect mix of strength x speed for vault jobs?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymt8u1/perfect_mix_of_strength_x_speed_for_vault_jobs/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nJust lost 205k, my biggest take ever, on a 5\\* chase from vault job. Usually my sultan does everything I need of it but realised on this one I might be relying on speed and handling more than brute strength.\nIs there any way to bolster the sultan, or if not, what else should I be looking at?",
+      "published_utc": "2026-12-17T03:58:52+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "c11ee5c3be3498704b50",
+      "title": "Photo Studio 😭",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymt7w6/photo_studio/",
+      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]\nDoing a second playthrough, but this time to focus on Photo Studio.",
+      "published_utc": "2026-12-17T03:57:26+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "a181da0b184ea8d9674c",
+      "title": "in Ambrosia, the Democratic and Republican candidates' headquarters are right next to each other.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymt7un/in_ambrosia_the_democratic_and_republican/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T03:57:22+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "257b52241d90843ab025",
+      "title": "Nice 😂😂",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymt7s6/nice/",
+      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]\nHad done 90k out of the sell 100k cars challenge in one day without dying or being arrested… safe to say I was pissed. Not sure if it was a glitch or what caused me to fly out my windscreen 😂",
+      "published_utc": "2026-12-17T03:57:15+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "7081394132aabf50447c",
+      "title": "Walking around Capri",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymt5xi/walking_around_capri/",
+      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T03:54:18+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "bd00f477f462434ddadb",
+      "title": "i understand you dude :)",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymt5b1/i_understand_you_dude/",
+      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T03:53:19+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "d9168e15d4a8f8f868ba",
+      "title": "Do you really think you’re getting out of this with clean hands? *Ending Spoilers*",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymt54y/do_you_really_think_youre_getting_out_of_this/",
+      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nI’m sure this has been talked about already but can’t find anything.\nAfter finishing the game once, I loaded a late chapter 5 save to do some more exploring, and found the psychic’s house for the first time. She begins accurately rattling off events from throughout the game that happened to us and ends it by saying something along the lines of “y",
+      "published_utc": "2026-12-17T03:53:04+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "f13fab98d523f3a4ceb4",
       "title": "Monty's 1922 varient, 2 of them?",
@@ -10332,38 +10569,6 @@
       }
     },
     {
-      "id": "bc9e99bf8df93e85ab37",
-      "title": "Okay, this was kinda buggy but hilarious behaviour from CPU Jason",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymqx5f/okay_this_was_kinda_buggy_but_hilarious_behaviour/",
-      "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]\nKinda weird that it cut off his first line and that I was completely unable to mock the dude myself, then the provoke line after was just a stock one she does to anyone in a tank top so it wasn’t situational or anything. Still. I laughed 🤣",
-      "published_utc": "2026-12-17T01:56:37+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "30cea35f97c2f06cd715",
-      "title": "Genuinely how can I make racing more fun.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymqx22/genuinely_how_can_i_make_racing_more_fun/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nTo put it plainly, the only races ive liked are the street races in vice. I find Gellhorn Raceway easy at first and straight up bullshit at the final races. The offroad races are where I draw a line, the tracks are fun, the npcs and the slippage are not. I got a nice ass bike ready for racing through mud, and I still drive like I’m on ice. If i g",
-      "published_utc": "2026-12-17T01:56:28+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
       "id": "california-police-recover-200m-stolen-nvidia-chips",
       "title": "Полиция Калифорнии нашла украденные чипы Nvidia на $200 млн",
       "source": "Reddit: r/pcmasterrace",
@@ -10379,102 +10584,6 @@
         "velocity": 4.0
       },
       "verification_ru": "✅ Подтверждено (NBC News, AP News, ABC7)"
-    },
-    {
-      "id": "ae0d293c2d71fa2435f3",
-      "title": "I need help with my upgrades.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymqecg/i_need_help_with_my_upgrades/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nI just unlocked the two personal vehicles and I chose the Canis Kamacho as one of my vehicles. It's going to be my go to crime vehicle due to its strength. I'm trying to figure out if there's any gameplay differences to the Cage's you can put on the back or if it's purely aesthetics only. I know the cages increase the strength and as far as I can tell, all",
-      "published_utc": "2026-12-17T01:29:18+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "48d4ea4d4a3055725169",
-      "title": "Got a question anyone else got post gta 6 depression",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymqcda/got_a_question_anyone_else_got_post_gta_6/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nDon’t worry for spoilers as I’m following rules and want to send a message to both people who have finished the game and have not I recently just finished gta 6s I’ve done almost everything I’ve got all achievements 100% completion the lot you get it I do wanna play free roam and mess around but I have downloaded another game to grind achievements on have ",
-      "published_utc": "2026-12-17T01:26:27+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "36735b1b623eac22fc42",
-      "title": "Cops In gta 6 are broken",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymqc1j/cops_in_gta_6_are_broken/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nAnyone else feel the cops in this game are just kinda meh. Like i just feel like even with all the new implemented features and whatnot they’re still just so dumb. I’ve almost 200 hours into this game and just died during my first cop chase. They’re so easy to get away from like everytime I’m in a chase I just do the same stuff I would in 5 by st",
-      "published_utc": "2026-12-17T01:25:59+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "899db38ec6ed8fd2941f",
-      "title": "It is stupid that automatic saves take you to your home.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymqbti/it_is_stupid_that_automatic_saves_take_you_to/",
-      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 4.0/hr]\nI say make automatic saves take you back to when they happened and actual saves can move you back to your home.\nWhen there are times you wanna quick see that'll happen or something and boom back to the apartment with you is just a waste of time.",
-      "published_utc": "2026-12-17T01:25:40+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "3b60af2023e2a08c75c2",
-      "title": "Unique weapon stats are displaying wrong when personal gun has modifications on it.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymq9jz/unique_weapon_stats_are_displaying_wrong_when/",
-      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nBefore buying a unique gun, make sure that specific gun does not have modifications on it and take a picture of the stats, let’s take the DW-9 to show this bug. With the Dazzler DW-9 the stats should be 4.2, 6.3, 4.6, 4.2 (thats top to bottom, top being damage and bottom range as shown in the stats). When you start to modify your personal DW-9 to the exact same mo",
-      "published_utc": "2026-12-17T01:22:28+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "8d927e786492e0535f3e",
-      "title": "My poster came in today.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymq9hk/my_poster_came_in_today/",
-      "summary": "[Flair: :MP1::MP2::MP3::MP4: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T01:22:22+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
     },
     {
       "id": "898d45084456a2f7bccf",
@@ -11113,7 +11222,7 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 03:28:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 03:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"5facec8a29a2b5b8c91b54392d34941d\"",
@@ -11127,14 +11236,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b23575a-9c7\"",
-      "last_modified": "Thu, 17 Dec 2026 03:30:34 GMT"
+      "etag": "W/\"6b235e60-9c6\"",
+      "last_modified": "Thu, 17 Dec 2026 04:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 03:29:11 GMT"
+      "last_modified": "Thu, 17 Dec 2026 03:59:39 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -11145,5 +11254,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T03:31:22.805344+00:00"
+  "updated_utc": "2026-12-17T04:02:02.628753+00:00"
 }
