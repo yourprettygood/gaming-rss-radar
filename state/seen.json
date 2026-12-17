@@ -1,13 +1,29 @@
 {
   "seen": {
+    "ae0d293c2d71fa2435f3": "2026-12-17T01:29:18+00:00",
+    "b1dd2131253adb9824fa": "2026-12-17T01:26:53+00:00",
+    "48d4ea4d4a3055725169": "2026-12-17T01:26:27+00:00",
+    "36735b1b623eac22fc42": "2026-12-17T01:25:59+00:00",
+    "899db38ec6ed8fd2941f": "2026-12-17T01:25:40+00:00",
+    "3b60af2023e2a08c75c2": "2026-12-17T01:22:28+00:00",
+    "8d927e786492e0535f3e": "2026-12-17T01:22:22+00:00",
+    "8caef5f8dc0f76392539": "2026-12-17T01:22:03+00:00",
+    "1e76884c806554f735e4": "2026-12-17T01:21:44+00:00",
+    "9d944b3b5faec89f0569": "2026-12-17T01:15:00+00:00",
+    "898d45084456a2f7bccf": "2026-12-17T01:03:09.957000+00:00",
+    "c2399becb230f2d6cf20": "2026-12-17T01:02:55+00:00",
+    "14a692b50dc145125f9f": "2026-12-17T01:01:24+00:00",
+    "3938173359344ef924e9": "2026-12-17T01:00:06+00:00",
     "fb99a6c1ae1e8bd6a7c0": "2026-12-17T00:56:47+00:00",
     "715b6628c792845847cf": "2026-12-17T00:56:31+00:00",
+    "59ae2bfceeda248e12a3": "2026-12-17T00:55:00+00:00",
     "db7ce4f8beeb1d1251d3": "2026-12-17T00:54:13+00:00",
     "2a78f3f1b9f8beab5697": "2026-12-17T00:53:13+00:00",
     "3cce1f84bf56f0560c87": "2026-12-17T00:52:50+00:00",
     "9c7bf26483d4df3d065b": "2026-12-17T00:52:38+00:00",
     "033c2a944f4ffd208473": "2026-12-17T00:52:28+00:00",
     "f43d13e72bea6bcbed5e": "2026-12-17T00:52:15+00:00",
+    "032cf25fd2d57a8a9645": "2026-12-17T00:41:32+00:00",
     "111f0e2c34b35131f71c": "2026-12-17T00:38:07+00:00",
     "4a2144990703d2f7b842": "2026-12-17T00:30:00+00:00",
     "09bc390a7627a9e4e51b": "2026-12-17T00:05:34+00:00",
@@ -3730,6 +3746,14 @@
       "sent_utc": "2026-12-16T22:31:50.823290+00:00",
       "url": "https://bsky.app/profile/gematsu.com/post/3n4sycdugls25",
       "tier": "HOT"
+    },
+    {
+      "topic": "california-police-recover-200m-stolen-nvidia-chips",
+      "summary": "California police recover $200M in stolen Nvidia chips",
+      "source": "Reddit: r/pcmasterrace",
+      "sent_utc": "2026-12-17T01:31:53.213461+00:00",
+      "url": "https://www.reddit.com/r/pcmasterrace/comments/1ymqcnt/california_police_chase_uncovers_more_than_200m/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -3740,46 +3764,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "adds",
-        "classics",
-        "dragon",
-        "kawase",
-        "mr",
-        "nutz",
-        "snes",
-        "umihara",
-        "view"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-15T01:08:00+00:00"
-    },
-    {
-      "tokens": [
-        "expands",
-        "library",
-        "online",
-        "snes",
-        "three",
-        "titles"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-15T01:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "clank",
-        "platinum",
-        "plus",
-        "premium",
-        "ps",
-        "ratchet",
-        "re"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-15T01:30:00+00:00"
-    },
     {
       "tokens": [
         "2077",
@@ -5438,20 +5422,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-15T22:22:32+00:00"
-    },
-    {
-      "tokens": [
-        "battle",
-        "developer",
-        "down",
-        "grid",
-        "nway",
-        "power",
-        "rangers",
-        "shuts"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-15T01:05:00+00:00"
     },
     {
       "tokens": [
@@ -9176,9 +9146,352 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T00:56:47+00:00"
+    },
+    {
+      "tokens": [
+        "agree",
+        "benefit",
+        "china",
+        "chip",
+        "cooperate",
+        "in",
+        "mutual",
+        "sector",
+        "to"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-17T00:41:32+00:00"
+    },
+    {
+      "tokens": [
+        "commentary",
+        "director",
+        "fundamentals",
+        "of",
+        "onimusha",
+        "sword",
+        "swordplay",
+        "way"
+      ],
+      "source": "YouTube: Capcom USA",
+      "first_seen_utc": "2026-12-17T01:00:06+00:00"
+    },
+    {
+      "tokens": [
+        "available",
+        "icons",
+        "nso",
+        "ocarina",
+        "of",
+        "time"
+      ],
+      "source": "Reddit: r/NintendoSwitch2",
+      "first_seen_utc": "2026-12-17T01:01:24+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "back",
+        "is",
+        "retro",
+        "selection",
+        "sunsoft"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T01:02:55+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "1",
+        "2",
+        "4",
+        "notes",
+        "patch",
+        "pikmin",
+        "to",
+        "updated",
+        "version"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-17T01:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "limos",
+        "no"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T01:21:44+00:00"
+    },
+    {
+      "tokens": [
+        "beginner",
+        "peer",
+        "player",
+        "pressure"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T01:22:03+00:00"
+    },
+    {
+      "tokens": [
+        "came",
+        "in",
+        "my",
+        "poster",
+        "today"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T01:22:22+00:00"
+    },
+    {
+      "tokens": [
+        "displaying",
+        "gun",
+        "it",
+        "modifications",
+        "on",
+        "personal",
+        "stats",
+        "unique",
+        "weapon",
+        "when",
+        "wrong"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T01:22:28+00:00"
+    },
+    {
+      "tokens": [
+        "automatic",
+        "home",
+        "is",
+        "it",
+        "saves",
+        "stupid",
+        "take",
+        "to",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T01:25:40+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "broken",
+        "cops",
+        "gta",
+        "in"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T01:25:59+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "anyone",
+        "depression",
+        "else",
+        "got",
+        "gta",
+        "post",
+        "question"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T01:26:27+00:00"
+    },
+    {
+      "tokens": [
+        "200m",
+        "california",
+        "chase",
+        "chips",
+        "nvidia",
+        "of",
+        "police",
+        "stolen",
+        "than",
+        "uncovers",
+        "worth"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-17T01:26:53+00:00"
+    },
+    {
+      "tokens": [
+        "help",
+        "my",
+        "need",
+        "upgrades"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T01:29:18+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "california-police-recover-200m-stolen-nvidia-chips",
+      "title": "Полиция Калифорнии нашла украденные чипы Nvidia на $200 млн",
+      "source": "Reddit: r/pcmasterrace",
+      "url": "https://www.reddit.com/r/pcmasterrace/comments/1ymqcnt/california_police_chase_uncovers_more_than_200m/",
+      "summary": "В ходе полицейской погони в Калифорнии были обнаружены трейлеры, груженные чипами Nvidia общей стоимостью около 200 миллионов долларов. Краденый товар был изъят после преследования, детали операции подтверждены крупными новостными агентствами.",
+      "published_utc": "2026-12-17T01:31:53.213461+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      },
+      "verification_ru": "✅ Подтверждено (NBC News, AP News, ABC7)"
+    },
+    {
+      "id": "ae0d293c2d71fa2435f3",
+      "title": "I need help with my upgrades.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymqecg/i_need_help_with_my_upgrades/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nI just unlocked the two personal vehicles and I chose the Canis Kamacho as one of my vehicles. It's going to be my go to crime vehicle due to its strength. I'm trying to figure out if there's any gameplay differences to the Cage's you can put on the back or if it's purely aesthetics only. I know the cages increase the strength and as far as I can tell, all",
+      "published_utc": "2026-12-17T01:29:18+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "48d4ea4d4a3055725169",
+      "title": "Got a question anyone else got post gta 6 depression",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymqcda/got_a_question_anyone_else_got_post_gta_6/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nDon’t worry for spoilers as I’m following rules and want to send a message to both people who have finished the game and have not I recently just finished gta 6s I’ve done almost everything I’ve got all achievements 100% completion the lot you get it I do wanna play free roam and mess around but I have downloaded another game to grind achievements on have ",
+      "published_utc": "2026-12-17T01:26:27+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "36735b1b623eac22fc42",
+      "title": "Cops In gta 6 are broken",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymqc1j/cops_in_gta_6_are_broken/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nAnyone else feel the cops in this game are just kinda meh. Like i just feel like even with all the new implemented features and whatnot they’re still just so dumb. I’ve almost 200 hours into this game and just died during my first cop chase. They’re so easy to get away from like everytime I’m in a chase I just do the same stuff I would in 5 by st",
+      "published_utc": "2026-12-17T01:25:59+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "899db38ec6ed8fd2941f",
+      "title": "It is stupid that automatic saves take you to your home.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymqbti/it_is_stupid_that_automatic_saves_take_you_to/",
+      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 4.0/hr]\nI say make automatic saves take you back to when they happened and actual saves can move you back to your home.\nWhen there are times you wanna quick see that'll happen or something and boom back to the apartment with you is just a waste of time.",
+      "published_utc": "2026-12-17T01:25:40+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "3b60af2023e2a08c75c2",
+      "title": "Unique weapon stats are displaying wrong when personal gun has modifications on it.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymq9jz/unique_weapon_stats_are_displaying_wrong_when/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nBefore buying a unique gun, make sure that specific gun does not have modifications on it and take a picture of the stats, let’s take the DW-9 to show this bug. With the Dazzler DW-9 the stats should be 4.2, 6.3, 4.6, 4.2 (thats top to bottom, top being damage and bottom range as shown in the stats). When you start to modify your personal DW-9 to the exact same mo",
+      "published_utc": "2026-12-17T01:22:28+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "8d927e786492e0535f3e",
+      "title": "My poster came in today.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymq9hk/my_poster_came_in_today/",
+      "summary": "[Flair: :MP1::MP2::MP3::MP4: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T01:22:22+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "8caef5f8dc0f76392539",
+      "title": "Beginner player, peer pressure",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymq99e/beginner_player_peer_pressure/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI play GTA6 daily as a beginner player, my driving is crazy, shooting is a mess but somehow I’m on Chapter 3, so I’m doing something right? Right? My bf is so upset that I’ve been playing for one month now, and I’m already on chapter 3 with no to limited money. He feels as though I’m rushing through the game and only doing the main missions and n",
+      "published_utc": "2026-12-17T01:22:03+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "1e76884c806554f735e4",
+      "title": "No limos",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymq92h/no_limos/",
+      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]\nNo limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? 150 character min sorry, but where the l",
+      "published_utc": "2026-12-17T01:21:44+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "898d45084456a2f7bccf",
+      "title": "SUNSOFT is Back! Retro Game Selection 3 announced for PS5, Switch, and PC www.gematsu.com/2026/12/suns...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4tbubrjrs25",
+      "summary": "SUNSOFT is Back! Retro Game Selection 3 announced for PS5, Switch, and PC www.gematsu.com/2026/12/suns...\n[Bluesky engagement: 8 likes, 2 reposts, 0 replies]",
+      "published_utc": "2026-12-17T01:03:09.957000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 8,
+        "reposts": 2,
+        "replies": 0
+      }
+    },
     {
       "id": "fb99a6c1ae1e8bd6a7c0",
       "title": "Part 2 of Clown Easter Egg at the storage unit in Crosstown",
@@ -9838,22 +10151,6 @@
       }
     },
     {
-      "id": "03a88234ab985c30a865",
-      "title": "Waink it app irl",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymluo2/waink_it_app_irl/",
-      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 1 upvotes, 0 comments, 4.0/hr]\nI am building an in real life Waink it app. It is called Jaink it. I am including a video of its features. A demo apk is available. I would like some feedback and input on the app. It allows you to store your collection of places visited and cars scanned and/or collected, and share them. Upcoming features include community creation system, private messagin",
-      "published_utc": "2026-12-16T21:58:54+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
       "id": "c493ab398ba2b3d9ab18",
       "title": "The Mega Man 39th Anniversary Special broadcast is about to begin. Watch it here: www.gematsu.com/event/mega-m...",
       "source": "Bluesky: Gematsu",
@@ -9870,70 +10167,6 @@
       }
     },
     {
-      "id": "ef8a3d143288981d45f8",
-      "title": "So This Happened Today 💀💀",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymltyc/so_this_happened_today/",
-      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]\nDude got launched, the scream at the end got me. 😅",
-      "published_utc": "2026-12-16T21:58:01+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "2db554da7baeb69eb2a1",
-      "title": "I'm literally never gonna get a good ending in this game and I don't care",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymlt6p/im_literally_never_gonna_get_a_good_ending_in/",
-      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 4.0/hr]\nProvoke a pedestrian, they'll pull a gun on you, shoot them first, you're the bad guy. Get in a shootout and throw a grenade? You're the bad guy because someone was incapacitated near the explosion. Anything you do in this game makes you the bad guy. And if a pedestrian rams me out of traffic you better believe I'm committing war crimes, so how the fuck do you ev",
-      "published_utc": "2026-12-16T21:57:04+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "9c6ddc494dac4aaf8715",
-      "title": "I want to see a Live Action Film starring Lucia And Jason",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymlt02/i_want_to_see_a_live_action_film_starring_lucia/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI can’t be the only one wanting this to be a dope Limited time series or maybe a short film with the actual characters by Rockstar. Seeing Dylan Rourke during the Game Awards I definitely see Jason in there. Would be a dope thing to watch imo.",
-      "published_utc": "2026-12-16T21:56:50+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "697a9adb7903ff186c1b",
-      "title": "Got the security guard in the house",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymlsx4/got_the_security_guard_in_the_house/",
-      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nShe followed me into the elevator and just got stuck on the stairs\nI was still able to talk to her\nSide note she is so annoying 😂",
-      "published_utc": "2026-12-16T21:56:44+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
       "id": "rand-miller-myst-creator-departs-cyan-worlds",
       "title": "Создатель культовой Myst Рэнд Миллер покидает Cyan Worlds",
       "source": "Insider Gaming",
@@ -9945,86 +10178,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Insider Gaming: Rand Miller, Creator of Myst, Departing Cyan Worlds"
-    },
-    {
-      "id": "4f97a6d2a7336e27df1c",
-      "title": "Bring your partner along, it’ll be helpful they said…",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yml7l7/bring_your_partner_along_itll_be_helpful_they_said/",
-      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T21:30:39+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "79c7eebc08c7a7c3272f",
-      "title": "This hospital sure seems big... Oh..",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yml7d8/this_hospital_sure_seems_big_oh/",
-      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T21:30:24+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "4a91e88e0f378b81be03",
-      "title": "What is the best silenced pistol? I have 1 million dollars to spend.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yml6lk/what_is_the_best_silenced_pistol_i_have_1_million/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T21:29:30+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "aa2d3f26da8f3a08ca57",
-      "title": "The gore is surprising, even to me. Not complaining, just noting :)",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yml6fn/the_gore_is_surprising_even_to_me_not_complaining/",
-      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 1 upvotes, 0 comments, 4.0/hr]\nAlso, to be clear. I am not a psycho, I am not even into films like SAW. But, for whatever the reason, I really have fun being a complete psycho in Rockstar games. I was the same in RDR2",
-      "published_utc": "2026-12-16T21:29:18+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "ae86733fb7b216de9a75",
-      "title": "Is this normal ?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1yml5xe/is_this_normal/",
-      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]\nDoes this happen to anyone else?\nBecause the first time I did the cash van mission the VAN was invisible,\nSecond time this shit, it’s been going like this for 30 minutes.",
-      "published_utc": "2026-12-16T21:28:42+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
     },
     {
       "id": "aedb961938d5ace09fd7",
@@ -10456,11 +10609,11 @@
       "last_modified": "Wed, 16 Dec 2026 22:31:21 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 00:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 01:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"ac9caf6757f13df611aec2c8c5614fb7\"",
-      "last_modified": "Wed, 16 Dec 2026 23:19:46 GMT"
+      "etag": "\"aa077093ffeb4452aa885c3d7f606e15\"",
+      "last_modified": "Thu, 17 Dec 2026 01:06:29 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"76cdb805a64f655b147860edb545c711\"",
@@ -10470,14 +10623,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b233433-9c6\"",
-      "last_modified": "Thu, 17 Dec 2026 01:00:35 GMT"
+      "etag": "W/\"6b233b3a-9c6\"",
+      "last_modified": "Thu, 17 Dec 2026 01:30:34 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 00:59:50 GMT"
+      "last_modified": "Thu, 17 Dec 2026 01:31:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -10488,5 +10641,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T01:01:31.072563+00:00"
+  "updated_utc": "2026-12-17T01:31:53.741031+00:00"
 }
