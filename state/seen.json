@@ -1,5 +1,14 @@
 {
   "seen": {
+    "2f98898e71a0715d9875": "2026-12-17T02:30:40+00:00",
+    "5d229f46fc6969f16bef": "2026-12-17T02:29:13+00:00",
+    "c8f6364534a273293656": "2026-12-17T02:29:02+00:00",
+    "117bff0a66a4a3534c9b": "2026-12-17T02:25:56+00:00",
+    "30c4733cf1a6eeda2f62": "2026-12-17T02:25:06+00:00",
+    "2bdcc736237b3d11ba29": "2026-12-17T02:21:51+00:00",
+    "4f58b4d35b0841f8054a": "2026-12-17T02:19:24+00:00",
+    "1db041fabbebd32c3c32": "2026-12-17T02:18:01+00:00",
+    "e21dc30b8ca7b2000cbc": "2026-12-17T02:05:00+00:00",
     "5d38f811762592861958": "2026-12-17T02:00:41+00:00",
     "e7bd0a7ba5a8faae3b5d": "2026-12-17T01:59:41+00:00",
     "7196149ed2ba1ee1501a": "2026-12-17T01:59:36+00:00",
@@ -58,6 +67,7 @@
     "190b45c862f1f2b58d22": "2026-12-16T22:54:29+00:00",
     "4bf2b49e77a8c561f96b": "2026-12-16T22:52:31+00:00",
     "3f703b76bbad9d66b2b8": "2026-12-16T22:49:02+00:00",
+    "58a92453b1143abd7cbe": "2026-12-16T22:32:45+00:00",
     "0b9d45cb4555313f6561": "2026-12-16T22:31:16+00:00",
     "b725bb7e290924ca581c": "2026-12-16T22:30:38+00:00",
     "61a92bdcd4371aaf8d91": "2026-12-16T22:30:32+00:00",
@@ -3773,23 +3783,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "app",
-        "border",
-        "can",
-        "graphic",
-        "in",
-        "off",
-        "online",
-        "psa",
-        "snes",
-        "turn",
-        "you"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-15T02:30:00+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -9437,9 +9430,252 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T02:00:41+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "5",
+        "belmont",
+        "castlevania",
+        "curse",
+        "update",
+        "version"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-17T02:05:00+00:00"
+    },
+    {
+      "tokens": [
+        "apartment",
+        "jeep",
+        "outside",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T02:18:01+00:00"
+    },
+    {
+      "tokens": [
+        "jason",
+        "me",
+        "of",
+        "scared",
+        "sh"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T02:19:24+00:00"
+    },
+    {
+      "tokens": [
+        "able",
+        "boat",
+        "register",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T02:21:51+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "4",
+        "6",
+        "co",
+        "dan",
+        "didn",
+        "doing",
+        "end",
+        "gta",
+        "heavy",
+        "houser",
+        "in"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T02:25:06+00:00"
+    },
+    {
+      "tokens": [
+        "bike",
+        "dirt",
+        "favourite",
+        "is",
+        "motorcycle",
+        "or",
+        "what",
+        "why"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T02:25:56+00:00"
+    },
+    {
+      "tokens": [
+        "100",
+        "almost",
+        "decided",
+        "expecting",
+        "hours",
+        "instead",
+        "lol",
+        "of",
+        "pull",
+        "running",
+        "time",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T02:29:02+00:00"
+    },
+    {
+      "tokens": [
+        "anyone",
+        "did",
+        "else",
+        "notice"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T02:29:13+00:00"
+    },
+    {
+      "tokens": [
+        "arthur",
+        "back",
+        "is",
+        "man",
+        "my"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T02:30:40+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "2f98898e71a0715d9875",
+      "title": "My man arthur is back😭😭😭😭",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymrlar/my_man_arthur_is_back/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nAfter 8 years。。",
+      "published_utc": "2026-12-17T02:30:40+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "5d229f46fc6969f16bef",
+      "title": "Did anyone else notice this?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymrk8m/did_anyone_else_notice_this/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nJust happened to be exploring this building when I noticed you can just walk through this door and wall lol",
+      "published_utc": "2026-12-17T02:29:13+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "c8f6364534a273293656",
+      "title": "After almost 100 hours I decided to pull over for the first time instead of running. Wasn’t expecting this lol.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymrk47/after_almost_100_hours_i_decided_to_pull_over_for/",
+      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T02:29:02+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "117bff0a66a4a3534c9b",
+      "title": "What is your favourite dirt bike and/or motorcycle, and why?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymrhzq/what_is_your_favourite_dirt_bike_andor_motorcycle/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI'm in Chapter 2 on my first playthrough, not worried about spoilers.\nI've recently discovered how much fun motorcycles and dirt bikes are in the game, as well as how effective they are for getaways!\nI drove a dirt bike through the woods to the other side of Port Gellhorn and lost the cops immediately, depsite a 3 star wanted level! I also have f",
+      "published_utc": "2026-12-17T02:25:56+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "30c4733cf1a6eeda2f62",
+      "title": "So in the end it didn't matter.. people thought GTA 6's writing is safe with these 2 who co-wrote gta 4 and rdr2, Dan Houser was the one doing the heavy work just like we've been s",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymrhdp/so_in_the_end_it_didnt_matter_people_thought_gta/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T02:25:06+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "2bdcc736237b3d11ba29",
+      "title": "Was able to register a boat",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymrezi/was_able_to_register_a_boat/",
+      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]\nOf course it does not allow you to call it in scooter bros but worth the try",
+      "published_utc": "2026-12-17T02:21:51+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "4f58b4d35b0841f8054a",
+      "title": "Jason scared the sh*t out of me",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymrd3d/jason_scared_the_sht_out_of_me/",
+      "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T02:19:24+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "1db041fabbebd32c3c32",
+      "title": "The jeep outside you Apartment",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymrc5a/the_jeep_outside_you_apartment/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nOK had someone figured out the mystery behind the jeep that's sitting out in front of your Bayside apartment? Every time you see it it's a different color. Is there something behind that???",
+      "published_utc": "2026-12-17T02:18:01+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "5d38f811762592861958",
       "title": "Girl just wanted to have fun",
@@ -9986,86 +10222,6 @@
       }
     },
     {
-      "id": "fccf2932d58a2340d3e1",
-      "title": "When I steal Billy’s impaler from the compound it doesn’t give me anywhere to drop it off",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymn8ko/when_i_steal_billys_impaler_from_the_compound_it/",
-      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 1 upvotes, 0 comments, 4.0/hr]\nWhat am I supposed to do? I have no idea what to do. I repaired it and have been waiting in the car I try calling him nothing happens. Is this a glitch? I parked it in my garage for now",
-      "published_utc": "2026-12-16T23:00:32+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "846b615427f89b780f41",
-      "title": "Tips on making Jason look more like Drake (for abuse)",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymn6s6/tips_on_making_jason_look_more_like_drake_for/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nLucia player here, how do i make my Jason look the most like Drake so i can be emotionally distant and abusive to him? Store recommendations? Shoes? Ice? Anything helps thanks <3",
-      "published_utc": "2026-12-16T22:58:19+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "776e53072a812d021e5c",
-      "title": "My save file seems to have completely bricked and I feel I've exhausted all options.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymn6j6/my_save_file_seems_to_have_completely_bricked_and/",
-      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nI was on the \"Dirty Work\" mission and waiting for the call from Andrea that never came. The option to go to the safe house and sleep was blocked. The option to switch to Jason was blocked.\nI reloaded the last save to no avail. After I felt I had tried everything, I reverted to a save that was 10% back in story progression.\nThis time around I was Jason and the firs",
-      "published_utc": "2026-12-16T22:57:59+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "3dc4c689baad9306447f",
-      "title": "Rita the mystic will give unique dialogue about many strange random events that you have finished",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymn4c2/rita_the_mystic_will_give_unique_dialogue_about/",
-      "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]\nShe will talk about the skunk ape, about saving the alien, about the ghost of the serial killer and a warning to not return to his lair (I had killed him) and then talks about the ghost girl in the car and a dialogue about my hands being clean (professional profile) and being in a healthy relationship (4/4) relationship.",
-      "published_utc": "2026-12-16T22:55:06+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "190b45c862f1f2b58d22",
-      "title": "Tu repenses à ce panneau après GTA VI …",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymn3vp/tu_repenses_à_ce_panneau_après_gta_vi/",
-      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nDonc maintenant on sait que CJ a bien existé aussi dans l’univers HD\nMoi je pense ma théorie à l’avenir il y aura un remake dans l’univers HD pour Vice City et San Andreas. Il y a beaucoup de demande pour les retrouver en bonne état. D’abord un remake/remaster de GTA IV ou un DLC Liberty pour le 29/04/2028🙏\nUne autre théorie aussi c’est que Hanga",
-      "published_utc": "2026-12-16T22:54:29+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
       "id": "4bf2b49e77a8c561f96b",
       "title": "A chill day of fishing and scuba diving",
       "source": "Reddit: r/GTA6",
@@ -10082,19 +10238,19 @@
       }
     },
     {
-      "id": "3f703b76bbad9d66b2b8",
-      "title": "Literally can't get out of violent for the life of me",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymmznz/literally_cant_get_out_of_violent_for_the_life_of/",
-      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 4.0/hr]\nTried to make this post earlier and everyone shat themselves and bitched at me so I have to rewrite it lmao\nGet in a fight with a pedestrian, they'll pull a gun on you, shoot them first, you're the bad guy. Get in a shootout and throw a grenade? You're the bad guy because someone was incapacitated near the explosion.\nAnything you do in this game makes you the bad",
-      "published_utc": "2026-12-16T22:49:02+00:00",
+      "id": "58a92453b1143abd7cbe",
+      "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
+      "source": "Reddit: r/PS5",
+      "url": "https://www.reddit.com/r/PS5/comments/1ymmmlk/mega_man_dual_override_launches_april_23_on_ps5/",
+      "summary": "[Flair: :ps: Official | 101 upvotes, 24 comments, 25.4/hr]\nExternal link: https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
+      "published_utc": "2026-12-16T22:32:45+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": true,
       "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
+        "score": 101,
+        "comments": 24,
+        "velocity": 25.4
       }
     },
     {
@@ -10113,54 +10269,6 @@
         "replies": 0
       },
       "verification_ru": "Подтверждено Gematsu"
-    },
-    {
-      "id": "61a92bdcd4371aaf8d91",
-      "title": "Elevator glitch",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymmkva/elevator_glitch/",
-      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T22:30:32+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "5b441bfe2af0640a86ee",
-      "title": "I got to Chapter 3, then restarted.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymmk87/i_got_to_chapter_3_then_restarted/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI saw my wife finally start her play through and she was doing literally anything and everything and not the main quest in chapter 1, let’s just say I realized I rushed through things so bit the bullet, deleted my save, and here we are working out on the deck.\nTake your time with this game! A lot to offee",
-      "published_utc": "2026-12-16T22:29:45+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "8a6a6d85a52487c5dead",
-      "title": "Elite ball knowledge",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymmjbx/elite_ball_knowledge/",
-      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T22:28:32+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
     },
     {
       "id": "b3edb1daa6485b388066",
@@ -10714,15 +10822,15 @@
       "last_modified": "Wed, 16 Dec 2026 15:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"0e8b0ef8f90b62ad7d75ae127b79b35e\"",
-      "last_modified": "Wed, 16 Dec 2026 22:31:21 GMT"
+      "etag": "\"a67fa6f2428ca35ec0c14ca55744df5d\"",
+      "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 01:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 02:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"aa077093ffeb4452aa885c3d7f606e15\"",
-      "last_modified": "Thu, 17 Dec 2026 01:06:29 GMT"
+      "etag": "\"53314717c9839f573121febdc3145add\"",
+      "last_modified": "Thu, 17 Dec 2026 02:26:19 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"76cdb805a64f655b147860edb545c711\"",
@@ -10732,14 +10840,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b234241-9c6\"",
-      "last_modified": "Thu, 17 Dec 2026 02:00:33 GMT"
+      "etag": "W/\"6b23494b-9c7\"",
+      "last_modified": "Thu, 17 Dec 2026 02:30:35 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 02:01:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 02:26:27 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -10750,5 +10858,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T02:01:56.068911+00:00"
+  "updated_utc": "2026-12-17T02:31:49.791678+00:00"
 }
