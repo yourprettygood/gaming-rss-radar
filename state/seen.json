@@ -1,5 +1,6 @@
 {
   "seen": {
+    "c6a970587f29412626be": "2026-12-17T06:45:45+00:00",
     "ef4006552ce6292b3f90": "2026-12-17T06:29:26+00:00",
     "fdee245fa83f40ba063a": "2026-12-17T06:20:18+00:00",
     "1c838655ba7030e5814c": "2026-12-17T06:19:56+00:00",
@@ -57,6 +58,7 @@
     "3150f3e92dee33e180f5": "2026-12-17T04:21:53.099000+00:00",
     "be9fe7a10b2005f7d8e2": "2026-12-17T04:21:28+00:00",
     "398cec7d40876628b7ae": "2026-12-17T04:19:51+00:00",
+    "81391c74460522602bda": "2026-12-17T04:17:44+00:00",
     "2eb54695785a5e9e5024": "2026-12-17T04:16:49+00:00",
     "d3e533eb49526e8daa00": "2026-12-17T04:11:56+00:00",
     "1976591f4e31c480c749": "2026-12-17T04:10:53+00:00",
@@ -6977,17 +6979,6 @@
     },
     {
       "tokens": [
-        "annihilation",
-        "be",
-        "of",
-        "part",
-        "tides"
-      ],
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "first_seen_utc": "2026-12-15T07:01:37+00:00"
-    },
-    {
-      "tokens": [
         "leak",
         "on",
         "thoughts"
@@ -10520,6 +10511,30 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T06:29:26+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "buy",
+        "laptop",
+        "lost",
+        "my",
+        "sued",
+        "them"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-17T04:17:44+00:00"
+    },
+    {
+      "tokens": [
+        "blight",
+        "glimpse",
+        "ravaged",
+        "survival",
+        "world"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-17T06:45:45+00:00"
     }
   ],
   "brief_pool": [
@@ -11802,7 +11817,7 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 06:30:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 06:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"74674666ae1c0bffaa3cb36d2eee427b\"",
@@ -11816,14 +11831,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b238189-9c7\"",
-      "last_modified": "Thu, 17 Dec 2026 06:30:33 GMT"
+      "etag": "W/\"6b238891-9c7\"",
+      "last_modified": "Thu, 17 Dec 2026 07:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 06:30:57 GMT"
+      "last_modified": "Thu, 17 Dec 2026 07:00:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -11834,5 +11849,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T06:31:25.507105+00:00"
+  "updated_utc": "2026-12-17T07:01:57.485218+00:00"
 }
