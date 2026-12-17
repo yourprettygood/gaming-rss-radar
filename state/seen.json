@@ -1,5 +1,6 @@
 {
   "seen": {
+    "924d08d9fcff06e707f6": "2026-12-17T12:00:00+00:00",
     "ee01c0f3c9f8c6b3fcfb": "2026-12-17T11:52:32+00:00",
     "437423d6d9c0c57787a5": "2026-12-17T11:50:30+00:00",
     "8f91372dd3456225b7ce": "2026-12-17T11:49:34+00:00",
@@ -4058,54 +4059,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "available",
-        "does",
-        "firmware",
-        "is",
-        "it",
-        "update",
-        "what"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "5",
-        "despite",
-        "detective",
-        "duo",
-        "layton",
-        "level",
-        "of",
-        "professor",
-        "return",
-        "review",
-        "solid"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "as",
-        "astro",
-        "at",
-        "back",
-        "bot",
-        "catalog",
-        "in",
-        "joins",
-        "plus",
-        "today",
-        "we"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-15T12:00:35+00:00"
-    },
     {
       "tokens": [
         "an",
@@ -12576,7 +12529,7 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 11:56:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 11:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"b02b8638feb497b06f873f9e280f4516\"",
@@ -12590,14 +12543,14 @@
       "etag": "W/\"f223c5059550926afcb8458b5aca7cf7\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b23cdb4-9d6\"",
-      "last_modified": "Thu, 17 Dec 2026 11:55:32 GMT"
+      "etag": "W/\"6b23cee7-9d7\"",
+      "last_modified": "Thu, 17 Dec 2026 12:00:39 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 10:38:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 11:54:05 GMT"
+      "last_modified": "Thu, 17 Dec 2026 12:01:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -12608,5 +12561,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T11:58:08.355186+00:00"
+  "updated_utc": "2026-12-17T12:01:32.385989+00:00"
 }
