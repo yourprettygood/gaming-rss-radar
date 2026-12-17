@@ -1,6 +1,19 @@
 {
   "seen": {
+    "41ea9b2f09d878604758": "2026-12-17T15:59:56+00:00",
+    "0a86a36050ec3ddae6d9": "2026-12-17T15:59:42+00:00",
+    "4d1b31bbef30c83ff8a9": "2026-12-17T15:55:07+00:00",
+    "ba386186b689658e090d": "2026-12-17T15:53:23+00:00",
+    "c2d8da4ee280ae58297b": "2026-12-17T15:52:19+00:00",
+    "dd4a9c428a3070398b39": "2026-12-17T15:46:45+00:00",
+    "790da171077d006d7ec5": "2026-12-17T15:45:33+00:00",
+    "3b6954a994058edb5d4b": "2026-12-17T15:40:02+00:00",
+    "56c4802779ba2e7dac73": "2026-12-17T15:39:54+00:00",
+    "64a0f386d3909a3e82f7": "2026-12-17T15:38:44+00:00",
+    "5b40a3a430df2bbf664b": "2026-12-17T15:38:38+00:00",
     "fa48cd373b65e8645fa7": "2026-12-17T15:30:09+00:00",
+    "6b6c69bb1c18be3b41b0": "2026-12-17T15:30:00+00:00",
+    "76e93e4b684885f9fac2": "2026-12-17T15:30:00+00:00",
     "8070a0a3277b4010325f": "2026-12-17T15:29:46+00:00",
     "5a9b8378371364e6b2de": "2026-12-17T15:29:02+00:00",
     "781b53742f303f45ed7c": "2026-12-17T15:28:44+00:00",
@@ -87,6 +100,7 @@
     "ae162d69646395ee4de6": "2026-12-17T13:20:51+00:00",
     "43ee6f49bc57f3b6ee55": "2026-12-17T13:16:30+00:00",
     "3d58bb9a717d3074a9d4": "2026-12-17T13:15:56+00:00",
+    "ab28c84305fabf460416": "2026-12-17T13:15:55+00:00",
     "af75229a36d8f131f9f6": "2026-12-17T13:15:22+00:00",
     "8ffd9efb2204aa3cac6e": "2026-12-17T13:15:00+00:00",
     "9597e6884fe3445a1d9b": "2026-12-17T13:06:49+00:00",
@@ -3535,12 +3549,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "kotor-remake-jennifer-hale-bastila-return",
-      "summary": "Jennifer Hale returns as Bastila in KOTOR remake",
-      "source": "Xbox Wire",
-      "sent_utc": "2026-12-14T16:01:53.969838+00:00"
-    },
-    {
       "topic": "black-myth-wukong-ceo-ai-warning",
       "summary": "Black Myth Wukong CEO calls AI utterly horrific",
       "source": "MP1st",
@@ -4245,6 +4253,14 @@
       "sent_utc": "2026-12-17T15:32:19.161250+00:00",
       "url": "https://www.reddit.com/r/pcmasterrace/comments/1yn4sho/microsoft_confirms_itll_block_future_windows_11/",
       "tier": "HOT"
+    },
+    {
+      "topic": "stalker-shadow-of-chernobyl-path-tracing-mod",
+      "summary": "S.T.A.L.K.E.R. Shadow of Chernobyl gets Path Tracing mod",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-17T16:02:44.071591+00:00",
+      "url": "https://www.dsogaming.com/mods/s-t-a-l-k-e-r-shadow-of-chernobyl-mod-adds-path-tracing/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4256,58 +4272,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1284",
-        "16",
-        "answers",
-        "connections",
-        "hints",
-        "nyt",
-        "today",
-        "wednesday"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-15T15:33:26+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "1",
-        "2",
-        "brings",
-        "emulation",
-        "firmware",
-        "original",
-        "ppsspp",
-        "psp",
-        "support"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-15T15:34:34+00:00"
-    },
-    {
-      "tokens": [
-        "at",
-        "goty",
-        "no",
-        "nominations",
-        "there",
-        "year",
-        "york"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-15T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "jam",
-        "mania",
-        "monster"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-15T16:00:15+00:00"
-    },
     {
       "tokens": [
         "4",
@@ -12173,9 +12137,223 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T15:30:09+00:00"
+    },
+    {
+      "tokens": [
+        "fun",
+        "goofy",
+        "jam",
+        "like",
+        "looks",
+        "mania",
+        "monster"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-16T02:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "dawn",
+        "gold",
+        "gone",
+        "it",
+        "meaning",
+        "month",
+        "next",
+        "on",
+        "prime",
+        "ready",
+        "time"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-17T15:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "another",
+        "can",
+        "domain",
+        "enough",
+        "milestone",
+        "past",
+        "queen",
+        "sales",
+        "speeds",
+        "thank",
+        "we",
+        "yet"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-17T15:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "20",
+        "9",
+        "adds",
+        "cpus",
+        "desktop",
+        "intel",
+        "lake",
+        "memtest86",
+        "nova",
+        "support"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-17T15:38:38+00:00"
+    },
+    {
+      "tokens": [
+        "adds",
+        "chernobyl",
+        "mod",
+        "of",
+        "path",
+        "shadow",
+        "tracing"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-17T15:38:44+00:00"
+    },
+    {
+      "tokens": [
+        "held",
+        "ones",
+        "real",
+        "remember",
+        "till",
+        "us",
+        "what"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T15:39:54+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "5gb",
+        "backup",
+        "but",
+        "couldn",
+        "documents",
+        "even",
+        "fit",
+        "folder",
+        "free",
+        "iphone",
+        "move"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-17T15:40:02+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "embers",
+        "hanako",
+        "meet"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T15:45:33+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "chapter",
+        "iconic",
+        "mission",
+        "onwards",
+        "songs"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T15:46:45+00:00"
+    },
+    {
+      "tokens": [
+        "anymore",
+        "by",
+        "is",
+        "not",
+        "randy",
+        "vehicle",
+        "wanted"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T15:52:19+00:00"
+    },
+    {
+      "tokens": [
+        "but",
+        "crap",
+        "expecting",
+        "happen",
+        "lol",
+        "me",
+        "of",
+        "scared",
+        "still",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T15:53:23+00:00"
+    },
+    {
+      "tokens": [
+        "message",
+        "spoilers",
+        "subtle",
+        "theme"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T15:55:07+00:00"
+    },
+    {
+      "tokens": [
+        "18k",
+        "an",
+        "easy",
+        "happy",
+        "im",
+        "loot",
+        "sell",
+        "to",
+        "when"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T15:59:42+00:00"
+    },
+    {
+      "tokens": [
+        "1010",
+        "answer",
+        "apparently",
+        "artist",
+        "bug",
+        "grotti",
+        "it",
+        "not",
+        "quest",
+        "regarding",
+        "side"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T15:59:56+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "stalker-shadow-of-chernobyl-path-tracing-mod",
+      "title": "S.T.A.L.K.E.R. с RTX: вышел мод X-Ray DXR с полноценным Path Tracing",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/s-t-a-l-k-e-r-shadow-of-chernobyl-mod-adds-path-tracing/",
+      "summary": "Моддер zxcchel выпустил модификацию X-Ray DXR, добавляющую в оригинальный S.T.A.L.K.E.R.: Shadow of Chernobyl нативную поддержку DirectX 12 и Path Tracing. Мод позволяет владельцам мощных видеокарт использовать полноценную трассировку лучей для создания мягкого освещения и теней в игре.",
+      "published_utc": "2026-12-17T16:02:44.071591+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "witcher-4-devs-on-gta-6-innovation",
       "title": "Авторы The Witcher 4 в восторге от GTA VI: что ждать от новой игры?",
@@ -13246,22 +13424,6 @@
       "verification_ru": "🔎 Первоисточник: Reddit (r/GTA6)"
     },
     {
-      "id": "9d8a1500740e04a0af8b",
-      "title": "The Witcher 4 dev says it \"was really important\" to prop up Ciri \"without pushing Geralt down\" in upcoming game",
-      "source": "Reddit: r/PS5",
-      "url": "https://www.reddit.com/r/PS5/comments/1ymi6ox/the_witcher_4_dev_says_it_was_really_important_to/",
-      "summary": "[Flair: Articles & Blogs | 176 upvotes, 37 comments, 67.4/hr]\nExternal link: https://www.retbit.com/2026/12/15/the-witcher-4-devs-promise-they-wont-diminish-geralt-just-to-make-ciri-look-better/",
-      "published_utc": "2026-12-16T19:24:13+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 176,
-        "comments": 37,
-        "velocity": 67.4
-      }
-    },
-    {
       "id": "superheat-water-heater-powered-by-two-rtx-4090",
       "title": "Бойлер на двух RTX 4090: теперь ваш душ работает на ИИ",
       "source": "VideoCardz",
@@ -13371,28 +13533,28 @@
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 15:28:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 15:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"62b069fc23931caed12c1270b860d0a8\"",
-      "last_modified": "Thu, 17 Dec 2026 15:07:29 GMT"
+      "etag": "\"6b9a25dedbe2473822adeb2d12b206ac\"",
+      "last_modified": "Thu, 17 Dec 2026 15:34:18 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"791dd3a3a71d6d4730e9fd5f6d0c6ee9\"",
       "last_modified": "Thu, 17 Dec 2026 15:23:30 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"33e4f22056426166b54b824c0ecb5127\""
+      "etag": "W/\"1763283e5132ac875d3ec1a436d0d909\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b24001c-a46\"",
-      "last_modified": "Thu, 17 Dec 2026 15:30:36 GMT"
+      "etag": "W/\"6b240721-a43\"",
+      "last_modified": "Thu, 17 Dec 2026 16:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 14:00:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 15:28:18 GMT"
+      "last_modified": "Thu, 17 Dec 2026 15:59:23 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -13403,5 +13565,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T15:32:19.573380+00:00"
+  "updated_utc": "2026-12-17T16:02:44.582162+00:00"
 }
