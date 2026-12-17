@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6dca95a458fffb92c597": "2026-12-17T20:00:00+00:00",
     "78ced9d580f4373bbdf3": "2026-12-17T19:30:21.447000+00:00",
     "c6b386fd95c71eab12f5": "2026-12-17T19:30:00+00:00",
     "a29c9f44fef9e63b0d8c": "2026-12-17T19:29:20.519000+00:00",
@@ -4483,17 +4484,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1047",
-        "addresses",
-        "failures",
-        "multiple",
-        "promises"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-15T19:42:50+00:00"
-    },
     {
       "tokens": [
         "certain",
@@ -13473,9 +13463,34 @@
       ],
       "source": "Bluesky: Stephen Totilo",
       "first_seen_utc": "2026-12-17T19:30:21.447000+00:00"
+    },
+    {
+      "tokens": [
+        "ceo",
+        "human",
+        "key",
+        "sony",
+        "stories",
+        "success",
+        "to"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-17T20:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "6dca95a458fffb92c597",
+      "title": "Sony CEO Says 'Human Stories' Are Key to PlayStation's Success",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success",
+      "summary": "\"Think about why publishers keep bringing their major titles\".\nSony famously convinced the industry’s biggest publishers to join its PS1 project by treating them like rockstars, a lesson it learned from sister subsidiary Sony Music.\nAnd in an investors interview , CEO Hiroki Totoki has hinted that human relationships remain at the very core of its gaming business, as it continues to work hard to covet the industry’s ",
+      "published_utc": "2026-12-17T20:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "outlast-live-action-film-neon",
       "title": "По Outlast снимают фильм! Сценарий пишет автор оригинальной игры",
@@ -14607,22 +14622,6 @@
         "velocity": 2.5
       },
       "verification_ru": "🔎 Первоисточник: Reddit (r/GamingLeaksAndRumours)"
-    },
-    {
-      "id": "eeed32a8477918c12dc5",
-      "title": "Xbox’s Halo Studios boss Pierre Hintze to exit, Bungie vet CJ Cowan joins new Halo game studio Methodical as narrative lead",
-      "source": "Bluesky: Shinobi602",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4spmi6jn22h",
-      "summary": "Xbox’s Halo Studios boss Pierre Hintze to exit, Bungie vet CJ Cowan joins new Halo game studio Methodical as narrative lead\n\n➡️ variety.com/2026/gaming/...\n\nCJ Cowan worked on Halo: CE, Halo 2, 3, ODST, Reach as well as Destiny\n[Bluesky engagement: 23 likes, 2 reposts, 1 replies]",
-      "published_utc": "2026-12-16T19:36:40.888000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 23,
-        "reposts": 2,
-        "replies": 1
-      }
     }
   ],
   "feed_cache": {
@@ -14638,7 +14637,7 @@
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 19:30:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 19:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ff99044cdc20a1e7ceedc242de3a79c0\"",
@@ -14652,14 +14651,14 @@
       "etag": "W/\"1763283e5132ac875d3ec1a436d0d909\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b24385a-a81\"",
-      "last_modified": "Thu, 17 Dec 2026 19:30:34 GMT"
+      "etag": "W/\"6b243f61-a7f\"",
+      "last_modified": "Thu, 17 Dec 2026 20:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 19:28:22 GMT"
+      "last_modified": "Thu, 17 Dec 2026 20:01:06 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14670,5 +14669,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-17T19:31:48.816379+00:00"
+  "updated_utc": "2026-12-17T20:01:34.472902+00:00"
 }
