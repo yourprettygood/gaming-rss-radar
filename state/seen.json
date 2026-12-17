@@ -1,5 +1,13 @@
 {
   "seen": {
+    "9a05ce5436dcf27bfccd": "2026-12-17T05:42:02+00:00",
+    "59c7ea80566ba76bb0fd": "2026-12-17T05:41:17+00:00",
+    "2a9e7f3331b3461b2885": "2026-12-17T05:40:37+00:00",
+    "c7d1410e7ca695fc4cd6": "2026-12-17T05:37:25+00:00",
+    "077237e1df72a71a27f7": "2026-12-17T05:37:01+00:00",
+    "e05c081c58bb7b30b57b": "2026-12-17T05:36:35+00:00",
+    "ac0ace40c9ce9396fa0f": "2026-12-17T05:33:58+00:00",
+    "0ca6b35a5d7cb3e8008a": "2026-12-17T05:33:33+00:00",
     "0af50ce0e10680b33f3b": "2026-12-17T05:30:24+00:00",
     "9a4562cfa864f34623ee": "2026-12-17T05:25:15+00:00",
     "9ac5c0a546efa398982c": "2026-12-17T05:24:57+00:00",
@@ -10297,9 +10305,194 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T05:30:24+00:00"
+    },
+    {
+      "tokens": [
+        "airport",
+        "hate",
+        "heist"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:33:33+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "angel",
+        "she"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:33:58+00:00"
+    },
+    {
+      "tokens": [
+        "fishing",
+        "flipping",
+        "rod",
+        "yacht"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:37:01+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "chapter",
+        "frustrations",
+        "in"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:37:25+00:00"
+    },
+    {
+      "tokens": [
+        "good",
+        "make",
+        "small",
+        "so"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:40:37+00:00"
+    },
+    {
+      "tokens": [
+        "chapters",
+        "later",
+        "thoughts"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T05:42:02+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "9a05ce5436dcf27bfccd",
+      "title": "Later chapters thoughts after the game",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymv3li/later_chapters_thoughts_after_the_game/",
+      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nI think for the first few weeks everyone was blown away by how impressive the game was technically and how strong Chapters 1–3 were. Gameplay and graphics are still a 10/10 for me, apart from a few missing features that get discussed here daily. But once the novelty wears off and you get used to everything the game has to offer, the story becomes",
+      "published_utc": "2026-12-17T05:42:02+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "59c7ea80566ba76bb0fd",
+      "title": "Can't Solve Phone Puzzle (Tenebrae Lux)",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymv331/cant_solve_phone_puzzle_tenebrae_lux/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nI cannot for the life of me seem to figure out how to order the numbers I get from this puzzle, I've tried tons of different sequences but I cannot figure it out for the life of me. Any help at this point would be greatly appreciated. Here are my notes:\n>!Oct 11 - phone rung 4 times instead of 6\nOct 14 - recording says 1924 instead of 1926\nOct 20 - slowed ",
+      "published_utc": "2026-12-17T05:41:17+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "2a9e7f3331b3461b2885",
+      "title": "These are the small details that make this game so good!",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymv2nd/these_are_the_small_details_that_make_this_game/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nThis is just one of the little things that make this game feel so good in GTA 5 I could’ve teleported to the roof of the building and the cops would still know where I was at. I was running out of the building and instinctively thought to crouch down and hide behind a car as I ran past because that’s just a logical thing to do, and it worked to p",
+      "published_utc": "2026-12-17T05:40:37+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "c7d1410e7ca695fc4cd6",
+      "title": "Frustrations in Chapter 4",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymv0pp/frustrations_in_chapter_4/",
+      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 4.0/hr]\nChapter four sucks. I really am sick of the separation of these two.\nHeists I got good at in Chp 3 doing it together. But now we’re apart and it’s 10x harder.\nThe Y is not a fun place. Too much effort to sleep each day.\nQuality of life kind of goes down hill as their “quality of life” might go up.\nJust venting but damn.\nI’m also convinced my save is cursed. I’m w",
+      "published_utc": "2026-12-17T05:37:25+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "077237e1df72a71a27f7",
+      "title": "Flipping a yacht with a fishing rod",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymv0gv/flipping_a_yacht_with_a_fishing_rod/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nSome weird glitch with the collision between the fishing rod and this yacht. Don't know if this happens with every yacht or if this was a one-off thing, I didn't bother testing it again. It only happened while changing lures.",
+      "published_utc": "2026-12-17T05:37:01+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "e05c081c58bb7b30b57b",
+      "title": "Mattia",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymv060/mattia/",
+      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\ndid anyone feel bad for Mattia after finishing the story? he made a decision to protect his family that whole Yacht mission was just him coping a facade trying to make his life seem better than it actually is especially after seeing how humiliated him and Kat were in chapter 5 just being Giorgios lap dogs, i just kinda pity him he said he came to",
+      "published_utc": "2026-12-17T05:36:35+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "ac0ace40c9ce9396fa0f",
+      "title": "She's an angel🪽",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymuyie/shes_an_angel/",
+      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T05:33:58+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "0ca6b35a5d7cb3e8008a",
+      "title": "I HATE THE AIRPORT HEIST",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymuy9p/i_hate_the_airport_heist/",
+      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 1 upvotes, 0 comments, 4.0/hr]\nLATE CHAPTER 4 SPOILERS! Why at no point does no one shoot their main enemy. They go from shooting 50 cops without a thought to watching one of their closest friends get threatened with a gun and doing nothing. All the corny ass lines while the plane is crashing and multiple characters dying for absolutely no reason. >!WHY DOES ",
+      "published_utc": "2026-12-17T05:33:33+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "0af50ce0e10680b33f3b",
       "title": "Can’t leave groceries in the Kitchen (Xbox)",
@@ -10771,134 +10964,6 @@
       "url": "https://www.reddit.com/r/GTA6/comments/1ymt8u1/perfect_mix_of_strength_x_speed_for_vault_jobs/",
       "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nJust lost 205k, my biggest take ever, on a 5\\* chase from vault job. Usually my sultan does everything I need of it but realised on this one I might be relying on speed and handling more than brute strength.\nIs there any way to bolster the sultan, or if not, what else should I be looking at?",
       "published_utc": "2026-12-17T03:58:52+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "c11ee5c3be3498704b50",
-      "title": "Photo Studio 😭",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymt7w6/photo_studio/",
-      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]\nDoing a second playthrough, but this time to focus on Photo Studio.",
-      "published_utc": "2026-12-17T03:57:26+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "a181da0b184ea8d9674c",
-      "title": "in Ambrosia, the Democratic and Republican candidates' headquarters are right next to each other.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymt7un/in_ambrosia_the_democratic_and_republican/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T03:57:22+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "257b52241d90843ab025",
-      "title": "Nice 😂😂",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymt7s6/nice/",
-      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]\nHad done 90k out of the sell 100k cars challenge in one day without dying or being arrested… safe to say I was pissed. Not sure if it was a glitch or what caused me to fly out my windscreen 😂",
-      "published_utc": "2026-12-17T03:57:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "7081394132aabf50447c",
-      "title": "Walking around Capri",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymt5xi/walking_around_capri/",
-      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T03:54:18+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "bd00f477f462434ddadb",
-      "title": "i understand you dude :)",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymt5b1/i_understand_you_dude/",
-      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T03:53:19+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "d9168e15d4a8f8f868ba",
-      "title": "Do you really think you’re getting out of this with clean hands? *Ending Spoilers*",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymt54y/do_you_really_think_youre_getting_out_of_this/",
-      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nI’m sure this has been talked about already but can’t find anything.\nAfter finishing the game once, I loaded a late chapter 5 save to do some more exploring, and found the psychic’s house for the first time. She begins accurately rattling off events from throughout the game that happened to us and ends it by saying something along the lines of “y",
-      "published_utc": "2026-12-17T03:53:04+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "f13fab98d523f3a4ceb4",
-      "title": "Monty's 1922 varient, 2 of them?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymsq9e/montys_1922_varient_2_of_them/",
-      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 1 upvotes, 0 comments, 4.0/hr]\nWhat's the deal with his 1922 varient? He dropped 2 of them. Are they the same exact gun? I was going to grab both and give one to Jason, but I already had the weapon slot filled with another unique handgun, so I just left it.",
-      "published_utc": "2026-12-17T03:30:21+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "bf412c7d4ebcf7292b99",
-      "title": "When you gotta go you gotta go",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymsp8e/when_you_gotta_go_you_gotta_go/",
-      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nJason was really in a hurry here 😔",
-      "published_utc": "2026-12-17T03:28:50+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": true,
@@ -11578,7 +11643,7 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 05:28:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 05:40:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"243d02113cde7e7e2cc3248e115feb29\"",
@@ -11592,14 +11657,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b23724d-9c7\"",
-      "last_modified": "Thu, 17 Dec 2026 05:25:33 GMT"
+      "etag": "W/\"6b2375d1-9c8\"",
+      "last_modified": "Thu, 17 Dec 2026 05:40:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 05:30:45 GMT"
+      "last_modified": "Thu, 17 Dec 2026 05:42:29 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -11610,5 +11675,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T05:31:13.994051+00:00"
+  "updated_utc": "2026-12-17T05:43:16.470593+00:00"
 }
