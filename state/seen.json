@@ -1,5 +1,8 @@
 {
   "seen": {
+    "2ee20144bc202097af28": "2026-12-17T20:24:31+00:00",
+    "dda47b848f0eee755fa8": "2026-12-17T20:20:12+00:00",
+    "88768e2eaf61ea3d87ee": "2026-12-17T20:00:18+00:00",
     "6dca95a458fffb92c597": "2026-12-17T20:00:00+00:00",
     "78ced9d580f4373bbdf3": "2026-12-17T19:30:21.447000+00:00",
     "c6b386fd95c71eab12f5": "2026-12-17T19:30:00+00:00",
@@ -4484,22 +4487,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "certain",
-        "free",
-        "great",
-        "hell",
-        "is",
-        "other",
-        "place",
-        "too",
-        "unlike",
-        "yeah"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-15T20:25:00+00:00"
-    },
     {
       "tokens": [
         "content",
@@ -13476,9 +13463,59 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-17T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "arts",
+        "bookshop",
+        "crafts",
+        "tiny"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-17T20:00:18+00:00"
+    },
+    {
+      "tokens": [
+        "000",
+        "024",
+        "1",
+        "17",
+        "goes",
+        "invincible",
+        "live",
+        "on",
+        "update",
+        "vs"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-17T20:20:12+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "dda47b848f0eee755fa8",
+      "title": "Invincible VS Update 1.024.000 Goes Live on December 17",
+      "source": "MP1st",
+      "url": "https://mp1st.com/title-updates-and-patches/invincible-vs-update-1-024-000-goes-live-on-december-17",
+      "summary": "An Invincible VS hotfix is now available across all platforms on December 17. Console gamers will see the update listed as Version 1.024 | 1.024.000.\nThis is a small emergency hotfix rather than a major content update. It addresses two specific issues affecting Agent Spider, including an infinite loop with his Super 1 and unintended damage from his Auto Combo.\nHere are the complete patch notes for the latest Invincib",
+      "published_utc": "2026-12-17T20:20:12+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "88768e2eaf61ea3d87ee",
+      "title": "Tiny Bookshop: Arts & Crafts Expansion – Launch Trailer – Nintendo Switch",
+      "source": "YouTube: Nintendo America",
+      "url": "https://www.youtube.com/watch?v=Rna-aIqOpd4",
+      "summary": "Play Tiny Bookshop: Arts & Crafts Expansion now on Nintendo Switch:\nYour tiny bookshop is going somewhere new! The Arts & Crafts Expansion for Tiny Bookshop includes two new places to sell books, 24 wagon parts, a stolen painting mystery, and a secret new pet.\n#TinyBookshop\nVisit Nintendo.com for more info:\nFollow Nintendo of America",
+      "published_utc": "2026-12-17T20:00:18+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "6dca95a458fffb92c597",
       "title": "Sony CEO Says 'Human Stories' Are Key to PlayStation's Success",
@@ -14589,39 +14626,6 @@
         "velocity": 4.0
       },
       "verification_ru": "✅ Подтверждено (TweakTown, Windows Latest)"
-    },
-    {
-      "id": "halo-studios-boss-pierre-hintze-exits-cj-cowan-methodical",
-      "title": "Кадровые перестановки в Halo: Пьер Хинце уходит, ветеран Bungie Си Джей Коуэн меняет вектор",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4spgwcj422r",
-      "summary": "Глава Halo Studios Пьер Хинце покидает свой пост. В то же время бывший сотрудник Bungie Си Джей Коуэн присоединился к новой студии Methodical в качестве ведущего нарративного дизайнера.",
-      "published_utc": "2026-12-16T20:02:25.385392+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 44,
-        "reposts": 6,
-        "replies": 2
-      }
-    },
-    {
-      "id": "helldivers-2-prototype-leaked",
-      "title": "Утечка: в сеть попали скриншоты раннего прототипа Helldivers 2",
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1ymihkl/a_helldivers_ii_prototype_has_seemingly_leaked/",
-      "summary": "Слух: на Reddit появились скриншоты, якобы демонстрирующие раннюю версию Helldivers 2. Официальные игровые издания пока не подтверждали подлинность этих материалов.",
-      "published_utc": "2026-12-16T20:02:25.385392+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 2.5
-      },
-      "verification_ru": "🔎 Первоисточник: Reddit (r/GamingLeaksAndRumours)"
     }
   ],
   "feed_cache": {
@@ -14637,28 +14641,28 @@
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 19:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 20:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ff99044cdc20a1e7ceedc242de3a79c0\"",
       "last_modified": "Thu, 17 Dec 2026 18:57:36 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"2b571b472667d80536aa7a7df4379ce9\"",
-      "last_modified": "Thu, 17 Dec 2026 19:27:11 GMT"
+      "etag": "W/\"807695ff6e18cde9fb71a7505aa176ac\"",
+      "last_modified": "Thu, 17 Dec 2026 20:24:34 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"1763283e5132ac875d3ec1a436d0d909\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b243f61-a7f\"",
-      "last_modified": "Thu, 17 Dec 2026 20:00:33 GMT"
+      "etag": "W/\"6b244668-a80\"",
+      "last_modified": "Thu, 17 Dec 2026 20:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 20:01:06 GMT"
+      "last_modified": "Thu, 17 Dec 2026 20:30:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14669,5 +14673,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-17T20:01:34.472902+00:00"
+  "updated_utc": "2026-12-17T20:31:20.373079+00:00"
 }
