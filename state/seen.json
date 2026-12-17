@@ -1,5 +1,15 @@
 {
   "seen": {
+    "27985f2b5a73462be2d7": "2026-12-17T04:29:44+00:00",
+    "4e516148d128f21792c1": "2026-12-17T04:27:36+00:00",
+    "717363a18c2bec58af3f": "2026-12-17T04:25:10+00:00",
+    "87c67efa4ea4fb4d0906": "2026-12-17T04:24:49+00:00",
+    "3150f3e92dee33e180f5": "2026-12-17T04:21:53.099000+00:00",
+    "be9fe7a10b2005f7d8e2": "2026-12-17T04:21:28+00:00",
+    "398cec7d40876628b7ae": "2026-12-17T04:19:51+00:00",
+    "2eb54695785a5e9e5024": "2026-12-17T04:16:49+00:00",
+    "d3e533eb49526e8daa00": "2026-12-17T04:11:56+00:00",
+    "1976591f4e31c480c749": "2026-12-17T04:10:53+00:00",
     "3f0ab50650af6e474cf2": "2026-12-17T03:59:05+00:00",
     "65fac8a667bc8399dd20": "2026-12-17T03:58:52+00:00",
     "c11ee5c3be3498704b50": "2026-12-17T03:57:26+00:00",
@@ -115,6 +125,7 @@
     "afdeaacf583edb402362": "2026-12-16T22:23:21+00:00",
     "03e8d0c75e61bf48361b": "2026-12-16T22:23:18+00:00",
     "8584c90bd9a5b4eba017": "2026-12-16T22:23:07+00:00",
+    "caead7a71519b0aa5e90": "2026-12-16T22:22:53+00:00",
     "02722549b9218c02eb65": "2026-12-16T22:22:36.692000+00:00",
     "b429d886fe9b91f9f113": "2026-12-16T22:22:22+00:00",
     "f2c0f009752b60d37e17": "2026-12-16T22:19:04+00:00",
@@ -3816,22 +3827,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "capcom",
-        "free",
-        "gifts",
-        "items",
-        "of",
-        "onimusha",
-        "outfit",
-        "players",
-        "sword",
-        "way"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-15T04:30:00+00:00"
-    },
     {
       "tokens": [
         "11",
@@ -9941,9 +9936,230 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T03:59:05+00:00"
+    },
+    {
+      "tokens": [
+        "bathroom",
+        "mirror",
+        "pro",
+        "tip",
+        "use"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T04:10:53+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "call",
+        "investment",
+        "it"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T04:11:56+00:00"
+    },
+    {
+      "tokens": [
+        "be",
+        "just",
+        "nice",
+        "to",
+        "wanted",
+        "why"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T04:16:49+00:00"
+    },
+    {
+      "tokens": [
+        "clothing",
+        "cost"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T04:19:51+00:00"
+    },
+    {
+      "tokens": [
+        "000",
+        "700",
+        "blood",
+        "digital",
+        "lumina",
+        "melty",
+        "sales",
+        "shipments",
+        "top",
+        "type"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T04:21:28+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "6",
+        "chapter",
+        "easter",
+        "eggs",
+        "gta",
+        "missable",
+        "missions"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T04:24:49+00:00"
+    },
+    {
+      "tokens": [
+        "1000",
+        "attempted",
+        "fast",
+        "go",
+        "highway",
+        "is",
+        "it",
+        "matrix",
+        "nagasaki",
+        "on",
+        "reloaded",
+        "scary"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T04:25:10+00:00"
+    },
+    {
+      "tokens": [
+        "if",
+        "know",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T04:27:36+00:00"
+    },
+    {
+      "tokens": [
+        "lucia",
+        "me",
+        "run",
+        "to",
+        "tries"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T04:29:44+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "27985f2b5a73462be2d7",
+      "title": "Lucia Tries to Run Me Over",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymtt3m/lucia_tries_to_run_me_over/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI forgot it was her birthday yesterday",
+      "published_utc": "2026-12-17T04:29:44+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "4e516148d128f21792c1",
+      "title": "If you know you know 😂",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymtrt7/if_you_know_you_know/",
+      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]\n(I made this)",
+      "published_utc": "2026-12-17T04:27:36+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "717363a18c2bec58af3f",
+      "title": "The upgraded Nagasaki SFB 1000 is scary fast. I attempted to go full Trinity from Matrix Reloaded on the highway with it",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymtq7p/the_upgraded_nagasaki_sfb_1000_is_scary_fast_i/",
+      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T04:25:10+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "87c67efa4ea4fb4d0906",
+      "title": "GTA 6 Chapter 1 missable missions and easter eggs",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymtpzj/gta_6_chapter_1_missable_missions_and_easter_eggs/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\ncurrently on chapter one. what things should i grind and explore before moving to chapter 2? i assume like RDR2 once chapters end there’s certain missions and easter eggs not available anymore.",
+      "published_utc": "2026-12-17T04:24:49+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "3150f3e92dee33e180f5",
+      "title": "Melty Blood: Type Lumina shipments and digital sales top 700,000 www.gematsu.com/2026/12/melt...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4tmxmksb225",
+      "summary": "Melty Blood: Type Lumina shipments and digital sales top 700,000 www.gematsu.com/2026/12/melt...\n[Bluesky engagement: 2 likes, 4 reposts, 0 replies]",
+      "published_utc": "2026-12-17T04:21:53.099000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 2,
+        "reposts": 4,
+        "replies": 0
+      }
+    },
+    {
+      "id": "398cec7d40876628b7ae",
+      "title": "All clothing cost",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymtmtf/all_clothing_cost/",
+      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]\nNow take it with a grain of salt since I might have missed something, but after going to what I believe was every store/ garage sale, the amount spent is $621,676.",
+      "published_utc": "2026-12-17T04:19:51+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "2eb54695785a5e9e5024",
+      "title": "I just wanted to be nice... why...?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymtkva/i_just_wanted_to_be_nice_why/",
+      "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T04:16:49+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "3f0ab50650af6e474cf2",
       "title": "Me glazing chapter 5 (minimum spoilers)",
@@ -10447,118 +10663,6 @@
       "url": "https://www.reddit.com/r/GTA6/comments/1ymrd3d/jason_scared_the_sht_out_of_me/",
       "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]",
       "published_utc": "2026-12-17T02:19:24+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "1db041fabbebd32c3c32",
-      "title": "The jeep outside you Apartment",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymrc5a/the_jeep_outside_you_apartment/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nOK had someone figured out the mystery behind the jeep that's sitting out in front of your Bayside apartment? Every time you see it it's a different color. Is there something behind that???",
-      "published_utc": "2026-12-17T02:18:01+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "5d38f811762592861958",
-      "title": "Girl just wanted to have fun",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymqzya/girl_just_wanted_to_have_fun/",
-      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nThis was a fun little quest. Lucia looked drunk happy the whole time",
-      "published_utc": "2026-12-17T02:00:41+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "e7bd0a7ba5a8faae3b5d",
-      "title": "WTH happened here?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymqz67/wth_happened_here/",
-      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T01:59:41+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "7196149ed2ba1ee1501a",
-      "title": "One novel sporting thing I just noticed this game is missing.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymqz4o/one_novel_sporting_thing_i_just_noticed_this_game/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nHand gliding and parasailing and npcs doing it would have made a great addition. Like rockstar went to Miami Beach and didn't see a parasailer? Come on now.",
-      "published_utc": "2026-12-17T01:59:36+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "0fb1dcdb6d412233fda8",
-      "title": "The Joy of Radio in GTA6",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymqyoh/the_joy_of_radio_in_gta6/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nThings I didn’t know I needed in life:\nMufasa the lion on the radio talking about the time he tried to smuggle birds into the city, then immediately playing a foreign cover of “Nothings Gonna Stop Us Now”.\nPerfect! No notes!\nWhat’s a joyous moment you’ve experienced in listening to the radio while playing the game?\nPerhaps it might be a moment li",
-      "published_utc": "2026-12-17T01:58:54+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "ac1a15cbd81d737f350b",
-      "title": "This would be awesome. Do you think we will actually see this in single player?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymqyjl/this_would_be_awesome_do_you_think_we_will/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T01:58:41+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "0bac8f9a276be88892a0",
-      "title": "What are the chances Rockstar responds to feedback with updates?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymqxjp/what_are_the_chances_rockstar_responds_to/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nWhat is Rocksrars history with updating games to add or respond to feedback from fans? I am totally fine with accepting this masterpiece the way it is but obviously if a few changes can be made, that would be ideal.",
-      "published_utc": "2026-12-17T01:57:12+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": true,
@@ -11222,11 +11326,11 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 03:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 04:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"5facec8a29a2b5b8c91b54392d34941d\"",
-      "last_modified": "Thu, 17 Dec 2026 02:51:49 GMT"
+      "etag": "\"843f01a3cc27df6b268d71f0c96b8880\"",
+      "last_modified": "Thu, 17 Dec 2026 04:21:28 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"76cdb805a64f655b147860edb545c711\"",
@@ -11236,14 +11340,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b235e60-9c6\"",
-      "last_modified": "Thu, 17 Dec 2026 04:00:32 GMT"
+      "etag": "W/\"6b236569-9c7\"",
+      "last_modified": "Thu, 17 Dec 2026 04:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 03:59:39 GMT"
+      "last_modified": "Thu, 17 Dec 2026 04:26:29 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -11254,5 +11358,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T04:02:02.628753+00:00"
+  "updated_utc": "2026-12-17T04:31:30.465795+00:00"
 }
