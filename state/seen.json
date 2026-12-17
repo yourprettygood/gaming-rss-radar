@@ -1,5 +1,13 @@
 {
   "seen": {
+    "5d38f811762592861958": "2026-12-17T02:00:41+00:00",
+    "e7bd0a7ba5a8faae3b5d": "2026-12-17T01:59:41+00:00",
+    "7196149ed2ba1ee1501a": "2026-12-17T01:59:36+00:00",
+    "0fb1dcdb6d412233fda8": "2026-12-17T01:58:54+00:00",
+    "ac1a15cbd81d737f350b": "2026-12-17T01:58:41+00:00",
+    "0bac8f9a276be88892a0": "2026-12-17T01:57:12+00:00",
+    "bc9e99bf8df93e85ab37": "2026-12-17T01:56:37+00:00",
+    "30cea35f97c2f06cd715": "2026-12-17T01:56:28+00:00",
     "ae0d293c2d71fa2435f3": "2026-12-17T01:29:18+00:00",
     "b1dd2131253adb9824fa": "2026-12-17T01:26:53+00:00",
     "48d4ea4d4a3055725169": "2026-12-17T01:26:27+00:00",
@@ -40,6 +48,7 @@
     "7c6103dc61a08ae9dfb8": "2026-12-16T23:14:37+00:00",
     "17586363d0aaac192e1c": "2026-12-16T23:10:24+00:00",
     "c2077d58237b3cff034e": "2026-12-16T23:04:32+00:00",
+    "ceeda32e07ebf1918a38": "2026-12-16T23:01:27+00:00",
     "2b615906d30d0fb94dc5": "2026-12-16T23:00:58+00:00",
     "fccf2932d58a2340d3e1": "2026-12-16T23:00:32+00:00",
     "219ffb55b343323f036e": "2026-12-16T23:00:02+00:00",
@@ -3764,22 +3773,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2077",
-        "3",
-        "cyberpunk",
-        "despite",
-        "no",
-        "plans",
-        "revival",
-        "second",
-        "still",
-        "witcher"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-15T02:00:00+00:00"
-    },
     {
       "tokens": [
         "app",
@@ -9328,9 +9321,253 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T01:29:18+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "do",
+        "either",
+        "never",
+        "one",
+        "play",
+        "played",
+        "someone",
+        "which",
+        "who"
+      ],
+      "source": "Reddit: r/NintendoSwitch2",
+      "first_seen_utc": "2026-12-16T23:01:27+00:00"
+    },
+    {
+      "tokens": [
+        "can",
+        "fun",
+        "genuinely",
+        "how",
+        "make",
+        "racing"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T01:56:28+00:00"
+    },
+    {
+      "tokens": [
+        "behaviour",
+        "buggy",
+        "but",
+        "cpu",
+        "hilarious",
+        "jason",
+        "kinda",
+        "okay"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T01:56:37+00:00"
+    },
+    {
+      "tokens": [
+        "chances",
+        "feedback",
+        "responds",
+        "rockstar",
+        "to",
+        "updates",
+        "what"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T01:57:12+00:00"
+    },
+    {
+      "tokens": [
+        "actually",
+        "awesome",
+        "be",
+        "do",
+        "in",
+        "player",
+        "see",
+        "single",
+        "think",
+        "we",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T01:58:41+00:00"
+    },
+    {
+      "tokens": [
+        "gta6",
+        "in",
+        "joy",
+        "of",
+        "radio"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T01:58:54+00:00"
+    },
+    {
+      "tokens": [
+        "is",
+        "just",
+        "missing",
+        "noticed",
+        "novel",
+        "one",
+        "sporting",
+        "thing"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T01:59:36+00:00"
+    },
+    {
+      "tokens": [
+        "happened",
+        "wth"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T01:59:41+00:00"
+    },
+    {
+      "tokens": [
+        "fun",
+        "girl",
+        "just",
+        "to",
+        "wanted"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T02:00:41+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "5d38f811762592861958",
+      "title": "Girl just wanted to have fun",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymqzya/girl_just_wanted_to_have_fun/",
+      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nThis was a fun little quest. Lucia looked drunk happy the whole time",
+      "published_utc": "2026-12-17T02:00:41+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "e7bd0a7ba5a8faae3b5d",
+      "title": "WTH happened here?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymqz67/wth_happened_here/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T01:59:41+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "7196149ed2ba1ee1501a",
+      "title": "One novel sporting thing I just noticed this game is missing.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymqz4o/one_novel_sporting_thing_i_just_noticed_this_game/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nHand gliding and parasailing and npcs doing it would have made a great addition. Like rockstar went to Miami Beach and didn't see a parasailer? Come on now.",
+      "published_utc": "2026-12-17T01:59:36+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "0fb1dcdb6d412233fda8",
+      "title": "The Joy of Radio in GTA6",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymqyoh/the_joy_of_radio_in_gta6/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nThings I didn’t know I needed in life:\nMufasa the lion on the radio talking about the time he tried to smuggle birds into the city, then immediately playing a foreign cover of “Nothings Gonna Stop Us Now”.\nPerfect! No notes!\nWhat’s a joyous moment you’ve experienced in listening to the radio while playing the game?\nPerhaps it might be a moment li",
+      "published_utc": "2026-12-17T01:58:54+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "ac1a15cbd81d737f350b",
+      "title": "This would be awesome. Do you think we will actually see this in single player?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymqyjl/this_would_be_awesome_do_you_think_we_will/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T01:58:41+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "0bac8f9a276be88892a0",
+      "title": "What are the chances Rockstar responds to feedback with updates?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymqxjp/what_are_the_chances_rockstar_responds_to/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nWhat is Rocksrars history with updating games to add or respond to feedback from fans? I am totally fine with accepting this masterpiece the way it is but obviously if a few changes can be made, that would be ideal.",
+      "published_utc": "2026-12-17T01:57:12+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "bc9e99bf8df93e85ab37",
+      "title": "Okay, this was kinda buggy but hilarious behaviour from CPU Jason",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymqx5f/okay_this_was_kinda_buggy_but_hilarious_behaviour/",
+      "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]\nKinda weird that it cut off his first line and that I was completely unable to mock the dude myself, then the provoke line after was just a stock one she does to anyone in a tank top so it wasn’t situational or anything. Still. I laughed 🤣",
+      "published_utc": "2026-12-17T01:56:37+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "30cea35f97c2f06cd715",
+      "title": "Genuinely how can I make racing more fun.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymqx22/genuinely_how_can_i_make_racing_more_fun/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nTo put it plainly, the only races ive liked are the street races in vice. I find Gellhorn Raceway easy at first and straight up bullshit at the final races. The offroad races are where I draw a line, the tracks are fun, the npcs and the slippage are not. I got a nice ass bike ready for racing through mud, and I still drive like I’m on ice. If i g",
+      "published_utc": "2026-12-17T01:56:28+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "california-police-recover-200m-stolen-nvidia-chips",
       "title": "Полиция Калифорнии нашла украденные чипы Nvidia на $200 млн",
@@ -9717,6 +9954,22 @@
       }
     },
     {
+      "id": "ceeda32e07ebf1918a38",
+      "title": "As someone who has never played either, which one do I play first?",
+      "source": "Reddit: r/NintendoSwitch2",
+      "url": "https://www.reddit.com/r/NintendoSwitch2/comments/1ymn9gu/as_someone_who_has_never_played_either_which_one/",
+      "summary": "[Flair: Discussion | 81 upvotes, 173 comments, 27.1/hr]\nGot these two games on sale for the holidays. But which do I play first and why? (For reference my favorite series is Zelda, which I probably love more than life itself. Does that steer me in either direction more?)",
+      "published_utc": "2026-12-16T23:01:27+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 81,
+        "comments": 173,
+        "velocity": 27.1
+      }
+    },
+    {
       "id": "2b615906d30d0fb94dc5",
       "title": "Annoying bug/glitch?:",
       "source": "Reddit: r/GTA6",
@@ -9910,38 +10163,6 @@
       }
     },
     {
-      "id": "85c6e0d93b08fd67f526",
-      "title": "Supercar or a special car without any trackers",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymmi87/supercar_or_a_special_car_without_any_trackers/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nCan anybody please tell me where can I find a supercar or a special car without any trackers at chapter 2 begining,Ive checked whole starfish island and those other islands and all of them have standard trackers",
-      "published_utc": "2026-12-16T22:27:08+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "118f20fe25ab2b5617af",
-      "title": "BEFORE GTA 6 Ahh moment",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymmgln/before_gta_6_ahh_moment/",
-      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T22:25:06+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
       "id": "b3edb1daa6485b388066",
       "title": "Dressmaker | Fully Ramblomatic",
       "source": "Reddit: r/Games",
@@ -9958,54 +10179,6 @@
       }
     },
     {
-      "id": "4c75786ab7c650d9ae15",
-      "title": "Mega Man: Dual Override - 3rd Trailer - New Robot Masters Lineup",
-      "source": "Reddit: r/NintendoSwitch2",
-      "url": "https://www.reddit.com/r/NintendoSwitch2/comments/1ymmfer/mega_man_dual_override_3rd_trailer_new_robot/",
-      "summary": "[Flair: NEWS | 1 upvotes, 0 comments, 4.0/hr]\nExternal link: https://youtube.com/watch?v=AUZSv1OItPs",
-      "published_utc": "2026-12-16T22:23:39+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "afdeaacf583edb402362",
-      "title": "Mandy on PC",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymmf56/mandy_on_pc/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T22:23:21+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "03e8d0c75e61bf48361b",
-      "title": "A couple of things I thought were funny",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymmf3c/a_couple_of_things_i_thought_were_funny/",
-      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]\nThat's the booze you can get in the Cayo heist isn't it?",
-      "published_utc": "2026-12-16T22:23:18+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
       "id": "02722549b9218c02eb65",
       "title": "Mega Man: Dual Override - 3rd Trailer - New Robot Masters Lineup (releases April 23) www.youtube.com/watch?v=SCig...",
       "source": "Bluesky: Wario64",
@@ -10019,22 +10192,6 @@
         "likes": 71,
         "reposts": 34,
         "replies": 0
-      }
-    },
-    {
-      "id": "b429d886fe9b91f9f113",
-      "title": "A little Easter egg I found in Grayson.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymmec0/a_little_easter_egg_i_found_in_grayson/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nSpoilers ahead!\nWas running round Grayson and discovered all the rituals, symbols and eventually Bombay! He led me to the pet cemetery where I noticed two graves next to each other. Shanks and Bigfoot.\nIf anyone else is a UK 90s kid, you’ll agree that reference is sweet like chocolate.",
-      "published_utc": "2026-12-16T22:22:22+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
       }
     },
     {
@@ -10101,54 +10258,6 @@
         "velocity": 2.5
       },
       "verification_ru": "✅ Подтверждено (The New York Times, CNN, The Washington Post, WSJ, NBC News, Politico)"
-    },
-    {
-      "id": "be7c22da2333544484bd",
-      "title": "Finally ready to move forward",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymlvtm/finally_ready_to_move_forward/",
-      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]\nReady to finally move on to Chapter 4 and Lu deserved a new look before we dig deep into major heist territory. I guess it's roller-coaster time again.",
-      "published_utc": "2026-12-16T22:00:11+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "990a9fc3a7cfa190526e",
-      "title": "It bugs me that there are clothing items in the game that are unobtainable",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymlvrw/it_bugs_me_that_there_are_clothing_items_in_the/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nLike these for example. They aren't available in any store, but they are a different colored variant of the shoes im wearing in the mirror reflection above.",
-      "published_utc": "2026-12-16T22:00:08+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "73c28cc3ac905d8806b1",
-      "title": "Poor lady :,)",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymluwv/poor_lady/",
-      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-16T21:59:12+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
     },
     {
       "id": "c493ab398ba2b3d9ab18",
@@ -10601,15 +10710,15 @@
       "etag": "\"a68707918ce9b54eaa6d951155cf69a4\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"7aba3b9910c9e5853fd500acc5b44f30\"",
-      "last_modified": "Thu, 17 Dec 2026 00:55:49 GMT"
+      "etag": "W/\"bd5b4bfbe10457c82e4cc791c6df8d94\"",
+      "last_modified": "Wed, 16 Dec 2026 15:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"0e8b0ef8f90b62ad7d75ae127b79b35e\"",
       "last_modified": "Wed, 16 Dec 2026 22:31:21 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 01:28:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 01:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"aa077093ffeb4452aa885c3d7f606e15\"",
@@ -10623,14 +10732,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b233b3a-9c6\"",
-      "last_modified": "Thu, 17 Dec 2026 01:30:34 GMT"
+      "etag": "W/\"6b234241-9c6\"",
+      "last_modified": "Thu, 17 Dec 2026 02:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 01:31:02 GMT"
+      "last_modified": "Thu, 17 Dec 2026 02:01:00 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -10641,5 +10750,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T01:31:53.741031+00:00"
+  "updated_utc": "2026-12-17T02:01:56.068911+00:00"
 }
