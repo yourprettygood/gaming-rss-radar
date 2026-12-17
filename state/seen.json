@@ -1,5 +1,8 @@
 {
   "seen": {
+    "08ad755e90df1e0fc950": "2026-12-17T21:00:00+00:00",
+    "e3598362a7053d664667": "2026-12-17T20:47:25+00:00",
+    "98b5988f423abbe62459": "2026-12-17T20:42:35+00:00",
     "2ee20144bc202097af28": "2026-12-17T20:24:31+00:00",
     "dda47b848f0eee755fa8": "2026-12-17T20:20:12+00:00",
     "88768e2eaf61ea3d87ee": "2026-12-17T20:00:18+00:00",
@@ -3668,12 +3671,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "escape-from-tarkov-back-online",
-      "summary": "Escape from Tarkov servers are back online quietly",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-14T21:01:14.128755+00:00"
-    },
-    {
       "topic": "xbox-pc-app-rewritten-in-rust",
       "summary": "Xbox PC app rewritten in Rust for performance",
       "source": "VideoCardz",
@@ -4475,6 +4472,14 @@
       "source": "Bluesky: Shinobi602",
       "sent_utc": "2026-12-17T19:31:48.440493+00:00",
       "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4v7obobrs2v",
+      "tier": "RED"
+    },
+    {
+      "topic": "guild-wars-3-vahti-playable-species",
+      "summary": "Guild Wars 3 reveals new vahti playable species",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-17T21:01:58.418149+00:00",
+      "url": "https://insider-gaming.com/guild-wars-3-unveils-new-playable-species/",
       "tier": "RED"
     }
   ],
@@ -13489,9 +13494,87 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-17T20:20:12+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "guild",
+        "playable",
+        "species",
+        "unveils",
+        "wars"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T20:42:35+00:00"
+    },
+    {
+      "tokens": [
+        "25",
+        "lighting",
+        "meet",
+        "on",
+        "ray",
+        "reflections",
+        "shadows",
+        "tracing",
+        "where",
+        "winds"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-17T20:47:25+00:00"
+    },
+    {
+      "tokens": [
+        "biggest",
+        "bowling",
+        "changes",
+        "is",
+        "pba",
+        "pro",
+        "since"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-17T21:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "guild-wars-3-vahti-playable-species",
+      "title": "В Guild Wars 3 анонсировали новую расу — вахти",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/guild-wars-3-unveils-new-playable-species/",
+      "summary": "Разработчики из ArenaNet представили вахти — новую играбельную расу для MMORPG Guild Wars 3. Она присоединилась к людям, коданам и асурам. В создании участвовали нарратив-лид Аарон Линде и концепт-художник Леккси Дугласс. Релиз игры на PC и PS5 запланирован на 2027 год.",
+      "published_utc": "2026-12-17T21:01:58.418149+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: Insider Gaming"
+    },
+    {
+      "id": "08ad755e90df1e0fc950",
+      "title": "PBA Pro Bowling 2027 is Here – These are the Biggest Changes Since 2026",
+      "source": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/17/pba-pro-bowling-2027-is-here/",
+      "summary": "Summary Out now on XBOX Series X|S and Windows. Learn about new features in the game in the updated version. New career mode, new pros, new venues, and more.\nIf you’ve been chasing strikes in PBA Pro Bowling 2026 since it was released with XBOX Game Pass last summer, you won’t want to miss out on PBA Pro Bowling 2027 . The new game feels completely different from last year’s edition in the best way. This year’s game ",
+      "published_utc": "2026-12-17T21:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "e3598362a7053d664667",
+      "title": "Where Winds Meet Will Get Ray Tracing for Shadows, Reflections, and Lighting on December 25",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/where-winds-meet-will-get-ray-tracing-for-shadows-reflections-and-lighting-on-december-25/",
+      "summary": "NetEase Games has announced that Where Winds Meet will get ray-traced shadows, reflections, and lighting on December 25. The game will also support NVIDIA Ray Reconstruction. This should make its ray-traced effects look even better. Last month, NetEase added support for NVIDIA DLSS 5. As I said in my article, this is the best use … Continue reading Where Winds Meet Will Get Ray Tracing for Shadows, Reflections, and L",
+      "published_utc": "2026-12-17T20:47:25+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "dda47b848f0eee755fa8",
       "title": "Invincible VS Update 1.024.000 Goes Live on December 17",
@@ -13512,18 +13595,6 @@
       "summary": "Play Tiny Bookshop: Arts & Crafts Expansion now on Nintendo Switch:\nYour tiny bookshop is going somewhere new! The Arts & Crafts Expansion for Tiny Bookshop includes two new places to sell books, 24 wagon parts, a stolen painting mystery, and a secret new pet.\n#TinyBookshop\nVisit Nintendo.com for more info:\nFollow Nintendo of America",
       "published_utc": "2026-12-17T20:00:18+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "6dca95a458fffb92c597",
-      "title": "Sony CEO Says 'Human Stories' Are Key to PlayStation's Success",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success",
-      "summary": "\"Think about why publishers keep bringing their major titles\".\nSony famously convinced the industry’s biggest publishers to join its PS1 project by treating them like rockstars, a lesson it learned from sister subsidiary Sony Music.\nAnd in an investors interview , CEO Hiroki Totoki has hinted that human relationships remain at the very core of its gaming business, as it continues to work hard to covet the industry’s ",
-      "published_utc": "2026-12-17T20:00:00+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -14596,73 +14667,43 @@
         "reposts": 15,
         "replies": 2
       }
-    },
-    {
-      "id": "eu-state-aid-rules-gaming-funding",
-      "title": "Европа признала игры культурой: студии смогут получать госфинансирование без одобрения Комиссии",
-      "source": "GamesIndustry.biz",
-      "url": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
-      "summary": "С 1 января 2027 года в рамках регламента GBER страны ЕС смогут финансировать разработку игр без долгого согласования с Еврокомиссией. EGDF недовольна лимитом поддержки в €22 млн в год, тогда как для кино он составляет €82,5 млн. Правила распространяются на пре-продакшн, производство и дистрибуцию, при этом лимит господдержки ограничен 50% от бюджета.",
-      "published_utc": "2026-12-16T21:01:36.845417+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (GamesIndustry.biz)"
-    },
-    {
-      "id": "windows-11-secure-boot-loop-motherboard-issue",
-      "title": "Windows 11 не грузится: просроченные сертификаты Secure Boot «окирпичивают» старые ПК",
-      "source": "Reddit: r/pcmasterrace",
-      "url": "https://www.reddit.com/r/pcmasterrace/comments/1ymji6w/expired_secure_boot_certificates_trap_pc_gamers/",
-      "summary": "Из-за истечения срока действия сертификатов Microsoft (от 19 октября) владельцы материнских плат ASUS, MSI, GIGABYTE и ASRock столкнулись с цикличной перезагрузкой Windows 11. Проблема вызвана некорректной обработкой новых сертификатов 2023 года в старых прошивках UEFI, которые при обновлении могут повреждать базу данных или удалять ключи при сбросе настроек BIOS. Это лишает игроков доступа к играм с античитами, треб",
-      "published_utc": "2026-12-16T20:31:51.439548+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      },
-      "verification_ru": "✅ Подтверждено (TweakTown, Windows Latest)"
     }
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"a68707918ce9b54eaa6d951155cf69a4\""
+      "etag": "\"d177e1ffdbf8271fd0c46b98e8639088\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"3c3a378cc12e1a00722100f104f53856\"",
-      "last_modified": "Thu, 17 Dec 2026 19:30:00 GMT"
+      "etag": "W/\"cf99765e300bb82dadfccb655158bbae\"",
+      "last_modified": "Thu, 17 Dec 2026 21:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"de08adb6b23757e2597d843687142861\"",
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 20:28:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 20:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ff99044cdc20a1e7ceedc242de3a79c0\"",
       "last_modified": "Thu, 17 Dec 2026 18:57:36 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"807695ff6e18cde9fb71a7505aa176ac\"",
-      "last_modified": "Thu, 17 Dec 2026 20:24:34 GMT"
+      "etag": "W/\"b1935ed360000342f6f96f3be50b257d\"",
+      "last_modified": "Thu, 17 Dec 2026 20:44:58 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"1763283e5132ac875d3ec1a436d0d909\""
+      "etag": "W/\"58f765687e970f22fcf1617f8c281cba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b244668-a80\"",
-      "last_modified": "Thu, 17 Dec 2026 20:30:32 GMT"
+      "etag": "W/\"6b244d70-a7f\"",
+      "last_modified": "Thu, 17 Dec 2026 21:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 20:30:55 GMT"
+      "last_modified": "Thu, 17 Dec 2026 21:00:44 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14673,5 +14714,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-17T20:31:20.373079+00:00"
+  "updated_utc": "2026-12-17T21:01:58.958614+00:00"
 }
