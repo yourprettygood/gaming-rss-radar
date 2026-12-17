@@ -1,5 +1,6 @@
 {
   "seen": {
+    "191563c8c244048c01c4": "2026-12-17T21:58:43+00:00",
     "4990c1dc562e52d30986": "2026-12-17T21:53:28+00:00",
     "85378127bb4098b391eb": "2026-12-17T21:41:59.692000+00:00",
     "da9d3453115ca441a188": "2026-12-17T21:35:13+00:00",
@@ -3678,18 +3679,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "xbox-pc-app-rewritten-in-rust",
-      "summary": "Xbox PC app rewritten in Rust for performance",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-14T22:01:46.795303+00:00"
-    },
-    {
-      "topic": "lenovo-legion-go-2-intel-arc-g3",
-      "summary": "Lenovo Legion Go 2 with Intel Arc G3 leaked",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-14T22:01:46.795303+00:00"
-    },
-    {
       "topic": "rahul-kohli-saros-actor-quitting-games-toxic-community",
       "summary": "Rahul Kohli considers quitting game acting due to toxic gaming community",
       "source": "Push Square",
@@ -4515,18 +4504,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "25",
-        "everything",
-        "in",
-        "league",
-        "rocket",
-        "season"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-15T22:22:32+00:00"
-    },
     {
       "tokens": [
         "available",
@@ -6032,18 +6009,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-16T17:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "dead",
-        "leak",
-        "plot",
-        "rising",
-        "verified",
-        "wreckoning"
-      ],
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "first_seen_utc": "2026-12-15T22:11:46+00:00"
     },
     {
       "tokens": [
@@ -14650,103 +14615,22 @@
         "replies": 0
       },
       "verification_ru": "Подтверждено Gematsu"
-    },
-    {
-      "id": "02722549b9218c02eb65",
-      "title": "Mega Man: Dual Override - 3rd Trailer - New Robot Masters Lineup (releases April 23) www.youtube.com/watch?v=SCig...",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4syv6saws2r",
-      "summary": "Mega Man: Dual Override - 3rd Trailer - New Robot Masters Lineup (releases April 23) www.youtube.com/watch?v=SCig...\n[Bluesky engagement: 71 likes, 34 reposts, 0 replies]",
-      "published_utc": "2026-12-16T22:22:36.692000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 71,
-        "reposts": 34,
-        "replies": 0
-      }
-    },
-    {
-      "id": "85c58afa17de756f4819",
-      "title": "Mega Man Star Force 20th Anniversary artwork",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4syivo4ic2r",
-      "summary": "Mega Man Star Force 20th Anniversary artwork\n[Bluesky engagement: 118 likes, 39 reposts, 0 replies]",
-      "published_utc": "2026-12-16T22:15:44.489000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 118,
-        "reposts": 39,
-        "replies": 0
-      }
-    },
-    {
-      "id": "e77f98688971218d6941",
-      "title": "Mega Man Dual Override",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4sycdcies2r",
-      "summary": "Mega Man Dual Override\n[Quoted @wario64.bsky.social]: Mega Man: Dual Override releases on April 23. $39.99 Standard, Deluxe $49.99 store.playstation.com/en-us/produc...\n[Bluesky engagement: 153 likes, 75 reposts, 2 replies]",
-      "published_utc": "2026-12-16T22:12:03.904000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 153,
-        "reposts": 75,
-        "replies": 2
-      }
-    },
-    {
-      "id": "989c313336a24ec9616c",
-      "title": "Mega Man: Dual Override releases on April 23. $39.99 Standard, Deluxe $49.99 store.playstation.com/en-us/produc...",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4sxqklry22r",
-      "summary": "Mega Man: Dual Override releases on April 23. $39.99 Standard, Deluxe $49.99 store.playstation.com/en-us/produc...\n[Bluesky engagement: 188 likes, 75 reposts, 6 replies]",
-      "published_utc": "2026-12-16T22:02:07.571000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 188,
-        "reposts": 75,
-        "replies": 6
-      }
-    },
-    {
-      "id": "new-york-ag-nvidia-probe",
-      "title": "Генпрокурор Нью-Йорка начала расследование против Nvidia и Дженсена Хуанга",
-      "source": "Reddit: r/nvidia",
-      "url": "https://www.reddit.com/r/nvidia/comments/1ymld53/new_york_attorney_general_letitia_james_opened/",
-      "summary": "Генеральный прокурор Нью-Йорка Летиция Джеймс инициировала расследование в отношении совета директоров Nvidia. Проверка касается того, что руководство знало о внебрачных связях гендиректора Дженсена Хуанга, включая роман с сотрудницей, подозреваемой в связях с китайской разведкой. Отдельные повестки (subpoena) компании направил и генпрокурор Калифорнии Роб Бонта.",
-      "published_utc": "2026-12-16T22:01:40.118143+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 2.5
-      },
-      "verification_ru": "✅ Подтверждено (The New York Times, CNN, The Washington Post, WSJ, NBC News, Politico)"
     }
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"04452df1faedbaba5e0f070efa47bfff\""
+      "etag": "\"c50c196bcfa57a2d730fbcc776e4dbee\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"476da115b979d6e386e9fe2f7ba7be2c\"",
-      "last_modified": "Thu, 17 Dec 2026 21:35:18 GMT"
+      "etag": "W/\"1cab2698927c35ef2b1c0b5030038537\"",
+      "last_modified": "Thu, 17 Dec 2026 22:05:50 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"de08adb6b23757e2597d843687142861\"",
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 21:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 22:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ff99044cdc20a1e7ceedc242de3a79c0\"",
@@ -14760,14 +14644,14 @@
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b245b80-a7f\"",
-      "last_modified": "Thu, 17 Dec 2026 22:00:32 GMT"
+      "etag": "W/\"6b246288-a80\"",
+      "last_modified": "Thu, 17 Dec 2026 22:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 22:01:02 GMT"
+      "last_modified": "Thu, 17 Dec 2026 22:30:49 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14778,5 +14662,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-17T22:01:17.753808+00:00"
+  "updated_utc": "2026-12-17T22:31:02.281915+00:00"
 }
