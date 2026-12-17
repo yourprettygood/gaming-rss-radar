@@ -1,5 +1,18 @@
 {
   "seen": {
+    "045359eb9a7ee0586f20": "2026-12-17T17:52:29+00:00",
+    "ff7d1b4cc6685e2c6a04": "2026-12-17T17:51:31+00:00",
+    "1b7067bb7d2ac0c88298": "2026-12-17T17:51:10+00:00",
+    "24b62302550c0a602798": "2026-12-17T17:50:36+00:00",
+    "41b25124281b75b0e77d": "2026-12-17T17:48:48+00:00",
+    "73d1e063941d5b76a0d2": "2026-12-17T17:48:38+00:00",
+    "73fff6934cf482bb78f1": "2026-12-17T17:46:26+00:00",
+    "cd28931a8dac148ef697": "2026-12-17T17:46:19+00:00",
+    "30655234d1fa05555942": "2026-12-17T17:45:22+00:00",
+    "484e6d5af06214c31b1d": "2026-12-17T17:45:00+00:00",
+    "8ba689b78dd6e6516db6": "2026-12-17T17:43:54+00:00",
+    "70dc56f88eb6c6b70661": "2026-12-17T17:41:53+00:00",
+    "b736bf5904617cae112f": "2026-12-17T17:30:24+00:00",
     "83419dbe82cf4d8639dd": "2026-12-17T17:30:09+00:00",
     "6ffc98dd569678410c4a": "2026-12-17T17:30:00+00:00",
     "5298d85834e45047680a": "2026-12-17T17:29:50+00:00",
@@ -4378,6 +4391,30 @@
       "source": "Nintendo Life",
       "sent_utc": "2026-12-17T17:32:26.495966+00:00",
       "url": "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
+      "tier": "HOT"
+    },
+    {
+      "topic": "gta-6-stole-players-from-minecraft-ampere",
+      "summary": "GTA 6 launch impact on player retention across titles",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-17T17:54:37.918724+00:00",
+      "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
+      "tier": "RED"
+    },
+    {
+      "topic": "the-game-awards-2026-most-watched-history",
+      "summary": "The Game Awards 2026 viewership records broken",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-17T17:54:37.918724+00:00",
+      "url": "https://insider-gaming.com/the-game-awards-2026-is-the-most-watched-in-history/",
+      "tier": "HOT"
+    },
+    {
+      "topic": "msi-4k-360hz-qd-oled-monitor-q1-2027",
+      "summary": "MSI 4K 360Hz QD-OLED monitor specs and launch",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-17T17:54:37.918724+00:00",
+      "url": "https://videocardz.com/newz/msi-4k-360hz-qd-oled-dream-spec-gaming-monitor-is-launching-in-late-q1-2027",
       "tier": "HOT"
     }
   ],
@@ -12909,9 +12946,201 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T17:30:09+00:00"
+    },
+    {
+      "tokens": [
+        "360hz",
+        "4k",
+        "dream",
+        "in",
+        "is",
+        "late",
+        "monitor",
+        "msi",
+        "oled",
+        "q1",
+        "qd",
+        "spec"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-17T17:30:24+00:00"
+    },
+    {
+      "tokens": [
+        "history",
+        "in",
+        "most",
+        "watched"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T17:41:53+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "denshattack",
+        "mode",
+        "on",
+        "rhythm",
+        "showdown"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-17T17:43:54+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "characters",
+        "dlc",
+        "farm",
+        "in",
+        "next",
+        "scares",
+        "sim"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-17T17:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "any",
+        "hi",
+        "is",
+        "register",
+        "there",
+        "to",
+        "way"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:46:19+00:00"
+    },
+    {
+      "tokens": [
+        "caminos",
+        "don",
+        "fuck",
+        "lucia",
+        "man",
+        "my"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:46:26+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "gta",
+        "long",
+        "road",
+        "trophy"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:48:38+00:00"
+    },
+    {
+      "tokens": [
+        "am",
+        "black",
+        "busted",
+        "deals",
+        "ends",
+        "in",
+        "leonidans",
+        "make",
+        "man",
+        "meet",
+        "poor",
+        "stolen"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:48:48+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "free",
+        "gta",
+        "of",
+        "part"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:50:36+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "gta",
+        "minecraft",
+        "most",
+        "players",
+        "stole"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-17T17:51:10+00:00"
+    },
+    {
+      "tokens": [
+        "alligator",
+        "grand",
+        "theft"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:51:31+00:00"
+    },
+    {
+      "tokens": [
+        "built",
+        "chaos",
+        "different",
+        "is",
+        "jason",
+        "just",
+        "pure",
+        "stress",
+        "zero"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:52:29+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-stole-players-from-minecraft-ampere",
+      "title": "GTA 6 «убивает» Minecraft: игроки массово бросают кубики ради Вайс-Сити",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
+      "summary": "Аналитики Ampere Analysis выяснили, что 4,4 млн игроков в Minecraft перешли в GTA 6, причем 53% (2,3 млн) из них полностью забросили Minecraft. В то же время Fortnite и Call of Duty пострадали меньше: большинство их аудитории (78%) продолжили играть в обе игры параллельно с новинкой.",
+      "published_utc": "2026-12-17T17:54:37.918724+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (GamesIndustry.biz)"
+    },
+    {
+      "id": "the-game-awards-2026-most-watched-history",
+      "title": "TGA 2026 — самый просматриваемый ивент в истории индустрии",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/the-game-awards-2026-is-the-most-watched-in-history/",
+      "summary": "Церемония The Game Awards 2026 собрала 205 млн зрителей, что на 20% больше показателей прошлого года. Пиковый онлайн на западных платформах достиг 5,7 млн человек, а просмотры на YouTube выросли на 54%, достигнув 3,7 млн одновременных зрителей.",
+      "published_utc": "2026-12-17T17:54:37.918724+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "msi-4k-360hz-qd-oled-monitor-q1-2027",
+      "title": "Монитор мечты: MSI готовит 4K 360Hz QD-OLED монстра",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/msi-4k-360hz-qd-oled-dream-spec-gaming-monitor-is-launching-in-late-q1-2027",
+      "summary": "Модель MSI MPG OLED 322URDX36 выйдет в конце Q1 2027 года. Панель поддерживает 4K при 360Hz (требуется DisplayPort 2.1), яркость HDR достигает 1800 нит, а гарантия от выгорания составляет 3 года.",
+      "published_utc": "2026-12-17T17:54:37.918724+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "the-game-awards-2026-record-205m-livestreams",
       "title": "The Game Awards 2026 установили рекорд: 205 миллионов зрителей",
@@ -12971,22 +13200,6 @@
         "likes": 29,
         "reposts": 6,
         "replies": 2
-      }
-    },
-    {
-      "id": "cce0cff63226463ed25c",
-      "title": "On Xfinity Rewards (try on mobile app): www.xfinity.com/membership",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4uxjmvbt22w",
-      "summary": "On Xfinity Rewards (try on mobile app): www.xfinity.com/membership\n\n-$10 Chipotle gift Card\n-$10 off movie ticket for Mr. Irrelevant\n[Bluesky engagement: 4 likes, 0 reposts, 1 replies]",
-      "published_utc": "2026-12-17T17:03:34.578000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 4,
-        "reposts": 0,
-        "replies": 1
       }
     },
     {
@@ -13302,22 +13515,6 @@
       }
     },
     {
-      "id": "153d1fa0bf6fef0509a5",
-      "title": "CONSCRIPT 'Director's Cut' now available for PS5, Xbox Series, PS4, Xbox One, Switch, Epic Games Store, and GOG www.gematsu.com/2026/12/cons",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4unjl4vek25",
-      "summary": "CONSCRIPT 'Director's Cut' now available for PS5, Xbox Series, PS4, Xbox One, Switch, Epic Games Store, and GOG www.gematsu.com/2026/12/cons...\n[Bluesky engagement: 5 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-17T14:04:35.270000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 5,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
       "id": "6867ce1dec819f99106b",
       "title": "STRANGER THAN HEAVEN Prologue Demo out:",
       "source": "Bluesky: Wario64",
@@ -13368,22 +13565,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ba754d9ce6cec4570e8e",
-      "title": "Famitsu Sales: 12/7/26 - 12/13/26 www.gematsu.com/2026/12/fami...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4ukbrlcrc25",
-      "summary": "Famitsu Sales: 12/7/26 - 12/13/26 www.gematsu.com/2026/12/fami...\n[Bluesky engagement: 3 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-17T13:06:32.417000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 3,
-        "reposts": 0,
-        "replies": 0
-      }
     },
     {
       "id": "the-witcher-4-iorveth-key-character",
@@ -14082,37 +14263,37 @@
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 17:30:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 17:52:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"79a77489cf9fb7c1ee3d25ead1aefca5\"",
       "last_modified": "Thu, 17 Dec 2026 16:10:34 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"8fcea74af63b5d15d77e8607ad9ff491\"",
-      "last_modified": "Thu, 17 Dec 2026 16:56:00 GMT"
+      "etag": "W/\"1d25e1a4d11ec79e2efcd72095ce5292\"",
+      "last_modified": "Thu, 17 Dec 2026 17:42:57 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"1763283e5132ac875d3ec1a436d0d909\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b241c39-a81\"",
-      "last_modified": "Thu, 17 Dec 2026 17:30:33 GMT"
+      "etag": "W/\"6b2420e8-a80\"",
+      "last_modified": "Thu, 17 Dec 2026 17:50:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 17:28:02 GMT"
+      "last_modified": "Thu, 17 Dec 2026 17:48:53 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
       "last_modified": "Thu, 17 Dec 2026 09:09:04 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
-      "last_modified": "Thu, 17 Dec 2026 15:02:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 17:51:10 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T17:32:27.103817+00:00"
+  "updated_utc": "2026-12-17T17:54:38.592530+00:00"
 }
