@@ -1,5 +1,8 @@
 {
   "seen": {
+    "0712defdc7c924056fd0": "2026-12-17T10:00:51+00:00",
+    "eb9f5a6b80b5d8f51633": "2026-12-17T09:48:30+00:00",
+    "a126f7a58e4ffbf1b8be": "2026-12-17T09:41:30+00:00",
     "2dc8c27dba1f53b5aee8": "2026-12-17T09:29:34+00:00",
     "b6a29d97be66839c9f10": "2026-12-17T09:27:53+00:00",
     "d98bf898e54d60340dc0": "2026-12-17T09:24:41+00:00",
@@ -3343,12 +3346,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-taiwanese-flag-china-controversy",
-      "summary": "Taiwanese flag in GTA VI sparks controversy in China",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-14T10:01:41.538859+00:00"
-    },
-    {
       "topic": "hdcp-2x-copy-protection-bypassed-4k-netflix",
       "summary": "Researcher bypasses HDCP 2.x using firmware keys",
       "source": "VideoCardz",
@@ -3941,62 +3938,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "except",
-        "on",
-        "platforms",
-        "stage",
-        "tour",
-        "updated"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-15T09:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "appears",
-        "crack",
-        "down",
-        "eshop",
-        "on",
-        "shovelware",
-        "starting",
-        "to"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-15T09:48:44+00:00"
-    },
-    {
-      "tokens": [
-        "5500",
-        "6000d",
-        "china",
-        "halts",
-        "nvidia",
-        "pro",
-        "rtx",
-        "shipments",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-15T09:45:41+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "available",
-        "download",
-        "extra",
-        "plus",
-        "premium",
-        "ps",
-        "to"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-15T10:00:00+00:00"
-    },
     {
       "tokens": [
         "1",
@@ -10905,6 +10846,42 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T09:29:34+00:00"
+    },
+    {
+      "tokens": [
+        "angela",
+        "appointed",
+        "as",
+        "co",
+        "conn",
+        "damon",
+        "director",
+        "exec",
+        "exits",
+        "halo",
+        "heads",
+        "hession"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-17T09:41:30+00:00"
+    },
+    {
+      "tokens": [
+        "card",
+        "co",
+        "creator",
+        "exclusive",
+        "fist",
+        "mon",
+        "next",
+        "north",
+        "of",
+        "pok",
+        "star",
+        "tcg"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-17T10:00:51+00:00"
     }
   ],
   "brief_pool": [
@@ -12184,7 +12161,7 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 09:28:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 10:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"b02b8638feb497b06f873f9e280f4516\"",
@@ -12198,23 +12175,23 @@
       "etag": "W/\"f223c5059550926afcb8458b5aca7cf7\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b23abba-9c7\"",
-      "last_modified": "Thu, 17 Dec 2026 09:30:34 GMT"
+      "etag": "W/\"6b23b2e1-9d9\"",
+      "last_modified": "Thu, 17 Dec 2026 10:01:05 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
+      "last_modified": "Thu, 17 Dec 2026 09:48:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 09:26:10 GMT"
+      "last_modified": "Thu, 17 Dec 2026 10:01:07 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
       "last_modified": "Thu, 17 Dec 2026 09:09:04 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
-      "last_modified": "Wed, 16 Dec 2026 20:48:20 GMT"
+      "last_modified": "Thu, 17 Dec 2026 09:41:30 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T09:31:32.064937+00:00"
+  "updated_utc": "2026-12-17T10:01:48.495681+00:00"
 }
