@@ -1,5 +1,18 @@
 {
   "seen": {
+    "437acee88772cd5c3d4a": "2026-12-17T11:29:26+00:00",
+    "5b9bc77ad4e2b8af29fc": "2026-12-17T11:29:15+00:00",
+    "891cf528f349f4fc8da2": "2026-12-17T11:28:13+00:00",
+    "c9f71953cbe215f1b45d": "2026-12-17T11:24:24+00:00",
+    "2bc6a50ee949eceb0c2c": "2026-12-17T11:23:41+00:00",
+    "78a2471bfada51580e1a": "2026-12-17T11:21:57+00:00",
+    "178d0a440a7f5b0ab6a3": "2026-12-17T11:21:50+00:00",
+    "6b5d60c4948b1cc23877": "2026-12-17T11:21:28+00:00",
+    "1289321bf2c685d0a191": "2026-12-17T11:21:20+00:00",
+    "ef8ed939e93ba6b58725": "2026-12-17T11:20:40+00:00",
+    "cbdf78aadc4c2b3aaef5": "2026-12-17T11:20:25+00:00",
+    "e9541aa02828b28460df": "2026-12-17T11:15:00+00:00",
+    "c7b501aa4b82c770dd41": "2026-12-17T11:10:53+00:00",
     "9a3708460ee5cd6ad92f": "2026-12-17T11:00:32+00:00",
     "549aeec61a75e1e0b266": "2026-12-17T10:57:36+00:00",
     "65b944ae5d3767a26c36": "2026-12-17T10:56:50+00:00",
@@ -39,6 +52,7 @@
     "2771dbc4316823b3efe0": "2026-12-17T09:08:19+00:00",
     "f229370184a34ca673e6": "2026-12-17T09:00:15+00:00",
     "7ea6ede6906558be518b": "2026-12-17T09:00:06+00:00",
+    "b6b7df2b7b89ca0f79ce": "2026-12-17T08:57:44+00:00",
     "1c9b0d2bb94bf2581432": "2026-12-17T08:57:22+00:00",
     "a67793767063d82ceca3": "2026-12-17T08:57:01+00:00",
     "67ebb2b4252d163c8535": "2026-12-17T08:56:23+00:00",
@@ -3991,6 +4005,30 @@
       "sent_utc": "2026-12-17T11:02:36.309029+00:00",
       "url": "https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/",
       "tier": "HOT"
+    },
+    {
+      "topic": "gta-6-22-hour-speedrun-world-record",
+      "summary": "GTA 6 any% speedrun record set at 21 hours",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-17T11:32:26.567032+00:00",
+      "url": "https://insider-gaming.com/gta-6-speedrun-under-24-hours/",
+      "tier": "RED"
+    },
+    {
+      "topic": "gamemaker-engine-announces-layoffs",
+      "summary": "Разработчики движка GameMaker объявили о массовых увольнениях",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-17T11:32:26.567032+00:00",
+      "url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
+      "tier": "HOT"
+    },
+    {
+      "topic": "asus-radeon-rx-9060-xt-egpu-launch",
+      "summary": "ASUS launches 75W RX 9060 XT eGPU for 1199 EUR",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-17T11:32:26.567032+00:00",
+      "url": "https://videocardz.com/newz/asus-launches-75w-radeon-rx-9060-xt-lp-external-gpu-for-e1199",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4001,60 +4039,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "ai",
-        "developer",
-        "does",
-        "humans",
-        "knights",
-        "not",
-        "of",
-        "old",
-        "only",
-        "republic",
-        "star",
-        "use"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-15T11:20:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "against",
-        "ai",
-        "as",
-        "auto",
-        "cco",
-        "claims",
-        "community",
-        "epic",
-        "fortnite",
-        "genai",
-        "grand"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-15T11:28:50+00:00"
-    },
-    {
-      "tokens": [
-        "077",
-        "2",
-        "2077",
-        "compensation",
-        "cyberpunk",
-        "destroys",
-        "during",
-        "no",
-        "of",
-        "offers",
-        "one",
-        "only"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-15T11:30:10+00:00"
-    },
     {
       "tokens": [
         "beyond",
@@ -4230,22 +4214,6 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-15T12:51:30+00:00"
-    },
-    {
-      "tokens": [
-        "championship",
-        "global",
-        "goat",
-        "is",
-        "minds",
-        "on",
-        "pubg",
-        "twisted",
-        "victory",
-        "xmpl"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-15T11:11:04+00:00"
     },
     {
       "tokens": [
@@ -5632,18 +5600,6 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-16T10:11:45+00:00"
-    },
-    {
-      "tokens": [
-        "archer",
-        "combat",
-        "extra",
-        "fate",
-        "guide",
-        "record"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-15T11:05:33+00:00"
     },
     {
       "tokens": [
@@ -7259,24 +7215,6 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-16T18:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "250gb",
-        "40gb",
-        "6",
-        "7",
-        "even",
-        "fantasy",
-        "final",
-        "gta",
-        "needs",
-        "or",
-        "revelation",
-        "space"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-15T11:07:40+00:00"
     },
     {
       "tokens": [
@@ -11107,9 +11045,331 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T10:56:50+00:00"
+    },
+    {
+      "tokens": [
+        "density",
+        "do",
+        "how",
+        "low",
+        "on",
+        "pixel",
+        "play",
+        "tvs",
+        "yall"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-17T08:57:44+00:00"
+    },
+    {
+      "tokens": [
+        "22",
+        "6",
+        "completed",
+        "gta",
+        "hour",
+        "in",
+        "someone",
+        "speedrun"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T11:10:53+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "as",
+        "dracula",
+        "lets",
+        "on",
+        "physical",
+        "revamp",
+        "rule",
+        "you"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-17T11:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "avenge",
+        "back",
+        "came",
+        "didn",
+        "donnie",
+        "good",
+        "hat",
+        "him",
+        "it",
+        "just",
+        "knife",
+        "know"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T11:20:25+00:00"
+    },
+    {
+      "tokens": [
+        "bad",
+        "damn",
+        "done",
+        "guy",
+        "lucia",
+        "must",
+        "something",
+        "to",
+        "ve"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T11:20:40+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "199",
+        "75w",
+        "9060",
+        "asus",
+        "external",
+        "gpu",
+        "lp",
+        "radeon",
+        "rx",
+        "xt"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-17T11:21:20+00:00"
+    },
+    {
+      "tokens": [
+        "already",
+        "anyone",
+        "else",
+        "feeling",
+        "nostalgic"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T11:21:28+00:00"
+    },
+    {
+      "tokens": [
+        "cross",
+        "engine",
+        "future",
+        "gamemaker",
+        "layoffs",
+        "platform",
+        "provide",
+        "sustainable",
+        "to"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-17T11:21:50+00:00"
+    },
+    {
+      "tokens": [
+        "lights",
+        "traffic"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T11:21:57+00:00"
+    },
+    {
+      "tokens": [
+        "bank",
+        "do",
+        "if",
+        "it",
+        "just",
+        "likely",
+        "on",
+        "perfect",
+        "psa",
+        "run",
+        "struggling",
+        "thing"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T11:28:13+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "3",
+        "chapter",
+        "earned",
+        "hoarding",
+        "in",
+        "loot",
+        "sell",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T11:29:15+00:00"
+    },
+    {
+      "tokens": [
+        "actually",
+        "deal",
+        "okay",
+        "so",
+        "weather",
+        "what"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T11:29:26+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-22-hour-speedrun-world-record",
+      "title": "GTA 6 прошли за 21 час: новый мировой рекорд спидрана",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gta-6-speedrun-under-24-hours/",
+      "summary": "Спидраннер EBen установил мировой рекорд в категории any%, пройдя GTA 6 на PS5 за 21 час 38 минут и 6 секунд. Это почти в 10 раз быстрее обычного прохождения, которое у многих игроков занимает около 200 часов.",
+      "published_utc": "2026-12-17T11:32:26.567032+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Insider Gaming, OpenCritic)"
+    },
+    {
+      "id": "asus-radeon-rx-9060-xt-egpu-launch",
+      "title": "ASUS выпустила внешнюю видеокарту RX 9060 XT за €1199",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/asus-launches-75w-radeon-rx-9060-xt-lp-external-gpu-for-e1199",
+      "summary": "ASUS XG Core с картой Radeon RX 9060 XT LP (75 Вт) поступила в продажу в Европе за €1199. Устройство имеет урезанные частоты: буст-клок составляет 1600 МГц, что почти вдвое меньше десктопных версий.",
+      "published_utc": "2026-12-17T11:32:26.567032+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "gamemaker-engine-announces-layoffs",
+      "title": "Разработчики движка GameMaker объявили о массовых увольнениях",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
+      "summary": "Глава GameMaker Рассел Кей сообщил о реструктуризации компании из-за «серьезных вызовов» в индустрии. Сокращения затронули ряд сотрудников, включая инженеров и специалистов по маркетингу, чтобы обеспечить «устойчивое будущее» движка.",
+      "published_utc": "2026-12-17T11:32:26.567032+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "437acee88772cd5c3d4a",
+      "title": "Okay, so what’s actually the deal with weather?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yn0hrv/okay_so_whats_actually_the_deal_with_weather/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nI like many others haven’t been satisfied with how it’s always sunny (in Philadelphia), I’ve seen several theories and several “fixes” but it seems like nobody knows for sure why the weather is bugged or if it’s bugged at all, I say that because I just got back to Chapter 4 in my second playthrough and now I’m suddenly getting rain and storms at a reasonab",
+      "published_utc": "2026-12-17T11:29:26+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "5b9bc77ad4e2b8af29fc",
+      "title": "Hoarding loot earned in chapter 2 to sell in chapter 3",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yn0hny/hoarding_loot_earned_in_chapter_2_to_sell_in/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nHas anybody done this successfully.? AI Gemini has told me on two or three different chat occasions that I can and later told me that I can't. what it told me I could do was save loot stash bags that I earned in chapter 2 in registered vehicle trunks in purchased garages and they would survive transition to chapter 3 . Then I could sell that loot for highe",
+      "published_utc": "2026-12-17T11:29:15+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "891cf528f349f4fc8da2",
+      "title": "PSA. If your struggling to do a perfect bank run it’s likely just on thing",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yn0h35/psa_if_your_struggling_to_do_a_perfect_bank_run/",
+      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nAfter you go into the lift with Lucia and lead the guard to the control room at the side. Most guides tell you to take him out once it says alarm deactivated\nThis isn’t true. Wait till it says the garage doors are opened and the guard gets up and goes to the corner\nWaiting this bit longer could be the extra but needed for more time in the safe at",
+      "published_utc": "2026-12-17T11:28:13+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "78a2471bfada51580e1a",
+      "title": "Traffic and Traffic Lights.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yn0dpk/traffic_and_traffic_lights/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nAre you guys also experiencing sudden traffic jams at traffic lights because they never turn red at times?\nDidn't see any posts mentioning it but after staying at at a crossroad for 5 minutes the lights never turned green neither did any npc move. They just maintained their positions.",
+      "published_utc": "2026-12-17T11:21:57+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "6b5d60c4948b1cc23877",
+      "title": "Anyone else feeling nostalgic about the game already?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yn0dft/anyone_else_feeling_nostalgic_about_the_game/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nThat excitement leading up until release. It felt like the whole world was ready to play. Then that first drive home after dropping of Cal. It’s almost a month ago but it feels like a long time now. I miss it. I’ll be doing my 2nd playthrough next year.",
+      "published_utc": "2026-12-17T11:21:28+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "ef8ed939e93ba6b58725",
+      "title": "Damn this guy must’ve done something bad to Lucia",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yn0cza/damn_this_guy_mustve_done_something_bad_to_lucia/",
+      "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T11:20:40+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "cbdf78aadc4c2b3aaef5",
+      "title": "I didn't know it was possible to recover Donnie's knife and hat; I came back here just to avenge him and left with two good memories.",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yn0cv3/i_didnt_know_it_was_possible_to_recover_donnies/",
+      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]\nRIP Donnie.",
+      "published_utc": "2026-12-17T11:20:25+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "gta-6-nsfw-real-dimez-song-lyrics",
       "title": "Rockstar официально подтвердили самые пошлые тексты песен в GTA 6",
@@ -11344,38 +11604,6 @@
       }
     },
     {
-      "id": "59ac5601a2b1b30367c8",
-      "title": "Someone’s jealous 😭",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymze5g/someones_jealous/",
-      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T10:18:37+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "622da838af2e92f88d93",
-      "title": "Races are absolutely garbage (Jev)",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymzdep/races_are_absolutely_garbage_jev/",
-      "summary": "[Flair: Grain of Salt | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T10:17:19+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
       "id": "e1047d96bc736acfb986",
       "title": "CD PROJEKT RED: 2026 Year in Review",
       "source": "YouTube: CD PROJEKT RED",
@@ -11386,134 +11614,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "2dc8c27dba1f53b5aee8",
-      "title": "Does the Police ever leave a crime scene?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymynjf/does_the_police_ever_leave_a_crime_scene/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nSince yesterday I seem to have a glitch or something?\nI hide FAAAR away from drug Labs at Night and try to snipe as many gangsters as possible before going close.\ndoesnt work anymore.\nNo matter what I do, even the spot on the Island in the Middle of nowhere, after some kills, Police shows up, the marked gangsters run/swim away and then the Police just stay",
-      "published_utc": "2026-12-17T09:29:34+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "b6a29d97be66839c9f10",
-      "title": "Giving Jay and Lu chapter-fitting looks is fun (Chapter 2)",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymymnp/giving_jay_and_lu_chapterfitting_looks_is_fun/",
-      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 1 upvotes, 0 comments, 4.0/hr]\nOn my second playthrough - Given Port Gelhorn‘s more “rough” atmosphere and the fact that Kolt & Associates and Final Chapter are the main gangs in the area, I thought that a “punk-ish” look for J & L would let them blend in pretty well, and I dig the looks. What do you think?",
-      "published_utc": "2026-12-17T09:27:53+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "d98bf898e54d60340dc0",
-      "title": "experienced the shroom trip",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymykyy/experienced_the_shroom_trip/",
-      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T09:24:41+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "48b31474fe135860100b",
-      "title": "When the character idles on their phone, you can use the dpad to doomscroll",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymykwa/when_the_character_idles_on_their_phone_you_can/",
-      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]\nNoticed this just now, while loading into the game\nLucia had her phone out and its screen updated as I pressed the buttons up and down",
-      "published_utc": "2026-12-17T09:24:32+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "6211a1992424572f2c55",
-      "title": "GTA5 vs GTA6",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymyhsu/gta5_vs_gta6/",
-      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T09:18:44+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "79e2b267be4baad5cfca",
-      "title": "Does the Mill radar base respawn/activate again? I got the syringe but accidentally left the gun",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymyglu/does_the_mill_radar_base_respawnactivate_again_i/",
-      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 1 upvotes, 0 comments, 4.0/hr]\nEvery insta video and youtube video was making out there were about 5 men to take out... I had about 20 men who of course alerted the fucking police so I grabbed what I could and left. Got the syringe luckily but probably left a few narcotics and DEFINITELY the gun which I'm annoyed about",
-      "published_utc": "2026-12-17T09:16:24+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "f229370184a34ca673e6",
-      "title": "Giant Gator Reference",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymy7sf/giant_gator_reference/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nIn Leaf Links you can find a massive alligator chilling near one of the holes. I may be wrong but I think this was a deliberate reference to this viral footage from around a decade ago showing the infamous giant gator roaming around a golf course.",
-      "published_utc": "2026-12-17T09:00:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "1c9b0d2bb94bf2581432",
-      "title": "Guns and clothes: two of the few things we can actually spend money on, but restricted during missions.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymy68j/guns_and_clothes_two_of_the_few_things_we_can/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nEveryone has already brought up how there is nothing to really spend money on, I won’t rant on that further. However, it’s infuriating that I have spent time and money buying/customizing my guns and shopping for clothes, and then main missions (seems very heavy in chapter 4) pick your clothes and guns for you!?!\nExamples: Running security for D’s",
-      "published_utc": "2026-12-17T08:57:22+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
     },
     {
       "id": "intel-nova-lake-s-bfc-die-image-leaks",
@@ -12359,37 +12459,37 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 10:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 11:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"b02b8638feb497b06f873f9e280f4516\"",
       "last_modified": "Thu, 17 Dec 2026 07:17:04 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"e296e1d0e7dcaae197bd7323ec6a9da5\"",
-      "last_modified": "Thu, 17 Dec 2026 10:52:33 GMT"
+      "etag": "W/\"7f56c7a524e37a247f183bf0c30bbee6\"",
+      "last_modified": "Thu, 17 Dec 2026 11:10:55 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"f223c5059550926afcb8458b5aca7cf7\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b23c0d1-991\"",
-      "last_modified": "Thu, 17 Dec 2026 11:00:33 GMT"
+      "etag": "W/\"6b23c7d9-992\"",
+      "last_modified": "Thu, 17 Dec 2026 11:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 10:38:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 10:56:24 GMT"
+      "last_modified": "Thu, 17 Dec 2026 11:30:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
       "last_modified": "Thu, 17 Dec 2026 09:09:04 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
-      "last_modified": "Thu, 17 Dec 2026 09:41:30 GMT"
+      "last_modified": "Thu, 17 Dec 2026 11:21:50 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T11:02:39.299267+00:00"
+  "updated_utc": "2026-12-17T11:32:26.985170+00:00"
 }
