@@ -1,5 +1,11 @@
 {
   "seen": {
+    "8606e165140e33429e4a": "2026-12-17T18:00:33+00:00",
+    "8950e3ba4e821fc31d11": "2026-12-17T18:00:14+00:00",
+    "06b87235eb34df21de6b": "2026-12-17T18:00:00+00:00",
+    "98c0a352b4f9cf3c9ed5": "2026-12-17T17:58:00+00:00",
+    "9402ea60e5123e8e3d77": "2026-12-17T17:55:24+00:00",
+    "64a0085da7a9d6d71c1d": "2026-12-17T17:54:51+00:00",
     "045359eb9a7ee0586f20": "2026-12-17T17:52:29+00:00",
     "ff7d1b4cc6685e2c6a04": "2026-12-17T17:51:31+00:00",
     "1b7067bb7d2ac0c88298": "2026-12-17T17:51:10+00:00",
@@ -85,6 +91,7 @@
     "6b6c69bb1c18be3b41b0": "2026-12-17T15:30:00+00:00",
     "76e93e4b684885f9fac2": "2026-12-17T15:30:00+00:00",
     "8070a0a3277b4010325f": "2026-12-17T15:29:46+00:00",
+    "93f08984a2c4dc3f5bf2": "2026-12-17T15:29:28+00:00",
     "5a9b8378371364e6b2de": "2026-12-17T15:29:02+00:00",
     "781b53742f303f45ed7c": "2026-12-17T15:28:44+00:00",
     "ab239209d901eb93d385": "2026-12-17T15:27:08+00:00",
@@ -4427,15 +4434,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "fortnite",
-        "winterfest"
-      ],
-      "source": "YouTube: Nintendo America",
-      "first_seen_utc": "2026-12-15T18:00:37+00:00"
-    },
     {
       "tokens": [
         "crisis",
@@ -13101,9 +13099,113 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T17:52:29+00:00"
+    },
+    {
+      "tokens": [
+        "awe",
+        "directors",
+        "discuss",
+        "fantasy",
+        "gta",
+        "how",
+        "iii",
+        "in",
+        "innovate",
+        "inspir",
+        "iv",
+        "makers"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-17T15:29:28+00:00"
+    },
+    {
+      "tokens": [
+        "can",
+        "cars",
+        "like",
+        "not",
+        "off",
+        "take",
+        "tow",
+        "truck",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:54:51+00:00"
+    },
+    {
+      "tokens": [
+        "need",
+        "shower",
+        "to"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:55:24+00:00"
+    },
+    {
+      "tokens": [
+        "1v1",
+        "cal",
+        "jimmy",
+        "ultimate",
+        "vs",
+        "who",
+        "wins"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T17:58:00+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "ceo",
+        "don",
+        "generational",
+        "in",
+        "looking",
+        "need",
+        "ps6",
+        "push",
+        "sony",
+        "speaks",
+        "to"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-17T18:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "actual",
+        "an",
+        "audacity",
+        "code",
+        "leads",
+        "qr",
+        "scam",
+        "to",
+        "website"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T18:00:14+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "8950e3ba4e821fc31d11",
+      "title": "AudaCity scam QR code leads to an actual website",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yn93tv/audacity_scam_qr_code_leads_to_an_actual_website/",
+      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T18:00:14+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "gta-6-stole-players-from-minecraft-ampere",
       "title": "GTA 6 «убивает» Minecraft: игроки массово бросают кубики ради Вайс-Сити",
@@ -13348,6 +13450,22 @@
         "velocity": 2.3
       },
       "verification_ru": "🔎 Первоисточник: Windows Latest"
+    },
+    {
+      "id": "93f08984a2c4dc3f5bf2",
+      "title": "‘Witcher IV’ Makers Say They’re in Awe of ‘GTA VI’. Top Directors Discuss Their Plans For The Open-World Fantasy Game, How They Plan To Innovate From The Witcher III And GTA Inspir",
+      "source": "Reddit: r/Games",
+      "url": "https://www.reddit.com/r/Games/comments/1yn5dv0/witcher_iv_makers_say_theyre_in_awe_of_gta_vi_top/",
+      "summary": "[273 upvotes, 151 comments, 108.1/hr]\nExternal link: https://www.bloomberg.com/news/articles/2026-12-17/-witcher-iv-makers-say-they-re-in-awe-of-gta-vi?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzUxOTkzNywiZXhwIjoxNzk4MTI0NzM3LCJhcnRpY2xlSWQiOiJUUTcyTFlOM04wOTgwMCIsImJjb25uZWN0SWQiOiJCMUVBQkI5NjQ2QUM0REZFQTJBRkI4MjI1MzgyQTJFQSJ9.mYwCyM7McA8BD_zqhXr8LK",
+      "published_utc": "2026-12-17T15:29:28+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 273,
+        "comments": 151,
+        "velocity": 108.1
+      }
     },
     {
       "id": "8be587e2def3e287dad5",
@@ -14224,30 +14342,6 @@
         "reposts": 28,
         "replies": 8
       }
-    },
-    {
-      "id": "faker-lck-awards-2026-no-trophies",
-      "title": "Впервые в карьере: Faker не получил ни одной награды на LCK Awards 2026",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/lck-awards-2026-results-faker-wins-nothing-for-first-time/",
-      "summary": "На шестой церемонии LCK Awards легендарный Ли «Faker» Сан Хёк впервые остался без наград. Триумфатором вечера стал мидлейнер Gen.G Чон «Chovy» Джи Хун, завоевавший пять наград, включая звание игрока года и MVP регулярки со 148 очками. Единственным представителем T1, забравшим позиционную награду, стал саппорт Keria, выигравший номинацию шестой год подряд.",
-      "published_utc": "2026-12-16T17:59:10.221279+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "blackbird-interactive-workers-unionize-cwa",
-      "title": "Более 160 сотрудников Blackbird Interactive объединились в профсоюз",
-      "source": "GamesIndustry.biz",
-      "url": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
-      "summary": "Более 160 сотрудников разработчика Hardspace: Shipbreaker из Британской Колумбии, Онтарио и Квебека официально вошли в профсоюз CWA Canada. В Онтарио онлайн-голосование прошло с поддержкой более 90%. Профсоюз охватывает QA, художников, инженеров, дизайнеров и аудиоспециалистов.",
-      "published_utc": "2026-12-16T17:59:10.221279+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -14263,7 +14357,7 @@
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 17:52:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 18:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"79a77489cf9fb7c1ee3d25ead1aefca5\"",
@@ -14277,14 +14371,14 @@
       "etag": "W/\"1763283e5132ac875d3ec1a436d0d909\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2420e8-a80\"",
-      "last_modified": "Thu, 17 Dec 2026 17:50:32 GMT"
+      "etag": "W/\"6b242341-a80\"",
+      "last_modified": "Thu, 17 Dec 2026 18:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 17:48:53 GMT"
+      "last_modified": "Thu, 17 Dec 2026 18:01:08 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14295,5 +14389,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T17:54:38.592530+00:00"
+  "updated_utc": "2026-12-17T18:01:38.128102+00:00"
 }
