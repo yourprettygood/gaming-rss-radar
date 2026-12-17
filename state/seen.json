@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d9370a1421b32455b7f2": "2026-12-17T23:09:50+00:00",
     "eafd363a4b9fd30558db": "2026-12-17T22:36:43+00:00",
     "a63b3fb9f2fc0d48fa56": "2026-12-17T22:34:46.598000+00:00",
     "5dd057feb50bae926f06": "2026-12-17T22:31:15.119000+00:00",
@@ -5252,14 +5253,6 @@
     },
     {
       "tokens": [
-        "dome",
-        "keeper"
-      ],
-      "source": "YouTube: Nintendo America",
-      "first_seen_utc": "2026-12-15T23:19:03+00:00"
-    },
-    {
-      "tokens": [
         "campaign",
         "evolved",
         "firefight",
@@ -5994,15 +5987,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-16T17:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "framegen",
-        "reflex"
-      ],
-      "source": "Reddit: r/nvidia",
-      "first_seen_utc": "2026-12-15T23:08:49+00:00"
     },
     {
       "tokens": [
@@ -13569,9 +13553,34 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-17T22:36:43+00:00"
+    },
+    {
+      "tokens": [
+        "dwayne",
+        "gta",
+        "johnson",
+        "movie",
+        "role",
+        "run",
+        "towards"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T23:09:50+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "d9370a1421b32455b7f2",
+      "title": "Dwayne Johnson Would ‘Run Towards’ a GTA Movie Role",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/dwayne-johnson-would-run-towards-a-gta-movie-role/",
+      "summary": "Dwayne Johnson says he would run toward the chance to star in a Grand Theft Auto movie, calling a film adaptation \"cool and badass.\"",
+      "published_utc": "2026-12-17T23:09:50+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "paradox-interactive-mandatory-generative-ai-development",
       "title": "Paradox Interactive сделала генеративный ИИ обязательным для разработчиков",
@@ -14648,7 +14657,7 @@
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"f5762a28e5361a82feeb817e0a319f93\""
+      "etag": "\"49e3e99045b3c0ee56ef603a915c16a8\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"1cab2698927c35ef2b1c0b5030038537\"",
@@ -14659,28 +14668,28 @@
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 22:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 23:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ff99044cdc20a1e7ceedc242de3a79c0\"",
       "last_modified": "Thu, 17 Dec 2026 18:57:36 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"b4d90000de611bec6713ce1d864dea51\"",
-      "last_modified": "Thu, 17 Dec 2026 22:38:31 GMT"
+      "etag": "W/\"6598365575539722d6c9d3c86de239de\"",
+      "last_modified": "Thu, 17 Dec 2026 23:11:57 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b246990-a80\"",
-      "last_modified": "Thu, 17 Dec 2026 23:00:32 GMT"
+      "etag": "W/\"6b247098-a81\"",
+      "last_modified": "Thu, 17 Dec 2026 23:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 23:01:01 GMT"
+      "last_modified": "Thu, 17 Dec 2026 23:30:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14691,5 +14700,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-17T23:01:26.296094+00:00"
+  "updated_utc": "2026-12-17T23:31:09.600565+00:00"
 }
