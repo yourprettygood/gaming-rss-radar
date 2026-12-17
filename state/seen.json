@@ -1,5 +1,14 @@
 {
   "seen": {
+    "fb9185e4eae81a6a3af2": "2026-12-17T04:59:40+00:00",
+    "ecb681845f06b8959f60": "2026-12-17T04:58:40+00:00",
+    "b96e57c22feaf8d98c70": "2026-12-17T04:56:48+00:00",
+    "850ed9531bd11c8ac2d1": "2026-12-17T04:55:51+00:00",
+    "81586a252d66b5274592": "2026-12-17T04:55:50+00:00",
+    "86e6a24d098f2cb170ad": "2026-12-17T04:55:02+00:00",
+    "ef299f7e4cf00cb35fa0": "2026-12-17T04:53:59+00:00",
+    "9d2c58413625e17848b7": "2026-12-17T04:53:46+00:00",
+    "b0624c838d1b0febad8d": "2026-12-17T04:49:57+00:00",
     "27985f2b5a73462be2d7": "2026-12-17T04:29:44+00:00",
     "4e516148d128f21792c1": "2026-12-17T04:27:36+00:00",
     "717363a18c2bec58af3f": "2026-12-17T04:25:10+00:00",
@@ -10045,9 +10054,263 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T04:29:44+00:00"
+    },
+    {
+      "tokens": [
+        "19th",
+        "8",
+        "blog",
+        "contains",
+        "cutscene",
+        "diary",
+        "genesis",
+        "mistuda",
+        "of",
+        "on",
+        "post",
+        "pro"
+      ],
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "first_seen_utc": "2026-12-17T04:49:57+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "chapter",
+        "dream",
+        "sequence"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T04:53:46+00:00"
+    },
+    {
+      "tokens": [
+        "feel",
+        "im",
+        "like",
+        "on",
+        "stuck",
+        "violent"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T04:53:59+00:00"
+    },
+    {
+      "tokens": [
+        "accidentally",
+        "but",
+        "dancing",
+        "him",
+        "jason",
+        "slapped"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T04:55:02+00:00"
+    },
+    {
+      "tokens": [
+        "cops",
+        "find",
+        "in",
+        "me",
+        "surely",
+        "wont"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T04:55:50+00:00"
+    },
+    {
+      "tokens": [
+        "biggest",
+        "capacity",
+        "stash",
+        "vehicle",
+        "what"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T04:55:51+00:00"
+    },
+    {
+      "tokens": [
+        "actual",
+        "god",
+        "my",
+        "torture"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T04:56:48+00:00"
+    },
+    {
+      "tokens": [
+        "chicken",
+        "down",
+        "putting",
+        "stop",
+        "toilet"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T04:58:40+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "changes",
+        "dark",
+        "how",
+        "looks",
+        "night",
+        "sky",
+        "weather"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T04:59:40+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "fb9185e4eae81a6a3af2",
+      "title": "Details: Weather changes how dark the sky looks at night",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymuc8e/details_weather_changes_how_dark_the_sky_looks_at/",
+      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T04:59:40+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "ecb681845f06b8959f60",
+      "title": "STOP PUTTING CHICKEN DOWN THE TOILET",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymubkp/stop_putting_chicken_down_the_toilet/",
+      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T04:58:40+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "b96e57c22feaf8d98c70",
+      "title": "My god that was actual torture",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymuadp/my_god_that_was_actual_torture/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nTo anyone still trying to get this trial done. Keep at it and don't lose hope! It is possible! Finished in fully upgraded Emirus if anyone was wondering. Seems to be the best for the job 👍👍",
+      "published_utc": "2026-12-17T04:56:48+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "850ed9531bd11c8ac2d1",
+      "title": "What vehicle has the biggest stash capacity?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymu9s7/what_vehicle_has_the_biggest_stash_capacity/",
+      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]\nMy truck holds 6 bags plus 4 on J and Lu’s bodies for a total of ten. Is there a vehicle that can hold more? What’s the max amount of loot bags I can carry in one vehicle at a time?",
+      "published_utc": "2026-12-17T04:55:51+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "81586a252d66b5274592",
+      "title": "Surely the cops wont find me in this",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymu9s1/surely_the_cops_wont_find_me_in_this/",
+      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]\nI wish we could register it. Nothing like doing robberies in Cousin Carlo's Pizza Car",
+      "published_utc": "2026-12-17T04:55:50+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "86e6a24d098f2cb170ad",
+      "title": "Was dancing with Jason but accidentally slapped him 😭",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymu98w/was_dancing_with_jason_but_accidentally_slapped/",
+      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]\nWhy is flourish and melee attack the same button",
+      "published_utc": "2026-12-17T04:55:02+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "ef299f7e4cf00cb35fa0",
+      "title": "I feel like im stuck on violent",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymu8lz/i_feel_like_im_stuck_on_violent/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nI got the bad ending and want to get the good one so im tryinh to reach professional but no matter how much good things i do and get non lethals and stuff im stuck on violent",
+      "published_utc": "2026-12-17T04:53:59+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "9d2c58413625e17848b7",
+      "title": "Chapter 4 Dream Sequence",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymu8h3/chapter_4_dream_sequence/",
+      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nAs a mother who has played GTA for 26 years, well before I ever had kids, I have to ask: WTF were the writers thinking?\n\\>!I can't understand the specific narrative choice for Lucia. The fact that she never chose to tell Jason just doesn't sit right with me, but beyond what I think of that personally, I feel like the writers painted themselves in",
+      "published_utc": "2026-12-17T04:53:46+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "b0624c838d1b0febad8d",
+      "title": "A blog post from Mistuda's Diary released on November 19th contains a screenshot of Studio Pro 8 showing sequences of a unreleased cutscene from Xenoblade Genesis",
+      "source": "Reddit: r/GamingLeaksAndRumours",
+      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1ymu5xw/a_blog_post_from_mistudas_diary_released_on/",
+      "summary": "[Flair: Leak | 1 upvotes, 0 comments, 4.0/hr]\n[Source](https://www.procyon-studio.com/blog/?p=23446)\n[Higher quality version of the screenshot](https://www.procyon-studio.com/blog/wp-content/uploads/2026/11/Studio-pro-8-scaled.png)\nThese sequences contain Elenar (girl with the pink hair and long ears) alongside with other unannounced characters not shown in the reveal trailer of Xenoblade Genesis.",
+      "published_utc": "2026-12-17T04:49:57+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "27985f2b5a73462be2d7",
       "title": "Lucia Tries to Run Me Over",
@@ -10526,150 +10789,6 @@
         "likes": 2,
         "reposts": 0,
         "replies": 0
-      }
-    },
-    {
-      "id": "c8f7e612e7256c2d5625",
-      "title": "Hole in One",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymrzhe/hole_in_one/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T02:51:03+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "cd888effc9a01c2cdc24",
-      "title": "Missed potential for J&L’s house.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymrzev/missed_potential_for_jls_house/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nJust finished the mission with Lucia’s ma and the house she bought, and I feel like it would have been legendary for Lucia to offer to buy the house off of her mom to relieve her of the stress, and then Jason helps clean up the place over the course of the next chapter, leading up to it being fully finished in chapter 5. Could’ve been neat.",
-      "published_utc": "2026-12-17T02:50:57+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "2f98898e71a0715d9875",
-      "title": "My man arthur is back😭😭😭😭",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymrlar/my_man_arthur_is_back/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nAfter 8 years。。",
-      "published_utc": "2026-12-17T02:30:40+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "5d229f46fc6969f16bef",
-      "title": "Did anyone else notice this?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymrk8m/did_anyone_else_notice_this/",
-      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nJust happened to be exploring this building when I noticed you can just walk through this door and wall lol",
-      "published_utc": "2026-12-17T02:29:13+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "c8f6364534a273293656",
-      "title": "After almost 100 hours I decided to pull over for the first time instead of running. Wasn’t expecting this lol.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymrk47/after_almost_100_hours_i_decided_to_pull_over_for/",
-      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T02:29:02+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "117bff0a66a4a3534c9b",
-      "title": "What is your favourite dirt bike and/or motorcycle, and why?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymrhzq/what_is_your_favourite_dirt_bike_andor_motorcycle/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI'm in Chapter 2 on my first playthrough, not worried about spoilers.\nI've recently discovered how much fun motorcycles and dirt bikes are in the game, as well as how effective they are for getaways!\nI drove a dirt bike through the woods to the other side of Port Gellhorn and lost the cops immediately, depsite a 3 star wanted level! I also have f",
-      "published_utc": "2026-12-17T02:25:56+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "30c4733cf1a6eeda2f62",
-      "title": "So in the end it didn't matter.. people thought GTA 6's writing is safe with these 2 who co-wrote gta 4 and rdr2, Dan Houser was the one doing the heavy work just like we've been s",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymrhdp/so_in_the_end_it_didnt_matter_people_thought_gta/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T02:25:06+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "2bdcc736237b3d11ba29",
-      "title": "Was able to register a boat",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymrezi/was_able_to_register_a_boat/",
-      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]\nOf course it does not allow you to call it in scooter bros but worth the try",
-      "published_utc": "2026-12-17T02:21:51+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "4f58b4d35b0841f8054a",
-      "title": "Jason scared the sh*t out of me",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymrd3d/jason_scared_the_sht_out_of_me/",
-      "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T02:19:24+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
       }
     },
     {
@@ -11326,7 +11445,7 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 04:28:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 04:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"843f01a3cc27df6b268d71f0c96b8880\"",
@@ -11340,14 +11459,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b236569-9c7\"",
-      "last_modified": "Thu, 17 Dec 2026 04:30:33 GMT"
+      "etag": "W/\"6b236c71-9c6\"",
+      "last_modified": "Thu, 17 Dec 2026 05:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 04:26:29 GMT"
+      "last_modified": "Thu, 17 Dec 2026 05:01:06 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -11358,5 +11477,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T04:31:30.465795+00:00"
+  "updated_utc": "2026-12-17T05:02:04.670795+00:00"
 }
