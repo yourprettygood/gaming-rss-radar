@@ -1,5 +1,16 @@
 {
   "seen": {
+    "ee01c0f3c9f8c6b3fcfb": "2026-12-17T11:52:32+00:00",
+    "437423d6d9c0c57787a5": "2026-12-17T11:50:30+00:00",
+    "8f91372dd3456225b7ce": "2026-12-17T11:49:34+00:00",
+    "6e987b82e1b2750e83aa": "2026-12-17T11:46:27+00:00",
+    "64e1a334418fd060a0df": "2026-12-17T11:43:52+00:00",
+    "a0ae079beb09a960c425": "2026-12-17T11:41:29+00:00",
+    "781b04cfc59d674e93e3": "2026-12-17T11:37:35+00:00",
+    "f28e3e667930cf85739c": "2026-12-17T11:36:04+00:00",
+    "eaf602ff23ef9bfc0073": "2026-12-17T11:34:45+00:00",
+    "6c2600e94050373407c1": "2026-12-17T11:34:30+00:00",
+    "a8695dc8b454ff344e7a": "2026-12-17T11:34:00+00:00",
     "437acee88772cd5c3d4a": "2026-12-17T11:29:26+00:00",
     "5b9bc77ad4e2b8af29fc": "2026-12-17T11:29:15+00:00",
     "891cf528f349f4fc8da2": "2026-12-17T11:28:13+00:00",
@@ -4029,6 +4040,14 @@
       "sent_utc": "2026-12-17T11:32:26.567032+00:00",
       "url": "https://videocardz.com/newz/asus-launches-75w-radeon-rx-9060-xt-lp-external-gpu-for-e1199",
       "tier": "HOT"
+    },
+    {
+      "topic": "original-halo-veteran-joins-activision-halo-studio",
+      "summary": "Original Halo veteran joins Activision new studio",
+      "source": "VGC",
+      "sent_utc": "2026-12-17T11:58:07.831510+00:00",
+      "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4039,18 +4058,6 @@
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "beyond",
-        "deserve",
-        "in",
-        "of",
-        "second",
-        "year"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-15T11:44:43+00:00"
-    },
     {
       "tokens": [
         "available",
@@ -11218,9 +11225,215 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T11:29:26+00:00"
+    },
+    {
+      "tokens": [
+        "glitched",
+        "is"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T11:34:00+00:00"
+    },
+    {
+      "tokens": [
+        "glitch",
+        "high",
+        "interesting",
+        "me",
+        "sent",
+        "sky",
+        "up"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T11:34:30+00:00"
+    },
+    {
+      "tokens": [
+        "mission",
+        "most",
+        "on",
+        "struggled",
+        "what",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T11:34:45+00:00"
+    },
+    {
+      "tokens": [
+        "grassrivers",
+        "in",
+        "somewhere"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T11:36:04+00:00"
+    },
+    {
+      "tokens": [
+        "car",
+        "teleport"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T11:37:35+00:00"
+    },
+    {
+      "tokens": [
+        "1285",
+        "17",
+        "answers",
+        "connections",
+        "hints",
+        "nyt",
+        "thursday",
+        "today"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T11:41:29+00:00"
+    },
+    {
+      "tokens": [
+        "earbuds",
+        "fpp",
+        "in",
+        "is",
+        "vibe"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T11:43:52+00:00"
+    },
+    {
+      "tokens": [
+        "be",
+        "gotta",
+        "kidding",
+        "me",
+        "ve",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T11:46:27+00:00"
+    },
+    {
+      "tokens": [
+        "activision",
+        "franchise",
+        "halo",
+        "joins",
+        "original",
+        "revival",
+        "studio",
+        "veteran"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-17T11:50:30+00:00"
+    },
+    {
+      "tokens": [
+        "ball",
+        "found",
+        "kalaga",
+        "near",
+        "reservoir",
+        "strange"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T11:52:32+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "original-halo-veteran-joins-activision-halo-studio",
+      "title": "Ветеран оригинальной трилогии Halo возглавит сюжет нового спин-оффа от Activision",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
+      "summary": "Си Джей Коуэн, работавший над кинематографическими роликами в Halo 2, Halo 3, ODST и Reach, а также над сюжетом Destiny, стал директором по нарративному дизайну в новой студии Methodical. По данным Variety, эта команда под управлением Activision займется возрождением франшизы. Тем временем в самом Halo Studios сменилось руководство: Пьер Хинц покинул пост, а управление перешло к ветеранам Дэймону Конну и Анджеле Хесс",
+      "published_utc": "2026-12-17T11:58:07.831510+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Факты подтверждены текстом VGC и отчетом Variety."
+    },
+    {
+      "id": "ee01c0f3c9f8c6b3fcfb",
+      "title": "Strange ball found near Kalaga reservoir?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yn0v4z/strange_ball_found_near_kalaga_reservoir/",
+      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]\nWe found this strange looking thing right here on the map, we were wondering if it's an inflatable ball, but shooting at it did nothing, and I'd figure they'd let us pop it. It was found while tracing the rivers and finding a bunch of meteorites along the way. We naturally found it stuck between two trees like that, but it can easily be bumped out.",
+      "published_utc": "2026-12-17T11:52:32+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "6e987b82e1b2750e83aa",
+      "title": "You’ve gotta be kidding me",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yn0rhc/youve_gotta_be_kidding_me/",
+      "summary": "[Flair: :FL1::FL2: | 5 upvotes, 4 comments, 20.0/hr]\nI wanted to to do the red hulk side mission and the bloody happened. Is there a way for me to get it to come back or would I have to reload a save?",
+      "published_utc": "2026-12-17T11:46:27+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 5,
+        "comments": 4,
+        "velocity": 20.0
+      }
+    },
+    {
+      "id": "64e1a334418fd060a0df",
+      "title": "Earbuds in FPP is a vibe",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yn0py1/earbuds_in_fpp_is_a_vibe/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 2 upvotes, 0 comments, 8.0/hr]",
+      "published_utc": "2026-12-17T11:43:52+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 2,
+        "comments": 0,
+        "velocity": 8.0
+      }
+    },
+    {
+      "id": "f28e3e667930cf85739c",
+      "title": "Somewhere in the Grassrivers",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yn0lhy/somewhere_in_the_grassrivers/",
+      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 33 upvotes, 8 comments, 91.6/hr]\nAs if on cue, I found this prosthetic leg after fighting a crocodile. I wish I put a marker down lol",
+      "published_utc": "2026-12-17T11:36:04+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 33,
+        "comments": 8,
+        "velocity": 91.6
+      }
+    },
+    {
+      "id": "eaf602ff23ef9bfc0073",
+      "title": "What's the mission you struggled the most on?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1yn0krv/whats_the_mission_you_struggled_the_most_on/",
+      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 2 upvotes, 44 comments, 5.2/hr]\nFor me personally, this GTA didn't feel challenging enough. Don't get me wrong, I loved it and it's the best game I've ever played, but I feel that other GTAs had harder missions that took me much more attempts to get past.",
+      "published_utc": "2026-12-17T11:34:45+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 2,
+        "comments": 44,
+        "velocity": 5.2
+      }
+    },
     {
       "id": "gta-6-22-hour-speedrun-world-record",
       "title": "GTA 6 прошли за 21 час: новый мировой рекорд спидрана",
@@ -11483,22 +11696,6 @@
       }
     },
     {
-      "id": "b9a5a5325dd8fee5c4dd",
-      "title": "Working dynamic weather change everybody",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymzuow/working_dynamic_weather_change_everybody/",
-      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T10:48:27+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
       "id": "hideo-kojima-od-refinement-phase",
       "title": "Хоррор OD от Хидео Кодзимы перешел в стадию полировки",
       "source": "MP1st",
@@ -11522,86 +11719,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "b067487607f83af28b93",
-      "title": "Jason taking of his jacket constantly",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymzkkz/jason_taking_of_his_jacket_constantly/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI have Jason dressen in a suit with jacket. I have it in m trunk. When I put on a bulletproof vest he afcourse takes of the jacket and thats fine. But he never puts it back on. Not only that. the armour is saved to that outfit.\nI have to drive back home to my clothing customisation. take of the vest. put on the jacket and resave the outfit.\nAm i ",
-      "published_utc": "2026-12-17T10:30:21+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "bbf5a0aa8f7ad329b852",
-      "title": "How carefully do you drive?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymzjyf/how_carefully_do_you_drive/",
-      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]\nLifetime membership for $12,500 is a bargain",
-      "published_utc": "2026-12-17T10:29:21+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "1fbb48e9f7bafd21a749",
-      "title": "Called Lucia to come to the gym with me and she threw herself off the balcony to join me",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymzh9m/called_lucia_to_come_to_the_gym_with_me_and_she/",
-      "summary": "[Flair: :FL1::FL2: | 1 upvotes, 0 comments, 4.0/hr]\nI thought she'd take the elevator down since she was in the room but she decided to take the quicker way down",
-      "published_utc": "2026-12-17T10:24:25+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "d4a576fcf4422c9f790a",
-      "title": "Generic Indie Farm game",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymzfu5/generic_indie_farm_game/",
-      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]\nAbsolutely loved the vibes coming off this!",
-      "published_utc": "2026-12-17T10:21:41+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "83e2f1b66a74e4f6592a",
-      "title": "My chapter 2 Jason + Lucia",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymzeik/my_chapter_2_jason_lucia/",
-      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nWe be robbing places together.\nLoved the \"money for nothing\" sequence!",
-      "published_utc": "2026-12-17T10:19:22+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
     },
     {
       "id": "e1047d96bc736acfb986",
@@ -12459,28 +12576,28 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 11:30:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 11:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"b02b8638feb497b06f873f9e280f4516\"",
       "last_modified": "Thu, 17 Dec 2026 07:17:04 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"7f56c7a524e37a247f183bf0c30bbee6\"",
-      "last_modified": "Thu, 17 Dec 2026 11:10:55 GMT"
+      "etag": "W/\"c53b7f3c0caa94fca2ca256996b368bb\"",
+      "last_modified": "Thu, 17 Dec 2026 11:41:31 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"f223c5059550926afcb8458b5aca7cf7\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b23c7d9-992\"",
-      "last_modified": "Thu, 17 Dec 2026 11:30:33 GMT"
+      "etag": "W/\"6b23cdb4-9d6\"",
+      "last_modified": "Thu, 17 Dec 2026 11:55:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 10:38:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 11:30:51 GMT"
+      "last_modified": "Thu, 17 Dec 2026 11:54:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -12491,5 +12608,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T11:32:26.985170+00:00"
+  "updated_utc": "2026-12-17T11:58:08.355186+00:00"
 }
