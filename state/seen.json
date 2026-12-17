@@ -1,5 +1,14 @@
 {
   "seen": {
+    "2dc8c27dba1f53b5aee8": "2026-12-17T09:29:34+00:00",
+    "b6a29d97be66839c9f10": "2026-12-17T09:27:53+00:00",
+    "d98bf898e54d60340dc0": "2026-12-17T09:24:41+00:00",
+    "48b31474fe135860100b": "2026-12-17T09:24:32+00:00",
+    "6211a1992424572f2c55": "2026-12-17T09:18:44+00:00",
+    "79e2b267be4baad5cfca": "2026-12-17T09:16:24+00:00",
+    "24e8a2a6add47b22f246": "2026-12-17T09:11:52+00:00",
+    "e6c2d5a65a4307c92cce": "2026-12-17T09:09:02+00:00",
+    "2771dbc4316823b3efe0": "2026-12-17T09:08:19+00:00",
     "f229370184a34ca673e6": "2026-12-17T09:00:15+00:00",
     "7ea6ede6906558be518b": "2026-12-17T09:00:06+00:00",
     "1c9b0d2bb94bf2581432": "2026-12-17T08:57:22+00:00",
@@ -3934,41 +3943,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "copies",
-        "despite",
-        "eight",
-        "exclusive",
-        "half",
-        "in",
-        "just",
-        "million",
-        "months",
-        "saros",
-        "sold"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-15T09:10:37+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "able",
-        "as",
-        "back",
-        "be",
-        "but",
-        "doesn",
-        "geralt",
-        "going",
-        "him",
-        "in",
-        "mean"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-15T09:28:20+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "except",
         "on",
@@ -4278,15 +4252,6 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-15T12:19:54+00:00"
-    },
-    {
-      "tokens": [
-        "28",
-        "hyperdelicious",
-        "mago"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-15T09:05:10+00:00"
     },
     {
       "tokens": [
@@ -10832,9 +10797,213 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T09:00:15+00:00"
+    },
+    {
+      "tokens": [
+        "gta",
+        "how",
+        "license",
+        "ls",
+        "online",
+        "plate",
+        "pounders",
+        "to",
+        "week"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-17T09:09:02+00:00"
+    },
+    {
+      "tokens": [
+        "between",
+        "car",
+        "got",
+        "like",
+        "lorry",
+        "pimple",
+        "popped"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T09:11:52+00:00"
+    },
+    {
+      "tokens": [
+        "accidentally",
+        "activate",
+        "again",
+        "base",
+        "but",
+        "does",
+        "got",
+        "gun",
+        "left",
+        "mill",
+        "radar",
+        "respawn"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T09:16:24+00:00"
+    },
+    {
+      "tokens": [
+        "gta5",
+        "gta6",
+        "vs"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T09:18:44+00:00"
+    },
+    {
+      "tokens": [
+        "can",
+        "character",
+        "doomscroll",
+        "dpad",
+        "idles",
+        "on",
+        "phone",
+        "to",
+        "use",
+        "when",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T09:24:32+00:00"
+    },
+    {
+      "tokens": [
+        "experienced",
+        "shroom",
+        "trip"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T09:24:41+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "chapter",
+        "fitting",
+        "fun",
+        "giving",
+        "is",
+        "jay",
+        "looks",
+        "lu"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T09:27:53+00:00"
+    },
+    {
+      "tokens": [
+        "crime",
+        "does",
+        "ever",
+        "leave",
+        "police",
+        "scene"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T09:29:34+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "2dc8c27dba1f53b5aee8",
+      "title": "Does the Police ever leave a crime scene?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymynjf/does_the_police_ever_leave_a_crime_scene/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nSince yesterday I seem to have a glitch or something?\nI hide FAAAR away from drug Labs at Night and try to snipe as many gangsters as possible before going close.\ndoesnt work anymore.\nNo matter what I do, even the spot on the Island in the Middle of nowhere, after some kills, Police shows up, the marked gangsters run/swim away and then the Police just stay",
+      "published_utc": "2026-12-17T09:29:34+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "b6a29d97be66839c9f10",
+      "title": "Giving Jay and Lu chapter-fitting looks is fun (Chapter 2)",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymymnp/giving_jay_and_lu_chapterfitting_looks_is_fun/",
+      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 1 upvotes, 0 comments, 4.0/hr]\nOn my second playthrough - Given Port Gelhorn‘s more “rough” atmosphere and the fact that Kolt & Associates and Final Chapter are the main gangs in the area, I thought that a “punk-ish” look for J & L would let them blend in pretty well, and I dig the looks. What do you think?",
+      "published_utc": "2026-12-17T09:27:53+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "d98bf898e54d60340dc0",
+      "title": "experienced the shroom trip",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymykyy/experienced_the_shroom_trip/",
+      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T09:24:41+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "48b31474fe135860100b",
+      "title": "When the character idles on their phone, you can use the dpad to doomscroll",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymykwa/when_the_character_idles_on_their_phone_you_can/",
+      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]\nNoticed this just now, while loading into the game\nLucia had her phone out and its screen updated as I pressed the buttons up and down",
+      "published_utc": "2026-12-17T09:24:32+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "6211a1992424572f2c55",
+      "title": "GTA5 vs GTA6",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymyhsu/gta5_vs_gta6/",
+      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T09:18:44+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "79e2b267be4baad5cfca",
+      "title": "Does the Mill radar base respawn/activate again? I got the syringe but accidentally left the gun",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymyglu/does_the_mill_radar_base_respawnactivate_again_i/",
+      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 1 upvotes, 0 comments, 4.0/hr]\nEvery insta video and youtube video was making out there were about 5 men to take out... I had about 20 men who of course alerted the fucking police so I grabbed what I could and left. Got the syringe luckily but probably left a few narcotics and DEFINITELY the gun which I'm annoyed about",
+      "published_utc": "2026-12-17T09:16:24+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "f229370184a34ca673e6",
       "title": "Giant Gator Reference",
@@ -11247,102 +11416,6 @@
         "score": 38,
         "comments": 27,
         "velocity": 15.0
-      }
-    },
-    {
-      "id": "a6f05696bd46c7bbc86a",
-      "title": "Shirley was right about Peggy after all",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymvc7i/shirley_was_right_about_peggy_after_all/",
-      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]\nMakes you not feel so bad about taking her scooter",
-      "published_utc": "2026-12-17T05:56:04+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "f1d3c9f11e7104927f5a",
-      "title": "Photo Mode",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymvbhh/photo_mode/",
-      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 1 upvotes, 0 comments, 4.0/hr]\nMore recent photos",
-      "published_utc": "2026-12-17T05:54:55+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "9bbf4f3c15ac22b32168",
-      "title": "i love the dynamic effects when you crash or otherwise disfigure your character",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymvari/i_love_the_dynamic_effects_when_you_crash_or/",
-      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]\nthis is right after a dirtbike crash. the scrapes, cuts, swollen eyes, messed up hair, facial expressions, grass stains. it’s all so good. Jason even has blood on his teeth",
-      "published_utc": "2026-12-17T05:53:47+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "5256cae4398877fede55",
-      "title": "Having now completed the game, I have to say…",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymvafi/having_now_completed_the_game_i_have_to_say/",
-      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nSPOILERS!!!!!!!!!\nI’m not impressed by the story, or at least the main narrative. It starts off strong, with Lucia’s incarceration, Tomas, and then Jason working with Brian’s crew. I thought the missions were interesting, even the home remodeling. I LOVED the side characters, especially Donnie and Cal. Rebuilding their lives after Lucia gets rele",
-      "published_utc": "2026-12-17T05:53:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "9a05ce5436dcf27bfccd",
-      "title": "Later chapters thoughts after the game",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymv3li/later_chapters_thoughts_after_the_game/",
-      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nI think for the first few weeks everyone was blown away by how impressive the game was technically and how strong Chapters 1–3 were. Gameplay and graphics are still a 10/10 for me, apart from a few missing features that get discussed here daily. But once the novelty wears off and you get used to everything the game has to offer, the story becomes",
-      "published_utc": "2026-12-17T05:42:02+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "59c7ea80566ba76bb0fd",
-      "title": "Can't Solve Phone Puzzle (Tenebrae Lux)",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymv331/cant_solve_phone_puzzle_tenebrae_lux/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nI cannot for the life of me seem to figure out how to order the numbers I get from this puzzle, I've tried tons of different sequences but I cannot figure it out for the life of me. Any help at this point would be greatly appreciated. Here are my notes:\n>!Oct 11 - phone rung 4 times instead of 6\nOct 14 - recording says 1924 instead of 1926\nOct 20 - slowed ",
-      "published_utc": "2026-12-17T05:41:17+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
       }
     },
     {
@@ -12111,7 +12184,7 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 08:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 09:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"b02b8638feb497b06f873f9e280f4516\"",
@@ -12125,23 +12198,23 @@
       "etag": "W/\"f223c5059550926afcb8458b5aca7cf7\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b23a4b0-9c6\"",
-      "last_modified": "Thu, 17 Dec 2026 09:00:32 GMT"
+      "etag": "W/\"6b23abba-9c7\"",
+      "last_modified": "Thu, 17 Dec 2026 09:30:34 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 08:59:03 GMT"
+      "last_modified": "Thu, 17 Dec 2026 09:26:10 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
-      "last_modified": "Wed, 16 Dec 2026 22:02:26 GMT"
+      "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
+      "last_modified": "Thu, 17 Dec 2026 09:09:04 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 20:48:20 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T09:01:31.168794+00:00"
+  "updated_utc": "2026-12-17T09:31:32.064937+00:00"
 }
