@@ -1,6 +1,13 @@
 {
   "seen": {
+    "cb7c6d335726338e489e": "2026-12-17T18:57:54.780000+00:00",
+    "dfa079b084da391a40e7": "2026-12-17T18:57:36+00:00",
+    "1f644ddd0df882467daf": "2026-12-17T18:38:04+00:00",
+    "224bbb02f307ff5c88b1": "2026-12-17T18:30:41+00:00",
+    "a13bcaadc8d022db93aa": "2026-12-17T18:30:00+00:00",
+    "f9af0d39431d27cb0b15": "2026-12-17T18:30:00+00:00",
     "b59f0f23e0f4607badf1": "2026-12-17T18:19:18+00:00",
+    "a184a1252c449d75e577": "2026-12-17T18:15:14+00:00",
     "6210c491a282c6e17faa": "2026-12-17T18:09:27+00:00",
     "62e3a4f8b43690f78dcf": "2026-12-17T18:08:51+00:00",
     "2a9c2383c60ae0ac9dce": "2026-12-17T18:08:46+00:00",
@@ -3649,24 +3656,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "intel-neural-texture-compression-sdk",
-      "summary": "Intel open sources Neural Texture Compression SDK 1.0",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-14T19:01:22.429223+00:00"
-    },
-    {
-      "topic": "liquid-frames-multi-frame-gen-all-gpus",
-      "summary": "Liquid Frames multi-frame generation announced for all GPUs",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-14T19:01:22.429223+00:00"
-    },
-    {
-      "topic": "final-fantasy-7-revelation-pc-requirements-denuvo",
-      "summary": "Final Fantasy 7 Revelation official PC requirements and Denuvo",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-14T19:01:22.429223+00:00"
-    },
-    {
       "topic": "escape-from-tarkov-back-online",
       "summary": "Escape from Tarkov servers are back online quietly",
       "source": "Insider Gaming",
@@ -4450,6 +4439,22 @@
       "source": "Reddit: r/pcmasterrace",
       "sent_utc": "2026-12-17T18:31:40.700237+00:00",
       "url": "https://www.reddit.com/r/pcmasterrace/comments/1yn96oh/chinas_ai_giants_are_trying_to_back_out_of/",
+      "tier": "HOT"
+    },
+    {
+      "topic": "lords-of-the-fallen-2-aggression-system-gameplay-trailer",
+      "summary": "Lords of the Fallen 2 gameplay trailer and release date",
+      "source": "YouTube: PlayStation",
+      "sent_utc": "2026-12-17T19:01:45.438999+00:00",
+      "url": "https://www.youtube.com/watch?v=ZQCi0ekM3Tc",
+      "tier": "RED"
+    },
+    {
+      "topic": "sony-ceo-hiroki-totoki-open-minded-sceptical-ai",
+      "summary": "Sony CEO Hiroki Totoki shares skepticism about AI content",
+      "source": "Push Square",
+      "sent_utc": "2026-12-17T19:01:45.438999+00:00",
+      "url": "https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
       "tier": "HOT"
     }
   ],
@@ -6052,22 +6057,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-16T17:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "comeback",
-        "corroborates",
-        "dogs",
-        "insider",
-        "is",
-        "legion",
-        "retooling",
-        "stephen",
-        "totilo",
-        "ubisoft"
-      ],
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "first_seen_utc": "2026-12-15T18:43:04+00:00"
     },
     {
       "tokens": [
@@ -13320,9 +13309,106 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-17T18:19:18+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "be",
+        "but",
+        "ceo",
+        "minded",
+        "of",
+        "open",
+        "sceptical",
+        "seems",
+        "something",
+        "sony",
+        "special"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-17T18:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "incoming",
+        "layton",
+        "notes",
+        "of",
+        "patch",
+        "professor",
+        "update",
+        "world"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-17T18:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "dawn",
+        "development",
+        "getting",
+        "of",
+        "physical",
+        "ready",
+        "until"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T18:30:41+00:00"
+    },
+    {
+      "tokens": [
+        "become",
+        "cauldron",
+        "doom",
+        "fortnite",
+        "how",
+        "in",
+        "locations",
+        "reload",
+        "to",
+        "ultra"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T18:38:04+00:00"
+    },
+    {
+      "tokens": [
+        "7",
+        "everholm",
+        "on",
+        "to"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T18:57:36+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "lords-of-the-fallen-2-aggression-system-gameplay-trailer",
+      "title": "Lords of the Fallen II выйдет 29 апреля 2027 года — анонсированы новые механики",
+      "source": "YouTube: PlayStation",
+      "url": "https://www.youtube.com/watch?v=ZQCi0ekM3Tc",
+      "summary": "Sony PlayStation выпустила геймплейный трейлер Lords of the Fallen II, представив новую систему Aggression: шкалу агрессии, брутальные добивания, умбральные ритуалы, идеальные уклонения и улучшенный парирование. Закрытое бета-тестирование игры начнётся в январе, а полноценный релиз состоится 29 апреля 2027 года.",
+      "published_utc": "2026-12-17T19:01:45.438999+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (IGN India, Inven Global, FullCleared)"
+    },
+    {
+      "id": "sony-ceo-hiroki-totoki-open-minded-sceptical-ai",
+      "title": "Глава Sony Хироки Тотоки скептически высказался об искусственном интеллекте в играх",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
+      "summary": "В интервью с аналитиком Mizuho Securities Ясуо Наканэ генеральный директор Sony Хироки Тотоки заявил, что контент от ИИ часто становится однотипным и теряет индивидуальность. По его мнению, люди любят игры, музыку и кино за «что-то особенное», созданное великими авторами и художниками, хотя ИИ может использоваться для снижения затрат и оптимизации процессов.",
+      "published_utc": "2026-12-17T19:01:45.438999+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "amd-fsr-4-1-2-unity-plugin-radeon",
       "title": "AMD выпустила плагин FSR 4.1.2 для Unity с поддержкой Radeon RX 6000, 7000 и 9000",
@@ -14441,34 +14527,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "8f881455045560acebdd",
-      "title": "Marathon 'Free Starter Edition' announced www.gematsu.com/2026/12/mara...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4sm77zvus25",
-      "summary": "Marathon 'Free Starter Edition' announced www.gematsu.com/2026/12/mara...\n[Bluesky engagement: 7 likes, 3 reposts, 0 replies]",
-      "published_utc": "2026-12-16T18:35:34.919000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 7,
-        "reposts": 3,
-        "replies": 0
-      }
-    },
-    {
-      "id": "marathon-free-starter-edition-march",
-      "title": "Bungie переводит Marathon на условно-бесплатную модель",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/bungies-next-step-in-saving-marathon-is-to-make-it-free-to-play-kind-of",
-      "summary": "В марте 2027 года вместе с обновлением «Evolved» выйдет «Free Starter Edition». Версия позволит бесплатно исследовать Tau Ceti IV, собирать лут и играть с друзьями, с возможностью в любой момент докупить полную версию игры. Детали контента, доступного в бесплатном издании, Bungie раскроет в ближайшие месяцы.",
-      "published_utc": "2026-12-16T18:32:29.950709+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -14476,36 +14534,36 @@
       "etag": "\"a68707918ce9b54eaa6d951155cf69a4\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"16bf62cd12bfc2cdb4cf01fc512e4316\"",
-      "last_modified": "Thu, 17 Dec 2026 17:30:00 GMT"
+      "etag": "W/\"b57b61a43eee940072b8a2738f8ae0b7\"",
+      "last_modified": "Thu, 17 Dec 2026 18:34:30 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"de08adb6b23757e2597d843687142861\"",
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 18:28:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 19:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"79a77489cf9fb7c1ee3d25ead1aefca5\"",
-      "last_modified": "Thu, 17 Dec 2026 16:10:34 GMT"
+      "etag": "\"ff99044cdc20a1e7ceedc242de3a79c0\"",
+      "last_modified": "Thu, 17 Dec 2026 18:57:36 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"1d25e1a4d11ec79e2efcd72095ce5292\"",
-      "last_modified": "Thu, 17 Dec 2026 17:42:57 GMT"
+      "etag": "W/\"676e27707cafd2111ed2724547b998e5\"",
+      "last_modified": "Thu, 17 Dec 2026 18:38:06 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"1763283e5132ac875d3ec1a436d0d909\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b242a48-a81\"",
-      "last_modified": "Thu, 17 Dec 2026 18:30:32 GMT"
+      "etag": "W/\"6b243151-a80\"",
+      "last_modified": "Thu, 17 Dec 2026 19:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 18:27:55 GMT"
+      "last_modified": "Thu, 17 Dec 2026 19:01:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14516,5 +14574,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-17T18:31:41.385878+00:00"
+  "updated_utc": "2026-12-17T19:01:45.980202+00:00"
 }
