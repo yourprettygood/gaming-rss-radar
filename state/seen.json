@@ -1,5 +1,23 @@
 {
   "seen": {
+    "d5bb5bed46ac52a75b8e": "2026-12-17T17:00:00+00:00",
+    "cd7916c199b383d99aba": "2026-12-17T16:59:47+00:00",
+    "201038e19eafde5b195e": "2026-12-17T16:58:20+00:00",
+    "36c2cf74e5ca814747d8": "2026-12-17T16:58:07+00:00",
+    "cfa39e21b7c42c6b053d": "2026-12-17T16:57:36+00:00",
+    "1e095c687ebd3ddbdd32": "2026-12-17T16:56:05+00:00",
+    "8e60a31f7ae5c980a307": "2026-12-17T16:55:59+00:00",
+    "ac01f416e7cecf0db8ee": "2026-12-17T16:54:11+00:00",
+    "4015829ad7f862b104f7": "2026-12-17T16:53:00+00:00",
+    "10bf159ed679f364a655": "2026-12-17T16:49:23+00:00",
+    "74fa7f311f478606beb1": "2026-12-17T16:48:59+00:00",
+    "3f715a86bea4b998ca08": "2026-12-17T16:44:02.889000+00:00",
+    "e70691922c2dc6294b67": "2026-12-17T16:36:53+00:00",
+    "988aae0414eaf3e65889": "2026-12-17T16:32:36+00:00",
+    "0436c83e573e00babdcc": "2026-12-17T16:32:05+00:00",
+    "2a5f7e678b8f6c89ebb8": "2026-12-17T16:30:39+00:00",
+    "34a575b300d8f9f6dd58": "2026-12-17T16:30:00+00:00",
+    "2a4976e966b9cae2208f": "2026-12-17T16:27:35+00:00",
     "7d3bb3d8b3e7f56167ee": "2026-12-17T16:25:14+00:00",
     "693c11e45455ff00614b": "2026-12-17T16:22:20+00:00",
     "4bdecd06652f52784942": "2026-12-17T16:20:34+00:00",
@@ -67,12 +85,14 @@
     "498f8c00acbe0dae553d": "2026-12-17T14:22:39+00:00",
     "9e3cdfc2b0e2b8f40db5": "2026-12-17T14:20:18+00:00",
     "407d54d60e14a338d2cb": "2026-12-17T14:20:11+00:00",
+    "085cf0a2bd0a4bfaa47b": "2026-12-17T14:17:55+00:00",
     "d3bef174f527ab273e93": "2026-12-17T14:16:53.189000+00:00",
     "0e59084eff866ff6d850": "2026-12-17T14:15:36.009000+00:00",
     "03db43ff3e9755072ca3": "2026-12-17T14:15:26+00:00",
     "f4d3560deec293d2b27f": "2026-12-17T14:15:22+00:00",
     "8fd7607449351c6b23d6": "2026-12-17T14:14:32+00:00",
     "668402df1250fe4ea6dc": "2026-12-17T14:14:19.892000+00:00",
+    "46c6b06cbbf3442b7e59": "2026-12-17T14:13:03+00:00",
     "e86df41006e0064f7f2f": "2026-12-17T14:11:52+00:00",
     "a714c3c18117f05b6ad1": "2026-12-17T14:11:41+00:00",
     "1a5dac8ffb2fac21f476": "2026-12-17T14:09:58.996000+00:00",
@@ -3565,12 +3585,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "black-myth-wukong-ceo-ai-warning",
-      "summary": "Black Myth Wukong CEO calls AI utterly horrific",
-      "source": "MP1st",
-      "sent_utc": "2026-12-14T17:01:19.560810+00:00"
-    },
-    {
       "topic": "nintendo-guidelines-crack-down-eslop",
       "summary": "Nintendo new guidelines to crack down on low effort eSlop",
       "source": "Nintendo Life",
@@ -4293,6 +4307,38 @@
       "sent_utc": "2026-12-17T16:32:30.447382+00:00",
       "url": "https://videocardz.com/newz/amd-ryzen-ai-500-medusa-point-22-core-zen6-apu-spotted-with-radeon-960m-graphics",
       "tier": "HOT"
+    },
+    {
+      "topic": "digital-foundry-nintendo-switch-2-ndsr-upscaler",
+      "summary": "Digital Foundry explains Nintendo Switch 2 NDSR upscaler",
+      "source": "YouTube: Digital Foundry",
+      "sent_utc": "2026-12-17T17:02:04.282069+00:00",
+      "url": "https://www.youtube.com/watch?v=-k4gAVq6DzA",
+      "tier": "RED"
+    },
+    {
+      "topic": "sony-no-rush-playstation-6-ceo",
+      "summary": "Sony не спешит с PlayStation 6: CEO компании доволен продажами PS5",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-17T17:02:04.282069+00:00",
+      "url": "https://insider-gaming.com/sony-in-no-rush-to-push-next-gen-playstation-6-ceo-says/",
+      "tier": "HOT"
+    },
+    {
+      "topic": "gta-6-unofficial-pc-port-gtx-1060",
+      "summary": "GTA VI запустили на легендарной GTX 1060: реальные цифры FPS",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-17T17:02:04.282069+00:00",
+      "url": "https://videocardz.com/newz/gta-vi-is-now-playable-on-pc-with-a-10-year-old-geforce-gtx-1060",
+      "tier": "HOT"
+    },
+    {
+      "topic": "bethesda-dlc-packs-xbox-game-pass",
+      "summary": "Bethesda раздает DLC для подписчиков Xbox Game Pass",
+      "source": "Xbox Wire",
+      "sent_utc": "2026-12-17T17:02:04.282069+00:00",
+      "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4304,120 +4350,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "28",
-        "9th",
-        "dragon"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-15T16:36:00+00:00"
-    },
-    {
-      "tokens": [
-        "beyond",
-        "boss",
-        "division",
-        "evil",
-        "good",
-        "hires",
-        "of",
-        "persia",
-        "prince",
-        "rayman",
-        "total",
-        "ubisoft"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-15T16:45:21+00:00"
-    },
-    {
-      "tokens": [
-        "day",
-        "endless",
-        "every",
-        "explore",
-        "introducing",
-        "to",
-        "topics",
-        "trivia",
-        "you"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-15T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "appoints",
-        "as",
-        "collum",
-        "completing",
-        "creative",
-        "general",
-        "house",
-        "leadership",
-        "lineup",
-        "manager",
-        "of"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-15T17:00:30+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "2",
-        "7000",
-        "amd",
-        "bios",
-        "finally",
-        "flaws",
-        "leaves",
-        "radeon",
-        "rdna",
-        "rx",
-        "security"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-15T16:33:01+00:00"
-    },
-    {
-      "tokens": [
-        "big",
-        "can",
-        "hypes",
-        "in",
-        "plus",
-        "ps",
-        "sony",
-        "subscribers",
-        "to",
-        "wait",
-        "we",
-        "what"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-15T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "blog",
-        "friends",
-        "greetings",
-        "seasons"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-15T17:00:24+00:00"
-    },
-    {
-      "tokens": [
-        "date",
-        "warhounds"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-15T17:00:33+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -11484,21 +11416,6 @@
     },
     {
       "tokens": [
-        "biggus",
-        "discus",
-        "is",
-        "live",
-        "notes",
-        "patch",
-        "survivors",
-        "update",
-        "vampire"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-15T16:45:00+00:00"
-    },
-    {
-      "tokens": [
         "co",
         "delightfully",
         "feels",
@@ -12503,9 +12420,305 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-17T16:25:14+00:00"
+    },
+    {
+      "tokens": [
+        "fortnite",
+        "free",
+        "guide",
+        "how",
+        "presents",
+        "skins",
+        "snaffle",
+        "tanker",
+        "to",
+        "winterfest"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T16:27:35+00:00"
+    },
+    {
+      "tokens": [
+        "17th",
+        "20",
+        "arrive",
+        "eshop",
+        "on",
+        "week"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-17T16:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "192gb",
+        "ai",
+        "an",
+        "console",
+        "of",
+        "ram",
+        "steamos",
+        "turned",
+        "workstation"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-17T16:30:39+00:00"
+    },
+    {
+      "tokens": [
+        "amazon",
+        "customer",
+        "free",
+        "maker",
+        "ram",
+        "replacement",
+        "tells",
+        "to",
+        "trick"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-17T16:32:05+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "1060",
+        "geforce",
+        "gta",
+        "gtx",
+        "is",
+        "old",
+        "on",
+        "playable",
+        "vi",
+        "year"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-17T16:32:36+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "df",
+        "direct",
+        "explained",
+        "ndsr",
+        "secret",
+        "upscaler"
+      ],
+      "source": "YouTube: Digital Foundry",
+      "first_seen_utc": "2026-12-17T16:36:53+00:00"
+    },
+    {
+      "tokens": [
+        "before",
+        "bsky",
+        "dodgerollgames",
+        "end",
+        "gungeoneers",
+        "of",
+        "quick",
+        "repost",
+        "social",
+        "update",
+        "year"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-17T16:44:02.889000+00:00"
+    },
+    {
+      "tokens": [
+        "do",
+        "fastest",
+        "kenton",
+        "missions",
+        "to",
+        "way"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T16:49:23+00:00"
+    },
+    {
+      "tokens": [
+        "another",
+        "clair",
+        "concert",
+        "date",
+        "finale",
+        "grand",
+        "obscur"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T16:53:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "gta",
+        "mcdonald",
+        "michael",
+        "poster",
+        "wallpaper",
+        "weeknd"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T16:54:11+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "ceo",
+        "gen",
+        "in",
+        "next",
+        "no",
+        "push",
+        "rush",
+        "sony",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-17T16:55:59+00:00"
+    },
+    {
+      "tokens": [
+        "change",
+        "color",
+        "does",
+        "hair",
+        "not",
+        "why"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T16:56:05+00:00"
+    },
+    {
+      "tokens": [
+        "asked",
+        "criminal",
+        "haven",
+        "profiles",
+        "question",
+        "seen"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T16:57:36+00:00"
+    },
+    {
+      "tokens": [
+        "hyde",
+        "island",
+        "respawn"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T16:58:07+00:00"
+    },
+    {
+      "tokens": [
+        "any",
+        "aspects",
+        "either",
+        "implementing",
+        "irl",
+        "of",
+        "or",
+        "referencing",
+        "regularly",
+        "ve",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T16:58:20+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "jason",
+        "mia",
+        "part"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T16:59:47+00:00"
+    },
+    {
+      "tokens": [
+        "arrive",
+        "bethesda",
+        "dlc",
+        "packs",
+        "pass",
+        "six"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-17T17:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "digital-foundry-nintendo-switch-2-ndsr-upscaler",
+      "title": "Digital Foundry раскрыли секрет апскейлера NDSR для Nintendo Switch 2",
+      "source": "YouTube: Digital Foundry",
+      "url": "https://www.youtube.com/watch?v=-k4gAVq6DzA",
+      "summary": "Эксперты Digital Foundry подробно разобрали работу проприетарного апскейлера NDSR, который используется в играх для Switch 2. В выпуске Direct Q+A специалисты объяснили причины разработки технологии и её интеграцию в проекты от внутренних и сторонних студий.",
+      "published_utc": "2026-12-17T17:02:04.282069+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Digital Foundry)"
+    },
+    {
+      "id": "bethesda-dlc-packs-xbox-game-pass",
+      "title": "Bethesda раздает DLC для подписчиков Xbox Game Pass",
+      "source": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
+      "summary": "В библиотеку Xbox Game Pass добавили крупные дополнения для хитов Bethesda. Среди них сюжетное расширение Starfield: Shattered Space, а также DOOM Eternal: The Ancient Gods (Part One и Two) со всеми косметическими наборами.",
+      "published_utc": "2026-12-17T17:02:04.282069+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "sony-no-rush-playstation-6-ceo",
+      "title": "Sony не спешит с PlayStation 6: CEO компании доволен продажами PS5",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/sony-in-no-rush-to-push-next-gen-playstation-6-ceo-says/",
+      "summary": "Генеральный директор Sony Хироки Тотоки заявил, что компания не планирует агрессивный переход к следующему поколению. PS5 преодолела отметку в 100 миллионов проданных консолей, и Sony сосредоточена на поддержании текущего уровня вовлеченности игроков.",
+      "published_utc": "2026-12-17T17:02:04.282069+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "gta-6-unofficial-pc-port-gtx-1060",
+      "title": "GTA VI запустили на легендарной GTX 1060: реальные цифры FPS",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/gta-vi-is-now-playable-on-pc-with-a-10-year-old-geforce-gtx-1060",
+      "summary": "Энтузиаст Futrix запустил неофициальный порт GTA VI на GTX 1060 6GB в связке с Ryzen 5 5600. В разрешении 1080p (Low/Medium) игра выдает 24 FPS, а с использованием AMD FSR 3 Frame Generation частота кадров возрастает до 42-50 FPS.",
+      "published_utc": "2026-12-17T17:02:04.282069+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "3f715a86bea4b998ca08",
+      "title": "[Repost @dodgerollgames.bsky.social] Quick update before the end of the year, Gungeoneers.",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/dodgerollgames.bsky.social/post/3n4uwgpilxc2d",
+      "summary": "Quick update before the end of the year, Gungeoneers.\n\nWe’ve been heads down in the Gungeon and rest assured work is underway on Enter the Gungeon 2... and more!\n\nThe Dodge Roll team is excited to share more early next year.\nThanks for your support along the way.\n\nPraise Kaliber!\n[Bluesky engagement: 81 likes, 11 reposts, 2 replies]",
+      "published_utc": "2026-12-17T16:44:02.889000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 81,
+        "reposts": 11,
+        "replies": 2
+      }
+    },
     {
       "id": "gta-6-november-2026-us-spending-boost",
       "title": "GTA 6 и ремейк Ocarina of Time подняли расходы на игры в США до $7.14 млрд в ноябре 2026 года",
@@ -12528,6 +12741,18 @@
       "published_utc": "2026-12-17T16:32:30.447382+00:00",
       "tier": "HOT",
       "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "2a5f7e678b8f6c89ebb8",
+      "title": "I Turned an AI Workstation Into a SteamOS Console With 192GB of RAM!",
+      "source": "YouTube: The Game Awards",
+      "url": "https://www.youtube.com/watch?v=ItvMCGTWt9w",
+      "summary": "Can a mini PC run Cyberpunk 2077 at 1440p Ultra without a dedicated graphics card? I installed SteamOS on the Beelink GTR9 Pro to find out!\nLearn More Here:\nBuy Beelink On Amzon:\nThis little PC packs AMD’s Ryzen AI Max+ PRO 495 with 16 Zen 5 cores, 32 threads, and Radeon 8065S integrated graphics. Out of the massive 192GB of unified memory, I allocated 160GB to the iGPU in the BIOS!\nIn this video, we check out SteamO",
+      "published_utc": "2026-12-17T16:30:39+00:00",
+      "tier": "T0",
+      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -12802,22 +13027,6 @@
       }
     },
     {
-      "id": "62ea552806470d925533",
-      "title": "GTA 6 and Ocarina of Time boost US video game spending 31% to $7.14bn in November 2026",
-      "source": "Reddit: r/Games",
-      "url": "https://www.reddit.com/r/Games/comments/1yn3cgo/gta_6_and_ocarina_of_time_boost_us_video_game/",
-      "summary": "[475 upvotes, 99 comments, 189.9/hr]\nExternal link: https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
-      "published_utc": "2026-12-17T14:00:51+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 475,
-        "comments": 99,
-        "velocity": 189.9
-      }
-    },
-    {
       "id": "fb0831a1427cce5e9f15",
       "title": "Toxic Crusaders launches April 1, 2027 www.gematsu.com/2026/12/toxi...",
       "source": "Bluesky: Gematsu",
@@ -12914,70 +13123,6 @@
         "velocity": 4.0
       },
       "verification_ru": "🔎 Первоисточник: Inven Global"
-    },
-    {
-      "id": "156314ba54dee13bf802",
-      "title": "Storybook Series: The Liar Princess / The Cruel King announced for PS5, Switch 2, and Switch www.gematsu.com/2026/12/stor...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4ujwsqoss25",
-      "summary": "Storybook Series: The Liar Princess / The Cruel King announced for PS5, Switch 2, and Switch www.gematsu.com/2026/12/stor...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-17T13:00:24.519000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "63cc6c7beb34e234ae14",
-      "title": "Curse Warrior coming to PC on February 4, 2027 alongside 'Echoes in Abyss' update www.gematsu.com/2026/12/curs...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4ujvxqbok25",
-      "summary": "Curse Warrior coming to PC on February 4, 2027 alongside 'Echoes in Abyss' update www.gematsu.com/2026/12/curs...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-17T12:59:56.199000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "d2ce96802264a496c44e",
-      "title": "All Night Mahjong Bunny Garden announced for Switch, PC www.gematsu.com/2026/12/all-...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4ujva7lqk25",
-      "summary": "All Night Mahjong Bunny Garden announced for Switch, PC www.gematsu.com/2026/12/all-...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-17T12:59:31.553000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "ff2602d1ded029ce305c",
-      "title": "Company of Heroes: Definitive Edition launches February 11, 2027 www.gematsu.com/2026/12/comp...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4ujullokk25",
-      "summary": "Company of Heroes: Definitive Edition launches February 11, 2027 www.gematsu.com/2026/12/comp...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-17T12:59:09.930000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
     },
     {
       "id": "f5d1c190b3df4bab4bd7",
@@ -13151,18 +13296,6 @@
       "published_utc": "2026-12-17T10:31:25.257321+00:00",
       "tier": "HOT",
       "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "e1047d96bc736acfb986",
-      "title": "CD PROJEKT RED: 2026 Year in Review",
-      "source": "YouTube: CD PROJEKT RED",
-      "url": "https://www.youtube.com/watch?v=N5amzzyn4dE",
-      "summary": "Joint CEO Michał Nowakowski looks back at CD PROJEKT RED’s biggest milestones of 2026.",
-      "published_utc": "2026-12-17T10:01:55+00:00",
-      "tier": "T0",
-      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -13682,36 +13815,36 @@
       "etag": "\"a68707918ce9b54eaa6d951155cf69a4\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"eb375d89bcd92402e9e399eb25649480\"",
-      "last_modified": "Thu, 17 Dec 2026 16:13:11 GMT"
+      "etag": "W/\"2ba276cb0920acca656837ad199a4995\"",
+      "last_modified": "Thu, 17 Dec 2026 17:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"de08adb6b23757e2597d843687142861\"",
       "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 16:28:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 16:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"79a77489cf9fb7c1ee3d25ead1aefca5\"",
       "last_modified": "Thu, 17 Dec 2026 16:10:34 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"0d675ac3f3a115b5563b51efb34a3e1d\"",
-      "last_modified": "Thu, 17 Dec 2026 16:25:15 GMT"
+      "etag": "W/\"8fcea74af63b5d15d77e8607ad9ff491\"",
+      "last_modified": "Thu, 17 Dec 2026 16:56:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"1763283e5132ac875d3ec1a436d0d909\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b240e29-a81\"",
-      "last_modified": "Thu, 17 Dec 2026 16:30:33 GMT"
+      "etag": "W/\"6b241531-a80\"",
+      "last_modified": "Thu, 17 Dec 2026 17:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 14:00:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 16:29:08 GMT"
+      "last_modified": "Thu, 17 Dec 2026 16:58:47 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -13722,5 +13855,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T16:32:30.997202+00:00"
+  "updated_utc": "2026-12-17T17:02:04.797697+00:00"
 }
