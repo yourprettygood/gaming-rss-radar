@@ -1,5 +1,6 @@
 {
   "seen": {
+    "09bc390a7627a9e4e51b": "2026-12-17T00:05:34+00:00",
     "fda3886112787cf1f63b": "2026-12-17T00:00:00+00:00",
     "94c470a664f776e9fd12": "2026-12-17T00:00:00+00:00",
     "5258910ccb8951666a06": "2026-12-16T23:48:52+00:00",
@@ -3730,32 +3731,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "hollow",
-        "knight",
-        "notes",
-        "patch",
-        "silksong",
-        "update"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-15T00:05:00+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "4",
-        "mechsuit",
-        "preview",
-        "takes",
-        "underwater",
-        "waves",
-        "wuthering"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-15T00:07:51+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "bear",
         "black",
@@ -7062,23 +7037,6 @@
     },
     {
       "tokens": [
-        "6",
-        "atlus",
-        "exactly",
-        "ghost",
-        "is",
-        "leaker",
-        "lolilolalilo",
-        "mascot",
-        "not",
-        "persona",
-        "sega"
-      ],
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "first_seen_utc": "2026-12-15T00:14:48+00:00"
-    },
-    {
-      "tokens": [
         "annihilation",
         "be",
         "of",
@@ -9109,6 +9067,18 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "booting",
+        "computer",
+        "not",
+        "solved",
+        "up",
+        "update"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-17T00:05:34+00:00"
     }
   ],
   "brief_pool": [
@@ -10381,15 +10351,15 @@
       "etag": "\"a68707918ce9b54eaa6d951155cf69a4\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"77f7069c6b26133d898ce2d660bd8239\"",
-      "last_modified": "Sat, 12 Dec 2026 22:36:15 GMT"
+      "etag": "W/\"c4661cb2a045cc6e7524c117ae51a2f6\"",
+      "last_modified": "Thu, 17 Dec 2026 00:14:44 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"0e8b0ef8f90b62ad7d75ae127b79b35e\"",
       "last_modified": "Wed, 16 Dec 2026 22:31:21 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 16 Dec 2026 23:56:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 00:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ac9caf6757f13df611aec2c8c5614fb7\"",
@@ -10403,14 +10373,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b232622-9c6\"",
-      "last_modified": "Thu, 17 Dec 2026 00:00:34 GMT"
+      "etag": "W/\"6b232d29-9c7\"",
+      "last_modified": "Thu, 17 Dec 2026 00:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 00:01:11 GMT"
+      "last_modified": "Thu, 17 Dec 2026 00:30:56 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -10421,5 +10391,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T00:01:16.248514+00:00"
+  "updated_utc": "2026-12-17T00:31:23.210948+00:00"
 }
