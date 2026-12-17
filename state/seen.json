@@ -1,5 +1,14 @@
 {
   "seen": {
+    "f13fab98d523f3a4ceb4": "2026-12-17T03:30:21+00:00",
+    "bf412c7d4ebcf7292b99": "2026-12-17T03:28:50+00:00",
+    "65fe54295d27a921a2a7": "2026-12-17T03:28:18+00:00",
+    "ca60761c4a35e195b70f": "2026-12-17T03:24:37+00:00",
+    "c46107f9b1341cbff330": "2026-12-17T03:24:00+00:00",
+    "57a56e0b84ac7afe531e": "2026-12-17T03:23:00+00:00",
+    "15b2ac8b520d9bff1027": "2026-12-17T03:22:50+00:00",
+    "098f2dfbd44cd2240d2d": "2026-12-17T03:22:23+00:00",
+    "fdcea4d8e38b7aa3472d": "2026-12-17T03:13:42+00:00",
     "b413dba58a3c533360bf": "2026-12-17T03:00:24+00:00",
     "a9e0d94b84ec1cb64a39": "2026-12-17T03:00:01+00:00",
     "279659b82d68dc626484": "2026-12-17T02:57:52+00:00",
@@ -51,9 +60,11 @@
     "9c7bf26483d4df3d065b": "2026-12-17T00:52:38+00:00",
     "033c2a944f4ffd208473": "2026-12-17T00:52:28+00:00",
     "f43d13e72bea6bcbed5e": "2026-12-17T00:52:15+00:00",
+    "9053492ff9fca940808c": "2026-12-17T00:44:56+00:00",
     "032cf25fd2d57a8a9645": "2026-12-17T00:41:32+00:00",
     "111f0e2c34b35131f71c": "2026-12-17T00:38:07+00:00",
     "4a2144990703d2f7b842": "2026-12-17T00:30:00+00:00",
+    "370faabbe64e7338ecfc": "2026-12-17T00:16:31+00:00",
     "09bc390a7627a9e4e51b": "2026-12-17T00:05:34+00:00",
     "fda3886112787cf1f63b": "2026-12-17T00:00:00+00:00",
     "94c470a664f776e9fd12": "2026-12-17T00:00:00+00:00",
@@ -9680,9 +9691,278 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T03:00:24+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "be",
+        "card",
+        "dual",
+        "key",
+        "man",
+        "mega",
+        "override"
+      ],
+      "source": "Reddit: r/NintendoSwitch2",
+      "first_seen_utc": "2026-12-17T00:16:31+00:00"
+    },
+    {
+      "tokens": [
+        "assisted",
+        "currently",
+        "defilade",
+        "does",
+        "feel",
+        "genai",
+        "global",
+        "how",
+        "is",
+        "make",
+        "of",
+        "sellers"
+      ],
+      "source": "Reddit: r/Games",
+      "first_seen_utc": "2026-12-17T00:44:56+00:00"
+    },
+    {
+      "tokens": [
+        "difficult",
+        "most",
+        "play",
+        "style"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:22:23+00:00"
+    },
+    {
+      "tokens": [
+        "firebug",
+        "never",
+        "respawned",
+        "unregistered",
+        "unsold"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:22:50+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "away",
+        "bit",
+        "contact",
+        "fail",
+        "got",
+        "gta",
+        "is",
+        "it",
+        "just",
+        "loser",
+        "make"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:23:00+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "cisco",
+        "death",
+        "did",
+        "his",
+        "how",
+        "kill",
+        "pissed"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:24:00+00:00"
+    },
+    {
+      "tokens": [
+        "any",
+        "can",
+        "don",
+        "hair",
+        "hairstyle",
+        "in",
+        "it",
+        "lucia",
+        "posts",
+        "see",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:24:37+00:00"
+    },
+    {
+      "tokens": [
+        "can",
+        "containers",
+        "did",
+        "find",
+        "in",
+        "know",
+        "middle",
+        "ocean",
+        "of",
+        "scoop",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:28:18+00:00"
+    },
+    {
+      "tokens": [
+        "go",
+        "gotta",
+        "when",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:28:50+00:00"
+    },
+    {
+      "tokens": [
+        "1922",
+        "2",
+        "monty",
+        "of",
+        "them",
+        "varient"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T03:30:21+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "f13fab98d523f3a4ceb4",
+      "title": "Monty's 1922 varient, 2 of them?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymsq9e/montys_1922_varient_2_of_them/",
+      "summary": "[Flair: :MDS1::MDS2::MDS3::MDS4::MDS5::MDS6::MDS7::MDS8: | 1 upvotes, 0 comments, 4.0/hr]\nWhat's the deal with his 1922 varient? He dropped 2 of them. Are they the same exact gun? I was going to grab both and give one to Jason, but I already had the weapon slot filled with another unique handgun, so I just left it.",
+      "published_utc": "2026-12-17T03:30:21+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "bf412c7d4ebcf7292b99",
+      "title": "When you gotta go you gotta go",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymsp8e/when_you_gotta_go_you_gotta_go/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nJason was really in a hurry here 😔",
+      "published_utc": "2026-12-17T03:28:50+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "65fe54295d27a921a2a7",
+      "title": "Did you know you can find Scoop Containers in the middle of the Ocean?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymsow7/did_you_know_you_can_find_scoop_containers_in_the/",
+      "summary": "[Flair: :DS1::DS2::DS3::DS4::DS5: | 1 upvotes, 0 comments, 4.0/hr]\nIam the Captain now.",
+      "published_utc": "2026-12-17T03:28:18+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "ca60761c4a35e195b70f",
+      "title": "Can you get this hairstyle? I don’t see it in any posts about Lucia’s hair",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymsmjt/can_you_get_this_hairstyle_i_dont_see_it_in_any/",
+      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nSorry for the bad picture",
+      "published_utc": "2026-12-17T03:24:37+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "c46107f9b1341cbff330",
+      "title": "I was pissed at his death. How did y'all kill Cisco after this?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymsm5y/i_was_pissed_at_his_death_how_did_yall_kill_cisco/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI got upset when Karim died, so I made sure to paralyze Francisco and crush him under the truck",
+      "published_utc": "2026-12-17T03:24:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "57a56e0b84ac7afe531e",
+      "title": "The GTA 6 System is a sore loser when it wants you to fail, I just got away from the police after stealing the nightblade for Moses, and I make one slight bit of contact with the p",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymsljh/the_gta_6_system_is_a_sore_loser_when_it_wants/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nThe GTA 6 System is a sore loser when it wants you to fail, I just got away from the police after stealing the nightblade for Moses, and I make one slight bit of contact with the pole and it kills me",
+      "published_utc": "2026-12-17T03:23:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "15b2ac8b520d9bff1027",
+      "title": "Unregistered, unsold firebug has never respawned",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymslfc/unregistered_unsold_firebug_has_never_respawned/",
+      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nSo one of the first things I did when I got to chapter was steal the firebug. I put it in my garage and I left it there for about a human week (so many many in game days) And then I decided that I would rather get it later when I had more garage space and more money and so I took it out on the road and got into a car wreck and it was flipped over and I left it on ",
+      "published_utc": "2026-12-17T03:22:50+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "098f2dfbd44cd2240d2d",
+      "title": "Most difficult play style?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymsl4k/most_difficult_play_style/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI imagine it’s professional or irredeemable? I know this game isn’t really focused around difficulty, but wanna make the most challenge I can out of it. Which criminal style do you think makes the game the most difficult?",
+      "published_utc": "2026-12-17T03:22:23+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "b413dba58a3c533360bf",
       "title": "Am I the only one with fatty Jason and muscle mommy Lucia? Most people do the other way around",
@@ -10197,38 +10477,6 @@
       }
     },
     {
-      "id": "8caef5f8dc0f76392539",
-      "title": "Beginner player, peer pressure",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymq99e/beginner_player_peer_pressure/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI play GTA6 daily as a beginner player, my driving is crazy, shooting is a mess but somehow I’m on Chapter 3, so I’m doing something right? Right? My bf is so upset that I’ve been playing for one month now, and I’m already on chapter 3 with no to limited money. He feels as though I’m rushing through the game and only doing the main missions and n",
-      "published_utc": "2026-12-17T01:22:03+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "1e76884c806554f735e4",
-      "title": "No limos",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymq92h/no_limos/",
-      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]\nNo limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? No limos? 150 character min sorry, but where the l",
-      "published_utc": "2026-12-17T01:21:44+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
       "id": "898d45084456a2f7bccf",
       "title": "SUNSOFT is Back! Retro Game Selection 3 announced for PS5, Switch, and PC www.gematsu.com/2026/12/suns...",
       "source": "Bluesky: Gematsu",
@@ -10242,102 +10490,6 @@
         "likes": 8,
         "reposts": 2,
         "replies": 0
-      }
-    },
-    {
-      "id": "fb99a6c1ae1e8bd6a7c0",
-      "title": "Part 2 of Clown Easter Egg at the storage unit in Crosstown",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ympr66/part_2_of_clown_easter_egg_at_the_storage_unit_in/",
-      "summary": "[Flair: :REV1::REV2::REV3::REV4::REV5: | 1 upvotes, 0 comments, 4.0/hr]\nAfter doing the Pennywise easter egg at Ocean beach head to the storage unit (a few days later) in Crosstown just north of Pizza Pete and search around :)",
-      "published_utc": "2026-12-17T00:56:47+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "715b6628c792845847cf",
-      "title": "Didn’t know cars got this dirty lol",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ympqyl/didnt_know_cars_got_this_dirty_lol/",
-      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T00:56:31+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "db7ce4f8beeb1d1251d3",
-      "title": "PSA: If you like hunting and want a vehicle that can store 10 carcasses, don’t *waste* your time with the HVY Wastelander",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymppam/psa_if_you_like_hunting_and_want_a_vehicle_that/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nI spent way too much time looking for a wastelander thinking it would be the perfect vehicle for hunting in swampy areas. Found one, drove like 5 minutes to get to this spot, only to realize you can’t store animals at all, and if you throw them in the back they’ll be ruined by the time you get to Brett Vogal’s even if you don’t wreck. They’ll end",
-      "published_utc": "2026-12-17T00:54:13+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "2a78f3f1b9f8beab5697",
-      "title": "Mattia’s lip got bugged at the end of this mission 😂",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ympolx/mattias_lip_got_bugged_at_the_end_of_this_mission/",
-      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T00:53:13+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "3cce1f84bf56f0560c87",
-      "title": "Petition to Rockstar: Fixer Upper Online Houses",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ympoco/petition_to_rockstar_fixer_upper_online_houses/",
-      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nAs the title says, I hereby petition for R to add cheaper starter homes for online that we can either fix up ourselves using the mini games from Chapter 1 or hire someone to do it for more money. After the Epilogue in RDR2 I was hoping they’d let us build our own homes in RDO, sadly it was abandoned pretty quickly and we never got that. Now with ",
-      "published_utc": "2026-12-17T00:52:50+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "9c7bf26483d4df3d065b",
-      "title": "my Jason liked this pretty necklace so much he decided to keep it",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ympo6o/my_jason_liked_this_pretty_necklace_so_much_he/",
-      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T00:52:38+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
       }
     },
     {
@@ -10961,7 +11113,7 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 02:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 03:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"5facec8a29a2b5b8c91b54392d34941d\"",
@@ -10975,14 +11127,14 @@
       "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b235050-9c6\"",
-      "last_modified": "Thu, 17 Dec 2026 03:00:32 GMT"
+      "etag": "W/\"6b23575a-9c7\"",
+      "last_modified": "Thu, 17 Dec 2026 03:30:34 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 02:56:37 GMT"
+      "last_modified": "Thu, 17 Dec 2026 03:29:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -10993,5 +11145,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T03:01:35.323505+00:00"
+  "updated_utc": "2026-12-17T03:31:22.805344+00:00"
 }
