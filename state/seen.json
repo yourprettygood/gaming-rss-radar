@@ -1,5 +1,17 @@
 {
   "seen": {
+    "81fa24c0cd18b02b1df2": "2026-12-17T08:30:13+00:00",
+    "0bb82b09d64245b9cb1c": "2026-12-17T08:29:38+00:00",
+    "17c23aa4c79a855a2c21": "2026-12-17T08:25:38+00:00",
+    "485b906c5535077b156c": "2026-12-17T08:22:27+00:00",
+    "23466ab375d733f423d5": "2026-12-17T08:20:36+00:00",
+    "a606558f3bda28b1b912": "2026-12-17T08:19:32+00:00",
+    "2b0f2afd7ae8c0687d78": "2026-12-17T08:16:12+00:00",
+    "fa47ed4db216f26c5074": "2026-12-17T08:15:33+00:00",
+    "482301a3b413098cb930": "2026-12-17T08:13:11+00:00",
+    "882e5565723a18f427d9": "2026-12-17T08:11:32+00:00",
+    "c8d16a855c456f4eb127": "2026-12-17T08:09:22+00:00",
+    "c1db55f9d81205be2f6f": "2026-12-17T08:03:25+00:00",
     "0b8ccbcbb30cf96ce878": "2026-12-17T07:47:50+00:00",
     "aacf8efd8ba8fa7a57b9": "2026-12-17T07:22:43+00:00",
     "4bf126eade06027bede4": "2026-12-17T07:14:12+00:00",
@@ -20,6 +32,7 @@
     "ab0db9e89e1f1f90a896": "2026-12-17T05:59:56+00:00",
     "7d58e4aae2166badae28": "2026-12-17T05:59:54+00:00",
     "151e46bf529ccc58b39b": "2026-12-17T05:59:51+00:00",
+    "01ad4aaedaacbc5fa558": "2026-12-17T05:59:07+00:00",
     "fbeb2bc201da0884c682": "2026-12-17T05:58:01+00:00",
     "a6f05696bd46c7bbc86a": "2026-12-17T05:56:04+00:00",
     "f1d3c9f11e7104927f5a": "2026-12-17T05:54:55+00:00",
@@ -51,6 +64,7 @@
     "4be39620083208e0edab": "2026-12-17T05:03:37.752000+00:00",
     "2d7fc84c910a5a78f4f6": "2026-12-17T05:01:32+00:00",
     "99d0ddc2a5d151aca92c": "2026-12-17T05:01:17+00:00",
+    "ddb193facf158eef0bcb": "2026-12-17T05:00:55+00:00",
     "88d60a8fba3a3b3ac48d": "2026-12-17T05:00:11+00:00",
     "fb9185e4eae81a6a3af2": "2026-12-17T04:59:40+00:00",
     "ecb681845f06b8959f60": "2026-12-17T04:58:40+00:00",
@@ -10607,9 +10621,237 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-17T07:47:50+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "0c",
+        "1",
+        "2",
+        "exile",
+        "of",
+        "patch",
+        "path",
+        "released"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-17T08:03:25+00:00"
+    },
+    {
+      "tokens": [
+        "02",
+        "07",
+        "2",
+        "crimson",
+        "desert",
+        "enhanced",
+        "patch",
+        "released"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-17T08:09:22+00:00"
+    },
+    {
+      "tokens": [
+        "anymore",
+        "at",
+        "bros",
+        "don",
+        "even",
+        "know",
+        "point",
+        "scooter",
+        "tell",
+        "to",
+        "what"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T08:11:32+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "can",
+        "chapter",
+        "in",
+        "make",
+        "sleep",
+        "them",
+        "together"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T08:13:11+00:00"
+    },
+    {
+      "tokens": [
+        "like",
+        "of",
+        "psa",
+        "sanchez",
+        "who",
+        "you"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T08:15:33+00:00"
+    },
+    {
+      "tokens": [
+        "me",
+        "ryde"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T08:16:12+00:00"
+    },
+    {
+      "tokens": [
+        "couple",
+        "hottest",
+        "in",
+        "leonida",
+        "oc"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T08:19:32+00:00"
+    },
+    {
+      "tokens": [
+        "7n",
+        "finally",
+        "is",
+        "laptops",
+        "legion",
+        "lenovo",
+        "nvidia",
+        "pictured",
+        "rtx",
+        "spark",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-17T08:20:36+00:00"
+    },
+    {
+      "tokens": [
+        "256",
+        "hours",
+        "in",
+        "platinumed"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T08:22:27+00:00"
+    },
+    {
+      "tokens": [
+        "beat",
+        "can",
+        "dance",
+        "master",
+        "of",
+        "who"
+      ],
+      "source": "Reddit: r/GTA6",
+      "first_seen_utc": "2026-12-17T08:29:38+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "2",
+        "bo",
+        "dor",
+        "frame",
+        "in",
+        "int",
+        "par",
+        "quelqu",
+        "ress",
+        "serait",
+        "tier"
+      ],
+      "source": "Reddit: r/pcmasterrace",
+      "first_seen_utc": "2026-12-17T08:30:13+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "0bb82b09d64245b9cb1c",
+      "title": "Who can beat the master.of dance?",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymxrnx/who_can_beat_the_masterof_dance/",
+      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 1 upvotes, 0 comments, 4.0/hr]\n​",
+      "published_utc": "2026-12-17T08:29:38+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "17c23aa4c79a855a2c21",
+      "title": "Photo mode is so dope. I was doing the final Randy mission",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymxpmf/photo_mode_is_so_dope_i_was_doing_the_final_randy/",
+      "summary": "[Flair: :GLS1::GLS2::GLS3::GLS4::GLS5: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T08:25:38+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "485b906c5535077b156c",
+      "title": "Platinumed in 256 hours",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymxnyp/platinumed_in_256_hours/",
+      "summary": "[Flair: :ME1::ME2::ME3: | 1 upvotes, 0 comments, 4.0/hr]\nCollecting all 15 collectible card sets was the most tedious, but also a breeze since I got to explore Leonida and its 1000+ unique interiors while listening to hilarious in-game podcasts like Vice City True Stories and F\\*ck, Marry, Murder for hours.\nThe ones I found most difficult were Drones, 300 Stunts like Knife Flights and Under the Bridge, and the 70 Cha",
+      "published_utc": "2026-12-17T08:22:27+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "a606558f3bda28b1b912",
+      "title": "[oc] the hottest couple in leonida 🗣️",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymxmdf/oc_the_hottest_couple_in_leonida/",
+      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 1 upvotes, 0 comments, 4.0/hr]",
+      "published_utc": "2026-12-17T08:19:32+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
+    {
+      "id": "2b0f2afd7ae8c0687d78",
+      "title": "Ryde me",
+      "source": "Reddit: r/GTA6",
+      "url": "https://www.reddit.com/r/GTA6/comments/1ymxkmc/ryde_me/",
+      "summary": "[Flair: :DC1::DC2::DC3::DC4::DC5::DC6: | 1 upvotes, 0 comments, 4.0/hr]\nSo we all agree that anything +2m is a Ryde me skip trip and not a drive? Hell sometimes I start on a big drive and the second someone swerves at me and I scratch my whip I just hop on a Ryde me from there.",
+      "published_utc": "2026-12-17T08:16:12+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 1,
+        "comments": 0,
+        "velocity": 4.0
+      }
+    },
     {
       "id": "intel-nova-lake-s-bfc-die-image-leaks",
       "title": "Утечка: Первое изображение кристалла Intel Nova Lake-S с 28 ядрами",
@@ -10833,6 +11075,22 @@
       }
     },
     {
+      "id": "01ad4aaedaacbc5fa558",
+      "title": "The Legend of Heroes: Trails beyond the Horizon II announced for PS5, Switch 2, and PC",
+      "source": "Reddit: r/PS5",
+      "url": "https://www.reddit.com/r/PS5/comments/1ymve27/the_legend_of_heroes_trails_beyond_the_horizon_ii/",
+      "summary": "[Flair: News & Announcements | 38 upvotes, 27 comments, 15.0/hr]\nExternal link: https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc",
+      "published_utc": "2026-12-17T05:59:07+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 38,
+        "comments": 27,
+        "velocity": 15.0
+      }
+    },
+    {
       "id": "a6f05696bd46c7bbc86a",
       "title": "Shirley was right about Peggy after all",
       "source": "Reddit: r/GTA6",
@@ -11025,118 +11283,6 @@
       }
     },
     {
-      "id": "0af50ce0e10680b33f3b",
-      "title": "Can’t leave groceries in the Kitchen (Xbox)",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymuw8t/cant_leave_groceries_in_the_kitchen_xbox/",
-      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nAs the title says, I’m currently doing Lucia’s errands before she gets out of jail. Want for the groceries but now I can’t get rid of them. Can’t leave them in the trunk of my car and I can’t leave them in the kitchen. Doing some research it says that a cutscene should be triggered once you enter the kitchen, but nothing happens. Has anyone encountered a similar p",
-      "published_utc": "2026-12-17T05:30:24+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "9a4562cfa864f34623ee",
-      "title": "Spend 30k or earn 30k",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymut4y/spend_30k_or_earn_30k/",
-      "summary": "[Flair: :RID1::RID2::RID3: | 1 upvotes, 0 comments, 4.0/hr]\nFound the royal ruby emerus and I’m having trouble deciding if I wanna register it for 30k or sell it for 30k. Looks amazing but has no trunk space.",
-      "published_utc": "2026-12-17T05:25:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "9ac5c0a546efa398982c",
-      "title": "Funny Moment - Golf Date",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymusxe/funny_moment_golf_date/",
-      "summary": "[Flair: :FM1::FM2::FM3::FM4: | 1 upvotes, 0 comments, 4.0/hr]\nSry, Looooo x)",
-      "published_utc": "2026-12-17T05:24:57+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "f206dd80dc34724c58f0",
-      "title": "Where y’all think the next gta should be?",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymurwl/where_yall_think_the_next_gta_should_be/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]",
-      "published_utc": "2026-12-17T05:23:11+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "276293dc618787d37bb7",
-      "title": "Stuck On Phone Puzzle (Tenebrae Lux)",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymuqd6/stuck_on_phone_puzzle_tenebrae_lux/",
-      "summary": "[Flair: :QU1::QU2::QU3::QU4: | 1 upvotes, 0 comments, 4.0/hr]\nI can't for the life of me figure out how to progress or what to do with the numbers I've been given, what order etc.\nThese are my notes (spoilered):\n>!Oct 11 - phone rung 4 times instead of 6\nOct 14 - recording says 1924 instead of 1926\nOct 20 - slow music, 33 rpm\nOct 23 - 42 the protocol code was unredacted\nOct 27 - xiii instead of viii\nOct 30 - clock lo",
-      "published_utc": "2026-12-17T05:20:46+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "b7cc2d49481a9a109576",
-      "title": "Goliath Global roof is glitchy as hell",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymuq30/goliath_global_roof_is_glitchy_as_hell/",
-      "summary": "[Flair: :BUG1::BUG2: | 1 upvotes, 0 comments, 4.0/hr]\nThis is the second time this happened to me. First time was moments before and my bike glitched through the roof forcing me to respawn it",
-      "published_utc": "2026-12-17T05:20:20+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
-      "id": "20c53a58f0f92b8085dc",
-      "title": "I really dislike the endings. I feel they could’ve done better.",
-      "source": "Reddit: r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymupvn/i_really_dislike_the_endings_i_feel_they_couldve/",
-      "summary": "[Flair: :SDS1::SDS2::SDS3::SDS4::SDS5: | 1 upvotes, 0 comments, 4.0/hr]\nI don’t see why we couldn’t have a small part of the map up north open up and be a small neighbourhood or street in LC , or a fast travel option even to a neighbourhood. Lucia’s mother could live with them and watches Tomas, allowing us to still go off as Jason and Lucia and do exactly what they did in the end of rdr2 where there’s still a logica",
-      "published_utc": "2026-12-17T05:20:01+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      }
-    },
-    {
       "id": "3c1b861bf3f3edfc7df5",
       "title": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced www.gematsu.com/2026/12/the-...",
       "source": "Bluesky: Wario64",
@@ -11198,6 +11344,22 @@
         "likes": 29,
         "reposts": 23,
         "replies": 0
+      }
+    },
+    {
+      "id": "ddb193facf158eef0bcb",
+      "title": "Trails in the Sky the 3rd and Trails from Zero full 3D remakes officially in development, Nihon Falcom announces",
+      "source": "Reddit: r/Games",
+      "url": "https://www.reddit.com/r/Games/comments/1ymud9y/trails_in_the_sky_the_3rd_and_trails_from_zero/",
+      "summary": "[127 upvotes, 19 comments, 36.3/hr]\nExternal link: https://automaton-media.com/en/news/trails-in-the-sky-the-3rd-and-trails-from-zero-full-3d-remakes-officially-in-development-nihon-falcom-announces/",
+      "published_utc": "2026-12-17T05:00:55+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": true,
+      "engagement": {
+        "score": 127,
+        "comments": 19,
+        "velocity": 36.3
       }
     },
     {
@@ -11886,7 +12048,7 @@
       "last_modified": "Thu, 17 Dec 2026 02:11:59 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 07:58:00 GMT"
+      "last_modified": "Thu, 17 Dec 2026 08:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"b02b8638feb497b06f873f9e280f4516\"",
@@ -11897,17 +12059,17 @@
       "last_modified": "Wed, 16 Dec 2026 23:14:39 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"eb418016eb8ac218487e68251d45fef3\""
+      "etag": "W/\"f223c5059550926afcb8458b5aca7cf7\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2396a1-9c6\"",
-      "last_modified": "Thu, 17 Dec 2026 08:00:33 GMT"
+      "etag": "W/\"6b239da9-9c7\"",
+      "last_modified": "Thu, 17 Dec 2026 08:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 16 Dec 2026 18:56:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 08:01:17 GMT"
+      "last_modified": "Thu, 17 Dec 2026 08:30:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"bea909484b310dfec89d837bf82e3a64\"",
@@ -11918,5 +12080,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-16T18:04:51.407615+00:00",
-  "updated_utc": "2026-12-17T08:02:20.546360+00:00"
+  "updated_utc": "2026-12-17T08:31:53.199991+00:00"
 }
