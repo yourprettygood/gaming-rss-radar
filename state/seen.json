@@ -1,5 +1,9 @@
 {
   "seen": {
+    "557c553a5eaea96c9f78": "2026-12-18T20:30:00+00:00",
+    "9700aacba69b2d7c1932": "2026-12-18T20:03:14+00:00",
+    "6c9ff27c48e1e96c4d22": "2026-12-18T20:01:20+00:00",
+    "28c8242459f2ee7cd10b": "2026-12-18T20:01:15+00:00",
     "94215ec4cd9ad19bc576": "2026-12-18T20:00:00+00:00",
     "4f76d5c51bbf507e94ca": "2026-12-18T19:32:21+00:00",
     "dc1c29da23909d41266b": "2026-12-18T19:28:47+00:00",
@@ -4676,119 +4680,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "11",
-        "asrock",
-        "asus",
-        "boot",
-        "certificates",
-        "expired",
-        "gamers",
-        "gigabyte",
-        "in",
-        "loops",
-        "motherboards",
-        "msi"
-      ],
-      "source": "Reddit: r/pcmasterrace",
-      "first_seen_utc": "2026-12-16T20:17:08+00:00"
-    },
-    {
-      "tokens": [
-        "broken",
-        "is",
-        "mechanic",
-        "objectively",
-        "proof",
-        "relationship"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T20:23:53+00:00"
-    },
-    {
-      "tokens": [
-        "beautiful",
-        "just",
-        "so"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T20:24:31+00:00"
-    },
-    {
-      "tokens": [
-        "driving",
-        "today",
-        "whatchu"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T20:25:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "best",
-        "better",
-        "but",
-        "ever",
-        "gta",
-        "it",
-        "made",
-        "much",
-        "of",
-        "one",
-        "review"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T20:25:28+00:00"
-    },
-    {
-      "tokens": [
-        "batmobile",
-        "gta",
-        "in",
-        "recreating",
-        "vi"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T20:26:33+00:00"
-    },
-    {
-      "tokens": [
-        "dear",
-        "gta",
-        "rockstar",
-        "vii"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T20:27:08+00:00"
-    },
-    {
-      "tokens": [
-        "do",
-        "how",
-        "lucia",
-        "make",
-        "thicc",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T20:28:43+00:00"
-    },
-    {
-      "tokens": [
-        "do",
-        "events",
-        "fail",
-        "if",
-        "random",
-        "repeat",
-        "them",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T20:29:37+00:00"
-    },
     {
       "tokens": [
         "algorithms",
@@ -12804,9 +12695,104 @@
       ],
       "source": "PlayStation Blog",
       "first_seen_utc": "2026-12-18T19:32:21+00:00"
+    },
+    {
+      "tokens": [
+        "adds",
+        "bethesda",
+        "mod",
+        "ray",
+        "starfield",
+        "starlight",
+        "to",
+        "tracing"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-18T20:01:15+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "as",
+        "bioshock",
+        "but",
+        "can",
+        "co",
+        "creative",
+        "creator",
+        "dev",
+        "in",
+        "incredibly",
+        "interested"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-18T20:01:20+00:00"
+    },
+    {
+      "tokens": [
+        "by",
+        "palworld",
+        "side",
+        "update"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-18T20:03:14+00:00"
+    },
+    {
+      "tokens": [
+        "arcade",
+        "available",
+        "em",
+        "horde",
+        "in",
+        "on",
+        "outbreak",
+        "slay",
+        "take",
+        "up",
+        "vengeance"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-18T20:30:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "557c553a5eaea96c9f78",
+      "title": "Take on the Horde in Arcade Slay-Em-Up Outbreak Vengeance, Available Now",
+      "source": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/",
+      "summary": "Summary Available on XBOX Series X|S and XPA today . Two-game pack includes third-person gunplay and top-down shooting gameplay. Tips for surviving and unlocking secret game modifiers and stat boosts.\nWelcome to your new favorite arcade extravaganza!  I’m Julia Wolbach, and today I’m going to share covert intelligence about Outbreak Vengeance launching on XBOX Series X|S and XBOX Play Anywhere today.  If you read on,",
+      "published_utc": "2026-12-18T20:30:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "9700aacba69b2d7c1932",
+      "title": "Palworld: Side by Side - Update Release Trailer",
+      "source": "YouTube: Xbox",
+      "url": "https://www.youtube.com/watch?v=2nMrW5KEVQ0",
+      "summary": "Palworld v1.1: Side by Side - OUT NOW!\nYou can finally recruit every Tower Boss as a companion through new missions! This update also introduces new story content, 22 new Pal skins, a variety of new furniture, and a new Extreme difficulty beyond Hard for certain bosses.\nBased on your feedback, we’ve also introduced several new features, including the Production Queue and Batch Change Base Pals, alongside a range of q",
+      "published_utc": "2026-12-18T20:03:14+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "28c8242459f2ee7cd10b",
+      "title": "Starlight Mod Adds Ray Tracing to Bethesda’s Starfield",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/starlight-mod-adds-ray-tracing-to-bethesdas-starfield/",
+      "summary": "Modder ‘JerKnuts’ has released a new mod that adds real-time Ray Tracing to Bethesda’s latest title, Starfield. JerKnuts has used Ray Tracing to improve the game’s reflections, shadows, and lighting. So, let’s take a closer look at it. For starters, the mod improves shadows across the game. Sunlight now casts soft shadows from small details … Continue reading Starlight Mod Adds Ray Tracing to Bethesda’s Starfield →",
+      "published_utc": "2026-12-18T20:01:15+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "vampire-survivors-developer-shadow-drops-vampire-party",
       "title": "Создатели Vampire Survivors выпустили новую игру Vampire Party: первые 48 часов бесплатно",
@@ -12880,18 +12866,6 @@
       "engagement": {}
     },
     {
-      "id": "030eeebaa1412574b5d0",
-      "title": "Happy Holidays - Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
-      "summary": "Vampire Survivors and Vampire Crawlers developer poncle has rounded out its trilogy of vampire-less vampire games with a seemingly delightful Christmas treat: Vampire Party.\nRead more",
-      "published_utc": "2026-12-18T18:36:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "a484a365bc6ac169e1a4",
       "title": "Call of Duty: Modern Warfare 4 Free Trial December 18-21",
       "source": "Insider Gaming",
@@ -12911,18 +12885,6 @@
       "summary": "TES has unveiled an almost entirely new roster for the 2027 season with the return of JiaQi and the exciting signing of HongQ",
       "published_utc": "2026-12-18T18:21:22+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "293a4714e54db11874ff",
-      "title": "Podcast: Our year in highlights plus, is 2028 too soon for PS6?",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/blog/podcast/podcast-our-year-in-highlights-plus-is-2028-too-soon-for-ps6/",
-      "summary": "The latest episode of VGC: The Video Game Podcast is now live, featuring insight into the week’s biggest gaming stories from our team of journalists. This week, Jordan Middler, Chris Scullion, Andy Robinson and Chris Dring chat about the week in news. If you enjoy our weekly show, you can get more podcasts and videos by joining VGC on Patreon. You can also get an Ad-Free version of this…\nSource",
-      "published_utc": "2026-12-18T18:18:34+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -12991,18 +12953,6 @@
       "summary": "Samsung brings HDR10+ technologies to cloud gaming Samsung and NVIDIA have announced plans to introduce HDR10+ GAMING and HDR10+ ADAPTIVE to GeForce NOW in the first half of 2027. NVIDIA...\nKeep on reading: Samsung brings HDR10+ GAMING to GeForce NOW in first half of 2027",
       "published_utc": "2026-12-18T18:00:27+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "ee687c19dd9a5e9b55e1",
-      "title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
-      "summary": "Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles.\nRead more",
-      "published_utc": "2026-12-18T17:55:10+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -13873,15 +13823,15 @@
       "etag": "\"27c7070d01308a5a29ee0c131af65527\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"831c0cb65f1898f8e10008f416e4c34a\"",
-      "last_modified": "Fri, 18 Dec 2026 20:00:00 GMT"
+      "etag": "W/\"98cb6bdb2ffdc0dd67a7f97570e181a5\"",
+      "last_modified": "Fri, 18 Dec 2026 20:30:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"70201703ddf9258953bc6a8db787aebe\"",
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 19:58:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 20:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
@@ -13892,17 +13842,17 @@
       "last_modified": "Fri, 18 Dec 2026 19:18:49 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"8495044e94b223cdbb61a343532d03be\""
+      "etag": "W/\"8f29f19a79914849a0b05cbd1bce87d2\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2590e0-9f5\"",
-      "last_modified": "Fri, 18 Dec 2026 20:00:32 GMT"
+      "etag": "W/\"6b2597e8-9f5\"",
+      "last_modified": "Fri, 18 Dec 2026 20:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Fri, 18 Dec 2026 18:36:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 20:01:06 GMT"
+      "last_modified": "Fri, 18 Dec 2026 20:30:57 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -13913,5 +13863,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-18T20:01:44.022359+00:00"
+  "updated_utc": "2026-12-18T20:31:14.930065+00:00"
 }
