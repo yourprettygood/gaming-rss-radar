@@ -5890,22 +5890,6 @@
     {
       "tokens": [
         "admitted",
-        "ceo",
-        "concerns",
-        "foreign",
-        "huang",
-        "jensen",
-        "nvidia",
-        "prompting",
-        "sex",
-        "women"
-      ],
-      "source": "Reddit: r/nvidia",
-      "first_seen_utc": "2026-12-16T01:28:57+00:00"
-    },
-    {
-      "tokens": [
-        "admitted",
         "affairs",
         "foreign",
         "huang",
@@ -14670,8 +14654,8 @@
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b248b8c-a81\"",
-      "last_modified": "Fri, 18 Dec 2026 01:25:32 GMT"
+      "etag": "W/\"6b248cb9-a81\"",
+      "last_modified": "Fri, 18 Dec 2026 01:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
@@ -14688,5 +14672,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T01:28:16.785766+00:00"
+  "updated_utc": "2026-12-18T01:31:08.295167+00:00"
 }
