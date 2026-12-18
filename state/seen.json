@@ -1,5 +1,6 @@
 {
   "seen": {
+    "cd00f1a5a813162dd5ea": "2026-12-18T06:57:10+00:00",
     "af8ed435622bcd62ec8b": "2026-12-18T06:28:45.515000+00:00",
     "cc59020f16293b62f921": "2026-12-18T06:28:22+00:00",
     "b5ce3ba293d76f206d74": "2026-12-18T06:00:00+00:00",
@@ -13531,9 +13532,38 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-18T06:28:22+00:00"
+    },
+    {
+      "tokens": [
+        "account",
+        "day",
+        "fortnite",
+        "free",
+        "how",
+        "link",
+        "mydisney",
+        "park",
+        "peely",
+        "skin",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T06:57:10+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "cd00f1a5a813162dd5ea",
+      "title": "How to Link MyDisney Account With Fortnite for the Free Park Day Peely Skin",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/link-mydisney-account-fortnite/",
+      "summary": "Here's a step-by-step guide on how to link your MyDisney account with Fortnite to get the free Park Day Peely skin.",
+      "published_utc": "2026-12-18T06:57:10+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "af8ed435622bcd62ec8b",
       "title": "Rabi x Laby: The Forgotten Story launches April 22, 2027 in Japan for Switch 2 www.gematsu.com/2026/12/rabi...",
@@ -14632,23 +14662,6 @@
         "velocity": 21.0
       },
       "verification_ru": "✅ Подтверждено (Gematsu, AUTOMATON, Noisy Pixel, RPG Site)"
-    },
-    {
-      "id": "the-legend-of-heroes-trails-beyond-the-horizon-2-announced",
-      "title": "Анонсирована The Legend of Heroes: Trails beyond the Horizon II",
-      "source": "Reddit: r/Games",
-      "url": "https://www.reddit.com/r/Games/comments/1ymvdet/the_legend_of_heroes_trails_beyond_the_horizon_ii/",
-      "summary": "Falcom анонсировала The Legend of Heroes: Trails beyond the Horizon II для PS5, Switch 2 и PC (Steam). Релиз в Японии намечен на 2027 год. Игра станет прямым сиквелом и финалом арки Кальварда, завершающим историю Ван Аркрайда.",
-      "published_utc": "2026-12-17T06:31:25.067286+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 1.8
-      },
-      "verification_ru": "✅ Подтверждено (Gematsu, RPG Site)"
     }
   ],
   "feed_cache": {
@@ -14664,28 +14677,28 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 06:28:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 06:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"1fa34059a3658e221f7866750dafed24\"",
-      "last_modified": "Fri, 18 Dec 2026 06:28:22 GMT"
+      "etag": "\"9ff3275c92fc6b3487b53a1e2da0b690\"",
+      "last_modified": "Fri, 18 Dec 2026 06:53:44 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"f55379fdef50d68d7bd510245b866f55\"",
-      "last_modified": "Fri, 18 Dec 2026 05:58:53 GMT"
+      "etag": "W/\"e47841a4d6cb945983f7ae921faff9b5\"",
+      "last_modified": "Fri, 18 Dec 2026 06:57:12 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b24d308-a80\"",
-      "last_modified": "Fri, 18 Dec 2026 06:30:32 GMT"
+      "etag": "W/\"6b24da11-a80\"",
+      "last_modified": "Fri, 18 Dec 2026 07:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 06:30:40 GMT"
+      "last_modified": "Fri, 18 Dec 2026 06:57:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14696,5 +14709,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T06:31:11.217482+00:00"
+  "updated_utc": "2026-12-18T07:01:52.235755+00:00"
 }
