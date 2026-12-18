@@ -1,5 +1,8 @@
 {
   "seen": {
+    "c0651b403a125e07aeac": "2026-12-18T09:22:40+00:00",
+    "fd45acec26b1478b891f": "2026-12-18T09:17:10+00:00",
+    "aa9912e71680a0483444": "2026-12-18T09:11:17+00:00",
     "6a2f2920e452fe164304": "2026-12-18T08:05:28+00:00",
     "55539c1513b65c62dcbd": "2026-12-18T07:43:23+00:00",
     "9cdc32585f85a45d5d6d": "2026-12-18T07:06:07.958000+00:00",
@@ -3715,12 +3718,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "saros-ps5-sales-500k-8-months",
-      "summary": "PS5 exclusive Saros estimated to sell 556k copies in eight months",
-      "source": "MP1st",
-      "sent_utc": "2026-12-15T09:31:43.329082+00:00"
-    },
-    {
       "topic": "gta-6-miami-heat-record-revenue",
       "summary": "GTA VI launch event generates record revenue for Miami Heat",
       "source": "RockstarINTEL",
@@ -4544,57 +4541,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "900",
-        "appears",
-        "but",
-        "chipset",
-        "entry",
-        "h910",
-        "in",
-        "intel",
-        "leaked",
-        "level",
-        "off",
-        "remains"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-16T09:05:05+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "armored",
-        "core",
-        "fires",
-        "following",
-        "numbers",
-        "of",
-        "on",
-        "player",
-        "prisoner",
-        "quadruples",
-        "rubicon"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-16T09:08:20+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "across",
-        "categories",
-        "eight",
-        "gta",
-        "nominations",
-        "receives",
-        "six",
-        "york"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-16T09:17:50+00:00"
-    },
     {
       "tokens": [
         "aid",
@@ -13526,9 +13472,71 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-18T08:05:28+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "capcom",
+        "continuing",
+        "copies",
+        "far",
+        "generational",
+        "hot",
+        "million",
+        "pragmata",
+        "so",
+        "sold",
+        "streak"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-16T18:27:00+00:00"
+    },
+    {
+      "tokens": [
+        "acceleration",
+        "adds",
+        "can",
+        "cpu",
+        "gpu",
+        "mod",
+        "multithreaded",
+        "nvidia",
+        "outperform",
+        "physx",
+        "support"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-18T09:11:17+00:00"
+    },
+    {
+      "tokens": [
+        "20",
+        "205m",
+        "attracts",
+        "figures",
+        "global",
+        "last",
+        "livestreams",
+        "up",
+        "year"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-18T09:22:40+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "aa9912e71680a0483444",
+      "title": "NVIDIA PhysX mod adds multithreaded CPU support, can outperform GPU acceleration",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/nvidia-physx-mod-adds-multithreaded-cpu-support-can-outperform-gpu-acceleration",
+      "summary": "PhysX no longer limited to a single CPU core in select games Developer known as villevu has released UnhobbleX, an open-source tool that addresses the single-threaded CPU implementation of NVIDIA...\nKeep on reading: NVIDIA PhysX mod adds multithreaded CPU support, can outperform GPU acceleration",
+      "published_utc": "2026-12-18T09:11:17+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "zotac-rejects-gpu-warranty-pcie-wear",
       "title": "ZOTAC отказала в гарантии на RTX 4070 Ti SUPER из-за следов на PCIe",
@@ -14637,7 +14645,7 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 08:58:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 09:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"66ede324b0255d27e57e33ee3564800f\"",
@@ -14651,23 +14659,23 @@
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b24f630-a81\"",
-      "last_modified": "Fri, 18 Dec 2026 09:00:32 GMT"
+      "etag": "W/\"6b24fd38-a82\"",
+      "last_modified": "Fri, 18 Dec 2026 09:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
+      "last_modified": "Fri, 18 Dec 2026 09:17:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 08:56:23 GMT"
+      "last_modified": "Fri, 18 Dec 2026 09:29:21 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
-      "last_modified": "Thu, 17 Dec 2026 09:09:04 GMT"
+      "etag": "\"db78659f42fdc4ed5e759fdc4697ea2d\"",
+      "last_modified": "Fri, 18 Dec 2026 09:05:37 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
-      "last_modified": "Thu, 17 Dec 2026 17:51:10 GMT"
+      "last_modified": "Fri, 18 Dec 2026 09:22:40 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T09:01:23.187521+00:00"
+  "updated_utc": "2026-12-18T09:31:44.221746+00:00"
 }
