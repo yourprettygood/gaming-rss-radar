@@ -1,5 +1,10 @@
 {
   "seen": {
+    "e8f31a3811e954a97c07": "2026-12-18T11:45:05+00:00",
+    "6166274ec7fac797593f": "2026-12-18T11:45:02.996000+00:00",
+    "022cb21cef7d74a498c2": "2026-12-18T11:42:20+00:00",
+    "e93b62cb120f11939c9c": "2026-12-18T11:39:15+00:00",
+    "bbcbab11991ea5cb72d3": "2026-12-18T11:30:00+00:00",
     "236382822c19684589b2": "2026-12-18T11:22:30+00:00",
     "678cce0ab552f91a584a": "2026-12-18T11:22:14+00:00",
     "4b05357ecccedfeb294b": "2026-12-18T10:59:04+00:00",
@@ -4549,6 +4554,22 @@
       "sent_utc": "2026-12-18T11:01:37.403815+00:00",
       "url": "https://rockstarintel.com/gta-vi-breaks-all-time-sales-records-and-surges-console-sales/",
       "tier": "RED"
+    },
+    {
+      "topic": "msi-5th-gen-qd-oled-750hz-720hz-monitors",
+      "summary": "MSI announces 5th Gen QD-OLED monitors up to 750Hz",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-18T12:01:51.165382+00:00",
+      "url": "https://videocardz.com/newz/msi-expands-qd-oled-lineup-with-27-inch-750hz-and-49-inch-720hz-gaming-monitors",
+      "tier": "HOT"
+    },
+    {
+      "topic": "persona-3-reload-4-million-sales-milestone",
+      "summary": "Persona 3 Reload surpasses 4 million copies sold",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-18T12:01:51.165382+00:00",
+      "url": "https://www.nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4560,69 +4581,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "got",
-        "just",
-        "massive",
-        "mod",
-        "overhaul",
-        "stalker"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-16T11:36:11+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "attaches",
-        "cast",
-        "cdpr",
-        "celebrities",
-        "devs",
-        "don",
-        "elevate",
-        "even",
-        "it",
-        "just",
-        "of"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-16T11:40:20+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "6",
-        "between",
-        "breaking",
-        "cd",
-        "confident",
-        "feels",
-        "gta",
-        "in",
-        "love",
-        "of",
-        "player"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-16T11:40:30+00:00"
-    },
-    {
-      "tokens": [
-        "an",
-        "arcanum",
-        "classic",
-        "fan",
-        "hd",
-        "mod",
-        "received",
-        "rpg"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-16T11:57:49+00:00"
-    },
     {
       "tokens": [
         "0",
@@ -4650,16 +4608,6 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-16T12:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "26",
-        "again",
-        "bless",
-        "you"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-16T12:00:27+00:00"
     },
     {
       "tokens": [
@@ -13449,9 +13397,173 @@
       ],
       "source": "GamesIndustry.biz",
       "first_seen_utc": "2026-12-18T11:22:30+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "4",
+        "atlus",
+        "million",
+        "persona",
+        "reload",
+        "sold",
+        "surpassed",
+        "units"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-18T11:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "car",
+        "fastest",
+        "fathom",
+        "fr36",
+        "gta",
+        "location",
+        "vehicle"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-18T11:39:15+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "cars",
+        "fastest",
+        "gta",
+        "location",
+        "thrax",
+        "truffade",
+        "vehicle"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-18T11:40:09+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "auto",
+        "complete",
+        "grand",
+        "hub",
+        "theft",
+        "walkthrough"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-18T11:42:06+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "3",
+        "mod",
+        "multiplayer",
+        "oblivion",
+        "released",
+        "remastered",
+        "v1"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-18T11:42:20+00:00"
+    },
+    {
+      "tokens": [
+        "frank",
+        "garden",
+        "his",
+        "impressed",
+        "invading",
+        "isn",
+        "peacock"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-18T11:45:02.996000+00:00"
+    },
+    {
+      "tokens": [
+        "27",
+        "49",
+        "720hz",
+        "750hz",
+        "expands",
+        "inch",
+        "lineup",
+        "monitors",
+        "msi",
+        "oled",
+        "qd"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-18T11:45:05+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "msi-5th-gen-qd-oled-750hz-720hz-monitors",
+      "title": "MSI анонсировала мониторы 5-го поколения QD-OLED с частотой до 750 Гц",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/msi-expands-qd-oled-lineup-with-27-inch-750hz-and-49-inch-720hz-gaming-monitors",
+      "summary": "MSI представила новые QD-OLED мониторы на базе панелей 5-го поколения с технологией Penta Tandem. Модели MAG OLED 27-дюймов поддерживают режимы до 750 Гц при разрешении HD, а 49-дюймовая модель MPG выдает до 720 Гц. Яркость HDR выросла до 1800 нит благодаря технологии BrightMAX.",
+      "published_utc": "2026-12-18T12:01:51.165382+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "persona-3-reload-4-million-sales-milestone",
+      "title": "Тираж Persona 3 Reload превысил 4 миллиона проданных копий",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold",
+      "summary": "Atlus объявила, что глобальные продажи Persona 3 Reload преодолели отметку в 4 миллиона копий с момента релиза 2 февраля 2024 года (и 23 октября 2025 года на Switch 2). На фоне этого издатель готовится к релизу Persona 4 Revival, намеченному на 18 февраля 2027 года.",
+      "published_utc": "2026-12-18T12:01:51.165382+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "6166274ec7fac797593f",
+      "title": "Frank isn’t impressed with a peacock invading his garden 😅",
+      "source": "Bluesky: Tom Warren",
+      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n4ww6y4skc2n",
+      "summary": "Frank isn’t impressed with a peacock invading his garden 😅\n[Bluesky engagement: 17 likes, 0 reposts, 1 replies]",
+      "published_utc": "2026-12-18T11:45:02.996000+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 17,
+        "reposts": 0,
+        "replies": 1
+      }
+    },
+    {
+      "id": "022cb21cef7d74a498c2",
+      "title": "Oblivion Remastered Multiplayer Mod V1.3.2 Released",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/oblivion-remastered-multiplayer-mod-v1-3-2-released/",
+      "summary": "In March 2026, we informed you about a multiplayer mod for The Elder Scrolls IV: Oblivion Remastered. That mod came out in Early Access on October 15th, and yesterday it received a new update. So, since I missed its initial EA launch, it’s time to share it with you. OblivionMP lets players explore Cyrodiil and … Continue reading Oblivion Remastered Multiplayer Mod V1.3.2 Released →",
+      "published_utc": "2026-12-18T11:42:20+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "e93b62cb120f11939c9c",
+      "title": "GTA 6 New Fastest Car: Fathom FR36 vehicle location",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-fathom-fr36-vehicle-location/",
+      "summary": "A new fastest car has been found in Grand Theft Auto 6, here's where to find the Fathom FR36…\nSource",
+      "published_utc": "2026-12-18T11:39:15+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "236382822c19684589b2",
       "title": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use",
@@ -14488,56 +14600,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "original-halo-veteran-joins-activision-halo-studio",
-      "title": "Ветеран оригинальной трилогии Halo возглавит сюжет нового спин-оффа от Activision",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
-      "summary": "Си Джей Коуэн, работавший над кинематографическими роликами в Halo 2, Halo 3, ODST и Reach, а также над сюжетом Destiny, стал директором по нарративному дизайну в новой студии Methodical. По данным Variety, эта команда под управлением Activision займется возрождением франшизы. Тем временем в самом Halo Studios сменилось руководство: Пьер Хинц покинул пост, а управление перешло к ветеранам Дэймону Конну и Анджеле Хесс",
-      "published_utc": "2026-12-17T11:58:07.831510+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Факты подтверждены текстом VGC и отчетом Variety."
-    },
-    {
-      "id": "gta-6-22-hour-speedrun-world-record",
-      "title": "GTA 6 прошли за 21 час: новый мировой рекорд спидрана",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/gta-6-speedrun-under-24-hours/",
-      "summary": "Спидраннер EBen установил мировой рекорд в категории any%, пройдя GTA 6 на PS5 за 21 час 38 минут и 6 секунд. Это почти в 10 раз быстрее обычного прохождения, которое у многих игроков занимает около 200 часов.",
-      "published_utc": "2026-12-17T11:32:26.567032+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Insider Gaming, OpenCritic)"
-    },
-    {
-      "id": "asus-radeon-rx-9060-xt-egpu-launch",
-      "title": "ASUS выпустила внешнюю видеокарту RX 9060 XT за €1199",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/asus-launches-75w-radeon-rx-9060-xt-lp-external-gpu-for-e1199",
-      "summary": "ASUS XG Core с картой Radeon RX 9060 XT LP (75 Вт) поступила в продажу в Европе за €1199. Устройство имеет урезанные частоты: буст-клок составляет 1600 МГц, что почти вдвое меньше десктопных версий.",
-      "published_utc": "2026-12-17T11:32:26.567032+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "gamemaker-engine-announces-layoffs",
-      "title": "Разработчики движка GameMaker объявили о массовых увольнениях",
-      "source": "GamesIndustry.biz",
-      "url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
-      "summary": "Глава GameMaker Рассел Кей сообщил о реструктуризации компании из-за «серьезных вызовов» в индустрии. Сокращения затронули ряд сотрудников, включая инженеров и специалистов по маркетингу, чтобы обеспечить «устойчивое будущее» движка.",
-      "published_utc": "2026-12-17T11:32:26.567032+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -14553,28 +14615,28 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 11:28:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 12:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"66ede324b0255d27e57e33ee3564800f\"",
       "last_modified": "Fri, 18 Dec 2026 07:09:39 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"bb8e82183b044483eeda629a4f83dc27\"",
-      "last_modified": "Fri, 18 Dec 2026 11:13:21 GMT"
+      "etag": "W/\"fa6f451d129ccca58e56dfd2e82dfc52\"",
+      "last_modified": "Fri, 18 Dec 2026 11:37:58 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"124382eaa73b8608b9c14f2066169541\""
+      "etag": "W/\"be2d8dddb95a3dc25c88135e4c07c862\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b251958-aff\"",
-      "last_modified": "Fri, 18 Dec 2026 11:30:32 GMT"
+      "etag": "W/\"6b252061-a72\"",
+      "last_modified": "Fri, 18 Dec 2026 12:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 09:17:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 11:27:29 GMT"
+      "last_modified": "Fri, 18 Dec 2026 12:00:56 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"dc493751859d4b06b33baa0e0d0e6edf\"",
@@ -14585,5 +14647,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T11:31:35.811379+00:00"
+  "updated_utc": "2026-12-18T12:01:51.547309+00:00"
 }
