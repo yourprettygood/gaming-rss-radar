@@ -1,5 +1,6 @@
 {
   "seen": {
+    "a0678bcc6dd33300f682": "2026-12-18T23:00:32+00:00",
     "ca0ab9b35f4ff6463a97": "2026-12-18T23:00:00+00:00",
     "4e539a6e40bdd693b5a2": "2026-12-18T22:46:25+00:00",
     "5a03e7da5de9b58ac878": "2026-12-18T22:38:13+00:00",
@@ -3842,12 +3843,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "steam-replay-2026-launches",
-      "summary": "Steam Replay 2026 statistics feature is now available",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-15T23:01:41.421510+00:00"
-    },
-    {
       "topic": "warframe-switch-2-40hz-vrr-update",
       "summary": "Warframe Update Tau adds 40Hz and VRR for Switch 2",
       "source": "Nintendo Life",
@@ -4699,53 +4694,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "346",
-        "gorgemas",
-        "merry",
-        "natural",
-        "selection",
-        "update"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-16T23:04:32+00:00"
-    },
-    {
-      "tokens": [
-        "16",
-        "content",
-        "devs",
-        "earlier",
-        "knights",
-        "major",
-        "mode",
-        "player",
-        "receives",
-        "returned",
-        "since",
-        "spiral"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-16T23:10:24+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "city",
-        "cuban",
-        "find",
-        "gta",
-        "hermes",
-        "how",
-        "in",
-        "to",
-        "vice"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-16T23:14:37+00:00"
-    },
     {
       "tokens": [
         "anterior",
@@ -12175,6 +12123,18 @@
       "verification_ru": "🔎 Первоисточник: Insider Gaming"
     },
     {
+      "id": "a0678bcc6dd33300f682",
+      "title": "Dimensionals - Launch Trailer | PS5 Games",
+      "source": "YouTube: PlayStation",
+      "url": "https://www.youtube.com/watch?v=DSXsK8rLpRA",
+      "summary": "Dimensionals is out now on PlayStation 5! Developer MinoGames (MinoMonsters) and publisher Hidden Trap present this epic, fun sci-fi adventure featuring strategic deck-building combat. It includes two game modes: a 25+ hour story mode in which you join Koa and the Dimensionals to save the multiverse, and a procedural roguelite mode that offers high replayability and a strong strategic focus.\n#ps5 #ps5games",
+      "published_utc": "2026-12-18T23:00:32+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
       "id": "ca0ab9b35f4ff6463a97",
       "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
       "source": "Xbox Wire",
@@ -12828,18 +12788,6 @@
       "engagement": {}
     },
     {
-      "id": "1afb5e2ae9d030f3f14a",
-      "title": "Radeon RX 9050 8GB Low Profile launches in Japan for $296",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/radeon-rx-9050-8gb-low-profile-launches-in-japan-for-296",
-      "summary": "Crowxis confirms Radeon RX 9050 Low Profile pricing and release date Triple-fan RDNA 4 graphics card gets a release date Crowxis has officially announced the pricing and availability of its...\nKeep on reading: Radeon RX 9050 8GB Low Profile launches in Japan for $296",
-      "published_utc": "2026-12-18T14:34:26+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "007-first-light-sequel-announced-io-interactive",
       "title": "Сиквел 007 First Light официально находится в разработке",
       "source": "Insider Gaming",
@@ -13222,7 +13170,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 23:00:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 23:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
@@ -13236,14 +13184,14 @@
       "etag": "W/\"48adabe053129014270ed7ffdcc7ea67\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b25bb10-a48\"",
-      "last_modified": "Fri, 18 Dec 2026 23:00:32 GMT"
+      "etag": "W/\"6b25c218-a47\"",
+      "last_modified": "Fri, 18 Dec 2026 23:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 22:59:21 GMT"
+      "last_modified": "Fri, 18 Dec 2026 23:30:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -13254,5 +13202,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-18T23:01:31.356847+00:00"
+  "updated_utc": "2026-12-18T23:31:39.909460+00:00"
 }
