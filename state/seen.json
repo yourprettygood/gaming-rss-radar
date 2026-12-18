@@ -1,5 +1,6 @@
 {
   "seen": {
+    "dff6aab32f7df9892dd7": "2026-12-18T18:55:44+00:00",
     "033a69981875f3f1da34": "2026-12-18T18:45:13+00:00",
     "e39305b301d2d84b99ac": "2026-12-18T18:45:00+00:00",
     "030eeebaa1412574b5d0": "2026-12-18T18:36:00+00:00",
@@ -4661,92 +4662,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "girlfriend",
-        "gta",
-        "my",
-        "plays",
-        "when"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T18:54:34+00:00"
-    },
-    {
-      "tokens": [
-        "swamp",
-        "trap"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T18:55:28+00:00"
-    },
-    {
-      "tokens": [
-        "actually",
-        "any",
-        "decided",
-        "finally",
-        "instead",
-        "it",
-        "just",
-        "me",
-        "not",
-        "npc",
-        "npcs",
-        "of"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T18:56:01+00:00"
-    },
-    {
-      "tokens": [
-        "can",
-        "check",
-        "in",
-        "my",
-        "partner"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T18:56:14+00:00"
-    },
-    {
-      "tokens": [
-        "appreciate",
-        "especially",
-        "everything",
-        "offer",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T18:59:02+00:00"
-    },
-    {
-      "tokens": [
-        "beyond",
-        "by",
-        "inspired",
-        "is",
-        "no",
-        "pines",
-        "place",
-        "there",
-        "wasnt",
-        "way"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T18:59:18+00:00"
-    },
-    {
-      "tokens": [
-        "fix",
-        "glitch",
-        "outfits",
-        "please",
-        "saved"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T18:59:56+00:00"
-    },
     {
       "tokens": [
         "6700",
@@ -13113,9 +13028,36 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-18T18:36:00+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "blacklyte",
+        "chair",
+        "comfort",
+        "kraken",
+        "premium",
+        "price",
+        "pro",
+        "review"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T18:55:44+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "dff6aab32f7df9892dd7",
+      "title": "Blacklyte Kraken Pro Gaming Chair Review – Premium Comfort at a Premium Price",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/blacklyte-kraken-pro-gaming-chair-review/",
+      "summary": "A review of the Blacklyte Kraken Pro Gaming Chair",
+      "published_utc": "2026-12-18T18:55:44+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "030eeebaa1412574b5d0",
       "title": "Happy Holidays - Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
@@ -14156,31 +14098,6 @@
         "replies": 0
       },
       "verification_ru": "🔎 Первоисточник: Shinobi602 (Bluesky)"
-    },
-    {
-      "id": "lords-of-the-fallen-2-aggression-system-gameplay-trailer",
-      "title": "Lords of the Fallen II выйдет 29 апреля 2027 года — анонсированы новые механики",
-      "source": "YouTube: PlayStation",
-      "url": "https://www.youtube.com/watch?v=ZQCi0ekM3Tc",
-      "summary": "Sony PlayStation выпустила геймплейный трейлер Lords of the Fallen II, представив новую систему Aggression: шкалу агрессии, брутальные добивания, умбральные ритуалы, идеальные уклонения и улучшенный парирование. Закрытое бета-тестирование игры начнётся в январе, а полноценный релиз состоится 29 апреля 2027 года.",
-      "published_utc": "2026-12-17T19:01:45.438999+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (IGN India, Inven Global, FullCleared)"
-    },
-    {
-      "id": "sony-ceo-hiroki-totoki-open-minded-sceptical-ai",
-      "title": "Глава Sony Хироки Тотоки скептически высказался об искусственном интеллекте в играх",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
-      "summary": "В интервью с аналитиком Mizuho Securities Ясуо Наканэ генеральный директор Sony Хироки Тотоки заявил, что контент от ИИ часто становится однотипным и теряет индивидуальность. По его мнению, люди любят игры, музыку и кино за «что-то особенное», созданное великими авторами и художниками, хотя ИИ может использоваться для снижения затрат и оптимизации процессов.",
-      "published_utc": "2026-12-17T19:01:45.438999+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -14196,28 +14113,28 @@
       "last_modified": "Fri, 18 Dec 2026 18:00:44 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 18:50:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 18:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
       "last_modified": "Fri, 18 Dec 2026 18:14:56 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"b55da76e6244ad664879e29ea9cb8714\"",
-      "last_modified": "Fri, 18 Dec 2026 18:45:15 GMT"
+      "etag": "W/\"99b9c20f6a4242cd5a30a1b4d1af08ae\"",
+      "last_modified": "Fri, 18 Dec 2026 18:56:37 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"8495044e94b223cdbb61a343532d03be\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b258078-ab2\"",
-      "last_modified": "Fri, 18 Dec 2026 18:50:32 GMT"
+      "etag": "W/\"6b2582d1-9f3\"",
+      "last_modified": "Fri, 18 Dec 2026 19:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 18:36:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 18:51:57 GMT"
+      "last_modified": "Fri, 18 Dec 2026 19:01:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -14228,5 +14145,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-18T18:54:28.919797+00:00"
+  "updated_utc": "2026-12-18T19:01:58.356608+00:00"
 }
