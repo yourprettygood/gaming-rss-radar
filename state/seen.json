@@ -1,5 +1,7 @@
 {
   "seen": {
+    "559cbde2afc586fb5d7a": "2026-12-18T22:23:32+00:00",
+    "da8f8dcbd9ff3b990f0a": "2026-12-18T22:20:43+00:00",
     "5e950f28a2a09df3545e": "2026-12-18T21:56:00+00:00",
     "65d7a8609e31b1b63f86": "2026-12-18T21:46:13+00:00",
     "ad10c17c000df8e9436f": "2026-12-18T21:04:19+00:00",
@@ -4688,161 +4690,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "23",
-        "39",
-        "49",
-        "99",
-        "com",
-        "deluxe",
-        "dual",
-        "en",
-        "man",
-        "mega",
-        "on",
-        "override"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-16T22:02:07.571000+00:00"
-    },
-    {
-      "tokens": [
-        "20th",
-        "anniversary",
-        "artwork",
-        "force",
-        "man",
-        "mega",
-        "star"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-16T22:15:44.489000+00:00"
-    },
-    {
-      "tokens": [
-        "3rd",
-        "dual",
-        "lineup",
-        "man",
-        "masters",
-        "mega",
-        "override",
-        "robot"
-      ],
-      "source": "YouTube: Capcom USA",
-      "first_seen_utc": "2026-12-16T22:19:04+00:00"
-    },
-    {
-      "tokens": [
-        "easter",
-        "egg",
-        "found",
-        "grayson",
-        "in",
-        "little"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T22:22:22+00:00"
-    },
-    {
-      "tokens": [
-        "couple",
-        "funny",
-        "of",
-        "things",
-        "thought"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T22:23:18+00:00"
-    },
-    {
-      "tokens": [
-        "mandy",
-        "on"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T22:23:21+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "ahh",
-        "before",
-        "gta",
-        "moment"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T22:25:06+00:00"
-    },
-    {
-      "tokens": [
-        "any",
-        "car",
-        "or",
-        "special",
-        "supercar",
-        "trackers",
-        "without"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T22:27:08+00:00"
-    },
-    {
-      "tokens": [
-        "ball",
-        "elite",
-        "knowledge"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T22:28:32+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "chapter",
-        "got",
-        "restarted",
-        "then",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T22:29:45+00:00"
-    },
-    {
-      "tokens": [
-        "elevator",
-        "glitch"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T22:30:32+00:00"
-    },
-    {
-      "tokens": [
-        "date",
-        "dual",
-        "final",
-        "in",
-        "man",
-        "mega",
-        "override"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-16T22:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "39",
-        "celebrating",
-        "history",
-        "man",
-        "mega",
-        "of",
-        "years"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-16T22:30:15+00:00"
-    },
-    {
-      "tokens": [
         "can",
         "life",
         "literally",
@@ -5139,15 +4986,6 @@
       ],
       "source": "Reddit: r/pcmasterrace",
       "first_seen_utc": "2026-12-17T00:05:34+00:00"
-    },
-    {
-      "tokens": [
-        "dressmaker",
-        "fully",
-        "ramblomatic"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-16T22:23:42+00:00"
     },
     {
       "tokens": [
@@ -12370,9 +12208,57 @@
       ],
       "source": "YouTube: Xbox",
       "first_seen_utc": "2026-12-18T21:56:00+00:00"
+    },
+    {
+      "tokens": [
+        "capcom",
+        "faster",
+        "of",
+        "onimusha",
+        "sword",
+        "wants",
+        "way"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T22:20:43+00:00"
+    },
+    {
+      "tokens": [
+        "gateway",
+        "port",
+        "ray",
+        "tracing",
+        "unofficial"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-18T22:23:32+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "559cbde2afc586fb5d7a",
+      "title": "The Gateway Gets Unofficial PC Port With Ray Tracing",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/the-gateway-gets-unofficial-pc-port-with-ray-tracing/",
+      "summary": "A team of modders has released an unofficial PC port of The Gateway, which originally came out on PS2 in 2002. Now, what’s cool here is that the PC port comes with support for Ray Tracing, and it supports HD Texture Packs. So, let’s take a look at it. The PC port uses hybrid ray … Continue reading The Gateway Gets Unofficial PC Port With Ray Tracing →",
+      "published_utc": "2026-12-18T22:23:32+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "da8f8dcbd9ff3b990f0a",
+      "title": "Capcom Wants Faster Onimusha Releases After Way of the Sword",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/next-onimusha-wont-take-20-years-capcom/",
+      "summary": "Onimusha: Way of the Sword director Satoru Nihei and producer Akihito Kadowaki revealed they hope the next game won’t take 20 years.",
+      "published_utc": "2026-12-18T22:20:43+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "valve-rejects-third-party-demo-events-after-next-fest- честно",
       "title": "Valve запретила сторонние демо-фестивали в Steam после отмены Next Fest",
@@ -13399,27 +13285,11 @@
         "reposts": 29,
         "replies": 5
       }
-    },
-    {
-      "id": "5dd057feb50bae926f06",
-      "title": "Dispatch is finally getting uncensored on Nintendo Switch 1 and 2",
-      "source": "Bluesky: Shinobi602",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4vjtkndw22o",
-      "summary": "Dispatch is finally getting uncensored on Nintendo Switch 1 and 2\n\n➡️ www.reddit.com/r/DispatchAd...\n\n#Dispatch #NintendoSwitch #Switch2\n[Bluesky engagement: 23 likes, 1 reposts, 0 replies]",
-      "published_utc": "2026-12-17T22:31:15.119000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 23,
-        "reposts": 1,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"27c7070d01308a5a29ee0c131af65527\""
+      "etag": "\"65ffac677b348ec9daef39d8eaa50e9b\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"98cb6bdb2ffdc0dd67a7f97570e181a5\"",
@@ -13430,28 +13300,28 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 21:58:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 22:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
       "last_modified": "Fri, 18 Dec 2026 18:14:56 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"a0f5b10ab5d99539e9dd482fdb19d129\"",
-      "last_modified": "Fri, 18 Dec 2026 21:46:15 GMT"
+      "etag": "W/\"56f840322167e3522c2670b213824068\"",
+      "last_modified": "Fri, 18 Dec 2026 22:24:10 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"8f29f19a79914849a0b05cbd1bce87d2\""
+      "etag": "W/\"48adabe053129014270ed7ffdcc7ea67\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b25ad01-9f6\"",
-      "last_modified": "Fri, 18 Dec 2026 22:00:33 GMT"
+      "etag": "W/\"6b25b409-a47\"",
+      "last_modified": "Fri, 18 Dec 2026 22:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 21:57:35 GMT"
+      "last_modified": "Fri, 18 Dec 2026 22:29:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -13462,5 +13332,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-18T22:02:06.582899+00:00"
+  "updated_utc": "2026-12-18T22:32:00.218598+00:00"
 }
