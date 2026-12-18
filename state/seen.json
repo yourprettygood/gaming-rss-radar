@@ -1,5 +1,8 @@
 {
   "seen": {
+    "cd1f74f617d15f970d62": "2026-12-18T01:44:04.968000+00:00",
+    "bf8d9f165a02d960d85b": "2026-12-18T01:43:45+00:00",
+    "88999d97b955f15f37be": "2026-12-18T01:30:00+00:00",
     "d4bc81367bda9d67d26b": "2026-12-18T01:16:29.365000+00:00",
     "40dad0a5080c165ea507": "2026-12-18T01:16:16+00:00",
     "eecb2989132e49e29bb2": "2026-12-18T01:02:01.737000+00:00",
@@ -68,6 +71,7 @@
     "045359eb9a7ee0586f20": "2026-12-17T17:52:29+00:00",
     "ff7d1b4cc6685e2c6a04": "2026-12-17T17:51:31+00:00",
     "1b7067bb7d2ac0c88298": "2026-12-17T17:51:10+00:00",
+    "d731df8c5ad1fbcc54f7": "2026-12-17T17:50:52+00:00",
     "24b62302550c0a602798": "2026-12-17T17:50:36+00:00",
     "41b25124281b75b0e77d": "2026-12-17T17:48:48+00:00",
     "73d1e063941d5b76a0d2": "2026-12-17T17:48:38+00:00",
@@ -4519,35 +4523,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "fortress",
-        "released",
-        "team",
-        "update"
-      ],
-      "source": "Steam News",
-      "first_seen_utc": "2026-12-16T01:39:00+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "brings",
-        "holiday",
-        "holidays",
-        "level",
-        "on",
-        "only",
-        "peripherals",
-        "philippines",
-        "sale",
-        "savings",
-        "up"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-16T02:00:00+00:00"
-    },
     {
       "tokens": [
         "0",
@@ -11722,19 +11697,6 @@
     },
     {
       "tokens": [
-        "fun",
-        "goofy",
-        "jam",
-        "like",
-        "looks",
-        "mania",
-        "monster"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-16T02:00:00+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "dawn",
         "gold",
@@ -13506,9 +13468,72 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-18T01:16:16+00:00"
+    },
+    {
+      "tokens": [
+        "jam",
+        "mania",
+        "monster"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-16T14:37:14+00:00"
+    },
+    {
+      "tokens": [
+        "brand",
+        "completely",
+        "enthusiasm",
+        "fan",
+        "producer",
+        "random",
+        "rayman",
+        "smash",
+        "understands"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-18T01:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "danmaku",
+        "fighting",
+        "niku",
+        "project",
+        "touhou"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-18T01:43:45+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "cd1f74f617d15f970d62",
+      "title": "Touhou Project fighting game Touhou Niku Danmaku announced for PC www.gematsu.com/2026/12/touh...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4vumej4lc22",
+      "summary": "Touhou Project fighting game Touhou Niku Danmaku announced for PC www.gematsu.com/2026/12/touh...\n[Bluesky engagement: 16 likes, 9 reposts, 0 replies]",
+      "published_utc": "2026-12-18T01:44:04.968000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 16,
+        "reposts": 9,
+        "replies": 0
+      }
+    },
+    {
+      "id": "bf8d9f165a02d960d85b",
+      "title": "Touhou Project fighting game Touhou Niku Danmaku announced for PC",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/touhou-project-fighting-game-touhou-niku-danmaku-announced-for-pc",
+      "summary": "Areazero has announced Touhou Niku Danmaku, a fighting game featuring muscled-up versions of Touhou Project …\nSource",
+      "published_utc": "2026-12-18T01:43:45+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "d4bc81367bda9d67d26b",
       "title": "Bounty Sisters 2 announced www.gematsu.com/2026/12/boun...",
@@ -13600,18 +13625,6 @@
       "url": "https://www.youtube.com/watch?v=wT6HudEcSSI",
       "summary": "The ACE COMBAT 8: WINGS OF THEVE Demo is available now!\nTake your first steps into the skies of Strangereal and begin your fight for the fate of the FCU.\nGet ACE COMBAT 8: WINGS OF THEVE:\nStandard Edition:\nDeluxe Edition:\nThe Deluxe Edition of ACE COMBAT 8: WINGS OF THEVE includes:\nCustomizable Cosmetic Set\nPremium Ace Pass Plus Voucher\nSUBSCRIBE TO XBOX:",
       "published_utc": "2026-12-18T00:00:34+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "2a3a8b816ee6acc898fb",
-      "title": "Ace Combat 8: Wing of Theve - Demo Trailer | PS5 Games",
-      "source": "YouTube: PlayStation",
-      "url": "https://www.youtube.com/watch?v=RgVdTCcz6ME",
-      "summary": "The ACE COMBAT 8: WINGS OF THEVE Demo is available now!\nTake your first steps into the skies of Strangereal and begin your fight for the fate of the FCU.\nThe Deluxe Edition of ACE COMBAT 8: WINGS OF THEVE includes:\nCustomizable Cosmetic Set\nPremium Ace Pass Plus Voucher\n#ps5 #ps5games #acecombat8wingsoftheve",
-      "published_utc": "2026-12-18T00:00:30+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -14608,23 +14621,6 @@
         "reposts": 4,
         "replies": 0
       }
-    },
-    {
-      "id": "california-police-recover-200m-stolen-nvidia-chips",
-      "title": "Полиция Калифорнии нашла украденные чипы Nvidia на $200 млн",
-      "source": "Reddit: r/pcmasterrace",
-      "url": "https://www.reddit.com/r/pcmasterrace/comments/1ymqcnt/california_police_chase_uncovers_more_than_200m/",
-      "summary": "В ходе полицейской погони в Калифорнии были обнаружены трейлеры, груженные чипами Nvidia общей стоимостью около 200 миллионов долларов. Краденый товар был изъят после преследования, детали операции подтверждены крупными новостными агентствами.",
-      "published_utc": "2026-12-17T01:31:53.213461+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      },
-      "verification_ru": "✅ Подтверждено (NBC News, AP News, ABC7)"
     }
   ],
   "feed_cache": {
@@ -14640,11 +14636,11 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 01:26:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 02:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"66eb1dd4d66ddc428574d424849a9b13\"",
-      "last_modified": "Fri, 18 Dec 2026 01:16:16 GMT"
+      "etag": "\"d38a6e28d802d3f2853250aafd43fcbd\"",
+      "last_modified": "Fri, 18 Dec 2026 01:49:06 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"6598365575539722d6c9d3c86de239de\"",
@@ -14654,14 +14650,14 @@
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b248cb9-a81\"",
-      "last_modified": "Fri, 18 Dec 2026 01:30:33 GMT"
+      "etag": "W/\"6b2493c0-a7f\"",
+      "last_modified": "Fri, 18 Dec 2026 02:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 01:28:02 GMT"
+      "last_modified": "Fri, 18 Dec 2026 01:57:22 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14672,5 +14668,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T01:31:08.295167+00:00"
+  "updated_utc": "2026-12-18T02:01:21.078916+00:00"
 }
