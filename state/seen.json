@@ -1,5 +1,8 @@
 {
   "seen": {
+    "d77194ad4bbb81a4bf66": "2026-12-18T17:00:00+00:00",
+    "f6b07e1851abdfee6b07": "2026-12-18T16:52:20+00:00",
+    "1e3c00a28d7d60e285c8": "2026-12-18T16:40:52.862000+00:00",
     "b7b2794ecb51d0b92297": "2026-12-18T16:23:23+00:00",
     "efa27643d26bab5503f2": "2026-12-18T16:23:04+00:00",
     "c3f37688295decc3eac2": "2026-12-18T16:19:42+00:00",
@@ -4661,97 +4664,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "11",
-        "42",
-        "age",
-        "but",
-        "citizen",
-        "date",
-        "hide",
-        "it",
-        "later",
-        "off",
-        "spin",
-        "squadron"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-16T16:56:40+00:00"
-    },
-    {
-      "tokens": [
-        "22",
-        "ful",
-        "in",
-        "it",
-        "most",
-        "of",
-        "plunder",
-        "sea",
-        "season",
-        "thieves",
-        "time"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "amd",
-        "ces",
-        "devices",
-        "promises",
-        "surprises",
-        "teases"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-16T17:00:21+00:00"
-    },
-    {
-      "tokens": [
-        "an",
-        "but",
-        "enjoyable",
-        "layton",
-        "of",
-        "professor",
-        "puzzler",
-        "review",
-        "uneven",
-        "world"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "3",
-        "complete",
-        "rollercoaster",
-        "surprise",
-        "tycoon",
-        "upgrade"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "clair",
-        "concert",
-        "days",
-        "in",
-        "just",
-        "obscur",
-        "paris",
-        "sells",
-        "two"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-16T17:00:22+00:00"
-    },
     {
       "tokens": [
         "boss",
@@ -13350,9 +13262,108 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-18T16:23:23+00:00"
+    },
+    {
+      "tokens": [
+        "42",
+        "date",
+        "squadron"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-17T05:51:13+00:00"
+    },
+    {
+      "tokens": [
+        "75",
+        "avengers",
+        "beating",
+        "box",
+        "brand",
+        "breaks",
+        "day",
+        "doomsday",
+        "in",
+        "man",
+        "million",
+        "office"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-18T16:40:52.862000+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "amidst",
+        "backlash",
+        "crusader",
+        "developer",
+        "developers",
+        "fan",
+        "generative",
+        "interactive",
+        "introduces",
+        "kings",
+        "mandate"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-18T16:52:20+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "5",
+        "controller",
+        "fun",
+        "making",
+        "nano",
+        "of",
+        "ounces"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-18T17:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "d77194ad4bbb81a4bf66",
+      "title": "3.5 Ounces of Fun: The Making of the XBOX Nano Controller",
+      "source": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of/",
+      "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine . You can see the original article, and so much more, right here .\nIt’s not every day that the designer of a new piece of technology explains its appeal by telling you how… adorable people find it.\n“When we’ve shown models internally, the first thing people do when they pick it up is to hold it close to their chest and squeeze it,” Lead Designer",
+      "published_utc": "2026-12-18T17:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "f6b07e1851abdfee6b07",
+      "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
+      "summary": "Paradox Interactive - the studio behind strategy darlings like the Crusader Kings series - has reportedly introduced a generative AI mandate to its developers forcing its use for future work. This comes on the tails of fans discovering its hamfisted use in a recent DLC release.\nRead more",
+      "published_utc": "2026-12-18T16:52:20+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "1e3c00a28d7d60e285c8",
+      "title": "‘Avengers: Doomsday’ breaks box office record with $75 million in previews, beating ‘Spider-Man: Brand New Day’",
+      "source": "Bluesky: Shinobi602",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4xgpxpux22f",
+      "summary": "‘Avengers: Doomsday’ breaks box office record with $75 million in previews, beating ‘Spider-Man: Brand New Day’\n\n➡️ variety.com/2026/film/bo...\n\n#AvengersDoomsday\n[Bluesky engagement: 11 likes, 2 reposts, 1 replies]",
+      "published_utc": "2026-12-18T16:40:52.862000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 11,
+        "reposts": 2,
+        "replies": 1
+      }
+    },
     {
       "id": "fortnite-palworld-collab-canceled",
       "title": "Коллаб Fortnite и Palworld отменили сразу после запуска",
@@ -14398,47 +14409,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "3f715a86bea4b998ca08",
-      "title": "[Repost @dodgerollgames.bsky.social] Quick update before the end of the year, Gungeoneers.",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/dodgerollgames.bsky.social/post/3n4uwgpilxc2d",
-      "summary": "Quick update before the end of the year, Gungeoneers.\n\nWe’ve been heads down in the Gungeon and rest assured work is underway on Enter the Gungeon 2... and more!\n\nThe Dodge Roll team is excited to share more early next year.\nThanks for your support along the way.\n\nPraise Kaliber!\n[Bluesky engagement: 81 likes, 11 reposts, 2 replies]",
-      "published_utc": "2026-12-17T16:44:02.889000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 81,
-        "reposts": 11,
-        "replies": 2
-      }
-    },
-    {
-      "id": "gta-6-november-2026-us-spending-boost",
-      "title": "GTA 6 и ремейк Ocarina of Time подняли расходы на игры в США до $7.14 млрд в ноябре 2026 года",
-      "source": "Reddit: r/Games",
-      "url": "https://www.reddit.com/r/Games/comments/1yn3cgo/gta-6-and-ocarina_of_time_boost_us_video_game/",
-      "summary": "В ноябре 2026 года расходы на видеоигры в США выросли на 31% и достигли рекордных $7.14 млрд по данным Circana. GTA 6 стала крупнейшим релизом в истории США за первый месяц и лидером продаж на PS5 и Xbox Series, а ремейк The Legend of Zelda: Ocarina of Time обошел Donkey Kong Bananza на Nintendo Switch 2. Общие продажи консолей выросли на 56% до $1.1 млрд, причем Switch 2 лидирует по продажам с базой на 19% выше ориг",
-      "published_utc": "2026-12-17T16:32:30.447382+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": true,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (IGN, GameSpot, VGC, Eurogamer)"
-    },
-    {
-      "id": "amd-ryzen-ai-500-medusa-point-zen6-apu",
-      "title": "Утечка: 22-ядерный гибридный процессор AMD Medusa Point на архитектуре Zen 6 замечен в Geekbench",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/amd-ryzen-ai-500-medusa-point-22-core-zen6-apu-spotted-with-radeon-960m-graphics",
-      "summary": "Инженерный сэмпл 22-ядерного и 44-поточного процессора AMD Medusa Point (платформа MDS28) отметился в Geekbench с базовой частотой 2.4 ГГц и разгоном до 3.95 ГГц. Чип объединяет 10-ядерный APU и дополнительный 12-ядерный Zen6 CCD с суммарным объемом L3-кэша 64 МБ. В тестах он набрал 3,105 баллов в одноядерном и 21,277 баллов в многоядерном режимах, а графика Radeon 960M (RDNA 3.5) выдала 27,046 баллов в OpenCL.",
-      "published_utc": "2026-12-17T16:32:30.447382+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -14446,19 +14416,19 @@
       "etag": "\"27c7070d01308a5a29ee0c131af65527\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"5fa02f3465e7d38a8c89cc9d2b8343fd\"",
-      "last_modified": "Fri, 18 Dec 2026 15:23:34 GMT"
+      "etag": "W/\"fb317b25317531483e3236a786c77936\"",
+      "last_modified": "Fri, 18 Dec 2026 17:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"934256d4a76daca144ae0e1b07f2db5d\"",
       "last_modified": "Fri, 18 Dec 2026 15:01:16 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 16:28:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 16:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"0564806b65da27d4068682f0a67aaecc\"",
-      "last_modified": "Fri, 18 Dec 2026 16:04:57 GMT"
+      "etag": "\"91dcdc20b69b966f52178bb7412f9f9c\"",
+      "last_modified": "Fri, 18 Dec 2026 16:29:21 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"e96ff20fb0a7a11fd2a30ab6fa8db259\"",
@@ -14468,14 +14438,14 @@
       "etag": "W/\"8495044e94b223cdbb61a343532d03be\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b255fa9-a3e\"",
-      "last_modified": "Fri, 18 Dec 2026 16:30:33 GMT"
+      "etag": "W/\"6b2566b0-a3e\"",
+      "last_modified": "Fri, 18 Dec 2026 17:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Fri, 18 Dec 2026 16:09:50 GMT"
+      "last_modified": "Fri, 18 Dec 2026 16:52:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 16:30:50 GMT"
+      "last_modified": "Fri, 18 Dec 2026 17:01:09 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -14486,5 +14456,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T16:32:03.637271+00:00"
+  "updated_utc": "2026-12-18T17:01:48.722645+00:00"
 }
