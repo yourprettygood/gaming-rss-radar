@@ -1,5 +1,16 @@
 {
   "seen": {
+    "e90421cbbbe4039174b8": "2026-12-18T14:29:45+00:00",
+    "e42d4f8ea7cbe64bf8ac": "2026-12-18T14:20:31.242000+00:00",
+    "643985dff3b382c12d87": "2026-12-18T14:20:15+00:00",
+    "b21f10838953d93151c3": "2026-12-18T14:18:20+00:00",
+    "e1c8ce7e4a84e9fafac1": "2026-12-18T14:15:40.771000+00:00",
+    "b4555b5f973df9b68786": "2026-12-18T14:15:26+00:00",
+    "10d738c89f87aa07f6fb": "2026-12-18T14:15:00+00:00",
+    "135dc49d4f733bb28d6b": "2026-12-18T14:14:00+00:00",
+    "cc5c6d84e7dc63d4b9cd": "2026-12-18T14:10:14+00:00",
+    "13ed53ec79a1bc4531be": "2026-12-18T14:07:39.768000+00:00",
+    "a879fca575c381503063": "2026-12-18T14:07:16+00:00",
     "1483350731c46d32841f": "2026-12-18T14:06:27.321000+00:00",
     "307146aacdb011c89542": "2026-12-18T14:01:40+00:00",
     "63097bdb317819b497eb": "2026-12-18T13:56:49.694000+00:00",
@@ -3757,18 +3768,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "the-elder-scrolls-vi-seamless-loading-screens-creation-engine-3",
-      "summary": "TES6 aims for seamless loading with Creation Engine 3",
-      "source": "MP1st",
-      "sent_utc": "2026-12-15T14:31:56.895346+00:00"
-    },
-    {
-      "topic": "gta-6-leviathan-sea-monster-easter-egg",
-      "summary": "GTA 6 Leviathan sea monster Easter egg guide",
-      "source": "VGC",
-      "sent_utc": "2026-12-15T14:31:56.895346+00:00"
-    },
-    {
       "topic": "escape-from-tarkov-season-two-winter-update",
       "summary": "Escape from Tarkov season two winter update coming next week",
       "source": "Insider Gaming",
@@ -4591,6 +4590,14 @@
       "sent_utc": "2026-12-18T14:03:29.672053+00:00",
       "url": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
       "tier": "HOT"
+    },
+    {
+      "topic": "007-first-light-sequel-announced-io-interactive",
+      "summary": "IO Interactive and Amazon announce 007 First Light sequel",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-18T14:32:07.154670+00:00",
+      "url": "https://insider-gaming.com/007-first-light-sequel-confirmed-to-be-in-development/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4602,117 +4609,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "adventure",
-        "again",
-        "date",
-        "ever",
-        "stories"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-16T14:12:03+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "any",
-        "brings",
-        "dlss",
-        "dx12",
-        "mod",
-        "nvidia",
-        "reflex",
-        "supports",
-        "to"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-16T14:12:37+00:00"
-    },
-    {
-      "tokens": [
-        "crimson",
-        "desert",
-        "dev",
-        "dokev",
-        "life",
-        "like",
-        "looks",
-        "next",
-        "rule",
-        "to"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-16T14:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "18",
-        "crimson",
-        "curse",
-        "of",
-        "stag"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-16T14:17:00+00:00"
-    },
-    {
-      "tokens": [
-        "liquid",
-        "roster",
-        "team",
-        "valorant"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-16T14:20:11+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "40",
-        "50",
-        "brings",
-        "filter",
-        "frame",
-        "free",
-        "geforce",
-        "generation",
-        "gpus",
-        "hc",
-        "mpc"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-16T14:23:52+00:00"
-    },
-    {
-      "tokens": [
-        "geoff",
-        "he",
-        "it",
-        "keighley",
-        "knights",
-        "last",
-        "leaked",
-        "of",
-        "old",
-        "pulling",
-        "republic",
-        "star"
-      ],
-      "source": "Bluesky: Jason Schreier",
-      "first_seen_utc": "2026-12-16T14:28:00+00:00"
-    },
-    {
-      "tokens": [
-        "heaven",
-        "requirements",
-        "stranger",
-        "system",
-        "than"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-16T14:30:23+00:00"
-    },
     {
       "tokens": [
         "4",
@@ -5214,36 +5110,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-16T17:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "best",
-        "indie",
-        "of",
-        "on",
-        "some",
-        "what"
-      ],
-      "source": "Reddit: r/NintendoSwitch2",
-      "first_seen_utc": "2026-12-16T14:25:12+00:00"
-    },
-    {
-      "tokens": [
-        "jason",
-        "knights",
-        "leak",
-        "nearly",
-        "of",
-        "old",
-        "pulled",
-        "republic",
-        "schreier",
-        "star",
-        "wars"
-      ],
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "first_seen_utc": "2026-12-16T14:27:57+00:00"
     },
     {
       "tokens": [
@@ -13484,9 +13350,150 @@
       ],
       "source": "PlayStation Blog",
       "first_seen_utc": "2026-12-18T14:01:40+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "28",
+        "adds",
+        "adventure",
+        "again",
+        "ever",
+        "stories",
+        "version"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-17T17:50:52+00:00"
+    },
+    {
+      "tokens": [
+        "007",
+        "development",
+        "in",
+        "light"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-18T14:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "007",
+        "getting",
+        "is",
+        "light"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-18T14:20:15+00:00"
+    },
+    {
+      "tokens": [
+        "1010",
+        "6",
+        "gta",
+        "locations",
+        "mission",
+        "mural",
+        "secret",
+        "walkthrough"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-18T14:29:45+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "007-first-light-sequel-announced-io-interactive",
+      "title": "Сиквел 007 First Light официально находится в разработке",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/007-first-light-sequel-confirmed-to-be-in-development/",
+      "summary": "IO Interactive и Amazon MGM Studios официально объявили, что сиквел 007 First Light уже находится в разработке.",
+      "published_utc": "2026-12-18T14:32:07.154670+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Insider Gaming, GAMINGbible, TheGamer, Push Square)"
+    },
+    {
+      "id": "e90421cbbbe4039174b8",
+      "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/",
+      "summary": "How to start the 1010 Murals secret mission and find all murals in Grand Theft Auto 6…\nSource",
+      "published_utc": "2026-12-18T14:29:45+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "e42d4f8ea7cbe64bf8ac",
+      "title": "A sequel to hit game 007 First Light is in development by IO Interactive and Amazon MGM",
+      "source": "Bluesky: Shinobi602",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4x6uyadqc2f",
+      "summary": "A sequel to hit game 007 First Light is in development by IO Interactive and Amazon MGM \n\n➡️ ioi.dk/007firstligh...\n[Bluesky engagement: 32 likes, 3 reposts, 1 replies]",
+      "published_utc": "2026-12-18T14:20:31.242000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 32,
+        "reposts": 3,
+        "replies": 1
+      }
+    },
+    {
+      "id": "643985dff3b382c12d87",
+      "title": "007 First Light is officially getting a sequel",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/",
+      "summary": "IO Interactive and Amazon MGM confirm 007 First Light 2 is in development…\nSource",
+      "published_utc": "2026-12-18T14:20:15+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "e1c8ce7e4a84e9fafac1",
+      "title": "007 First Light sequel in development www.gematsu.com/2026/12/007-...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4x6md7toc2i",
+      "summary": "007 First Light sequel in development www.gematsu.com/2026/12/007-...\n[Bluesky engagement: 17 likes, 2 reposts, 0 replies]",
+      "published_utc": "2026-12-18T14:15:40.771000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 17,
+        "reposts": 2,
+        "replies": 0
+      }
+    },
+    {
+      "id": "b4555b5f973df9b68786",
+      "title": "007 First Light sequel in development",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/007-first-light-sequel-in-development",
+      "summary": "A sequel to 007 First Light is underway at IO Interactive, the developer announced in …\nSource",
+      "published_utc": "2026-12-18T14:15:26+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "10d738c89f87aa07f6fb",
+      "title": "007 First Light Sequel Announced, in Development Now",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/007-first-light-sequel-announced-in-development-now",
+      "summary": "\"The best is yet to come\".\nIO Interactive and Amazon MGM Studios have confirmed a sequel to 007 First Light is now officially in development.\nHaving sold over five million copies of the base game, the two companies jointly revealed the follow-up shall \"expand on everything players loved about Bond’s first adventure: a globe-trotting cinematic story, memorable characters, action set-pieces, gadgets, and creative appro",
+      "published_utc": "2026-12-18T14:15:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "gta-6-story-better-than-gta-5-ned-luke",
       "title": "Майкл из GTA 5: Сюжет GTA 6 на голову выше нашей игры",
@@ -14442,155 +14449,6 @@
         "reposts": 4,
         "replies": 0
       }
-    },
-    {
-      "id": "witcher-4-lady-gaga-villain-reveal",
-      "title": "Леди Гага — главный злодей The Witcher 4: персонажа Аурелию писали специально под неё",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/the-witcher-4-villain-designed-for-lady-gaga-rewritten-if-declined",
-      "summary": "CD Projekt Red подтвердили, что роль Аурелии, нильфгаардского губернатора Цинтры, создавалась эксклюзивно под Леди Гагу. Геймдиректор Себастьян Калемба заявил, что студия была готова полностью переписать персонажа, если бы певица отказалась от участия. Гага активно участвовала в проработке образа, предлагая идеи по «существу» внутри человеческой формы.",
-      "published_utc": "2026-12-17T14:32:02.481905+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (GamesRadar+, Variety, GamingBolt)"
-    },
-    {
-      "id": "until-dawn-2-gone-gold",
-      "title": "Until Dawn 2 ушла на золото: разработка завершена",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4uowawkkk2b",
-      "summary": "Студия Firesprite официально подтвердила, что разработка Until Dawn 2 завершена — игра ушла на золото. Это означает, что мастер-диск готов к тиражированию и переносов даты релиза не ожидается.",
-      "published_utc": "2026-12-17T14:32:02.481905+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 1,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "stranger-than-heaven-prologue-demo",
-      "title": "Демо-версия Stranger Than Heaven уже доступна на PS5 и Xbox Series",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series",
-      "summary": "RGG Studio выпустила «Prologue Demo» для игры Stranger Than Heaven. Игроки могут перенести прогресс в полную версию и получить эксклюзивное оружие «Бамбуковый бокуто». Демо позволяет опробовать уникальную боевую систему с раздельным управлением левой и правой сторонами тела героя Макото Дайто.",
-      "published_utc": "2026-12-17T14:32:02.481905+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "conscript-directors-cut-update",
-      "title": "Conscript: Director's Cut — масштабное бесплатное обновление уже в сети",
-      "source": "YouTube: PlayStation",
-      "url": "https://www.youtube.com/watch?v=e_M-PPGybSc",
-      "summary": "Обновление Director's Cut для Conscript доступно на PS4 и PS5. Апдейт включает новые уровни сложности, дополнительные предметы, достижения, а также улучшения качества жизни (QOL) и расширенные настройки доступности.",
-      "published_utc": "2026-12-17T14:32:02.481905+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "8eec9fdbb6cad152e73f",
-      "title": "STRANGER THAN HEAVEN 'Prologue Demo' now available for PS5, Xbox Series www.gematsu.com/2026/12/stra...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4uold7p5225",
-      "summary": "STRANGER THAN HEAVEN 'Prologue Demo' now available for PS5, Xbox Series www.gematsu.com/2026/12/stra...\n[Bluesky engagement: 6 likes, 1 reposts, 0 replies]",
-      "published_utc": "2026-12-17T14:23:27.853000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 6,
-        "reposts": 1,
-        "replies": 0
-      }
-    },
-    {
-      "id": "d3bef174f527ab273e93",
-      "title": "ArtPlay Presents - Episode 1 - Bloodstained: The Scarlet Engagement - Story and Characters (releasing 2027) www.youtube.com/watch?v=1fdS...",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4uo7ktk2c2g",
-      "summary": "ArtPlay Presents - Episode 1 - Bloodstained: The Scarlet Engagement - Story and Characters (releasing 2027) www.youtube.com/watch?v=1fdS...\n[Bluesky engagement: 50 likes, 9 reposts, 2 replies]",
-      "published_utc": "2026-12-17T14:16:53.189000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 50,
-        "reposts": 9,
-        "replies": 2
-      }
-    },
-    {
-      "id": "0e59084eff866ff6d850",
-      "title": "Bloodstained: The Scarlet Engagement 'ArtPlay Presents Episode 1: Story and Characters' video www.gematsu.com/2026/12/bloo...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4uo5b7u7k25",
-      "summary": "Bloodstained: The Scarlet Engagement 'ArtPlay Presents Episode 1: Story and Characters' video www.gematsu.com/2026/12/bloo...\n[Bluesky engagement: 6 likes, 3 reposts, 0 replies]",
-      "published_utc": "2026-12-17T14:15:36.009000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 6,
-        "reposts": 3,
-        "replies": 0
-      }
-    },
-    {
-      "id": "668402df1250fe4ea6dc",
-      "title": "Stranger Than Heaven Steam demo will be out at game launch on Jan 15",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4uo2ymubk2g",
-      "summary": "Stranger Than Heaven Steam demo will be out at game launch on Jan 15\n[Quoted @wario64.bsky.social]: STRANGER THAN HEAVEN Prologue Demo out:\nUS PSN store.playstation.com/en-us/produc...\nXbox www.xbox.com/en-us/games/...\n\nSave data carries to full version of the game and offers exclusive Bamboo Bokuto weapon in the full version of the game.\n[Bluesky engagement: 20 likes, 8 reposts, 2 replies]",
-      "published_utc": "2026-12-17T14:14:19.892000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 20,
-        "reposts": 8,
-        "replies": 2
-      }
-    },
-    {
-      "id": "1a5dac8ffb2fac21f476",
-      "title": "Stranger Than Heaven Single - Snoop Dogg, Tori Kelly, Satoshi Fujihara & ADO open.spotify.com/album/5UDCUG...",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4unt7su3s2g",
-      "summary": "Stranger Than Heaven Single - Snoop Dogg, Tori Kelly, Satoshi Fujihara & ADO open.spotify.com/album/5UDCUG...\n\nwww.youtube.com/watch?v=rq1S...\n[Bluesky engagement: 37 likes, 15 reposts, 1 replies]",
-      "published_utc": "2026-12-17T14:09:58.996000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 37,
-        "reposts": 15,
-        "replies": 1
-      }
-    },
-    {
-      "id": "b09e400618dcf3695ef5",
-      "title": "The Detectorist Guild launches February 25, 2027 www.gematsu.com/2026/12/the-...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4unrjgknc25",
-      "summary": "The Detectorist Guild launches February 25, 2027 www.gematsu.com/2026/12/the-...\n[Bluesky engagement: 6 likes, 1 reposts, 0 replies]",
-      "published_utc": "2026-12-17T14:09:01.967000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 6,
-        "reposts": 1,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -14606,28 +14464,28 @@
       "last_modified": "Fri, 18 Dec 2026 14:01:56 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 14:04:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 14:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"2a2fb9d0a09066f13a408b4af7bede36\"",
-      "last_modified": "Fri, 18 Dec 2026 13:56:02 GMT"
+      "etag": "\"27fd91bf36e4a869e8d68c0e833f5f52\"",
+      "last_modified": "Fri, 18 Dec 2026 14:22:42 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"6570b88809846dd0f9f8fd10b0ba271d\"",
-      "last_modified": "Fri, 18 Dec 2026 12:36:47 GMT"
+      "etag": "W/\"cf786d4082a1fe1d4ae8f5220edaea95\"",
+      "last_modified": "Fri, 18 Dec 2026 14:21:20 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"c10548d9e6faaed7b52b860bf725c78a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b253dad-adc\"",
-      "last_modified": "Fri, 18 Dec 2026 14:05:33 GMT"
+      "etag": "W/\"6b254389-a57\"",
+      "last_modified": "Fri, 18 Dec 2026 14:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 09:17:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 14:07:04 GMT"
+      "last_modified": "Fri, 18 Dec 2026 14:27:14 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"dc493751859d4b06b33baa0e0d0e6edf\"",
@@ -14638,5 +14496,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T14:07:54.055879+00:00"
+  "updated_utc": "2026-12-18T14:32:07.708672+00:00"
 }
