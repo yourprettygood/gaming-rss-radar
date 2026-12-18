@@ -1,5 +1,7 @@
 {
   "seen": {
+    "1a96fadbd34d86aed3a5": "2026-12-18T15:56:50+00:00",
+    "956a1c82ebbe8458fe85": "2026-12-18T15:30:00+00:00",
     "ded2a4a2e716608987be": "2026-12-18T15:28:38+00:00",
     "a3039cf9921970939bc9": "2026-12-18T15:20:18+00:00",
     "3b0452834fa1159054a3": "2026-12-18T15:18:34+00:00",
@@ -4633,6 +4635,14 @@
       "sent_utc": "2026-12-18T15:32:09.253061+00:00",
       "url": "https://www.dsogaming.com/news/pc-demo-released-for-ace-combat-8-wings-of-theve/",
       "tier": "HOT"
+    },
+    {
+      "topic": "zelda-movie-first-trailer-nintendo-direct-december",
+      "summary": "First Legend of Zelda live-action movie trailer coming soon",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-18T16:02:30.084311+00:00",
+      "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4644,71 +4654,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "cup",
-        "esports",
-        "joins",
-        "nations",
-        "rivals",
-        "roblox"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-16T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "beyond",
-        "bring",
-        "cards",
-        "cheerful",
-        "festive",
-        "holiday",
-        "ps",
-        "some",
-        "spirit",
-        "studios"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-16T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "almost",
-        "claims",
-        "geoff",
-        "keighley",
-        "kotor",
-        "pulled",
-        "star",
-        "wars"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-16T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "depth",
-        "rideshare",
-        "stimulation",
-        "stimulator"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-16T16:00:05+00:00"
-    },
-    {
-      "tokens": [
-        "20",
-        "become",
-        "detroit",
-        "human",
-        "million",
-        "sold",
-        "units"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-16T16:01:00+00:00"
-    },
     {
       "tokens": [
         "200",
@@ -5224,24 +5169,6 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-16T18:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "day",
-        "digital",
-        "every",
-        "gamepass",
-        "is",
-        "last",
-        "launched",
-        "moonlighter",
-        "on",
-        "one",
-        "other"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-16T15:49:39+00:00"
     },
     {
       "tokens": [
@@ -6262,14 +6189,6 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-16T22:00:11+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "injustice"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-16T15:56:43+00:00"
     },
     {
       "tokens": [
@@ -13401,9 +13320,99 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-18T15:28:38+00:00"
+    },
+    {
+      "tokens": [
+        "20",
+        "become",
+        "copies",
+        "detroit",
+        "dream",
+        "human",
+        "million",
+        "quantic",
+        "sold"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-16T16:19:20.513000+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "best",
+        "fighting",
+        "following",
+        "injustice",
+        "moments",
+        "of",
+        "players",
+        "reminiscing",
+        "wackiest"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-17T17:27:30+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "broadcast",
+        "injustice",
+        "teased"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-18T06:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "beat",
+        "calling",
+        "crusaders",
+        "em",
+        "fans",
+        "fun",
+        "like",
+        "looks",
+        "on",
+        "time",
+        "toxic",
+        "up"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-18T15:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "courtesy",
+        "dedicated",
+        "direct",
+        "finally",
+        "getting",
+        "legend",
+        "next",
+        "of",
+        "re",
+        "we",
+        "week",
+        "zelda"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-18T15:56:50+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "zelda-movie-first-trailer-nintendo-direct-december",
+      "title": "Первый взгляд на фильм по Zelda: Nintendo анонсировала специальный Direct",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
+      "summary": "Nintendo проведет тематический Direct 22 декабря в 20:00 по МСК, где покажут дебютный трейлер лайв-экшн фильма по The Legend of Zelda. Режиссером картины выступает Уэс Болл, съемки которой уже завершились в Новой Зеландии. Премьера фильма запланирована на 30 апреля 2027 года, при этом в трансляции не будет никакой информации об играх.",
+      "published_utc": "2026-12-18T16:02:30.084311+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "⚠️ Слух (1 источник)"
+    },
     {
       "id": "zelda-live-action-trailer-date",
       "title": "Слух: первый трейлер фильма по Zelda покажут до Рождества",
@@ -13450,6 +13459,18 @@
       "published_utc": "2026-12-18T15:32:09.253061+00:00",
       "tier": "HOT",
       "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "956a1c82ebbe8458fe85",
+      "title": "Calling All Beat 'Em Up Fans! Toxic Crusaders Looks Like a Fun Time on PS5",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/calling-all-beat-em-up-fans-toxic-crusaders-looks-like-a-fun-time-on-ps5",
+      "summary": "Finally coming on 1st April.\nFans of classic 90s beat-’em-ups won’t feel like an April Fool if they pick up Toxic Crusaders for the PS5 or PS4 on 1st April.\nThis game has been in development for what feels like an eternity, but it looks like it’ll be worth the wait. The visuals remind me a lot of all-time classics, like TMNT: Turtles in Time or The Simpsons Arcade Game .\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-18T15:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -14448,51 +14469,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "witcher-4-devs-on-gta-6-innovation",
-      "title": "Авторы The Witcher 4 в восторге от GTA VI: что ждать от новой игры?",
-      "source": "Bluesky: Jason Schreier",
-      "url": "https://bsky.app/profile/jasonschreier.bsky.social/post/3n4ur4ohqms25",
-      "summary": "Разработчики The Witcher 4 открыто признались, что вдохновляются GTA VI при создании своей новой RPG. Команда планирует внедрить инновации в геймплей и сделать исследование мира более естественным, однако Леди Гага в саундтреке игры не появится.",
-      "published_utc": "2026-12-17T15:32:19.161250+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 96,
-        "reposts": 8,
-        "replies": 6
-      }
-    },
-    {
-      "id": "amd-ces-2027-teaser-not-rdna-5",
-      "title": "AMD на CES 2027: RDNA 5 не будет, зато готовят апгрейд апскейлинга",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/amd-ces-2027-gaming-teaser-is-not-about-rdna-5-according-to-leaker",
-      "summary": "Инсайдер Kepler_L2 опроверг слухи о показе архитектуры RDNA 5 на CES 2027. Ожидается анонс процессоров Zen 6 (Medusa Point) и новой технологии Multi Frame Generation, которая может поддерживать до 8X генерации кадров на картах RDNA 4.",
-      "published_utc": "2026-12-17T15:32:19.161250+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "windows-11-secure-boot-block-update",
-      "title": "Windows 11 начнет блокировать обновления на старых сертификатах",
-      "source": "Reddit: r/pcmasterrace",
-      "url": "https://www.reddit.com/r/pcmasterrace/comments/1yn4sho/microsoft_confirms_itll_block_future_windows_11/",
-      "summary": "Microsoft подтвердила, что будущие версии Windows 11 (начиная с 27H2) будут блокировать установку на ПК без сертификата Windows UEFI CA 2023. Даже если ваш компьютер официально поддерживает ОС, отсутствие этого сертификата сделает невозможным обновление через ISO или установщик.",
-      "published_utc": "2026-12-17T15:32:19.161250+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 2.3
-      },
-      "verification_ru": "🔎 Первоисточник: Windows Latest"
     }
   ],
   "feed_cache": {
@@ -14508,7 +14484,7 @@
       "last_modified": "Fri, 18 Dec 2026 15:01:16 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 15:28:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 15:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"6160cfec4c4520d61ff9419e1784ad41\"",
@@ -14522,14 +14498,14 @@
       "etag": "W/\"e58b0369d838cbe7022b59070d46420d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b255198-a3e\"",
-      "last_modified": "Fri, 18 Dec 2026 15:30:32 GMT"
+      "etag": "W/\"6b2558a0-a3e\"",
+      "last_modified": "Fri, 18 Dec 2026 16:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Fri, 18 Dec 2026 15:03:10 GMT"
+      "last_modified": "Fri, 18 Dec 2026 15:56:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 15:31:01 GMT"
+      "last_modified": "Fri, 18 Dec 2026 16:01:27 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -14540,5 +14516,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T15:32:10.887151+00:00"
+  "updated_utc": "2026-12-18T16:02:30.649553+00:00"
 }
