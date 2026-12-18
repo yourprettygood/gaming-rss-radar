@@ -1,5 +1,6 @@
 {
   "seen": {
+    "635352f632a4aaffc229": "2026-12-18T05:00:39+00:00",
     "dc176ad502fd0bf3102d": "2026-12-18T04:25:00+00:00",
     "e1e87a30628e76261459": "2026-12-18T03:49:03.448000+00:00",
     "0f6fd02a9aed73dd4d81": "2026-12-18T03:48:53+00:00",
@@ -4531,30 +4532,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "available",
-        "bokura"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-16T05:05:00+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "7",
-        "abyss",
-        "best",
-        "genshin",
-        "guide",
-        "impact",
-        "spiral",
-        "strategy",
-        "teams"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-16T05:30:55+00:00"
-    },
     {
       "tokens": [
         "18",
@@ -13516,9 +13493,32 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-18T04:25:00+00:00"
+    },
+    {
+      "tokens": [
+        "aincrad",
+        "echoes",
+        "genesis",
+        "maidens",
+        "of"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-18T05:00:39+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "635352f632a4aaffc229",
+      "title": "Echoes of Aincrad - Genesis Maidens Launch Trailer | PS5 Games",
+      "source": "YouTube: PlayStation",
+      "url": "https://www.youtube.com/watch?v=eisPvunFG-g",
+      "summary": "A legend of a shrine maiden is leading you on a new adventure!\nJoin your new partner, Mito, on a quest in a new area on the first floor to unearth the mysteries of the Sacred Tree!\nEchoes of Aincrad - Genesis Maidens is now available!\n#ps5 #ps5games #echoesofaincrad",
+      "published_utc": "2026-12-18T05:00:39+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "dc176ad502fd0bf3102d",
       "title": "Nintendo Music Update Adds Two Mario Picross Albums, Here's Every Song Included",
@@ -14578,70 +14578,6 @@
         "velocity": 1.8
       },
       "verification_ru": "✅ Подтверждено (Gematsu, RPG Site)"
-    },
-    {
-      "id": "3c1b861bf3f3edfc7df5",
-      "title": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced www.gematsu.com/2026/12/the-...",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4tprfdiz22p",
-      "summary": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced www.gematsu.com/2026/12/the-...\n[Bluesky engagement: 94 likes, 25 reposts, 4 replies]",
-      "published_utc": "2026-12-17T05:12:05.415000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 94,
-        "reposts": 25,
-        "replies": 4
-      }
-    },
-    {
-      "id": "96a1b01a9e55a52c31ec",
-      "title": "The Legend of Heroes: Trails beyond the Horizon II announced for PS5, Switch 2, and PC (releasing 2027 in Japan) www.gematsu.com/2026/12/the",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4tphcoask2p",
-      "summary": "The Legend of Heroes: Trails beyond the Horizon II announced for PS5, Switch 2, and PC (releasing 2027 in Japan) www.gematsu.com/2026/12/the-...\n[Bluesky engagement: 67 likes, 24 reposts, 0 replies]",
-      "published_utc": "2026-12-17T05:06:27.081000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 67,
-        "reposts": 24,
-        "replies": 0
-      }
-    },
-    {
-      "id": "5fb6cd6578c92c1d5b86",
-      "title": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced www.gematsu.com/2026/12/the-...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4tpcz5bqs25",
-      "summary": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced www.gematsu.com/2026/12/the-...\n[Bluesky engagement: 52 likes, 32 reposts, 2 replies]",
-      "published_utc": "2026-12-17T05:04:02.870000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 52,
-        "reposts": 32,
-        "replies": 2
-      }
-    },
-    {
-      "id": "4be39620083208e0edab",
-      "title": "The Legend of Heroes: Trails beyond the Horizon II announced for PS5, Switch 2, and PC www.gematsu.com/2026/12/the-...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4tpcb6sfs25",
-      "summary": "The Legend of Heroes: Trails beyond the Horizon II announced for PS5, Switch 2, and PC www.gematsu.com/2026/12/the-...\n[Bluesky engagement: 29 likes, 23 reposts, 0 replies]",
-      "published_utc": "2026-12-17T05:03:37.752000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 29,
-        "reposts": 23,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -14657,7 +14593,7 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 04:58:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 05:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0598cb4acd9795d15f875433035f9fda\"",
@@ -14671,14 +14607,14 @@
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b24bdf0-a7f\"",
-      "last_modified": "Fri, 18 Dec 2026 05:00:32 GMT"
+      "etag": "W/\"6b24c4f8-a82\"",
+      "last_modified": "Fri, 18 Dec 2026 05:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 05:00:09 GMT"
+      "last_modified": "Fri, 18 Dec 2026 05:26:26 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14689,5 +14625,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T05:01:20.198946+00:00"
+  "updated_utc": "2026-12-18T05:31:18.972484+00:00"
 }
