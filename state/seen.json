@@ -1,5 +1,8 @@
 {
   "seen": {
+    "af8ed435622bcd62ec8b": "2026-12-18T06:28:45.515000+00:00",
+    "cc59020f16293b62f921": "2026-12-18T06:28:22+00:00",
+    "b5ce3ba293d76f206d74": "2026-12-18T06:00:00+00:00",
     "f1f10ba2a01800b7f4c8": "2026-12-18T05:51:04.503000+00:00",
     "7a2cfc4fc6236847e4fe": "2026-12-18T05:50:43+00:00",
     "635352f632a4aaffc229": "2026-12-18T05:00:39+00:00",
@@ -3706,12 +3709,6 @@
     "704e3dc57a6544429178": "2023-06-11T21:41:20+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "microsoft-removes-legacy-bios-support-windows-11",
-      "summary": "Microsoft removing legacy BIOS support in Windows 11 27H2",
-      "source": "Bluesky: Tom Warren",
-      "sent_utc": "2026-12-15T06:30:54.196626+00:00"
-    },
     {
       "topic": "saros-ps5-sales-500k-8-months",
       "summary": "PS5 exclusive Saros estimated to sell 556k copies in eight months",
@@ -13521,9 +13518,50 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-18T05:50:43+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "22",
+        "forgotten",
+        "in",
+        "japan",
+        "laby",
+        "rabi"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-18T06:28:22+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "af8ed435622bcd62ec8b",
+      "title": "Rabi x Laby: The Forgotten Story launches April 22, 2027 in Japan for Switch 2 www.gematsu.com/2026/12/rabi...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4wejfs3ac2i",
+      "summary": "Rabi x Laby: The Forgotten Story launches April 22, 2027 in Japan for Switch 2 www.gematsu.com/2026/12/rabi...\n[Bluesky engagement: 1 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-18T06:28:45.515000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 1,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
+    {
+      "id": "cc59020f16293b62f921",
+      "title": "Rabi x Laby: The Forgotten Story launches April 22, 2027 in Japan for Switch 2",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/rabi-x-laby-the-forgotten-story-launches-april-22-2027-in-japan-for-switch-2",
+      "summary": "Rabi x Laby: The Forgotten Story, the full-scale remake of all four games in the …\nSource",
+      "published_utc": "2026-12-18T06:28:22+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "f1f10ba2a01800b7f4c8",
       "title": "Persona 3 Reload shipments and digital sales top four million www.gematsu.com/2026/12/pers...",
@@ -13560,18 +13598,6 @@
       "summary": "A legend of a shrine maiden is leading you on a new adventure!\nJoin your new partner, Mito, on a quest in a new area on the first floor to unearth the mysteries of the Sacred Tree!\nEchoes of Aincrad - Genesis Maidens is now available!\n#ps5 #ps5games #echoesofaincrad",
       "published_utc": "2026-12-18T05:00:39+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "dc176ad502fd0bf3102d",
-      "title": "Nintendo Music Update Adds Two Mario Picross Albums, Here's Every Song Included",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
-      "summary": "\"Chisel away at these songs\".\nNintendo Music has added a lot of albums in 2026, but it's not done just yet. Today the app has been updated with the soundtracks from Mario's Super Picross (SNES) and Mario's Picross (Game Boy).\nBoth of these puzzle titles, developed by Ape and Jupiter, were released in 1995 and were composed by Toshiyuki Ueno. The SNES soundtrack comes loaded with 22 tracks and Game Boy album has 16 so",
-      "published_utc": "2026-12-18T04:25:00+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -14638,11 +14664,11 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 05:58:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 06:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"44a6c6d05350b9a33012b3e0e0b196c4\"",
-      "last_modified": "Fri, 18 Dec 2026 05:50:43 GMT"
+      "etag": "\"1fa34059a3658e221f7866750dafed24\"",
+      "last_modified": "Fri, 18 Dec 2026 06:28:22 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"f55379fdef50d68d7bd510245b866f55\"",
@@ -14652,14 +14678,14 @@
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b24cc00-a7f\"",
-      "last_modified": "Fri, 18 Dec 2026 06:00:32 GMT"
+      "etag": "W/\"6b24d308-a80\"",
+      "last_modified": "Fri, 18 Dec 2026 06:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 05:56:21 GMT"
+      "last_modified": "Fri, 18 Dec 2026 06:30:40 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14670,5 +14696,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T06:01:21.971339+00:00"
+  "updated_utc": "2026-12-18T06:31:11.217482+00:00"
 }
