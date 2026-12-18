@@ -1,5 +1,7 @@
 {
   "seen": {
+    "236382822c19684589b2": "2026-12-18T11:22:30+00:00",
+    "678cce0ab552f91a584a": "2026-12-18T11:22:14+00:00",
     "4b05357ecccedfeb294b": "2026-12-18T10:59:04+00:00",
     "348d5a2f660c0f96c937": "2026-12-18T10:48:54+00:00",
     "fd12e2ecd82882647df1": "2026-12-18T10:45:37+00:00",
@@ -3733,18 +3735,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "seagate-destroys-rare-cyberpunk-2077-ssd-rma",
-      "summary": "Seagate destroys rare Cyberpunk 2077 SSD during RMA",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-15T11:31:33.251528+00:00"
-    },
-    {
-      "topic": "epic-games-cco-gta-6-ai-features-comments",
-      "summary": "Epic Games CCO claims GTA 6 features within AI reach",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-15T11:31:33.251528+00:00"
-    },
-    {
       "topic": "fromsoftware-duskbloods-switch-2-emulator-pc-4k",
       "summary": "PC players run The Duskbloods Switch 2 test via emulators",
       "source": "DSOGaming",
@@ -4570,71 +4560,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "3070",
-        "comeback",
-        "expected",
-        "geforce",
-        "limited",
-        "rtx",
-        "than",
-        "ti"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-16T11:13:49+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "60fps",
-        "at",
-        "better",
-        "dawn",
-        "even",
-        "going",
-        "isn",
-        "it",
-        "least",
-        "on",
-        "pro"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-16T11:23:40+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "city",
-        "easter",
-        "egg",
-        "gta",
-        "retro",
-        "rewards",
-        "vice",
-        "walkthrough"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-16T11:30:02+00:00"
-    },
-    {
-      "tokens": [
-        "1047",
-        "avoids",
-        "closure",
-        "developer",
-        "funding",
-        "investors",
-        "lot",
-        "made",
-        "mistakes",
-        "of",
-        "original",
-        "securing"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-16T11:30:40+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -5557,22 +5482,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-16T17:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "ai",
-        "autonomy",
-        "edge",
-        "emerging",
-        "era",
-        "in",
-        "nvidia",
-        "of",
-        "pla",
-        "powers"
-      ],
-      "source": "Reddit: r/nvidia",
-      "first_seen_utc": "2026-12-16T11:05:15+00:00"
     },
     {
       "tokens": [
@@ -13507,9 +13416,66 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-18T10:59:04+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "chronicles",
+        "engine",
+        "fan",
+        "is",
+        "porting",
+        "to",
+        "unreal",
+        "xenoblade"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-18T11:22:14+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "choice",
+        "company",
+        "direction",
+        "generative",
+        "interactive",
+        "makes",
+        "mandating",
+        "not",
+        "paradox",
+        "personal",
+        "policy"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-18T11:22:30+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "236382822c19684589b2",
+      "title": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
+      "summary": "Paradox Interactive has reportedly made generative AI \"a company direction, not a personal choice\" with a new policy mandating its use among employees.\nRead more",
+      "published_utc": "2026-12-18T11:22:30+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "678cce0ab552f91a584a",
+      "title": "A Fan Is Porting Xenoblade Chronicles X to Unreal Engine 5 for PC",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/videotrailer-news/a-fan-is-porting-xenoblade-chronicles-x-to-unreal-engine-5-for-pc/",
+      "summary": "Last month, we informed you about the unofficial PC port of Xenoblade Chronicles X. That game came out on the Nintendo Switch, and by today’s standards, it looks quite dated. But PC gamers may be able to enjoy it with better graphics, as Reddit’s ‘FaintedDragon‘ is trying to port it to Unreal Engine 5. This … Continue reading A Fan Is Porting Xenoblade Chronicles X to Unreal Engine 5 for PC →",
+      "published_utc": "2026-12-18T11:22:14+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "gta-6-us-sales-record-breaking-launch",
       "title": "GTA VI — самый успешный запуск в истории США",
@@ -14572,54 +14538,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "gta-6-nsfw-real-dimez-song-lyrics",
-      "title": "Rockstar официально подтвердили самые пошлые тексты песен в GTA 6",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/gta-6-nsfw-real-dimez-song-out-now-true-lyrics-confirmed/",
-      "summary": "Rockstar Games выпустили трек «F*CK THESE HOES» от дуэта Real Dimez на стриминговых сервисах. Релиз официально подтвердил, что каноничной версией текста является наиболее откровенный вариант с упоминанием «booty hole» и «coochie», который можно выбрать в миссии «Dealer’s Choice».",
-      "published_utc": "2026-12-17T11:02:36.309029+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "fortnite-update-v44-10-winterfest-post-malone",
-      "title": "В Fortnite начался Winterfest 2026: Post Malone стал боссом",
-      "source": "MP1st",
-      "url": "https://mp1st.com/title-updates-and-patches/fortnite-update-v44-10-released-as-patch-1-000-242",
-      "summary": "Обновление v44.10 (Patch 1.000.242) добавило в игру событие Winterfest 2026, новые виды оружия, такие как арбалет Hailstorm, и босса Post Malone в локации Barrier Bay. Также в игру вернулись подарки, праздничный боевой автобус и новые спрайты с уникальными эффектами.",
-      "published_utc": "2026-12-17T11:02:36.309029+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "world-of-warcraft-forever-raids-nerfed",
-      "title": "Blizzard экстренно ослабили рейды в WoW: Forever из-за сложности",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
-      "summary": "Разработчики снизили здоровье и урон боссов в рейдах Barrow Deeps и Hyjal Summit на 10–40%. Решение принято после того, как лишь 1,3% из 2600 зафиксированных попыток смогли пройти гору Хиджал, а босс Onyxia получил нерф здоровья на 33%.",
-      "published_utc": "2026-12-17T11:02:36.309029+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "tekken-king-nike-sneaker-collab",
-      "title": "Nike выпускает кроссовки в стиле Кинга из Tekken",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/",
-      "summary": "Коллаборация Nike и Bandai Namco включает две пары Air Max 1, вдохновленные Кингом из Tekken 3 и Tekken 8. Модель в стиле Tekken 3 выполнена с «низкополигональным» логотипом и выйдет 18 декабря в США, Европе и Японии через приложение SNKRS.",
-      "published_utc": "2026-12-17T11:02:36.309029+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -14635,37 +14553,37 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 11:00:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 11:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"66ede324b0255d27e57e33ee3564800f\"",
       "last_modified": "Fri, 18 Dec 2026 07:09:39 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"fddc6ac1ba1e61203b30093c2eb08baa\"",
-      "last_modified": "Fri, 18 Dec 2026 10:55:24 GMT"
+      "etag": "W/\"bb8e82183b044483eeda629a4f83dc27\"",
+      "last_modified": "Fri, 18 Dec 2026 11:13:21 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"32d7acb17450e6986d7ab110716a0eaf\""
+      "etag": "W/\"124382eaa73b8608b9c14f2066169541\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b251250-b01\"",
-      "last_modified": "Fri, 18 Dec 2026 11:00:32 GMT"
+      "etag": "W/\"6b251958-aff\"",
+      "last_modified": "Fri, 18 Dec 2026 11:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 09:17:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 11:00:41 GMT"
+      "last_modified": "Fri, 18 Dec 2026 11:27:29 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"dc493751859d4b06b33baa0e0d0e6edf\"",
       "last_modified": "Fri, 18 Dec 2026 10:43:46 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
-      "last_modified": "Fri, 18 Dec 2026 09:22:40 GMT"
+      "last_modified": "Fri, 18 Dec 2026 11:22:30 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T11:01:38.138254+00:00"
+  "updated_utc": "2026-12-18T11:31:35.811379+00:00"
 }
