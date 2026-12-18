@@ -1,5 +1,8 @@
 {
   "seen": {
+    "bd504de64b888f43d244": "2026-12-18T13:30:00+00:00",
+    "e3c82b692fbaf4723499": "2026-12-18T13:01:49+00:00",
+    "b6a5973a88ccf12f3108": "2026-12-18T13:00:00+00:00",
     "4b2f8e44c29a0ac5fcc4": "2026-12-18T12:59:34+00:00",
     "5fd8fb224672539f96e5": "2026-12-18T12:29:23+00:00",
     "78935f98124bfe448ca3": "2026-12-18T12:04:56+00:00",
@@ -4567,6 +4570,14 @@
       "sent_utc": "2026-12-18T12:31:51.781809+00:00",
       "url": "https://videocardz.com/newz/steam-no-longer-requires-gamers-to-go-online-before-going-offline",
       "tier": "HOT"
+    },
+    {
+      "topic": "cdpr-witcher-4-natural-side-content-exploration",
+      "summary": "CDPR has a dedicated team for Witcher 4 side content",
+      "source": "Push Square",
+      "sent_utc": "2026-12-18T13:31:31.844408+00:00",
+      "url": "https://www.pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4578,61 +4589,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "0",
-        "2",
-        "4",
-        "benchmarking",
-        "brings",
-        "browsers",
-        "gpuscore",
-        "to",
-        "web",
-        "webgl",
-        "webgpu"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-16T13:16:02+00:00"
-    },
-    {
-      "tokens": [
-        "9",
-        "rideshare",
-        "stimulator"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-16T13:21:00+00:00"
-    },
-    {
-      "tokens": [
-        "clone",
-        "eshop",
-        "guidelines",
-        "is",
-        "prevent",
-        "slop",
-        "to",
-        "toughening"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-16T13:23:28+00:00"
-    },
-    {
-      "tokens": [
-        "by",
-        "decisions",
-        "domain",
-        "good",
-        "marred",
-        "puzzling",
-        "queen",
-        "reign",
-        "review"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-16T13:30:00+00:00"
-    },
     {
       "tokens": [
         "arts",
@@ -13474,9 +13430,91 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-18T12:59:34+00:00"
+    },
+    {
+      "tokens": [
+        "250",
+        "another",
+        "brings",
+        "fixes",
+        "legends",
+        "notes",
+        "patch",
+        "rayman",
+        "retold",
+        "second",
+        "update"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-18T13:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "blog",
+        "of",
+        "ps",
+        "winners",
+        "year"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-18T13:01:49+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "an",
+        "cd",
+        "content",
+        "dedicated",
+        "entire",
+        "projekt",
+        "red",
+        "side",
+        "team",
+        "to",
+        "witcher"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-18T13:30:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "cdpr-witcher-4-natural-side-content-exploration",
+      "title": "В CDPR создали отдельную команду для побочек в The Witcher 4",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content",
+      "summary": "Наративный директор Филипп Вебер и геймдиректор Себастьян Калемба рассказали Bloomberg, что в CD Projekt Red появилась целая команда, сфокусированная исключительно на дополнительном контенте для The Witcher 4. Разработчики вдохновляются подходом Red Dead Redemption 2 и GTA 6, поощряя игроков исследовать мир без быстрого перемещения. Вебер намекнул, что знаковые вопросы с карты «Ведьмака 3» могут убрать по умолчанию р",
+      "published_utc": "2026-12-18T13:31:31.844408+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "e3c82b692fbaf4723499",
+      "title": "PS Blog Game of the Year 2026: The Winners",
+      "source": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/",
+      "summary": "The PlayStation Blog Game of the Year awards celebrate the PlayStation titles and creatives that helped define our collective gaming year. When polls opened December 1 and the nominees across the awards’ 19 categories were revealed, it was up to you, the player, to cast your vote and shape who would be earning the top nods in 2026’s shortlisted selection.\nAnd what a 12 months it has been: the return of big names, all",
+      "published_utc": "2026-12-18T13:01:49+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "b6a5973a88ccf12f3108",
+      "title": "Rayman Legends Retold's Second Update Brings Another 250+ Fixes, Here Are The Patch Notes",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/rayman-legends-retolds-second-update-brings-another-250plus-fixes-here-are-the-patch-notes",
+      "summary": "All hands on deck.\nIt hasn't even been two weeks, but Rayman Legends Retold is already getting a second patch.\nSqueaking in the update before the Holiday season, Ubisoft reconfirmed that Rayman \"will continue to be around in 2027\".\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-18T13:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "4b2f8e44c29a0ac5fcc4",
       "title": "Fanatical’s Winter Sale has just added even more discounts, including nearly 40% off Star Wars Galactic Racer",
@@ -14536,36 +14574,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "the-witcher-4-iorveth-key-character",
-      "title": "Йорвет возвращается! Культовый эльф станет ключевым героем The Witcher 4",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
-      "summary": "Геймдиректор Себастьян Калемба подтвердил, что Йорвет вернется в The Witcher 4 как важный персонаж. По сюжету он будет конфликтовать с правительницей Цинтры Ореллией, пытаясь вернуть эльфийские земли. Релиз игры запланирован на 2028 год для PC, PS5 и Xbox Series X/S.",
-      "published_utc": "2026-12-17T13:03:04.034999+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Eurogamer)"
-    },
-    {
-      "id": "neowiz-lies-of-p-miracles-of-o-trademark",
-      "title": "Neowiz готовит сиквел Lies of P? Зарегистрирован новый товарный знак",
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1yn221l/neowiz_lies_of_p_trademarks_miracles_of_o/",
-      "summary": "Компания Neowiz подала заявку на регистрацию товарного знака «Miracles of O» 14 декабря 2026 года. Ранее, в сентябре 2026 года, студия уже регистрировала бренд «Wonders of O», что может указывать на активную разработку продолжения Lies of P.",
-      "published_utc": "2026-12-17T13:03:04.034999+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 4.0
-      },
-      "verification_ru": "🔎 Первоисточник: Inven Global"
     }
   ],
   "feed_cache": {
@@ -14577,11 +14585,11 @@
       "last_modified": "Thu, 17 Dec 2026 22:05:50 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"6f878a2827af564bae360347d50d3a06\"",
-      "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
+      "etag": "\"374829e6c33d8ee62b9423ec22c03bd0\"",
+      "last_modified": "Fri, 18 Dec 2026 13:02:15 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 12:58:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 13:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"66ede324b0255d27e57e33ee3564800f\"",
@@ -14595,14 +14603,14 @@
       "etag": "W/\"c10548d9e6faaed7b52b860bf725c78a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b252e71-ace\"",
-      "last_modified": "Fri, 18 Dec 2026 13:00:33 GMT"
+      "etag": "W/\"6b253578-ace\"",
+      "last_modified": "Fri, 18 Dec 2026 13:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 09:17:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 12:58:03 GMT"
+      "last_modified": "Fri, 18 Dec 2026 13:31:00 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"dc493751859d4b06b33baa0e0d0e6edf\"",
@@ -14613,5 +14621,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T13:01:54.960173+00:00"
+  "updated_utc": "2026-12-18T13:31:32.381736+00:00"
 }
