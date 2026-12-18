@@ -1,5 +1,6 @@
 {
   "seen": {
+    "55539c1513b65c62dcbd": "2026-12-18T07:43:23+00:00",
     "9cdc32585f85a45d5d6d": "2026-12-18T07:06:07.958000+00:00",
     "cd00f1a5a813162dd5ea": "2026-12-18T06:57:10+00:00",
     "af8ed435622bcd62ec8b": "2026-12-18T06:28:45.515000+00:00",
@@ -4536,34 +4537,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "18",
-        "iron",
-        "saga",
-        "vs"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-16T07:31:38+00:00"
-    },
-    {
-      "tokens": [
-        "500",
-        "amd",
-        "geekom",
-        "lpcamm2",
-        "medusa",
-        "memory",
-        "mini",
-        "point",
-        "ryzen",
-        "to",
-        "unveil",
-        "zen6"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-16T07:58:40+00:00"
-    },
-    {
-      "tokens": [
         "900",
         "appears",
         "but",
@@ -4929,16 +4902,6 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-16T12:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "darkest",
-        "days",
-        "dead"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-16T08:00:18+00:00"
     },
     {
       "tokens": [
@@ -5781,19 +5744,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-16T17:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "280",
-        "marketplace",
-        "on",
-        "one",
-        "scored",
-        "still",
-        "surprised"
-      ],
-      "source": "Reddit: r/NintendoSwitch2",
-      "first_seen_utc": "2026-12-16T08:00:50+00:00"
     },
     {
       "tokens": [
@@ -7204,21 +7154,6 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-16T22:00:11+00:00"
-    },
-    {
-      "tokens": [
-        "be",
-        "cross",
-        "of",
-        "progression",
-        "save",
-        "survivors",
-        "to",
-        "vampire",
-        "version"
-      ],
-      "source": "Reddit: r/PS5",
-      "first_seen_utc": "2026-12-16T07:38:13+00:00"
     },
     {
       "tokens": [
@@ -13551,9 +13486,35 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-18T06:57:10+00:00"
+    },
+    {
+      "tokens": [
+        "anchor",
+        "fortnite",
+        "how",
+        "in",
+        "infinite",
+        "them",
+        "to",
+        "use"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T07:43:23+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "55539c1513b65c62dcbd",
+      "title": "How to Get Infinite Anchor in Fortnite & How to Use Them",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/infinite-anchor-fortnite/",
+      "summary": "Infinite Anchor is a rare and important resource for preserving your Infinite streaks in Fortnite. Here's how you can get them for free.",
+      "published_utc": "2026-12-18T07:43:23+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "cd00f1a5a813162dd5ea",
       "title": "How to Link MyDisney Account With Fortnite for the Free Park Day Peely Skin",
@@ -13657,18 +13618,6 @@
       "url": "https://www.gematsu.com/2026/12/konosuba-gods-blessing-on-this-wonderful-world-prosperity-to-this-beloved-town-launches-february-28-2027-in-japan",
       "summary": "Free-to-play “trouble-life RPG” KONOSUBA – God’s Blessing on This Wonderful World! Prosperity to This Beloved …\nSource",
       "published_utc": "2026-12-18T03:48:53+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "a089264c1812b257f5d7",
-      "title": "Vindictus: Defying Fate - Open Beta Test Trailer | PS5 Games",
-      "source": "YouTube: PlayStation",
-      "url": "https://www.youtube.com/watch?v=1vq8MpMoGoo",
-      "summary": "The Open Beta Test begins January 6, 2027 (PST) on PS5.\nJoin the Kalbram Mercenaries and face the colossal foes of Taranúil for yourself. See you on the battlefield.\nJoin the Beta: January 6th - 13th, 2027 (PST)*Includes a 2-day technical test (January 12th - 13th)\n#ps5 #ps5games #vindictusdefyingfate\nRated Mature",
-      "published_utc": "2026-12-18T03:00:32+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -14679,28 +14628,28 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 07:28:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 08:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"66ede324b0255d27e57e33ee3564800f\"",
       "last_modified": "Fri, 18 Dec 2026 07:09:39 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"c3d03f60f96666ffae1c9bc942fbd3b6\"",
-      "last_modified": "Fri, 18 Dec 2026 07:25:29 GMT"
+      "etag": "W/\"b028293960144a36147323fc35c9e03c\"",
+      "last_modified": "Fri, 18 Dec 2026 07:46:27 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b24e118-a82\"",
-      "last_modified": "Fri, 18 Dec 2026 07:30:32 GMT"
+      "etag": "W/\"6b24e820-a7f\"",
+      "last_modified": "Fri, 18 Dec 2026 08:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 07:30:54 GMT"
+      "last_modified": "Fri, 18 Dec 2026 07:57:40 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14711,5 +14660,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T07:31:08.270418+00:00"
+  "updated_utc": "2026-12-18T08:01:55.422399+00:00"
 }
