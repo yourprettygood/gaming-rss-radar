@@ -1,5 +1,8 @@
 {
   "seen": {
+    "ecc6fa4dc2f9232c1748": "2026-12-18T00:03:41+00:00",
+    "26bc7f19bbc158b95802": "2026-12-18T00:00:34+00:00",
+    "2a3a8b816ee6acc898fb": "2026-12-18T00:00:30+00:00",
     "d9370a1421b32455b7f2": "2026-12-17T23:09:50+00:00",
     "eafd363a4b9fd30558db": "2026-12-17T22:36:43+00:00",
     "a63b3fb9f2fc0d48fa56": "2026-12-17T22:34:46.598000+00:00",
@@ -4516,33 +4519,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "22338",
-        "github",
-        "merge",
-        "pull",
-        "request",
-        "updates"
-      ],
-      "source": "GitHub DMCA",
-      "first_seen_utc": "2026-12-16T00:09:42+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "40hz",
-        "adds",
-        "docked",
-        "mode",
-        "support",
-        "update",
-        "vrr",
-        "warframe"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-16T00:30:00+00:00"
-    },
     {
       "tokens": [
         "1",
@@ -13550,9 +13526,68 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-17T23:09:50+00:00"
+    },
+    {
+      "tokens": [
+        "8",
+        "ace",
+        "combat",
+        "demo",
+        "of",
+        "theve",
+        "wing"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-18T00:00:30+00:00"
+    },
+    {
+      "tokens": [
+        "foretold",
+        "grail",
+        "king",
+        "tainted"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-18T00:03:41+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ecc6fa4dc2f9232c1748",
+      "title": "Tainted Grail A King Foretold Announcement Trailer",
+      "source": "YouTube: Xbox",
+      "url": "https://www.youtube.com/watch?v=gvpnmX__jEQ",
+      "summary": "Tainted Grail: A King Foretold is the final Tainted Grail adventure, a standalone dark fantasy open-world RPG coming in Q2 2027 to XBOX Series X|S and PC. Explore Tuathan, the homeland of the immortal Foredwellers, at your own pace, shape your character with almost limitless freedom and uncover a brand-new story with no one holding your hand. Wishlist now on XBOX!\nSUBSCRIBE TO XBOX:",
+      "published_utc": "2026-12-18T00:03:41+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "26bc7f19bbc158b95802",
+      "title": "ACE COMBAT 8: WINGS OF THEVE | Demo Trailer",
+      "source": "YouTube: Xbox",
+      "url": "https://www.youtube.com/watch?v=wT6HudEcSSI",
+      "summary": "The ACE COMBAT 8: WINGS OF THEVE Demo is available now!\nTake your first steps into the skies of Strangereal and begin your fight for the fate of the FCU.\nGet ACE COMBAT 8: WINGS OF THEVE:\nStandard Edition:\nDeluxe Edition:\nThe Deluxe Edition of ACE COMBAT 8: WINGS OF THEVE includes:\nCustomizable Cosmetic Set\nPremium Ace Pass Plus Voucher\nSUBSCRIBE TO XBOX:",
+      "published_utc": "2026-12-18T00:00:34+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "2a3a8b816ee6acc898fb",
+      "title": "Ace Combat 8: Wing of Theve - Demo Trailer | PS5 Games",
+      "source": "YouTube: PlayStation",
+      "url": "https://www.youtube.com/watch?v=RgVdTCcz6ME",
+      "summary": "The ACE COMBAT 8: WINGS OF THEVE Demo is available now!\nTake your first steps into the skies of Strangereal and begin your fight for the fate of the FCU.\nThe Deluxe Edition of ACE COMBAT 8: WINGS OF THEVE includes:\nCustomizable Cosmetic Set\nPremium Ace Pass Plus Voucher\n#ps5 #ps5games #acecombat8wingsoftheve",
+      "published_utc": "2026-12-18T00:00:30+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "d9370a1421b32455b7f2",
       "title": "Dwayne Johnson Would ‘Run Towards’ a GTA Movie Role",
@@ -13699,18 +13734,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: Insider Gaming"
-    },
-    {
-      "id": "08ad755e90df1e0fc950",
-      "title": "PBA Pro Bowling 2027 is Here – These are the Biggest Changes Since 2026",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/17/pba-pro-bowling-2027-is-here/",
-      "summary": "Summary Out now on XBOX Series X|S and Windows. Learn about new features in the game in the updated version. New career mode, new pros, new venues, and more.\nIf you’ve been chasing strikes in PBA Pro Bowling 2026 since it was released with XBOX Game Pass last summer, you won’t want to miss out on PBA Pro Bowling 2027 . The new game feels completely different from last year’s edition in the best way. This year’s game ",
-      "published_utc": "2026-12-17T21:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "outlast-live-action-film-neon",
@@ -14652,7 +14675,7 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 00:00:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 00:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ff99044cdc20a1e7ceedc242de3a79c0\"",
@@ -14666,14 +14689,14 @@
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2477a2-a80\"",
-      "last_modified": "Fri, 18 Dec 2026 00:00:34 GMT"
+      "etag": "W/\"6b247ea8-a7f\"",
+      "last_modified": "Fri, 18 Dec 2026 00:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 00:00:33 GMT"
+      "last_modified": "Fri, 18 Dec 2026 00:30:53 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14684,5 +14707,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T00:01:48.886571+00:00"
+  "updated_utc": "2026-12-18T00:31:11.076905+00:00"
 }
