@@ -1,5 +1,6 @@
 {
   "seen": {
+    "1a1bfe9e5fa82d28e5ef": "2026-12-18T02:42:38.432000+00:00",
     "938eac77a67f0fed62eb": "2026-12-18T02:26:32.054000+00:00",
     "c67cba3c2a634cafc2f6": "2026-12-18T02:00:00+00:00",
     "cd1f74f617d15f970d62": "2026-12-18T01:44:04.968000+00:00",
@@ -4525,20 +4526,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "3",
-        "7",
-        "genshin",
-        "impact",
-        "loves",
-        "she",
-        "version",
-        "world"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-16T03:00:23+00:00"
-    },
     {
       "tokens": [
         "another",
@@ -13475,9 +13462,35 @@
       ],
       "source": "Bluesky: Shinobi602",
       "first_seen_utc": "2026-12-16T04:15:32.715000+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "flip",
+        "pocket",
+        "retroid"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-18T02:42:38.432000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "1a1bfe9e5fa82d28e5ef",
+      "title": "Retroid Pocket Flip 3 announced",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4vxv37hss2w",
+      "summary": "Retroid Pocket Flip 3 announced\n[Bluesky engagement: 50 likes, 4 reposts, 6 replies]",
+      "published_utc": "2026-12-18T02:42:38.432000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 50,
+        "reposts": 4,
+        "replies": 6
+      }
+    },
     {
       "id": "938eac77a67f0fed62eb",
       "title": "Famitsu Sales: 12/7/26 - 12/13/26 has been updated with software sales rankings 11 to 30 www.gematsu.com/2026/12/fami...",
@@ -13589,18 +13602,6 @@
       "url": "https://www.gematsu.com/2026/12/ace-combat-8-wings-of-theve-demo-now-available",
       "summary": "A demo for Ace Combat 8: Wings of Theve is now available for PlayStation 5…\nSource",
       "published_utc": "2026-12-18T00:45:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "ecc6fa4dc2f9232c1748",
-      "title": "Tainted Grail A King Foretold Announcement Trailer",
-      "source": "YouTube: Xbox",
-      "url": "https://www.youtube.com/watch?v=gvpnmX__jEQ",
-      "summary": "Tainted Grail: A King Foretold is the final Tainted Grail adventure, a standalone dark fantasy open-world RPG coming in Q2 2027 to XBOX Series X|S and PC. Explore Tuathan, the homeland of the immortal Foredwellers, at your own pace, shape your character with almost limitless freedom and uncover a brand-new story with no one holding your hand. Wishlist now on XBOX!\nSUBSCRIBE TO XBOX:",
-      "published_utc": "2026-12-18T00:03:41+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -14612,11 +14613,11 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 02:28:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 02:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"2f44b7e9444de1970c9dcf00ffb21938\"",
-      "last_modified": "Fri, 18 Dec 2026 02:28:55 GMT"
+      "etag": "\"439db4a1794c85e097d93885762e4a26\"",
+      "last_modified": "Fri, 18 Dec 2026 02:50:21 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"6598365575539722d6c9d3c86de239de\"",
@@ -14626,14 +14627,14 @@
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b249ac8-a82\"",
-      "last_modified": "Fri, 18 Dec 2026 02:30:32 GMT"
+      "etag": "W/\"6b24a1d0-a7f\"",
+      "last_modified": "Fri, 18 Dec 2026 03:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 02:31:11 GMT"
+      "last_modified": "Fri, 18 Dec 2026 02:59:13 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14644,5 +14645,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T02:31:23.525073+00:00"
+  "updated_utc": "2026-12-18T03:01:22.573701+00:00"
 }
