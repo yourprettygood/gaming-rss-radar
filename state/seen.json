@@ -1,5 +1,9 @@
 {
   "seen": {
+    "4b05357ecccedfeb294b": "2026-12-18T10:59:04+00:00",
+    "348d5a2f660c0f96c937": "2026-12-18T10:48:54+00:00",
+    "fd12e2ecd82882647df1": "2026-12-18T10:45:37+00:00",
+    "43827aa79e943d96474e": "2026-12-18T10:43:44+00:00",
     "e42b56b601922acf92eb": "2026-12-18T10:23:36+00:00",
     "94e86105bdd535dd184a": "2026-12-18T10:21:25+00:00",
     "02cf767289d4c9c23676": "2026-12-18T10:20:28.384000+00:00",
@@ -4547,6 +4551,14 @@
       "sent_utc": "2026-12-18T10:32:01.110530+00:00",
       "url": "https://insider-gaming.com/atomic-heart-the-cube-previews-promising-pve-shooter/",
       "tier": "HOT"
+    },
+    {
+      "topic": "gta-6-us-sales-record-breaking-launch",
+      "summary": "GTA VI sets all-time US sales records",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-18T11:01:37.403815+00:00",
+      "url": "https://rockstarintel.com/gta-vi-breaks-all-time-sales-records-and-surges-console-sales/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4558,69 +4570,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "galaxy",
-        "guardians",
-        "improves",
-        "notes",
-        "of",
-        "patch",
-        "performance",
-        "update"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-16T10:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "ever",
-        "festive",
-        "gray",
-        "in",
-        "jingle",
-        "operation",
-        "shells",
-        "update",
-        "warfare",
-        "zone"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-16T10:53:48+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "4",
-        "cfo",
-        "come",
-        "reach",
-        "studio",
-        "to",
-        "wants",
-        "wide",
-        "witcher"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-16T10:55:25+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "audacity",
-        "coin",
-        "dacity",
-        "gta",
-        "maximum",
-        "profit",
-        "sell",
-        "to",
-        "when"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-16T11:00:22+00:00"
-    },
     {
       "tokens": [
         "3070",
@@ -13496,9 +13445,120 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-18T10:23:36+00:00"
+    },
+    {
+      "tokens": [
+        "breaks",
+        "console",
+        "gta",
+        "records",
+        "sales",
+        "surges",
+        "time",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-18T10:43:44+00:00"
+    },
+    {
+      "tokens": [
+        "3070",
+        "3080",
+        "geforce",
+        "gpu",
+        "repurposed",
+        "returns",
+        "rtx",
+        "ti",
+        "uses"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-18T10:45:37+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "400",
+        "9070",
+        "backplates",
+        "devil",
+        "powercolor",
+        "radeon",
+        "reactive",
+        "red",
+        "relics",
+        "rx",
+        "uv"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-18T10:48:54+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "based",
+        "classic",
+        "fallout",
+        "isometric",
+        "mod",
+        "rpg",
+        "turn",
+        "turns"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-18T10:59:04+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-us-sales-record-breaking-launch",
+      "title": "GTA VI — самый успешный запуск в истории США",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/gta-vi-breaks-all-time-sales-records-and-surges-console-sales/",
+      "summary": "GTA VI официально стала игрой с крупнейшим запуском в истории США по объему продаж в долларах. Релиз игры и ремейка Zelda привели к росту расходов на видеоигры в США на 31% (до рекордных $7,14 млрд), а продажи консолей подскочили более чем на 50% год к году. По данным Circana, игра также заняла первое место по выручке и количеству активных пользователей на консолях в США, Великобритании, Германии, Франции, Испании и ",
+      "published_utc": "2026-12-18T11:01:37.403815+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (BBC, Deadline, Notebookcheck)"
+    },
+    {
+      "id": "4b05357ecccedfeb294b",
+      "title": "This Mod Turns Fallout 3 Into a Classic Isometric Turn-Based RPG",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/this-mod-turns-fallout-3-into-a-classic-isometric-turn-based-rpg/",
+      "summary": "Fallout 3 was the first Fallout game that had a first-person perspective. This rubbed a lot of Fallout 1 and 2 fans the wrong way. But now, a new mod has been released that turns it into a classic isometric, turn-based RPG. The new camera gives you a view from above, much like the first … Continue reading This Mod Turns Fallout 3 Into a Classic Isometric Turn-Based RPG →",
+      "published_utc": "2026-12-18T10:59:04+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "348d5a2f660c0f96c937",
+      "title": "PowerColor launches €1,400 Radeon RX 9070 XT Red Devil Relics Edition with UV-reactive backplates",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/powercolor-launches-e1400-radeon-rx-9070-xt-red-devil-relics-edition-with-uv-reactive-backplates",
+      "summary": "PowerColor's new Red Devil comes with a UV flashlight PowerColor has officially introduced its Radeon RX 9070 XT Red Devil Relics Edition. The graphics card features an Egyptian-themed backplate with...\nKeep on reading: PowerColor launches €1,400 Radeon RX 9070 XT Red Devil Relics Edition with UV-reactive backplates",
+      "published_utc": "2026-12-18T10:48:54+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "fd12e2ecd82882647df1",
+      "title": "GeForce RTX 3070 Ti officially returns, uses repurposed RTX 3080 Ti GPU",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/geforce-rtx-3070-ti-officially-returns-uses-repurposed-rtx-3080-ti-gpu",
+      "summary": "GeForce RTX 3070 Ti returns to stores for $544, uses repurposed RTX 3080 Ti GPU Gainward brings back the GeForce RTX 3070 Ti. The GeForce RTX 3070 Ti is back...\nKeep on reading: GeForce RTX 3070 Ti officially returns, uses repurposed RTX 3080 Ti GPU",
+      "published_utc": "2026-12-18T10:45:37+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "steamos-3-10-3-lenovo-legion-go-2-gpu-performance",
       "title": "SteamOS 3.10.3 ускоряет GPU на Lenovo Legion Go 2 и других AMD-портативках",
@@ -13565,30 +13625,6 @@
       }
     },
     {
-      "id": "04c0c11d7278c5fb40df",
-      "title": "NYT Connections Hints Today (#1286)—Answers for Friday, December 18",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-18-1286/",
-      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
-      "published_utc": "2026-12-18T10:13:07+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "aa9912e71680a0483444",
-      "title": "NVIDIA PhysX mod adds multithreaded CPU support, can outperform GPU acceleration",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/nvidia-physx-mod-adds-multithreaded-cpu-support-can-outperform-gpu-acceleration",
-      "summary": "PhysX no longer limited to a single CPU core in select games Developer known as villevu has released UnhobbleX, an open-source tool that addresses the single-threaded CPU implementation of NVIDIA...\nKeep on reading: NVIDIA PhysX mod adds multithreaded CPU support, can outperform GPU acceleration",
-      "published_utc": "2026-12-18T09:11:17+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "zotac-rejects-gpu-warranty-pcie-wear",
       "title": "ZOTAC отказала в гарантии на RTX 4070 Ti SUPER из-за следов на PCIe",
       "source": "VideoCardz",
@@ -13597,30 +13633,6 @@
       "published_utc": "2026-12-18T08:31:45.405653+00:00",
       "tier": "HOT",
       "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "55539c1513b65c62dcbd",
-      "title": "How to Get Infinite Anchor in Fortnite & How to Use Them",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/infinite-anchor-fortnite/",
-      "summary": "Infinite Anchor is a rare and important resource for preserving your Infinite streaks in Fortnite. Here's how you can get them for free.",
-      "published_utc": "2026-12-18T07:43:23+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "cd00f1a5a813162dd5ea",
-      "title": "How to Link MyDisney Account With Fortnite for the Free Park Day Peely Skin",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/link-mydisney-account-fortnite/",
-      "summary": "Here's a step-by-step guide on how to link your MyDisney account with Fortnite to get the free Park Day Peely skin.",
-      "published_utc": "2026-12-18T06:57:10+00:00",
-      "tier": "T1",
-      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -14623,37 +14635,37 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 10:28:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 11:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"66ede324b0255d27e57e33ee3564800f\"",
       "last_modified": "Fri, 18 Dec 2026 07:09:39 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"23ff1c36972cff150cfda19c657be369\"",
-      "last_modified": "Fri, 18 Dec 2026 10:23:38 GMT"
+      "etag": "W/\"fddc6ac1ba1e61203b30093c2eb08baa\"",
+      "last_modified": "Fri, 18 Dec 2026 10:55:24 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
+      "etag": "W/\"32d7acb17450e6986d7ab110716a0eaf\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b250b48-b00\"",
-      "last_modified": "Fri, 18 Dec 2026 10:30:32 GMT"
+      "etag": "W/\"6b251250-b01\"",
+      "last_modified": "Fri, 18 Dec 2026 11:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 09:17:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 10:30:42 GMT"
+      "last_modified": "Fri, 18 Dec 2026 11:00:41 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"898ce3642e3b041a80c21a5c94cc8f5c\"",
-      "last_modified": "Fri, 18 Dec 2026 10:13:24 GMT"
+      "etag": "\"dc493751859d4b06b33baa0e0d0e6edf\"",
+      "last_modified": "Fri, 18 Dec 2026 10:43:46 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 09:22:40 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T10:32:01.664469+00:00"
+  "updated_utc": "2026-12-18T11:01:38.138254+00:00"
 }
