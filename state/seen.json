@@ -1,5 +1,7 @@
 {
   "seen": {
+    "1483350731c46d32841f": "2026-12-18T14:06:27.321000+00:00",
+    "307146aacdb011c89542": "2026-12-18T14:01:40+00:00",
     "63097bdb317819b497eb": "2026-12-18T13:56:49.694000+00:00",
     "75556612ab29d74fe1d7": "2026-12-18T13:46:09+00:00",
     "63890749510d601bab37": "2026-12-18T13:39:31+00:00",
@@ -732,6 +734,7 @@
     "8e644eb75a491a0bf29f": "2026-12-16T18:20:39+00:00",
     "1d7526286cbe222408fb": "2026-12-16T18:10:28+00:00",
     "a1a6364c2123a284c81a": "2026-12-16T18:10:08.701000+00:00",
+    "1270e59dff352768a0e1": "2026-12-16T18:09:25+00:00",
     "328b3abbc36c49db99cb": "2026-12-16T18:00:30+00:00",
     "a132ad8710c12083ae52": "2026-12-16T18:00:18+00:00",
     "c221eeb68c0f1b7027c0": "2026-12-16T18:00:00+00:00",
@@ -13457,6 +13460,30 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-18T13:46:09+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "22",
+        "direct",
+        "legend",
+        "movie",
+        "of",
+        "zelda"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-16T18:09:25+00:00"
+    },
+    {
+      "tokens": [
+        "25th",
+        "anniversary",
+        "fantasy",
+        "final",
+        "interview"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-18T14:01:40+00:00"
     }
   ],
   "brief_pool": [
@@ -13482,6 +13509,18 @@
       "published_utc": "2026-12-18T14:03:29.672053+00:00",
       "tier": "HOT",
       "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "307146aacdb011c89542",
+      "title": "Final Fantasy X: 25th Anniversary Interview",
+      "source": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/18/final-fantasy-x-25th-anniversary-interview/",
+      "summary": "Twenty-five years after its release on the PlayStation 2, Final Fantasy X remains a standout entry in the storied RPG series. After three titles on the PlayStation that had helped redefine storytelling and visuals in games across the industry, FFX was another major generational shift. It was the first entry in the series to be fully voiced, and that, together with the enhanced graphics and capabilities of the PS2, al",
+      "published_utc": "2026-12-18T14:01:40+00:00",
+      "tier": "T1",
+      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -14563,11 +14602,11 @@
       "last_modified": "Thu, 17 Dec 2026 22:05:50 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"374829e6c33d8ee62b9423ec22c03bd0\"",
-      "last_modified": "Fri, 18 Dec 2026 13:02:15 GMT"
+      "etag": "\"18dd1a8ac08ca54ce1dbe429f7f185f3\"",
+      "last_modified": "Fri, 18 Dec 2026 14:01:56 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 13:58:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 14:04:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"2a2fb9d0a09066f13a408b4af7bede36\"",
@@ -14581,14 +14620,14 @@
       "etag": "W/\"c10548d9e6faaed7b52b860bf725c78a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b253c81-adc\"",
-      "last_modified": "Fri, 18 Dec 2026 14:00:33 GMT"
+      "etag": "W/\"6b253dad-adc\"",
+      "last_modified": "Fri, 18 Dec 2026 14:05:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 09:17:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 14:01:14 GMT"
+      "last_modified": "Fri, 18 Dec 2026 14:07:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"dc493751859d4b06b33baa0e0d0e6edf\"",
@@ -14599,5 +14638,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T14:03:30.020877+00:00"
+  "updated_utc": "2026-12-18T14:07:54.055879+00:00"
 }
