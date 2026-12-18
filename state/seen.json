@@ -1,5 +1,8 @@
 {
   "seen": {
+    "a13f650bf987baa6960c": "2026-12-18T19:18:48+00:00",
+    "7f1894b18cb7bfa271fa": "2026-12-18T19:13:31+00:00",
+    "28c590965892d93a32a7": "2026-12-18T19:01:55+00:00",
     "dff6aab32f7df9892dd7": "2026-12-18T18:55:44+00:00",
     "033a69981875f3f1da34": "2026-12-18T18:45:13+00:00",
     "e39305b301d2d84b99ac": "2026-12-18T18:45:00+00:00",
@@ -4651,6 +4654,14 @@
       "sent_utc": "2026-12-18T17:31:56.538197+00:00",
       "url": "https://www.youtube.com/watch?v=9R32SLUqUyM",
       "tier": "RED"
+    },
+    {
+      "topic": "vampire-survivors-developer-shadow-drops-vampire-party",
+      "summary": "Vampire Survivors developer releases new game Vampire Party",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-18T19:32:30.071057+00:00",
+      "url": "https://insider-gaming.com/vampire-survivors-developer-shadow-drops-new-game-vampire-party/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4662,144 +4673,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "6700",
-        "barco",
-        "card",
-        "gpu",
-        "graphics",
-        "medical",
-        "mxrt",
-        "rare",
-        "turns",
-        "youtuber"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-16T19:19:35+00:00"
-    },
-    {
-      "tokens": [
-        "got",
-        "nice",
-        "parents",
-        "valentina"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T19:21:21+00:00"
-    },
-    {
-      "tokens": [
-        "different",
-        "hits",
-        "play",
-        "second",
-        "so",
-        "through"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T19:26:00+00:00"
-    },
-    {
-      "tokens": [
-        "bros",
-        "even",
-        "is",
-        "kamacho",
-        "scooter",
-        "too",
-        "wide"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T19:26:27+00:00"
-    },
-    {
-      "tokens": [
-        "cops",
-        "found",
-        "glitch",
-        "kinda",
-        "lets",
-        "me",
-        "play",
-        "ve",
-        "without"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T19:27:17+00:00"
-    },
-    {
-      "tokens": [
-        "be",
-        "better",
-        "by",
-        "deserves",
-        "lucia",
-        "men",
-        "to",
-        "treated"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T19:27:26+00:00"
-    },
-    {
-      "tokens": [
-        "folks",
-        "gta6",
-        "industry",
-        "long",
-        "makes",
-        "ok",
-        "played",
-        "so",
-        "think",
-        "took",
-        "ve",
-        "what"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T19:28:23+00:00"
-    },
-    {
-      "tokens": [
-        "accident",
-        "complete",
-        "coolest",
-        "it",
-        "lol",
-        "managed",
-        "of",
-        "off",
-        "one",
-        "probably",
-        "pull",
-        "things"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T19:29:43+00:00"
-    },
-    {
-      "tokens": [
-        "horrible",
-        "is",
-        "npc",
-        "partner",
-        "pathing"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T19:30:08+00:00"
-    },
-    {
-      "tokens": [
-        "cj",
-        "cowan",
-        "joins",
-        "methodical",
-        "rebsgaming"
-      ],
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "first_seen_utc": "2026-12-16T19:20:37+00:00"
-    },
     {
       "tokens": [
         "helldivers",
@@ -5322,42 +5195,6 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-16T21:30:39+00:00"
-    },
-    {
-      "tokens": [
-        "anderson",
-        "as",
-        "ceo",
-        "chief",
-        "creative",
-        "creator",
-        "cyan",
-        "eric",
-        "exclusive",
-        "gamiel",
-        "hannah",
-        "miller"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-16T19:05:07+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "ciri",
-        "dev",
-        "down",
-        "geralt",
-        "important",
-        "in",
-        "it",
-        "prop",
-        "pushing",
-        "really",
-        "to"
-      ],
-      "source": "Reddit: r/PS5",
-      "first_seen_utc": "2026-12-16T19:24:13+00:00"
     },
     {
       "tokens": [
@@ -9068,22 +8905,6 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T13:25:23+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "ai",
-        "auto",
-        "coo",
-        "epic",
-        "grand",
-        "not",
-        "of",
-        "reach",
-        "theft"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-16T19:28:00+00:00"
     },
     {
       "tokens": [
@@ -13043,9 +12864,98 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-18T18:55:44+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "boss",
+        "bungie",
+        "cj",
+        "cowan",
+        "exit",
+        "halo",
+        "hintze",
+        "joins",
+        "lead",
+        "methodical",
+        "narrative"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-16T19:36:40.888000+00:00"
+    },
+    {
+      "tokens": [
+        "capcom",
+        "diana",
+        "gift",
+        "holiday",
+        "sale"
+      ],
+      "source": "YouTube: Capcom USA",
+      "first_seen_utc": "2026-12-18T19:01:55+00:00"
+    },
+    {
+      "tokens": [
+        "1047",
+        "away",
+        "live",
+        "service",
+        "shifts",
+        "shooters"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T19:13:31+00:00"
+    },
+    {
+      "tokens": [
+        "developer",
+        "drops",
+        "party",
+        "shadow",
+        "survivors",
+        "vampire"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T19:18:48+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "vampire-survivors-developer-shadow-drops-vampire-party",
+      "title": "Создатели Vampire Survivors выпустили новую игру Vampire Party: первые 48 часов бесплатно",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/vampire-survivors-developer-shadow-drops-new-game-vampire-party/",
+      "summary": "Студия poncle выпустила Vampire Party — мультиплеерный экшен для 4 игроков, вдохновленный классическими пати-геймами 90-х и Super Smash Bros. Игра доступна эксклюзивно в Steam, а основатель студии Лука Галанте назвал проект подарком к пятилетию Vampire Survivors. Первые двое суток игру можно забрать бесплатно, после чего цена составит $1.99.",
+      "published_utc": "2026-12-18T19:32:30.071057+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "7f1894b18cb7bfa271fa",
+      "title": "1047 Games Shifts Away From Live-Service Shooters",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/1047-games-shifts-away-from-live-service-shooters/",
+      "summary": "After sharing what was learned from the last year's events, 1047 Games has a new direction on where it is going with its games in the future.",
+      "published_utc": "2026-12-18T19:13:31+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "28c590965892d93a32a7",
+      "title": "A Gift from Diana - The Capcom Holiday Sale",
+      "source": "YouTube: Capcom USA",
+      "url": "https://www.youtube.com/watch?v=_dUNCt7tBW8",
+      "summary": "Diana drew something just for you to help celebrate the holidays, and right now she's hacking the prices on the stores to bring you the Capcom Holiday Sale!\nTis the season for some savings, and now you can get up to 85% off amazing games from Capcom, including PRAGMATA, Onimusha: Way of the Sword, Dragon's Dogma 2: Dark Arisen, and more!\n©CAPCOM CO., LTD. ALL RIGHTS RESERVED.",
+      "published_utc": "2026-12-18T19:01:55+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "dff6aab32f7df9892dd7",
       "title": "Blacklyte Kraken Pro Gaming Chair Review – Premium Comfort at a Premium Price",
@@ -13266,18 +13176,6 @@
       "url": "https://www.nintendolife.com/guides/70plus-of-the-best-discounted-switch-1-and-2-games-in-nintendos-holiday-deals-sale-europe",
       "summary": "The best of the best.\nNintendo is celebrating the holidays in the most festive way it knows how: with a big old eShop sale.\nThe ' Holiday Deals ' sale is now live, bringing discounts to all manner of titles until 10th January . What's more, a batch of new titles will be subbed in on 31st December , so you can expect to find even more in the coming weeks.\nRead the full article on nintendolife.com",
       "published_utc": "2026-12-18T17:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "f6b07e1851abdfee6b07",
-      "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
-      "summary": "Paradox Interactive - the studio behind strategy darlings like the Crusader Kings series - has reportedly introduced a generative AI mandate to its developers forcing its use for future work. This comes on the tails of fans discovering its hamfisted use in a recent DLC release.\nRead more",
-      "published_utc": "2026-12-18T16:52:20+00:00",
       "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
@@ -14081,23 +13979,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: Insider Gaming"
-    },
-    {
-      "id": "outlast-live-action-film-neon",
-      "title": "По Outlast снимают фильм! Сценарий пишет автор оригинальной игры",
-      "source": "Bluesky: Shinobi602",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4v7obobrs2v",
-      "summary": "Кинокомпания NEON работает над экранизацией хоррора Outlast в формате полнометражного игрового фильма. Сценаристом картины выступает Дж. Т. Петти (JT Petty), который написал сюжет для оригинальной игры.",
-      "published_utc": "2026-12-17T19:31:48.440493+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 3,
-        "reposts": 0,
-        "replies": 0
-      },
-      "verification_ru": "🔎 Первоисточник: Shinobi602 (Bluesky)"
     }
   ],
   "feed_cache": {
@@ -14109,32 +13990,32 @@
       "last_modified": "Fri, 18 Dec 2026 17:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"ad6004eba0ab310c6a5952406e567f8d\"",
-      "last_modified": "Fri, 18 Dec 2026 18:00:44 GMT"
+      "etag": "\"d0db8191ab7ac3dd1a4be1e04fd7850c\"",
+      "last_modified": "Fri, 18 Dec 2026 19:28:42 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 18:58:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 19:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
       "last_modified": "Fri, 18 Dec 2026 18:14:56 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"99b9c20f6a4242cd5a30a1b4d1af08ae\"",
-      "last_modified": "Fri, 18 Dec 2026 18:56:37 GMT"
+      "etag": "W/\"49c45835f56f147b0ed117525d855fa3\"",
+      "last_modified": "Fri, 18 Dec 2026 19:18:49 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"8495044e94b223cdbb61a343532d03be\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2582d1-9f3\"",
-      "last_modified": "Fri, 18 Dec 2026 19:00:33 GMT"
+      "etag": "W/\"6b2589d9-9f5\"",
+      "last_modified": "Fri, 18 Dec 2026 19:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 18:36:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 19:01:05 GMT"
+      "last_modified": "Fri, 18 Dec 2026 19:26:20 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -14145,5 +14026,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-18T19:01:58.356608+00:00"
+  "updated_utc": "2026-12-18T19:32:30.478514+00:00"
 }
