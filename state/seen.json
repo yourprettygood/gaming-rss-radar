@@ -1,5 +1,8 @@
 {
   "seen": {
+    "d4bc81367bda9d67d26b": "2026-12-18T01:16:29.365000+00:00",
+    "40dad0a5080c165ea507": "2026-12-18T01:16:16+00:00",
+    "eecb2989132e49e29bb2": "2026-12-18T01:02:01.737000+00:00",
     "32d12b82f751bab51bf6": "2026-12-18T01:00:00+00:00",
     "29bca6639c6e0427c338": "2026-12-18T00:45:41.722000+00:00",
     "8a9be0312ac181e91978": "2026-12-18T00:45:15+00:00",
@@ -4516,23 +4519,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "0",
-        "1",
-        "2",
-        "emblem",
-        "fire",
-        "fortune",
-        "live",
-        "notes",
-        "patch",
-        "version",
-        "weave"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-16T01:25:00+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -13514,9 +13500,75 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-18T01:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "added",
+        "mario",
+        "music",
+        "osts",
+        "picross",
+        "super",
+        "to"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-18T01:02:01.737000+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "bounty",
+        "sisters"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-18T01:16:16+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "d4bc81367bda9d67d26b",
+      "title": "Bounty Sisters 2 announced www.gematsu.com/2026/12/boun...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4vt2zm3sc22",
+      "summary": "Bounty Sisters 2 announced www.gematsu.com/2026/12/boun...\n[Bluesky engagement: 2 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-18T01:16:29.365000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 2,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
+    {
+      "id": "40dad0a5080c165ea507",
+      "title": "Bounty Sisters 2 announced",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/bounty-sisters-2-announced",
+      "summary": "PiXEL has announced Bounty Sisters 2, a sequel to the vertically scrolling shoot ’em up …\nSource",
+      "published_utc": "2026-12-18T01:16:16+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "eecb2989132e49e29bb2",
+      "title": "Mario's Picross & Mario's Super Picross OSTs added to Nintendo Music",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4vsb66br22w",
+      "summary": "Mario's Picross & Mario's Super Picross OSTs added to Nintendo Music \n\nMario's Picross music.nintendo.com/en-US/playli...\nMario's Super Picross music.nintendo.com/en-US/playli...\n[Bluesky engagement: 48 likes, 16 reposts, 6 replies]",
+      "published_utc": "2026-12-18T01:02:01.737000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 48,
+        "reposts": 16,
+        "replies": 6
+      }
+    },
     {
       "id": "29bca6639c6e0427c338",
       "title": "Ace Combat 8: Wings of Theve demo now available www.gematsu.com/2026/12/ace-...",
@@ -13582,18 +13634,6 @@
       "engagement": {}
     },
     {
-      "id": "d9370a1421b32455b7f2",
-      "title": "Dwayne Johnson Would ‘Run Towards’ a GTA Movie Role",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/dwayne-johnson-would-run-towards-a-gta-movie-role/",
-      "summary": "Dwayne Johnson says he would run toward the chance to star in a Grand Theft Auto movie, calling a film adaptation \"cool and badass.\"",
-      "published_utc": "2026-12-17T23:09:50+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "paradox-interactive-mandatory-generative-ai-development",
       "title": "Paradox Interactive сделала генеративный ИИ обязательным для разработчиков",
       "source": "Insider Gaming",
@@ -13637,18 +13677,6 @@
         "reposts": 1,
         "replies": 0
       }
-    },
-    {
-      "id": "4990c1dc562e52d30986",
-      "title": "Best GTA 6 Mods on PS5, XBOX & PC",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/best-gta-6-mods/",
-      "summary": "This detailed guide provides a list of mods that are available online for GTA 6, and the possibilities seem endless.",
-      "published_utc": "2026-12-17T21:53:28+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "85378127bb4098b391eb",
@@ -14613,22 +14641,6 @@
         "velocity": 4.0
       },
       "verification_ru": "✅ Подтверждено (NBC News, AP News, ABC7)"
-    },
-    {
-      "id": "898d45084456a2f7bccf",
-      "title": "SUNSOFT is Back! Retro Game Selection 3 announced for PS5, Switch, and PC www.gematsu.com/2026/12/suns...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4tbubrjrs25",
-      "summary": "SUNSOFT is Back! Retro Game Selection 3 announced for PS5, Switch, and PC www.gematsu.com/2026/12/suns...\n[Bluesky engagement: 8 likes, 2 reposts, 0 replies]",
-      "published_utc": "2026-12-17T01:03:09.957000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 8,
-        "reposts": 2,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -14644,11 +14656,11 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 00:58:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 01:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"8a583ee3af67e0474fa6c0229252f035\"",
-      "last_modified": "Fri, 18 Dec 2026 00:45:15 GMT"
+      "etag": "\"66eb1dd4d66ddc428574d424849a9b13\"",
+      "last_modified": "Fri, 18 Dec 2026 01:16:16 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"6598365575539722d6c9d3c86de239de\"",
@@ -14658,14 +14670,14 @@
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2485b0-a7f\"",
-      "last_modified": "Fri, 18 Dec 2026 01:00:32 GMT"
+      "etag": "W/\"6b248b8c-a81\"",
+      "last_modified": "Fri, 18 Dec 2026 01:25:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 01:00:27 GMT"
+      "last_modified": "Fri, 18 Dec 2026 01:28:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14676,5 +14688,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T01:01:59.350578+00:00"
+  "updated_utc": "2026-12-18T01:28:16.785766+00:00"
 }
