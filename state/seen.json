@@ -1,5 +1,11 @@
 {
   "seen": {
+    "64eee861638bd43d7e5f": "2026-12-18T18:21:22+00:00",
+    "293a4714e54db11874ff": "2026-12-18T18:18:34+00:00",
+    "a5eaea3c0fd534d4251d": "2026-12-18T18:12:24.018000+00:00",
+    "fd0514653806c858dab4": "2026-12-18T18:12:00+00:00",
+    "ff3733b4452115f6bef6": "2026-12-18T18:03:53.893000+00:00",
+    "6ebdccde9a20348e02bb": "2026-12-18T18:00:35+00:00",
     "c31547636238544db9a4": "2026-12-18T18:00:27+00:00",
     "ee687c19dd9a5e9b55e1": "2026-12-18T17:55:10+00:00",
     "b1f77ab57004cc7d93ee": "2026-12-18T17:55:06+00:00",
@@ -4651,51 +4657,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "free",
-        "marathon",
-        "starter"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-16T18:10:08.701000+00:00"
-    },
-    {
-      "tokens": [
-        "bungie",
-        "free",
-        "in",
-        "is",
-        "it",
-        "kind",
-        "make",
-        "marathon",
-        "next",
-        "of",
-        "play",
-        "saving"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-16T18:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "4090",
-        "by",
-        "geforce",
-        "gpus",
-        "heater",
-        "powered",
-        "ready",
-        "rtx",
-        "shower",
-        "superheat",
-        "two",
-        "unveils"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-16T18:30:31+00:00"
-    },
     {
       "tokens": [
         "5",
@@ -11969,24 +11930,6 @@
     },
     {
       "tokens": [
-        "3",
-        "capcom",
-        "continuing",
-        "copies",
-        "far",
-        "generational",
-        "hot",
-        "million",
-        "pragmata",
-        "so",
-        "sold",
-        "streak"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-16T18:27:00+00:00"
-    },
-    {
-      "tokens": [
         "acceleration",
         "adds",
         "can",
@@ -12499,19 +12442,6 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-18T13:46:09+00:00"
-    },
-    {
-      "tokens": [
-        "12",
-        "22",
-        "direct",
-        "legend",
-        "movie",
-        "of",
-        "zelda"
-      ],
-      "source": "YouTube: Nintendo America",
-      "first_seen_utc": "2026-12-16T18:09:25+00:00"
     },
     {
       "tokens": [
@@ -13078,9 +13008,202 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-18T18:00:27+00:00"
+    },
+    {
+      "tokens": [
+        "free",
+        "marathon",
+        "starter"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-17T13:06:10+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "22",
+        "com",
+        "direct",
+        "gematsu",
+        "legend",
+        "movie",
+        "of",
+        "www",
+        "zelda"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-18T14:07:39.768000+00:00"
+    },
+    {
+      "tokens": [
+        "be",
+        "broadcast",
+        "direct",
+        "focused",
+        "legend",
+        "movie",
+        "next",
+        "of",
+        "on",
+        "week",
+        "zelda"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-18T14:10:14+00:00"
+    },
+    {
+      "tokens": [
+        "auto",
+        "grand",
+        "jason",
+        "lucia",
+        "of",
+        "share",
+        "theft",
+        "vi",
+        "week"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-18T18:00:35+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "bloomberg",
+        "com",
+        "is",
+        "it",
+        "my",
+        "news",
+        "newslet",
+        "of",
+        "top",
+        "www"
+      ],
+      "source": "Bluesky: Jason Schreier",
+      "first_seen_utc": "2026-12-18T18:03:53.893000+00:00"
+    },
+    {
+      "tokens": [
+        "available",
+        "four",
+        "party",
+        "player",
+        "poncle",
+        "vampire"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-18T18:12:00+00:00"
+    },
+    {
+      "tokens": [
+        "highlights",
+        "in",
+        "is",
+        "plus",
+        "podcast",
+        "ps6",
+        "soon",
+        "too",
+        "year"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-18T18:18:34+00:00"
+    },
+    {
+      "tokens": [
+        "esports",
+        "hongq",
+        "jiaqi",
+        "lpl",
+        "roster",
+        "top"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T18:21:22+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "64eee861638bd43d7e5f",
+      "title": "Top Esports Confirm LPL 2027 Roster With HongQ and JiaQi",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/tes-lpl-2027-roster-hongq-jiaqi/",
+      "summary": "TES has unveiled an almost entirely new roster for the 2027 season with the return of JiaQi and the exciting signing of HongQ",
+      "published_utc": "2026-12-18T18:21:22+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "293a4714e54db11874ff",
+      "title": "Podcast: Our year in highlights plus, is 2028 too soon for PS6?",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/blog/podcast/podcast-our-year-in-highlights-plus-is-2028-too-soon-for-ps6/",
+      "summary": "The latest episode of VGC: The Video Game Podcast is now live, featuring insight into the week’s biggest gaming stories from our team of journalists. This week, Jordan Middler, Chris Scullion, Andy Robinson and Chris Dring chat about the week in news. If you enjoy our weekly show, you can get more podcasts and videos by joining VGC on Patreon. You can also get an Ad-Free version of this…\nSource",
+      "published_utc": "2026-12-18T18:18:34+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a5eaea3c0fd534d4251d",
+      "title": "poncle announces four-player party game Vampire Party for PC, now available www.gematsu.com/2026/12/ponc...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4xltmil2c2q",
+      "summary": "poncle announces four-player party game Vampire Party for PC, now available www.gematsu.com/2026/12/ponc...\n[Bluesky engagement: 5 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-18T18:12:24.018000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 5,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "fd0514653806c858dab4",
+      "title": "poncle announces four-player party game Vampire Party for PC, now available",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available",
+      "summary": "poncle has announced Vampire Party, a four-player couch party game about throwing rocks at each …\nSource",
+      "published_utc": "2026-12-18T18:12:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "ff3733b4452115f6bef6",
+      "title": "Here it is: My top 10 video games of 2026 www.bloomberg.com/news/newslet...",
+      "source": "Bluesky: Jason Schreier",
+      "url": "https://bsky.app/profile/jasonschreier.bsky.social/post/3n4xlefyq5k2d",
+      "summary": "Here it is: My top 10 video games of 2026 www.bloomberg.com/news/newslet...\n[Link]: The Best Video Games of 2026 — From GTA VI to Big Walk, here are our favorite games of the year (https://www.bloomberg.com/news/newsletters/2026-12-18/the-best-video-games-of-2026?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzYxNjg4MiwiZXhwIjoxNzk4MjIxNjgyLCJhcnRpY2xlSWQ",
+      "published_utc": "2026-12-18T18:03:53.893000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 83,
+        "reposts": 4,
+        "replies": 4
+      }
+    },
+    {
+      "id": "6ebdccde9a20348e02bb",
+      "title": "Share of the Week: Grand Theft Auto VI – Jason and Lucia",
+      "source": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/",
+      "summary": "Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:\nBelieveInFate shared Jason and Lucia taking in a Leonida sunset\nNicoIsHereDude shared Jason and Lucia dancing in the club\nPhotoModeColin shared Lucia and Jason masks up in front of their pink car\nscreengrape shared Lucia and Jason hugging in front ",
+      "published_utc": "2026-12-18T18:00:35+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "c31547636238544db9a4",
       "title": "Samsung brings HDR10+ GAMING to GeForce NOW in first half of 2027",
@@ -14042,80 +14165,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "amd-fsr-4-1-2-unity-plugin-radeon",
-      "title": "AMD выпустила плагин FSR 4.1.2 для Unity с поддержкой Radeon RX 6000, 7000 и 9000",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/amd-brings-fsr-4-1-2-to-unity-with-support-for-radeon-rx-6000-7000-and-9000-gpus",
-      "summary": "AMD возобновила разработку плагина для Unity и выпустила с открытым исходным кодом FSR 4.1.2 на базе машинного обучения. Плагин поддерживает видеокарты Radeon RX 6000, 7000 и 9000, процессоры Ryzen AI Max и Ryzen AI 300/400, а также портативные консоли на Ryzen Z2. Поддерживаются DirectX 12 и Vulkan, но генерация кадров (Frame Generation) в этой версии отсутствует.",
-      "published_utc": "2026-12-17T18:31:40.700237+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "china-ai-giants-memory-deals-ram-ssd-prices",
-      "title": "Утечка: Китайские ИИ-гиганты сворачивают контракты на память с Samsung и SK Hynix",
-      "source": "Reddit: r/pcmasterrace",
-      "url": "https://www.reddit.com/r/pcmasterrace/comments/1yn96oh/chinas_ai_giants_are_trying_to_back_out_of/",
-      "summary": "Утечка: Alibaba, ByteDance и Tencent пытаются сократить многолетние контракты на поставку памяти DRAM и NAND с Samsung и SK Hynix на фоне охлаждения ИИ-рынка. Alibaba и Tencent ведут переговоры с SK Hynix, а ByteDance — с Samsung, одновременно переключаясь на китайских производителей YMTC и CXMT. Это создает предпосылки для снижения цен на оперативную память и SSD для ПК-геймеров.",
-      "published_utc": "2026-12-17T18:31:40.700237+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 2.1
-      },
-      "verification_ru": "✅ Подтверждено (The Information, BigGo Finance)"
-    },
-    {
-      "id": "destiny-2-preservation-projects-shut-down-bungie",
-      "title": "Проекты по сохранению Destiny 2 закрылись после встречи с Bungie",
-      "source": "Reddit: r/pcmasterrace",
-      "url": "https://www.reddit.com/r/pcmasterrace/comments/1yn9cju/destiny_2_preservation_projects_shut-down_after/",
-      "summary": "Проекты по сохранению игры Project Dawn, Project Sunrise и Project Golden Age официально прекратили свою работу. Это произошло после того, как авторов проектов лично пригласили на встречу с Bungie. Организаторы назвали случившееся «лучшим из возможных исходов».",
-      "published_utc": "2026-12-17T18:31:40.700237+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": true,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (GamesRadar+, 80 Level)"
-    },
-    {
-      "id": "b0ba764eacbf8083ffa3",
-      "title": "'‘Outlast’ Movie From Neon Based On Horror Video Game Series In Works' deadline.com/2026/12/outl...",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4v2wzr4h22w",
-      "summary": "'‘Outlast’ Movie From Neon Based On Horror Video Game Series In Works' deadline.com/2026/12/outl...\n[Bluesky engagement: 23 likes, 3 reposts, 2 replies]",
-      "published_utc": "2026-12-17T18:04:45.508000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 23,
-        "reposts": 3,
-        "replies": 2
-      }
-    },
-    {
-      "id": "55bd8941605419389cfb",
-      "title": "Queen's Domain has sold over 500K copies",
-      "source": "Bluesky: Shinobi602",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4v2t2rs3c2v",
-      "summary": "Queen's Domain has sold over 500K copies\n\n➡️ store.steampowered.com/news/app/179...\n\n#QueensDomain #PS5 #Xbox #Steam #Switch2\n[Bluesky engagement: 23 likes, 1 reposts, 0 replies]",
-      "published_utc": "2026-12-17T18:02:32.351000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 23,
-        "reposts": 1,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -14127,32 +14176,32 @@
       "last_modified": "Fri, 18 Dec 2026 17:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"934256d4a76daca144ae0e1b07f2db5d\"",
-      "last_modified": "Fri, 18 Dec 2026 15:01:16 GMT"
+      "etag": "\"ad6004eba0ab310c6a5952406e567f8d\"",
+      "last_modified": "Fri, 18 Dec 2026 18:00:44 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 17:58:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 18:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"91dcdc20b69b966f52178bb7412f9f9c\"",
-      "last_modified": "Fri, 18 Dec 2026 16:29:21 GMT"
+      "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
+      "last_modified": "Fri, 18 Dec 2026 18:14:56 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"649462c2220b2c000cd2b853ac6ffc69\"",
-      "last_modified": "Fri, 18 Dec 2026 17:55:10 GMT"
+      "etag": "W/\"c8b67f12b8520efa765f7523af0dba4e\"",
+      "last_modified": "Fri, 18 Dec 2026 18:21:24 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"8495044e94b223cdbb61a343532d03be\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2574c1-a3e\"",
-      "last_modified": "Fri, 18 Dec 2026 18:00:33 GMT"
+      "etag": "W/\"6b257bc9-ab1\"",
+      "last_modified": "Fri, 18 Dec 2026 18:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 17:55:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 18:01:04 GMT"
+      "last_modified": "Fri, 18 Dec 2026 18:30:27 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -14162,6 +14211,6 @@
       "last_modified": "Fri, 18 Dec 2026 15:12:30 GMT"
     }
   },
-  "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T18:01:54.909657+00:00"
+  "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
+  "updated_utc": "2026-12-18T18:32:04.154805+00:00"
 }
