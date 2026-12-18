@@ -1,6 +1,10 @@
 {
   "seen": {
+    "51b83628588982d5991e": "2026-12-18T17:17:39+00:00",
+    "bf7972c7726023099885": "2026-12-18T17:04:43+00:00",
+    "26fa0e213d3d48f77aa3": "2026-12-18T17:00:26+00:00",
     "d77194ad4bbb81a4bf66": "2026-12-18T17:00:00+00:00",
+    "03c3f1807ccd623a860c": "2026-12-18T17:00:00+00:00",
     "f6b07e1851abdfee6b07": "2026-12-18T16:52:20+00:00",
     "1e3c00a28d7d60e285c8": "2026-12-18T16:40:52.862000+00:00",
     "b7b2794ecb51d0b92297": "2026-12-18T16:23:23+00:00",
@@ -3803,24 +3807,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "ubisoft-creative-house-leadership-shakeup",
-      "summary": "Ubisoft completes Creative House leadership restructure with Roger Collum",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-15T17:02:04.981720+00:00"
-    },
-    {
-      "topic": "nintendo-ny-game-awards-snub",
-      "summary": "No Nintendo titles nominated for GOTY at NY Game Awards",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-15T17:02:04.981720+00:00"
-    },
-    {
-      "topic": "amd-radeon-bios-security-flaws-unpatched",
-      "summary": "AMD details Radeon BIOS flaws, leaves older cards unpatched",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-15T17:31:01.653575+00:00"
-    },
-    {
       "topic": "gta-6-ps2-emulator-in-game-mod",
       "summary": "Modder runs PS2 emulator inside GTA 6 on PS5 Pro",
       "source": "VideoCardz",
@@ -4653,6 +4639,14 @@
       "sent_utc": "2026-12-18T16:32:03.132170+00:00",
       "url": "https://insider-gaming.com/bioshock-remake-hits-over-1-million-wishlists/",
       "tier": "HOT"
+    },
+    {
+      "topic": "injustice-3-nintendo-switch-2-preorder-trailer",
+      "summary": "Injustice 3 officially announced for Nintendo Switch 2 launching April 2027",
+      "source": "YouTube: Nintendo America",
+      "sent_utc": "2026-12-18T17:31:56.538197+00:00",
+      "url": "https://www.youtube.com/watch?v=9R32SLUqUyM",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4664,70 +4658,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "boss",
-        "chimeric",
-        "defeat",
-        "genshin",
-        "guide",
-        "how",
-        "impact",
-        "in",
-        "location",
-        "shellspinner",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-16T17:14:28+00:00"
-    },
-    {
-      "tokens": [
-        "harassment",
-        "him",
-        "kohli",
-        "minorities",
-        "of",
-        "rahul",
-        "roles",
-        "saros",
-        "star",
-        "stop",
-        "taking",
-        "women"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-16T17:17:00+00:00"
-    },
-    {
-      "tokens": [
-        "achievement",
-        "behind",
-        "fiesta",
-        "on",
-        "online",
-        "unlocked"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-16T17:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "11",
-        "downloads",
-        "free",
-        "in",
-        "million",
-        "palace",
-        "players",
-        "pulls",
-        "showers",
-        "silver",
-        "tops"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-16T17:30:00+00:00"
-    },
     {
       "tokens": [
         "asked",
@@ -5376,18 +5306,6 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-16T20:00:06+00:00"
-    },
-    {
-      "tokens": [
-        "campaign",
-        "discussions",
-        "end",
-        "evolved",
-        "halo",
-        "of"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-16T17:21:36+00:00"
     },
     {
       "tokens": [
@@ -13321,9 +13239,74 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-18T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "70",
+        "best",
+        "deals",
+        "discounted",
+        "europe",
+        "guide",
+        "holiday",
+        "in",
+        "of",
+        "sale"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-18T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "3",
+        "injustice",
+        "order",
+        "pre"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-18T17:00:26+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "4",
+        "version",
+        "waves",
+        "wuthering"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-18T17:04:43+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "injustice-3-nintendo-switch-2-preorder-trailer",
+      "title": "Анонсирован файтинг Injustice 3 — релиз на Nintendo Switch 2 состоится 27 апреля 2027 года",
+      "source": "YouTube: Nintendo America",
+      "url": "https://www.youtube.com/watch?v=9R32SLUqUyM",
+      "summary": "Представлен предзаказный трейлер Injustice 3, релиз которого запланирован на 27 апреля 2027 года для Nintendo Switch 2. Сюжет вновь сосредоточится на противостоянии Сопротивления Бэтмена и Режима Супермена, переживающего гибель Лоис Лейн. В игру вернется система снаряжения (gear system) для кастомизации бойцов образами разных эпох DC.",
+      "published_utc": "2026-12-18T17:31:56.538197+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (IGN, GamingBolt, Nintendo Insider)"
+    },
+    {
+      "id": "bf7972c7726023099885",
+      "title": "Wuthering Waves Version 4.0 Official Trailer",
+      "source": "YouTube: Xbox",
+      "url": "https://www.youtube.com/watch?v=Q7ZZpHOTopQ",
+      "summary": "Step into a new chapter with Version 4.0! Watch the latest trailer and see what awaits you in Wuthering Waves on XBOX.\nSUBSCRIBE TO XBOX:",
+      "published_utc": "2026-12-18T17:04:43+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "d77194ad4bbb81a4bf66",
       "title": "3.5 Ounces of Fun: The Making of the XBOX Nano Controller",
@@ -13332,6 +13315,18 @@
       "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine . You can see the original article, and so much more, right here .\nIt’s not every day that the designer of a new piece of technology explains its appeal by telling you how… adorable people find it.\n“When we’ve shown models internally, the first thing people do when they pick it up is to hold it close to their chest and squeeze it,” Lead Designer",
       "published_utc": "2026-12-18T17:00:00+00:00",
       "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "03c3f1807ccd623a860c",
+      "title": "Guide: 70+ Of The Best Discounted Switch 1 & 2 Games In Nintendo's 'Holiday Deals' Sale (Europe)",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/guides/70plus-of-the-best-discounted-switch-1-and-2-games-in-nintendos-holiday-deals-sale-europe",
+      "summary": "The best of the best.\nNintendo is celebrating the holidays in the most festive way it knows how: with a big old eShop sale.\nThe ' Holiday Deals ' sale is now live, bringing discounts to all manner of titles until 10th January . What's more, a batch of new titles will be subbed in on 31st December , so you can expect to find even more in the coming weeks.\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-18T17:00:00+00:00",
+      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -14344,71 +14339,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "4574cfce1fcacfc727a8",
-      "title": "PS5 \"is doing very well right now\", and Sony is in no rush to push a new generation, says Sony CEO Hiroki Totoki talking with Mizuho Securit",
-      "source": "Bluesky: Shinobi602",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4uxrot4uk2h",
-      "summary": "PS5 \"is doing very well right now\", and Sony is in no rush to push a new generation, says Sony CEO Hiroki Totoki talking with Mizuho Securities\n\n➡️ www.irwebmeeting.com/sony/vod/202...\n\n#PS5\n[Bluesky engagement: 29 likes, 6 reposts, 2 replies]",
-      "published_utc": "2026-12-17T17:08:05.041000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 29,
-        "reposts": 6,
-        "replies": 2
-      }
-    },
-    {
-      "id": "digital-foundry-nintendo-switch-2-ndsr-upscaler",
-      "title": "Digital Foundry раскрыли секрет апскейлера NDSR для Nintendo Switch 2",
-      "source": "YouTube: Digital Foundry",
-      "url": "https://www.youtube.com/watch?v=-k4gAVq6DzA",
-      "summary": "Эксперты Digital Foundry подробно разобрали работу проприетарного апскейлера NDSR, который используется в играх для Switch 2. В выпуске Direct Q+A специалисты объяснили причины разработки технологии и её интеграцию в проекты от внутренних и сторонних студий.",
-      "published_utc": "2026-12-17T17:02:04.282069+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Digital Foundry)"
-    },
-    {
-      "id": "bethesda-dlc-packs-xbox-game-pass",
-      "title": "Bethesda раздает DLC для подписчиков Xbox Game Pass",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
-      "summary": "В библиотеку Xbox Game Pass добавили крупные дополнения для хитов Bethesda. Среди них сюжетное расширение Starfield: Shattered Space, а также DOOM Eternal: The Ancient Gods (Part One и Two) со всеми косметическими наборами.",
-      "published_utc": "2026-12-17T17:02:04.282069+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "sony-no-rush-playstation-6-ceo",
-      "title": "Sony не спешит с PlayStation 6: CEO компании доволен продажами PS5",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/sony-in-no-rush-to-push-next-gen-playstation-6-ceo-says/",
-      "summary": "Генеральный директор Sony Хироки Тотоки заявил, что компания не планирует агрессивный переход к следующему поколению. PS5 преодолела отметку в 100 миллионов проданных консолей, и Sony сосредоточена на поддержании текущего уровня вовлеченности игроков.",
-      "published_utc": "2026-12-17T17:02:04.282069+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "gta-6-unofficial-pc-port-gtx-1060",
-      "title": "GTA VI запустили на легендарной GTX 1060: реальные цифры FPS",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gta-vi-is-now-playable-on-pc-with-a-10-year-old-geforce-gtx-1060",
-      "summary": "Энтузиаст Futrix запустил неофициальный порт GTA VI на GTX 1060 6GB в связке с Ryzen 5 5600. В разрешении 1080p (Low/Medium) игра выдает 24 FPS, а с использованием AMD FSR 3 Frame Generation частота кадров возрастает до 42-50 FPS.",
-      "published_utc": "2026-12-17T17:02:04.282069+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -14424,7 +14354,7 @@
       "last_modified": "Fri, 18 Dec 2026 15:01:16 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 16:56:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 17:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"91dcdc20b69b966f52178bb7412f9f9c\"",
@@ -14438,14 +14368,14 @@
       "etag": "W/\"8495044e94b223cdbb61a343532d03be\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2566b0-a3e\"",
-      "last_modified": "Fri, 18 Dec 2026 17:00:32 GMT"
+      "etag": "W/\"6b256db8-a3e\"",
+      "last_modified": "Fri, 18 Dec 2026 17:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 16:52:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 17:01:09 GMT"
+      "last_modified": "Fri, 18 Dec 2026 17:28:47 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -14456,5 +14386,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T17:01:48.722645+00:00"
+  "updated_utc": "2026-12-18T17:31:56.868358+00:00"
 }
