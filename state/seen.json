@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ad10c17c000df8e9436f": "2026-12-18T21:04:19+00:00",
     "7624f81a01700f94963c": "2026-12-18T20:56:01+00:00",
     "557c553a5eaea96c9f78": "2026-12-18T20:30:00+00:00",
     "9700aacba69b2d7c1932": "2026-12-18T20:03:14+00:00",
@@ -3834,12 +3835,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "watch-dogs-legion-directors-cut-announced",
-      "summary": "Watch Dogs Legion Director's Cut announced with new content",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-15T21:31:07.324313+00:00"
-    },
-    {
       "topic": "steam-replay-2026-launches",
       "summary": "Steam Replay 2026 statistics feature is now available",
       "source": "Bluesky: Wario64",
@@ -4683,171 +4678,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "an",
-        "app",
-        "appa",
-        "as",
-        "based",
-        "by",
-        "extend",
-        "force",
-        "hated",
-        "in",
-        "instead",
-        "it"
-      ],
-      "source": "Reddit: r/pcmasterrace",
-      "first_seen_utc": "2026-12-16T21:09:49+00:00"
-    },
-    {
-      "tokens": [
-        "creator",
-        "cyan",
-        "departing",
-        "miller",
-        "myst",
-        "of",
-        "rand",
-        "worlds"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-16T21:11:51+00:00"
-    },
-    {
-      "tokens": [
-        "algorithm",
-        "also",
-        "did",
-        "recommend",
-        "so",
-        "yt"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T21:14:23+00:00"
-    },
-    {
-      "tokens": [
-        "100",
-        "exploration",
-        "map"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T21:20:56+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "annual",
-        "file",
-        "is",
-        "it",
-        "lots",
-        "of",
-        "old",
-        "publishing",
-        "reve",
-        "site",
-        "traffic"
-      ],
-      "source": "Bluesky: Stephen Totilo",
-      "first_seen_utc": "2026-12-16T21:22:47.135000+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "35",
-        "anniversary",
-        "com",
-        "in",
-        "m0ip",
-        "man",
-        "mega",
-        "minutes",
-        "pm",
-        "premieres",
-        "pt"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-16T21:25:16.044000+00:00"
-    },
-    {
-      "tokens": [
-        "bike",
-        "happened",
-        "my",
-        "to",
-        "wtf"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T21:28:22+00:00"
-    },
-    {
-      "tokens": [
-        "is",
-        "normal"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T21:28:42+00:00"
-    },
-    {
-      "tokens": [
-        "complaining",
-        "even",
-        "gore",
-        "is",
-        "just",
-        "me",
-        "not",
-        "noting",
-        "surprising",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T21:29:18+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "best",
-        "dollars",
-        "is",
-        "million",
-        "pistol",
-        "silenced",
-        "spend",
-        "to",
-        "what"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T21:29:30+00:00"
-    },
-    {
-      "tokens": [
-        "big",
-        "hospital",
-        "oh",
-        "seems",
-        "sure"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T21:30:24+00:00"
-    },
-    {
-      "tokens": [
-        "along",
-        "be",
-        "bring",
-        "helpful",
-        "it",
-        "ll",
-        "partner",
-        "they"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T21:30:39+00:00"
-    },
-    {
-      "tokens": [
         "attorney",
         "general",
         "james",
@@ -5297,19 +5127,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-16T23:14:37+00:00"
-    },
-    {
-      "tokens": [
-        "at",
-        "bundle",
-        "evil",
-        "great",
-        "humble",
-        "resident",
-        "sale"
-      ],
-      "source": "Reddit: r/NintendoSwitch2",
-      "first_seen_utc": "2026-12-16T21:17:51+00:00"
     },
     {
       "tokens": [
@@ -12644,9 +12461,35 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-18T20:56:01+00:00"
+    },
+    {
+      "tokens": [
+        "1287",
+        "19",
+        "answers",
+        "connections",
+        "hints",
+        "nyt",
+        "saturday",
+        "today"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T21:04:19+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ad10c17c000df8e9436f",
+      "title": "NYT Connections Hints Today (#1287)—Answers for Saturday, December 19",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-19-1287/",
+      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
+      "published_utc": "2026-12-18T21:04:19+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "7624f81a01700f94963c",
       "title": "Stage Tour Gets Wave Two Shipping Estimates After Delays",
@@ -13693,19 +13536,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "guild-wars-3-vahti-playable-species",
-      "title": "В Guild Wars 3 анонсировали новую расу — вахти",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/guild-wars-3-unveils-new-playable-species/",
-      "summary": "Разработчики из ArenaNet представили вахти — новую играбельную расу для MMORPG Guild Wars 3. Она присоединилась к людям, коданам и асурам. В создании участвовали нарратив-лид Аарон Линде и концепт-художник Леккси Дугласс. Релиз игры на PC и PS5 запланирован на 2027 год.",
-      "published_utc": "2026-12-17T21:01:58.418149+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: Insider Gaming"
     }
   ],
   "feed_cache": {
@@ -13721,28 +13551,28 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 20:58:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 21:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
       "last_modified": "Fri, 18 Dec 2026 18:14:56 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"0a3f16f244eb04fa1d4c26770616258b\"",
-      "last_modified": "Fri, 18 Dec 2026 20:56:03 GMT"
+      "etag": "W/\"2eb3f016424f171727867e405278d9c8\"",
+      "last_modified": "Fri, 18 Dec 2026 21:04:21 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"8f29f19a79914849a0b05cbd1bce87d2\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b259ef1-9f5\"",
-      "last_modified": "Fri, 18 Dec 2026 21:00:33 GMT"
+      "etag": "W/\"6b25a5f8-9f5\"",
+      "last_modified": "Fri, 18 Dec 2026 21:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 21:01:20 GMT"
+      "last_modified": "Fri, 18 Dec 2026 21:26:22 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -13753,5 +13583,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-18T21:01:40.818730+00:00"
+  "updated_utc": "2026-12-18T21:31:15.745845+00:00"
 }
