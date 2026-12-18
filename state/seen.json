@@ -1,5 +1,26 @@
 {
   "seen": {
+    "ded2a4a2e716608987be": "2026-12-18T15:28:38+00:00",
+    "a3039cf9921970939bc9": "2026-12-18T15:20:18+00:00",
+    "3b0452834fa1159054a3": "2026-12-18T15:18:34+00:00",
+    "46aebaa06fd93734e183": "2026-12-18T15:18:14+00:00",
+    "f694820fec32ba9770d6": "2026-12-18T15:15:00+00:00",
+    "60722514d2ca0758f9f2": "2026-12-18T15:13:46.740000+00:00",
+    "2f576590320a22ba9791": "2026-12-18T15:12:30+00:00",
+    "18d993409f4191cc26fd": "2026-12-18T15:03:10+00:00",
+    "6f437e962a3f6b106ad7": "2026-12-18T15:03:07+00:00",
+    "9851d219bdd0a9718cf2": "2026-12-18T15:01:06+00:00",
+    "27d079f9366ddd2c104c": "2026-12-18T15:00:12+00:00",
+    "f3a24e04a0c0404f5605": "2026-12-18T15:00:00+00:00",
+    "a24c3ce0478a12e6d0e8": "2026-12-18T15:00:00+00:00",
+    "59ecc16ef7c1dbdc8464": "2026-12-18T14:55:53+00:00",
+    "7e66c522c803f38d8382": "2026-12-18T14:49:33+00:00",
+    "dfed63b7ee8df772e552": "2026-12-18T14:45:20+00:00",
+    "a5c43d2f349f6b56bee5": "2026-12-18T14:45:00+00:00",
+    "e3800a76ba4571d409a9": "2026-12-18T14:44:02.793000+00:00",
+    "8cad4ed38a01fbf5967f": "2026-12-18T14:43:48+00:00",
+    "848b9615fa56dd0955b4": "2026-12-18T14:41:34+00:00",
+    "1afb5e2ae9d030f3f14a": "2026-12-18T14:34:26+00:00",
     "e90421cbbbe4039174b8": "2026-12-18T14:29:45+00:00",
     "e42d4f8ea7cbe64bf8ac": "2026-12-18T14:20:31.242000+00:00",
     "643985dff3b382c12d87": "2026-12-18T14:20:15+00:00",
@@ -3768,24 +3789,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "escape-from-tarkov-season-two-winter-update",
-      "summary": "Escape from Tarkov season two winter update coming next week",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-15T15:01:36.260028+00:00"
-    },
-    {
-      "topic": "oblivion-remastered-pc-modders-performance-fix-digital-foundry",
-      "summary": "Digital Foundry tests Oblivion Remastered mod performance improvements",
-      "source": "YouTube: Digital Foundry",
-      "sent_utc": "2026-12-15T15:31:27.289685+00:00"
-    },
-    {
-      "topic": "nvidia-shield-2-leaks-youtube-code-android-16",
-      "summary": "NVIDIA Shield 2 spotted in code with Android 16",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-15T15:31:27.289685+00:00"
-    },
-    {
       "topic": "8fcbd2ff8261e9ee46e9",
       "summary": "Tainted Grail: A King Foretold announced for PS5, Xbox Series, and PC https://www.gematsu.",
       "source": "Bluesky: Gematsu",
@@ -4598,6 +4601,38 @@
       "sent_utc": "2026-12-18T14:32:07.154670+00:00",
       "url": "https://insider-gaming.com/007-first-light-sequel-confirmed-to-be-in-development/",
       "tier": "RED"
+    },
+    {
+      "topic": "zelda-live-action-trailer-date",
+      "summary": "Rumored Zelda movie trailer release date",
+      "source": "Push Square",
+      "sent_utc": "2026-12-18T15:32:09.253061+00:00",
+      "url": "https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas",
+      "tier": "RED"
+    },
+    {
+      "topic": "gta-6-tank-exploit",
+      "summary": "GTA 6 exploit allows tank registration",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-18T15:32:09.253061+00:00",
+      "url": "https://insider-gaming.com/gta-6-exploit-allows-players-to-register-a-tank/",
+      "tier": "HOT"
+    },
+    {
+      "topic": "og-cs-bankruptcy",
+      "summary": "OG CS division files for bankruptcy",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-18T15:32:09.253061+00:00",
+      "url": "https://insider-gaming.com/gg-for-og-ogs-cs-division-files-for-bankruptcy/",
+      "tier": "HOT"
+    },
+    {
+      "topic": "ace-combat-8-demo",
+      "summary": "PC demo released for Ace Combat 8",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-18T15:32:09.253061+00:00",
+      "url": "https://www.dsogaming.com/news/pc-demo-released-for-ace-combat-8-wings-of-theve/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4609,206 +4644,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "4",
-        "brands",
-        "existing",
-        "experienced",
-        "gamediscoverco",
-        "impact",
-        "kotor",
-        "most",
-        "other",
-        "star",
-        "wars",
-        "witcher"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-16T14:40:10+00:00"
-    },
-    {
-      "tokens": [
-        "almost",
-        "knights",
-        "of",
-        "old",
-        "paid",
-        "pulled",
-        "republic",
-        "star",
-        "they",
-        "unless",
-        "wars"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-16T14:49:38+00:00"
-    },
-    {
-      "tokens": [
-        "an",
-        "build",
-        "controller",
-        "design",
-        "how",
-        "lab",
-        "to"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-16T15:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "192gb",
-        "495",
-        "ai",
-        "amd",
-        "max",
-        "of",
-        "ram",
-        "ryzen",
-        "tiny"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-16T14:48:58+00:00"
-    },
-    {
-      "tokens": [
-        "content",
-        "cut",
-        "doesn",
-        "expands",
-        "knights",
-        "of",
-        "old",
-        "republic",
-        "romance",
-        "star",
-        "wars"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-16T15:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "city",
-        "faremont",
-        "most",
-        "police",
-        "simulator",
-        "views",
-        "wanted"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-16T15:00:03+00:00"
-    },
-    {
-      "tokens": [
-        "04",
-        "hello",
-        "pikmin",
-        "train"
-      ],
-      "source": "YouTube: Nintendo America",
-      "first_seen_utc": "2026-12-16T15:00:09+00:00"
-    },
-    {
-      "tokens": [
-        "beyond",
-        "jiangnan",
-        "meet",
-        "where",
-        "winds"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-16T15:00:14+00:00"
-    },
-    {
-      "tokens": [
-        "championship",
-        "m8",
-        "stage",
-        "start",
-        "to",
-        "wildcard",
-        "world"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-16T15:00:17+00:00"
-    },
-    {
-      "tokens": [
-        "competitors",
-        "future",
-        "gta",
-        "most",
-        "notable",
-        "of",
-        "past",
-        "present",
-        "visualization"
-      ],
-      "source": "Bluesky: Stephen Totilo",
-      "first_seen_utc": "2026-12-16T15:11:00+00:00"
-    },
-    {
-      "tokens": [
-        "22",
-        "24",
-        "4650kf",
-        "4850k",
-        "5",
-        "7",
-        "configurations",
-        "core",
-        "intel",
-        "leak",
-        "ultra"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-16T15:16:48+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "auto",
-        "awakens",
-        "big",
-        "grand",
-        "head",
-        "matrix",
-        "tech",
-        "theft",
-        "to",
-        "vs"
-      ],
-      "source": "YouTube: Digital Foundry",
-      "first_seen_utc": "2026-12-16T15:23:50+00:00"
-    },
-    {
-      "tokens": [
-        "almost",
-        "close",
-        "kotor",
-        "leak",
-        "led",
-        "meant",
-        "removal",
-        "to"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-16T15:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "adds",
-        "revamp",
-        "versions"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-16T15:32:00+00:00"
-    },
     {
       "tokens": [
         "cup",
@@ -5110,22 +4945,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-16T17:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "199",
-        "back",
-        "drop",
-        "in",
-        "is",
-        "playdate",
-        "price",
-        "receives",
-        "stock",
-        "to"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-16T15:12:15+00:00"
     },
     {
       "tokens": [
@@ -12582,15 +12401,6 @@
     },
     {
       "tokens": [
-        "jam",
-        "mania",
-        "monster"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-16T14:37:14+00:00"
-    },
-    {
-      "tokens": [
         "brand",
         "completely",
         "enthusiasm",
@@ -13232,24 +13042,6 @@
     },
     {
       "tokens": [
-        "andrew",
-        "arabia",
-        "as",
-        "ceo",
-        "company",
-        "ea",
-        "entertainment",
-        "group",
-        "join",
-        "saudi",
-        "savvy",
-        "to"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-16T14:33:10.815000+00:00"
-    },
-    {
-      "tokens": [
         "blades",
         "daughter",
         "devil",
@@ -13398,9 +13190,409 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-18T14:29:45+00:00"
+    },
+    {
+      "tokens": [
+        "296",
+        "8gb",
+        "9050",
+        "in",
+        "japan",
+        "low",
+        "profile",
+        "radeon",
+        "rx"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-18T14:34:26+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "6",
+        "actor",
+        "as",
+        "good",
+        "gta",
+        "michael",
+        "not"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T14:41:34+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "abyss",
+        "companions",
+        "destinies",
+        "four",
+        "gates",
+        "mode",
+        "romancing",
+        "saga",
+        "sinistrals",
+        "traveling",
+        "united"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-18T14:43:48+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "baller",
+        "gallivanter",
+        "gta",
+        "location",
+        "st",
+        "vehicle"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-18T14:55:53+00:00"
+    },
+    {
+      "tokens": [
+        "21",
+        "25",
+        "next",
+        "on",
+        "to",
+        "week"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-18T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "action",
+        "before",
+        "live",
+        "movie",
+        "sony",
+        "to",
+        "xmas",
+        "zelda"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-18T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "demo",
+        "extra",
+        "fate",
+        "on",
+        "record",
+        "today"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-18T15:01:06+00:00"
+    },
+    {
+      "tokens": [
+        "007",
+        "amazon",
+        "an",
+        "as",
+        "developer",
+        "ioi",
+        "light",
+        "on",
+        "outstanding",
+        "partner",
+        "praises",
+        "stay"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-18T15:03:10+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "3",
+        "6",
+        "boost",
+        "by",
+        "gta",
+        "helps",
+        "in",
+        "index",
+        "ons",
+        "retail",
+        "sales"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-18T15:12:30+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "25",
+        "ago",
+        "america",
+        "fantasy",
+        "final",
+        "in",
+        "launched",
+        "north",
+        "on",
+        "today",
+        "years"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-18T15:13:46.740000+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "celebrates",
+        "highlights",
+        "reel"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-18T15:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "allows",
+        "exploit",
+        "gta",
+        "players",
+        "register",
+        "tank",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T15:18:14+00:00"
+    },
+    {
+      "tokens": [
+        "bankruptcy",
+        "cs",
+        "division",
+        "files",
+        "gg",
+        "og"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T15:18:34+00:00"
+    },
+    {
+      "tokens": [
+        "eorzea",
+        "los",
+        "money",
+        "problem",
+        "same",
+        "santos"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-18T15:20:18+00:00"
+    },
+    {
+      "tokens": [
+        "aero",
+        "gigabyte",
+        "pictured",
+        "wood",
+        "z990"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-18T15:28:38+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "zelda-live-action-trailer-date",
+      "title": "Слух: первый трейлер фильма по Zelda покажут до Рождества",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas",
+      "summary": "По данным Push Square, Nintendo планирует стрим 22 декабря, где могут показать дебютный трейлер экранизации The Legend of Zelda. Фильм от Columbia Pictures и продюсера Ави Арада выйдет 30 апреля 2027 года с Бенджамином Эваном Эйнсвортом и Бо Брагасон в главных ролях.",
+      "published_utc": "2026-12-18T15:32:09.253061+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "⚠️ Слух (1 источник)"
+    },
+    {
+      "id": "og-cs-bankruptcy",
+      "title": "Конец истории: киберспортивное подразделение OG по CS обанкротилось",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gg-for-og-ogs-cs-division-files-for-bankruptcy/",
+      "summary": "Юридическое лицо OG CS ApS официально объявило о банкротстве 2 декабря. Контракты игроков, включая spooke, bodyy, Ex3rcice и nut nut, расторгнуты, а организация покидает дисциплину Counter-Strike спустя всего два месяца после формирования нового состава.",
+      "published_utc": "2026-12-18T15:32:09.253061+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "gta-6-tank-exploit",
+      "title": "Гайд: как загнать танк в гараж в GTA 6 через баг",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gta-6-exploit-allows-players-to-register-a-tank/",
+      "summary": "Игроки нашли способ регистрировать ограниченные в доступе авто, включая танк Hauners Ridgway. Для этого нужно использовать миссию персонажа Мозеса во 2-й главе: заблокировать гаражную дверь шинами и затолкнуть туда танк, чтобы система засчитала его как личный транспорт.",
+      "published_utc": "2026-12-18T15:32:09.253061+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "ace-combat-8-demo",
+      "title": "Bandai Namco выпустила демо ACE COMBAT 8: WINGS OF THEVE на ПК",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/pc-demo-released-for-ace-combat-8-wings-of-theve/",
+      "summary": "Демоверсия включает первые четыре миссии игры. Проект работает на движке Unreal Engine 5.4.0 и использует антипиратскую защиту Denuvo.",
+      "published_utc": "2026-12-18T15:32:09.253061+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "ded2a4a2e716608987be",
+      "title": "GIGABYTE Z990 AERO WOOD pictured",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/gigabyte-z990-aero-wood-pictured",
+      "summary": "GIGABYTE teases Z990 AERO WOOD motherboard for Intel Nova Lake with three 8-pin power connectors GIGABYTE is bringing its AERO WOOD motherboard design to Intel's next-generation desktop platform. BenchLife has...\nKeep on reading: GIGABYTE Z990 AERO WOOD pictured",
+      "published_utc": "2026-12-18T15:28:38+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a3039cf9921970939bc9",
+      "title": "Los Santos and Eorzea Have the Same Money Problem",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/los-santos-and-eorzea-have-the-same-money-problem/",
+      "summary": "Rockstar’s cash loop and Square Enix’s gil market look nothing alike on the surface. Underneath, they put players in exactly the same spot.\nAnyone who has spent a few hundred hours in GTA Online knows the feeling. You finish a heist, look at the price of the business you actually want, and do the math on how many more runs it will take. It is a loop Rockstar has refined for more than a decade, and it has shaped how a",
+      "published_utc": "2026-12-18T15:20:18+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "60722514d2ca0758f9f2",
+      "title": "Final Fantasy X launched 25 years ago today in North America, the first Final Fantasy on PlayStation 2",
+      "source": "Bluesky: Shinobi602",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4xbu7p4d22c",
+      "summary": "Final Fantasy X launched 25 years ago today in North America, the first Final Fantasy on PlayStation 2\n\n#FinalFantasy #PS2\n[Bluesky engagement: 23 likes, 2 reposts, 1 replies]",
+      "published_utc": "2026-12-18T15:13:46.740000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 23,
+        "reposts": 2,
+        "replies": 1
+      }
+    },
+    {
+      "id": "9851d219bdd0a9718cf2",
+      "title": "Fate/Extra Record demo launches on PS5 today",
+      "source": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/18/fate-extra-record-demo-launches-on-ps5-today/",
+      "summary": "Today your quest to emerge victorious in the Moon Holy Grail War begins.\nPlay Video\nAvailable now at PlayStation Store, the Fate/Extra Record demo is an expansive introduction to the full game, allowing you to play through the full first week of the game’s story with either protagonist and with any of the three Servants. What’s even better, your saves from the demo will carry over to the full game after release, allo",
+      "published_utc": "2026-12-18T15:01:06+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "f3a24e04a0c0404f5605",
+      "title": "Next Week on XBOX: New Games for December 21 to 25",
+      "source": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
+      "summary": "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X|S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (release dates subject to change). Let’s jump in!\nCast n Chill\nWombat Brawler\n☆ ☆ ☆ ☆ ☆\n★ ★ ★ ★ ★\nGet it now\nCast n Chill – December 21\nCast n Chill ‘s a laid-back fishin’ game for folks",
+      "published_utc": "2026-12-18T15:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "7e66c522c803f38d8382",
+      "title": "IO Interactive Is Officially Working on a Sequel to 007 First Light",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/io-interactive-is-officially-working-on-a-sequel-to-007-first-light/",
+      "summary": "IO Interactive and Amazon MGM Studios today announced that a sequel to the video game 007 First Light is underway. Building on the foundations of 007 First Light, the sequel will expand on everything players loved about Bond’s first adventure. According to the press release, it will have a globe-trotting cinematic story, memorable characters, action … Continue reading IO Interactive Is Officially Working on a Sequel ",
+      "published_utc": "2026-12-18T14:49:33+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "dfed63b7ee8df772e552",
+      "title": "007 First Light Sequel Officially Announced",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/007-first-light-sequel-officially-announced",
+      "summary": "007 First Light has been a big success for IO Interactive, selling more than five million copies since its May 2026 launch.\nSeeing how well the game has performed, the studio has now confirmed that a sequel to James Bond’s latest adventure is in development.\nThe upcoming game builds on the first one, with more of Bond’s story and the features players enjoyed in his first adventure.\nRELATED\nGTA 6's Story Is \"Much Bett",
+      "published_utc": "2026-12-18T14:45:20+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "e3800a76ba4571d409a9",
+      "title": "Romancing SaGa 3: Destinies United details more traveling companions, the Four Sinistrals, Abyss Gates, and War Mode www.gematsu.com/2026/12",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4xa72frbk2i",
+      "summary": "Romancing SaGa 3: Destinies United details more traveling companions, the Four Sinistrals, Abyss Gates, and War Mode www.gematsu.com/2026/12/roma...\n[Bluesky engagement: 10 likes, 3 reposts, 1 replies]",
+      "published_utc": "2026-12-18T14:44:02.793000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 10,
+        "reposts": 3,
+        "replies": 1
+      }
+    },
+    {
+      "id": "8cad4ed38a01fbf5967f",
+      "title": "Romancing SaGa 3: Destinies United details more traveling companions, the Four Sinistrals, Abyss Gates, and War Mode",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/romancing-saga-3-destinies-united-details-more-traveling-companions-the-four-sinistrals-abyss-gates-and-war-mode",
+      "summary": "Square Enix has released new information and screenshots for Romancing SaGa 3: Destinies United introducing …\nSource",
+      "published_utc": "2026-12-18T14:43:48+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "848b9615fa56dd0955b4",
+      "title": "GTA 5’s Story Not As Good As GTA 6’s, Michael’s Actor Says",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gta-5s-story-not-as-good-as-gta-6s-michaels-actor-says/",
+      "summary": "The actor who plays Michael in GTA 5 has stated that their story is not as good as GTA 6's. Here are more details.",
+      "published_utc": "2026-12-18T14:41:34+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "1afb5e2ae9d030f3f14a",
+      "title": "Radeon RX 9050 8GB Low Profile launches in Japan for $296",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/radeon-rx-9050-8gb-low-profile-launches-in-japan-for-296",
+      "summary": "Crowxis confirms Radeon RX 9050 Low Profile pricing and release date Triple-fan RDNA 4 graphics card gets a release date Crowxis has officially announced the pricing and availability of its...\nKeep on reading: Radeon RX 9050 8GB Low Profile launches in Japan for $296",
+      "published_utc": "2026-12-18T14:34:26+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "007-first-light-sequel-announced-io-interactive",
       "title": "Сиквел 007 First Light официально находится в разработке",
@@ -13413,18 +13605,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Insider Gaming, GAMINGbible, TheGamer, Push Square)"
-    },
-    {
-      "id": "e90421cbbbe4039174b8",
-      "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/",
-      "summary": "How to start the 1010 Murals secret mission and find all murals in Grand Theft Auto 6…\nSource",
-      "published_utc": "2026-12-18T14:29:45+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "e42d4f8ea7cbe64bf8ac",
@@ -13441,18 +13621,6 @@
         "reposts": 3,
         "replies": 1
       }
-    },
-    {
-      "id": "643985dff3b382c12d87",
-      "title": "007 First Light is officially getting a sequel",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/",
-      "summary": "IO Interactive and Amazon MGM confirm 007 First Light 2 is in development…\nSource",
-      "published_utc": "2026-12-18T14:20:15+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "e1c8ce7e4a84e9fafac1",
@@ -13478,18 +13646,6 @@
       "summary": "A sequel to 007 First Light is underway at IO Interactive, the developer announced in …\nSource",
       "published_utc": "2026-12-18T14:15:26+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "10d738c89f87aa07f6fb",
-      "title": "007 First Light Sequel Announced, in Development Now",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/007-first-light-sequel-announced-in-development-now",
-      "summary": "\"The best is yet to come\".\nIO Interactive and Amazon MGM Studios have confirmed a sequel to 007 First Light is now officially in development.\nHaving sold over five million copies of the base game, the two companies jointly revealed the follow-up shall \"expand on everything players loved about Bond’s first adventure: a globe-trotting cinematic story, memorable characters, action set-pieces, gadgets, and creative appro",
-      "published_utc": "2026-12-18T14:15:00+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -13532,18 +13688,6 @@
       "engagement": {}
     },
     {
-      "id": "75556612ab29d74fe1d7",
-      "title": "The best game soundtracks of 2026, chosen by game composers",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/best-game-soundtracks-of-2026/",
-      "summary": "100 game composers including Masayoshi Soken, Lena Raine, and Ryo Watanabe share their game music highlights from 2026…\nSource",
-      "published_utc": "2026-12-18T13:46:09+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "63890749510d601bab37",
       "title": "MAXSUN introduces Intel Arc Pro B65 Super 32GB with blower cooling and 260W board power",
       "source": "VideoCardz",
@@ -13575,30 +13719,6 @@
       "summary": "The PlayStation Blog Game of the Year awards celebrate the PlayStation titles and creatives that helped define our collective gaming year. When polls opened December 1 and the nominees across the awards’ 19 categories were revealed, it was up to you, the player, to cast your vote and shape who would be earning the top nods in 2026’s shortlisted selection.\nAnd what a 12 months it has been: the return of big names, all",
       "published_utc": "2026-12-18T13:01:49+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "b6a5973a88ccf12f3108",
-      "title": "Rayman Legends Retold's Second Update Brings Another 250+ Fixes, Here Are The Patch Notes",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/rayman-legends-retolds-second-update-brings-another-250plus-fixes-here-are-the-patch-notes",
-      "summary": "All hands on deck.\nIt hasn't even been two weeks, but Rayman Legends Retold is already getting a second patch.\nSqueaking in the update before the Holiday season, Ubisoft reconfirmed that Rayman \"will continue to be around in 2027\".\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-18T13:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "4b2f8e44c29a0ac5fcc4",
-      "title": "Fanatical’s Winter Sale has just added even more discounts, including nearly 40% off Star Wars Galactic Racer",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-just-added-even-more-discounts-including-nearly-40-off-star-wars-galactic-racer/",
-      "summary": "Titles from Bethesda, Bandai Namco, Xbox, Sega and PlayStation have been added…\nSource",
-      "published_utc": "2026-12-18T12:59:34+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -13693,30 +13813,6 @@
       }
     },
     {
-      "id": "022cb21cef7d74a498c2",
-      "title": "Oblivion Remastered Multiplayer Mod V1.3.2 Released",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/oblivion-remastered-multiplayer-mod-v1-3-2-released/",
-      "summary": "In March 2026, we informed you about a multiplayer mod for The Elder Scrolls IV: Oblivion Remastered. That mod came out in Early Access on October 15th, and yesterday it received a new update. So, since I missed its initial EA launch, it’s time to share it with you. OblivionMP lets players explore Cyrodiil and … Continue reading Oblivion Remastered Multiplayer Mod V1.3.2 Released →",
-      "published_utc": "2026-12-18T11:42:20+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "678cce0ab552f91a584a",
-      "title": "A Fan Is Porting Xenoblade Chronicles X to Unreal Engine 5 for PC",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/videotrailer-news/a-fan-is-porting-xenoblade-chronicles-x-to-unreal-engine-5-for-pc/",
-      "summary": "Last month, we informed you about the unofficial PC port of Xenoblade Chronicles X. That game came out on the Nintendo Switch, and by today’s standards, it looks quite dated. But PC gamers may be able to enjoy it with better graphics, as Reddit’s ‘FaintedDragon‘ is trying to port it to Unreal Engine 5. This … Continue reading A Fan Is Porting Xenoblade Chronicles X to Unreal Engine 5 for PC →",
-      "published_utc": "2026-12-18T11:22:14+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "gta-6-us-sales-record-breaking-launch",
       "title": "GTA VI — самый успешный запуск в истории США",
       "source": "RockstarINTEL",
@@ -13728,42 +13824,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (BBC, Deadline, Notebookcheck)"
-    },
-    {
-      "id": "4b05357ecccedfeb294b",
-      "title": "This Mod Turns Fallout 3 Into a Classic Isometric Turn-Based RPG",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/this-mod-turns-fallout-3-into-a-classic-isometric-turn-based-rpg/",
-      "summary": "Fallout 3 was the first Fallout game that had a first-person perspective. This rubbed a lot of Fallout 1 and 2 fans the wrong way. But now, a new mod has been released that turns it into a classic isometric, turn-based RPG. The new camera gives you a view from above, much like the first … Continue reading This Mod Turns Fallout 3 Into a Classic Isometric Turn-Based RPG →",
-      "published_utc": "2026-12-18T10:59:04+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "348d5a2f660c0f96c937",
-      "title": "PowerColor launches €1,400 Radeon RX 9070 XT Red Devil Relics Edition with UV-reactive backplates",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/powercolor-launches-e1400-radeon-rx-9070-xt-red-devil-relics-edition-with-uv-reactive-backplates",
-      "summary": "PowerColor's new Red Devil comes with a UV flashlight PowerColor has officially introduced its Radeon RX 9070 XT Red Devil Relics Edition. The graphics card features an Egyptian-themed backplate with...\nKeep on reading: PowerColor launches €1,400 Radeon RX 9070 XT Red Devil Relics Edition with UV-reactive backplates",
-      "published_utc": "2026-12-18T10:48:54+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "fd12e2ecd82882647df1",
-      "title": "GeForce RTX 3070 Ti officially returns, uses repurposed RTX 3080 Ti GPU",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/geforce-rtx-3070-ti-officially-returns-uses-repurposed-rtx-3080-ti-gpu",
-      "summary": "GeForce RTX 3070 Ti returns to stores for $544, uses repurposed RTX 3080 Ti GPU Gainward brings back the GeForce RTX 3070 Ti. The GeForce RTX 3070 Ti is back...\nKeep on reading: GeForce RTX 3070 Ti officially returns, uses repurposed RTX 3080 Ti GPU",
-      "published_utc": "2026-12-18T10:45:37+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "steamos-3-10-3-lenovo-legion-go-2-gpu-performance",
@@ -14433,22 +14493,6 @@
         "velocity": 2.3
       },
       "verification_ru": "🔎 Первоисточник: Windows Latest"
-    },
-    {
-      "id": "8be587e2def3e287dad5",
-      "title": "Village in the Shade DLC 'Invasive Species' announced www.gematsu.com/2026/12/vill...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4uqzrvue225",
-      "summary": "Village in the Shade DLC 'Invasive Species' announced www.gematsu.com/2026/12/vill...\n[Bluesky engagement: 9 likes, 4 reposts, 0 replies]",
-      "published_utc": "2026-12-17T15:07:20.504000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 9,
-        "reposts": 4,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -14456,45 +14500,45 @@
       "etag": "\"27c7070d01308a5a29ee0c131af65527\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"1cab2698927c35ef2b1c0b5030038537\"",
-      "last_modified": "Thu, 17 Dec 2026 22:05:50 GMT"
+      "etag": "W/\"5fa02f3465e7d38a8c89cc9d2b8343fd\"",
+      "last_modified": "Fri, 18 Dec 2026 15:23:34 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"18dd1a8ac08ca54ce1dbe429f7f185f3\"",
-      "last_modified": "Fri, 18 Dec 2026 14:01:56 GMT"
+      "etag": "\"934256d4a76daca144ae0e1b07f2db5d\"",
+      "last_modified": "Fri, 18 Dec 2026 15:01:16 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 14:28:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 15:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"27fd91bf36e4a869e8d68c0e833f5f52\"",
-      "last_modified": "Fri, 18 Dec 2026 14:22:42 GMT"
+      "etag": "\"6160cfec4c4520d61ff9419e1784ad41\"",
+      "last_modified": "Fri, 18 Dec 2026 14:43:48 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"cf786d4082a1fe1d4ae8f5220edaea95\"",
-      "last_modified": "Fri, 18 Dec 2026 14:21:20 GMT"
+      "etag": "W/\"b3f497dd01d939fd7b1baa274fac3388\"",
+      "last_modified": "Fri, 18 Dec 2026 15:19:36 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"c10548d9e6faaed7b52b860bf725c78a\""
+      "etag": "W/\"e58b0369d838cbe7022b59070d46420d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b254389-a57\"",
-      "last_modified": "Fri, 18 Dec 2026 14:30:33 GMT"
+      "etag": "W/\"6b255198-a3e\"",
+      "last_modified": "Fri, 18 Dec 2026 15:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Fri, 18 Dec 2026 09:17:10 GMT"
+      "last_modified": "Fri, 18 Dec 2026 15:03:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 14:27:14 GMT"
+      "last_modified": "Fri, 18 Dec 2026 15:31:01 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"dc493751859d4b06b33baa0e0d0e6edf\"",
-      "last_modified": "Fri, 18 Dec 2026 10:43:46 GMT"
+      "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
+      "last_modified": "Fri, 18 Dec 2026 15:20:21 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
-      "last_modified": "Fri, 18 Dec 2026 13:34:20 GMT"
+      "last_modified": "Fri, 18 Dec 2026 15:12:30 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T14:32:07.708672+00:00"
+  "updated_utc": "2026-12-18T15:32:10.887151+00:00"
 }
