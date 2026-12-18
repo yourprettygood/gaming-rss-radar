@@ -1,5 +1,7 @@
 {
   "seen": {
+    "938eac77a67f0fed62eb": "2026-12-18T02:26:32.054000+00:00",
+    "c67cba3c2a634cafc2f6": "2026-12-18T02:00:00+00:00",
     "cd1f74f617d15f970d62": "2026-12-18T01:44:04.968000+00:00",
     "bf8d9f165a02d960d85b": "2026-12-18T01:43:45+00:00",
     "88999d97b955f15f37be": "2026-12-18T01:30:00+00:00",
@@ -4523,47 +4525,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "0",
-        "1",
-        "4",
-        "adds",
-        "blade",
-        "docked",
-        "graphics",
-        "settings",
-        "stellar",
-        "to",
-        "updated",
-        "version"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-16T02:05:00+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "million",
-        "pragmata",
-        "sold",
-        "than",
-        "units"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-16T02:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "million",
-        "pragmata",
-        "sales",
-        "three",
-        "top"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-16T02:30:56+00:00"
-    },
     {
       "tokens": [
         "3",
@@ -13503,9 +13464,36 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-18T01:43:45+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "copies",
+        "million",
+        "pragmata",
+        "sold"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-16T04:15:32.715000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "938eac77a67f0fed62eb",
+      "title": "Famitsu Sales: 12/7/26 - 12/13/26 has been updated with software sales rankings 11 to 30 www.gematsu.com/2026/12/fami...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4vwyblxcc22",
+      "summary": "Famitsu Sales: 12/7/26 - 12/13/26 has been updated with software sales rankings 11 to 30 www.gematsu.com/2026/12/fami...\n[Link]: Famitsu Sales: 12/7/26 – 12/13/26 [Update] — Famitsu has published its estimated physical game software data for Japan for the week of December 7, 2026 to December 13, 2026. (https://www.gematsu.com/2026/12/famitsu-sales-12-7-26-12-13-26)\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-18T02:26:32.054000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
     {
       "id": "cd1f74f617d15f970d62",
       "title": "Touhou Project fighting game Touhou Niku Danmaku announced for PC www.gematsu.com/2026/12/touh...",
@@ -13613,18 +13601,6 @@
       "url": "https://www.youtube.com/watch?v=gvpnmX__jEQ",
       "summary": "Tainted Grail: A King Foretold is the final Tainted Grail adventure, a standalone dark fantasy open-world RPG coming in Q2 2027 to XBOX Series X|S and PC. Explore Tuathan, the homeland of the immortal Foredwellers, at your own pace, shape your character with almost limitless freedom and uncover a brand-new story with no one holding your hand. Wishlist now on XBOX!\nSUBSCRIBE TO XBOX:",
       "published_utc": "2026-12-18T00:03:41+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "26bc7f19bbc158b95802",
-      "title": "ACE COMBAT 8: WINGS OF THEVE | Demo Trailer",
-      "source": "YouTube: Xbox",
-      "url": "https://www.youtube.com/watch?v=wT6HudEcSSI",
-      "summary": "The ACE COMBAT 8: WINGS OF THEVE Demo is available now!\nTake your first steps into the skies of Strangereal and begin your fight for the fate of the FCU.\nGet ACE COMBAT 8: WINGS OF THEVE:\nStandard Edition:\nDeluxe Edition:\nThe Deluxe Edition of ACE COMBAT 8: WINGS OF THEVE includes:\nCustomizable Cosmetic Set\nPremium Ace Pass Plus Voucher\nSUBSCRIBE TO XBOX:",
-      "published_utc": "2026-12-18T00:00:34+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -14636,11 +14612,11 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 02:00:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 02:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"d38a6e28d802d3f2853250aafd43fcbd\"",
-      "last_modified": "Fri, 18 Dec 2026 01:49:06 GMT"
+      "etag": "\"2f44b7e9444de1970c9dcf00ffb21938\"",
+      "last_modified": "Fri, 18 Dec 2026 02:28:55 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"6598365575539722d6c9d3c86de239de\"",
@@ -14650,14 +14626,14 @@
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2493c0-a7f\"",
-      "last_modified": "Fri, 18 Dec 2026 02:00:32 GMT"
+      "etag": "W/\"6b249ac8-a82\"",
+      "last_modified": "Fri, 18 Dec 2026 02:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 01:57:22 GMT"
+      "last_modified": "Fri, 18 Dec 2026 02:31:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14668,5 +14644,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T02:01:21.078916+00:00"
+  "updated_utc": "2026-12-18T02:31:23.525073+00:00"
 }
