@@ -1,5 +1,8 @@
 {
   "seen": {
+    "32d12b82f751bab51bf6": "2026-12-18T01:00:00+00:00",
+    "29bca6639c6e0427c338": "2026-12-18T00:45:41.722000+00:00",
+    "8a9be0312ac181e91978": "2026-12-18T00:45:15+00:00",
     "ecc6fa4dc2f9232c1748": "2026-12-18T00:03:41+00:00",
     "26bc7f19bbc158b95802": "2026-12-18T00:00:34+00:00",
     "2a3a8b816ee6acc898fb": "2026-12-18T00:00:30+00:00",
@@ -3686,12 +3689,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "rahul-kohli-saros-actor-quitting-games-toxic-community",
-      "summary": "Rahul Kohli considers quitting game acting due to toxic gaming community",
-      "source": "Push Square",
-      "sent_utc": "2026-12-15T01:01:40.399073+00:00"
-    },
-    {
       "topic": "microsoft-removes-legacy-bios-support-windows-11",
       "summary": "Microsoft removing legacy BIOS support in Windows 11 27H2",
       "source": "Bluesky: Tom Warren",
@@ -4519,50 +4516,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1",
-        "4",
-        "change",
-        "costume",
-        "persona",
-        "revival",
-        "vol"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-16T00:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "52",
-        "an",
-        "at",
-        "avengers",
-        "debuts",
-        "doomsday",
-        "film",
-        "lowest",
-        "on",
-        "rotten",
-        "tomatoes"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-16T00:59:00+00:00"
-    },
-    {
-      "tokens": [
-        "axes",
-        "boob",
-        "clank",
-        "easter",
-        "egg",
-        "enlarging",
-        "inexplicably",
-        "ratchet"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-16T01:00:00+00:00"
-    },
     {
       "tokens": [
         "0",
@@ -13549,9 +13502,49 @@
       ],
       "source": "YouTube: Xbox",
       "first_seen_utc": "2026-12-18T00:03:41+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "hyped",
+        "in",
+        "massive",
+        "minute",
+        "montage"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-18T01:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "29bca6639c6e0427c338",
+      "title": "Ace Combat 8: Wings of Theve demo now available www.gematsu.com/2026/12/ace-...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4vrdxkluc22",
+      "summary": "Ace Combat 8: Wings of Theve demo now available www.gematsu.com/2026/12/ace-...\n[Bluesky engagement: 18 likes, 18 reposts, 0 replies]",
+      "published_utc": "2026-12-18T00:45:41.722000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 18,
+        "reposts": 18,
+        "replies": 0
+      }
+    },
+    {
+      "id": "8a9be0312ac181e91978",
+      "title": "Ace Combat 8: Wings of Theve demo now available",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/ace-combat-8-wings-of-theve-demo-now-available",
+      "summary": "A demo for Ace Combat 8: Wings of Theve is now available for PlayStation 5…\nSource",
+      "published_utc": "2026-12-18T00:45:15+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ecc6fa4dc2f9232c1748",
       "title": "Tainted Grail A King Foretold Announcement Trailer",
@@ -13674,18 +13667,6 @@
       }
     },
     {
-      "id": "da9d3453115ca441a188",
-      "title": "Tabletop Simulator Claims Zero AI Assets Used During 2.0 Review Bomb",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/tabletop-simulator-claims-zero-ai-assets/",
-      "summary": "Tabletop Simulator has been largely adored since it first came out. Now, the 2.0 update is making players question how it was made.",
-      "published_utc": "2026-12-17T21:35:13+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "sideshow-rockstar-official-gta-6-figures",
       "title": "Rockstar анонсировала официальные фигурки по GTA 6",
       "source": "Insider Gaming",
@@ -13707,18 +13688,6 @@
       "published_utc": "2026-12-17T21:32:16.747969+00:00",
       "tier": "HOT",
       "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "38d28bd0b549f8182a61",
-      "title": "Lords of the Fallen 2 Gets a Combat-Focused Gameplay Trailer",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/videotrailer-news/lords-of-the-fallen-2-gets-a-combat-focused-gameplay-trailer/",
-      "summary": "CI Games has released a new gameplay trailer for Lords of the Fallen 2 that focuses on its combat mechanics. The game promises to offer visceral executions and devastating Umbral Rites, as well as perfectly timed dodges and the all-new Umbral Grapple. Lords of the Fallen 2 is, as you may have guessed, a new … Continue reading Lords of the Fallen 2 Gets a Combat-Focused Gameplay Trailer →",
-      "published_utc": "2026-12-17T21:14:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -14675,11 +14644,11 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 00:30:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 00:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"ff99044cdc20a1e7ceedc242de3a79c0\"",
-      "last_modified": "Thu, 17 Dec 2026 18:57:36 GMT"
+      "etag": "\"8a583ee3af67e0474fa6c0229252f035\"",
+      "last_modified": "Fri, 18 Dec 2026 00:45:15 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"6598365575539722d6c9d3c86de239de\"",
@@ -14689,14 +14658,14 @@
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b247ea8-a7f\"",
-      "last_modified": "Fri, 18 Dec 2026 00:30:32 GMT"
+      "etag": "W/\"6b2485b0-a7f\"",
+      "last_modified": "Fri, 18 Dec 2026 01:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 00:30:53 GMT"
+      "last_modified": "Fri, 18 Dec 2026 01:00:27 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14707,5 +14676,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T00:31:11.076905+00:00"
+  "updated_utc": "2026-12-18T01:01:59.350578+00:00"
 }
