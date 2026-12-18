@@ -1,5 +1,8 @@
 {
   "seen": {
+    "94215ec4cd9ad19bc576": "2026-12-18T20:00:00+00:00",
+    "4f76d5c51bbf507e94ca": "2026-12-18T19:32:21+00:00",
+    "dc1c29da23909d41266b": "2026-12-18T19:28:47+00:00",
     "a13f650bf987baa6960c": "2026-12-18T19:18:48+00:00",
     "7f1894b18cb7bfa271fa": "2026-12-18T19:13:31+00:00",
     "28c590965892d93a32a7": "2026-12-18T19:01:55+00:00",
@@ -4673,127 +4676,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "helldivers",
-        "ii",
-        "leaked",
-        "prototype",
-        "seemingly"
-      ],
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "first_seen_utc": "2026-12-16T19:36:41+00:00"
-    },
-    {
-      "tokens": [
-        "conversation",
-        "did",
-        "incredibly",
-        "interrupt",
-        "my",
-        "normal",
-        "why"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T19:48:45+00:00"
-    },
-    {
-      "tokens": [
-        "changes",
-        "halo",
-        "leadership",
-        "major",
-        "make",
-        "methodical",
-        "studios"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-16T19:50:20+00:00"
-    },
-    {
-      "tokens": [
-        "henry",
-        "rollins"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T19:55:01+00:00"
-    },
-    {
-      "tokens": [
-        "bikes",
-        "blue",
-        "boys",
-        "dropped",
-        "fr",
-        "in",
-        "loot",
-        "luckily",
-        "me",
-        "my",
-        "no",
-        "op"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T19:57:33+00:00"
-    },
-    {
-      "tokens": [
-        "in",
-        "jason",
-        "safehouse",
-        "weirdness"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T19:58:14+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "100",
-        "chapter",
-        "circumstances",
-        "do",
-        "ending",
-        "in",
-        "know",
-        "lead",
-        "to",
-        "we",
-        "what"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T19:59:37+00:00"
-    },
-    {
-      "tokens": [
-        "drugs",
-        "lucia",
-        "on"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T19:59:45+00:00"
-    },
-    {
-      "tokens": [
-        "business",
-        "juggernaut",
-        "partners"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T19:59:45+00:00"
-    },
-    {
-      "tokens": [
-        "die",
-        "embarrassing",
-        "most",
-        "possibly",
-        "to",
-        "way"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T20:00:06+00:00"
-    },
     {
       "tokens": [
         "11",
@@ -12867,24 +12749,6 @@
     },
     {
       "tokens": [
-        "as",
-        "boss",
-        "bungie",
-        "cj",
-        "cowan",
-        "exit",
-        "halo",
-        "hintze",
-        "joins",
-        "lead",
-        "methodical",
-        "narrative"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-16T19:36:40.888000+00:00"
-    },
-    {
-      "tokens": [
         "capcom",
         "diana",
         "gift",
@@ -12917,6 +12781,29 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-18T19:18:48+00:00"
+    },
+    {
+      "tokens": [
+        "favorite",
+        "moments",
+        "of",
+        "on",
+        "week"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-18T19:28:47+00:00"
+    },
+    {
+      "tokens": [
+        "555",
+        "cheer",
+        "episode",
+        "goty",
+        "holiday",
+        "podcast"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-18T19:32:21+00:00"
     }
   ],
   "brief_pool": [
@@ -12929,6 +12816,30 @@
       "published_utc": "2026-12-18T19:32:30.071057+00:00",
       "tier": "HOT",
       "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "4f76d5c51bbf507e94ca",
+      "title": "Official PlayStation Podcast Episode 555: GOTY and Holiday Cheer",
+      "source": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/18/official-playstation-podcast-episode-555-goty-and-holiday-cheer/",
+      "summary": "Email us at PSPodcast@sony.com !\nSubscribe via Apple Podcasts , Spotify , or download here\nHey, y’all! Sid, Brett, Tim, and I are back this week for the last show of 2026 to talk about our favorite gaming experiences of the year, go over PlayStation Blog GOTW awards 2026 winners, and prepare for more gaming discussions in the New Year.\nStuff We Talked About\nHoliday Cards — Head to the article to see 100+ greeting car",
+      "published_utc": "2026-12-18T19:32:21+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "dc1c29da23909d41266b",
+      "title": "XBOX's Favorite Moments of 2026 | This Week on XBOX",
+      "source": "YouTube: Xbox",
+      "url": "https://www.youtube.com/watch?v=-VO6OIuBHzA",
+      "summary": "This week we are taking a look back at some of our favorite moments of 2026! From new games and hardware, to celebrating 25 years of XBOX! Let's jump in!\n00:00 Introduction\n00:20 Developer Direct\n00:46 EXODUS Promo\n01:10 Project Helix\n01:26 Partner Preview 2026\n01:39 XBOX First Look: METRO 2039\n02:00 Forza Horizon 6\n02:11 XBOX Presents: A Special Look Stranger Than Heaven\n02:50 XBOX Games Showcase\n03:33 Halo: Campaig",
+      "published_utc": "2026-12-18T19:28:47+00:00",
+      "tier": "T1",
+      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -13109,18 +13020,6 @@
       "engagement": {}
     },
     {
-      "id": "a36fb7702cb4e2a7a226",
-      "title": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
-      "summary": "Steady climbing.\nAggro Crab and Landfall's delightful co-op climber, Peak , has just been updated on Switch 2, and it includes a welcome feature for smoother gameplay.\nThe ver. 3.2.0 patch is now available, complete with an FPS Lock option on Switch 2. This should keep things running smoothly at a capped frame rate when summiting dangerous peaks with your pals. The S2 version has also been patched with some save file",
-      "published_utc": "2026-12-18T17:45:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "injustice-3-nintendo-switch-2-preorder-trailer",
       "title": "Анонсирован файтинг Injustice 3 — релиз на Nintendo Switch 2 состоится 27 апреля 2027 года",
       "source": "YouTube: Nintendo America",
@@ -13165,18 +13064,6 @@
       "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine . You can see the original article, and so much more, right here .\nIt’s not every day that the designer of a new piece of technology explains its appeal by telling you how… adorable people find it.\n“When we’ve shown models internally, the first thing people do when they pick it up is to hold it close to their chest and squeeze it,” Lead Designer",
       "published_utc": "2026-12-18T17:00:00+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "03c3f1807ccd623a860c",
-      "title": "Guide: 70+ Of The Best Discounted Switch 1 & 2 Games In Nintendo's 'Holiday Deals' Sale (Europe)",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/guides/70plus-of-the-best-discounted-switch-1-and-2-games-in-nintendos-holiday-deals-sale-europe",
-      "summary": "The best of the best.\nNintendo is celebrating the holidays in the most festive way it knows how: with a big old eShop sale.\nThe ' Holiday Deals ' sale is now live, bringing discounts to all manner of titles until 10th January . What's more, a batch of new titles will be subbed in on 31st December , so you can expect to find even more in the coming weeks.\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-18T17:00:00+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -13986,15 +13873,15 @@
       "etag": "\"27c7070d01308a5a29ee0c131af65527\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"fb317b25317531483e3236a786c77936\"",
-      "last_modified": "Fri, 18 Dec 2026 17:00:00 GMT"
+      "etag": "W/\"831c0cb65f1898f8e10008f416e4c34a\"",
+      "last_modified": "Fri, 18 Dec 2026 20:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"d0db8191ab7ac3dd1a4be1e04fd7850c\"",
-      "last_modified": "Fri, 18 Dec 2026 19:28:42 GMT"
+      "etag": "\"70201703ddf9258953bc6a8db787aebe\"",
+      "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 19:28:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 19:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
@@ -14008,14 +13895,14 @@
       "etag": "W/\"8495044e94b223cdbb61a343532d03be\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2589d9-9f5\"",
-      "last_modified": "Fri, 18 Dec 2026 19:30:33 GMT"
+      "etag": "W/\"6b2590e0-9f5\"",
+      "last_modified": "Fri, 18 Dec 2026 20:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 18:36:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 19:26:20 GMT"
+      "last_modified": "Fri, 18 Dec 2026 20:01:06 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -14026,5 +13913,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-18T19:32:30.478514+00:00"
+  "updated_utc": "2026-12-18T20:01:44.022359+00:00"
 }
