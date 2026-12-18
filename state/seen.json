@@ -1,5 +1,10 @@
 {
   "seen": {
+    "63097bdb317819b497eb": "2026-12-18T13:56:49.694000+00:00",
+    "75556612ab29d74fe1d7": "2026-12-18T13:46:09+00:00",
+    "63890749510d601bab37": "2026-12-18T13:39:31+00:00",
+    "76aa184f7d59bfe7d479": "2026-12-18T13:34:20+00:00",
+    "4628e8b765bfeaad41ee": "2026-12-18T13:34:19+00:00",
     "bd504de64b888f43d244": "2026-12-18T13:30:00+00:00",
     "e3c82b692fbaf4723499": "2026-12-18T13:01:49+00:00",
     "b6a5973a88ccf12f3108": "2026-12-18T13:00:00+00:00",
@@ -33,6 +38,7 @@
     "c0651b403a125e07aeac": "2026-12-18T09:22:40+00:00",
     "fd45acec26b1478b891f": "2026-12-18T09:17:10+00:00",
     "aa9912e71680a0483444": "2026-12-18T09:11:17+00:00",
+    "5636ef64cde608b459ca": "2026-12-18T09:00:23+00:00",
     "6a2f2920e452fe164304": "2026-12-18T08:05:28+00:00",
     "55539c1513b65c62dcbd": "2026-12-18T07:43:23+00:00",
     "9cdc32585f85a45d5d6d": "2026-12-18T07:06:07.958000+00:00",
@@ -3748,18 +3754,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "metroid-ravenous-nintendo-direct-announced",
-      "summary": "Nintendo Direct for Metroid Ravenous announced January 7th",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-15T14:01:44.815400+00:00"
-    },
-    {
-      "topic": "nvidia-geforce-rtx-unofficial-vgpu-support",
-      "summary": "Open-IOV-RS enables unofficial vGPU support for GeForce cards",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-15T14:01:44.815400+00:00"
-    },
-    {
       "topic": "the-elder-scrolls-vi-seamless-loading-screens-creation-engine-3",
       "summary": "TES6 aims for seamless loading with Creation Engine 3",
       "source": "MP1st",
@@ -4578,6 +4572,22 @@
       "sent_utc": "2026-12-18T13:31:31.844408+00:00",
       "url": "https://www.pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content",
       "tier": "HOT"
+    },
+    {
+      "topic": "gta-6-story-better-than-gta-5-ned-luke",
+      "summary": "Ned Luke claims GTA 6 story surpasses GTA 5",
+      "source": "MP1st",
+      "sent_utc": "2026-12-18T14:03:29.672053+00:00",
+      "url": "https://mp1st.com/news/gta-6-story-much-better-than-gta-5",
+      "tier": "RED"
+    },
+    {
+      "topic": "gta-6-retains-55-percent-gaming-time-three-weeks-after-launch",
+      "summary": "GTA 6 holds 55% of player time three weeks post-launch",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-18T14:03:29.672053+00:00",
+      "url": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4589,118 +4599,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "arts",
-        "backed",
-        "be",
-        "brand",
-        "by",
-        "electronic",
-        "entertainment",
-        "folded",
-        "pif",
-        "saudi",
-        "savvy",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-16T13:32:30+00:00"
-    },
-    {
-      "tokens": [
-        "00",
-        "01",
-        "16",
-        "3",
-        "bloody",
-        "dlc",
-        "insurrection",
-        "nioh",
-        "on",
-        "prepares",
-        "update"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-16T13:33:31+00:00"
-    },
-    {
-      "tokens": [
-        "developer",
-        "in",
-        "interview",
-        "palfarm",
-        "palworld"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-16T13:35:13+00:00"
-    },
-    {
-      "tokens": [
-        "castle",
-        "did",
-        "gate",
-        "hyrule",
-        "in",
-        "know",
-        "ocarina",
-        "of",
-        "random",
-        "secret",
-        "time",
-        "you"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-16T13:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "007",
-        "025",
-        "1",
-        "16",
-        "4",
-        "as",
-        "hotfix",
-        "light",
-        "on",
-        "released",
-        "update",
-        "version"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-16T13:47:53+00:00"
-    },
-    {
-      "tokens": [
-        "arabia",
-        "ea",
-        "group",
-        "merge",
-        "saudi",
-        "savvy",
-        "to"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-16T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "development",
-        "dokev",
-        "update"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-16T14:00:10+00:00"
-    },
-    {
-      "tokens": [
-        "dokev",
-        "in"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-16T14:00:42+00:00"
-    },
     {
       "tokens": [
         "adventure",
@@ -5313,20 +5211,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-16T17:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "competing",
-        "despite",
-        "gta",
-        "other",
-        "really",
-        "selling",
-        "still",
-        "well"
-      ],
-      "source": "Reddit: r/PS5",
-      "first_seen_utc": "2026-12-16T13:40:26+00:00"
     },
     {
       "tokens": [
@@ -13476,9 +13360,155 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-18T13:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "andrew",
+        "arabia",
+        "as",
+        "ceo",
+        "company",
+        "ea",
+        "entertainment",
+        "group",
+        "join",
+        "saudi",
+        "savvy",
+        "to"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-16T14:33:10.815000+00:00"
+    },
+    {
+      "tokens": [
+        "blades",
+        "daughter",
+        "devil",
+        "muramasa",
+        "of",
+        "rebellion",
+        "revenant",
+        "tale"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-18T09:00:23+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "6",
+        "actor",
+        "better",
+        "gta",
+        "is",
+        "luke",
+        "michael",
+        "much",
+        "ned",
+        "than"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-18T13:34:19+00:00"
+    },
+    {
+      "tokens": [
+        "55",
+        "6",
+        "according",
+        "accounts",
+        "data",
+        "gta",
+        "of",
+        "players",
+        "still",
+        "three",
+        "time",
+        "to"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-18T13:34:20+00:00"
+    },
+    {
+      "tokens": [
+        "260w",
+        "32gb",
+        "arc",
+        "b65",
+        "blower",
+        "board",
+        "cooling",
+        "intel",
+        "introduces",
+        "maxsun",
+        "power",
+        "pro"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-18T13:39:31+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "by",
+        "chosen",
+        "composers",
+        "of",
+        "soundtracks"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-18T13:46:09+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-story-better-than-gta-5-ned-luke",
+      "title": "Майкл из GTA 5: Сюжет GTA 6 на голову выше нашей игры",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/gta-6-story-much-better-than-gta-5",
+      "summary": "Нед Люк, исполнитель роли Майкла, заявил в подкасте Party Chat, что сюжет GTA 6 гораздо сильнее и глубже, чем в GTA 5. По его словам, GTA 5 была сосредоточена на хаосе и юморе, тогда как новинка предлагает серьезную историю в духе «Бонни и Клайда» с акцентом на отношения. Люк оценил первые 5 часов игры на 8/10, ожидая роста оценки до 10/10 по мере прохождения.",
+      "published_utc": "2026-12-18T14:03:29.672053+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (MP1st, Beebom, Tech4Gamers)"
+    },
+    {
+      "id": "gta-6-retains-55-percent-gaming-time-three-weeks-after-launch",
+      "title": "GTA 6 удерживает 55% игрового времени спустя 3 недели после релиза",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
+      "summary": "Исследование Open World показало, что спустя три недели после выхода GTA 6 игроки тратят на неё 55% своего общего времени. Конкуренты восстанавливаются медленно: Rainbow Six Siege вернула 99% аудитории, а Call of Duty — лишь 25% от дорелизных показателей. Аналитики отмечают, что игроки не возвращаются в старые проекты, а скорее возвращаются к повседневным делам вне игр.",
+      "published_utc": "2026-12-18T14:03:29.672053+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "75556612ab29d74fe1d7",
+      "title": "The best game soundtracks of 2026, chosen by game composers",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/best-game-soundtracks-of-2026/",
+      "summary": "100 game composers including Masayoshi Soken, Lena Raine, and Ryo Watanabe share their game music highlights from 2026…\nSource",
+      "published_utc": "2026-12-18T13:46:09+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "63890749510d601bab37",
+      "title": "MAXSUN introduces Intel Arc Pro B65 Super 32GB with blower cooling and 260W board power",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/maxsun-introduces-intel-arc-pro-b65-super-32gb-with-blower-cooling-and-260w-board-power",
+      "summary": "MAXSUN becomes the third board partner with a custom Arc Pro B65 Super MAXSUN has added the Intel Arc Pro B65 Super 32G Turbo graphics card to its Chinese website....\nKeep on reading: MAXSUN introduces Intel Arc Pro B65 Super 32GB with blower cooling and 260W board power",
+      "published_utc": "2026-12-18T13:39:31+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "cdpr-witcher-4-natural-side-content-exploration",
       "title": "В CDPR создали отдельную команду для побочек в The Witcher 4",
@@ -14522,58 +14552,6 @@
         "reposts": 1,
         "replies": 0
       }
-    },
-    {
-      "id": "6867ce1dec819f99106b",
-      "title": "STRANGER THAN HEAVEN Prologue Demo out:",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4unhh3hn22g",
-      "summary": "STRANGER THAN HEAVEN Prologue Demo out:\nUS PSN store.playstation.com/en-us/produc...\nXbox www.xbox.com/en-us/games/...\n\nSave data carries to full version of the game and offers exclusive Bamboo Bokuto weapon in the full version of the game.\n[Bluesky engagement: 44 likes, 12 reposts, 5 replies]",
-      "published_utc": "2026-12-17T14:03:23.962000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 44,
-        "reposts": 12,
-        "replies": 5
-      }
-    },
-    {
-      "id": "gigabyte-aorus-master-intel-nova-lake-laptop-ces-2027",
-      "title": "GIGABYTE тизерит ультратонкий ноутбук AORUS MASTER на базе Intel Nova Lake",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gigabyte-teases-ultra-thin-aorus-master-gaming-laptop-with-intel-nova-lake",
-      "summary": "GIGABYTE показала тизер нового ультратонкого ноутбука AORUS MASTER с процессорами Intel Core Ultra Series 4 (Nova Lake) для выставки CES 2027. Ранее компания зарегистрировала в ЕЭК шесть конфигураций линейки GEN 3 (варианты JXK, JYK, JZK, QXK, QYK и QZK). Презентация состоится 5 января 2027 года.",
-      "published_utc": "2026-12-17T13:32:10.719129+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "super-mario-galaxy-2-remastered-pc-path-tracing",
-      "title": "Вышел неофициальный ПК-порт Super Mario Galaxy 2 с пантрэсингом",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/super-mario-galaxy-2-remastered-on-pc-with-path-tracing/",
-      "summary": "Состоялся релиз неофициального ПК-порта Super Mario Galaxy 2. Проект поддерживает трассировку путей (Path Tracing), управление с клавиатуры и мыши, неограниченную частоту кадров и любые соотношения сторон экрана, включая 16:9, 21:9 и 32:9.",
-      "published_utc": "2026-12-17T13:32:10.719129+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "methodical-games-hires-bungie-veteran-cj-cowan-halo",
-      "title": "Ветеран Bungie Си Джей Коуэн возглавит сюжет нового Halo в Methodical Games",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
-      "summary": "Ветеран Bungie с 13-летним стажем Си Джей Коуэн (работал над Halo 2, 3, ODST, Reach и Destiny) стал директором по нарративному дизайну в студии Methodical Games для работы над новой неанонсированной игрой по Halo. На фоне этого босс Halo Studios Пьер Хинтце покинул свой пост, а Дэймон Конн стал исполнительным продюсером студии.",
-      "published_utc": "2026-12-17T13:32:10.719129+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -14589,11 +14567,11 @@
       "last_modified": "Fri, 18 Dec 2026 13:02:15 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 13:28:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 13:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"66ede324b0255d27e57e33ee3564800f\"",
-      "last_modified": "Fri, 18 Dec 2026 07:09:39 GMT"
+      "etag": "\"2a2fb9d0a09066f13a408b4af7bede36\"",
+      "last_modified": "Fri, 18 Dec 2026 13:56:02 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"6570b88809846dd0f9f8fd10b0ba271d\"",
@@ -14603,23 +14581,23 @@
       "etag": "W/\"c10548d9e6faaed7b52b860bf725c78a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b253578-ace\"",
-      "last_modified": "Fri, 18 Dec 2026 13:30:32 GMT"
+      "etag": "W/\"6b253c81-adc\"",
+      "last_modified": "Fri, 18 Dec 2026 14:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 09:17:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 13:31:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 14:01:14 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"dc493751859d4b06b33baa0e0d0e6edf\"",
       "last_modified": "Fri, 18 Dec 2026 10:43:46 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
-      "last_modified": "Fri, 18 Dec 2026 11:22:30 GMT"
+      "last_modified": "Fri, 18 Dec 2026 13:34:20 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T13:31:32.381736+00:00"
+  "updated_utc": "2026-12-18T14:03:30.020877+00:00"
 }
