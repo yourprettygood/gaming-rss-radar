@@ -1,6 +1,11 @@
 {
   "seen": {
+    "c31547636238544db9a4": "2026-12-18T18:00:27+00:00",
+    "ee687c19dd9a5e9b55e1": "2026-12-18T17:55:10+00:00",
+    "b1f77ab57004cc7d93ee": "2026-12-18T17:55:06+00:00",
+    "a36fb7702cb4e2a7a226": "2026-12-18T17:45:00+00:00",
     "51b83628588982d5991e": "2026-12-18T17:17:39+00:00",
+    "c892e8e98cd423561954": "2026-12-18T17:17:03+00:00",
     "bf7972c7726023099885": "2026-12-18T17:04:43+00:00",
     "26fa0e213d3d48f77aa3": "2026-12-18T17:00:26+00:00",
     "d77194ad4bbb81a4bf66": "2026-12-18T17:00:00+00:00",
@@ -3807,18 +3812,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-ps2-emulator-in-game-mod",
-      "summary": "Modder runs PS2 emulator inside GTA 6 on PS5 Pro",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-15T18:01:19.313757+00:00"
-    },
-    {
-      "topic": "witcher-4-switch-2-too-early-cdpr",
-      "summary": "CDPR says it is too early to discuss Witcher 4 on Switch 2",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-15T18:01:19.313757+00:00"
-    },
-    {
       "topic": "watch-dogs-legion-directors-cut-announced",
       "summary": "Watch Dogs Legion Director's Cut announced with new content",
       "source": "Insider Gaming",
@@ -4660,219 +4653,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "asked",
-        "early",
-        "knights",
-        "leaked",
-        "of",
-        "old",
-        "pay",
-        "publisher",
-        "republic",
-        "rpg",
-        "slot",
-        "star"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-16T17:34:30+00:00"
-    },
-    {
-      "tokens": [
-        "160",
-        "blackbird",
-        "canada",
-        "cwa",
-        "interactive",
-        "than",
-        "unionize",
-        "workers"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-16T17:37:10+00:00"
-    },
-    {
-      "tokens": [
-        "become",
-        "biggest",
-        "ceo",
-        "ever",
-        "hopes",
-        "interactive",
-        "kotor",
-        "saber",
-        "star",
-        "wars"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-16T17:42:09+00:00"
-    },
-    {
-      "tokens": [
-        "faker",
-        "lck",
-        "nothing",
-        "results",
-        "time",
-        "wins"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-16T17:43:02+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "brings",
-        "dlss",
-        "entirely",
-        "it",
-        "modder",
-        "neural",
-        "npu",
-        "nvidia",
-        "on",
-        "rendering",
-        "runs"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-16T17:45:49+00:00"
-    },
-    {
-      "tokens": [
-        "anybody",
-        "crank",
-        "difficulty",
-        "else",
-        "little",
-        "up",
-        "we",
-        "wish"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T17:51:59+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "can",
-        "gta",
-        "how",
-        "life",
-        "plays",
-        "real",
-        "relationships",
-        "someone",
-        "they",
-        "view",
-        "way"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T17:52:14+00:00"
-    },
-    {
-      "tokens": [
-        "bad",
-        "bro",
-        "damn",
-        "dlc",
-        "in",
-        "make",
-        "memoriam",
-        "rockstar",
-        "so",
-        "to",
-        "wanted"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T17:53:10+00:00"
-    },
-    {
-      "tokens": [
-        "did",
-        "download",
-        "gta",
-        "wrong"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T17:53:36+00:00"
-    },
-    {
-      "tokens": [
-        "encountered",
-        "in",
-        "plates",
-        "states",
-        "which",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T17:53:47+00:00"
-    },
-    {
-      "tokens": [
-        "back",
-        "can",
-        "gunrunner",
-        "if",
-        "it",
-        "kamacho",
-        "never",
-        "registered"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T17:56:16+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "18",
-        "621",
-        "beat",
-        "can",
-        "my",
-        "record",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T17:56:56+00:00"
-    },
-    {
-      "tokens": [
-        "mementos",
-        "tattoos"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T17:57:51+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "2",
-        "8bitdo",
-        "annoying",
-        "bluetooth",
-        "faithful",
-        "gamepad",
-        "gc",
-        "quirks",
-        "recreation",
-        "review",
-        "some"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-16T18:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "anniversary",
-        "astroneer",
-        "year"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-16T18:00:30+00:00"
-    },
-    {
-      "tokens": [
         "free",
         "marathon",
         "starter"
@@ -5306,17 +5086,6 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-16T20:00:06+00:00"
-    },
-    {
-      "tokens": [
-        "astrobot",
-        "except",
-        "it",
-        "loving",
-        "playing"
-      ],
-      "source": "Reddit: r/PS5",
-      "first_seen_utc": "2026-12-16T17:56:25+00:00"
     },
     {
       "tokens": [
@@ -9468,18 +9237,6 @@
     },
     {
       "tokens": [
-        "2",
-        "definitive",
-        "impossible",
-        "lair",
-        "laylee",
-        "yooka"
-      ],
-      "source": "YouTube: Nintendo America",
-      "first_seen_utc": "2026-12-16T18:00:18+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "ai",
         "auto",
@@ -13279,9 +13036,99 @@
       ],
       "source": "YouTube: Xbox",
       "first_seen_utc": "2026-12-18T17:04:43+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "in",
+        "notes",
+        "patch",
+        "peak",
+        "smoother",
+        "update",
+        "welcomes"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-18T17:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "dplus",
+        "kia",
+        "months",
+        "of",
+        "owed",
+        "players",
+        "several",
+        "wages"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T17:55:06+00:00"
+    },
+    {
+      "tokens": [
+        "brings",
+        "geforce",
+        "half",
+        "hdr10",
+        "in",
+        "of",
+        "samsung",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-18T18:00:27+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "c31547636238544db9a4",
+      "title": "Samsung brings HDR10+ GAMING to GeForce NOW in first half of 2027",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/samsung-brings-hdr10-gaming-to-geforce-now-in-first-half-of-2027",
+      "summary": "Samsung brings HDR10+ technologies to cloud gaming Samsung and NVIDIA have announced plans to introduce HDR10+ GAMING and HDR10+ ADAPTIVE to GeForce NOW in the first half of 2027. NVIDIA...\nKeep on reading: Samsung brings HDR10+ GAMING to GeForce NOW in first half of 2027",
+      "published_utc": "2026-12-18T18:00:27+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "ee687c19dd9a5e9b55e1",
+      "title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+      "summary": "Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles.\nRead more",
+      "published_utc": "2026-12-18T17:55:10+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "b1f77ab57004cc7d93ee",
+      "title": "Dplus Kia Players Reportedly Owed Several Months of Wages",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/dplus-kia-players-owed-months-of-wages/",
+      "summary": "It has been reported that five months after failing to pay its LCK players, Dplus Kia players are still owed several months of wages",
+      "published_utc": "2026-12-18T17:55:06+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a36fb7702cb4e2a7a226",
+      "title": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
+      "summary": "Steady climbing.\nAggro Crab and Landfall's delightful co-op climber, Peak , has just been updated on Switch 2, and it includes a welcome feature for smoother gameplay.\nThe ver. 3.2.0 patch is now available, complete with an FPS Lock option on Switch 2. This should keep things running smoothly at a capped frame rate when summiting dangerous peaks with your pals. The S2 version has also been patched with some save file",
+      "published_utc": "2026-12-18T17:45:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "injustice-3-nintendo-switch-2-preorder-trailer",
       "title": "Анонсирован файтинг Injustice 3 — релиз на Nintendo Switch 2 состоится 27 апреля 2027 года",
@@ -13294,6 +13141,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (IGN, GamingBolt, Nintendo Insider)"
+    },
+    {
+      "id": "c892e8e98cd423561954",
+      "title": "Quasimorph - XBOX Launch Trailer",
+      "source": "YouTube: Xbox",
+      "url": "https://www.youtube.com/watch?v=nymvdOOK6QI",
+      "summary": "Play Quasimorph Now on XBOX Series X|S & PC!\nTake on a role of a hardened PMC fighter in a dark turn-based cyberpunk RPG. Engage in unforgiving combat, manage your ship and pile up the bodies of your clones to unravel the dark mystery behind threat to all life.\"\nSUBSCRIBE TO XBOX:",
+      "published_utc": "2026-12-18T17:17:03+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "bf7972c7726023099885",
@@ -14257,88 +14116,6 @@
         "reposts": 1,
         "replies": 0
       }
-    },
-    {
-      "id": "gta-6-stole-players-from-minecraft-ampere",
-      "title": "GTA 6 «убивает» Minecraft: игроки массово бросают кубики ради Вайс-Сити",
-      "source": "GamesIndustry.biz",
-      "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
-      "summary": "Аналитики Ampere Analysis выяснили, что 4,4 млн игроков в Minecraft перешли в GTA 6, причем 53% (2,3 млн) из них полностью забросили Minecraft. В то же время Fortnite и Call of Duty пострадали меньше: большинство их аудитории (78%) продолжили играть в обе игры параллельно с новинкой.",
-      "published_utc": "2026-12-17T17:54:37.918724+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (GamesIndustry.biz)"
-    },
-    {
-      "id": "the-game-awards-2026-most-watched-history",
-      "title": "TGA 2026 — самый просматриваемый ивент в истории индустрии",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/the-game-awards-2026-is-the-most-watched-in-history/",
-      "summary": "Церемония The Game Awards 2026 собрала 205 млн зрителей, что на 20% больше показателей прошлого года. Пиковый онлайн на западных платформах достиг 5,7 млн человек, а просмотры на YouTube выросли на 54%, достигнув 3,7 млн одновременных зрителей.",
-      "published_utc": "2026-12-17T17:54:37.918724+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "msi-4k-360hz-qd-oled-monitor-q1-2027",
-      "title": "Монитор мечты: MSI готовит 4K 360Hz QD-OLED монстра",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/msi-4k-360hz-qd-oled-dream-spec-gaming-monitor-is-launching-in-late-q1-2027",
-      "summary": "Модель MSI MPG OLED 322URDX36 выйдет в конце Q1 2027 года. Панель поддерживает 4K при 360Hz (требуется DisplayPort 2.1), яркость HDR достигает 1800 нит, а гарантия от выгорания составляет 3 года.",
-      "published_utc": "2026-12-17T17:54:37.918724+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "the-game-awards-2026-record-205m-livestreams",
-      "title": "The Game Awards 2026 установили рекорд: 205 миллионов зрителей",
-      "source": "Bluesky: Shinobi602",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4uyheftdk2a",
-      "summary": "Церемония The Game Awards 2026 достигла исторического максимума, собрав 205 миллионов глобальных трансляций. Данные подтверждают статус шоу как крупнейшего игрового события года.",
-      "published_utc": "2026-12-17T17:32:26.495966+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 13,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "mega-man-legends-remaster-collection-tease",
-      "title": "Слух: Capcom намекнула на ремастер Mega Man Legends",
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1yn7ywp/a_mega_man_legends_remaster_tease_may_have_been/",
-      "summary": "В видео к 40-летию Mega Man фанаты заметили обновленные текстуры и новый скайбокс в Mega Man Legends 1. Облака в ролике выглядят реалистичнее и не вращаются вместе с камерой, что невозможно в оригинальных версиях для PS1, N64, PC и PSP.",
-      "published_utc": "2026-12-17T17:32:26.495966+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": true,
-      "engagement": {
-        "score": 1,
-        "comments": 0,
-        "velocity": 3.6
-      },
-      "verification_ru": "🔎 Первоисточник: Rockman Corner / Reddit (r/GamingLeaksAndRumours)"
-    },
-    {
-      "id": "caves-of-qud-switch-2-free-upgrade-pack",
-      "title": "Caves of Qud получит бесплатный апгрейд для Switch 2",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
-      "summary": "Kitfox Games выпустила бесплатное обновление для Switch 2 в Америке (в Европе — в начале 2027 года), добавляющее поддержку мыши и улучшенную производительность. Отдельного цифрового порта не будет, но Lost in Cult открыла предзаказы на физическое издание за £34.99 и £59.99 с доставкой в Q1/Q2 2027.",
-      "published_utc": "2026-12-17T17:32:26.495966+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -14354,28 +14131,28 @@
       "last_modified": "Fri, 18 Dec 2026 15:01:16 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 17:28:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 17:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"91dcdc20b69b966f52178bb7412f9f9c\"",
       "last_modified": "Fri, 18 Dec 2026 16:29:21 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"e96ff20fb0a7a11fd2a30ab6fa8db259\"",
-      "last_modified": "Fri, 18 Dec 2026 16:23:25 GMT"
+      "etag": "W/\"649462c2220b2c000cd2b853ac6ffc69\"",
+      "last_modified": "Fri, 18 Dec 2026 17:55:10 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"8495044e94b223cdbb61a343532d03be\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b256db8-a3e\"",
-      "last_modified": "Fri, 18 Dec 2026 17:30:32 GMT"
+      "etag": "W/\"6b2574c1-a3e\"",
+      "last_modified": "Fri, 18 Dec 2026 18:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Fri, 18 Dec 2026 16:52:20 GMT"
+      "last_modified": "Fri, 18 Dec 2026 17:55:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 17:28:47 GMT"
+      "last_modified": "Fri, 18 Dec 2026 18:01:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -14386,5 +14163,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T17:31:56.868358+00:00"
+  "updated_utc": "2026-12-18T18:01:54.909657+00:00"
 }
