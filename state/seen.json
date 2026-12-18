@@ -1,5 +1,7 @@
 {
   "seen": {
+    "e1e87a30628e76261459": "2026-12-18T03:49:03.448000+00:00",
+    "0f6fd02a9aed73dd4d81": "2026-12-18T03:48:53+00:00",
     "457341a4f3e71e19febf": "2026-12-18T03:05:00+00:00",
     "a089264c1812b257f5d7": "2026-12-18T03:00:32+00:00",
     "1a1bfe9e5fa82d28e5ef": "2026-12-18T02:42:38.432000+00:00",
@@ -13505,9 +13507,55 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-18T03:05:00+00:00"
+    },
+    {
+      "tokens": [
+        "28",
+        "beloved",
+        "blessing",
+        "god",
+        "in",
+        "japan",
+        "konosuba",
+        "on",
+        "prosperity",
+        "to",
+        "town",
+        "wonderful"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-18T03:48:53+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "e1e87a30628e76261459",
+      "title": "KONOSUBA - God's Blessing on This Wonderful World! Prosperity to This Beloved Town! launches February 28, 2027 in Japan www.gematsu.com/2026",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4w3ltmmvs22",
+      "summary": "KONOSUBA - God's Blessing on This Wonderful World! Prosperity to This Beloved Town! launches February 28, 2027 in Japan www.gematsu.com/2026/12/kono...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-18T03:49:03.448000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "0f6fd02a9aed73dd4d81",
+      "title": "KONOSUBA – God’s Blessing on This Wonderful World! Prosperity to This Beloved Town! launches February 28, 2027 in Japan",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/konosuba-gods-blessing-on-this-wonderful-world-prosperity-to-this-beloved-town-launches-february-28-2027-in-japan",
+      "summary": "Free-to-play “trouble-life RPG” KONOSUBA – God’s Blessing on This Wonderful World! Prosperity to This Beloved …\nSource",
+      "published_utc": "2026-12-18T03:48:53+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "a089264c1812b257f5d7",
       "title": "Vindictus: Defying Fate - Open Beta Test Trailer | PS5 Games",
@@ -13569,18 +13617,6 @@
       }
     },
     {
-      "id": "bf8d9f165a02d960d85b",
-      "title": "Touhou Project fighting game Touhou Niku Danmaku announced for PC",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/touhou-project-fighting-game-touhou-niku-danmaku-announced-for-pc",
-      "summary": "Areazero has announced Touhou Niku Danmaku, a fighting game featuring muscled-up versions of Touhou Project …\nSource",
-      "published_utc": "2026-12-18T01:43:45+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "d4bc81367bda9d67d26b",
       "title": "Bounty Sisters 2 announced www.gematsu.com/2026/12/boun...",
       "source": "Bluesky: Gematsu",
@@ -13595,18 +13631,6 @@
         "reposts": 1,
         "replies": 0
       }
-    },
-    {
-      "id": "40dad0a5080c165ea507",
-      "title": "Bounty Sisters 2 announced",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/bounty-sisters-2-announced",
-      "summary": "PiXEL has announced Bounty Sisters 2, a sequel to the vertically scrolling shoot ’em up …\nSource",
-      "published_utc": "2026-12-18T01:16:16+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "eecb2989132e49e29bb2",
@@ -14646,11 +14670,11 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 03:26:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 03:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"439db4a1794c85e097d93885762e4a26\"",
-      "last_modified": "Fri, 18 Dec 2026 02:50:21 GMT"
+      "etag": "\"4135a2373619fa2011dcd07c089442b0\"",
+      "last_modified": "Fri, 18 Dec 2026 03:59:17 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"6598365575539722d6c9d3c86de239de\"",
@@ -14660,14 +14684,14 @@
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b24a8d9-a82\"",
-      "last_modified": "Fri, 18 Dec 2026 03:30:33 GMT"
+      "etag": "W/\"6b24afe0-a7f\"",
+      "last_modified": "Fri, 18 Dec 2026 04:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 03:30:57 GMT"
+      "last_modified": "Fri, 18 Dec 2026 04:01:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14678,5 +14702,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T03:31:10.891281+00:00"
+  "updated_utc": "2026-12-18T04:01:21.213662+00:00"
 }
