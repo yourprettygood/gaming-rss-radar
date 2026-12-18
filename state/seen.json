@@ -4518,22 +4518,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "1",
-        "123",
-        "16",
-        "bug",
-        "diablo",
-        "fixes",
-        "iv",
-        "rolls",
-        "season",
-        "update"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-15T23:42:05+00:00"
-    },
-    {
-      "tokens": [
         "22338",
         "github",
         "merge",
@@ -14657,18 +14641,18 @@
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"49e3e99045b3c0ee56ef603a915c16a8\""
+      "etag": "\"27c7070d01308a5a29ee0c131af65527\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"1cab2698927c35ef2b1c0b5030038537\"",
       "last_modified": "Thu, 17 Dec 2026 22:05:50 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"de08adb6b23757e2597d843687142861\"",
-      "last_modified": "Thu, 17 Dec 2026 13:00:27 GMT"
+      "etag": "\"6f878a2827af564bae360347d50d3a06\"",
+      "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 17 Dec 2026 23:30:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 00:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ff99044cdc20a1e7ceedc242de3a79c0\"",
@@ -14682,14 +14666,14 @@
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b247098-a81\"",
-      "last_modified": "Thu, 17 Dec 2026 23:30:32 GMT"
+      "etag": "W/\"6b2477a2-a80\"",
+      "last_modified": "Fri, 18 Dec 2026 00:00:34 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 17 Dec 2026 23:30:51 GMT"
+      "last_modified": "Fri, 18 Dec 2026 00:00:33 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14700,5 +14684,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-17T23:31:09.600565+00:00"
+  "updated_utc": "2026-12-18T00:01:48.886571+00:00"
 }
