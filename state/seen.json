@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7624f81a01700f94963c": "2026-12-18T20:56:01+00:00",
     "557c553a5eaea96c9f78": "2026-12-18T20:30:00+00:00",
     "9700aacba69b2d7c1932": "2026-12-18T20:03:14+00:00",
     "6c9ff27c48e1e96c4d22": "2026-12-18T20:01:20+00:00",
@@ -4680,130 +4681,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "algorithms",
-        "boss",
-        "eternally",
-        "genshin",
-        "guide",
-        "impact",
-        "in",
-        "matrix",
-        "of",
-        "transcendent",
-        "weekly"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-16T20:38:56+00:00"
-    },
-    {
-      "tokens": [
-        "aid",
-        "commission",
-        "cover",
-        "eu",
-        "fund",
-        "letting",
-        "member",
-        "off",
-        "rules",
-        "sign",
-        "state",
-        "states"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-16T20:48:20+00:00"
-    },
-    {
-      "tokens": [
-        "drivers",
-        "goats",
-        "rydeme"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T20:53:44+00:00"
-    },
-    {
-      "tokens": [
-        "as",
-        "characters",
-        "feels",
-        "goes",
-        "got",
-        "it",
-        "like",
-        "on",
-        "side",
-        "worse"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T20:54:16+00:00"
-    },
-    {
-      "tokens": [
-        "it",
-        "just",
-        "myself",
-        "to",
-        "verify"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T20:55:37+00:00"
-    },
-    {
-      "tokens": [
-        "activities",
-        "becoming",
-        "favorite",
-        "hunting",
-        "is",
-        "my",
-        "of",
-        "one",
-        "quickly"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T20:56:43+00:00"
-    },
-    {
-      "tokens": [
-        "away",
-        "blown",
-        "ever",
-        "re",
-        "we"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T20:56:45+00:00"
-    },
-    {
-      "tokens": [
-        "funny",
-        "interaction"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T20:57:23+00:00"
-    },
-    {
-      "tokens": [
-        "do",
-        "jason",
-        "like",
-        "lucia",
-        "what"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T20:58:56+00:00"
-    },
-    {
-      "tokens": [
-        "burnouts",
-        "rolling"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T21:00:31+00:00"
-    },
     {
       "tokens": [
         "an",
@@ -12754,9 +12631,34 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-18T20:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "delays",
+        "estimates",
+        "shipping",
+        "stage",
+        "tour",
+        "two",
+        "wave"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T20:56:01+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "7624f81a01700f94963c",
+      "title": "Stage Tour Gets Wave Two Shipping Estimates After Delays",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/stage-tour-gets-wave-two-shipping-estimates-after-delays/",
+      "summary": "Stage Tour is still working on getting the pre-orders out for delivery after launch on December 10. RedOctane Games shares wave two updates.",
+      "published_utc": "2026-12-18T20:56:01+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "557c553a5eaea96c9f78",
       "title": "Take on the Horde in Arcade Slay-Em-Up Outbreak Vengeance, Available Now",
@@ -13408,18 +13310,6 @@
       "engagement": {}
     },
     {
-      "id": "307146aacdb011c89542",
-      "title": "Final Fantasy X: 25th Anniversary Interview",
-      "source": "PlayStation Blog",
-      "url": "https://blog.playstation.com/2026/12/18/final-fantasy-x-25th-anniversary-interview/",
-      "summary": "Twenty-five years after its release on the PlayStation 2, Final Fantasy X remains a standout entry in the storied RPG series. After three titles on the PlayStation that had helped redefine storytelling and visuals in games across the industry, FFX was another major generational shift. It was the first entry in the series to be fully voiced, and that, together with the enhanced graphics and capabilities of the PS2, al",
-      "published_utc": "2026-12-18T14:01:40+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "cdpr-witcher-4-natural-side-content-exploration",
       "title": "В CDPR создали отдельную команду для побочек в The Witcher 4",
       "source": "Push Square",
@@ -13831,28 +13721,28 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 20:28:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 20:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
       "last_modified": "Fri, 18 Dec 2026 18:14:56 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"49c45835f56f147b0ed117525d855fa3\"",
-      "last_modified": "Fri, 18 Dec 2026 19:18:49 GMT"
+      "etag": "W/\"0a3f16f244eb04fa1d4c26770616258b\"",
+      "last_modified": "Fri, 18 Dec 2026 20:56:03 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"8f29f19a79914849a0b05cbd1bce87d2\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2597e8-9f5\"",
-      "last_modified": "Fri, 18 Dec 2026 20:30:32 GMT"
+      "etag": "W/\"6b259ef1-9f5\"",
+      "last_modified": "Fri, 18 Dec 2026 21:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 20:30:57 GMT"
+      "last_modified": "Fri, 18 Dec 2026 21:01:20 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -13863,5 +13753,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-18T20:31:14.930065+00:00"
+  "updated_utc": "2026-12-18T21:01:40.818730+00:00"
 }
