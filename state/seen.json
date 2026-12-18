@@ -1,5 +1,6 @@
 {
   "seen": {
+    "9cdc32585f85a45d5d6d": "2026-12-18T07:06:07.958000+00:00",
     "cd00f1a5a813162dd5ea": "2026-12-18T06:57:10+00:00",
     "af8ed435622bcd62ec8b": "2026-12-18T06:28:45.515000+00:00",
     "cc59020f16293b62f921": "2026-12-18T06:28:22+00:00",
@@ -10,6 +11,7 @@
     "dc176ad502fd0bf3102d": "2026-12-18T04:25:00+00:00",
     "e1e87a30628e76261459": "2026-12-18T03:49:03.448000+00:00",
     "0f6fd02a9aed73dd4d81": "2026-12-18T03:48:53+00:00",
+    "10d6dd2ed05ce034f124": "2026-12-18T03:05:25+00:00",
     "457341a4f3e71e19febf": "2026-12-18T03:05:00+00:00",
     "a089264c1812b257f5d7": "2026-12-18T03:00:32+00:00",
     "1a1bfe9e5fa82d28e5ef": "2026-12-18T02:42:38.432000+00:00",
@@ -14677,11 +14679,11 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 06:58:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 07:08:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"9ff3275c92fc6b3487b53a1e2da0b690\"",
-      "last_modified": "Fri, 18 Dec 2026 06:53:44 GMT"
+      "etag": "\"4073d663f670626f13436fd0618f485e\"",
+      "last_modified": "Fri, 18 Dec 2026 07:05:47 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"e47841a4d6cb945983f7ae921faff9b5\"",
@@ -14691,14 +14693,14 @@
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b24da11-a80\"",
-      "last_modified": "Fri, 18 Dec 2026 07:00:33 GMT"
+      "etag": "W/\"6b24db3c-a82\"",
+      "last_modified": "Fri, 18 Dec 2026 07:05:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 06:57:52 GMT"
+      "last_modified": "Fri, 18 Dec 2026 07:05:33 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14709,5 +14711,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T07:01:52.235755+00:00"
+  "updated_utc": "2026-12-18T07:10:28.726603+00:00"
 }
