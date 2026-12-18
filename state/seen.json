@@ -1,5 +1,7 @@
 {
   "seen": {
+    "5e950f28a2a09df3545e": "2026-12-18T21:56:00+00:00",
+    "65d7a8609e31b1b63f86": "2026-12-18T21:46:13+00:00",
     "ad10c17c000df8e9436f": "2026-12-18T21:04:19+00:00",
     "7624f81a01700f94963c": "2026-12-18T20:56:01+00:00",
     "557c553a5eaea96c9f78": "2026-12-18T20:30:00+00:00",
@@ -4665,6 +4667,14 @@
       "sent_utc": "2026-12-18T19:32:30.071057+00:00",
       "url": "https://insider-gaming.com/vampire-survivors-developer-shadow-drops-new-game-vampire-party/",
       "tier": "HOT"
+    },
+    {
+      "topic": "valve-rejects-third-party-demo-events-after-next-fest- честно",
+      "summary": "Valve rejects third-party demo events after Next Fest",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-18T22:02:06.047738+00:00",
+      "url": "https://insider-gaming.com/valve-not-accepting-steam-demo-events/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4676,145 +4686,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "attorney",
-        "general",
-        "james",
-        "letitia",
-        "nvidia",
-        "opened",
-        "probe",
-        "york"
-      ],
-      "source": "Reddit: r/nvidia",
-      "first_seen_utc": "2026-12-16T21:37:21+00:00"
-    },
-    {
-      "tokens": [
-        "17th",
-        "22nd",
-        "christmas",
-        "event",
-        "gta",
-        "online",
-        "update",
-        "week",
-        "weekly"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-16T21:56:08+00:00"
-    },
-    {
-      "tokens": [
-        "got",
-        "guard",
-        "house",
-        "in",
-        "security"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T21:56:44+00:00"
-    },
-    {
-      "tokens": [
-        "action",
-        "film",
-        "jason",
-        "live",
-        "lucia",
-        "see",
-        "starring",
-        "to",
-        "want"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T21:56:50+00:00"
-    },
-    {
-      "tokens": [
-        "care",
-        "don",
-        "ending",
-        "gonna",
-        "good",
-        "in",
-        "literally",
-        "never"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T21:57:04+00:00"
-    },
-    {
-      "tokens": [
-        "happened",
-        "so",
-        "today"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T21:58:01+00:00"
-    },
-    {
-      "tokens": [
-        "39th",
-        "anniversary",
-        "begin",
-        "broadcast",
-        "com",
-        "event",
-        "gematsu",
-        "is",
-        "it",
-        "man",
-        "mega",
-        "special"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-16T21:58:44.499000+00:00"
-    },
-    {
-      "tokens": [
-        "app",
-        "irl",
-        "it",
-        "waink"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T21:58:54+00:00"
-    },
-    {
-      "tokens": [
-        "lady",
-        "poor"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T21:59:12+00:00"
-    },
-    {
-      "tokens": [
-        "bugs",
-        "clothing",
-        "in",
-        "it",
-        "items",
-        "me",
-        "there",
-        "unobtainable"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T22:00:08+00:00"
-    },
-    {
-      "tokens": [
-        "finally",
-        "forward",
-        "move",
-        "ready",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T22:00:11+00:00"
-    },
     {
       "tokens": [
         "23",
@@ -12475,9 +12346,58 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-18T21:04:19+00:00"
+    },
+    {
+      "tokens": [
+        "accept",
+        "cancellation",
+        "demo",
+        "events",
+        "fest",
+        "next",
+        "post",
+        "valve",
+        "won"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T21:46:13+00:00"
+    },
+    {
+      "tokens": [
+        "light",
+        "town",
+        "up"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-18T21:56:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "valve-rejects-third-party-demo-events-after-next-fest- честно",
+      "title": "Valve запретила сторонние демо-фестивали в Steam после отмены Next Fest",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/valve-not-accepting-steam-demo-events/",
+      "summary": "Valve официально заявила, что не будет принимать сторонние заявки на проведение демо-фестивалей на замену отмененному февральскому Next Fest 2027. Причина — та же проблема с огромным бэклогом модерации и нагрузкой на билд-ревью, которая привела к отмене самого фестиваля.",
+      "published_utc": "2026-12-18T22:02:06.047738+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Insider Gaming, Kotaku, Inven Global, TechRaptor)"
+    },
+    {
+      "id": "5e950f28a2a09df3545e",
+      "title": "Light Up The Town – Launch Trailer | XBOX Series X|S",
+      "source": "YouTube: Xbox",
+      "url": "https://www.youtube.com/watch?v=sFRg29Oj6p0",
+      "summary": "Light Up The Town is available now on XBOX Series X|S!\nDecorate a snowy Colorado town and spread Christmas cheer.\nPlay as Bean, a young ferret, and transform Bellflower with festive lights and decorations. Explore 18+ handcrafted levels, discover cozy surprises, and make each scene your own.\nESRB: E for Everyone (Alcohol Reference).\nSUBSCRIBE TO XBOX:",
+      "published_utc": "2026-12-18T21:56:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ad10c17c000df8e9436f",
       "title": "NYT Connections Hints Today (#1287)—Answers for Saturday, December 19",
@@ -13495,47 +13415,6 @@
         "reposts": 1,
         "replies": 0
       }
-    },
-    {
-      "id": "85378127bb4098b391eb",
-      "title": "it blends in well on the 🌲",
-      "source": "Bluesky: Tom Warren",
-      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n4vh3i4xo22k",
-      "summary": "it blends in well on the 🌲\n[Bluesky engagement: 27 likes, 1 reposts, 1 replies]",
-      "published_utc": "2026-12-17T21:41:59.692000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 27,
-        "reposts": 1,
-        "replies": 1
-      }
-    },
-    {
-      "id": "sideshow-rockstar-official-gta-6-figures",
-      "title": "Rockstar анонсировала официальные фигурки по GTA 6",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures/",
-      "summary": "Sideshow Collectibles в партнерстве с Rockstar Games создадут линейку коллекционных фигурок по GTA 6 в масштабе 1/6. На данный момент дата релиза и внешний вид изделий не раскрываются, фанатам предлагают оформить RSVP на сайте для получения обновлений.",
-      "published_utc": "2026-12-17T21:32:16.747969+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Insider Gaming, GTA BOOM, GameRant, OpenCritic)"
-    },
-    {
-      "id": "dune-20k-3d-fan-remake-released",
-      "title": "Вышел фанатский 3D-ремейк классики Dune 2",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/dune-2-gets-an-amazing-3d-fan-remake-available-now/",
-      "summary": "Команда моддеров выпустила первую версию DUNE 20K — полноценный 3D-ремейк стратегии Dune 2 от Westwood 1992 года. Проект использует движок Dune Legacy, в котором все здания, техника и ландшафт пустыни были переработаны в трехмерную графику.",
-      "published_utc": "2026-12-17T21:32:16.747969+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -13551,28 +13430,28 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 21:28:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 21:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
       "last_modified": "Fri, 18 Dec 2026 18:14:56 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"2eb3f016424f171727867e405278d9c8\"",
-      "last_modified": "Fri, 18 Dec 2026 21:04:21 GMT"
+      "etag": "W/\"a0f5b10ab5d99539e9dd482fdb19d129\"",
+      "last_modified": "Fri, 18 Dec 2026 21:46:15 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"8f29f19a79914849a0b05cbd1bce87d2\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b25a5f8-9f5\"",
-      "last_modified": "Fri, 18 Dec 2026 21:30:32 GMT"
+      "etag": "W/\"6b25ad01-9f6\"",
+      "last_modified": "Fri, 18 Dec 2026 22:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 21:26:22 GMT"
+      "last_modified": "Fri, 18 Dec 2026 21:57:35 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -13583,5 +13462,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-18T21:31:15.745845+00:00"
+  "updated_utc": "2026-12-18T22:02:06.582899+00:00"
 }
