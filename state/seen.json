@@ -1,5 +1,6 @@
 {
   "seen": {
+    "5a03e7da5de9b58ac878": "2026-12-18T22:38:13+00:00",
     "559cbde2afc586fb5d7a": "2026-12-18T22:23:32+00:00",
     "da8f8dcbd9ff3b990f0a": "2026-12-18T22:20:43+00:00",
     "5e950f28a2a09df3545e": "2026-12-18T21:56:00+00:00",
@@ -12232,9 +12233,35 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-18T22:23:32+00:00"
+    },
+    {
+      "tokens": [
+        "check",
+        "down",
+        "find",
+        "if",
+        "is",
+        "offline",
+        "server",
+        "status"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T22:38:13+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "5a03e7da5de9b58ac878",
+      "title": "Is Steam Down? Find Out If Steam Is Offline Now and Check Server Status",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/is-steam-down-now-server-status/",
+      "summary": "Find out here how to check the Steam server status and how to determine if Steam is offline now. Is Steam down? Check this guide to find out.",
+      "published_utc": "2026-12-18T22:38:13+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "559cbde2afc586fb5d7a",
       "title": "The Gateway Gets Unofficial PC Port With Ray Tracing",
@@ -13269,22 +13296,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: Insider Gaming"
-    },
-    {
-      "id": "a63b3fb9f2fc0d48fa56",
-      "title": "Dispatch uncensored for Switch/Switch 2 coming sometime after the holidays (Americas, Europe, Australia, and New Zealand)",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4vjzud6es2w",
-      "summary": "Dispatch uncensored for Switch/Switch 2 coming sometime after the holidays (Americas, Europe, Australia, and New Zealand)\n[Bluesky engagement: 149 likes, 29 reposts, 5 replies]",
-      "published_utc": "2026-12-17T22:34:46.598000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 149,
-        "reposts": 29,
-        "replies": 5
-      }
     }
   ],
   "feed_cache": {
@@ -13300,28 +13311,28 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 22:28:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 22:40:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
       "last_modified": "Fri, 18 Dec 2026 18:14:56 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"56f840322167e3522c2670b213824068\"",
-      "last_modified": "Fri, 18 Dec 2026 22:24:10 GMT"
+      "etag": "W/\"28b4f91ebac34d6bfca1a7e3c2499662\"",
+      "last_modified": "Fri, 18 Dec 2026 22:41:02 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"48adabe053129014270ed7ffdcc7ea67\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b25b409-a47\"",
-      "last_modified": "Fri, 18 Dec 2026 22:30:33 GMT"
+      "etag": "W/\"6b25b660-a47\"",
+      "last_modified": "Fri, 18 Dec 2026 22:40:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 22:29:52 GMT"
+      "last_modified": "Fri, 18 Dec 2026 22:43:18 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -13332,5 +13343,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-18T22:32:00.218598+00:00"
+  "updated_utc": "2026-12-18T22:43:28.588264+00:00"
 }
