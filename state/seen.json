@@ -1,5 +1,9 @@
 {
   "seen": {
+    "033a69981875f3f1da34": "2026-12-18T18:45:13+00:00",
+    "e39305b301d2d84b99ac": "2026-12-18T18:45:00+00:00",
+    "030eeebaa1412574b5d0": "2026-12-18T18:36:00+00:00",
+    "a484a365bc6ac169e1a4": "2026-12-18T18:35:49+00:00",
     "64eee861638bd43d7e5f": "2026-12-18T18:21:22+00:00",
     "293a4714e54db11874ff": "2026-12-18T18:18:34+00:00",
     "a5eaea3c0fd534d4251d": "2026-12-18T18:12:24.018000+00:00",
@@ -4657,52 +4661,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "5",
-        "back",
-        "going",
-        "gta",
-        "people",
-        "say",
-        "they",
-        "to",
-        "who"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-16T18:43:30+00:00"
-    },
-    {
-      "tokens": [
-        "232",
-        "5",
-        "enhanced",
-        "extensive",
-        "free",
-        "friendly",
-        "got",
-        "gta",
-        "lore",
-        "mod",
-        "overhaul",
-        "traffic"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-16T18:47:27+00:00"
-    },
-    {
-      "tokens": [
-        "chinese",
-        "developed",
-        "nvidia",
-        "partner",
-        "satellites",
-        "sensitive",
-        "technology"
-      ],
-      "source": "Reddit: r/nvidia",
-      "first_seen_utc": "2026-12-16T18:49:37+00:00"
-    },
     {
       "tokens": [
         "girlfriend",
@@ -13121,9 +13079,67 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-18T18:21:22+00:00"
+    },
+    {
+      "tokens": [
+        "18",
+        "21",
+        "4",
+        "call",
+        "duty",
+        "free",
+        "modern",
+        "of",
+        "trial",
+        "warfare"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T18:35:49+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "free",
+        "friends",
+        "happy",
+        "holidays",
+        "it",
+        "maker",
+        "party",
+        "rocks",
+        "short",
+        "surprise",
+        "survivors"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-18T18:36:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "030eeebaa1412574b5d0",
+      "title": "Happy Holidays - Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
+      "summary": "Vampire Survivors and Vampire Crawlers developer poncle has rounded out its trilogy of vampire-less vampire games with a seemingly delightful Christmas treat: Vampire Party.\nRead more",
+      "published_utc": "2026-12-18T18:36:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a484a365bc6ac169e1a4",
+      "title": "Call of Duty: Modern Warfare 4 Free Trial December 18-21",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/call-of-duty-modern-warfare-4-free-trial-december-18-21/",
+      "summary": "Anyone who has been waiting to pick up Call of Duty: Modern Warfare 4 can now enjoy a free trial until December 21, and even get a discount.",
+      "published_utc": "2026-12-18T18:35:49+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "64eee861638bd43d7e5f",
       "title": "Top Esports Confirm LPL 2027 Roster With HongQ and JiaQi",
@@ -14180,28 +14196,28 @@
       "last_modified": "Fri, 18 Dec 2026 18:00:44 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 18:28:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 18:50:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
       "last_modified": "Fri, 18 Dec 2026 18:14:56 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"c8b67f12b8520efa765f7523af0dba4e\"",
-      "last_modified": "Fri, 18 Dec 2026 18:21:24 GMT"
+      "etag": "W/\"b55da76e6244ad664879e29ea9cb8714\"",
+      "last_modified": "Fri, 18 Dec 2026 18:45:15 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"8495044e94b223cdbb61a343532d03be\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b257bc9-ab1\"",
-      "last_modified": "Fri, 18 Dec 2026 18:30:33 GMT"
+      "etag": "W/\"6b258078-ab2\"",
+      "last_modified": "Fri, 18 Dec 2026 18:50:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Fri, 18 Dec 2026 17:55:10 GMT"
+      "last_modified": "Fri, 18 Dec 2026 18:36:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 18:30:27 GMT"
+      "last_modified": "Fri, 18 Dec 2026 18:51:57 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -14212,5 +14228,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-18T18:32:04.154805+00:00"
+  "updated_utc": "2026-12-18T18:54:28.919797+00:00"
 }
