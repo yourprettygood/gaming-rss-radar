@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4b2f8e44c29a0ac5fcc4": "2026-12-18T12:59:34+00:00",
     "5fd8fb224672539f96e5": "2026-12-18T12:29:23+00:00",
     "78935f98124bfe448ca3": "2026-12-18T12:04:56+00:00",
     "0bf56a16c140b4a2893e": "2026-12-18T12:03:02+00:00",
@@ -3744,24 +3745,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "until-dawn-2-ps5-pro-30fps-lock",
-      "summary": "Until Dawn 2 locked to 30fps on PS5 consoles",
-      "source": "Push Square",
-      "sent_utc": "2026-12-15T13:01:12.100755+00:00"
-    },
-    {
-      "topic": "wow-executive-producer-ends-8-week-patch-cadence",
-      "summary": "WoW ends 8-week patch cycle due to bugs",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-15T13:01:12.100755+00:00"
-    },
-    {
-      "topic": "vramshare-nvidia-amd-vram-pooling",
-      "summary": "VRAMShare enables cross-vendor GPU memory pooling",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-15T13:01:12.100755+00:00"
-    },
-    {
       "topic": "metroid-ravenous-nintendo-direct-announced",
       "summary": "Nintendo Direct for Metroid Ravenous announced January 7th",
       "source": "Bluesky: Wario64",
@@ -4597,22 +4580,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "chest",
-        "gbc",
-        "kid",
-        "microvania",
-        "mini",
-        "raider",
-        "review",
-        "ruby",
-        "style",
-        "winning"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-16T13:00:00+00:00"
-    },
-    {
-      "tokens": [
         "0",
         "2",
         "4",
@@ -5390,23 +5357,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-16T17:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "12",
-        "17",
-        "2",
-        "arca",
-        "arcade",
-        "archives",
-        "com",
-        "gematsu",
-        "racer",
-        "ridge",
-        "www"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-16T12:40:20.790000+00:00"
     },
     {
       "tokens": [
@@ -12968,19 +12918,6 @@
     },
     {
       "tokens": [
-        "another",
-        "fan",
-        "favourite",
-        "milestone",
-        "pragmata",
-        "reaches",
-        "sales"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-16T12:45:00+00:00"
-    },
-    {
-      "tokens": [
         "beta",
         "defying",
         "fate",
@@ -13519,9 +13456,39 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-18T12:29:23+00:00"
+    },
+    {
+      "tokens": [
+        "40",
+        "added",
+        "discounts",
+        "even",
+        "fanatical",
+        "galactic",
+        "including",
+        "just",
+        "nearly",
+        "off",
+        "racer",
+        "sale"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-18T12:59:34+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "4b2f8e44c29a0ac5fcc4",
+      "title": "Fanatical’s Winter Sale has just added even more discounts, including nearly 40% off Star Wars Galactic Racer",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-just-added-even-more-discounts-including-nearly-40-off-star-wars-galactic-racer/",
+      "summary": "Titles from Bethesda, Bandai Namco, Xbox, Sega and PlayStation have been added…\nSource",
+      "published_utc": "2026-12-18T12:59:34+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ninja-blade-unofficial-pc-port-path-tracing",
       "title": "Забытый экшен Ninja Blade от FromSoftware получил неофициальный ПК-порт с патч-трейсингом",
@@ -14599,42 +14566,6 @@
         "velocity": 4.0
       },
       "verification_ru": "🔎 Первоисточник: Inven Global"
-    },
-    {
-      "id": "ea-2k-remove-denuvo-star-wars-midnight-suns",
-      "title": "EA и 2K массово удаляют Denuvo из своих игр",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/ea-and-2k-games-removed-denuvo-from-star-wars-squadrons-and-marvels-midnight-suns/",
-      "summary": "Издатели продолжают избавляться от защиты Denuvo: EA убрала её из Star Wars: Squadrons, а также из большинства игр серии Battlefield и Star Wars: Battlefront 1 и 2. 2K Games также удалила Denuvo из Marvel’s Midnight Suns.",
-      "published_utc": "2026-12-17T12:32:22.413590+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "trails-beyond-the-horizon-2-switch-2",
-      "title": "The Legend of Heroes: Trails Beyond the Horizon II выйдет на Switch 2 в 2027 году",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
-      "summary": "Falcom анонсировала 14-ю игру серии, которая станет финалом арки Calvard и завершит историю Вана Аркрайда. Релиз запланирован на 2027 год эксклюзивно для Switch 2, при этом игра пропустит оригинальную Switch из-за возросших требований к графике и анимациям.",
-      "published_utc": "2026-12-17T12:32:22.413590+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "persona-4-revival-pc-requirements",
-      "title": "SEGA и Atlus раскрыли системные требования Persona 4 Revival",
-      "source": "DSOGaming",
-      "url": "https://www.dsogiman.com/news/persona-4-revival-gets-official-pc-system-requirements/",
-      "summary": "SEGA и Atlus официально представили системные требования для ремейка Persona 4 Revival. Сюжет игры сосредоточен на расследовании серии загадочных убийств в тихом городке, где игрокам предстоит искать улики и раскрывать тайны.",
-      "published_utc": "2026-12-17T12:32:22.413590+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -14650,28 +14581,28 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 12:30:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 12:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"66ede324b0255d27e57e33ee3564800f\"",
       "last_modified": "Fri, 18 Dec 2026 07:09:39 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"af57dc80a7cd73158954cc51b6f38b85\"",
-      "last_modified": "Fri, 18 Dec 2026 12:15:22 GMT"
+      "etag": "W/\"6570b88809846dd0f9f8fd10b0ba271d\"",
+      "last_modified": "Fri, 18 Dec 2026 12:36:47 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"c10548d9e6faaed7b52b860bf725c78a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b252768-a73\"",
-      "last_modified": "Fri, 18 Dec 2026 12:30:32 GMT"
+      "etag": "W/\"6b252e71-ace\"",
+      "last_modified": "Fri, 18 Dec 2026 13:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 09:17:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 12:30:56 GMT"
+      "last_modified": "Fri, 18 Dec 2026 12:58:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"dc493751859d4b06b33baa0e0d0e6edf\"",
@@ -14682,5 +14613,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T12:31:52.328812+00:00"
+  "updated_utc": "2026-12-18T13:01:54.960173+00:00"
 }
