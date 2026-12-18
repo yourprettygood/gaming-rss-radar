@@ -1,5 +1,9 @@
 {
   "seen": {
+    "5fd8fb224672539f96e5": "2026-12-18T12:29:23+00:00",
+    "78935f98124bfe448ca3": "2026-12-18T12:04:56+00:00",
+    "0bf56a16c140b4a2893e": "2026-12-18T12:03:02+00:00",
+    "392facdeaba31e52d2cb": "2026-12-18T11:58:22+00:00",
     "e8f31a3811e954a97c07": "2026-12-18T11:45:05+00:00",
     "6166274ec7fac797593f": "2026-12-18T11:45:02.996000+00:00",
     "022cb21cef7d74a498c2": "2026-12-18T11:42:20+00:00",
@@ -3740,12 +3744,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "fromsoftware-duskbloods-switch-2-emulator-pc-4k",
-      "summary": "PC players run The Duskbloods Switch 2 test via emulators",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-15T12:31:50.400084+00:00"
-    },
-    {
       "topic": "until-dawn-2-ps5-pro-30fps-lock",
       "summary": "Until Dawn 2 locked to 30fps on PS5 consoles",
       "source": "Push Square",
@@ -4570,6 +4568,22 @@
       "sent_utc": "2026-12-18T12:01:51.165382+00:00",
       "url": "https://www.nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold",
       "tier": "HOT"
+    },
+    {
+      "topic": "ninja-blade-unofficial-pc-port-path-tracing",
+      "summary": "FromSoftware Ninja Blade gets unofficial PC port with path tracing",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-18T12:31:51.781809+00:00",
+      "url": "https://www.dsogaming.com/news/fromsoftwares-ninja-blade-gets-unofficial-pc-port-with-path-tracing/",
+      "tier": "RED"
+    },
+    {
+      "topic": "steam-offline-mode-update",
+      "summary": "Valve updates Steam offline mode to work without prior connection",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-18T12:31:51.781809+00:00",
+      "url": "https://videocardz.com/newz/steam-no-longer-requires-gamers-to-go-online-before-going-offline",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4581,48 +4595,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "0",
-        "101",
-        "32",
-        "9263",
-        "arc",
-        "driver",
-        "graphics",
-        "intel"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-16T12:09:30+00:00"
-    },
-    {
-      "tokens": [
-        "action",
-        "best",
-        "on",
-        "plus",
-        "premium",
-        "ps",
-        "try",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-16T12:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "continues",
-        "footage",
-        "in",
-        "shine",
-        "to",
-        "upcoming",
-        "vanillaware",
-        "wii"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-16T12:30:00+00:00"
-    },
     {
       "tokens": [
         "chest",
@@ -4693,18 +4665,6 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-16T13:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "campaign",
-        "evolved",
-        "firefight",
-        "halo",
-        "released",
-        "update"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-16T12:04:32+00:00"
     },
     {
       "tokens": [
@@ -13497,9 +13457,108 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-18T11:45:05+00:00"
+    },
+    {
+      "tokens": [
+        "in",
+        "upcoming"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-17T18:00:18+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "esports",
+        "mobile",
+        "most",
+        "ranked",
+        "valuable"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T11:58:22+00:00"
+    },
+    {
+      "tokens": [
+        "blade",
+        "fromsoftware",
+        "ninja",
+        "path",
+        "port",
+        "tracing",
+        "unofficial"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-18T12:03:02+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "best",
+        "explained",
+        "gta",
+        "like",
+        "mobile",
+        "open",
+        "world"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T12:04:56+00:00"
+    },
+    {
+      "tokens": [
+        "already",
+        "finally",
+        "go",
+        "lets",
+        "offline",
+        "players",
+        "re",
+        "they",
+        "when"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-18T12:29:23+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ninja-blade-unofficial-pc-port-path-tracing",
+      "title": "Забытый экшен Ninja Blade от FromSoftware получил неофициальный ПК-порт с патч-трейсингом",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/fromsoftwares-ninja-blade-gets-unofficial-pc-port-with-path-tracing/",
+      "summary": "Экшен Ninja Blade 2009 года от FromSoftware, пропавший из продажи в 2022 году, обзавелся неофициальным ПК-портом. Главной особенностью фанатской версии стала поддержка рендеринга с реальным трассировщиком путей (Path Tracing).",
+      "published_utc": "2026-12-18T12:31:51.781809+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: DSOGaming"
+    },
+    {
+      "id": "steam-offline-mode-update",
+      "title": "Valve обновила Steam: теперь перейти в офлайн-режим можно без предварительного интернета",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/steam-no-longer-requires-gamers-to-go-online-before-going-offline",
+      "summary": "Valve выпустила обновление для клиента Steam, убравшее абсурдное ограничение. Теперь пользователи Steam Deck и Big Picture могут вручную включить офлайн-режим, даже если уже потеряли соединение с сетью. Также локально теперь кэшируются иконки достижений, аватарки и лента активности.",
+      "published_utc": "2026-12-18T12:31:51.781809+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "78935f98124bfe448ca3",
+      "title": "Best Mobile Games Like GTA 6—Open-World Mobile Games, Explained",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/best-mobile-games-like-gta-6-explained/",
+      "summary": "What are the best mobile games like Grand Theft Auto 6? Are there any open-world crime games on mobile? Find out everything you need here.",
+      "published_utc": "2026-12-18T12:04:56+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "msi-5th-gen-qd-oled-750hz-720hz-monitors",
       "title": "MSI анонсировала мониторы 5-го поколения QD-OLED с частотой до 750 Гц",
@@ -13521,6 +13580,18 @@
       "published_utc": "2026-12-18T12:01:51.165382+00:00",
       "tier": "HOT",
       "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "392facdeaba31e52d2cb",
+      "title": "Best Mobile Esports Games—Most Valuable Esports Mobile Games, Ranked",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/best-mobile-esports-games-ranked/",
+      "summary": "What's the best mobile esports game out there? Which mobile esports game has made the most money? It's time to find out.",
+      "published_utc": "2026-12-18T11:58:22+00:00",
+      "tier": "T1",
+      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -13548,30 +13619,6 @@
       "summary": "In March 2026, we informed you about a multiplayer mod for The Elder Scrolls IV: Oblivion Remastered. That mod came out in Early Access on October 15th, and yesterday it received a new update. So, since I missed its initial EA launch, it’s time to share it with you. OblivionMP lets players explore Cyrodiil and … Continue reading Oblivion Remastered Multiplayer Mod V1.3.2 Released →",
       "published_utc": "2026-12-18T11:42:20+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "e93b62cb120f11939c9c",
-      "title": "GTA 6 New Fastest Car: Fathom FR36 vehicle location",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-fathom-fr36-vehicle-location/",
-      "summary": "A new fastest car has been found in Grand Theft Auto 6, here's where to find the Fathom FR36…\nSource",
-      "published_utc": "2026-12-18T11:39:15+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "236382822c19684589b2",
-      "title": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use",
-      "source": "GamesIndustry.biz",
-      "url": "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
-      "summary": "Paradox Interactive has reportedly made generative AI \"a company direction, not a personal choice\" with a new policy mandating its use among employees.\nRead more",
-      "published_utc": "2026-12-18T11:22:30+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -13671,18 +13718,6 @@
       "published_utc": "2026-12-18T10:32:01.110530+00:00",
       "tier": "HOT",
       "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "e42b56b601922acf92eb",
-      "title": "BLAST Confirms Las Vegas Counter-Strike 2028 Major; Playoffs at 33,000-Capacity Ballpark",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/blast-confirms-las-vegas-counter-strike-2028-major-playoffs-at-33000-capacity-ballpark/",
-      "summary": "BLAST has confirmed that it will host the second Major of the 2028 Counter-Strike calendar, the BLAST Las Vegas 2027 Major.",
-      "published_utc": "2026-12-18T10:23:36+00:00",
-      "tier": "T1",
-      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -14615,28 +14650,28 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 12:00:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 12:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"66ede324b0255d27e57e33ee3564800f\"",
       "last_modified": "Fri, 18 Dec 2026 07:09:39 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"fa6f451d129ccca58e56dfd2e82dfc52\"",
-      "last_modified": "Fri, 18 Dec 2026 11:37:58 GMT"
+      "etag": "W/\"af57dc80a7cd73158954cc51b6f38b85\"",
+      "last_modified": "Fri, 18 Dec 2026 12:15:22 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"be2d8dddb95a3dc25c88135e4c07c862\""
+      "etag": "W/\"c10548d9e6faaed7b52b860bf725c78a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b252061-a72\"",
-      "last_modified": "Fri, 18 Dec 2026 12:00:33 GMT"
+      "etag": "W/\"6b252768-a73\"",
+      "last_modified": "Fri, 18 Dec 2026 12:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 09:17:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 12:00:56 GMT"
+      "last_modified": "Fri, 18 Dec 2026 12:30:56 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"dc493751859d4b06b33baa0e0d0e6edf\"",
@@ -14647,5 +14682,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T12:01:51.547309+00:00"
+  "updated_utc": "2026-12-18T12:31:52.328812+00:00"
 }
