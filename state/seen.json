@@ -1,5 +1,13 @@
 {
   "seen": {
+    "e42b56b601922acf92eb": "2026-12-18T10:23:36+00:00",
+    "94e86105bdd535dd184a": "2026-12-18T10:21:25+00:00",
+    "02cf767289d4c9c23676": "2026-12-18T10:20:28.384000+00:00",
+    "eb4684713b03d44c1aab": "2026-12-18T10:15:00+00:00",
+    "67d056be779ced4a7fc9": "2026-12-18T10:15:00+00:00",
+    "04c0c11d7278c5fb40df": "2026-12-18T10:13:07+00:00",
+    "5e582d8908ecdc5d0756": "2026-12-18T10:12:51+00:00",
+    "360bdb08d18f57b73d54": "2026-12-18T10:02:19+00:00",
     "f5eacceaadf343642fa6": "2026-12-18T09:55:17+00:00",
     "a17932c308acf6b84df7": "2026-12-18T09:54:50+00:00",
     "57ebe41b6900d9277464": "2026-12-18T09:30:00+00:00",
@@ -3721,24 +3729,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-miami-heat-record-revenue",
-      "summary": "GTA VI launch event generates record revenue for Miami Heat",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-15T10:31:48.564072+00:00"
-    },
-    {
-      "topic": "nvidia-halts-gpu-shipments-china",
-      "summary": "NVIDIA suspends shipments of specific GPUs to China",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-15T10:31:48.564072+00:00"
-    },
-    {
-      "topic": "rtings-exposes-tv-firmware-cheating",
-      "summary": "TV manufacturers caught cheating on RTINGS benchmark tests",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-15T10:31:48.564072+00:00"
-    },
-    {
       "topic": "seagate-destroys-rare-cyberpunk-2077-ssd-rma",
       "summary": "Seagate destroys rare Cyberpunk 2077 SSD during RMA",
       "source": "VideoCardz",
@@ -4533,6 +4523,30 @@
       "sent_utc": "2026-12-18T08:31:45.405653+00:00",
       "url": "https://videocardz.com/newz/zotac-joins-santas-naughty-list-rejects-gpu-warranty-over-normal-pcie-wear",
       "tier": "HOT"
+    },
+    {
+      "topic": "steamos-3-10-3-lenovo-legion-go-2-gpu-performance",
+      "summary": "SteamOS 3.10.3 improves AMD APU GPU performance",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-18T10:32:01.110530+00:00",
+      "url": "https://videocardz.com/newz/steamos-3-10-3-improves-amd-apu-gpu-performance-including-lenovo-legion-go-2",
+      "tier": "RED"
+    },
+    {
+      "topic": "dispatch-fully-uncensored-switch-1-2",
+      "summary": "Dispatch game coming uncensored to Switch 1 and 2",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-18T10:32:01.110530+00:00",
+      "url": "https://www.nintendolife.com/news/2026/12/dispatch-is-going-fully-uncensored-on-switch-1-and-2-in-an-upcoming-update",
+      "tier": "HOT"
+    },
+    {
+      "topic": "atomic-heart-the-cube-pve-extraction-previews",
+      "summary": "Atomic Heart: The CUBE extraction shooter details revealed",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-18T10:32:01.110530+00:00",
+      "url": "https://insider-gaming.com/atomic-heart-the-cube-previews-promising-pve-shooter/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4544,36 +4558,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "128gb",
-        "495",
-        "ai",
-        "black",
-        "geekom",
-        "gold",
-        "laptop",
-        "max",
-        "memory",
-        "prepares",
-        "ryzen",
-        "unified"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-16T10:11:45+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "alien",
-        "gta",
-        "questline",
-        "ufo",
-        "walkthrough"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-16T10:25:15+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -4792,16 +4776,6 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-16T12:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "17",
-        "archives",
-        "console",
-        "nekozamurai"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-16T10:10:36+00:00"
     },
     {
       "tokens": [
@@ -7519,24 +7493,6 @@
       ],
       "source": "Reddit: r/pcmasterrace",
       "first_seen_utc": "2026-12-17T00:05:34+00:00"
-    },
-    {
-      "tokens": [
-        "actor",
-        "any",
-        "community",
-        "discrimination",
-        "don",
-        "him",
-        "in",
-        "kohli",
-        "like",
-        "makes",
-        "not",
-        "rahul"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-16T10:21:55+00:00"
     },
     {
       "tokens": [
@@ -13475,9 +13431,151 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-18T09:55:17+00:00"
+    },
+    {
+      "tokens": [
+        "atomic",
+        "based",
+        "cube",
+        "experience",
+        "extraction",
+        "heart",
+        "previews",
+        "promising",
+        "pve"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T10:02:19+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "2",
+        "3",
+        "amd",
+        "apu",
+        "go",
+        "gpu",
+        "improves",
+        "including",
+        "legion",
+        "lenovo",
+        "performance"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-18T10:12:51+00:00"
+    },
+    {
+      "tokens": [
+        "1286",
+        "18",
+        "answers",
+        "connections",
+        "friday",
+        "hints",
+        "nyt",
+        "today"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T10:13:07+00:00"
+    },
+    {
+      "tokens": [
+        "000",
+        "33",
+        "at",
+        "ballpark",
+        "blast",
+        "capacity",
+        "counter",
+        "las",
+        "major",
+        "playoffs",
+        "strike",
+        "vegas"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-18T10:23:36+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "steamos-3-10-3-lenovo-legion-go-2-gpu-performance",
+      "title": "SteamOS 3.10.3 ускоряет GPU на Lenovo Legion Go 2 и других AMD-портативках",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/steamos-3-10-3-improves-amd-apu-gpu-performance-including-lenovo-legion-go-2",
+      "summary": "Valve выпустила SteamOS 3.10.3 Preview, улучшающую производительность GPU на устройствах с AMD APU и включенным IOMMU, включая Lenovo Legion Go 2 с процессором Ryzen Z2 Extreme. Обновление также добавляет поддержку микрофона для MSI Claw A8 и исправляет баги с яркостью OLED на ASUS ROG Xbox Ally X20.",
+      "published_utc": "2026-12-18T10:32:01.110530+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (VideoCardz)"
+    },
+    {
+      "id": "atomic-heart-the-cube-pve-extraction-previews",
+      "title": "Atomic Heart: The CUBE — подробности нового PvE-экстракшн шутера от Mundfish",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/atomic-heart-the-cube-previews-promising-pve-shooter/",
+      "summary": "The CUBE — это «shared-world RPG» с элементами экстракшн-шутера, где игроки исследуют вращающуюся структуру размером 1.6x1.6 км на каждой грани. Основная цель — добыча ресурса «EON» для прокачки навыков, при этом в игре нет жесткого таймера, но есть динамические задания и опасные боссы.",
+      "published_utc": "2026-12-18T10:32:01.110530+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "dispatch-fully-uncensored-switch-1-2",
+      "title": "Dispatch станет полностью нецензурным на Switch 1 и 2 в следующем году",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/dispatch-is-going-fully-uncensored-on-switch-1-and-2-in-an-upcoming-update",
+      "summary": "Студия AdHoc подтвердила, что после прямого обращения Nintendo игра Dispatch получит обновление с полным отсутствием цензуры в Европе, Америке, Австралии и Новой Зеландии. Релиз патча запланирован на следующий год, после праздников, чтобы привести контент на Switch в соответствие с другими платформами.",
+      "published_utc": "2026-12-18T10:32:01.110530+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "e42b56b601922acf92eb",
+      "title": "BLAST Confirms Las Vegas Counter-Strike 2028 Major; Playoffs at 33,000-Capacity Ballpark",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/blast-confirms-las-vegas-counter-strike-2028-major-playoffs-at-33000-capacity-ballpark/",
+      "summary": "BLAST has confirmed that it will host the second Major of the 2028 Counter-Strike calendar, the BLAST Las Vegas 2027 Major.",
+      "published_utc": "2026-12-18T10:23:36+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "02cf767289d4c9c23676",
+      "title": "🚨 EXCLUSIVE 🚨",
+      "source": "Bluesky: billbil-kun",
+      "url": "https://bsky.app/profile/billbil-kun.bsky.social/post/3n4wrhqluss2c",
+      "summary": "🚨 EXCLUSIVE 🚨\n\nMotorola Razr Flex 27\n\nFollowing our investigations, we found data that differs from recent leaks\n\nWe reveal:\n💰 Pricing in EUR, GBP, USD\n🎨 Colors & storage options\n🗒️ Full specs\n\n🔽\n🔗 www.dealabs.com/magazine/mot...\n[Link]: Motorola Razr Flex 27 : on vous dévoile son prix en France et ce que les fuites n’avaient pas révélé — Motorola Razr Flex 27 : prix en France, fiche technique, coloris et nouveautés ",
+      "published_utc": "2026-12-18T10:20:28.384000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "04c0c11d7278c5fb40df",
+      "title": "NYT Connections Hints Today (#1286)—Answers for Friday, December 18",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-18-1286/",
+      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
+      "published_utc": "2026-12-18T10:13:07+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "aa9912e71680a0483444",
       "title": "NVIDIA PhysX mod adds multithreaded CPU support, can outperform GPU acceleration",
@@ -13543,18 +13641,6 @@
       }
     },
     {
-      "id": "cc59020f16293b62f921",
-      "title": "Rabi x Laby: The Forgotten Story launches April 22, 2027 in Japan for Switch 2",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/rabi-x-laby-the-forgotten-story-launches-april-22-2027-in-japan-for-switch-2",
-      "summary": "Rabi x Laby: The Forgotten Story, the full-scale remake of all four games in the …\nSource",
-      "published_utc": "2026-12-18T06:28:22+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "f1f10ba2a01800b7f4c8",
       "title": "Persona 3 Reload shipments and digital sales top four million www.gematsu.com/2026/12/pers...",
       "source": "Bluesky: Gematsu",
@@ -13571,30 +13657,6 @@
       }
     },
     {
-      "id": "7a2cfc4fc6236847e4fe",
-      "title": "Persona 3 Reload shipments and digital sales top four million",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/persona-3-reload-shipments-and-digital-sales-top-four-million",
-      "summary": "Total shipments and digital sales for Persona 3 Reload have surpassed four million units worldwide…\nSource",
-      "published_utc": "2026-12-18T05:50:43+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "635352f632a4aaffc229",
-      "title": "Echoes of Aincrad - Genesis Maidens Launch Trailer | PS5 Games",
-      "source": "YouTube: PlayStation",
-      "url": "https://www.youtube.com/watch?v=eisPvunFG-g",
-      "summary": "A legend of a shrine maiden is leading you on a new adventure!\nJoin your new partner, Mito, on a quest in a new area on the first floor to unearth the mysteries of the Sacred Tree!\nEchoes of Aincrad - Genesis Maidens is now available!\n#ps5 #ps5games #echoesofaincrad",
-      "published_utc": "2026-12-18T05:00:39+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "e1e87a30628e76261459",
       "title": "KONOSUBA - God's Blessing on This Wonderful World! Prosperity to This Beloved Town! launches February 28, 2027 in Japan www.gematsu.com/2026",
       "source": "Bluesky: Gematsu",
@@ -13609,18 +13671,6 @@
         "reposts": 0,
         "replies": 0
       }
-    },
-    {
-      "id": "0f6fd02a9aed73dd4d81",
-      "title": "KONOSUBA – God’s Blessing on This Wonderful World! Prosperity to This Beloved Town! launches February 28, 2027 in Japan",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/konosuba-gods-blessing-on-this-wonderful-world-prosperity-to-this-beloved-town-launches-february-28-2027-in-japan",
-      "summary": "Free-to-play “trouble-life RPG” KONOSUBA – God’s Blessing on This Wonderful World! Prosperity to This Beloved …\nSource",
-      "published_utc": "2026-12-18T03:48:53+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "1a1bfe9e5fa82d28e5ef",
@@ -14558,31 +14608,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "hideo-kojima-od-refinement-phase",
-      "title": "Хоррор OD от Хидео Кодзимы перешел в стадию полировки",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/od-entered-refinement-phase-hideo-kojima-confirms",
-      "summary": "Хидео Кодзима подтвердил, что проект OD перешел в фазу доработки. Полномасштабное производство началось в июле 2025 года, захват движений стартовал в 2026-м, а запись голосов продлится до 2027 года. Игра является эксклюзивом для Xbox и, по прогнозам, может быть готова к концу следующего года.",
-      "published_utc": "2026-12-17T10:31:25.257321+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (MP1st, Digg)"
-    },
-    {
-      "id": "gigabyte-denies-rtth-4090-warranty-pcb-deformation",
-      "title": "Gigabyte отказывает в гарантии на RTX 4090 из-за изгиба платы",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gigabyte-denies-warranty-on-2kg-rtx-4090-over-pcb-deformation-despite-owner-claiming-to-be-using-anti-sag-support",
-      "summary": "Пользователь Reddit Flatlinz сообщил, что Gigabyte отказала в ремонте RTX 4090 стоимостью $1700, классифицировав изгиб платы как физическое повреждение, несмотря на использование антипровисающего кронштейна. Компания не предоставила диагностических данных, а делом уже заинтересовался Стив Берк из GamersNexus.",
-      "published_utc": "2026-12-17T10:31:25.257321+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -14598,37 +14623,37 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 09:58:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 10:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"66ede324b0255d27e57e33ee3564800f\"",
       "last_modified": "Fri, 18 Dec 2026 07:09:39 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"b028293960144a36147323fc35c9e03c\"",
-      "last_modified": "Fri, 18 Dec 2026 07:46:27 GMT"
+      "etag": "W/\"23ff1c36972cff150cfda19c657be369\"",
+      "last_modified": "Fri, 18 Dec 2026 10:23:38 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b250440-aff\"",
-      "last_modified": "Fri, 18 Dec 2026 10:00:32 GMT"
+      "etag": "W/\"6b250b48-b00\"",
+      "last_modified": "Fri, 18 Dec 2026 10:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 09:17:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 10:01:01 GMT"
+      "last_modified": "Fri, 18 Dec 2026 10:30:42 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"69055e5094134054ddf4f8d01054860d\"",
-      "last_modified": "Fri, 18 Dec 2026 09:54:54 GMT"
+      "etag": "\"898ce3642e3b041a80c21a5c94cc8f5c\"",
+      "last_modified": "Fri, 18 Dec 2026 10:13:24 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 09:22:40 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T10:01:52.503388+00:00"
+  "updated_utc": "2026-12-18T10:32:01.664469+00:00"
 }
