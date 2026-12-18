@@ -1,5 +1,7 @@
 {
   "seen": {
+    "f1f10ba2a01800b7f4c8": "2026-12-18T05:51:04.503000+00:00",
+    "7a2cfc4fc6236847e4fe": "2026-12-18T05:50:43+00:00",
     "635352f632a4aaffc229": "2026-12-18T05:00:39+00:00",
     "dc176ad502fd0bf3102d": "2026-12-18T04:25:00+00:00",
     "e1e87a30628e76261459": "2026-12-18T03:49:03.448000+00:00",
@@ -13504,9 +13506,52 @@
       ],
       "source": "YouTube: PlayStation",
       "first_seen_utc": "2026-12-18T05:00:39+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "digital",
+        "four",
+        "million",
+        "persona",
+        "reload",
+        "sales",
+        "shipments",
+        "top"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-18T05:50:43+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "f1f10ba2a01800b7f4c8",
+      "title": "Persona 3 Reload shipments and digital sales top four million www.gematsu.com/2026/12/pers...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4wcfzjfqs2x",
+      "summary": "Persona 3 Reload shipments and digital sales top four million www.gematsu.com/2026/12/pers...\n[Bluesky engagement: 5 likes, 2 reposts, 0 replies]",
+      "published_utc": "2026-12-18T05:51:04.503000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 5,
+        "reposts": 2,
+        "replies": 0
+      }
+    },
+    {
+      "id": "7a2cfc4fc6236847e4fe",
+      "title": "Persona 3 Reload shipments and digital sales top four million",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/persona-3-reload-shipments-and-digital-sales-top-four-million",
+      "summary": "Total shipments and digital sales for Persona 3 Reload have surpassed four million units worldwide…\nSource",
+      "published_utc": "2026-12-18T05:50:43+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "635352f632a4aaffc229",
       "title": "Echoes of Aincrad - Genesis Maidens Launch Trailer | PS5 Games",
@@ -14593,28 +14638,28 @@
       "last_modified": "Thu, 17 Dec 2026 23:33:43 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 05:28:00 GMT"
+      "last_modified": "Fri, 18 Dec 2026 05:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"0598cb4acd9795d15f875433035f9fda\"",
-      "last_modified": "Fri, 18 Dec 2026 04:41:04 GMT"
+      "etag": "\"44a6c6d05350b9a33012b3e0e0b196c4\"",
+      "last_modified": "Fri, 18 Dec 2026 05:50:43 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"6598365575539722d6c9d3c86de239de\"",
-      "last_modified": "Thu, 17 Dec 2026 23:11:57 GMT"
+      "etag": "W/\"f55379fdef50d68d7bd510245b866f55\"",
+      "last_modified": "Fri, 18 Dec 2026 05:58:53 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"5906644c5fc02b3349fb7697dd2f5b5f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b24c4f8-a82\"",
-      "last_modified": "Fri, 18 Dec 2026 05:30:32 GMT"
+      "etag": "W/\"6b24cc00-a7f\"",
+      "last_modified": "Fri, 18 Dec 2026 06:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 17 Dec 2026 17:27:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 05:26:26 GMT"
+      "last_modified": "Fri, 18 Dec 2026 05:56:21 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9d94319807e4bde68376190bcf12e01b\"",
@@ -14625,5 +14670,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-17T18:30:56.115079+00:00",
-  "updated_utc": "2026-12-18T05:31:18.972484+00:00"
+  "updated_utc": "2026-12-18T06:01:21.971339+00:00"
 }
