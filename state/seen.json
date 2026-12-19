@@ -4702,117 +4702,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "co",
-        "ger",
-        "op",
-        "sturmj"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-17T03:35:00+00:00"
-    },
-    {
-      "tokens": [
-        "beast",
-        "but",
-        "daily",
-        "in",
-        "it",
-        "picked",
-        "press",
-        "reported",
-        "slovenian",
-        "up"
-      ],
-      "source": "Reddit: r/nvidia",
-      "first_seen_utc": "2026-12-17T03:37:37+00:00"
-    },
-    {
-      "tokens": [
-        "clean",
-        "do",
-        "ending",
-        "getting",
-        "hands",
-        "of",
-        "re",
-        "really",
-        "spoilers",
-        "think",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:53:04+00:00"
-    },
-    {
-      "tokens": [
-        "dude",
-        "understand",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:53:19+00:00"
-    },
-    {
-      "tokens": [
-        "around",
-        "capri",
-        "walking"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:54:18+00:00"
-    },
-    {
-      "tokens": [
-        "ambrosia",
-        "candidates",
-        "democratic",
-        "each",
-        "headquarters",
-        "in",
-        "next",
-        "other",
-        "republican",
-        "right",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:57:22+00:00"
-    },
-    {
-      "tokens": [
-        "photo",
-        "studio"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:57:26+00:00"
-    },
-    {
-      "tokens": [
-        "jobs",
-        "mix",
-        "of",
-        "perfect",
-        "speed",
-        "strength",
-        "vault"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:58:52+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "chapter",
-        "glazing",
-        "me",
-        "minimum",
-        "spoilers"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:59:05+00:00"
-    },
-    {
-      "tokens": [
         "bathroom",
         "mirror",
         "pro",
@@ -12339,22 +12228,6 @@
         "reposts": 2,
         "replies": 0
       }
-    },
-    {
-      "id": "e1e87a30628e76261459",
-      "title": "KONOSUBA - God's Blessing on This Wonderful World! Prosperity to This Beloved Town! launches February 28, 2027 in Japan www.gematsu.com/2026",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4w3ltmmvs22",
-      "summary": "KONOSUBA - God's Blessing on This Wonderful World! Prosperity to This Beloved Town! launches February 28, 2027 in Japan www.gematsu.com/2026/12/kono...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-18T03:49:03.448000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 1,
-        "reposts": 0,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -12362,15 +12235,15 @@
       "etag": "\"d1e5a3fe014a3d25d385ed4a4e97c668\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"b4c39108a831034935918833b2f96009\"",
-      "last_modified": "Sat, 19 Dec 2026 01:42:55 GMT"
+      "etag": "W/\"ea340d220d1485350a3396003bb4e538\"",
+      "last_modified": "Sat, 19 Dec 2026 03:43:22 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"70201703ddf9258953bc6a8db787aebe\"",
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 03:28:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 03:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
@@ -12381,17 +12254,17 @@
       "last_modified": "Sat, 19 Dec 2026 02:12:19 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"7effe082344eb68ff9fb8fbfcdc49cdc\""
+      "etag": "W/\"3c6a6744a2310c113bccf3dfcfc827e1\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b25fa58-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 03:30:32 GMT"
+      "etag": "W/\"6b260160-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 04:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 03:26:10 GMT"
+      "last_modified": "Sat, 19 Dec 2026 03:59:43 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -12402,5 +12275,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T03:31:10.100823+00:00"
+  "updated_utc": "2026-12-19T04:01:16.715896+00:00"
 }
