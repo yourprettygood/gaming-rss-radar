@@ -1,5 +1,6 @@
 {
   "seen": {
+    "8cfc3f9c2503dd71c351": "2026-12-19T02:08:26+00:00",
     "6f6680403bf44a77181b": "2026-12-19T01:52:47.302000+00:00",
     "726eeb8aaf88f7d853ec": "2026-12-19T01:44:18.575000+00:00",
     "8982e0bba63c8e4c82c4": "2026-12-19T01:42:00+00:00",
@@ -4702,139 +4703,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1",
-        "5",
-        "belmont",
-        "castlevania",
-        "curse",
-        "update",
-        "version"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-17T02:05:00+00:00"
-    },
-    {
-      "tokens": [
-        "apartment",
-        "jeep",
-        "outside",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T02:18:01+00:00"
-    },
-    {
-      "tokens": [
-        "jason",
-        "me",
-        "of",
-        "scared",
-        "sh"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T02:19:24+00:00"
-    },
-    {
-      "tokens": [
-        "able",
-        "boat",
-        "register",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T02:21:51+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "4",
-        "6",
-        "co",
-        "dan",
-        "didn",
-        "doing",
-        "end",
-        "gta",
-        "heavy",
-        "houser",
-        "in"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T02:25:06+00:00"
-    },
-    {
-      "tokens": [
-        "bike",
-        "dirt",
-        "favourite",
-        "is",
-        "motorcycle",
-        "or",
-        "what",
-        "why"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T02:25:56+00:00"
-    },
-    {
-      "tokens": [
-        "100",
-        "almost",
-        "decided",
-        "expecting",
-        "hours",
-        "instead",
-        "lol",
-        "of",
-        "pull",
-        "running",
-        "time",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T02:29:02+00:00"
-    },
-    {
-      "tokens": [
-        "anyone",
-        "did",
-        "else",
-        "notice"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T02:29:13+00:00"
-    },
-    {
-      "tokens": [
-        "arthur",
-        "back",
-        "is",
-        "man",
-        "my"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T02:30:40+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "2",
-        "22",
-        "ai",
-        "among",
-        "ban",
-        "bills",
-        "centers",
-        "city",
-        "concerns",
-        "council",
-        "data"
-      ],
-      "source": "Reddit: r/pcmasterrace",
-      "first_seen_utc": "2026-12-17T02:20:14+00:00"
-    },
     {
       "tokens": [
         "house",
@@ -11647,6 +11515,18 @@
   ],
   "brief_pool": [
     {
+      "id": "8cfc3f9c2503dd71c351",
+      "title": "XBOX and Skydance Partner for Halo Film and Warcraft Series",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/xbox-teams-with-skydance-halo-and-warcraft/",
+      "summary": "XBOX Wire announced an expanded partnership with Skydance to develop the first-ever official Halo feature film and new Warcraft adaptations..",
+      "published_utc": "2026-12-19T02:08:26+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
       "id": "halo-film-warcraft-tv-series-skydance",
       "title": "Skydance разрабатывает фильм по Halo и сериал по Warcraft",
       "source": "Bluesky: Shinobi602",
@@ -12669,22 +12549,6 @@
         "reposts": 4,
         "replies": 6
       }
-    },
-    {
-      "id": "938eac77a67f0fed62eb",
-      "title": "Famitsu Sales: 12/7/26 - 12/13/26 has been updated with software sales rankings 11 to 30 www.gematsu.com/2026/12/fami...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4vwyblxcc22",
-      "summary": "Famitsu Sales: 12/7/26 - 12/13/26 has been updated with software sales rankings 11 to 30 www.gematsu.com/2026/12/fami...\n[Link]: Famitsu Sales: 12/7/26 – 12/13/26 [Update] — Famitsu has published its estimated physical game software data for Japan for the week of December 7, 2026 to December 13, 2026. (https://www.gematsu.com/2026/12/famitsu-sales-12-7-26-12-13-26)\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-18T02:26:32.054000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -12700,28 +12564,28 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 01:58:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 02:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
       "last_modified": "Fri, 18 Dec 2026 18:14:56 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"733431fbf5e6a573456fd60d84f91c2c\"",
-      "last_modified": "Fri, 18 Dec 2026 22:52:52 GMT"
+      "etag": "W/\"2c8e54d80e008aa3b0794fb7f597ef9c\"",
+      "last_modified": "Sat, 19 Dec 2026 02:12:19 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"48adabe053129014270ed7ffdcc7ea67\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b25e541-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 02:00:33 GMT"
+      "etag": "W/\"6b25ec49-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 02:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 01:57:55 GMT"
+      "last_modified": "Sat, 19 Dec 2026 02:30:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -12732,5 +12596,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T02:01:22.037469+00:00"
+  "updated_utc": "2026-12-19T02:31:04.599255+00:00"
 }
