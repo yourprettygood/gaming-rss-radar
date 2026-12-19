@@ -1,5 +1,6 @@
 {
   "seen": {
+    "c27565fe5571d0f9afda": "2026-12-19T22:44:05+00:00",
     "cdcd7e1fe4ec20d3d686": "2026-12-19T21:00:00+00:00",
     "93da923c8ae552895023": "2026-12-19T20:09:51+00:00",
     "56b37ab9bc50f7f4adfc": "2026-12-19T20:00:00+00:00",
@@ -3898,14 +3899,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "mega-man-dual-override-release-date",
-      "summary": "Mega Man Dual Override launches April 23 2027",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-16T22:31:50.823290+00:00",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4sycdugls25",
-      "tier": "HOT"
-    },
-    {
       "topic": "california-police-recover-200m-stolen-nvidia-chips",
       "summary": "California police recover $200M in stolen Nvidia chips",
       "source": "Reddit: r/pcmasterrace",
@@ -4563,34 +4556,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "americas",
-        "australia",
-        "dispatch",
-        "europe",
-        "holidays",
-        "sometime",
-        "uncensored",
-        "zealand"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-17T22:34:46.598000+00:00"
-    },
-    {
-      "tokens": [
-        "ai",
-        "claimed",
-        "development",
-        "forcing",
-        "generative",
-        "it",
-        "paradox"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T22:36:43+00:00"
-    },
     {
       "tokens": [
         "dwayne",
@@ -6979,9 +6944,56 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-19T21:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "an",
+        "dispatch",
+        "fully",
+        "going",
+        "in",
+        "is",
+        "on",
+        "uncensored",
+        "upcoming",
+        "update"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-18T10:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "at",
+        "fan",
+        "hd",
+        "instinct",
+        "killer",
+        "kombat",
+        "mortal",
+        "of",
+        "remasters",
+        "trilogy"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-19T22:44:05+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "c27565fe5571d0f9afda",
+      "title": "First Look at the HD Fan Remasters of Mortal Kombat 2, Trilogy, and Killer Instinct",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/videotrailer-news/first-look-at-the-hd-fan-remasters-of-mortal-kombat-1-2-trilogy-and-killer-instinct/",
+      "summary": "Mortal Kombat and Killer Instinct fans, get ready for a treat. People are currently working on HD remasters of Mortal Kombat 2, Mortal Kombat Trilogy, and Killer Instinct. And although there is no ETA for when they will come out, you can find their latest gameplay showcase videos below. Let’s start with the project that … Continue reading First Look at the HD Fan Remasters of Mortal Kombat 2, Trilogy, and Killer Inst",
+      "published_utc": "2026-12-19T22:44:05+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "cdcd7e1fe4ec20d3d686",
       "title": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was",
@@ -7494,55 +7506,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "steam-goes-down-globally-winter-sale",
-      "title": "Steam лег по всему миру сразу после старта Зимней распродажи",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/steam-down-globally-winter-sale-starts/",
-      "summary": "Сервис Valve отключился для сотен тысяч пользователей по всему миру всего через несколько часов после начала Зимней распродажи. Сообщается о проблемах с облачными сохранениями и доступом к аккаунтам, хотя официального подтверждения от Valve пока не поступало.",
-      "published_utc": "2026-12-18T23:01:31.014734+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: Insider Gaming"
-    },
-    {
-      "id": "a0678bcc6dd33300f682",
-      "title": "Dimensionals - Launch Trailer | PS5 Games",
-      "source": "YouTube: PlayStation",
-      "url": "https://www.youtube.com/watch?v=DSXsK8rLpRA",
-      "summary": "Dimensionals is out now on PlayStation 5! Developer MinoGames (MinoMonsters) and publisher Hidden Trap present this epic, fun sci-fi adventure featuring strategic deck-building combat. It includes two game modes: a 25+ hour story mode in which you join Koa and the Dimensionals to save the multiverse, and a procedural roguelite mode that offers high replayability and a strong strategic focus.\n#ps5 #ps5games",
-      "published_utc": "2026-12-18T23:00:32+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "ca0ab9b35f4ff6463a97",
-      "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
-      "summary": "Summary Available now for XBOX PC and with PC Game Pass. Chaotic co-op sandbox game for one to four players. The developers chat exclusively to XBOX Wire about the creation of this viral game.\nVideo games have allowed us to fulfil all kinds of exciting fantasies over the years. To explore strange new worlds. To venture deep into outer space. To foster a loving relationship with our bank robber girlfriend while fixing",
-      "published_utc": "2026-12-18T23:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "5a03e7da5de9b58ac878",
-      "title": "Is Steam Down? Find Out If Steam Is Offline Now and Check Server Status",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/is-steam-down-now-server-status/",
-      "summary": "Find out here how to check the Steam server status and how to determine if Steam is offline now. Is Steam down? Check this guide to find out.",
-      "published_utc": "2026-12-18T22:38:13+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7558,7 +7521,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 22:30:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 23:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7569,17 +7532,17 @@
       "last_modified": "Sat, 19 Dec 2026 18:07:41 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"50bb0fd83ca24eccf3d8966b5e02ea2b\""
+      "etag": "W/\"b10fcd85e9ddeab1ebabaf268f88aae6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b270589-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 22:30:33 GMT"
+      "etag": "W/\"6b270c90-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 23:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 22:27:21 GMT"
+      "last_modified": "Sat, 19 Dec 2026 23:01:20 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7590,5 +7553,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-19T22:31:23.839146+00:00"
+  "updated_utc": "2026-12-19T23:02:03.212909+00:00"
 }
