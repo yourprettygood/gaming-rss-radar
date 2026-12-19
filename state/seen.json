@@ -1,5 +1,6 @@
 {
   "seen": {
+    "cdcd7e1fe4ec20d3d686": "2026-12-19T21:00:00+00:00",
     "93da923c8ae552895023": "2026-12-19T20:09:51+00:00",
     "56b37ab9bc50f7f4adfc": "2026-12-19T20:00:00+00:00",
     "95bd35323640ca153d0d": "2026-12-19T19:11:39+00:00",
@@ -3897,14 +3898,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "eu-state-aid-rules-gaming-funding",
-      "summary": "EU updates state aid rules for game development funding",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-16T21:01:36.845417+00:00",
-      "url": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
-      "tier": "RED"
-    },
-    {
       "topic": "rand-miller-myst-creator-departs-cyan-worlds",
       "summary": "Myst creator Rand Miller is departing Cyan Worlds",
       "source": "Insider Gaming",
@@ -4586,42 +4579,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "6",
-        "figures",
-        "gta",
-        "rockstar",
-        "sideshow"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T21:02:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "3d",
-        "amazing",
-        "an",
-        "available",
-        "dune",
-        "fan"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-17T21:03:12+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "combat",
-        "fallen",
-        "focused",
-        "lords",
-        "of"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-17T21:14:15+00:00"
-    },
     {
       "tokens": [
         "0",
@@ -7090,9 +7047,35 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-19T20:09:51+00:00"
+    },
+    {
+      "tokens": [
+        "getaway",
+        "groundbreaking",
+        "how",
+        "it",
+        "modded",
+        "of",
+        "ps2",
+        "version"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-19T21:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "cdcd7e1fe4ec20d3d686",
+      "title": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
+      "summary": "You won't Adam & Eve it.\nA prominent Pro Evolution Soccer kit creator is taking a break from football shirts to re-texture a modded version of Team Soho’s The Getaway – and it looks great.\nWhile still popular among fans, the London-based open world rarely gets the attention it deserves.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-19T21:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "93da923c8ae552895023",
       "title": "Capcom Wants More Onimusha Games and Hopes Fans Won’t Wait “Another 20 Years”",
@@ -7691,18 +7674,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ad10c17c000df8e9436f",
-      "title": "NYT Connections Hints Today (#1287)—Answers for Saturday, December 19",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-19-1287/",
-      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
-      "published_utc": "2026-12-18T21:04:19+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7718,7 +7689,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 20:58:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 21:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7732,14 +7703,14 @@
       "etag": "W/\"50bb0fd83ca24eccf3d8966b5e02ea2b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b26f070-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 21:00:32 GMT"
+      "etag": "W/\"6b26f778-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 21:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 21:01:16 GMT"
+      "last_modified": "Sat, 19 Dec 2026 21:29:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7750,5 +7721,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-19T21:01:28.982598+00:00"
+  "updated_utc": "2026-12-19T21:31:35.098848+00:00"
 }
