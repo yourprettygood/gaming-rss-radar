@@ -1,5 +1,7 @@
 {
   "seen": {
+    "8c0e8ac7fafe1c579980": "2026-12-19T18:00:00+00:00",
+    "9f14d4357c1ae0db0c15": "2026-12-19T17:50:23+00:00",
     "a60f589b8773261fb78f": "2026-12-19T16:56:59+00:00",
     "d93d71698ec60b6ee6b8": "2026-12-19T16:31:10+00:00",
     "a704efe5eacd15cbb362": "2026-12-19T16:17:57.285000+00:00",
@@ -3886,22 +3888,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "faker-lck-awards-2026-no-trophies",
-      "summary": "Faker wins zero trophies at LCK Awards 2026",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-16T17:59:10.221279+00:00",
-      "url": "https://insider-gaming.com/lck-awards-2026-results-faker-wins-nothing-for-first-time/",
-      "tier": "HOT"
-    },
-    {
-      "topic": "blackbird-interactive-workers-unionize-cwa",
-      "summary": "Blackbird Interactive workers unionize with CWA Canada",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-16T17:59:10.221279+00:00",
-      "url": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
-      "tier": "HOT"
-    },
-    {
       "topic": "marathon-free-starter-edition-march",
       "summary": "Bungie announces Marathon Free Starter Edition for March 2027",
       "source": "Push Square",
@@ -4631,205 +4617,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "best",
-        "characters",
-        "dlc",
-        "farm",
-        "in",
-        "next",
-        "scares",
-        "sim"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-17T17:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "any",
-        "hi",
-        "is",
-        "register",
-        "there",
-        "to",
-        "way"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T17:46:19+00:00"
-    },
-    {
-      "tokens": [
-        "caminos",
-        "don",
-        "fuck",
-        "lucia",
-        "man",
-        "my"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T17:46:26+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "gta",
-        "long",
-        "road",
-        "trophy"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T17:48:38+00:00"
-    },
-    {
-      "tokens": [
-        "am",
-        "black",
-        "busted",
-        "deals",
-        "ends",
-        "in",
-        "leonidans",
-        "make",
-        "man",
-        "meet",
-        "poor",
-        "stolen"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T17:48:48+00:00"
-    },
-    {
-      "tokens": [
-        "best",
-        "free",
-        "gta",
-        "of",
-        "part"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T17:50:36+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "gta",
-        "minecraft",
-        "most",
-        "players",
-        "stole"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-17T17:51:10+00:00"
-    },
-    {
-      "tokens": [
-        "alligator",
-        "grand",
-        "theft"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T17:51:31+00:00"
-    },
-    {
-      "tokens": [
-        "built",
-        "chaos",
-        "different",
-        "is",
-        "jason",
-        "just",
-        "pure",
-        "stress",
-        "zero"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T17:52:29+00:00"
-    },
-    {
-      "tokens": [
-        "can",
-        "cars",
-        "like",
-        "not",
-        "off",
-        "take",
-        "tow",
-        "truck",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T17:54:51+00:00"
-    },
-    {
-      "tokens": [
-        "need",
-        "shower",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T17:55:24+00:00"
-    },
-    {
-      "tokens": [
-        "1v1",
-        "cal",
-        "jimmy",
-        "ultimate",
-        "vs",
-        "who",
-        "wins"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T17:58:00+00:00"
-    },
-    {
-      "tokens": [
-        "as",
-        "ceo",
-        "don",
-        "generational",
-        "in",
-        "looking",
-        "need",
-        "ps6",
-        "push",
-        "sony",
-        "speaks",
-        "to"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-17T18:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "actual",
-        "an",
-        "audacity",
-        "code",
-        "leads",
-        "qr",
-        "scam",
-        "to",
-        "website"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T18:00:14+00:00"
-    },
-    {
-      "tokens": [
-        "aggression",
-        "fallen",
-        "ii",
-        "lords",
-        "of",
-        "order",
-        "pre",
-        "system"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-17T18:00:21+00:00"
-    },
     {
       "tokens": [
         "500k",
@@ -5909,14 +5696,6 @@
     },
     {
       "tokens": [
-        "in",
-        "upcoming"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-17T18:00:18+00:00"
-    },
-    {
-      "tokens": [
         "best",
         "esports",
         "mobile",
@@ -6122,20 +5901,6 @@
       ],
       "source": "PlayStation Blog",
       "first_seen_utc": "2026-12-18T14:01:40+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "28",
-        "adds",
-        "adventure",
-        "again",
-        "ever",
-        "stories",
-        "version"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T17:50:52+00:00"
     },
     {
       "tokens": [
@@ -7622,9 +7387,75 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-19T16:56:59+00:00"
+    },
+    {
+      "tokens": [
+        "aggression",
+        "fallen",
+        "ii",
+        "lords",
+        "of",
+        "system"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-17T18:15:14+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "cruis",
+        "engine",
+        "fan",
+        "hd",
+        "released",
+        "unreal",
+        "usa"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-19T17:50:23+00:00"
+    },
+    {
+      "tokens": [
+        "god",
+        "laufey",
+        "most",
+        "of",
+        "on",
+        "ordered",
+        "pre",
+        "puts",
+        "top",
+        "war"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-19T18:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "8c0e8ac7fafe1c579980",
+      "title": "PS5's Most Pre-Ordered 2027 Games Puts God of War Laufey on Top",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top",
+      "summary": "No Kratos? No problem.\nEven with a new playable protagonist, God of War Laufey looks set to dominate the PS5 in 2027, as Alinea Analytics tips the title to be the most pre-ordered release heading into the New Year.\nAs always with the research firm, it’s worth noting that its numbers are not official, and are just estimates based on its own internal algorithm. It hasn’t communicated officially how it tracks this data,",
+      "published_utc": "2026-12-19T18:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "9f14d4357c1ae0db0c15",
+      "title": "Cruis’n USA HD Unreal Engine 5 Fan Remake Released",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/cruisn-usa-hd-unreal-engine-5-fan-remake-released/",
+      "summary": "Over the past couple of months, YouTube’s ‘Hwoarong13’ has been working on an Unreal Engine 5 fan remake of the arcade racer, Cruis’n USA. And today, the YouTuber released the first public alpha version of it. Cruis’n USA HD brings Midway’s arcade racer to Unreal Engine 5. Players can enjoy the full game, from start … Continue reading Cruis’n USA HD Unreal Engine 5 Fan Remake Released →",
+      "published_utc": "2026-12-19T17:50:23+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "a60f589b8773261fb78f",
       "title": "Gigabyte officially relaunches GeForce RTX 3070 Ti Gaming OC with GA102 GPU",
@@ -8302,42 +8133,6 @@
         "reposts": 4,
         "replies": 4
       }
-    },
-    {
-      "id": "6ebdccde9a20348e02bb",
-      "title": "Share of the Week: Grand Theft Auto VI – Jason and Lucia",
-      "source": "PlayStation Blog",
-      "url": "https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/",
-      "summary": "Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:\nBelieveInFate shared Jason and Lucia taking in a Leonida sunset\nNicoIsHereDude shared Jason and Lucia dancing in the club\nPhotoModeColin shared Lucia and Jason masks up in front of their pink car\nscreengrape shared Lucia and Jason hugging in front ",
-      "published_utc": "2026-12-18T18:00:35+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "c31547636238544db9a4",
-      "title": "Samsung brings HDR10+ GAMING to GeForce NOW in first half of 2027",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/samsung-brings-hdr10-gaming-to-geforce-now-in-first-half-of-2027",
-      "summary": "Samsung brings HDR10+ technologies to cloud gaming Samsung and NVIDIA have announced plans to introduce HDR10+ GAMING and HDR10+ ADAPTIVE to GeForce NOW in the first half of 2027. NVIDIA...\nKeep on reading: Samsung brings HDR10+ GAMING to GeForce NOW in first half of 2027",
-      "published_utc": "2026-12-18T18:00:27+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "b1f77ab57004cc7d93ee",
-      "title": "Dplus Kia Players Reportedly Owed Several Months of Wages",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/dplus-kia-players-owed-months-of-wages/",
-      "summary": "It has been reported that five months after failing to pay its LCK players, Dplus Kia players are still owed several months of wages",
-      "published_utc": "2026-12-18T17:55:06+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8353,7 +8148,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 17:42:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 17:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -8363,17 +8158,17 @@
       "last_modified": "Sat, 19 Dec 2026 15:11:07 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
+      "etag": "W/\"a29e520cced295b9f1acc564790161de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b26c190-a47\"",
-      "last_modified": "Sat, 19 Dec 2026 17:40:32 GMT"
+      "etag": "W/\"6b26c641-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 18:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 17:39:11 GMT"
+      "last_modified": "Sat, 19 Dec 2026 18:00:16 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -8384,5 +8179,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T17:43:57.059061+00:00"
+  "updated_utc": "2026-12-19T18:01:53.543262+00:00"
 }
