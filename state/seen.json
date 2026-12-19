@@ -1,5 +1,6 @@
 {
   "seen": {
+    "fbcf791743c5d6d00d94": "2026-12-19T11:33:50+00:00",
     "ef2bb3edd9cbcbaf13a0": "2026-12-19T11:12:01+00:00",
     "ffa7c6a06581bdd62533": "2026-12-19T10:12:38+00:00",
     "871974ca94005de17e65": "2026-12-19T10:00:00+00:00",
@@ -3865,18 +3866,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "splitgate-developer-1047-games-avoids-closure",
-      "summary": "1047 Games avoids closure after securing new funding",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-16T12:01:50.395133+00:00"
-    },
-    {
-      "topic": "stalker-2-redacted-zone-gameplay-overhaul-mod",
-      "summary": "STALKER 2 Redacted Zone gameplay overhaul mod released",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-16T12:01:50.395133+00:00"
-    },
-    {
       "topic": "ea-merges-with-savvy-games-group",
       "summary": "Electronic Arts to merge into Saudi-backed Savvy Entertainment",
       "source": "Insider Gaming",
@@ -4689,6 +4678,14 @@
       "sent_utc": "2026-12-19T02:01:21.564390+00:00",
       "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4yfku4be223",
       "tier": "RED"
+    },
+    {
+      "topic": "rgg-studio-boss-like-a-dragon-female-fanbase-controversy",
+      "summary": "RGG Studio boss says female Like a Dragon fans leaving would be fine",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-19T12:01:54.197179+00:00",
+      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4700,141 +4697,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "glitched",
-        "is"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T11:34:00+00:00"
-    },
-    {
-      "tokens": [
-        "glitch",
-        "high",
-        "interesting",
-        "me",
-        "sent",
-        "sky",
-        "up"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T11:34:30+00:00"
-    },
-    {
-      "tokens": [
-        "mission",
-        "most",
-        "on",
-        "struggled",
-        "what",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T11:34:45+00:00"
-    },
-    {
-      "tokens": [
-        "grassrivers",
-        "in",
-        "somewhere"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T11:36:04+00:00"
-    },
-    {
-      "tokens": [
-        "car",
-        "teleport"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T11:37:35+00:00"
-    },
-    {
-      "tokens": [
-        "1285",
-        "17",
-        "answers",
-        "connections",
-        "hints",
-        "nyt",
-        "thursday",
-        "today"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T11:41:29+00:00"
-    },
-    {
-      "tokens": [
-        "earbuds",
-        "fpp",
-        "in",
-        "is",
-        "vibe"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T11:43:52+00:00"
-    },
-    {
-      "tokens": [
-        "be",
-        "gotta",
-        "kidding",
-        "me",
-        "ve",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T11:46:27+00:00"
-    },
-    {
-      "tokens": [
-        "activision",
-        "franchise",
-        "halo",
-        "joins",
-        "original",
-        "revival",
-        "studio",
-        "veteran"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-17T11:50:30+00:00"
-    },
-    {
-      "tokens": [
-        "ball",
-        "found",
-        "kalaga",
-        "near",
-        "reservoir",
-        "strange"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T11:52:32+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "entry",
-        "in",
-        "next",
-        "on",
-        "trails"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-17T12:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "afterparty",
-        "backrooms",
-        "escape",
-        "update"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-17T12:00:13+00:00"
-    },
     {
       "tokens": [
         "2k",
@@ -4967,17 +4829,6 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T12:30:07+00:00"
-    },
-    {
-      "tokens": [
-        "11",
-        "company",
-        "definitive",
-        "heroes",
-        "of"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T12:00:11+00:00"
     },
     {
       "tokens": [
@@ -9559,24 +9410,6 @@
     },
     {
       "tokens": [
-        "2",
-        "3rd",
-        "azure",
-        "beyond",
-        "horizon",
-        "in",
-        "jrpg",
-        "massive",
-        "moment",
-        "plus",
-        "remakes",
-        "sky"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-17T12:00:00+00:00"
-    },
-    {
-      "tokens": [
         "christmas",
         "couch",
         "dev",
@@ -9695,9 +9528,58 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-19T11:12:01+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "4",
+        "cd",
+        "character",
+        "doing",
+        "him",
+        "in",
+        "iorveth",
+        "is",
+        "justice",
+        "key",
+        "making"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-17T12:39:30+00:00"
+    },
+    {
+      "tokens": [
+        "be",
+        "boss",
+        "disappeared",
+        "dragon",
+        "fanbase",
+        "female",
+        "fine",
+        "growing",
+        "if",
+        "it",
+        "like",
+        "rgg"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-19T11:33:50+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "rgg-studio-boss-like-a-dragon-female-fanbase-controversy",
+      "title": "Глава RGG Studio заявил, что уход фанаток Like a Dragon его не пугает",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+      "summary": "Глава RGG Studio Масаёси Ёкояма заявил на стриме ABEMA Prime, что женщины составляют около 40% игроков серии (против 1% в 2005 году) и 90% посетителей фан-ивентов. На вопрос об изменениях ради аудитории он ответил, что будет «нормально», если они все уйдут, пока их заменят мужчины и не упадут продажи.",
+      "published_utc": "2026-12-19T12:01:54.197179+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Eurogamer, Kotaku, IGN, GamesRadar+)"
+    },
     {
       "id": "ef2bb3edd9cbcbaf13a0",
       "title": "MSI’s 40th anniversary GeForce RTX 5080 sells out at $2,480 in Japanese preorders",
@@ -10639,46 +10521,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "msi-5th-gen-qd-oled-750hz-720hz-monitors",
-      "title": "MSI анонсировала мониторы 5-го поколения QD-OLED с частотой до 750 Гц",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/msi-expands-qd-oled-lineup-with-27-inch-750hz-and-49-inch-720hz-gaming-monitors",
-      "summary": "MSI представила новые QD-OLED мониторы на базе панелей 5-го поколения с технологией Penta Tandem. Модели MAG OLED 27-дюймов поддерживают режимы до 750 Гц при разрешении HD, а 49-дюймовая модель MPG выдает до 720 Гц. Яркость HDR выросла до 1800 нит благодаря технологии BrightMAX.",
-      "published_utc": "2026-12-18T12:01:51.165382+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "persona-3-reload-4-million-sales-milestone",
-      "title": "Тираж Persona 3 Reload превысил 4 миллиона проданных копий",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold",
-      "summary": "Atlus объявила, что глобальные продажи Persona 3 Reload преодолели отметку в 4 миллиона копий с момента релиза 2 февраля 2024 года (и 23 октября 2025 года на Switch 2). На фоне этого издатель готовится к релизу Persona 4 Revival, намеченному на 18 февраля 2027 года.",
-      "published_utc": "2026-12-18T12:01:51.165382+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "6166274ec7fac797593f",
-      "title": "Frank isn’t impressed with a peacock invading his garden 😅",
-      "source": "Bluesky: Tom Warren",
-      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n4ww6y4skc2n",
-      "summary": "Frank isn’t impressed with a peacock invading his garden 😅\n[Bluesky engagement: 17 likes, 0 reposts, 1 replies]",
-      "published_utc": "2026-12-18T11:45:02.996000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 17,
-        "reposts": 0,
-        "replies": 1
-      }
     }
   ],
   "feed_cache": {
@@ -10694,7 +10536,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 11:28:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 11:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -10707,14 +10549,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b266ad8-a47\"",
-      "last_modified": "Sat, 19 Dec 2026 11:30:32 GMT"
+      "etag": "W/\"6b2671e0-a47\"",
+      "last_modified": "Sat, 19 Dec 2026 12:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
+      "last_modified": "Sat, 19 Dec 2026 11:33:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 11:30:53 GMT"
+      "last_modified": "Sat, 19 Dec 2026 12:00:09 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -10725,5 +10567,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T11:31:39.108749+00:00"
+  "updated_utc": "2026-12-19T12:01:54.724801+00:00"
 }
