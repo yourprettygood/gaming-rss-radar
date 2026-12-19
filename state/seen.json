@@ -1,5 +1,6 @@
 {
   "seen": {
+    "0bd67291c8050f98d3c8": "2026-12-19T13:21:35+00:00",
     "4103d7923152ef8a0354": "2026-12-19T13:02:40+00:00",
     "817a4f3afd21cb014a54": "2026-12-19T12:23:20+00:00",
     "3d9bed625475f8e96746": "2026-12-19T12:13:30+00:00",
@@ -3872,18 +3873,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "ea-merges-with-savvy-games-group",
-      "summary": "Electronic Arts to merge into Saudi-backed Savvy Entertainment",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-16T14:01:21.991740+00:00"
-    },
-    {
-      "topic": "nioh-3-bloody-insurrection-dlc-update",
-      "summary": "Nioh 3 update 3.00.01 adds Bloody Insurrection DLC content",
-      "source": "MP1st",
-      "sent_utc": "2026-12-16T14:01:21.991740+00:00"
-    },
-    {
       "topic": "kotor-remake-geoff-keighley-game-awards-leak-controversy",
       "summary": "Geoff Keighley allegedly demanded payment to keep KOTOR trailer",
       "source": "Bluesky: Jason Schreier",
@@ -4713,217 +4702,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "fixes",
-        "laptop",
-        "microsoft",
-        "nvidia",
-        "on",
-        "powered",
-        "random",
-        "restarts",
-        "rtx",
-        "spark",
-        "surface",
-        "ultra"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-17T13:43:20+00:00"
-    },
-    {
-      "tokens": [
-        "final",
-        "on",
-        "safehouse",
-        "thoughts"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T13:48:40+00:00"
-    },
-    {
-      "tokens": [
-        "anyone",
-        "in",
-        "not",
-        "of",
-        "one",
-        "seen",
-        "yet"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T13:50:42+00:00"
-    },
-    {
-      "tokens": [
-        "accidentally",
-        "premium",
-        "rydeme",
-        "unlocked"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T13:51:35+00:00"
-    },
-    {
-      "tokens": [
-        "favorite",
-        "theme",
-        "wanted",
-        "what"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T13:53:04+00:00"
-    },
-    {
-      "tokens": [
-        "bug",
-        "texture",
-        "ui",
-        "weird"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T13:56:24+00:00"
-    },
-    {
-      "tokens": [
-        "2k27",
-        "active",
-        "codes",
-        "locker",
-        "nba"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T13:56:51+00:00"
-    },
-    {
-      "tokens": [
-        "day",
-        "normal"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T13:58:52+00:00"
-    },
-    {
-      "tokens": [
-        "incompetent",
-        "lucia",
-        "me",
-        "mutually",
-        "my"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T13:59:02+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "crusaders",
-        "toxic"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T13:59:28+00:00"
-    },
-    {
-      "tokens": [
-        "14bn",
-        "31",
-        "6",
-        "7",
-        "boost",
-        "gta",
-        "in",
-        "ocarina",
-        "of",
-        "spending",
-        "time",
-        "to"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "along",
-        "biggest",
-        "every",
-        "gta",
-        "history",
-        "in",
-        "industry",
-        "it",
-        "lifted",
-        "no",
-        "of"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "back",
-        "her",
-        "just",
-        "want"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T14:00:41+00:00"
-    },
-    {
-      "tokens": [
-        "co",
-        "delightfully",
-        "feels",
-        "fright",
-        "like",
-        "op",
-        "preview",
-        "stage",
-        "unique"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "dev",
-        "escape",
-        "feeling",
-        "hands",
-        "is",
-        "like",
-        "on",
-        "overcooked",
-        "puzzler",
-        "room",
-        "something",
-        "special"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "7",
-        "content",
-        "disgaea",
-        "of",
-        "virtueless",
-        "vows"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-17T14:00:22+00:00"
-    },
-    {
-      "tokens": [
-        "conscript",
-        "cut",
-        "director",
-        "update"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-17T14:00:22+00:00"
-    },
-    {
-      "tokens": [
         "demo",
         "heaven",
         "prologue",
@@ -5643,24 +5421,6 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T15:59:56+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "dawn",
-        "excited",
-        "firesprite",
-        "gold",
-        "gone",
-        "re",
-        "share",
-        "so",
-        "to",
-        "today",
-        "until"
-      ],
-      "source": "Reddit: r/PS5",
-      "first_seen_utc": "2026-12-17T13:59:25+00:00"
     },
     {
       "tokens": [
@@ -9210,9 +8970,39 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T18:02:11+00:00"
+    },
+    {
+      "tokens": [
+        "199",
+        "4gb",
+        "bloatware",
+        "but",
+        "can",
+        "eats",
+        "gamecube",
+        "hp",
+        "laptop",
+        "most",
+        "of",
+        "ram"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-19T13:21:35+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "0bd67291c8050f98d3c8",
+      "title": "HP’s $199 Snapdragon laptop can run GameCube games, but bloatware eats up most of its 4GB of RAM",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/hps-199-snapdragon-laptop-can-run-gamecube-games-but-bloatware-eats-up-most-of-its-4gb-of-ram",
+      "summary": "HP's budget laptop has just 200 MB of available RAM out of the box ETA PRIME has tested one of the cheapest Windows 11 laptops currently available in the US....\nKeep on reading: HP’s $199 Snapdragon laptop can run GameCube games, but bloatware eats up most of its 4GB of RAM",
+      "published_utc": "2026-12-19T13:21:35+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "4103d7923152ef8a0354",
       "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
@@ -10179,18 +9969,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "cdpr-witcher-4-natural-side-content-exploration",
-      "title": "В CDPR создали отдельную команду для побочек в The Witcher 4",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content",
-      "summary": "Наративный директор Филипп Вебер и геймдиректор Себастьян Калемба рассказали Bloomberg, что в CD Projekt Red появилась целая команда, сфокусированная исключительно на дополнительном контенте для The Witcher 4. Разработчики вдохновляются подходом Red Dead Redemption 2 и GTA 6, поощряя игроков исследовать мир без быстрого перемещения. Вебер намекнул, что знаковые вопросы с карты «Ведьмака 3» могут убрать по умолчанию р",
-      "published_utc": "2026-12-18T13:31:31.844408+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -10206,7 +9984,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 13:28:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 13:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -10219,14 +9997,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2686f8-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 13:30:32 GMT"
+      "etag": "W/\"6b268e00-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 14:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 13:02:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 13:31:14 GMT"
+      "last_modified": "Sat, 19 Dec 2026 13:59:46 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -10237,5 +10015,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T13:31:30.711418+00:00"
+  "updated_utc": "2026-12-19T14:01:53.007756+00:00"
 }
