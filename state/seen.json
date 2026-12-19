@@ -4703,84 +4703,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "aggressive",
-        "as",
-        "feel",
-        "lucia",
-        "male",
-        "playing",
-        "straight"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T06:11:50+00:00"
-    },
-    {
-      "tokens": [
-        "explore",
-        "in",
-        "jason",
-        "leonida",
-        "lucia",
-        "style"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T06:15:32+00:00"
-    },
-    {
-      "tokens": [
-        "do",
-        "like",
-        "seems",
-        "thing",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T06:18:02+00:00"
-    },
-    {
-      "tokens": [
-        "fckng",
-        "hate"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T06:18:35+00:00"
-    },
-    {
-      "tokens": [
-        "cops",
-        "do",
-        "escape",
-        "how",
-        "killing",
-        "pedestrians",
-        "without"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T06:19:56+00:00"
-    },
-    {
-      "tokens": [
-        "disagree",
-        "failed",
-        "it",
-        "jump",
-        "stunt"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T06:20:18+00:00"
-    },
-    {
-      "tokens": [
-        "drift",
-        "in",
-        "love",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T06:29:26+00:00"
-    },
-    {
-      "tokens": [
         "blight",
         "glimpse",
         "ravaged",
@@ -11724,22 +11646,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "af8ed435622bcd62ec8b",
-      "title": "Rabi x Laby: The Forgotten Story launches April 22, 2027 in Japan for Switch 2 www.gematsu.com/2026/12/rabi...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4wejfs3ac2i",
-      "summary": "Rabi x Laby: The Forgotten Story launches April 22, 2027 in Japan for Switch 2 www.gematsu.com/2026/12/rabi...\n[Bluesky engagement: 1 likes, 1 reposts, 0 replies]",
-      "published_utc": "2026-12-18T06:28:45.515000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 1,
-        "reposts": 1,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -11755,11 +11661,11 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 06:00:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 06:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
-      "last_modified": "Fri, 18 Dec 2026 18:14:56 GMT"
+      "etag": "W/\"6b2615b7-138d\"",
+      "last_modified": "Sat, 19 Dec 2026 05:27:19 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"2c8e54d80e008aa3b0794fb7f597ef9c\"",
@@ -11769,14 +11675,14 @@
       "etag": "W/\"3c6a6744a2310c113bccf3dfcfc827e1\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b261d81-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 06:00:33 GMT"
+      "etag": "W/\"6b262488-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 06:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 06:00:42 GMT"
+      "last_modified": "Sat, 19 Dec 2026 06:30:59 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -11787,5 +11693,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T06:01:14.356366+00:00"
+  "updated_utc": "2026-12-19T06:31:12.938749+00:00"
 }
