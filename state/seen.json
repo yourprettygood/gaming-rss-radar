@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4103d7923152ef8a0354": "2026-12-19T13:02:40+00:00",
     "817a4f3afd21cb014a54": "2026-12-19T12:23:20+00:00",
     "3d9bed625475f8e96746": "2026-12-19T12:13:30+00:00",
     "ae82656d25382aef7e7d": "2026-12-19T12:05:00+00:00",
@@ -4712,32 +4713,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "12",
-        "13",
-        "26",
-        "7",
-        "famitsu",
-        "sales"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T13:06:20+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "galaxy",
-        "mario",
-        "on",
-        "path",
-        "remastered",
-        "super",
-        "tracing"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-17T13:06:49+00:00"
-    },
-    {
-      "tokens": [
         "another",
         "at",
         "hints",
@@ -8616,15 +8591,6 @@
     },
     {
       "tokens": [
-        "free",
-        "marathon",
-        "starter"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-17T13:06:10+00:00"
-    },
-    {
-      "tokens": [
         "12",
         "22",
         "com",
@@ -9348,9 +9314,57 @@
       ],
       "source": "Reddit: r/PS5",
       "first_seen_utc": "2026-12-17T13:15:55+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "12",
+        "13",
+        "26",
+        "30",
+        "7",
+        "com",
+        "fami",
+        "famitsu",
+        "gematsu",
+        "rankings",
+        "sales"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-18T02:26:32.054000+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "deal",
+        "expands",
+        "fallout",
+        "finally",
+        "getting",
+        "halo",
+        "is",
+        "making",
+        "movie",
+        "producers",
+        "skydance"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-19T13:02:40+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "4103d7923152ef8a0354",
+      "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+      "summary": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance.\nRead more",
+      "published_utc": "2026-12-19T13:02:40+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "lossless-scaling-3-3-lsfg-4-0",
       "title": "Lossless Scaling 3.3 получил модель LSFG 4.0 с меньшей задержкой и чистым UI",
@@ -10332,7 +10346,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 13:00:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 13:10:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -10345,14 +10359,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b267ff0-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 13:00:32 GMT"
+      "etag": "W/\"6b268248-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 13:10:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Sat, 19 Dec 2026 12:05:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 13:02:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 12:58:23 GMT"
+      "last_modified": "Sat, 19 Dec 2026 13:10:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -10363,5 +10377,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T13:01:30.055942+00:00"
+  "updated_utc": "2026-12-19T13:13:37.322449+00:00"
 }
