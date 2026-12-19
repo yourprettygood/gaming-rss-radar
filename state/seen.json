@@ -4610,29 +4610,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "ceo",
-        "human",
-        "key",
-        "sony",
-        "stories",
-        "success",
-        "to"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-17T20:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "arts",
-        "bookshop",
-        "crafts",
-        "tiny"
-      ],
-      "source": "YouTube: Nintendo America",
-      "first_seen_utc": "2026-12-17T20:00:18+00:00"
-    },
-    {
-      "tokens": [
         "000",
         "024",
         "1",
@@ -7784,42 +7761,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "28c8242459f2ee7cd10b",
-      "title": "Starlight Mod Adds Ray Tracing to Bethesda’s Starfield",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/starlight-mod-adds-ray-tracing-to-bethesdas-starfield/",
-      "summary": "Modder ‘JerKnuts’ has released a new mod that adds real-time Ray Tracing to Bethesda’s latest title, Starfield. JerKnuts has used Ray Tracing to improve the game’s reflections, shadows, and lighting. So, let’s take a closer look at it. For starters, the mod improves shadows across the game. Sunlight now casts soft shadows from small details … Continue reading Starlight Mod Adds Ray Tracing to Bethesda’s Starfield →",
-      "published_utc": "2026-12-18T20:01:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "vampire-survivors-developer-shadow-drops-vampire-party",
-      "title": "Создатели Vampire Survivors выпустили новую игру Vampire Party: первые 48 часов бесплатно",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/vampire-survivors-developer-shadow-drops-new-game-vampire-party/",
-      "summary": "Студия poncle выпустила Vampire Party — мультиплеерный экшен для 4 игроков, вдохновленный классическими пати-геймами 90-х и Super Smash Bros. Игра доступна эксклюзивно в Steam, а основатель студии Лука Галанте назвал проект подарком к пятилетию Vampire Survivors. Первые двое суток игру можно забрать бесплатно, после чего цена составит $1.99.",
-      "published_utc": "2026-12-18T19:32:30.071057+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "4f76d5c51bbf507e94ca",
-      "title": "Official PlayStation Podcast Episode 555: GOTY and Holiday Cheer",
-      "source": "PlayStation Blog",
-      "url": "https://blog.playstation.com/2026/12/18/official-playstation-podcast-episode-555-goty-and-holiday-cheer/",
-      "summary": "Email us at PSPodcast@sony.com !\nSubscribe via Apple Podcasts , Spotify , or download here\nHey, y’all! Sid, Brett, Tim, and I are back this week for the last show of 2026 to talk about our favorite gaming experiences of the year, go over PlayStation Blog GOTW awards 2026 winners, and prepare for more gaming discussions in the New Year.\nStuff We Talked About\nHoliday Cards — Head to the article to see 100+ greeting car",
-      "published_utc": "2026-12-18T19:32:21+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7835,10 +7776,11 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 19:30:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 20:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
+      "etag": "W/\"6b26da92-135c\"",
+      "last_modified": "Sat, 19 Dec 2026 19:27:14 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"8aa1d97ab66e6b41491874ad20681f77\"",
@@ -7848,14 +7790,14 @@
       "etag": "W/\"50bb0fd83ca24eccf3d8966b5e02ea2b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b26db58-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 19:30:32 GMT"
+      "etag": "W/\"6b26e260-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 20:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 19:26:03 GMT"
+      "last_modified": "Sat, 19 Dec 2026 19:57:50 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7866,5 +7808,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-19T19:31:40.499440+00:00"
+  "updated_utc": "2026-12-19T20:01:18.258043+00:00"
 }
