@@ -1,6 +1,9 @@
 {
   "seen": {
+    "e52a55e9c54ddc3f44ed": "2026-12-19T18:31:55+00:00",
     "8d5fc1b6ed6256804bee": "2026-12-19T18:30:16+00:00",
+    "318d5d27d278216be45b": "2026-12-19T18:30:00+00:00",
+    "268ecf7c17ff5eb2645f": "2026-12-19T18:12:49+00:00",
     "3a4b451063c96a9771b6": "2026-12-19T18:08:26+00:00",
     "30d6c372e7e8b71994f6": "2026-12-19T18:07:21+00:00",
     "8c0e8ac7fafe1c579980": "2026-12-19T18:00:00+00:00",
@@ -3891,14 +3894,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "marathon-free-starter-edition-march",
-      "summary": "Bungie announces Marathon Free Starter Edition for March 2027",
-      "source": "Push Square",
-      "sent_utc": "2026-12-16T18:32:29.950709+00:00",
-      "url": "https://www.pushsquare.com/news/2026/12/bungies-next-step-in-saving-marathon-is-to-make-it-free-to-play-kind-of",
-      "tier": "HOT"
-    },
-    {
       "topic": "superheat-water-heater-powered-by-two-rtx-4090",
       "summary": "Superheat unveils water heater powered by two RTX 4090s",
       "source": "VideoCardz",
@@ -4609,6 +4604,14 @@
       "sent_utc": "2026-12-19T16:01:31.189197+00:00",
       "url": "https://videocardz.com/newz/amd-radeon-rx-9070-xt-runs-dlss-ray-reconstruction-but-loses-up-to-half-its-performance-review-shows",
       "tier": "HOT"
+    },
+    {
+      "topic": "ps5-social-engineering-scandal-bleaker",
+      "summary": "PS5 social engineering scandal points to inside job leak",
+      "source": "Push Square",
+      "sent_utc": "2026-12-19T19:01:51.995906+00:00",
+      "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4620,57 +4623,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "become",
-        "cauldron",
-        "doom",
-        "fortnite",
-        "how",
-        "in",
-        "locations",
-        "reload",
-        "to",
-        "ultra"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T18:38:04+00:00"
-    },
-    {
-      "tokens": [
-        "7",
-        "everholm",
-        "on",
-        "to"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T18:57:36+00:00"
-    },
-    {
-      "tokens": [
-        "best",
-        "distract",
-        "dlc",
-        "don",
-        "let",
-        "metroidvania",
-        "of",
-        "opinion",
-        "silksong",
-        "year",
-        "you"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-17T19:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "fireworks",
-        "mania"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-17T19:00:20+00:00"
-    },
     {
       "tokens": [
         "cyclops",
@@ -7236,9 +7188,86 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-19T18:30:16+00:00"
+    },
+    {
+      "tokens": [
+        "1440p",
+        "144hz",
+        "240hz",
+        "26",
+        "5",
+        "asus",
+        "at",
+        "four",
+        "hdmi",
+        "inch",
+        "lists",
+        "monitors"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-19T18:12:49+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "bleaker",
+        "by",
+        "day",
+        "engineering",
+        "inside",
+        "is",
+        "job",
+        "scandal",
+        "social"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-19T18:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "destructible",
+        "fallout",
+        "fenses",
+        "lamps",
+        "lets",
+        "mod",
+        "objects",
+        "sandbags",
+        "smash",
+        "street",
+        "trees"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-19T18:31:55+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ps5-social-engineering-scandal-bleaker",
+      "title": "Скандал со взломом аккаунтов PS5: подозрения падают на инсайдеров Sony",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
+      "summary": "Ютубер SpawnPoiint столкнулся со взломом аккаунта PSN несмотря на то, что никогда не публиковал свой ID транзакции. Представитель службы безопасности Sony заявил, что утечка ID «могла произойти через другого агента» компании. Злоумышленники использовали украденный ID, сменили почту и накупили сотен бесплатных игр и DLC, заблокировав владельцу возможность восстановления по старым чекам.",
+      "published_utc": "2026-12-19T19:01:51.995906+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: Push Square"
+    },
+    {
+      "id": "e52a55e9c54ddc3f44ed",
+      "title": "Fallout 4 Gets a Destructible Objects Mod That Lets You Smash Trees, Sandbags, Fenses, Street Lamps, and More",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/fallout-4-gets-a-destructible-objects-mod-that-lets-you-smash-trees-sandbags-fenses-street-lamps-and-more/",
+      "summary": "Modder ‘Bryant21’ has released a really cool mod for Fallout 4 that lets you break over 900 objects. This mod will make the game’s world feel a bit more alive and reactive. So, if you hate the vanilla “static world,” you should definitely download it. Going into more detail, the modder spent hundreds of hours … Continue reading Fallout 4 Gets a Destructible Objects Mod That Lets You Smash Trees, Sandbags, Fenses, Str",
+      "published_utc": "2026-12-19T18:31:55+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "8d5fc1b6ed6256804bee",
       "title": "Sony Uses Cigarette Smoke to Test PS5’s Durability, Always Choosing the Same Brand for One Reason",
@@ -7246,6 +7275,18 @@
       "url": "https://mp1st.com/news/sony-uses-cigarette-smoke-to-test-ps5-durability",
       "summary": "Every console goes through a series of tests before reaching players, but some of the methods used by manufacturers are quite unusual. Sony, for example, has been testing the PlayStation 5 against dust, drops, radiation, and even cigarette smoke.\nInterestingly, the company always uses the same cigarette brand for these tests, and there is a simple reason behind that decision.\nIn a post on its official PlayStation Blo",
       "published_utc": "2026-12-19T18:30:16+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "268ecf7c17ff5eb2645f",
+      "title": "ASUS lists four 26.5-inch 1440p 240Hz TUF QD-OLED monitors, HDMI tops out at 144Hz",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/asus-lists-four-26-5-inch-1440p-240hz-tuf-qd-oled-monitors-hdmi-tops-out-at-144hz",
+      "summary": "ASUS expands its TUF Gaming lineup with QD-OLED monitors ASUS has listed four new QD-OLED gaming monitors under its TUF Gaming brand. The VG27AQDM5A, VG27AQDM5F, VG27AQDML5A and VG27AQDML5F share the...\nKeep on reading: ASUS lists four 26.5-inch 1440p 240Hz TUF QD-OLED monitors, HDMI tops out at 144Hz",
+      "published_utc": "2026-12-19T18:12:49+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -7884,30 +7925,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "dff6aab32f7df9892dd7",
-      "title": "Blacklyte Kraken Pro Gaming Chair Review – Premium Comfort at a Premium Price",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/blacklyte-kraken-pro-gaming-chair-review/",
-      "summary": "A review of the Blacklyte Kraken Pro Gaming Chair",
-      "published_utc": "2026-12-18T18:55:44+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "a484a365bc6ac169e1a4",
-      "title": "Call of Duty: Modern Warfare 4 Free Trial December 18-21",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/call-of-duty-modern-warfare-4-free-trial-december-18-21/",
-      "summary": "Anyone who has been waiting to pick up Call of Duty: Modern Warfare 4 can now enjoy a free trial until December 21, and even get a discount.",
-      "published_utc": "2026-12-18T18:35:49+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7923,7 +7940,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 18:28:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 19:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -7933,17 +7950,17 @@
       "last_modified": "Sat, 19 Dec 2026 18:07:41 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"1385f9973d04c18c6306ae0759f7741e\""
+      "etag": "W/\"50bb0fd83ca24eccf3d8966b5e02ea2b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b26cd49-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 18:30:33 GMT"
+      "etag": "W/\"6b26d451-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 19:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 18:31:44 GMT"
+      "last_modified": "Sat, 19 Dec 2026 19:01:01 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7954,5 +7971,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-19T18:32:25.470502+00:00"
+  "updated_utc": "2026-12-19T19:01:52.613733+00:00"
 }
