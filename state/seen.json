@@ -3898,14 +3898,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "new-york-ag-nvidia-probe",
-      "summary": "New York AG opens probe into Nvidia board and Jensen Huang",
-      "source": "Reddit: r/nvidia",
-      "sent_utc": "2026-12-16T22:01:40.118143+00:00",
-      "url": "https://www.reddit.com/r/nvidia/comments/1ymld53/new_york_attorney_general_letitia_james_opened/",
-      "tier": "RED"
-    },
-    {
       "topic": "mega-man-dual-override-release-date",
       "summary": "Mega Man Dual Override launches April 23 2027",
       "source": "Bluesky: Gematsu",
@@ -4571,20 +4563,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1",
-        "2",
-        "dispatch",
-        "finally",
-        "getting",
-        "is",
-        "on",
-        "uncensored"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-17T22:31:15.119000+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -7565,43 +7543,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "559cbde2afc586fb5d7a",
-      "title": "The Gateway Gets Unofficial PC Port With Ray Tracing",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/the-gateway-gets-unofficial-pc-port-with-ray-tracing/",
-      "summary": "A team of modders has released an unofficial PC port of The Gateway, which originally came out on PS2 in 2002. Now, what’s cool here is that the PC port comes with support for Ray Tracing, and it supports HD Texture Packs. So, let’s take a look at it. The PC port uses hybrid ray … Continue reading The Gateway Gets Unofficial PC Port With Ray Tracing →",
-      "published_utc": "2026-12-18T22:23:32+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "da8f8dcbd9ff3b990f0a",
-      "title": "Capcom Wants Faster Onimusha Releases After Way of the Sword",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/next-onimusha-wont-take-20-years-capcom/",
-      "summary": "Onimusha: Way of the Sword director Satoru Nihei and producer Akihito Kadowaki revealed they hope the next game won’t take 20 years.",
-      "published_utc": "2026-12-18T22:20:43+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "valve-rejects-third-party-demo-events-after-next-fest- честно",
-      "title": "Valve запретила сторонние демо-фестивали в Steam после отмены Next Fest",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/valve-not-accepting-steam-demo-events/",
-      "summary": "Valve официально заявила, что не будет принимать сторонние заявки на проведение демо-фестивалей на замену отмененному февральскому Next Fest 2027. Причина — та же проблема с огромным бэклогом модерации и нагрузкой на билд-ревью, которая привела к отмене самого фестиваля.",
-      "published_utc": "2026-12-18T22:02:06.047738+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Insider Gaming, Kotaku, Inven Global, TechRaptor)"
     }
   ],
   "feed_cache": {
@@ -7617,7 +7558,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 22:00:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 22:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7631,14 +7572,14 @@
       "etag": "W/\"50bb0fd83ca24eccf3d8966b5e02ea2b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b26fe80-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 22:00:32 GMT"
+      "etag": "W/\"6b270589-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 22:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 22:01:01 GMT"
+      "last_modified": "Sat, 19 Dec 2026 22:27:21 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7649,5 +7590,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-19T22:01:15.886005+00:00"
+  "updated_utc": "2026-12-19T22:31:23.839146+00:00"
 }
