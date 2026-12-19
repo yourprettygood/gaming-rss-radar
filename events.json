@@ -1,15 +1,6 @@
 {
   "events": [
     {
-      "id": "steam-winter-sale-and-awards-2026",
-      "title_ru": "Старт Steam Winter Sale 2026 и финального голосования Steam Awards 2026",
-      "post_target_utc": "2026-12-17T18:00:00+00:00",
-      "remind_hours_before": 5,
-      "angle_ru": "В 10:00 AM PT стартует главная зимняя распродажа Steam и финальный раунд голосования Steam Awards 2026. Хороший повод для поста с громкими номинантами, главными скидками и опросом, что игроки берут на праздники.",
-      "visual_ru": "Скрин главной страницы Steam Winter Sale 2026 / сетки финалистов Steam Awards",
-      "url": "https://store.steampowered.com/steamawards"
-    },
-    {
       "id": "steam-awards-2026-winners",
       "title_ru": "Закрытие голосования и итоги Steam Awards 2026",
       "post_target_utc": "2027-01-02T18:00:00+00:00",
@@ -82,5 +73,5 @@
       "url": "https://www.nintendo.com/"
     }
   ],
-  "updated_utc": "2026-12-16T18:04:51.407615+00:00"
+  "updated_utc": "2026-12-19T18:31:07.569799+00:00"
 }

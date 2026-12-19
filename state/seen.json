@@ -1,5 +1,8 @@
 {
   "seen": {
+    "8d5fc1b6ed6256804bee": "2026-12-19T18:30:16+00:00",
+    "3a4b451063c96a9771b6": "2026-12-19T18:08:26+00:00",
+    "30d6c372e7e8b71994f6": "2026-12-19T18:07:21+00:00",
     "8c0e8ac7fafe1c579980": "2026-12-19T18:00:00+00:00",
     "9f14d4357c1ae0db0c15": "2026-12-19T17:50:23+00:00",
     "a60f589b8773261fb78f": "2026-12-19T16:56:59+00:00",
@@ -4619,201 +4622,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "500k",
-        "copies",
-        "domain",
-        "queen",
-        "sold"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-17T18:02:32.351000+00:00"
-    },
-    {
-      "tokens": [
-        "ai",
-        "back",
-        "cheaper",
-        "china",
-        "deals",
-        "gamers",
-        "giants",
-        "hope",
-        "hynix",
-        "memory",
-        "of",
-        "ram"
-      ],
-      "source": "Reddit: r/pcmasterrace",
-      "first_seen_utc": "2026-12-17T18:03:01+00:00"
-    },
-    {
-      "tokens": [
-        "12",
-        "based",
-        "com",
-        "deadline",
-        "horror",
-        "in",
-        "movie",
-        "neon",
-        "on",
-        "outl",
-        "outlast",
-        "works"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-17T18:04:45.508000+00:00"
-    },
-    {
-      "tokens": [
-        "car",
-        "favorite",
-        "fits",
-        "good",
-        "some"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T18:04:58+00:00"
-    },
-    {
-      "tokens": [
-        "didn",
-        "expect",
-        "happen",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T18:06:00+00:00"
-    },
-    {
-      "tokens": [
-        "do",
-        "interesting",
-        "stuff",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T18:06:10+00:00"
-    },
-    {
-      "tokens": [
-        "drug",
-        "house",
-        "infiltrate",
-        "lucia",
-        "need",
-        "okay",
-        "quiet",
-        "stay",
-        "to",
-        "we",
-        "while"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T18:07:08+00:00"
-    },
-    {
-      "tokens": [
-        "shit",
-        "welp"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T18:08:46+00:00"
-    },
-    {
-      "tokens": [
-        "an",
-        "gta",
-        "itch",
-        "scratches"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T18:08:51+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "actually",
-        "best",
-        "bungie",
-        "destiny",
-        "down",
-        "is",
-        "meeting",
-        "outcome",
-        "possible",
-        "preservation",
-        "projects"
-      ],
-      "source": "Reddit: r/pcmasterrace",
-      "first_seen_utc": "2026-12-17T18:09:27+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "2",
-        "4",
-        "6000",
-        "7000",
-        "9000",
-        "amd",
-        "brings",
-        "fsr",
-        "gpus",
-        "radeon",
-        "rx"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-17T18:19:18+00:00"
-    },
-    {
-      "tokens": [
-        "ai",
-        "be",
-        "but",
-        "ceo",
-        "minded",
-        "of",
-        "open",
-        "sceptical",
-        "seems",
-        "something",
-        "sony",
-        "special"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-17T18:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "incoming",
-        "layton",
-        "notes",
-        "of",
-        "patch",
-        "professor",
-        "update",
-        "world"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-17T18:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "dawn",
-        "development",
-        "getting",
-        "of",
-        "physical",
-        "ready",
-        "until"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T18:30:41+00:00"
-    },
-    {
-      "tokens": [
         "become",
         "cauldron",
         "doom",
@@ -7168,14 +6976,6 @@
     },
     {
       "tokens": [
-        "happened",
-        "what"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T18:02:11+00:00"
-    },
-    {
-      "tokens": [
         "199",
         "4gb",
         "bloatware",
@@ -7216,18 +7016,6 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-19T14:06:42+00:00"
-    },
-    {
-      "tokens": [
-        "heaven",
-        "lyric",
-        "main",
-        "stranger",
-        "than",
-        "theme"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-17T18:07:35+00:00"
     },
     {
       "tokens": [
@@ -7390,18 +7178,6 @@
     },
     {
       "tokens": [
-        "aggression",
-        "fallen",
-        "ii",
-        "lords",
-        "of",
-        "system"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-17T18:15:14+00:00"
-    },
-    {
-      "tokens": [
         "5",
         "cruis",
         "engine",
@@ -7429,9 +7205,64 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-19T18:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "future",
+        "in",
+        "sequels",
+        "teases",
+        "trilogy",
+        "witcher"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-19T18:07:21+00:00"
+    },
+    {
+      "tokens": [
+        "always",
+        "brand",
+        "choosing",
+        "cigarette",
+        "durability",
+        "one",
+        "reason",
+        "same",
+        "smoke",
+        "sony",
+        "test",
+        "to"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-19T18:30:16+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "8d5fc1b6ed6256804bee",
+      "title": "Sony Uses Cigarette Smoke to Test PS5’s Durability, Always Choosing the Same Brand for One Reason",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/sony-uses-cigarette-smoke-to-test-ps5-durability",
+      "summary": "Every console goes through a series of tests before reaching players, but some of the methods used by manufacturers are quite unusual. Sony, for example, has been testing the PlayStation 5 against dust, drops, radiation, and even cigarette smoke.\nInterestingly, the company always uses the same cigarette brand for these tests, and there is a simple reason behind that decision.\nIn a post on its official PlayStation Blo",
+      "published_utc": "2026-12-19T18:30:16+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "30d6c372e7e8b71994f6",
+      "title": "The Witcher 4 Teases Future Sequels in New Trilogy",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/the-witcher-4-teases-future-sequels-in-new-trilogy/",
+      "summary": "CDPR narrative director Philipp Weber says The Witcher 4 has teases for future sequels that players might only appreciate down the line.",
+      "published_utc": "2026-12-19T18:07:21+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "8c0e8ac7fafe1c579980",
       "title": "PS5's Most Pre-Ordered 2027 Games Puts God of War Laufey on Top",
@@ -8077,62 +7908,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "64eee861638bd43d7e5f",
-      "title": "Top Esports Confirm LPL 2027 Roster With HongQ and JiaQi",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/tes-lpl-2027-roster-hongq-jiaqi/",
-      "summary": "TES has unveiled an almost entirely new roster for the 2027 season with the return of JiaQi and the exciting signing of HongQ",
-      "published_utc": "2026-12-18T18:21:22+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "a5eaea3c0fd534d4251d",
-      "title": "poncle announces four-player party game Vampire Party for PC, now available www.gematsu.com/2026/12/ponc...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4xltmil2c2q",
-      "summary": "poncle announces four-player party game Vampire Party for PC, now available www.gematsu.com/2026/12/ponc...\n[Bluesky engagement: 5 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-18T18:12:24.018000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 5,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "fd0514653806c858dab4",
-      "title": "poncle announces four-player party game Vampire Party for PC, now available",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available",
-      "summary": "poncle has announced Vampire Party, a four-player couch party game about throwing rocks at each …\nSource",
-      "published_utc": "2026-12-18T18:12:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "ff3733b4452115f6bef6",
-      "title": "Here it is: My top 10 video games of 2026 www.bloomberg.com/news/newslet...",
-      "source": "Bluesky: Jason Schreier",
-      "url": "https://bsky.app/profile/jasonschreier.bsky.social/post/3n4xlefyq5k2d",
-      "summary": "Here it is: My top 10 video games of 2026 www.bloomberg.com/news/newslet...\n[Link]: The Best Video Games of 2026 — From GTA VI to Big Walk, here are our favorite games of the year (https://www.bloomberg.com/news/newsletters/2026-12-18/the-best-video-games-of-2026?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzYxNjg4MiwiZXhwIjoxNzk4MjIxNjgyLCJhcnRpY2xlSWQ",
-      "published_utc": "2026-12-18T18:03:53.893000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 83,
-        "reposts": 4,
-        "replies": 4
-      }
     }
   ],
   "feed_cache": {
@@ -8148,27 +7923,27 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 17:58:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 18:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"6ee5a46517b4fb2c91efa378949ef793\"",
-      "last_modified": "Sat, 19 Dec 2026 15:11:07 GMT"
+      "etag": "W/\"8aa1d97ab66e6b41491874ad20681f77\"",
+      "last_modified": "Sat, 19 Dec 2026 18:07:41 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"a29e520cced295b9f1acc564790161de\""
+      "etag": "W/\"1385f9973d04c18c6306ae0759f7741e\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b26c641-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 18:00:33 GMT"
+      "etag": "W/\"6b26cd49-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 18:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 18:00:16 GMT"
+      "last_modified": "Sat, 19 Dec 2026 18:31:44 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -8178,6 +7953,6 @@
       "last_modified": "Sat, 19 Dec 2026 12:23:20 GMT"
     }
   },
-  "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T18:01:53.543262+00:00"
+  "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
+  "updated_utc": "2026-12-19T18:32:25.470502+00:00"
 }
