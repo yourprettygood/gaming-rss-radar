@@ -1,5 +1,6 @@
 {
   "seen": {
+    "5f657f08efe0d17bfe39": "2026-12-19T07:12:53+00:00",
     "03f0c158c6a01e291ef2": "2026-12-19T05:45:00+00:00",
     "481244093e3b6f13b562": "2026-12-19T03:29:43+00:00",
     "4b2ac93299e244de1417": "2026-12-19T03:13:46+00:00",
@@ -4701,29 +4702,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "0",
-        "35",
-        "cold",
-        "front",
-        "nuclear",
-        "option",
-        "update"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-17T07:11:19+00:00"
-    },
-    {
-      "tokens": [
-        "final",
-        "save",
-        "stretch",
-        "witchfire"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-17T07:22:43+00:00"
-    },
     {
       "tokens": [
         "144mb",
@@ -10627,9 +10605,34 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-19T05:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "crysis",
+        "mod",
+        "path",
+        "remix",
+        "rtx",
+        "screenshots",
+        "tracing"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-19T07:12:53+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "5f657f08efe0d17bfe39",
+      "title": "New Screenshots for Crysis RTX Remix Path Tracing Mod",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/pc-performance-analyses/new-screenshots-for-crysis-rtx-remix-path-tracing-mod/",
+      "summary": "NVIDIA’s Jacob Freeman has shared some new screenshots from xoxor4d’s upcoming RTX Remix Path Tracing Mod for Crysis. These screenshots show what the game currently looks like with this unreleased WIP RTX Remix Mod. From what I can see, the new screenshots seem to match the game’s original colors and saturation. A lot of readers … Continue reading New Screenshots for Crysis RTX Remix Path Tracing Mod →",
+      "published_utc": "2026-12-19T07:12:53+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "03f0c158c6a01e291ef2",
       "title": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
@@ -11640,7 +11643,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 07:04:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 07:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b2615b7-138d\"",
@@ -11651,17 +11654,17 @@
       "last_modified": "Sat, 19 Dec 2026 02:12:19 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"3c6a6744a2310c113bccf3dfcfc827e1\""
+      "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b262b90-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 07:00:32 GMT"
+      "etag": "W/\"6b263299-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 07:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 07:03:12 GMT"
+      "last_modified": "Sat, 19 Dec 2026 07:30:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -11672,5 +11675,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T07:05:21.132889+00:00"
+  "updated_utc": "2026-12-19T07:31:06.061965+00:00"
 }
