@@ -1,5 +1,11 @@
 {
   "seen": {
+    "9a78c124ae498cf64b6d": "2026-12-19T15:20:50+00:00",
+    "4f6674e40881fa7b8692": "2026-12-19T15:16:57+00:00",
+    "9accfd4ebdbddb468486": "2026-12-19T15:11:06+00:00",
+    "a1c67c4bbb7fe0605e30": "2026-12-19T15:10:51+00:00",
+    "4c53195f6794575e4783": "2026-12-19T15:00:23+00:00",
+    "09db02603bdffd8f3d08": "2026-12-19T15:00:17+00:00",
     "7ab71bb69a3a84fe793d": "2026-12-19T14:06:42+00:00",
     "5d29ac769c04d695e32c": "2026-12-19T14:00:00+00:00",
     "0bd67291c8050f98d3c8": "2026-12-19T13:21:35+00:00",
@@ -4680,227 +4686,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "12",
-        "6",
-        "charts",
-        "console",
-        "days",
-        "gta",
-        "mau",
-        "newzoo",
-        "on",
-        "revenue",
-        "sale",
-        "tops"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-17T15:02:00+00:00"
-    },
-    {
-      "tokens": [
-        "11",
-        "already",
-        "as",
-        "block",
-        "boot",
-        "builds",
-        "certificates",
-        "finall",
-        "fully",
-        "future",
-        "in",
-        "it"
-      ],
-      "source": "Reddit: r/pcmasterrace",
-      "first_seen_utc": "2026-12-17T15:04:18+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "according",
-        "amd",
-        "ces",
-        "is",
-        "leaker",
-        "not",
-        "rdna",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-17T15:05:10+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "biggest",
-        "fuelling",
-        "gta",
-        "industry",
-        "on",
-        "record",
-        "records",
-        "sales",
-        "smashes",
-        "us"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-17T15:08:36+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "exploration",
-        "gta",
-        "important",
-        "innovations",
-        "makers",
-        "most",
-        "natural",
-        "of",
-        "question",
-        "spoke",
-        "to"
-      ],
-      "source": "Bluesky: Jason Schreier",
-      "first_seen_utc": "2026-12-17T15:08:57.574000+00:00"
-    },
-    {
-      "tokens": [
-        "heaven",
-        "lyric",
-        "main",
-        "stranger",
-        "than",
-        "theme"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-17T15:12:10+00:00"
-    },
-    {
-      "tokens": [
-        "can",
-        "car",
-        "like",
-        "mod",
-        "want",
-        "why"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T15:25:04+00:00"
-    },
-    {
-      "tokens": [
-        "doesn",
-        "favorite",
-        "lyrics",
-        "ost",
-        "possible",
-        "song",
-        "spoilers",
-        "use",
-        "whats"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T15:25:04+00:00"
-    },
-    {
-      "tokens": [
-        "disappointing",
-        "pretty"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T15:27:08+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "insults",
-        "realistic"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T15:28:44+00:00"
-    },
-    {
-      "tokens": [
-        "1500",
-        "2",
-        "cars",
-        "declasse",
-        "deviant",
-        "favorite",
-        "in",
-        "my",
-        "schyster",
-        "yosemite"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T15:29:02+00:00"
-    },
-    {
-      "tokens": [
-        "not",
-        "registering",
-        "stickups"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T15:29:46+00:00"
-    },
-    {
-      "tokens": [
-        "ability",
-        "an",
-        "be",
-        "buddy",
-        "criminal",
-        "idea",
-        "make",
-        "my",
-        "profile",
-        "special",
-        "tied",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T15:30:09+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "dawn",
-        "gold",
-        "gone",
-        "it",
-        "meaning",
-        "month",
-        "next",
-        "on",
-        "prime",
-        "ready",
-        "time"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-17T15:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "another",
-        "can",
-        "domain",
-        "enough",
-        "milestone",
-        "past",
-        "queen",
-        "sales",
-        "speeds",
-        "thank",
-        "we",
-        "yet"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-17T15:30:00+00:00"
-    },
-    {
-      "tokens": [
         "20",
         "9",
         "adds",
@@ -5874,24 +5659,6 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T17:52:29+00:00"
-    },
-    {
-      "tokens": [
-        "awe",
-        "directors",
-        "discuss",
-        "fantasy",
-        "gta",
-        "how",
-        "iii",
-        "in",
-        "innovate",
-        "inspir",
-        "iv",
-        "makers"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-17T15:29:28+00:00"
     },
     {
       "tokens": [
@@ -8625,9 +8392,148 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-19T14:06:42+00:00"
+    },
+    {
+      "tokens": [
+        "heaven",
+        "lyric",
+        "main",
+        "stranger",
+        "than",
+        "theme"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-17T18:07:35+00:00"
+    },
+    {
+      "tokens": [
+        "60",
+        "cyubevr",
+        "ps",
+        "update",
+        "vr2"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-19T15:00:17+00:00"
+    },
+    {
+      "tokens": [
+        "arcade",
+        "bushnell",
+        "depth",
+        "ft",
+        "home",
+        "in",
+        "modular",
+        "polycade",
+        "sente",
+        "system",
+        "tyler"
+      ],
+      "source": "YouTube: Digital Foundry",
+      "first_seen_utc": "2026-12-19T15:00:23+00:00"
+    },
+    {
+      "tokens": [
+        "1440p",
+        "660",
+        "budget",
+        "building",
+        "dead",
+        "is"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-19T15:10:51+00:00"
+    },
+    {
+      "tokens": [
+        "actually",
+        "best",
+        "free",
+        "good",
+        "including",
+        "mobile"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-19T15:11:06+00:00"
+    },
+    {
+      "tokens": [
+        "atx",
+        "batteries",
+        "built",
+        "desktop",
+        "fsp",
+        "in",
+        "pcs",
+        "power",
+        "supplies"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-19T15:16:57+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "4f6674e40881fa7b8692",
+      "title": "FSP launches ATX power supplies with built-in batteries for desktop PCs",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/fsp-launches-atx-power-supplies-with-built-in-batteries-for-desktop-pcs",
+      "summary": "FSP EnerXCube offers up to 25 minutes of backup power FSP has launched its EnerXCube series of desktop PC power supplies with integrated battery backup units. The company is offering...\nKeep on reading: FSP launches ATX power supplies with built-in batteries for desktop PCs",
+      "published_utc": "2026-12-19T15:16:57+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "9accfd4ebdbddb468486",
+      "title": "Best Mobile Games That Are Actually Good (Including Free Games)",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/best-mobile-games-that-are-actually-good/",
+      "summary": "Are you of the impression that there are no 'good' mobile games? Check out this list, which is some of the most entertaining mobile games.",
+      "published_utc": "2026-12-19T15:11:06+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a1c67c4bbb7fe0605e30",
+      "title": "Is Budget PC Gaming DEAD? Building a $660 1440p Gaming PC",
+      "source": "YouTube: The Game Awards",
+      "url": "https://www.youtube.com/watch?v=d8i5ExaGl1g",
+      "summary": "Would you rather buy a $649 PS5 or build a $660 gaming PC? I built both a budget-friendly and surprisingly powerful 1440p gaming PC to see if PC gaming is still worth the money heading into 2027!\nI've built hundreds of budget gaming PCs over the years, and with RAM, SSDs, and graphics card prices getting absolutely ridiculous, building an affordable gaming PC has become harder than ever.\nSo I hunted down deals on Ama",
+      "published_utc": "2026-12-19T15:10:51+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "4c53195f6794575e4783",
+      "title": "The Polycade Sente In Depth: The Modular Home Arcade System Ft. Tyler Bushnell",
+      "source": "YouTube: Digital Foundry",
+      "url": "https://www.youtube.com/watch?v=gj836-4DBBM",
+      "summary": "00:00 Introduction: Polycade & Tyler Bushnell\n01:05 How Polycade started\n03:30 Modern arcade games & controller mapping\n05:08 Growing up with Atari\n07:53 Chassis design & modular controls\n11:16 Moving from wood to metal\n14:30 Hardware, software, & Polycade AGS\n17:11 Display, motion clarity, & modding\n21:54 Pricing & upcoming form factors\n23:42 Digital marquee, lighting, & audio\n25:04 Mini PC performance & game testin",
+      "published_utc": "2026-12-19T15:00:23+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "09db02603bdffd8f3d08",
+      "title": "cyubeVR - Update 60 Launch Trailer | PS VR2 Games",
+      "source": "YouTube: PlayStation",
+      "url": "https://www.youtube.com/watch?v=YuSQ1P_imwE",
+      "summary": "Unleash Your Adventure In An Awe-Inspiring World! Step into the most visually stunning voxel universe, custom-crafted for the unparalleled immersion of VR. Explore a massive world, gather resources, naturally craft with your hands in 3D, and build anything you can imagine!\nChoose Your Own Path: Allow your creativity and imagination to run free, or follow the objectives that guide you through the progression of the ga",
+      "published_utc": "2026-12-19T15:00:17+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "7ab71bb69a3a84fe793d",
       "title": "AOMedia releases open-source SVT-AV2 video encoder",
@@ -9444,46 +9350,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ded2a4a2e716608987be",
-      "title": "GIGABYTE Z990 AERO WOOD pictured",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gigabyte-z990-aero-wood-pictured",
-      "summary": "GIGABYTE teases Z990 AERO WOOD motherboard for Intel Nova Lake with three 8-pin power connectors GIGABYTE is bringing its AERO WOOD motherboard design to Intel's next-generation desktop platform. BenchLife has...\nKeep on reading: GIGABYTE Z990 AERO WOOD pictured",
-      "published_utc": "2026-12-18T15:28:38+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "a3039cf9921970939bc9",
-      "title": "Los Santos and Eorzea Have the Same Money Problem",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/los-santos-and-eorzea-have-the-same-money-problem/",
-      "summary": "Rockstar’s cash loop and Square Enix’s gil market look nothing alike on the surface. Underneath, they put players in exactly the same spot.\nAnyone who has spent a few hundred hours in GTA Online knows the feeling. You finish a heist, look at the price of the business you actually want, and do the math on how many more runs it will take. It is a loop Rockstar has refined for more than a decade, and it has shaped how a",
-      "published_utc": "2026-12-18T15:20:18+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "60722514d2ca0758f9f2",
-      "title": "Final Fantasy X launched 25 years ago today in North America, the first Final Fantasy on PlayStation 2",
-      "source": "Bluesky: Shinobi602",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4xbu7p4d22c",
-      "summary": "Final Fantasy X launched 25 years ago today in North America, the first Final Fantasy on PlayStation 2\n\n#FinalFantasy #PS2\n[Bluesky engagement: 23 likes, 2 reposts, 1 replies]",
-      "published_utc": "2026-12-18T15:13:46.740000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 23,
-        "reposts": 2,
-        "replies": 1
-      }
     }
   ],
   "feed_cache": {
@@ -9499,27 +9365,27 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 15:00:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 15:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"2c8e54d80e008aa3b0794fb7f597ef9c\"",
-      "last_modified": "Sat, 19 Dec 2026 02:12:19 GMT"
+      "etag": "W/\"6ee5a46517b4fb2c91efa378949ef793\"",
+      "last_modified": "Sat, 19 Dec 2026 15:11:07 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b269c10-a47\"",
-      "last_modified": "Sat, 19 Dec 2026 15:00:32 GMT"
+      "etag": "W/\"6b26a318-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 15:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Sat, 19 Dec 2026 13:02:40 GMT"
+      "last_modified": "Sat, 19 Dec 2026 15:20:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 14:59:08 GMT"
+      "last_modified": "Sat, 19 Dec 2026 15:27:29 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -9530,5 +9396,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T15:01:20.915973+00:00"
+  "updated_utc": "2026-12-19T15:31:09.169101+00:00"
 }
