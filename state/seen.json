@@ -1,5 +1,6 @@
 {
   "seen": {
+    "03f0c158c6a01e291ef2": "2026-12-19T05:45:00+00:00",
     "481244093e3b6f13b562": "2026-12-19T03:29:43+00:00",
     "4b2ac93299e244de1417": "2026-12-19T03:13:46+00:00",
     "907ec997d6728738c24e": "2026-12-19T02:55:00+00:00",
@@ -4700,148 +4701,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "airport",
-        "hate",
-        "heist"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:33:33+00:00"
-    },
-    {
-      "tokens": [
-        "an",
-        "angel",
-        "she"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:33:58+00:00"
-    },
-    {
-      "tokens": [
-        "fishing",
-        "flipping",
-        "rod",
-        "yacht"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:37:01+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "chapter",
-        "frustrations",
-        "in"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:37:25+00:00"
-    },
-    {
-      "tokens": [
-        "good",
-        "make",
-        "small",
-        "so"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:40:37+00:00"
-    },
-    {
-      "tokens": [
-        "chapters",
-        "later",
-        "thoughts"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:42:02+00:00"
-    },
-    {
-      "tokens": [
-        "completed",
-        "having",
-        "say",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:53:15+00:00"
-    },
-    {
-      "tokens": [
-        "character",
-        "crash",
-        "disfigure",
-        "dynamic",
-        "effects",
-        "love",
-        "or",
-        "otherwise",
-        "when",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:53:47+00:00"
-    },
-    {
-      "tokens": [
-        "mode",
-        "photo"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:54:55+00:00"
-    },
-    {
-      "tokens": [
-        "peggy",
-        "right",
-        "shirley"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:56:04+00:00"
-    },
-    {
-      "tokens": [
-        "cars",
-        "decided",
-        "enough",
-        "enrage",
-        "fast",
-        "going",
-        "lane",
-        "no",
-        "re",
-        "reason",
-        "to",
-        "turning"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:59:54+00:00"
-    },
-    {
-      "tokens": [
-        "believe",
-        "bros",
-        "gonna",
-        "isn",
-        "one",
-        "scooter"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:59:56+00:00"
-    },
-    {
-      "tokens": [
-        "arrive",
-        "in",
-        "month",
-        "next",
-        "review",
-        "year"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-17T05:45:00+00:00"
-    },
     {
       "tokens": [
         "aggressive",
@@ -10166,15 +10025,6 @@
     },
     {
       "tokens": [
-        "42",
-        "date",
-        "squadron"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-17T05:51:13+00:00"
-    },
-    {
-      "tokens": [
         "75",
         "avengers",
         "beating",
@@ -10858,9 +10708,39 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-17T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "christmas",
+        "couch",
+        "dev",
+        "fans",
+        "gift",
+        "it",
+        "like",
+        "little",
+        "make",
+        "nice",
+        "party",
+        "random"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-19T05:45:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "03f0c158c6a01e291ef2",
+      "title": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
+      "summary": "Inspired by titles like Crash Bash and Poy Poy.\nPoncle, the developer behind the hit title Vampire Survivors (and the more recent release Vampire Crawlers ) has this week surprised fans with the release of the four-player \"couch party\" title, Vampire Party .\nIt's only available on the PC right now, but if you're a fan of Poncle's previous work, or even arena brawlers and fighters, this might be of interest. You can p",
+      "published_utc": "2026-12-19T05:45:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "481244093e3b6f13b562",
       "title": "Skyrim Just Got Red Dead Redemption 2-Like Responsive Foliage",
@@ -11860,22 +11740,6 @@
         "reposts": 1,
         "replies": 0
       }
-    },
-    {
-      "id": "f1f10ba2a01800b7f4c8",
-      "title": "Persona 3 Reload shipments and digital sales top four million www.gematsu.com/2026/12/pers...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4wcfzjfqs2x",
-      "summary": "Persona 3 Reload shipments and digital sales top four million www.gematsu.com/2026/12/pers...\n[Bluesky engagement: 5 likes, 2 reposts, 0 replies]",
-      "published_utc": "2026-12-18T05:51:04.503000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 5,
-        "reposts": 2,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -11891,7 +11755,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 05:30:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 06:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
@@ -11905,14 +11769,14 @@
       "etag": "W/\"3c6a6744a2310c113bccf3dfcfc827e1\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b261678-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 05:30:32 GMT"
+      "etag": "W/\"6b261d81-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 06:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 05:30:54 GMT"
+      "last_modified": "Sat, 19 Dec 2026 06:00:42 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -11923,5 +11787,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T05:31:05.666904+00:00"
+  "updated_utc": "2026-12-19T06:01:14.356366+00:00"
 }
