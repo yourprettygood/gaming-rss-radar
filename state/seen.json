@@ -3844,12 +3844,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "warframe-switch-2-40hz-vrr-update",
-      "summary": "Warframe Update Tau adds 40Hz and VRR for Switch 2",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-16T01:01:03.649511+00:00"
-    },
-    {
       "topic": "pragmata-sales-three-million",
       "summary": "Capcom's Pragmata surpasses three million units sold worldwide",
       "source": "Gematsu",
@@ -4697,151 +4691,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "6",
-        "far",
-        "gta",
-        "just",
-        "loving",
-        "nitpick",
-        "one",
-        "police",
-        "small",
-        "so"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T00:52:15+00:00"
-    },
-    {
-      "tokens": [
-        "criminals",
-        "violent"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T00:52:28+00:00"
-    },
-    {
-      "tokens": [
-        "decided",
-        "he",
-        "it",
-        "jason",
-        "keep",
-        "liked",
-        "much",
-        "my",
-        "necklace",
-        "pretty",
-        "so",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T00:52:38+00:00"
-    },
-    {
-      "tokens": [
-        "fixer",
-        "houses",
-        "online",
-        "petition",
-        "rockstar",
-        "to",
-        "upper"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T00:52:50+00:00"
-    },
-    {
-      "tokens": [
-        "at",
-        "bugged",
-        "end",
-        "got",
-        "lip",
-        "mattia",
-        "mission",
-        "of"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T00:53:13+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "can",
-        "carcasses",
-        "don",
-        "hunting",
-        "hvy",
-        "if",
-        "like",
-        "psa",
-        "store",
-        "time",
-        "vehicle"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T00:54:13+00:00"
-    },
-    {
-      "tokens": [
-        "cars",
-        "didn",
-        "dirty",
-        "got",
-        "know",
-        "lol"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T00:56:31+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "at",
-        "clown",
-        "crosstown",
-        "easter",
-        "egg",
-        "in",
-        "of",
-        "part",
-        "storage",
-        "unit"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T00:56:47+00:00"
-    },
-    {
-      "tokens": [
-        "agree",
-        "benefit",
-        "china",
-        "chip",
-        "cooperate",
-        "in",
-        "mutual",
-        "sector",
-        "to"
-      ],
-      "source": "Reddit: r/pcmasterrace",
-      "first_seen_utc": "2026-12-17T00:41:32+00:00"
-    },
-    {
-      "tokens": [
-        "commentary",
-        "director",
-        "fundamentals",
-        "of",
-        "onimusha",
-        "sword",
-        "swordplay",
-        "way"
-      ],
-      "source": "YouTube: Capcom USA",
-      "first_seen_utc": "2026-12-17T01:00:06+00:00"
-    },
-    {
-      "tokens": [
         "available",
         "icons",
         "nso",
@@ -5334,24 +5183,6 @@
     },
     {
       "tokens": [
-        "assisted",
-        "currently",
-        "defilade",
-        "does",
-        "feel",
-        "genai",
-        "global",
-        "how",
-        "is",
-        "make",
-        "of",
-        "sellers"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-17T00:44:56+00:00"
-    },
-    {
-      "tokens": [
         "difficult",
         "most",
         "play",
@@ -5458,18 +5289,6 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T03:30:21+00:00"
-    },
-    {
-      "tokens": [
-        "any",
-        "avoid",
-        "card",
-        "pny",
-        "reason",
-        "to"
-      ],
-      "source": "Reddit: r/nvidia",
-      "first_seen_utc": "2026-12-17T00:49:36+00:00"
     },
     {
       "tokens": [
@@ -13017,22 +12836,6 @@
         "reposts": 16,
         "replies": 6
       }
-    },
-    {
-      "id": "29bca6639c6e0427c338",
-      "title": "Ace Combat 8: Wings of Theve demo now available www.gematsu.com/2026/12/ace-...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4vrdxkluc22",
-      "summary": "Ace Combat 8: Wings of Theve demo now available www.gematsu.com/2026/12/ace-...\n[Bluesky engagement: 18 likes, 18 reposts, 0 replies]",
-      "published_utc": "2026-12-18T00:45:41.722000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 18,
-        "reposts": 18,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -13048,7 +12851,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 00:28:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 00:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
@@ -13062,14 +12865,14 @@
       "etag": "W/\"48adabe053129014270ed7ffdcc7ea67\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b25d029-a47\"",
-      "last_modified": "Sat, 19 Dec 2026 00:30:33 GMT"
+      "etag": "W/\"6b25d730-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 01:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 00:28:41 GMT"
+      "last_modified": "Sat, 19 Dec 2026 01:01:12 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -13080,5 +12883,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T00:31:12.014573+00:00"
+  "updated_utc": "2026-12-19T01:01:22.926749+00:00"
 }
