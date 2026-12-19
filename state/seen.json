@@ -4705,112 +4705,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "house",
-        "missed",
-        "potential"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T02:50:57+00:00"
-    },
-    {
-      "tokens": [
-        "hole",
-        "in",
-        "one"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T02:51:03+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "anime",
-        "chara",
-        "cross",
-        "goyururi",
-        "rilakkuma"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T02:51:49+00:00"
-    },
-    {
-      "tokens": [
-        "brainer",
-        "dlc",
-        "is",
-        "no"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T02:53:48+00:00"
-    },
-    {
-      "tokens": [
-        "2002",
-        "600",
-        "hours",
-        "im",
-        "in",
-        "still"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T02:55:47+00:00"
-    },
-    {
-      "tokens": [
-        "gnome",
-        "naughty"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T02:56:11+00:00"
-    },
-    {
-      "tokens": [
-        "allows",
-        "certain",
-        "gear",
-        "names",
-        "of",
-        "one",
-        "outfits",
-        "save",
-        "to",
-        "under",
-        "which",
-        "workout"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T02:57:52+00:00"
-    },
-    {
-      "tokens": [
-        "anything",
-        "is",
-        "reference",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:00:01+00:00"
-    },
-    {
-      "tokens": [
-        "am",
-        "around",
-        "do",
-        "fatty",
-        "jason",
-        "lucia",
-        "mommy",
-        "most",
-        "muscle",
-        "one",
-        "only",
-        "other"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:00:24+00:00"
-    },
-    {
-      "tokens": [
         "difficult",
         "most",
         "play",
@@ -12533,22 +12427,6 @@
         "reposts": 0,
         "replies": 0
       }
-    },
-    {
-      "id": "1a1bfe9e5fa82d28e5ef",
-      "title": "Retroid Pocket Flip 3 announced",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4vxv37hss2w",
-      "summary": "Retroid Pocket Flip 3 announced\n[Bluesky engagement: 50 likes, 4 reposts, 6 replies]",
-      "published_utc": "2026-12-18T02:42:38.432000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 50,
-        "reposts": 4,
-        "replies": 6
-      }
     }
   ],
   "feed_cache": {
@@ -12564,7 +12442,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 02:30:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 02:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
@@ -12578,14 +12456,14 @@
       "etag": "W/\"48adabe053129014270ed7ffdcc7ea67\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b25ec49-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 02:30:33 GMT"
+      "etag": "W/\"6b25f351-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 03:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 02:30:11 GMT"
+      "last_modified": "Sat, 19 Dec 2026 03:01:00 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -12596,5 +12474,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T02:31:04.599255+00:00"
+  "updated_utc": "2026-12-19T03:01:16.692899+00:00"
 }
