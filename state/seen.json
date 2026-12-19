@@ -1,5 +1,6 @@
 {
   "seen": {
+    "95bd35323640ca153d0d": "2026-12-19T19:11:39+00:00",
     "e52a55e9c54ddc3f44ed": "2026-12-19T18:31:55+00:00",
     "8d5fc1b6ed6256804bee": "2026-12-19T18:30:16+00:00",
     "318d5d27d278216be45b": "2026-12-19T18:30:00+00:00",
@@ -3894,22 +3895,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "superheat-water-heater-powered-by-two-rtx-4090",
-      "summary": "Superheat unveils water heater powered by two RTX 4090s",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-16T19:02:08.780548+00:00",
-      "url": "https://videocardz.com/newz/shower-ready-superheat-unveils-water-heater-powered-by-two-geforce-rtx-4090-gpus",
-      "tier": "HOT"
-    },
-    {
-      "topic": "gta-6-no-cops-glitch-sugar-factory",
-      "summary": "GTA 6 glitch allows players to avoid police",
-      "source": "Reddit: r/GTA6",
-      "sent_utc": "2026-12-16T19:31:24.203750+00:00",
-      "url": "https://www.reddit.com/r/GTA6/comments/1ymi9a7/ive_found_a_glitch_that_lets_me_play_without_cops/",
-      "tier": "HOT"
-    },
-    {
       "topic": "halo-studios-boss-pierre-hintze-exits-cj-cowan-methodical",
       "summary": "Halo Studios boss Pierre Hintze exits, CJ Cowan joins Methodical",
       "source": "Bluesky: Wario64",
@@ -4623,72 +4608,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "cyclops",
-        "date",
-        "doctor",
-        "doom",
-        "fortnite",
-        "how",
-        "in",
-        "price",
-        "skin",
-        "time",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T19:24:14+00:00"
-    },
-    {
-      "tokens": [
-        "action",
-        "by",
-        "film",
-        "in",
-        "jt",
-        "live",
-        "neon",
-        "original",
-        "outlast",
-        "petty",
-        "who",
-        "works"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-17T19:29:20.519000+00:00"
-    },
-    {
-      "tokens": [
-        "brings",
-        "console",
-        "driven",
-        "fell",
-        "player",
-        "sell",
-        "updates"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-17T19:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "2024",
-        "back",
-        "corporate",
-        "dev",
-        "dragon",
-        "he",
-        "in",
-        "interview",
-        "investors",
-        "leadership",
-        "like",
-        "of"
-      ],
-      "source": "Bluesky: Stephen Totilo",
-      "first_seen_utc": "2026-12-17T19:30:21.447000+00:00"
-    },
     {
       "tokens": [
         "ceo",
@@ -7100,21 +7019,6 @@
     },
     {
       "tokens": [
-        "6",
-        "ceo",
-        "is",
-        "need",
-        "no",
-        "rush",
-        "sony",
-        "there",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-17T19:09:48+00:00"
-    },
-    {
-      "tokens": [
         "3070",
         "ga102",
         "geforce",
@@ -7240,9 +7144,36 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-19T18:31:55+00:00"
+    },
+    {
+      "tokens": [
+        "clock",
+        "dedicated",
+        "generator",
+        "maxsun",
+        "motherboard",
+        "overclocking",
+        "pro",
+        "vertex",
+        "z890"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-19T19:11:39+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "95bd35323640ca153d0d",
+      "title": "MAXSUN launches Z890 Vertex Pro motherboard with dedicated clock generator for overclocking",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/maxsun-launches-z890-vertex-pro-motherboard-with-dedicated-clock-generator-for-overclocking",
+      "summary": "MAXSUN updates its Z890 motherboard ahead of Nova Lake-S MAXSUN is not done with Intel's LGA1851 platform. The company has introduced the MS-iCraft Z890 Vertex Pro, an updated version of...\nKeep on reading: MAXSUN launches Z890 Vertex Pro motherboard with dedicated clock generator for overclocking",
+      "published_utc": "2026-12-19T19:11:39+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ps5-social-engineering-scandal-bleaker",
       "title": "Скандал со взломом аккаунтов PS5: подозрения падают на инсайдеров Sony",
@@ -7889,42 +7820,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "dc1c29da23909d41266b",
-      "title": "XBOX's Favorite Moments of 2026 | This Week on XBOX",
-      "source": "YouTube: Xbox",
-      "url": "https://www.youtube.com/watch?v=-VO6OIuBHzA",
-      "summary": "This week we are taking a look back at some of our favorite moments of 2026! From new games and hardware, to celebrating 25 years of XBOX! Let's jump in!\n00:00 Introduction\n00:20 Developer Direct\n00:46 EXODUS Promo\n01:10 Project Helix\n01:26 Partner Preview 2026\n01:39 XBOX First Look: METRO 2039\n02:00 Forza Horizon 6\n02:11 XBOX Presents: A Special Look Stranger Than Heaven\n02:50 XBOX Games Showcase\n03:33 Halo: Campaig",
-      "published_utc": "2026-12-18T19:28:47+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "7f1894b18cb7bfa271fa",
-      "title": "1047 Games Shifts Away From Live-Service Shooters",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/1047-games-shifts-away-from-live-service-shooters/",
-      "summary": "After sharing what was learned from the last year's events, 1047 Games has a new direction on where it is going with its games in the future.",
-      "published_utc": "2026-12-18T19:13:31+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "28c590965892d93a32a7",
-      "title": "A Gift from Diana - The Capcom Holiday Sale",
-      "source": "YouTube: Capcom USA",
-      "url": "https://www.youtube.com/watch?v=_dUNCt7tBW8",
-      "summary": "Diana drew something just for you to help celebrate the holidays, and right now she's hacking the prices on the stores to bring you the Capcom Holiday Sale!\nTis the season for some savings, and now you can get up to 85% off amazing games from Capcom, including PRAGMATA, Onimusha: Way of the Sword, Dragon's Dogma 2: Dark Arisen, and more!\n©CAPCOM CO., LTD. ALL RIGHTS RESERVED.",
-      "published_utc": "2026-12-18T19:01:55+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7940,7 +7835,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 19:00:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 19:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -7953,14 +7848,14 @@
       "etag": "W/\"50bb0fd83ca24eccf3d8966b5e02ea2b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b26d451-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 19:00:33 GMT"
+      "etag": "W/\"6b26db58-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 19:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 19:01:01 GMT"
+      "last_modified": "Sat, 19 Dec 2026 19:26:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7971,5 +7866,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-19T19:01:52.613733+00:00"
+  "updated_utc": "2026-12-19T19:31:40.499440+00:00"
 }
