@@ -4702,110 +4702,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "3rd",
-        "heroes",
-        "in",
-        "legend",
-        "of",
-        "remakes",
-        "sky",
-        "trails",
-        "zero"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T05:01:32+00:00"
-    },
-    {
-      "tokens": [
-        "bear",
-        "necessities"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:19:21+00:00"
-    },
-    {
-      "tokens": [
-        "better",
-        "dislike",
-        "done",
-        "endings",
-        "feel",
-        "really",
-        "they",
-        "ve"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:20:01+00:00"
-    },
-    {
-      "tokens": [
-        "as",
-        "glitchy",
-        "global",
-        "goliath",
-        "hell",
-        "is",
-        "roof"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:20:20+00:00"
-    },
-    {
-      "tokens": [
-        "lux",
-        "on",
-        "phone",
-        "puzzle",
-        "stuck",
-        "tenebrae"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:20:46+00:00"
-    },
-    {
-      "tokens": [
-        "be",
-        "gta",
-        "next",
-        "think",
-        "where"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:23:11+00:00"
-    },
-    {
-      "tokens": [
-        "date",
-        "funny",
-        "golf",
-        "moment"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:24:57+00:00"
-    },
-    {
-      "tokens": [
-        "30k",
-        "earn",
-        "or",
-        "spend"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:25:15+00:00"
-    },
-    {
-      "tokens": [
-        "can",
-        "groceries",
-        "in",
-        "kitchen",
-        "leave"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T05:30:24+00:00"
-    },
-    {
-      "tokens": [
         "airport",
         "hate",
         "heist"
@@ -5067,16 +4963,6 @@
       ],
       "source": "Reddit: r/Games",
       "first_seen_utc": "2026-12-17T07:22:43+00:00"
-    },
-    {
-      "tokens": [
-        "am",
-        "question",
-        "specific",
-        "to"
-      ],
-      "source": "Reddit: r/pcmasterrace",
-      "first_seen_utc": "2026-12-17T05:12:51+00:00"
     },
     {
       "tokens": [
@@ -10954,6 +10840,24 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-19T03:29:43+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "3rd",
+        "azure",
+        "beyond",
+        "horizon",
+        "in",
+        "jrpg",
+        "massive",
+        "moment",
+        "plus",
+        "remakes",
+        "sky"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-17T12:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -11987,7 +11891,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 04:58:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 05:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
@@ -12001,14 +11905,14 @@
       "etag": "W/\"3c6a6744a2310c113bccf3dfcfc827e1\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b260f70-a47\"",
-      "last_modified": "Sat, 19 Dec 2026 05:00:32 GMT"
+      "etag": "W/\"6b261678-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 05:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 04:59:12 GMT"
+      "last_modified": "Sat, 19 Dec 2026 05:30:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -12019,5 +11923,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T05:01:23.520088+00:00"
+  "updated_utc": "2026-12-19T05:31:05.666904+00:00"
 }
