@@ -1,5 +1,7 @@
 {
   "seen": {
+    "93da923c8ae552895023": "2026-12-19T20:09:51+00:00",
+    "56b37ab9bc50f7f4adfc": "2026-12-19T20:00:00+00:00",
     "95bd35323640ca153d0d": "2026-12-19T19:11:39+00:00",
     "e52a55e9c54ddc3f44ed": "2026-12-19T18:31:55+00:00",
     "8d5fc1b6ed6256804bee": "2026-12-19T18:30:16+00:00",
@@ -3895,22 +3897,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "halo-studios-boss-pierre-hintze-exits-cj-cowan-methodical",
-      "summary": "Halo Studios boss Pierre Hintze exits, CJ Cowan joins Methodical",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-16T20:02:25.385392+00:00",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4spgwcj422r",
-      "tier": "HOT"
-    },
-    {
-      "topic": "helldivers-2-prototype-leaked",
-      "summary": "Helldivers 2 prototype screenshots leaked on Reddit",
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "sent_utc": "2026-12-16T20:02:25.385392+00:00",
-      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1ymihkl/a_helldivers_ii_prototype_has_seemingly_leaked/",
-      "tier": "HOT"
-    },
-    {
       "topic": "windows-11-secure-boot-loop-motherboard-issue",
       "summary": "Expired Secure Boot certificates cause Windows 11 boot loops",
       "source": "Reddit: r/pcmasterrace",
@@ -4608,22 +4594,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "000",
-        "024",
-        "1",
-        "17",
-        "goes",
-        "invincible",
-        "live",
-        "on",
-        "update",
-        "vs"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-17T20:20:12+00:00"
-    },
     {
       "tokens": [
         "3",
@@ -7136,9 +7106,66 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-19T19:11:39+00:00"
+    },
+    {
+      "tokens": [
+        "feature",
+        "god",
+        "going",
+        "of",
+        "plat",
+        "platinum",
+        "pleasure",
+        "ragnarok",
+        "to",
+        "tremendous",
+        "war"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-19T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "20",
+        "another",
+        "capcom",
+        "fans",
+        "hopes",
+        "onimusha",
+        "wait",
+        "wants",
+        "won",
+        "years"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-19T20:09:51+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "93da923c8ae552895023",
+      "title": "Capcom Wants More Onimusha Games and Hopes Fans Won’t Wait “Another 20 Years”",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/capcom-wants-more-onimusha-games",
+      "summary": "After 20 years since the previous mainline entry, Onimusha: Way of the Sword marked the series’ return with a new main instalment.\nThe game has already sold over 2 million copies, which is great news for Capcom and the future of the series.\nNow, the company has shared its thoughts on what comes next, and it seems there could be more Onimusha games in the future.\nRELATED\nSony Uses Cigarette Smoke to Test PS5's Durabil",
+      "published_utc": "2026-12-19T20:09:51+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "56b37ab9bc50f7f4adfc",
+      "title": "Feature: Going Platinum: God of War Ragnarok, a Tremendous Sequel and a Pleasure to Plat",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/going-platinum-god-of-war-ragnarok-a-tremendous-sequel-and-a-pleasure-to-plat",
+      "summary": "Thor winner.\nPlatinum Trophy #41: God of War Ragnarok\nDate Earned: 21st November 2022\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-19T20:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "95bd35323640ca153d0d",
       "title": "MAXSUN launches Z890 Vertex Pro motherboard with dedicated clock generator for overclocking",
@@ -7737,30 +7764,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "557c553a5eaea96c9f78",
-      "title": "Take on the Horde in Arcade Slay-Em-Up Outbreak Vengeance, Available Now",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/",
-      "summary": "Summary Available on XBOX Series X|S and XPA today . Two-game pack includes third-person gunplay and top-down shooting gameplay. Tips for surviving and unlocking secret game modifiers and stat boosts.\nWelcome to your new favorite arcade extravaganza!  I’m Julia Wolbach, and today I’m going to share covert intelligence about Outbreak Vengeance launching on XBOX Series X|S and XBOX Play Anywhere today.  If you read on,",
-      "published_utc": "2026-12-18T20:30:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "9700aacba69b2d7c1932",
-      "title": "Palworld: Side by Side - Update Release Trailer",
-      "source": "YouTube: Xbox",
-      "url": "https://www.youtube.com/watch?v=2nMrW5KEVQ0",
-      "summary": "Palworld v1.1: Side by Side - OUT NOW!\nYou can finally recruit every Tower Boss as a companion through new missions! This update also introduces new story content, 22 new Pal skins, a variety of new furniture, and a new Extreme difficulty beyond Hard for certain bosses.\nBased on your feedback, we’ve also introduced several new features, including the Production Queue and Batch Change Base Pals, alongside a range of q",
-      "published_utc": "2026-12-18T20:03:14+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7776,7 +7779,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 20:00:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 20:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7790,14 +7793,14 @@
       "etag": "W/\"50bb0fd83ca24eccf3d8966b5e02ea2b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b26e260-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 20:00:32 GMT"
+      "etag": "W/\"6b26e968-a46\"",
+      "last_modified": "Sat, 19 Dec 2026 20:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 19:57:50 GMT"
+      "last_modified": "Sat, 19 Dec 2026 20:30:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7808,5 +7811,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-19T20:01:18.258043+00:00"
+  "updated_utc": "2026-12-19T20:31:13.601523+00:00"
 }
