@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6f6680403bf44a77181b": "2026-12-19T01:52:47.302000+00:00",
     "726eeb8aaf88f7d853ec": "2026-12-19T01:44:18.575000+00:00",
     "8982e0bba63c8e4c82c4": "2026-12-19T01:42:00+00:00",
     "5502664652333b20d81e": "2026-12-19T01:05:00+00:00",
@@ -4682,6 +4683,14 @@
       "sent_utc": "2026-12-18T23:01:31.014734+00:00",
       "url": "https://insider-gaming.com/steam-down-globally-winter-sale-starts/",
       "tier": "RED"
+    },
+    {
+      "topic": "halo-film-warcraft-tv-series-skydance",
+      "summary": "Live-action Halo film and Warcraft TV series at Skydance",
+      "source": "Bluesky: Shinobi602",
+      "sent_utc": "2026-12-19T02:01:21.564390+00:00",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4yfku4be223",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4693,106 +4702,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "can",
-        "fun",
-        "genuinely",
-        "how",
-        "make",
-        "racing"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T01:56:28+00:00"
-    },
-    {
-      "tokens": [
-        "behaviour",
-        "buggy",
-        "but",
-        "cpu",
-        "hilarious",
-        "jason",
-        "kinda",
-        "okay"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T01:56:37+00:00"
-    },
-    {
-      "tokens": [
-        "chances",
-        "feedback",
-        "responds",
-        "rockstar",
-        "to",
-        "updates",
-        "what"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T01:57:12+00:00"
-    },
-    {
-      "tokens": [
-        "actually",
-        "awesome",
-        "be",
-        "do",
-        "in",
-        "player",
-        "see",
-        "single",
-        "think",
-        "we",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T01:58:41+00:00"
-    },
-    {
-      "tokens": [
-        "gta6",
-        "in",
-        "joy",
-        "of",
-        "radio"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T01:58:54+00:00"
-    },
-    {
-      "tokens": [
-        "is",
-        "just",
-        "missing",
-        "noticed",
-        "novel",
-        "one",
-        "sporting",
-        "thing"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T01:59:36+00:00"
-    },
-    {
-      "tokens": [
-        "happened",
-        "wth"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T01:59:41+00:00"
-    },
-    {
-      "tokens": [
-        "fun",
-        "girl",
-        "just",
-        "to",
-        "wanted"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T02:00:41+00:00"
-    },
     {
       "tokens": [
         "1",
@@ -11718,9 +11627,42 @@
       ],
       "source": "Bluesky: Wario64",
       "first_seen_utc": "2026-12-19T01:44:18.575000+00:00"
+    },
+    {
+      "tokens": [
+        "action",
+        "at",
+        "film",
+        "halo",
+        "in",
+        "live",
+        "skydance",
+        "tv",
+        "warcraft",
+        "works"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-19T01:52:47.302000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "halo-film-warcraft-tv-series-skydance",
+      "title": "Skydance разрабатывает фильм по Halo и сериал по Warcraft",
+      "source": "Bluesky: Shinobi602",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4yfku4be223",
+      "summary": "Компания Skydance официально работает над игровым фильмом по вселенной Halo и телевизионным сериалом по франшизе Warcraft. Анонс подтвержден первоисточником на официальном сайте Xbox.",
+      "published_utc": "2026-12-19T02:01:21.564390+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 3,
+        "reposts": 1,
+        "replies": 3
+      },
+      "verification_ru": "🔎 Первоисточник: Shinobi602"
+    },
     {
       "id": "726eeb8aaf88f7d853ec",
       "title": "Xbox x Skydance - \"Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series w",
@@ -11745,18 +11687,6 @@
       "summary": "Today, we’re excited to share that we’re expanding our partnership with Skydance to bring two of our most iconic worlds to new screens. Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series will be executive produced by Kilter Films’ Jonathan Nolan, Lisa Joy, and Athena Wickham.\nHalo and Warcraft are two of the most beloved franchises in video gaming. ",
       "published_utc": "2026-12-19T01:42:00+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "5502664652333b20d81e",
-      "title": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
-      "summary": "Celebrating 40 years of adventure.\nThe legendary JRPG series Final Fantasy is celebrating its 40th anniversary this week, and to celebrate this, Japanese clothing maker Uniqlo has revealed a new themed collection.\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-19T01:05:00+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -12770,7 +12700,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 01:42:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 01:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
@@ -12784,14 +12714,14 @@
       "etag": "W/\"48adabe053129014270ed7ffdcc7ea67\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b25e1bc-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 01:45:32 GMT"
+      "etag": "W/\"6b25e541-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 02:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 01:42:46 GMT"
+      "last_modified": "Sat, 19 Dec 2026 01:57:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -12802,5 +12732,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T01:46:22.017339+00:00"
+  "updated_utc": "2026-12-19T02:01:22.037469+00:00"
 }
