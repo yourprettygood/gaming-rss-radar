@@ -3897,14 +3897,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "windows-11-secure-boot-loop-motherboard-issue",
-      "summary": "Expired Secure Boot certificates cause Windows 11 boot loops",
-      "source": "Reddit: r/pcmasterrace",
-      "sent_utc": "2026-12-16T20:31:51.439548+00:00",
-      "url": "https://www.reddit.com/r/pcmasterrace/comments/1ymji6w/expired_secure_boot_certificates_trap_pc_gamers/",
-      "tier": "RED"
-    },
-    {
       "topic": "eu-state-aid-rules-gaming-funding",
       "summary": "EU updates state aid rules for game development funding",
       "source": "GamesIndustry.biz",
@@ -7779,7 +7771,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 20:26:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 20:34:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7793,14 +7785,14 @@
       "etag": "W/\"50bb0fd83ca24eccf3d8966b5e02ea2b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b26e968-a46\"",
-      "last_modified": "Sat, 19 Dec 2026 20:30:32 GMT"
+      "etag": "W/\"6b26ea94-a47\"",
+      "last_modified": "Sat, 19 Dec 2026 20:35:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 20:30:55 GMT"
+      "last_modified": "Sat, 19 Dec 2026 20:37:16 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7811,5 +7803,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-19T20:31:13.601523+00:00"
+  "updated_utc": "2026-12-19T20:37:24.805851+00:00"
 }
