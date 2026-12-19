@@ -1,6 +1,8 @@
 {
   "seen": {
+    "ffa7c6a06581bdd62533": "2026-12-19T10:12:38+00:00",
     "871974ca94005de17e65": "2026-12-19T10:00:00+00:00",
+    "742691222493dc556820": "2026-12-19T09:21:13+00:00",
     "87d93049c0661a5d59c3": "2026-12-19T07:48:38.748000+00:00",
     "d1459d1beae73b95faf9": "2026-12-19T07:48:12.603000+00:00",
     "3cfa210589655c929b7a": "2026-12-19T07:47:48.011000+00:00",
@@ -4699,148 +4701,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "1",
-        "air",
-        "collab",
-        "king",
-        "low",
-        "max",
-        "nike",
-        "poly",
-        "sneaker",
-        "tekken",
-        "trainers"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-17T10:33:59+00:00"
-    },
-    {
-      "tokens": [
-        "acham",
-        "do",
-        "gta",
-        "meu",
-        "que"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T10:37:29+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "100",
-        "4",
-        "challenges",
-        "done",
-        "hardest",
-        "ing",
-        "is",
-        "no",
-        "of",
-        "one",
-        "only"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T10:38:03+00:00"
-    },
-    {
-      "tokens": [
-        "aggro",
-        "getting",
-        "not",
-        "police",
-        "stolen",
-        "using",
-        "vehicles",
-        "when"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T10:38:28+00:00"
-    },
-    {
-      "tokens": [
-        "couldn",
-        "easier",
-        "forever",
-        "handle",
-        "made",
-        "majority",
-        "of",
-        "players",
-        "raids",
-        "significantly",
-        "them",
-        "vast"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-17T10:38:40+00:00"
-    },
-    {
-      "tokens": [
-        "000",
-        "1",
-        "10",
-        "242",
-        "31",
-        "5",
-        "as",
-        "content",
-        "fortnite",
-        "patch",
-        "released",
-        "update"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-17T10:39:41+00:00"
-    },
-    {
-      "tokens": [
-        "change",
-        "dynamic",
-        "everybody",
-        "weather",
-        "working"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T10:48:27+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "dimez",
-        "gta",
-        "is",
-        "lyrics",
-        "nsfw",
-        "real",
-        "song",
-        "true"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T10:52:32+00:00"
-    },
-    {
-      "tokens": [
-        "anyone",
-        "does",
-        "know",
-        "up",
-        "whats"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T10:54:03+00:00"
-    },
-    {
-      "tokens": [
-        "optimistic",
-        "perhaps",
-        "too"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T10:56:50+00:00"
-    },
-    {
-      "tokens": [
         "22",
         "6",
         "completed",
@@ -5264,18 +5124,6 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T12:30:07+00:00"
-    },
-    {
-      "tokens": [
-        "characters",
-        "extra",
-        "faction",
-        "fate",
-        "record",
-        "tohsaka"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T11:00:49+00:00"
     },
     {
       "tokens": [
@@ -10015,9 +9863,65 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-17T11:23:41+00:00"
+    },
+    {
+      "tokens": [
+        "app",
+        "but",
+        "fails",
+        "gain",
+        "googlebooks",
+        "linux",
+        "support",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-19T09:21:13+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "6",
+        "code",
+        "elder",
+        "faster",
+        "graphics",
+        "intel",
+        "line",
+        "makes",
+        "of",
+        "on",
+        "scrolls"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-19T10:12:38+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ffa7c6a06581bdd62533",
+      "title": "Intel makes The Elder Scrolls 12.6% faster on Xe3 graphics with a single line of code",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/intel-makes-the-elder-scrolls-12-6-faster-on-xe3-graphics-with-a-single-line-of-code",
+      "summary": "Intel doubles the subgroup size for Xe3 graphics Intel has merged another gaming performance optimization into its open-source Linux graphics driver. This time, the change involves a single conditional statement...\nKeep on reading: Intel makes The Elder Scrolls 12.6% faster on Xe3 graphics with a single line of code",
+      "published_utc": "2026-12-19T10:12:38+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "742691222493dc556820",
+      "title": "Googlebooks gain Linux app support, but Steam fails to launch",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/googlebooks-gain-linux-app-support-but-steam-fails-to-launch",
+      "summary": "Google's Android-powered laptops can now run desktop Linux applications Google has released a preview of Apps Lab for Googlebook OS. The new feature allows users to install desktop Linux applications...\nKeep on reading: Googlebooks gain Linux app support, but Steam fails to launch",
+      "published_utc": "2026-12-19T09:21:13+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "87d93049c0661a5d59c3",
       "title": "Jujutsu Kaisen Rumble: Survivaton adds Panda, Aoi Todo www.gematsu.com/2026/12/juju...",
@@ -10976,43 +10880,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (BBC, Deadline, Notebookcheck)"
-    },
-    {
-      "id": "steamos-3-10-3-lenovo-legion-go-2-gpu-performance",
-      "title": "SteamOS 3.10.3 ускоряет GPU на Lenovo Legion Go 2 и других AMD-портативках",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/steamos-3-10-3-improves-amd-apu-gpu-performance-including-lenovo-legion-go-2",
-      "summary": "Valve выпустила SteamOS 3.10.3 Preview, улучшающую производительность GPU на устройствах с AMD APU и включенным IOMMU, включая Lenovo Legion Go 2 с процессором Ryzen Z2 Extreme. Обновление также добавляет поддержку микрофона для MSI Claw A8 и исправляет баги с яркостью OLED на ASUS ROG Xbox Ally X20.",
-      "published_utc": "2026-12-18T10:32:01.110530+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (VideoCardz)"
-    },
-    {
-      "id": "atomic-heart-the-cube-pve-extraction-previews",
-      "title": "Atomic Heart: The CUBE — подробности нового PvE-экстракшн шутера от Mundfish",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/atomic-heart-the-cube-previews-promising-pve-shooter/",
-      "summary": "The CUBE — это «shared-world RPG» с элементами экстракшн-шутера, где игроки исследуют вращающуюся структуру размером 1.6x1.6 км на каждой грани. Основная цель — добыча ресурса «EON» для прокачки навыков, при этом в игре нет жесткого таймера, но есть динамические задания и опасные боссы.",
-      "published_utc": "2026-12-18T10:32:01.110530+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "dispatch-fully-uncensored-switch-1-2",
-      "title": "Dispatch станет полностью нецензурным на Switch 1 и 2 в следующем году",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/dispatch-is-going-fully-uncensored-on-switch-1-and-2-in-an-upcoming-update",
-      "summary": "Студия AdHoc подтвердила, что после прямого обращения Nintendo игра Dispatch получит обновление с полным отсутствием цензуры в Европе, Америке, Австралии и Новой Зеландии. Релиз патча запланирован на следующий год, после праздников, чтобы привести контент на Switch в соответствие с другими платформами.",
-      "published_utc": "2026-12-18T10:32:01.110530+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -11028,7 +10895,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 10:28:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 10:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -11041,14 +10908,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b265cc8-a47\"",
-      "last_modified": "Sat, 19 Dec 2026 10:30:32 GMT"
+      "etag": "W/\"6b2663d0-a47\"",
+      "last_modified": "Sat, 19 Dec 2026 11:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 10:31:13 GMT"
+      "last_modified": "Sat, 19 Dec 2026 11:01:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -11059,5 +10926,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T10:31:21.600149+00:00"
+  "updated_utc": "2026-12-19T11:01:20.072387+00:00"
 }
