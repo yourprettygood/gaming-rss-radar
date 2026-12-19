@@ -1,5 +1,8 @@
 {
   "seen": {
+    "481244093e3b6f13b562": "2026-12-19T03:29:43+00:00",
+    "4b2ac93299e244de1417": "2026-12-19T03:13:46+00:00",
+    "907ec997d6728738c24e": "2026-12-19T02:55:00+00:00",
     "8cfc3f9c2503dd71c351": "2026-12-19T02:08:26+00:00",
     "6f6680403bf44a77181b": "2026-12-19T01:52:47.302000+00:00",
     "726eeb8aaf88f7d853ec": "2026-12-19T01:44:18.575000+00:00",
@@ -3850,12 +3853,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "pragmata-sales-three-million",
-      "summary": "Capcom's Pragmata surpasses three million units sold worldwide",
-      "source": "Gematsu",
-      "sent_utc": "2026-12-16T03:01:53.082842+00:00"
-    },
-    {
       "topic": "gta-6-eight-nominations-new-york-game-awards-2027",
       "summary": "GTA 6 receives eight New York Game Awards nominations",
       "source": "GamesIndustry.biz",
@@ -4703,115 +4700,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "difficult",
-        "most",
-        "play",
-        "style"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:22:23+00:00"
-    },
-    {
-      "tokens": [
-        "firebug",
-        "never",
-        "respawned",
-        "unregistered",
-        "unsold"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:22:50+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "away",
-        "bit",
-        "contact",
-        "fail",
-        "got",
-        "gta",
-        "is",
-        "it",
-        "just",
-        "loser",
-        "make"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:23:00+00:00"
-    },
-    {
-      "tokens": [
-        "at",
-        "cisco",
-        "death",
-        "did",
-        "his",
-        "how",
-        "kill",
-        "pissed"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:24:00+00:00"
-    },
-    {
-      "tokens": [
-        "any",
-        "can",
-        "don",
-        "hair",
-        "hairstyle",
-        "in",
-        "it",
-        "lucia",
-        "posts",
-        "see",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:24:37+00:00"
-    },
-    {
-      "tokens": [
-        "can",
-        "containers",
-        "did",
-        "find",
-        "in",
-        "know",
-        "middle",
-        "ocean",
-        "of",
-        "scoop",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:28:18+00:00"
-    },
-    {
-      "tokens": [
-        "go",
-        "gotta",
-        "when",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:28:50+00:00"
-    },
-    {
-      "tokens": [
-        "1922",
-        "2",
-        "monty",
-        "of",
-        "them",
-        "varient"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T03:30:21+00:00"
-    },
     {
       "tokens": [
         "co",
@@ -11405,9 +11293,61 @@
       ],
       "source": "Bluesky: Shinobi602",
       "first_seen_utc": "2026-12-19T01:52:47.302000+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "fallout",
+        "in",
+        "lost",
+        "rebuilds",
+        "vegas"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-19T03:13:46+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "dead",
+        "foliage",
+        "got",
+        "just",
+        "like",
+        "red",
+        "redemption",
+        "responsive",
+        "skyrim"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-19T03:29:43+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "481244093e3b6f13b562",
+      "title": "Skyrim Just Got Red Dead Redemption 2-Like Responsive Foliage",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/skyrim-just-got-red-dead-redemption-2-like-responsive-foliage/",
+      "summary": "Modder ‘W1terr’ has released a must-have mod for Skyrim Special Edition. This mod adds responsive foliage, similar to what we saw in Crysis and Red Dead Redemption 2. This is a must-have mod, as it can greatly improve your immersion. The Responsive Foliage Mod makes plants in Skyrim Special Edition react to the world around … Continue reading Skyrim Just Got Red Dead Redemption 2-Like Responsive Foliage →",
+      "published_utc": "2026-12-19T03:29:43+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "4b2ac93299e244de1417",
+      "title": "Fallout: Lost Vegas Rebuilds New Vegas in Fallout 2",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/videotrailer-news/fallout-lost-vegas-rebuilts-new-vegas-in-fallout-2/",
+      "summary": "Modder ‘Hog Lord’ is working on a project called Fallout: Lost Vegas that aims to rebuild Fallout: New Vegas in the Fallout 2 engine. This project will allow you to experience Fallout: New Vegas as an isometric, turn-based RPG with 2D sprites, and below, you can find a 12-minute gameplay video of it. Fallout: Lost … Continue reading Fallout: Lost Vegas Rebuilds New Vegas in Fallout 2 →",
+      "published_utc": "2026-12-19T03:13:46+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "8cfc3f9c2503dd71c351",
       "title": "XBOX and Skydance Partner for Halo Film and Warcraft Series",
@@ -12144,18 +12084,6 @@
       "engagement": {}
     },
     {
-      "id": "848b9615fa56dd0955b4",
-      "title": "GTA 5’s Story Not As Good As GTA 6’s, Michael’s Actor Says",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/gta-5s-story-not-as-good-as-gta-6s-michaels-actor-says/",
-      "summary": "The actor who plays Michael in GTA 5 has stated that their story is not as good as GTA 6's. Here are more details.",
-      "published_utc": "2026-12-18T14:41:34+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "007-first-light-sequel-announced-io-interactive",
       "title": "Сиквел 007 First Light официально находится в разработке",
       "source": "Insider Gaming",
@@ -12442,7 +12370,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 02:58:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 03:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
@@ -12453,17 +12381,17 @@
       "last_modified": "Sat, 19 Dec 2026 02:12:19 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"48adabe053129014270ed7ffdcc7ea67\""
+      "etag": "W/\"7effe082344eb68ff9fb8fbfcdc49cdc\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b25f351-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 03:00:33 GMT"
+      "etag": "W/\"6b25fa58-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 03:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 03:01:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 03:26:10 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -12474,5 +12402,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T03:01:16.692899+00:00"
+  "updated_utc": "2026-12-19T03:31:10.100823+00:00"
 }
