@@ -1,5 +1,7 @@
 {
   "seen": {
+    "7ab71bb69a3a84fe793d": "2026-12-19T14:06:42+00:00",
+    "5d29ac769c04d695e32c": "2026-12-19T14:00:00+00:00",
     "0bd67291c8050f98d3c8": "2026-12-19T13:21:35+00:00",
     "4103d7923152ef8a0354": "2026-12-19T13:02:40+00:00",
     "817a4f3afd21cb014a54": "2026-12-19T12:23:20+00:00",
@@ -4702,263 +4704,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "demo",
-        "heaven",
-        "prologue",
-        "stranger",
-        "than"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-17T14:03:23.962000+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "blender",
-        "format",
-        "phase",
-        "project",
-        "schedule",
-        "teams"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T14:07:52+00:00"
-    },
-    {
-      "tokens": [
-        "25",
-        "detectorist",
-        "guild"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T14:08:48+00:00"
-    },
-    {
-      "tokens": [
-        "1st",
-        "2",
-        "apr",
-        "crusaders",
-        "on",
-        "one",
-        "toxic"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-17T14:09:32+00:00"
-    },
-    {
-      "tokens": [
-        "5udcug",
-        "ado",
-        "album",
-        "com",
-        "dogg",
-        "fujihara",
-        "heaven",
-        "kelly",
-        "open",
-        "satoshi",
-        "single",
-        "snoop"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-17T14:09:58.996000+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "declined",
-        "designed",
-        "gaga",
-        "if",
-        "lady",
-        "rewritten",
-        "she",
-        "specifically",
-        "villain",
-        "witcher"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-17T14:11:41+00:00"
-    },
-    {
-      "tokens": [
-        "11",
-        "box",
-        "but",
-        "enable",
-        "ever",
-        "it",
-        "run",
-        "see",
-        "setting",
-        "unless",
-        "windows",
-        "won"
-      ],
-      "source": "Reddit: r/pcmasterrace",
-      "first_seen_utc": "2026-12-17T14:11:52+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "adds",
-        "available",
-        "control",
-        "demo",
-        "dlss",
-        "free",
-        "geforce",
-        "meet",
-        "ray",
-        "reconstruction",
-        "resonant"
-      ],
-      "source": "Reddit: r/nvidia",
-      "first_seen_utc": "2026-12-17T14:14:32+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "artplay",
-        "bloodstained",
-        "characters",
-        "engagement",
-        "episode",
-        "presents",
-        "scarlet"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T14:15:22+00:00"
-    },
-    {
-      "tokens": [
-        "bugs",
-        "default",
-        "don",
-        "it",
-        "me",
-        "on",
-        "outfits",
-        "socks"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T14:20:11+00:00"
-    },
-    {
-      "tokens": [
-        "john",
-        "joker",
-        "speed",
-        "wick"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T14:20:18+00:00"
-    },
-    {
-      "tokens": [
-        "apu",
-        "comes",
-        "deck",
-        "mini",
-        "ryzen",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-17T14:23:55+00:00"
-    },
-    {
-      "tokens": [
-        "compilation",
-        "during",
-        "happened",
-        "my",
-        "of",
-        "races",
-        "ridiculous",
-        "things"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T14:24:16+00:00"
-    },
-    {
-      "tokens": [
-        "comparisons",
-        "size"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T14:24:19+00:00"
-    },
-    {
-      "tokens": [
-        "jason",
-        "sarcastic"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T14:25:45+00:00"
-    },
-    {
-      "tokens": [
-        "beach",
-        "beat",
-        "blast",
-        "finally"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T14:26:36+00:00"
-    },
-    {
-      "tokens": [
-        "character",
-        "intelligence",
-        "is",
-        "like",
-        "not",
-        "really",
-        "stupid",
-        "wise",
-        "writing"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T14:26:53+00:00"
-    },
-    {
-      "tokens": [
-        "gimmicky",
-        "is",
-        "too"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T14:29:09+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "com",
-        "dawn",
-        "firespritega",
-        "gold",
-        "gone",
-        "twitter",
-        "until"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-17T14:29:34.571000+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "hunter",
-        "mountains",
-        "of",
-        "sampurna",
-        "way"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-17T14:30:33+00:00"
-    },
-    {
-      "tokens": [
         "charts",
         "gold",
         "japanese",
@@ -8988,9 +8733,69 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-19T13:21:35+00:00"
+    },
+    {
+      "tokens": [
+        "demo",
+        "heaven",
+        "prologue",
+        "stranger",
+        "than"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-17T16:00:29+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "dragonwilds",
+        "on",
+        "performance",
+        "runescape",
+        "update",
+        "way"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-19T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "aomedia",
+        "av2",
+        "encoder",
+        "open",
+        "source",
+        "svt"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-19T14:06:42+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "7ab71bb69a3a84fe793d",
+      "title": "AOMedia releases open-source SVT-AV2 video encoder",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/aomedia-releases-open-source-svt-av2-video-encoder",
+      "summary": "AV2 gets a faster CPU-based encoder The Alliance for Open Media (AOMedia) has made the SVT-AV2 source code publicly available on GitHub. The project includes an encoder library and a...\nKeep on reading: AOMedia releases open-source SVT-AV2 video encoder",
+      "published_utc": "2026-12-19T14:06:42+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "5d29ac769c04d695e32c",
+      "title": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "summary": "Update 1.1.1 arrives next month.\nRuneScape developer Jagex launched its new open-world survival game RuneScape: Dragonwilds on the Switch 2 in September, and while it wasn't exactly where the team wanted it to be at launch , it has slowly updated this version.\nAs part of its end of year post (and January 2027 preview), the developer has now announced Switch 2 improvements are on the way, including an update to perfor",
+      "published_utc": "2026-12-19T14:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "0bd67291c8050f98d3c8",
       "title": "HP’s $199 Snapdragon laptop can run GameCube games, but bloatware eats up most of its 4GB of RAM",
@@ -9912,63 +9717,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Insider Gaming, GAMINGbible, TheGamer, Push Square)"
-    },
-    {
-      "id": "e42d4f8ea7cbe64bf8ac",
-      "title": "A sequel to hit game 007 First Light is in development by IO Interactive and Amazon MGM",
-      "source": "Bluesky: Shinobi602",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4x6uyadqc2f",
-      "summary": "A sequel to hit game 007 First Light is in development by IO Interactive and Amazon MGM \n\n➡️ ioi.dk/007firstligh...\n[Bluesky engagement: 32 likes, 3 reposts, 1 replies]",
-      "published_utc": "2026-12-18T14:20:31.242000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 32,
-        "reposts": 3,
-        "replies": 1
-      }
-    },
-    {
-      "id": "e1c8ce7e4a84e9fafac1",
-      "title": "007 First Light sequel in development www.gematsu.com/2026/12/007-...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4x6md7toc2i",
-      "summary": "007 First Light sequel in development www.gematsu.com/2026/12/007-...\n[Bluesky engagement: 17 likes, 2 reposts, 0 replies]",
-      "published_utc": "2026-12-18T14:15:40.771000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 17,
-        "reposts": 2,
-        "replies": 0
-      }
-    },
-    {
-      "id": "gta-6-story-better-than-gta-5-ned-luke",
-      "title": "Майкл из GTA 5: Сюжет GTA 6 на голову выше нашей игры",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/gta-6-story-much-better-than-gta-5",
-      "summary": "Нед Люк, исполнитель роли Майкла, заявил в подкасте Party Chat, что сюжет GTA 6 гораздо сильнее и глубже, чем в GTA 5. По его словам, GTA 5 была сосредоточена на хаосе и юморе, тогда как новинка предлагает серьезную историю в духе «Бонни и Клайда» с акцентом на отношения. Люк оценил первые 5 часов игры на 8/10, ожидая роста оценки до 10/10 по мере прохождения.",
-      "published_utc": "2026-12-18T14:03:29.672053+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (MP1st, Beebom, Tech4Gamers)"
-    },
-    {
-      "id": "gta-6-retains-55-percent-gaming-time-three-weeks-after-launch",
-      "title": "GTA 6 удерживает 55% игрового времени спустя 3 недели после релиза",
-      "source": "GamesIndustry.biz",
-      "url": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
-      "summary": "Исследование Open World показало, что спустя три недели после выхода GTA 6 игроки тратят на неё 55% своего общего времени. Конкуренты восстанавливаются медленно: Rainbow Six Siege вернула 99% аудитории, а Call of Duty — лишь 25% от дорелизных показателей. Аналитики отмечают, что игроки не возвращаются в старые проекты, а скорее возвращаются к повседневным делам вне игр.",
-      "published_utc": "2026-12-18T14:03:29.672053+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -9984,7 +9732,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 13:58:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 14:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -9997,14 +9745,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b268e00-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 14:00:32 GMT"
+      "etag": "W/\"6b269509-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 14:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 13:02:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 13:59:46 GMT"
+      "last_modified": "Sat, 19 Dec 2026 14:29:01 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -10015,5 +9763,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T14:01:53.007756+00:00"
+  "updated_utc": "2026-12-19T14:31:42.417779+00:00"
 }
