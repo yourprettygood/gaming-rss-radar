@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ef2bb3edd9cbcbaf13a0": "2026-12-19T11:12:01+00:00",
     "ffa7c6a06581bdd62533": "2026-12-19T10:12:38+00:00",
     "871974ca94005de17e65": "2026-12-19T10:00:00+00:00",
     "742691222493dc556820": "2026-12-19T09:21:13+00:00",
@@ -4701,164 +4702,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "22",
-        "6",
-        "completed",
-        "gta",
-        "hour",
-        "in",
-        "someone",
-        "speedrun"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T11:10:53+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "as",
-        "dracula",
-        "lets",
-        "on",
-        "physical",
-        "revamp",
-        "rule",
-        "you"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-17T11:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "avenge",
-        "back",
-        "came",
-        "didn",
-        "donnie",
-        "good",
-        "hat",
-        "him",
-        "it",
-        "just",
-        "knife",
-        "know"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T11:20:25+00:00"
-    },
-    {
-      "tokens": [
-        "bad",
-        "damn",
-        "done",
-        "guy",
-        "lucia",
-        "must",
-        "something",
-        "to",
-        "ve"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T11:20:40+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "199",
-        "75w",
-        "9060",
-        "asus",
-        "external",
-        "gpu",
-        "lp",
-        "radeon",
-        "rx",
-        "xt"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-17T11:21:20+00:00"
-    },
-    {
-      "tokens": [
-        "already",
-        "anyone",
-        "else",
-        "feeling",
-        "nostalgic"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T11:21:28+00:00"
-    },
-    {
-      "tokens": [
-        "cross",
-        "engine",
-        "future",
-        "gamemaker",
-        "layoffs",
-        "platform",
-        "provide",
-        "sustainable",
-        "to"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-17T11:21:50+00:00"
-    },
-    {
-      "tokens": [
-        "lights",
-        "traffic"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T11:21:57+00:00"
-    },
-    {
-      "tokens": [
-        "bank",
-        "do",
-        "if",
-        "it",
-        "just",
-        "likely",
-        "on",
-        "perfect",
-        "psa",
-        "run",
-        "struggling",
-        "thing"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T11:28:13+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "3",
-        "chapter",
-        "earned",
-        "hoarding",
-        "in",
-        "loot",
-        "sell",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T11:29:15+00:00"
-    },
-    {
-      "tokens": [
-        "actually",
-        "deal",
-        "okay",
-        "so",
-        "weather",
-        "what"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T11:29:26+00:00"
-    },
-    {
-      "tokens": [
         "glitched",
         "is"
       ],
@@ -5124,34 +4967,6 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T12:30:07+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "abyss",
-        "alongside",
-        "curse",
-        "echoes",
-        "in",
-        "on",
-        "to",
-        "update",
-        "warrior"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T11:02:57+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "cruel",
-        "king",
-        "liar",
-        "princess",
-        "storybook"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T11:05:26+00:00"
     },
     {
       "tokens": [
@@ -6816,21 +6631,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "30",
-        "8",
-        "days",
-        "dlcs",
-        "eshop",
-        "gifting",
-        "in",
-        "is",
-        "limit"
-      ],
-      "source": "Reddit: r/NintendoSwitch2",
-      "first_seen_utc": "2026-12-17T11:20:39+00:00"
     },
     {
       "tokens": [
@@ -9848,24 +9648,6 @@
     },
     {
       "tokens": [
-        "000",
-        "02",
-        "07",
-        "1",
-        "17",
-        "2",
-        "826",
-        "as",
-        "crimson",
-        "desert",
-        "on",
-        "patch"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-17T11:23:41+00:00"
-    },
-    {
-      "tokens": [
         "app",
         "but",
         "fails",
@@ -9895,9 +9677,39 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-19T10:12:38+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "40th",
+        "480",
+        "5080",
+        "anniversary",
+        "at",
+        "geforce",
+        "in",
+        "japanese",
+        "msi",
+        "preorders",
+        "rtx"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-19T11:12:01+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ef2bb3edd9cbcbaf13a0",
+      "title": "MSI’s 40th anniversary GeForce RTX 5080 sells out at $2,480 in Japanese preorders",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/msis-40th-anniversary-geforce-rtx-5080-sells-out-at-2480-in-japanese-preorders",
+      "summary": "MSI's anniversary RTX 5080 arrives on Christmas Day MSI Japan has confirmed pricing and availability for its DRACO EPIC EDITION hardware series. The GeForce RTX 5080 16G SUPRIM DRACO EPIC...\nKeep on reading: MSI’s 40th anniversary GeForce RTX 5080 sells out at $2,480 in Japanese preorders",
+      "published_utc": "2026-12-19T11:12:01+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ffa7c6a06581bdd62533",
       "title": "Intel makes The Elder Scrolls 12.6% faster on Xe3 graphics with a single line of code",
@@ -10867,19 +10679,6 @@
         "reposts": 0,
         "replies": 1
       }
-    },
-    {
-      "id": "gta-6-us-sales-record-breaking-launch",
-      "title": "GTA VI — самый успешный запуск в истории США",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/gta-vi-breaks-all-time-sales-records-and-surges-console-sales/",
-      "summary": "GTA VI официально стала игрой с крупнейшим запуском в истории США по объему продаж в долларах. Релиз игры и ремейка Zelda привели к росту расходов на видеоигры в США на 31% (до рекордных $7,14 млрд), а продажи консолей подскочили более чем на 50% год к году. По данным Circana, игра также заняла первое место по выручке и количеству активных пользователей на консолях в США, Великобритании, Германии, Франции, Испании и ",
-      "published_utc": "2026-12-18T11:01:37.403815+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (BBC, Deadline, Notebookcheck)"
     }
   ],
   "feed_cache": {
@@ -10895,7 +10694,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 10:58:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 11:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -10908,14 +10707,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2663d0-a47\"",
-      "last_modified": "Sat, 19 Dec 2026 11:00:32 GMT"
+      "etag": "W/\"6b266ad8-a47\"",
+      "last_modified": "Sat, 19 Dec 2026 11:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 11:01:03 GMT"
+      "last_modified": "Sat, 19 Dec 2026 11:30:53 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -10926,5 +10725,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T11:01:20.072387+00:00"
+  "updated_utc": "2026-12-19T11:31:39.108749+00:00"
 }
