@@ -1,5 +1,6 @@
 {
   "seen": {
+    "8fe7237a95796522dafa": "2026-12-19T16:00:29+00:00",
     "9a78c124ae498cf64b6d": "2026-12-19T15:20:50+00:00",
     "4f6674e40881fa7b8692": "2026-12-19T15:16:57+00:00",
     "9accfd4ebdbddb468486": "2026-12-19T15:11:06+00:00",
@@ -3881,24 +3882,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "dokev-2028-release-trailer",
-      "summary": "DokeV gameplay trailer released with 2028 launch window",
-      "source": "Bluesky: Shinobi602",
-      "sent_utc": "2026-12-16T15:31:45.867703+00:00"
-    },
-    {
-      "topic": "kotor-remake-story-details",
-      "summary": "Saber details KOTOR Remake story and romance expansions",
-      "source": "Push Square",
-      "sent_utc": "2026-12-16T15:31:45.867703+00:00"
-    },
-    {
-      "topic": "where-winds-meet-jiangnan-trailer",
-      "summary": "Where Winds Meet Jiangnan expansion gameplay trailer revealed",
-      "source": "YouTube: PlayStation",
-      "sent_utc": "2026-12-16T15:31:45.867703+00:00"
-    },
-    {
       "topic": "gta-6-vs-matrix-awakens-digital-foundry",
       "summary": "Digital Foundry compares GTA 6 to Matrix Awakens demo",
       "source": "YouTube: Digital Foundry",
@@ -4673,6 +4656,14 @@
       "sent_utc": "2026-12-19T12:32:13.858623+00:00",
       "url": "https://videocardz.com/newz/lossless-scaling-3-3-introduces-lsfg-4-0-with-improved-image-quality-and-lower-latency",
       "tier": "HOT"
+    },
+    {
+      "topic": "amd-radeon-rx-9070-xt-dlss-ray-reconstruction-performance-drop",
+      "summary": "AMD RX 9070 XT loses performance running DLSS Ray Reconstruction",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-19T16:01:31.189197+00:00",
+      "url": "https://videocardz.com/newz/amd-radeon-rx-9070-xt-runs-dlss-ray-reconstruction-but-loses-up-to-half-its-performance-review-shows",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4684,228 +4675,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "20",
-        "9",
-        "adds",
-        "cpus",
-        "desktop",
-        "intel",
-        "lake",
-        "memtest86",
-        "nova",
-        "support"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-17T15:38:38+00:00"
-    },
-    {
-      "tokens": [
-        "adds",
-        "chernobyl",
-        "mod",
-        "of",
-        "path",
-        "shadow",
-        "tracing"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-17T15:38:44+00:00"
-    },
-    {
-      "tokens": [
-        "held",
-        "ones",
-        "real",
-        "remember",
-        "till",
-        "us",
-        "what"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T15:39:54+00:00"
-    },
-    {
-      "tokens": [
-        "11",
-        "5gb",
-        "backup",
-        "but",
-        "couldn",
-        "documents",
-        "even",
-        "fit",
-        "folder",
-        "free",
-        "iphone",
-        "move"
-      ],
-      "source": "Reddit: r/pcmasterrace",
-      "first_seen_utc": "2026-12-17T15:40:02+00:00"
-    },
-    {
-      "tokens": [
-        "at",
-        "embers",
-        "hanako",
-        "meet"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T15:45:33+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "chapter",
-        "iconic",
-        "mission",
-        "onwards",
-        "songs"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T15:46:45+00:00"
-    },
-    {
-      "tokens": [
-        "anymore",
-        "by",
-        "is",
-        "not",
-        "randy",
-        "vehicle",
-        "wanted"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T15:52:19+00:00"
-    },
-    {
-      "tokens": [
-        "but",
-        "crap",
-        "expecting",
-        "happen",
-        "lol",
-        "me",
-        "of",
-        "scared",
-        "still",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T15:53:23+00:00"
-    },
-    {
-      "tokens": [
-        "message",
-        "spoilers",
-        "subtle",
-        "theme"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T15:55:07+00:00"
-    },
-    {
-      "tokens": [
-        "18k",
-        "an",
-        "easy",
-        "happy",
-        "im",
-        "loot",
-        "sell",
-        "to",
-        "when"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T15:59:42+00:00"
-    },
-    {
-      "tokens": [
-        "1010",
-        "answer",
-        "apparently",
-        "artist",
-        "bug",
-        "grotti",
-        "it",
-        "not",
-        "quest",
-        "regarding",
-        "side"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T15:59:56+00:00"
-    },
-    {
-      "tokens": [
-        "bloodline",
-        "da",
-        "demo",
-        "echoes",
-        "solitude",
-        "today"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T15:56:28+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "2k27",
-        "4",
-        "call",
-        "collection",
-        "days",
-        "duty",
-        "free",
-        "legacy",
-        "man",
-        "mega",
-        "modern"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-17T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "2",
-        "favourite",
-        "rate",
-        "reminder",
-        "still",
-        "there",
-        "time",
-        "to",
-        "year"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-17T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "ferrari",
-        "hot",
-        "infinite",
-        "pack",
-        "rush",
-        "wheels"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-17T16:00:15+00:00"
-    },
-    {
-      "tokens": [
-        "box",
-        "capcom",
-        "collectibles",
-        "in",
-        "still"
-      ],
-      "source": "YouTube: Capcom USA",
-      "first_seen_utc": "2026-12-17T16:00:29+00:00"
-    },
     {
       "tokens": [
         "22",
@@ -8359,17 +8128,6 @@
     },
     {
       "tokens": [
-        "demo",
-        "heaven",
-        "prologue",
-        "stranger",
-        "than"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-17T16:00:29+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "dragonwilds",
         "on",
@@ -8471,9 +8229,63 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-19T15:16:57+00:00"
+    },
+    {
+      "tokens": [
+        "demo",
+        "heaven",
+        "prologue",
+        "stranger",
+        "than"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-17T16:15:32+00:00"
+    },
+    {
+      "tokens": [
+        "ferrari",
+        "hot",
+        "infinite",
+        "pack",
+        "rush",
+        "wheels"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-17T21:58:43+00:00"
+    },
+    {
+      "tokens": [
+        "9070",
+        "amd",
+        "but",
+        "dlss",
+        "half",
+        "loses",
+        "performance",
+        "radeon",
+        "ray",
+        "reconstruction",
+        "review",
+        "runs"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-19T16:00:29+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "amd-radeon-rx-9070-xt-dlss-ray-reconstruction-performance-drop",
+      "title": "Radeon RX 9070 XT теряет до 49% FPS при использовании DLSS Ray Reconstruction",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/amd-radeon-rx-9070-xt-runs-dlss-ray-reconstruction-but-loses-up-to-half-its-performance-review-shows",
+      "summary": "Канал Hardware Unboxed протестировал мод NeuralHub, позволяющий запускать NVIDIA DLSS Ray Reconstruction на видеокарте Radeon RX 9070 XT с помощью подмены GPU. В играх вроде Phantom Blade Zero падение производительности в 4K достигало 49% (с 72 до 37 FPS), в Cyberpunk 2077 результат составил 39 FPS, а в Crimson Desert — 33 FPS. Кроме того, включение чужого денойзера добавляет около 9 мс к времени рендеринга на Radeon",
+      "published_utc": "2026-12-19T16:01:31.189197+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Проверено по обзору Hardware Unboxed и VideoCardz: падение до 49% в 4K, рост времени рендеринга на 9 мс."
+    },
     {
       "id": "4f6674e40881fa7b8692",
       "title": "FSP launches ATX power supplies with built-in batteries for desktop PCs",
@@ -9301,55 +9113,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "⚠️ Слух (1 источник)"
-    },
-    {
-      "id": "zelda-live-action-trailer-date",
-      "title": "Слух: первый трейлер фильма по Zelda покажут до Рождества",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas",
-      "summary": "По данным Push Square, Nintendo планирует стрим 22 декабря, где могут показать дебютный трейлер экранизации The Legend of Zelda. Фильм от Columbia Pictures и продюсера Ави Арада выйдет 30 апреля 2027 года с Бенджамином Эваном Эйнсвортом и Бо Брагасон в главных ролях.",
-      "published_utc": "2026-12-18T15:32:09.253061+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "⚠️ Слух (1 источник)"
-    },
-    {
-      "id": "og-cs-bankruptcy",
-      "title": "Конец истории: киберспортивное подразделение OG по CS обанкротилось",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/gg-for-og-ogs-cs-division-files-for-bankruptcy/",
-      "summary": "Юридическое лицо OG CS ApS официально объявило о банкротстве 2 декабря. Контракты игроков, включая spooke, bodyy, Ex3rcice и nut nut, расторгнуты, а организация покидает дисциплину Counter-Strike спустя всего два месяца после формирования нового состава.",
-      "published_utc": "2026-12-18T15:32:09.253061+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "gta-6-tank-exploit",
-      "title": "Гайд: как загнать танк в гараж в GTA 6 через баг",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/gta-6-exploit-allows-players-to-register-a-tank/",
-      "summary": "Игроки нашли способ регистрировать ограниченные в доступе авто, включая танк Hauners Ridgway. Для этого нужно использовать миссию персонажа Мозеса во 2-й главе: заблокировать гаражную дверь шинами и затолкнуть туда танк, чтобы система засчитала его как личный транспорт.",
-      "published_utc": "2026-12-18T15:32:09.253061+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "ace-combat-8-demo",
-      "title": "Bandai Namco выпустила демо ACE COMBAT 8: WINGS OF THEVE на ПК",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/pc-demo-released-for-ace-combat-8-wings-of-theve/",
-      "summary": "Демоверсия включает первые четыре миссии игры. Проект работает на движке Unreal Engine 5.4.0 и использует антипиратскую защиту Denuvo.",
-      "published_utc": "2026-12-18T15:32:09.253061+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -9365,7 +9128,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 15:26:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 15:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -9378,14 +9141,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b26a318-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 15:30:32 GMT"
+      "etag": "W/\"6b26aa20-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 16:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 15:20:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 15:27:29 GMT"
+      "last_modified": "Sat, 19 Dec 2026 15:57:12 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -9396,5 +9159,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T15:31:09.169101+00:00"
+  "updated_utc": "2026-12-19T16:01:31.588197+00:00"
 }
