@@ -4710,124 +4710,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "is",
-        "necessary",
-        "officer",
-        "really"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T08:35:25+00:00"
-    },
-    {
-      "tokens": [
-        "bills",
-        "cocaine",
-        "in",
-        "inside",
-        "it",
-        "jewelry",
-        "marked",
-        "miss",
-        "my",
-        "nepal",
-        "or",
-        "saw"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T08:38:16+00:00"
-    },
-    {
-      "tokens": [
-        "by",
-        "huang",
-        "jensen",
-        "no",
-        "type"
-      ],
-      "source": "Reddit: r/nvidia",
-      "first_seen_utc": "2026-12-17T08:39:41+00:00"
-    },
-    {
-      "tokens": [
-        "ai",
-        "broken",
-        "do",
-        "is",
-        "police",
-        "system",
-        "think",
-        "very",
-        "wanted",
-        "yall"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T08:53:26+00:00"
-    },
-    {
-      "tokens": [
-        "damn",
-        "jason",
-        "playing",
-        "sorry"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T08:54:58+00:00"
-    },
-    {
-      "tokens": [
-        "goin",
-        "she",
-        "thru",
-        "trainin"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T08:56:23+00:00"
-    },
-    {
-      "tokens": [
-        "actually",
-        "but",
-        "can",
-        "clothes",
-        "during",
-        "few",
-        "guns",
-        "missions",
-        "money",
-        "of",
-        "on",
-        "restricted"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T08:57:22+00:00"
-    },
-    {
-      "tokens": [
-        "165hz",
-        "45gx950c",
-        "5k2k",
-        "lg",
-        "monitor",
-        "panel",
-        "rate",
-        "refresh",
-        "tandem",
-        "woled"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-17T09:00:06+00:00"
-    },
-    {
-      "tokens": [
-        "gator",
-        "giant",
-        "reference"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T09:00:15+00:00"
-    },
-    {
-      "tokens": [
         "gta",
         "how",
         "license",
@@ -5255,21 +5137,6 @@
     },
     {
       "tokens": [
-        "density",
-        "do",
-        "how",
-        "low",
-        "on",
-        "pixel",
-        "play",
-        "tvs",
-        "yall"
-      ],
-      "source": "Reddit: r/pcmasterrace",
-      "first_seen_utc": "2026-12-17T08:57:44+00:00"
-    },
-    {
-      "tokens": [
         "22",
         "6",
         "completed",
@@ -5693,20 +5560,6 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T12:30:07+00:00"
-    },
-    {
-      "tokens": [
-        "bakaneko",
-        "blades",
-        "muramasa",
-        "of",
-        "revenant",
-        "snake",
-        "tale",
-        "white"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T09:00:18+00:00"
     },
     {
       "tokens": [
@@ -11504,18 +11357,6 @@
         "reposts": 0,
         "replies": 0
       }
-    },
-    {
-      "id": "zotac-rejects-gpu-warranty-pcie-wear",
-      "title": "ZOTAC отказала в гарантии на RTX 4070 Ti SUPER из-за следов на PCIe",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/zotac-joins-santas-naughty-list-rejects-gpu-warranty-over-normal-pcie-wear",
-      "summary": "Владелец видеокарты из Финляндии столкнулся с тем, что ZOTAC отклонила гарантийный ремонт GeForce RTX 4070 Ti SUPER, сославшись на царапины на контактах PCIe под микроскопом. По словам пользователя, карта перестала определяться системой спустя менее чем три года, а следы являются результатом нормальной установки. Компания закрыла дело без проведения электрических тестов и требует оплатить обратную доставку в Финлянди",
-      "published_utc": "2026-12-18T08:31:45.405653+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -11531,7 +11372,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 08:30:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 08:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -11544,14 +11385,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2640a9-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 08:30:33 GMT"
+      "etag": "W/\"6b2647b0-a47\"",
+      "last_modified": "Sat, 19 Dec 2026 09:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 08:25:58 GMT"
+      "last_modified": "Sat, 19 Dec 2026 08:59:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -11562,5 +11403,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T08:31:08.321332+00:00"
+  "updated_utc": "2026-12-19T09:01:16.095780+00:00"
 }
