@@ -4710,114 +4710,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "gta",
-        "how",
-        "license",
-        "ls",
-        "online",
-        "plate",
-        "pounders",
-        "to",
-        "week"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-17T09:09:02+00:00"
-    },
-    {
-      "tokens": [
-        "between",
-        "car",
-        "got",
-        "like",
-        "lorry",
-        "pimple",
-        "popped"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T09:11:52+00:00"
-    },
-    {
-      "tokens": [
-        "accidentally",
-        "activate",
-        "again",
-        "base",
-        "but",
-        "does",
-        "got",
-        "gun",
-        "left",
-        "mill",
-        "radar",
-        "respawn"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T09:16:24+00:00"
-    },
-    {
-      "tokens": [
-        "gta5",
-        "gta6",
-        "vs"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T09:18:44+00:00"
-    },
-    {
-      "tokens": [
-        "can",
-        "character",
-        "doomscroll",
-        "dpad",
-        "idles",
-        "on",
-        "phone",
-        "to",
-        "use",
-        "when",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T09:24:32+00:00"
-    },
-    {
-      "tokens": [
-        "experienced",
-        "shroom",
-        "trip"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T09:24:41+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "chapter",
-        "fitting",
-        "fun",
-        "giving",
-        "is",
-        "jay",
-        "looks",
-        "lu"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T09:27:53+00:00"
-    },
-    {
-      "tokens": [
-        "crime",
-        "does",
-        "ever",
-        "leave",
-        "police",
-        "scene"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T09:29:34+00:00"
-    },
-    {
-      "tokens": [
         "angela",
         "appointed",
         "as",
@@ -11372,7 +11264,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 08:58:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 09:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -11385,14 +11277,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2647b0-a47\"",
-      "last_modified": "Sat, 19 Dec 2026 09:00:32 GMT"
+      "etag": "W/\"6b264eb9-a47\"",
+      "last_modified": "Sat, 19 Dec 2026 09:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 08:59:04 GMT"
+      "last_modified": "Sat, 19 Dec 2026 09:31:00 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -11403,5 +11295,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T09:01:16.095780+00:00"
+  "updated_utc": "2026-12-19T09:31:10.181345+00:00"
 }
