@@ -4703,27 +4703,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "blight",
-        "glimpse",
-        "ravaged",
-        "survival",
-        "world"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-17T06:45:45+00:00"
-    },
-    {
-      "tokens": [
-        "blood",
-        "date",
-        "gungrave",
-        "heat"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-17T07:00:15+00:00"
-    },
-    {
-      "tokens": [
         "0",
         "35",
         "cold",
@@ -11661,7 +11640,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 06:28:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 06:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b2615b7-138d\"",
@@ -11675,14 +11654,14 @@
       "etag": "W/\"3c6a6744a2310c113bccf3dfcfc827e1\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b262488-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 06:30:32 GMT"
+      "etag": "W/\"6b262b90-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 07:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 06:30:59 GMT"
+      "last_modified": "Sat, 19 Dec 2026 06:58:09 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -11693,5 +11672,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T06:31:12.938749+00:00"
+  "updated_utc": "2026-12-19T07:01:16.971618+00:00"
 }
