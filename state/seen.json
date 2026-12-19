@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7db227367df1ce289022": "2026-12-19T00:00:00+00:00",
     "a0678bcc6dd33300f682": "2026-12-18T23:00:32+00:00",
     "ca0ab9b35f4ff6463a97": "2026-12-18T23:00:00+00:00",
     "4e539a6e40bdd693b5a2": "2026-12-18T22:46:25+00:00",
@@ -4696,18 +4697,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "booting",
-        "computer",
-        "not",
-        "solved",
-        "up",
-        "update"
-      ],
-      "source": "Reddit: r/pcmasterrace",
-      "first_seen_utc": "2026-12-17T00:05:34+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "far",
         "gta",
@@ -5342,20 +5331,6 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T03:00:24+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "be",
-        "card",
-        "dual",
-        "key",
-        "man",
-        "mega",
-        "override"
-      ],
-      "source": "Reddit: r/NintendoSwitch2",
-      "first_seen_utc": "2026-12-17T00:16:31+00:00"
     },
     {
       "tokens": [
@@ -11977,6 +11952,38 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-18T23:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "art",
+        "box",
+        "capcom",
+        "card",
+        "dual",
+        "key",
+        "man",
+        "mega",
+        "notice",
+        "override",
+        "updates"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-18T02:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "663",
+        "issue",
+        "playing",
+        "point",
+        "talking",
+        "weekend",
+        "what",
+        "you"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-19T00:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -13041,7 +13048,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 18 Dec 2026 23:58:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 00:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
@@ -13055,14 +13062,14 @@
       "etag": "W/\"48adabe053129014270ed7ffdcc7ea67\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b25c922-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 00:00:34 GMT"
+      "etag": "W/\"6b25d029-a47\"",
+      "last_modified": "Sat, 19 Dec 2026 00:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 18 Dec 2026 23:57:50 GMT"
+      "last_modified": "Sat, 19 Dec 2026 00:28:41 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -13073,5 +13080,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T00:01:22.351665+00:00"
+  "updated_utc": "2026-12-19T00:31:12.014573+00:00"
 }
