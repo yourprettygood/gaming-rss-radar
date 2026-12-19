@@ -4558,19 +4558,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "dwayne",
-        "gta",
-        "johnson",
-        "movie",
-        "role",
-        "run",
-        "towards"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T23:09:50+00:00"
-    },
-    {
-      "tokens": [
         "8",
         "ace",
         "combat",
@@ -7521,7 +7508,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 23:00:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 23:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7535,14 +7522,14 @@
       "etag": "W/\"b10fcd85e9ddeab1ebabaf268f88aae6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b270c90-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 23:00:32 GMT"
+      "etag": "W/\"6b271398-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 23:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 23:01:20 GMT"
+      "last_modified": "Sat, 19 Dec 2026 23:25:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7553,5 +7540,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-19T23:02:03.212909+00:00"
+  "updated_utc": "2026-12-19T23:31:05.459052+00:00"
 }
