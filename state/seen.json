@@ -3886,18 +3886,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "clair-obscur-paris-concert-sells-out",
-      "summary": "Clair Obscur Expedition 33 Paris concert sells out 80000 tickets in 2 days",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-16T17:31:48.139562+00:00"
-    },
-    {
-      "topic": "rollercoaster-tycoon-3-switch-2-upgrade",
-      "summary": "RollerCoaster Tycoon 3 Complete Edition gets Switch 2 upgrade with 4K and Mouse Mode",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-16T17:31:48.139562+00:00"
-    },
-    {
       "topic": "faker-lck-awards-2026-no-trophies",
       "summary": "Faker wins zero trophies at LCK Awards 2026",
       "source": "Insider Gaming",
@@ -4643,28 +4631,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "history",
-        "in",
-        "most",
-        "watched"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T17:41:53+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "denshattack",
-        "mode",
-        "on",
-        "rhythm",
-        "showdown"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-17T17:43:54+00:00"
-    },
     {
       "tokens": [
         "best",
@@ -8372,19 +8338,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "injustice-3-nintendo-switch-2-preorder-trailer",
-      "title": "Анонсирован файтинг Injustice 3 — релиз на Nintendo Switch 2 состоится 27 апреля 2027 года",
-      "source": "YouTube: Nintendo America",
-      "url": "https://www.youtube.com/watch?v=9R32SLUqUyM",
-      "summary": "Представлен предзаказный трейлер Injustice 3, релиз которого запланирован на 27 апреля 2027 года для Nintendo Switch 2. Сюжет вновь сосредоточится на противостоянии Сопротивления Бэтмена и Режима Супермена, переживающего гибель Лоис Лейн. В игру вернется система снаряжения (gear system) для кастомизации бойцов образами разных эпох DC.",
-      "published_utc": "2026-12-18T17:31:56.538197+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (IGN, GamingBolt, Nintendo Insider)"
     }
   ],
   "feed_cache": {
@@ -8400,7 +8353,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 17:30:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 17:42:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -8413,14 +8366,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b26bf38-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 17:30:32 GMT"
+      "etag": "W/\"6b26c190-a47\"",
+      "last_modified": "Sat, 19 Dec 2026 17:40:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 17:30:56 GMT"
+      "last_modified": "Sat, 19 Dec 2026 17:39:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -8431,5 +8384,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T17:31:11.321439+00:00"
+  "updated_utc": "2026-12-19T17:43:57.059061+00:00"
 }
