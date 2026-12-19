@@ -1,5 +1,7 @@
 {
   "seen": {
+    "a60f589b8773261fb78f": "2026-12-19T16:56:59+00:00",
+    "d93d71698ec60b6ee6b8": "2026-12-19T16:31:10+00:00",
     "a704efe5eacd15cbb362": "2026-12-19T16:17:57.285000+00:00",
     "8fe7237a95796522dafa": "2026-12-19T16:00:29+00:00",
     "510e9a715ef4e6eb9719": "2026-12-19T16:00:00+00:00",
@@ -4643,244 +4645,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "amazon",
-        "customer",
-        "free",
-        "maker",
-        "ram",
-        "replacement",
-        "tells",
-        "to",
-        "trick"
-      ],
-      "source": "Reddit: r/pcmasterrace",
-      "first_seen_utc": "2026-12-17T16:32:05+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "1060",
-        "geforce",
-        "gta",
-        "gtx",
-        "is",
-        "old",
-        "on",
-        "playable",
-        "vi",
-        "year"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-17T16:32:36+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "df",
-        "direct",
-        "explained",
-        "ndsr",
-        "secret",
-        "upscaler"
-      ],
-      "source": "YouTube: Digital Foundry",
-      "first_seen_utc": "2026-12-17T16:36:53+00:00"
-    },
-    {
-      "tokens": [
-        "before",
-        "bsky",
-        "dodgerollgames",
-        "end",
-        "gungeoneers",
-        "of",
-        "quick",
-        "repost",
-        "social",
-        "update",
-        "year"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-17T16:44:02.889000+00:00"
-    },
-    {
-      "tokens": [
-        "do",
-        "fastest",
-        "kenton",
-        "missions",
-        "to",
-        "way"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T16:49:23+00:00"
-    },
-    {
-      "tokens": [
-        "another",
-        "clair",
-        "concert",
-        "date",
-        "finale",
-        "grand",
-        "obscur"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T16:53:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "gta",
-        "mcdonald",
-        "michael",
-        "poster",
-        "wallpaper",
-        "weeknd"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T16:54:11+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "ceo",
-        "gen",
-        "in",
-        "next",
-        "no",
-        "push",
-        "rush",
-        "sony",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T16:55:59+00:00"
-    },
-    {
-      "tokens": [
-        "change",
-        "color",
-        "does",
-        "hair",
-        "not",
-        "why"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T16:56:05+00:00"
-    },
-    {
-      "tokens": [
-        "asked",
-        "criminal",
-        "haven",
-        "profiles",
-        "question",
-        "seen"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T16:57:36+00:00"
-    },
-    {
-      "tokens": [
-        "hyde",
-        "island",
-        "respawn"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T16:58:07+00:00"
-    },
-    {
-      "tokens": [
-        "any",
-        "aspects",
-        "either",
-        "implementing",
-        "irl",
-        "of",
-        "or",
-        "referencing",
-        "regularly",
-        "ve",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T16:58:20+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "jason",
-        "mia",
-        "part"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T16:59:47+00:00"
-    },
-    {
-      "tokens": [
-        "arrive",
-        "bethesda",
-        "dlc",
-        "packs",
-        "pass",
-        "six"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "7",
-        "clutch",
-        "driving",
-        "in",
-        "is",
-        "lane",
-        "on",
-        "open",
-        "own",
-        "preview",
-        "racer",
-        "ways"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "caves",
-        "free",
-        "of",
-        "qud",
-        "surprise",
-        "upgrade"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "dlc",
-        "gastronom",
-        "kletka"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-17T17:00:26+00:00"
-    },
-    {
-      "tokens": [
-        "final",
-        "jumanji",
-        "open",
-        "world"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-17T17:00:38+00:00"
-    },
-    {
-      "tokens": [
         "app",
         "com",
         "membership",
@@ -8095,9 +7859,82 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-19T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "caves",
+        "free",
+        "of",
+        "pack",
+        "quid",
+        "upgrade"
+      ],
+      "source": "Reddit: r/NintendoSwitch2",
+      "first_seen_utc": "2026-12-17T17:07:49+00:00"
+    },
+    {
+      "tokens": [
+        "ceo",
+        "doing",
+        "generation",
+        "hiroki",
+        "in",
+        "is",
+        "mizuho",
+        "no",
+        "push",
+        "right",
+        "rush",
+        "securit"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-17T17:08:05.041000+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "ceo",
+        "is",
+        "need",
+        "no",
+        "rush",
+        "sony",
+        "there",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-17T19:09:48+00:00"
+    },
+    {
+      "tokens": [
+        "3070",
+        "ga102",
+        "geforce",
+        "gigabyte",
+        "gpu",
+        "oc",
+        "relaunches",
+        "rtx",
+        "ti"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-19T16:56:59+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "a60f589b8773261fb78f",
+      "title": "Gigabyte officially relaunches GeForce RTX 3070 Ti Gaming OC with GA102 GPU",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/gigabyte-officially-relaunches-geforce-rtx-3070-ti-gaming-oc-with-ga102-gpu",
+      "summary": "GIGABYTE GeForce RTX 3070 Ti with apparent GA102 GPU listed in Europe GeForce RTX 3070 Ti comeback may not be limited to China. Following Gainward's GeForce RTX 3070 Ti launch...\nKeep on reading: Gigabyte officially relaunches GeForce RTX 3070 Ti Gaming OC with GA102 GPU",
+      "published_utc": "2026-12-19T16:56:59+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "a704efe5eacd15cbb362",
       "title": "Baby 🔥🥘",
@@ -8836,59 +8673,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "d77194ad4bbb81a4bf66",
-      "title": "3.5 Ounces of Fun: The Making of the XBOX Nano Controller",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of/",
-      "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine . You can see the original article, and so much more, right here .\nIt’s not every day that the designer of a new piece of technology explains its appeal by telling you how… adorable people find it.\n“When we’ve shown models internally, the first thing people do when they pick it up is to hold it close to their chest and squeeze it,” Lead Designer",
-      "published_utc": "2026-12-18T17:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "1e3c00a28d7d60e285c8",
-      "title": "‘Avengers: Doomsday’ breaks box office record with $75 million in previews, beating ‘Spider-Man: Brand New Day’",
-      "source": "Bluesky: Shinobi602",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4xgpxpux22f",
-      "summary": "‘Avengers: Doomsday’ breaks box office record with $75 million in previews, beating ‘Spider-Man: Brand New Day’\n\n➡️ variety.com/2026/film/bo...\n\n#AvengersDoomsday\n[Bluesky engagement: 11 likes, 2 reposts, 1 replies]",
-      "published_utc": "2026-12-18T16:40:52.862000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 11,
-        "reposts": 2,
-        "replies": 1
-      }
-    },
-    {
-      "id": "fortnite-palworld-collab-canceled",
-      "title": "Коллаб Fortnite и Palworld отменили сразу после запуска",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/fortnite-palworld-canceled-indefinitely/",
-      "summary": "Epic Games Store внезапно отменил коллаборацию с Palworld, которая должна была добавить скин и эмоцию Depresso. Игрокам возвращают деньги за покупки, а сама игра Palworld, появившаяся в магазине 15 декабря, теперь помечена статусом «Скоро выйдет».",
-      "published_utc": "2026-12-18T16:32:03.132170+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: Insider Gaming. Внимание: официальных заявлений от Epic Games или Pocketpair о коллаборации не было."
-    },
-    {
-      "id": "bioshock-remake-wishlist-milestone",
-      "title": "Ремейк BioShock собрал 1 миллион добавлений в список желаемого",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/bioshock-remake-hits-over-1-million-wishlists/",
-      "summary": "Студия Lightkeeper объявила, что ремейк BioShock преодолел отметку в 1 млн добавлений в список желаемого всего за неделю после анонса 10 декабря. Релиз игры запланирован на 2028 год, а в разработке также находится новая часть — BioShock: Memento Mori.",
-      "published_utc": "2026-12-18T16:32:03.132170+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8904,7 +8688,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 16:30:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 16:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -8917,14 +8701,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b26b128-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 16:30:32 GMT"
+      "etag": "W/\"6b26b830-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 17:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Sat, 19 Dec 2026 15:20:50 GMT"
+      "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 16:28:05 GMT"
+      "last_modified": "Sat, 19 Dec 2026 17:00:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -8935,5 +8719,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T16:31:46.453273+00:00"
+  "updated_utc": "2026-12-19T17:01:19.345118+00:00"
 }
