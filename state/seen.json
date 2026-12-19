@@ -1,17 +1,23 @@
 {
   "seen": {
+    "87d93049c0661a5d59c3": "2026-12-19T07:48:38.748000+00:00",
+    "d1459d1beae73b95faf9": "2026-12-19T07:48:12.603000+00:00",
+    "3cfa210589655c929b7a": "2026-12-19T07:47:48.011000+00:00",
     "5f657f08efe0d17bfe39": "2026-12-19T07:12:53+00:00",
+    "23428c0c09eadfee208a": "2026-12-19T07:00:07+00:00",
     "03f0c158c6a01e291ef2": "2026-12-19T05:45:00+00:00",
     "481244093e3b6f13b562": "2026-12-19T03:29:43+00:00",
     "4b2ac93299e244de1417": "2026-12-19T03:13:46+00:00",
     "907ec997d6728738c24e": "2026-12-19T02:55:00+00:00",
     "8cfc3f9c2503dd71c351": "2026-12-19T02:08:26+00:00",
+    "8637ee4c17dbb15d6deb": "2026-12-19T01:55:00+00:00",
     "6f6680403bf44a77181b": "2026-12-19T01:52:47.302000+00:00",
     "726eeb8aaf88f7d853ec": "2026-12-19T01:44:18.575000+00:00",
     "8982e0bba63c8e4c82c4": "2026-12-19T01:42:00+00:00",
     "5502664652333b20d81e": "2026-12-19T01:05:00+00:00",
     "da6d66099c3b2368d6f7": "2026-12-19T01:00:10+00:00",
     "7db227367df1ce289022": "2026-12-19T00:00:00+00:00",
+    "c49bc7bd38428f5e6411": "2026-12-18T23:30:59+00:00",
     "a0678bcc6dd33300f682": "2026-12-18T23:00:32+00:00",
     "ca0ab9b35f4ff6463a97": "2026-12-18T23:00:00+00:00",
     "4e539a6e40bdd693b5a2": "2026-12-18T22:46:25+00:00",
@@ -4704,24 +4710,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "144mb",
-        "28",
-        "bfc",
-        "cache",
-        "core",
-        "cpu",
-        "design",
-        "die",
-        "image",
-        "intel",
-        "lake",
-        "leaks"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-17T07:47:50+00:00"
-    },
-    {
-      "tokens": [
         "0",
         "0c",
         "1",
@@ -5866,19 +5854,6 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T12:30:07+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "1",
-        "drapline",
-        "in",
-        "to",
-        "update",
-        "version"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T08:00:46+00:00"
     },
     {
       "tokens": [
@@ -10618,9 +10593,65 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-19T07:12:53+00:00"
+    },
+    {
+      "tokens": [
+        "duel",
+        "in",
+        "naruto",
+        "ninja",
+        "worldwide"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-18T23:30:59+00:00"
+    },
+    {
+      "tokens": [
+        "develop",
+        "expands",
+        "film",
+        "halo",
+        "partnership",
+        "skydance",
+        "to",
+        "tv",
+        "warcraft"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-19T01:55:00+00:00"
+    },
+    {
+      "tokens": [
+        "adds",
+        "aoi",
+        "jujutsu",
+        "kaisen",
+        "panda",
+        "rumble",
+        "survivaton",
+        "todo"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-19T07:00:07+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "87d93049c0661a5d59c3",
+      "title": "Jujutsu Kaisen Rumble: Survivaton adds Panda, Aoi Todo www.gematsu.com/2026/12/juju...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n4yzh6gmv22p",
+      "summary": "Jujutsu Kaisen Rumble: Survivaton adds Panda, Aoi Todo www.gematsu.com/2026/12/juju...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-19T07:48:38.748000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
     {
       "id": "5f657f08efe0d17bfe39",
       "title": "New Screenshots for Crysis RTX Remix Path Tracing Mod",
@@ -10634,13 +10665,13 @@
       "engagement": {}
     },
     {
-      "id": "03f0c158c6a01e291ef2",
-      "title": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
-      "summary": "Inspired by titles like Crash Bash and Poy Poy.\nPoncle, the developer behind the hit title Vampire Survivors (and the more recent release Vampire Crawlers ) has this week surprised fans with the release of the four-player \"couch party\" title, Vampire Party .\nIt's only available on the PC right now, but if you're a fan of Poncle's previous work, or even arena brawlers and fighters, this might be of interest. You can p",
-      "published_utc": "2026-12-19T05:45:00+00:00",
-      "tier": "T2",
+      "id": "23428c0c09eadfee208a",
+      "title": "Jujutsu Kaisen Rumble: Survivaton adds Panda, Aoi Todo",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo",
+      "summary": "Panda and Aoi Todo will be playable characters in multiplayer survival game Jujutsu Kaisen Rumble…\nSource",
+      "published_utc": "2026-12-19T07:00:07+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -11643,11 +11674,10 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 07:28:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 07:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"6b2615b7-138d\"",
-      "last_modified": "Sat, 19 Dec 2026 05:27:19 GMT"
+      "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"2c8e54d80e008aa3b0794fb7f597ef9c\"",
@@ -11657,14 +11687,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b263299-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 07:30:33 GMT"
+      "etag": "W/\"6b2639a1-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 08:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 07:30:03 GMT"
+      "last_modified": "Sat, 19 Dec 2026 08:01:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -11675,5 +11705,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T07:31:06.061965+00:00"
+  "updated_utc": "2026-12-19T08:01:47.360822+00:00"
 }
