@@ -3898,14 +3898,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "rand-miller-myst-creator-departs-cyan-worlds",
-      "summary": "Myst creator Rand Miller is departing Cyan Worlds",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-16T21:31:48.816332+00:00",
-      "url": "https://insider-gaming.com/rand-miller-departing-cyan-worlds/",
-      "tier": "HOT"
-    },
-    {
       "topic": "new-york-ag-nvidia-probe",
       "summary": "New York AG opens probe into Nvidia board and Jensen Huang",
       "source": "Reddit: r/nvidia",
@@ -4579,46 +4571,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "0",
-        "2",
-        "ai",
-        "assets",
-        "bomb",
-        "claims",
-        "during",
-        "review",
-        "simulator",
-        "tabletop",
-        "used",
-        "zero"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T21:35:13+00:00"
-    },
-    {
-      "tokens": [
-        "blends",
-        "in",
-        "it",
-        "on",
-        "well"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-17T21:41:59.692000+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "best",
-        "gta",
-        "mods",
-        "on"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T21:53:28+00:00"
-    },
     {
       "tokens": [
         "1",
@@ -6812,18 +6764,6 @@
     },
     {
       "tokens": [
-        "ferrari",
-        "hot",
-        "infinite",
-        "pack",
-        "rush",
-        "wheels"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-17T21:58:43+00:00"
-    },
-    {
-      "tokens": [
         "9070",
         "amd",
         "but",
@@ -7662,18 +7602,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Insider Gaming, Kotaku, Inven Global, TechRaptor)"
-    },
-    {
-      "id": "5e950f28a2a09df3545e",
-      "title": "Light Up The Town – Launch Trailer | XBOX Series X|S",
-      "source": "YouTube: Xbox",
-      "url": "https://www.youtube.com/watch?v=sFRg29Oj6p0",
-      "summary": "Light Up The Town is available now on XBOX Series X|S!\nDecorate a snowy Colorado town and spread Christmas cheer.\nPlay as Bean, a young ferret, and transform Bellflower with festive lights and decorations. Explore 18+ handcrafted levels, discover cozy surprises, and make each scene your own.\nESRB: E for Everyone (Alcohol Reference).\nSUBSCRIBE TO XBOX:",
-      "published_utc": "2026-12-18T21:56:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7689,7 +7617,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 21:28:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 22:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7703,14 +7631,14 @@
       "etag": "W/\"50bb0fd83ca24eccf3d8966b5e02ea2b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b26f778-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 21:30:32 GMT"
+      "etag": "W/\"6b26fe80-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 22:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 21:29:05 GMT"
+      "last_modified": "Sat, 19 Dec 2026 22:01:01 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7721,5 +7649,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-19T21:31:35.098848+00:00"
+  "updated_utc": "2026-12-19T22:01:15.886005+00:00"
 }
