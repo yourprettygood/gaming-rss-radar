@@ -4588,47 +4588,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "3",
-        "guild",
-        "playable",
-        "species",
-        "unveils",
-        "wars"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T20:42:35+00:00"
-    },
-    {
-      "tokens": [
-        "25",
-        "lighting",
-        "meet",
-        "on",
-        "ray",
-        "reflections",
-        "shadows",
-        "tracing",
-        "where",
-        "winds"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-17T20:47:25+00:00"
-    },
-    {
-      "tokens": [
-        "biggest",
-        "bowling",
-        "changes",
-        "is",
-        "pba",
-        "pro",
-        "since"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-17T21:00:00+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "figures",
         "gta",
@@ -7744,18 +7703,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "7624f81a01700f94963c",
-      "title": "Stage Tour Gets Wave Two Shipping Estimates After Delays",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/stage-tour-gets-wave-two-shipping-estimates-after-delays/",
-      "summary": "Stage Tour is still working on getting the pre-orders out for delivery after launch on December 10. RedOctane Games shares wave two updates.",
-      "published_utc": "2026-12-18T20:56:01+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7771,7 +7718,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 20:34:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 20:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7785,14 +7732,14 @@
       "etag": "W/\"50bb0fd83ca24eccf3d8966b5e02ea2b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b26ea94-a47\"",
-      "last_modified": "Sat, 19 Dec 2026 20:35:32 GMT"
+      "etag": "W/\"6b26f070-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 21:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 20:37:16 GMT"
+      "last_modified": "Sat, 19 Dec 2026 21:01:16 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7803,5 +7750,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-19T20:37:24.805851+00:00"
+  "updated_utc": "2026-12-19T21:01:28.982598+00:00"
 }
