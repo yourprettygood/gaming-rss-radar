@@ -3875,30 +3875,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "kotor-remake-geoff-keighley-game-awards-leak-controversy",
-      "summary": "Geoff Keighley allegedly demanded payment to keep KOTOR trailer",
-      "source": "Bluesky: Jason Schreier",
-      "sent_utc": "2026-12-16T14:32:07.029540+00:00"
-    },
-    {
-      "topic": "dokev-release-2028-gameplay-trailer",
-      "summary": "DokeV officially launches in 2028 for consoles and PC",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-16T14:32:07.029540+00:00"
-    },
-    {
-      "topic": "mpc-hc-filter-10x-video-frame-generation-rtx-40-50",
-      "summary": "New filter brings 10x frame generation to video playback",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-16T14:32:07.029540+00:00"
-    },
-    {
-      "topic": "nvidia-reflex-2-universal-dx12-mod-frame-warp",
-      "summary": "Universal mod brings NVIDIA Reflex 2 to DLSS games",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-16T14:32:07.029540+00:00"
-    },
-    {
       "topic": "dokev-2028-release-trailer",
       "summary": "DokeV gameplay trailer released with 2028 launch window",
       "source": "Bluesky: Shinobi602",
@@ -4704,97 +4680,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "charts",
-        "gold",
-        "japanese",
-        "layton",
-        "medal",
-        "professor",
-        "steams",
-        "to",
-        "way"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-17T14:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "beyond",
-        "carx",
-        "limits",
-        "street",
-        "update"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-17T14:45:01+00:00"
-    },
-    {
-      "tokens": [
-        "changes",
-        "date",
-        "forever",
-        "hardcore",
-        "mode",
-        "start",
-        "times",
-        "wow"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T14:49:10+00:00"
-    },
-    {
-      "tokens": [
-        "file",
-        "find",
-        "map",
-        "on",
-        "region",
-        "subscriber"
-      ],
-      "source": "Bluesky: Stephen Totilo",
-      "first_seen_utc": "2026-12-17T14:59:35.835000+00:00"
-    },
-    {
-      "tokens": [
-        "as",
-        "buy",
-        "digital",
-        "gift",
-        "holiday",
-        "how",
-        "to"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-17T15:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "already",
-        "best",
-        "gta",
-        "in",
-        "is",
-        "selling",
-        "usa"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-17T15:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "dlc",
-        "in",
-        "invasive",
-        "shade",
-        "species",
-        "village"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T15:00:54+00:00"
-    },
-    {
-      "tokens": [
         "12",
         "6",
         "charts",
@@ -5570,35 +5455,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "capcom",
-        "company",
-        "feat",
-        "forget",
-        "is",
-        "james",
-        "lucy",
-        "of",
-        "rockstar",
-        "year"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-17T14:50:41+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "1",
-        "deep",
-        "dive",
-        "ii",
-        "quest",
-        "titan"
-      ],
-      "source": "Reddit: r/Games",
-      "first_seen_utc": "2026-12-17T14:57:01+00:00"
     },
     {
       "tokens": [
@@ -9628,95 +9484,6 @@
         "reposts": 2,
         "replies": 1
       }
-    },
-    {
-      "id": "9851d219bdd0a9718cf2",
-      "title": "Fate/Extra Record demo launches on PS5 today",
-      "source": "PlayStation Blog",
-      "url": "https://blog.playstation.com/2026/12/18/fate-extra-record-demo-launches-on-ps5-today/",
-      "summary": "Today your quest to emerge victorious in the Moon Holy Grail War begins.\nPlay Video\nAvailable now at PlayStation Store, the Fate/Extra Record demo is an expansive introduction to the full game, allowing you to play through the full first week of the game’s story with either protagonist and with any of the three Servants. What’s even better, your saves from the demo will carry over to the full game after release, allo",
-      "published_utc": "2026-12-18T15:01:06+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "f3a24e04a0c0404f5605",
-      "title": "Next Week on XBOX: New Games for December 21 to 25",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
-      "summary": "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X|S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (release dates subject to change). Let’s jump in!\nCast n Chill\nWombat Brawler\n☆ ☆ ☆ ☆ ☆\n★ ★ ★ ★ ★\nGet it now\nCast n Chill – December 21\nCast n Chill ‘s a laid-back fishin’ game for folks",
-      "published_utc": "2026-12-18T15:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "7e66c522c803f38d8382",
-      "title": "IO Interactive Is Officially Working on a Sequel to 007 First Light",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/io-interactive-is-officially-working-on-a-sequel-to-007-first-light/",
-      "summary": "IO Interactive and Amazon MGM Studios today announced that a sequel to the video game 007 First Light is underway. Building on the foundations of 007 First Light, the sequel will expand on everything players loved about Bond’s first adventure. According to the press release, it will have a globe-trotting cinematic story, memorable characters, action … Continue reading IO Interactive Is Officially Working on a Sequel ",
-      "published_utc": "2026-12-18T14:49:33+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "dfed63b7ee8df772e552",
-      "title": "007 First Light Sequel Officially Announced",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/007-first-light-sequel-officially-announced",
-      "summary": "007 First Light has been a big success for IO Interactive, selling more than five million copies since its May 2026 launch.\nSeeing how well the game has performed, the studio has now confirmed that a sequel to James Bond’s latest adventure is in development.\nThe upcoming game builds on the first one, with more of Bond’s story and the features players enjoyed in his first adventure.\nRELATED\nGTA 6's Story Is \"Much Bett",
-      "published_utc": "2026-12-18T14:45:20+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "e3800a76ba4571d409a9",
-      "title": "Romancing SaGa 3: Destinies United details more traveling companions, the Four Sinistrals, Abyss Gates, and War Mode www.gematsu.com/2026/12",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4xa72frbk2i",
-      "summary": "Romancing SaGa 3: Destinies United details more traveling companions, the Four Sinistrals, Abyss Gates, and War Mode www.gematsu.com/2026/12/roma...\n[Bluesky engagement: 10 likes, 3 reposts, 1 replies]",
-      "published_utc": "2026-12-18T14:44:02.793000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 10,
-        "reposts": 3,
-        "replies": 1
-      }
-    },
-    {
-      "id": "8cad4ed38a01fbf5967f",
-      "title": "Romancing SaGa 3: Destinies United details more traveling companions, the Four Sinistrals, Abyss Gates, and War Mode",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/romancing-saga-3-destinies-united-details-more-traveling-companions-the-four-sinistrals-abyss-gates-and-war-mode",
-      "summary": "Square Enix has released new information and screenshots for Romancing SaGa 3: Destinies United introducing …\nSource",
-      "published_utc": "2026-12-18T14:43:48+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "007-first-light-sequel-announced-io-interactive",
-      "title": "Сиквел 007 First Light официально находится в разработке",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/007-first-light-sequel-confirmed-to-be-in-development/",
-      "summary": "IO Interactive и Amazon MGM Studios официально объявили, что сиквел 007 First Light уже находится в разработке.",
-      "published_utc": "2026-12-18T14:32:07.154670+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Insider Gaming, GAMINGbible, TheGamer, Push Square)"
     }
   ],
   "feed_cache": {
@@ -9732,7 +9499,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 14:30:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 15:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -9745,14 +9512,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b269509-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 14:30:33 GMT"
+      "etag": "W/\"6b269c10-a47\"",
+      "last_modified": "Sat, 19 Dec 2026 15:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 13:02:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 14:29:01 GMT"
+      "last_modified": "Sat, 19 Dec 2026 14:59:08 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -9763,5 +9530,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T14:31:42.417779+00:00"
+  "updated_utc": "2026-12-19T15:01:20.915973+00:00"
 }
