@@ -3861,18 +3861,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-eight-nominations-new-york-game-awards-2027",
-      "summary": "GTA 6 receives eight New York Game Awards nominations",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-16T09:31:30.003186+00:00"
-    },
-    {
-      "topic": "armored-core-6-quadruples-steam-players-prisoners-vigil",
-      "summary": "Armored Core 6 Steam players quadruple after Prisoner's Vigil reveal",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-16T09:31:30.003186+00:00"
-    },
-    {
       "topic": "splitgate-developer-1047-games-avoids-closure",
       "summary": "1047 Games avoids closure after securing new funding",
       "source": "GamesIndustry.biz",
@@ -4708,42 +4696,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "angela",
-        "appointed",
-        "as",
-        "co",
-        "conn",
-        "damon",
-        "director",
-        "exec",
-        "exits",
-        "halo",
-        "heads",
-        "hession"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-17T09:41:30+00:00"
-    },
-    {
-      "tokens": [
-        "card",
-        "co",
-        "creator",
-        "exclusive",
-        "fist",
-        "mon",
-        "next",
-        "north",
-        "of",
-        "pok",
-        "star",
-        "tcg"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-17T10:00:51+00:00"
-    },
     {
       "tokens": [
         "cd",
@@ -7170,24 +7122,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "actually",
-        "because",
-        "final",
-        "getting",
-        "going",
-        "it",
-        "keep",
-        "not",
-        "stuff",
-        "survivors",
-        "throughout",
-        "to"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-17T09:48:30+00:00"
     },
     {
       "tokens": [
@@ -11264,7 +11198,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 09:26:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 09:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -11277,14 +11211,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b264eb9-a47\"",
-      "last_modified": "Sat, 19 Dec 2026 09:30:33 GMT"
+      "etag": "W/\"6b2655c0-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 10:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 09:31:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 10:01:21 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -11295,5 +11229,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T09:31:10.181345+00:00"
+  "updated_utc": "2026-12-19T10:01:35.031835+00:00"
 }
