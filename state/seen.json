@@ -1,5 +1,6 @@
 {
   "seen": {
+    "871974ca94005de17e65": "2026-12-19T10:00:00+00:00",
     "87d93049c0661a5d59c3": "2026-12-19T07:48:38.748000+00:00",
     "d1459d1beae73b95faf9": "2026-12-19T07:48:12.603000+00:00",
     "3cfa210589655c929b7a": "2026-12-19T07:47:48.011000+00:00",
@@ -4698,147 +4699,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "cd",
-        "in",
-        "projekt",
-        "red",
-        "review",
-        "year"
-      ],
-      "source": "YouTube: CD PROJEKT RED",
-      "first_seen_utc": "2026-12-17T10:01:55+00:00"
-    },
-    {
-      "tokens": [
-        "2kg",
-        "4090",
-        "anti",
-        "be",
-        "claiming",
-        "deformation",
-        "denies",
-        "despite",
-        "gigabyte",
-        "on",
-        "owner",
-        "pcb"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-17T10:14:53+00:00"
-    },
-    {
-      "tokens": [
-        "next",
-        "remakes",
-        "trails",
-        "two"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-17T10:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "entered",
-        "hideo",
-        "kojima",
-        "od",
-        "phase",
-        "refinement"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-17T10:16:52+00:00"
-    },
-    {
-      "tokens": [
-        "absolutely",
-        "garbage",
-        "jev",
-        "races"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T10:17:19+00:00"
-    },
-    {
-      "tokens": [
-        "jealous",
-        "someone"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T10:18:37+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "chapter",
-        "jason",
-        "lucia",
-        "my"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T10:19:22+00:00"
-    },
-    {
-      "tokens": [
-        "farm",
-        "generic",
-        "indie"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T10:21:41+00:00"
-    },
-    {
-      "tokens": [
-        "17",
-        "answer",
-        "contexto",
-        "hints"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T10:22:11+00:00"
-    },
-    {
-      "tokens": [
-        "balcony",
-        "called",
-        "come",
-        "gym",
-        "herself",
-        "join",
-        "lucia",
-        "me",
-        "off",
-        "she",
-        "threw",
-        "to"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T10:24:25+00:00"
-    },
-    {
-      "tokens": [
-        "carefully",
-        "do",
-        "drive",
-        "how",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T10:29:21+00:00"
-    },
-    {
-      "tokens": [
-        "constantly",
-        "his",
-        "jacket",
-        "jason",
-        "of",
-        "taking"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T10:30:21+00:00"
-    },
-    {
-      "tokens": [
         "1",
         "air",
         "collab",
@@ -5568,20 +5428,6 @@
       ],
       "source": "Reddit: r/GamingLeaksAndRumours",
       "first_seen_utc": "2026-12-17T12:57:50+00:00"
-    },
-    {
-      "tokens": [
-        "am",
-        "hasn",
-        "huang",
-        "jensen",
-        "nvidia",
-        "one",
-        "only",
-        "sex"
-      ],
-      "source": "Reddit: r/nvidia",
-      "first_seen_utc": "2026-12-17T10:27:42+00:00"
     },
     {
       "tokens": [
@@ -11167,22 +11013,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "02cf767289d4c9c23676",
-      "title": "🚨 EXCLUSIVE 🚨",
-      "source": "Bluesky: billbil-kun",
-      "url": "https://bsky.app/profile/billbil-kun.bsky.social/post/3n4wrhqluss2c",
-      "summary": "🚨 EXCLUSIVE 🚨\n\nMotorola Razr Flex 27\n\nFollowing our investigations, we found data that differs from recent leaks\n\nWe reveal:\n💰 Pricing in EUR, GBP, USD\n🎨 Colors & storage options\n🗒️ Full specs\n\n🔽\n🔗 www.dealabs.com/magazine/mot...\n[Link]: Motorola Razr Flex 27 : on vous dévoile son prix en France et ce que les fuites n’avaient pas révélé — Motorola Razr Flex 27 : prix en France, fiche technique, coloris et nouveautés ",
-      "published_utc": "2026-12-18T10:20:28.384000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -11198,7 +11028,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 09:58:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 10:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -11211,14 +11041,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2655c0-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 10:00:32 GMT"
+      "etag": "W/\"6b265cc8-a47\"",
+      "last_modified": "Sat, 19 Dec 2026 10:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 10:01:21 GMT"
+      "last_modified": "Sat, 19 Dec 2026 10:31:13 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -11229,5 +11059,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T10:01:35.031835+00:00"
+  "updated_utc": "2026-12-19T10:31:21.600149+00:00"
 }
