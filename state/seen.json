@@ -1,5 +1,10 @@
 {
   "seen": {
+    "817a4f3afd21cb014a54": "2026-12-19T12:23:20+00:00",
+    "3d9bed625475f8e96746": "2026-12-19T12:13:30+00:00",
+    "ae82656d25382aef7e7d": "2026-12-19T12:05:00+00:00",
+    "d5484307bf82083c7f22": "2026-12-19T12:00:00+00:00",
+    "4b12a0916fba8447b6fe": "2026-12-19T12:00:00+00:00",
     "fbcf791743c5d6d00d94": "2026-12-19T11:33:50+00:00",
     "ef2bb3edd9cbcbaf13a0": "2026-12-19T11:12:01+00:00",
     "ffa7c6a06581bdd62533": "2026-12-19T10:12:38+00:00",
@@ -4686,6 +4691,14 @@
       "sent_utc": "2026-12-19T12:01:54.197179+00:00",
       "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
       "tier": "RED"
+    },
+    {
+      "topic": "lossless-scaling-3-3-lsfg-4-0",
+      "summary": "Lossless Scaling 3.3 update brings LSFG 4.0 frame generation",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-19T12:32:13.858623+00:00",
+      "url": "https://videocardz.com/newz/lossless-scaling-3-3-introduces-lsfg-4-0-with-improved-image-quality-and-lower-latency",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4697,149 +4710,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2k",
-        "denuvo",
-        "ea",
-        "marvel",
-        "midnight",
-        "removed",
-        "squadrons",
-        "star",
-        "suns",
-        "wars"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-17T12:09:53+00:00"
-    },
-    {
-      "tokens": [
-        "but",
-        "close",
-        "door",
-        "interesting",
-        "okay",
-        "to",
-        "way"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T12:14:42+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "before",
-        "cleanest",
-        "ever",
-        "far",
-        "finished",
-        "gta",
-        "he",
-        "her",
-        "him",
-        "how",
-        "in"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T12:15:30+00:00"
-    },
-    {
-      "tokens": [
-        "help",
-        "might",
-        "need",
-        "some",
-        "they"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T12:15:46+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "persona",
-        "requirements",
-        "revival",
-        "system"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-17T12:21:58+00:00"
-    },
-    {
-      "tokens": [
-        "bro",
-        "she",
-        "wants",
-        "yeah",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T12:23:49+00:00"
-    },
-    {
-      "tokens": [
-        "12",
-        "2",
-        "aims",
-        "bring",
-        "directx",
-        "dlss",
-        "frame",
-        "mod",
-        "nvidia",
-        "reflex",
-        "to",
-        "warp"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-17T12:26:14+00:00"
-    },
-    {
-      "tokens": [
-        "city",
-        "dreamed",
-        "drives",
-        "in",
-        "late",
-        "night",
-        "vice",
-        "we"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T12:26:22+00:00"
-    },
-    {
-      "tokens": [
-        "based",
-        "filter",
-        "is",
-        "on",
-        "piss",
-        "weather"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T12:28:54+00:00"
-    },
-    {
-      "tokens": [
-        "ending",
-        "kinda",
-        "spoiler"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T12:30:07+00:00"
-    },
-    {
-      "tokens": [
-        "bunny",
-        "garden",
-        "mahjong",
-        "night"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T12:05:28+00:00"
-    },
     {
       "tokens": [
         "any",
@@ -9564,9 +9434,80 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-19T11:33:50+00:00"
+    },
+    {
+      "tokens": [
+        "21st",
+        "27th",
+        "9",
+        "guide",
+        "next",
+        "plus",
+        "ps",
+        "week"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-19T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "again",
+        "an",
+        "in",
+        "is",
+        "movie",
+        "once",
+        "outlast",
+        "works"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-19T12:05:00+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "3",
+        "4",
+        "image",
+        "improved",
+        "introduces",
+        "latency",
+        "lossless",
+        "lower",
+        "lsfg",
+        "quality",
+        "scaling"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-19T12:13:30+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "lossless-scaling-3-3-lsfg-4-0",
+      "title": "Lossless Scaling 3.3 получил модель LSFG 4.0 с меньшей задержкой и чистым UI",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/lossless-scaling-3-3-introduces-lsfg-4-0-with-improved-image-quality-and-lower-latency",
+      "summary": "Обновление 3.3 добавляет модель LSFG 4.0, которая снижает артефакты, уменьшает шлейфы (ghosting) и улучшает обработку интерфейса и резких движений камеры. Генерация первого кадра требует на 60% больше GPU, чем LSFG 3.1, но на режимах 3X–4X и выше затраты выравниваются или становятся ниже. На Windows 11 24H2 по умолчанию теперь используется WGC с Queue Target 0.",
+      "published_utc": "2026-12-19T12:32:13.858623+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Факты подтверждены релизным патчноутом из VideoCardz"
+    },
+    {
+      "id": "ae82656d25382aef7e7d",
+      "title": "An Outlast movie is once again in the works",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
+      "summary": "An Outlast movie is in the works with JT Petty, who wrote the games, writing the script.\nRead more",
+      "published_utc": "2026-12-19T12:05:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "rgg-studio-boss-like-a-dragon-female-fanbase-controversy",
       "title": "Глава RGG Studio заявил, что уход фанаток Like a Dragon его не пугает",
@@ -9579,6 +9520,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Eurogamer, Kotaku, IGN, GamesRadar+)"
+    },
+    {
+      "id": "4b12a0916fba8447b6fe",
+      "title": "Guide: These 9+ PS5 & PS Plus Games Are Coming Out Next Week (21st-27th December)",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-next-week-21st-27th-december",
+      "summary": "DungeonBox! Merge Match March! Creature Kitchen!\nNext week is the final week before Xmas, so you’d expect the PS Store to take a break. And it is – kinda.\nThere are a few new titles making their way out, but the highlight is probably the remaining PS Plus Extra additions for subscribers in the UK, USA, and Japan.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-19T12:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "ef2bb3edd9cbcbaf13a0",
@@ -10496,31 +10449,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ninja-blade-unofficial-pc-port-path-tracing",
-      "title": "Забытый экшен Ninja Blade от FromSoftware получил неофициальный ПК-порт с патч-трейсингом",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/fromsoftwares-ninja-blade-gets-unofficial-pc-port-with-path-tracing/",
-      "summary": "Экшен Ninja Blade 2009 года от FromSoftware, пропавший из продажи в 2022 году, обзавелся неофициальным ПК-портом. Главной особенностью фанатской версии стала поддержка рендеринга с реальным трассировщиком путей (Path Tracing).",
-      "published_utc": "2026-12-18T12:31:51.781809+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: DSOGaming"
-    },
-    {
-      "id": "steam-offline-mode-update",
-      "title": "Valve обновила Steam: теперь перейти в офлайн-режим можно без предварительного интернета",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/steam-no-longer-requires-gamers-to-go-online-before-going-offline",
-      "summary": "Valve выпустила обновление для клиента Steam, убравшее абсурдное ограничение. Теперь пользователи Steam Deck и Big Picture могут вручную включить офлайн-режим, даже если уже потеряли соединение с сетью. Также локально теперь кэшируются иконки достижений, аватарки и лента активности.",
-      "published_utc": "2026-12-18T12:31:51.781809+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -10536,7 +10464,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 11:58:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 12:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -10549,23 +10477,23 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2671e0-a47\"",
-      "last_modified": "Sat, 19 Dec 2026 12:00:32 GMT"
+      "etag": "W/\"6b2678e9-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 12:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Sat, 19 Dec 2026 11:33:50 GMT"
+      "last_modified": "Sat, 19 Dec 2026 12:05:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 12:00:09 GMT"
+      "last_modified": "Sat, 19 Dec 2026 12:30:48 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
       "last_modified": "Fri, 18 Dec 2026 15:20:21 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
-      "last_modified": "Fri, 18 Dec 2026 15:12:30 GMT"
+      "last_modified": "Sat, 19 Dec 2026 12:23:20 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T12:01:54.724801+00:00"
+  "updated_utc": "2026-12-19T12:32:14.313847+00:00"
 }
