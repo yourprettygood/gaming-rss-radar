@@ -1,6 +1,8 @@
 {
   "seen": {
+    "a704efe5eacd15cbb362": "2026-12-19T16:17:57.285000+00:00",
     "8fe7237a95796522dafa": "2026-12-19T16:00:29+00:00",
+    "510e9a715ef4e6eb9719": "2026-12-19T16:00:00+00:00",
     "9a78c124ae498cf64b6d": "2026-12-19T15:20:50+00:00",
     "4f6674e40881fa7b8692": "2026-12-19T15:16:57+00:00",
     "9accfd4ebdbddb468486": "2026-12-19T15:11:06+00:00",
@@ -3882,42 +3884,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-vs-matrix-awakens-digital-foundry",
-      "summary": "Digital Foundry compares GTA 6 to Matrix Awakens demo",
-      "source": "YouTube: Digital Foundry",
-      "sent_utc": "2026-12-16T16:01:56.421663+00:00"
-    },
-    {
-      "topic": "intel-core-ultra-4000-nova-lake-s-leak",
-      "summary": "Intel Nova Lake-S Core Ultra 4000 specs leaked",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-16T16:01:56.421663+00:00"
-    },
-    {
-      "topic": "squadron-42-release-date-announced",
-      "summary": "Squadron 42 release date confirmed for 2027",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-16T16:31:39.983077+00:00"
-    },
-    {
-      "topic": "nvidia-chips-theft-recovery",
-      "summary": "Полиция нашла украденные чипы NVIDIA на 200 миллионов долларов",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-16T16:31:39.983077+00:00"
-    },
-    {
-      "topic": "gta-6-avenged-sevenfold-missing-content",
-      "summary": "Avenged Sevenfold paid for GTA VI but missing",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-16T16:31:39.983077+00:00"
-    },
-    {
-      "topic": "detroit-become-human-20m-sales",
-      "summary": "Detroit: Become Human hits 20 million sales",
-      "source": "Bluesky: Shinobi602",
-      "sent_utc": "2026-12-16T16:31:39.983077+00:00"
-    },
-    {
       "topic": "clair-obscur-paris-concert-sells-out",
       "summary": "Clair Obscur Expedition 33 Paris concert sells out 80000 tickets in 2 days",
       "source": "Insider Gaming",
@@ -4677,153 +4643,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "22",
-        "500",
-        "960m",
-        "ai",
-        "amd",
-        "apu",
-        "core",
-        "graphics",
-        "medusa",
-        "point",
-        "radeon",
-        "ryzen"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-17T16:04:44+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "6",
-        "best",
-        "breaks",
-        "gta",
-        "in",
-        "record",
-        "seller",
-        "us"
-      ],
-      "source": "Reddit: r/NintendoSwitch2",
-      "first_seen_utc": "2026-12-17T16:13:56+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "candy",
-        "fish",
-        "fishing",
-        "gta",
-        "location",
-        "lure",
-        "secret"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-17T16:14:19+00:00"
-    },
-    {
-      "tokens": [
-        "available",
-        "crusaders",
-        "date",
-        "demo",
-        "sets",
-        "toxic"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T16:14:33+00:00"
-    },
-    {
-      "tokens": [
-        "creme",
-        "in",
-        "jd",
-        "lpl",
-        "sign",
-        "tarzan"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T16:20:34+00:00"
-    },
-    {
-      "tokens": [
-        "counter",
-        "furia",
-        "major",
-        "most",
-        "of",
-        "one",
-        "opinion",
-        "pgl",
-        "romantic",
-        "singapore",
-        "strike",
-        "triumph"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T16:22:20+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "auto",
-        "best",
-        "cheat",
-        "cheats",
-        "codes",
-        "grand",
-        "gta",
-        "theft"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T16:25:14+00:00"
-    },
-    {
-      "tokens": [
-        "fortnite",
-        "free",
-        "guide",
-        "how",
-        "presents",
-        "skins",
-        "snaffle",
-        "tanker",
-        "to",
-        "winterfest"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-17T16:27:35+00:00"
-    },
-    {
-      "tokens": [
-        "17th",
-        "20",
-        "arrive",
-        "eshop",
-        "on",
-        "week"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-17T16:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "192gb",
-        "ai",
-        "an",
-        "console",
-        "of",
-        "ram",
-        "steamos",
-        "turned",
-        "workstation"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-17T16:30:39+00:00"
-    },
-    {
-      "tokens": [
         "amazon",
         "customer",
         "free",
@@ -5009,21 +4828,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "be",
-        "capcom",
-        "collection",
-        "legends",
-        "man",
-        "mega",
-        "might",
-        "on",
-        "working"
-      ],
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "first_seen_utc": "2026-12-17T16:18:19+00:00"
     },
     {
       "tokens": [
@@ -8232,17 +8036,6 @@
     },
     {
       "tokens": [
-        "demo",
-        "heaven",
-        "prologue",
-        "stranger",
-        "than"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-17T16:15:32+00:00"
-    },
-    {
-      "tokens": [
         "ferrari",
         "hot",
         "infinite",
@@ -8270,9 +8063,57 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-19T16:00:29+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "blast",
+        "boss",
+        "demo",
+        "heaven",
+        "is",
+        "on",
+        "put",
+        "rgg",
+        "roasted",
+        "stranger",
+        "studio"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-18T18:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "apology",
+        "chronicles",
+        "feature",
+        "public",
+        "rex",
+        "to",
+        "xenoblade"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-19T16:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "a704efe5eacd15cbb362",
+      "title": "Baby 🔥🥘",
+      "source": "Bluesky: Shinobi602",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4zvvvdnsc2t",
+      "summary": "Baby 🔥🥘\n[Bluesky engagement: 22 likes, 0 reposts, 4 replies]",
+      "published_utc": "2026-12-19T16:17:57.285000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 22,
+        "reposts": 0,
+        "replies": 4
+      }
+    },
     {
       "id": "amd-radeon-rx-9070-xt-dlss-ray-reconstruction-performance-drop",
       "title": "Radeon RX 9070 XT теряет до 49% FPS при использовании DLSS Ray Reconstruction",
@@ -8285,6 +8126,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Проверено по обзору Hardware Unboxed и VideoCardz: падение до 49% в 4K, рост времени рендеринга на 9 мс."
+    },
+    {
+      "id": "510e9a715ef4e6eb9719",
+      "title": "Feature: A Public Apology To Rex From Xenoblade Chronicles 2",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2",
+      "summary": "He showed me a thing or three.\nIf you’ve played Xenoblade Chronicles 2 , you probably remember its most famous scene. During a crucial moment in Chapter 7, Nia opens up to Rex, revealing herself to be a Flesh Eater, and professes her love for her friend. Rex is the person who helped Nia accept herself and gave her life purpose, meaning.\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-19T16:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "4f6674e40881fa7b8692",
@@ -9036,83 +8889,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "c3f37688295decc3eac2",
-      "title": "MAXSUN to launch Intel Z990 Mini-ITX motherboard with MCIO connector",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/maxsun-to-launch-intel-z990-mini-itx-motherboard-with-mcio-connector",
-      "summary": "MAXSUN prepares seven motherboards for Intel Nova Lake-S MAXSUN has registered seven motherboards based on Intel's upcoming Z990 chipset with the Eurasian Economic Commission (EEC). The list includes a Mini-ITX...\nKeep on reading: MAXSUN to launch Intel Z990 Mini-ITX motherboard with MCIO connector",
-      "published_utc": "2026-12-18T16:19:42+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "13c05b57794c04582aee",
-      "title": "How Good Is Walmart’s $199 Windows 11 Laptop?",
-      "source": "YouTube: The Game Awards",
-      "url": "https://www.youtube.com/watch?v=g9uG5tup1bY",
-      "summary": "I picked up a brand-new 16-inch HP OmniBook 3 at my local Walmart for $199. I wanted to see how it handled web browsing and 4K YouTube playback. Then I fired up Dolphin to see if this thing could run GameCube games at 720p.\n$199 HP OmniBook 3 at Walmart (affiliate link)\nCheck the storage before you buy. Walmart lists 128GB online. The one I picked up in-store came with a 256GB M.2 SSD.\nFollow Me On Twitter:\nFollow Me",
-      "published_utc": "2026-12-18T16:19:28+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "b4bfc2fd0186c5e75616",
-      "title": "UnhobbleX Adds Multithreading CPU Support to Several PhysX Games",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/unhobblex-brings-cpu-multithreading-to-a-lot-of-physx-games/",
-      "summary": "Earlier this month, we informed you about a mod that brought multithreading support to Mirror’s Edge PhysX effects. And now, modder ‘villevu‘ has released a tool that aims to fix the exact same thing in some other games, including the Batman: Arkham games. So, let’s take a closer look at it. For those who did … Continue reading UnhobbleX Adds Multithreading CPU Support to Several PhysX Games →",
-      "published_utc": "2026-12-18T16:19:20+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "b93d265724b3182837d2",
-      "title": "3D Metroidvania Moonblade: The Goddess of the Abyss announced for PC www.gematsu.com/2026/12/3d-m...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4xenov5ls2i",
-      "summary": "3D Metroidvania Moonblade: The Goddess of the Abyss announced for PC www.gematsu.com/2026/12/3d-m...\n[Bluesky engagement: 8 likes, 2 reposts, 0 replies]",
-      "published_utc": "2026-12-18T16:03:49.010000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 8,
-        "reposts": 2,
-        "replies": 0
-      }
-    },
-    {
-      "id": "2ab5e211d1a1b4265398",
-      "title": "3D Metroidvania Moonblade: The Goddess of the Abyss announced for PC",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/3d-metroidvania-moonblade-the-goddess-of-the-abyss-announced-for-pc",
-      "summary": "alchymic, a team of four developers based in Mexico City, the United States, and Tokyo…\nSource",
-      "published_utc": "2026-12-18T16:03:29+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "zelda-movie-first-trailer-nintendo-direct-december",
-      "title": "Первый взгляд на фильм по Zelda: Nintendo анонсировала специальный Direct",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
-      "summary": "Nintendo проведет тематический Direct 22 декабря в 20:00 по МСК, где покажут дебютный трейлер лайв-экшн фильма по The Legend of Zelda. Режиссером картины выступает Уэс Болл, съемки которой уже завершились в Новой Зеландии. Премьера фильма запланирована на 30 апреля 2027 года, при этом в трансляции не будет никакой информации об играх.",
-      "published_utc": "2026-12-18T16:02:30.084311+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "⚠️ Слух (1 источник)"
     }
   ],
   "feed_cache": {
@@ -9128,7 +8904,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 15:56:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 16:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -9141,14 +8917,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b26aa20-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 16:00:32 GMT"
+      "etag": "W/\"6b26b128-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 16:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 15:20:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 15:57:12 GMT"
+      "last_modified": "Sat, 19 Dec 2026 16:28:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -9159,5 +8935,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T16:01:31.588197+00:00"
+  "updated_utc": "2026-12-19T16:31:46.453273+00:00"
 }
