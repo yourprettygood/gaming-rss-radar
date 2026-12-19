@@ -4710,154 +4710,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "0",
-        "0c",
-        "1",
-        "2",
-        "exile",
-        "of",
-        "patch",
-        "path",
-        "released"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-17T08:03:25+00:00"
-    },
-    {
-      "tokens": [
-        "02",
-        "07",
-        "2",
-        "crimson",
-        "desert",
-        "enhanced",
-        "patch",
-        "released"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-17T08:09:22+00:00"
-    },
-    {
-      "tokens": [
-        "anymore",
-        "at",
-        "bros",
-        "don",
-        "even",
-        "know",
-        "point",
-        "scooter",
-        "tell",
-        "to",
-        "what"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T08:11:32+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "can",
-        "chapter",
-        "in",
-        "make",
-        "sleep",
-        "them",
-        "together"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T08:13:11+00:00"
-    },
-    {
-      "tokens": [
-        "like",
-        "of",
-        "psa",
-        "sanchez",
-        "who",
-        "you"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T08:15:33+00:00"
-    },
-    {
-      "tokens": [
-        "me",
-        "ryde"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T08:16:12+00:00"
-    },
-    {
-      "tokens": [
-        "couple",
-        "hottest",
-        "in",
-        "leonida",
-        "oc"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T08:19:32+00:00"
-    },
-    {
-      "tokens": [
-        "7n",
-        "finally",
-        "is",
-        "laptops",
-        "legion",
-        "lenovo",
-        "nvidia",
-        "pictured",
-        "rtx",
-        "spark",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-17T08:20:36+00:00"
-    },
-    {
-      "tokens": [
-        "256",
-        "hours",
-        "in",
-        "platinumed"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T08:22:27+00:00"
-    },
-    {
-      "tokens": [
-        "beat",
-        "can",
-        "dance",
-        "master",
-        "of",
-        "who"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T08:29:38+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "2",
-        "bo",
-        "dor",
-        "frame",
-        "in",
-        "int",
-        "par",
-        "quelqu",
-        "ress",
-        "serait",
-        "tier"
-      ],
-      "source": "Reddit: r/pcmasterrace",
-      "first_seen_utc": "2026-12-17T08:30:13+00:00"
-    },
-    {
-      "tokens": [
         "is",
         "necessary",
         "officer",
@@ -5258,19 +5110,6 @@
       ],
       "source": "Reddit: r/GTA6",
       "first_seen_utc": "2026-12-17T10:30:21+00:00"
-    },
-    {
-      "tokens": [
-        "curious",
-        "date",
-        "just",
-        "nobody",
-        "sq42",
-        "talks",
-        "why"
-      ],
-      "source": "Reddit: r/pcmasterrace",
-      "first_seen_utc": "2026-12-17T08:30:11+00:00"
     },
     {
       "tokens": [
@@ -10633,6 +10472,24 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-19T07:00:07+00:00"
+    },
+    {
+      "tokens": [
+        "000",
+        "02",
+        "07",
+        "1",
+        "17",
+        "2",
+        "826",
+        "as",
+        "crimson",
+        "desert",
+        "on",
+        "patch"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-17T11:23:41+00:00"
     }
   ],
   "brief_pool": [
@@ -11674,7 +11531,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 07:58:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 08:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Sat, 19 Dec 2026 07:48:45 GMT"
@@ -11687,14 +11544,14 @@
       "etag": "W/\"16ad04dac8e4013e95a64e8f774ee65b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2639a1-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 08:00:33 GMT"
+      "etag": "W/\"6b2640a9-a48\"",
+      "last_modified": "Sat, 19 Dec 2026 08:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 08:01:04 GMT"
+      "last_modified": "Sat, 19 Dec 2026 08:25:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -11705,5 +11562,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T08:01:47.360822+00:00"
+  "updated_utc": "2026-12-19T08:31:08.321332+00:00"
 }
