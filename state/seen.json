@@ -4702,130 +4702,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "19th",
-        "8",
-        "blog",
-        "contains",
-        "cutscene",
-        "diary",
-        "genesis",
-        "mistuda",
-        "of",
-        "on",
-        "post",
-        "pro"
-      ],
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "first_seen_utc": "2026-12-17T04:49:57+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "chapter",
-        "dream",
-        "sequence"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T04:53:46+00:00"
-    },
-    {
-      "tokens": [
-        "feel",
-        "im",
-        "like",
-        "on",
-        "stuck",
-        "violent"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T04:53:59+00:00"
-    },
-    {
-      "tokens": [
-        "accidentally",
-        "but",
-        "dancing",
-        "him",
-        "jason",
-        "slapped"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T04:55:02+00:00"
-    },
-    {
-      "tokens": [
-        "cops",
-        "find",
-        "in",
-        "me",
-        "surely",
-        "wont"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T04:55:50+00:00"
-    },
-    {
-      "tokens": [
-        "biggest",
-        "capacity",
-        "stash",
-        "vehicle",
-        "what"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T04:55:51+00:00"
-    },
-    {
-      "tokens": [
-        "actual",
-        "god",
-        "my",
-        "torture"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T04:56:48+00:00"
-    },
-    {
-      "tokens": [
-        "chicken",
-        "down",
-        "putting",
-        "stop",
-        "toilet"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T04:58:40+00:00"
-    },
-    {
-      "tokens": [
-        "at",
-        "changes",
-        "dark",
-        "how",
-        "looks",
-        "night",
-        "sky",
-        "weather"
-      ],
-      "source": "Reddit: r/GTA6",
-      "first_seen_utc": "2026-12-17T04:59:40+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "beyond",
-        "heroes",
-        "horizon",
-        "ii",
-        "legend",
-        "of",
-        "trails"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-17T05:00:11+00:00"
-    },
-    {
-      "tokens": [
         "3rd",
         "heroes",
         "in",
@@ -5191,16 +5067,6 @@
       ],
       "source": "Reddit: r/Games",
       "first_seen_utc": "2026-12-17T07:22:43+00:00"
-    },
-    {
-      "tokens": [
-        "2008",
-        "in",
-        "lan",
-        "party"
-      ],
-      "source": "Reddit: r/pcmasterrace",
-      "first_seen_utc": "2026-12-17T04:31:49+00:00"
     },
     {
       "tokens": [
@@ -12121,7 +11987,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 04:28:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 04:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"917a3c3d740c246b8f6d8704efc90958\"",
@@ -12135,14 +12001,14 @@
       "etag": "W/\"3c6a6744a2310c113bccf3dfcfc827e1\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b260868-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 04:30:32 GMT"
+      "etag": "W/\"6b260f70-a47\"",
+      "last_modified": "Sat, 19 Dec 2026 05:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Fri, 18 Dec 2026 20:01:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 04:30:54 GMT"
+      "last_modified": "Sat, 19 Dec 2026 04:59:12 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -12153,5 +12019,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-18T18:31:00.302232+00:00",
-  "updated_utc": "2026-12-19T04:31:06.702378+00:00"
+  "updated_utc": "2026-12-19T05:01:23.520088+00:00"
 }
