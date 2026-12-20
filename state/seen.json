@@ -1,5 +1,7 @@
 {
   "seen": {
+    "f9f404e55cca047866a9": "2026-12-20T15:59:12+00:00",
+    "7230fd47df2246e3c7ef": "2026-12-20T15:34:29+00:00",
     "cb8bbd2c6e2d5ca00408": "2026-12-20T15:22:40+00:00",
     "45ebbc3e13d4f071196c": "2026-12-20T15:15:00+00:00",
     "db46dfa25322d4daa95a": "2026-12-20T15:05:53+00:00",
@@ -3926,30 +3928,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "witcher-4-devs-on-gta-6-innovation",
-      "summary": "Witcher 4 developers discuss GTA VI and innovation",
-      "source": "Bluesky: Jason Schreier",
-      "sent_utc": "2026-12-17T15:32:19.161250+00:00",
-      "url": "https://bsky.app/profile/jasonschreier.bsky.social/post/3n4ur4ohqms25",
-      "tier": "HOT"
-    },
-    {
-      "topic": "amd-ces-2027-teaser-not-rdna-5",
-      "summary": "AMD на CES 2027: RDNA 5 не будет, зато готовят апгрейд апскейлинга",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-17T15:32:19.161250+00:00",
-      "url": "https://videocardz.com/newz/amd-ces-2027-gaming-teaser-is-not-about-rdna-5-according-to-leaker",
-      "tier": "HOT"
-    },
-    {
-      "topic": "windows-11-secure-boot-block-update",
-      "summary": "Microsoft to block Windows 11 updates without Secure Boot cert",
-      "source": "Reddit: r/pcmasterrace",
-      "sent_utc": "2026-12-17T15:32:19.161250+00:00",
-      "url": "https://www.reddit.com/r/pcmasterrace/comments/1yn4sho/microsoft_confirms_itll_block_future_windows_11/",
-      "tier": "HOT"
-    },
-    {
       "topic": "stalker-shadow-of-chernobyl-path-tracing-mod",
       "summary": "S.T.A.L.K.E.R. Shadow of Chernobyl gets Path Tracing mod",
       "source": "DSOGaming",
@@ -4399,24 +4377,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "courtesy",
-        "dedicated",
-        "direct",
-        "finally",
-        "getting",
-        "legend",
-        "next",
-        "of",
-        "re",
-        "we",
-        "week",
-        "zelda"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-18T15:56:50+00:00"
-    },
     {
       "tokens": [
         "3d",
@@ -6099,9 +6059,61 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-20T15:22:40+00:00"
+    },
+    {
+      "tokens": [
+        "anthem",
+        "championship",
+        "m8",
+        "matches",
+        "opening",
+        "world"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-20T15:34:29+00:00"
+    },
+    {
+      "tokens": [
+        "3d",
+        "aims",
+        "favourite",
+        "in",
+        "let",
+        "mesen3d",
+        "play",
+        "snes",
+        "to",
+        "you"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-20T15:59:12+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "f9f404e55cca047866a9",
+      "title": "Mesen3D Aims to Let You Play Your Favourite SNES Games in Full 3D",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/mesen3d-aims-to-let-you-play-your-favourite-snes-games-in-full-3d/",
+      "summary": "Remember 3dSen? The emulator that let you play your favourite NES games in 3D? Well, as I said back then, it would have been awesome if we had gotten a similar emulator for SNES. And that’s precisely what we might get with Mesen3D. Mesen3D aims to run standard ROMs and apply a 3D graphics pack … Continue reading Mesen3D Aims to Let You Play Your Favourite SNES Games in Full 3D →",
+      "published_utc": "2026-12-20T15:59:12+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "7230fd47df2246e3c7ef",
+      "title": "M8 World Championship Opening Matches and Anthem Revealed",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/m8-world-championship-opening-matches-and-anthem-revealed/",
+      "summary": "The opening matches for the M8 World Championship have been revealed alongside the title and artist of the event's anthem.",
+      "published_utc": "2026-12-20T15:34:29+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "cb8bbd2c6e2d5ca00408",
       "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
@@ -6608,31 +6620,6 @@
         "reposts": 0,
         "replies": 4
       }
-    },
-    {
-      "id": "amd-radeon-rx-9070-xt-dlss-ray-reconstruction-performance-drop",
-      "title": "Radeon RX 9070 XT теряет до 49% FPS при использовании DLSS Ray Reconstruction",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/amd-radeon-rx-9070-xt-runs-dlss-ray-reconstruction-but-loses-up-to-half-its-performance-review-shows",
-      "summary": "Канал Hardware Unboxed протестировал мод NeuralHub, позволяющий запускать NVIDIA DLSS Ray Reconstruction на видеокарте Radeon RX 9070 XT с помощью подмены GPU. В играх вроде Phantom Blade Zero падение производительности в 4K достигало 49% (с 72 до 37 FPS), в Cyberpunk 2077 результат составил 39 FPS, а в Crimson Desert — 33 FPS. Кроме того, включение чужого денойзера добавляет около 9 мс к времени рендеринга на Radeon",
-      "published_utc": "2026-12-19T16:01:31.189197+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Проверено по обзору Hardware Unboxed и VideoCardz: падение до 49% в 4K, рост времени рендеринга на 9 мс."
-    },
-    {
-      "id": "510e9a715ef4e6eb9719",
-      "title": "Feature: A Public Apology To Rex From Xenoblade Chronicles 2",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2",
-      "summary": "He showed me a thing or three.\nIf you’ve played Xenoblade Chronicles 2 , you probably remember its most famous scene. During a crucial moment in Chapter 7, Nia opens up to Rex, revealing herself to be a Flesh Eater, and professes her love for her friend. Rex is the person who helped Nia accept herself and gave her life purpose, meaning.\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-19T16:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6648,28 +6635,28 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 15:28:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 16:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
       "last_modified": "Sun, 20 Dec 2026 07:27:19 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"719d861ff1fb3bcd08f19eecb3dc3d9a\"",
-      "last_modified": "Sun, 20 Dec 2026 15:05:54 GMT"
+      "etag": "W/\"7b36bb04a65853a151a072da6c3765d9\"",
+      "last_modified": "Sun, 20 Dec 2026 15:34:30 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"ba61e5bb3b97f2a1ff7a8006fa8242bc\""
+      "etag": "W/\"c34da6107bfd797d265e14c7ef284f06\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b27f498-a48\"",
-      "last_modified": "Sun, 20 Dec 2026 15:30:32 GMT"
+      "etag": "W/\"6b27fba0-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 16:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 15:22:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 15:30:54 GMT"
+      "last_modified": "Sun, 20 Dec 2026 16:01:18 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -6680,5 +6667,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T15:31:33.080787+00:00"
+  "updated_utc": "2026-12-20T16:02:04.292582+00:00"
 }
