@@ -1,5 +1,7 @@
 {
   "seen": {
+    "edb988c2590e869a5cfd": "2026-12-20T14:18:08+00:00",
+    "2fdac48951a5a815ac60": "2026-12-20T14:00:00+00:00",
     "ef8b842cfedbf851fd85": "2026-12-20T13:56:10+00:00",
     "0ca8644b211d9a85e5e0": "2026-12-20T13:30:00+00:00",
     "74f711330ccd32792f23": "2026-12-20T12:31:00+00:00",
@@ -4425,51 +4427,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "25th",
-        "anniversary",
-        "fantasy",
-        "final",
-        "interview"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-18T14:01:40+00:00"
-    },
-    {
-      "tokens": [
-        "007",
-        "development",
-        "in",
-        "light"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-18T14:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "007",
-        "getting",
-        "is",
-        "light"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-18T14:20:15+00:00"
-    },
-    {
-      "tokens": [
-        "1010",
-        "6",
-        "gta",
-        "locations",
-        "mission",
-        "mural",
-        "secret",
-        "walkthrough"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-18T14:29:45+00:00"
-    },
-    {
-      "tokens": [
         "296",
         "8gb",
         "9050",
@@ -4939,39 +4896,6 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-18T18:00:27+00:00"
-    },
-    {
-      "tokens": [
-        "12",
-        "22",
-        "com",
-        "direct",
-        "gematsu",
-        "legend",
-        "movie",
-        "of",
-        "www",
-        "zelda"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-18T14:07:39.768000+00:00"
-    },
-    {
-      "tokens": [
-        "be",
-        "broadcast",
-        "direct",
-        "focused",
-        "legend",
-        "movie",
-        "next",
-        "of",
-        "on",
-        "week",
-        "zelda"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-18T14:10:14+00:00"
     },
     {
       "tokens": [
@@ -6325,9 +6249,64 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-20T13:56:10+00:00"
+    },
+    {
+      "tokens": [
+        "007",
+        "at",
+        "development",
+        "in",
+        "interactive",
+        "io",
+        "is",
+        "light"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-18T14:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "50",
+        "america",
+        "eshop",
+        "guide",
+        "holidays",
+        "north",
+        "pick",
+        "to",
+        "under",
+        "up"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-20T14:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "edb988c2590e869a5cfd",
+      "title": "God of War Laufey Collector Box Pre-Orders Cancelled as Sony Prepares “Enhanced Shopping Experience”",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/god-of-war-laufey-collector-box-pre-orders-cancelled",
+      "summary": "If you have pre-ordered the God of War Laufey Collector Box, keep an eye on your email, as Sony has started cancelling orders and issuing refunds to customers.\nThe cancellation is surprising given that the Collector Box was already available for pre-order, and Sony’s decision to refund customers makes it even more unusual.\nSo, why is the company suddenly cancelling these purchases?\nRELATED\nSony Uses Cigarette Smoke t",
+      "published_utc": "2026-12-20T14:18:08+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "2fdac48951a5a815ac60",
+      "title": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/guides/here-are-50plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america",
+      "summary": "Discounted until 2027.\nAs you (hopefully) put your feet up and relax over the holidays, we'd wager you'll be playing a video game or two - possibly one gifted by Santa or a beloved member of the family.\nThese could take the form of an actual physical cart, but it's equally likely that Granny got you a gift card. If it's the latter, you may find yourself with an awkward amount of leftover credit and nothing obvious to",
+      "published_utc": "2026-12-20T14:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ef8b842cfedbf851fd85",
       "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
@@ -6823,18 +6802,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "7ab71bb69a3a84fe793d",
-      "title": "AOMedia releases open-source SVT-AV2 video encoder",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/aomedia-releases-open-source-svt-av2-video-encoder",
-      "summary": "AV2 gets a faster CPU-based encoder The Alliance for Open Media (AOMedia) has made the SVT-AV2 source code publicly available on GitHub. The project includes an encoder library and a...\nKeep on reading: AOMedia releases open-source SVT-AV2 video encoder",
-      "published_utc": "2026-12-19T14:06:42+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6850,7 +6817,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 13:56:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 14:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -6864,14 +6831,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b27df81-a48\"",
-      "last_modified": "Sun, 20 Dec 2026 14:00:33 GMT"
+      "etag": "W/\"6b27e688-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 14:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 13:56:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 14:01:11 GMT"
+      "last_modified": "Sun, 20 Dec 2026 14:28:00 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -6882,5 +6849,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T14:01:29.515829+00:00"
+  "updated_utc": "2026-12-20T14:31:29.218535+00:00"
 }
