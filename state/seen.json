@@ -1,5 +1,6 @@
 {
   "seen": {
+    "65327a3926a4668be64a": "2026-12-20T19:19:15+00:00",
     "aa6ae4275b6e55247858": "2026-12-20T18:41:39+00:00",
     "f5ac5bdfe0c13ea5f1c6": "2026-12-20T17:51:05+00:00",
     "b86149e3467f874da03e": "2026-12-20T17:30:39+00:00",
@@ -4267,29 +4268,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "developer",
-        "drops",
-        "party",
-        "shadow",
-        "survivors",
-        "vampire"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T19:18:48+00:00"
-    },
-    {
-      "tokens": [
-        "favorite",
-        "moments",
-        "of",
-        "on",
-        "week"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-18T19:28:47+00:00"
-    },
-    {
-      "tokens": [
         "555",
         "cheer",
         "episode",
@@ -5710,9 +5688,33 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-20T18:41:39+00:00"
+    },
+    {
+      "tokens": [
+        "esports",
+        "major",
+        "overhaul",
+        "rainbow",
+        "receives",
+        "six"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-20T19:19:15+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "65327a3926a4668be64a",
+      "title": "Rainbow Six Esports Receives Major Overhaul for 2027",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/rainbow-six-esports-major-changes/",
+      "summary": "Ubisoft has unveiled major changes coming to the Rainbow Six Siege esports landscape, starting as soon as May 2027.",
+      "published_utc": "2026-12-20T19:19:15+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "aa6ae4275b6e55247858",
       "title": "NYT Connections Hints Today (#1289)—Answers for Monday, December 21",
@@ -6231,28 +6233,28 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 19:14:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 19:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
       "last_modified": "Sun, 20 Dec 2026 07:27:19 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"651b5910b0e396376156022d2eab79cf\"",
-      "last_modified": "Sun, 20 Dec 2026 18:41:41 GMT"
+      "etag": "W/\"5563655387524443087276a6b4d8d8a6\"",
+      "last_modified": "Sun, 20 Dec 2026 19:19:17 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"cad173166fb70fea29931ac7849f1e39\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b282954-a48\"",
-      "last_modified": "Sun, 20 Dec 2026 19:15:32 GMT"
+      "etag": "W/\"6b282cd8-a48\"",
+      "last_modified": "Sun, 20 Dec 2026 19:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 19:16:19 GMT"
+      "last_modified": "Sun, 20 Dec 2026 19:30:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6263,5 +6265,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-20T19:16:32.169207+00:00"
+  "updated_utc": "2026-12-20T19:31:12.577645+00:00"
 }
