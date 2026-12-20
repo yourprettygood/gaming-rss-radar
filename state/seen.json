@@ -4543,38 +4543,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "acceleration",
-        "adds",
-        "can",
-        "cpu",
-        "gpu",
-        "mod",
-        "multithreaded",
-        "nvidia",
-        "outperform",
-        "physx",
-        "support"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-18T09:11:17+00:00"
-    },
-    {
-      "tokens": [
-        "20",
-        "205m",
-        "attracts",
-        "figures",
-        "global",
-        "last",
-        "livestreams",
-        "up",
-        "year"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-18T09:22:40+00:00"
-    },
-    {
-      "tokens": [
         "aggressively",
         "as",
         "ceo",
@@ -5954,21 +5922,6 @@
     },
     {
       "tokens": [
-        "1",
-        "3",
-        "notes",
-        "patch",
-        "reloaded",
-        "sin",
-        "to",
-        "updated",
-        "version"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-18T09:30:00+00:00"
-    },
-    {
-      "tokens": [
         "25",
         "league",
         "rocket",
@@ -7309,18 +7262,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "742691222493dc556820",
-      "title": "Googlebooks gain Linux app support, but Steam fails to launch",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/googlebooks-gain-linux-app-support-but-steam-fails-to-launch",
-      "summary": "Google's Android-powered laptops can now run desktop Linux applications Google has released a preview of Apps Lab for Googlebook OS. The new feature allows users to install desktop Linux applications...\nKeep on reading: Googlebooks gain Linux app support, but Steam fails to launch",
-      "published_utc": "2026-12-19T09:21:13+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7336,7 +7277,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 09:00:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 09:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -7350,14 +7291,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b279930-a46\"",
-      "last_modified": "Sun, 20 Dec 2026 09:00:32 GMT"
+      "etag": "W/\"6b27a039-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 09:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 09:00:59 GMT"
+      "last_modified": "Sun, 20 Dec 2026 09:30:21 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7368,5 +7309,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T09:01:11.816870+00:00"
+  "updated_utc": "2026-12-20T09:31:07.572345+00:00"
 }
