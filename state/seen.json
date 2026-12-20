@@ -1,8 +1,11 @@
 {
   "seen": {
+    "d5bbcaf747837b755b26": "2026-12-20T14:34:39+00:00",
+    "08a266bf02d09d39c99d": "2026-12-20T14:32:14+00:00",
     "edb988c2590e869a5cfd": "2026-12-20T14:18:08+00:00",
     "2fdac48951a5a815ac60": "2026-12-20T14:00:00+00:00",
     "ef8b842cfedbf851fd85": "2026-12-20T13:56:10+00:00",
+    "9c3775f65ed42a7a5884": "2026-12-20T13:42:44+00:00",
     "0ca8644b211d9a85e5e0": "2026-12-20T13:30:00+00:00",
     "74f711330ccd32792f23": "2026-12-20T12:31:00+00:00",
     "066efc1031fc253e3c82": "2026-12-20T12:13:18+00:00",
@@ -3920,38 +3923,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "witcher-4-lady-gaga-villain-reveal",
-      "summary": "Lady Gaga designed as main villain for Witcher 4",
-      "source": "MP1st",
-      "sent_utc": "2026-12-17T14:32:02.481905+00:00",
-      "url": "https://mp1st.com/news/the-witcher-4-villain-designed-for-lady-gaga-rewritten-if-declined",
-      "tier": "RED"
-    },
-    {
-      "topic": "stranger-than-heaven-prologue-demo",
-      "summary": "Stranger Than Heaven prologue demo now available",
-      "source": "Gematsu",
-      "sent_utc": "2026-12-17T14:32:02.481905+00:00",
-      "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series",
-      "tier": "HOT"
-    },
-    {
-      "topic": "conscript-directors-cut-update",
-      "summary": "Conscript Director's Cut update released on PlayStation",
-      "source": "YouTube: PlayStation",
-      "sent_utc": "2026-12-17T14:32:02.481905+00:00",
-      "url": "https://www.youtube.com/watch?v=e_M-PPGybSc",
-      "tier": "HOT"
-    },
-    {
-      "topic": "until-dawn-2-gone-gold",
-      "summary": "Until Dawn 2 has officially gone gold",
-      "source": "Bluesky: Gematsu",
-      "sent_utc": "2026-12-17T14:32:02.481905+00:00",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4uowawkkk2b",
-      "tier": "HOT"
-    },
-    {
       "topic": "witcher-4-devs-on-gta-6-innovation",
       "summary": "Witcher 4 developers discuss GTA VI and innovation",
       "source": "Bluesky: Jason Schreier",
@@ -4425,53 +4396,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "296",
-        "8gb",
-        "9050",
-        "in",
-        "japan",
-        "low",
-        "profile",
-        "radeon",
-        "rx"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-18T14:34:26+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "6",
-        "actor",
-        "as",
-        "good",
-        "gta",
-        "michael",
-        "not"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T14:41:34+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "abyss",
-        "companions",
-        "destinies",
-        "four",
-        "gates",
-        "mode",
-        "romancing",
-        "saga",
-        "sinistrals",
-        "traveling",
-        "united"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-18T14:43:48+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -6252,20 +6176,6 @@
     },
     {
       "tokens": [
-        "007",
-        "at",
-        "development",
-        "in",
-        "interactive",
-        "io",
-        "is",
-        "light"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-18T14:45:00+00:00"
-    },
-    {
-      "tokens": [
         "10",
         "50",
         "america",
@@ -6280,9 +6190,79 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-20T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "72",
+        "apple",
+        "builds",
+        "delay",
+        "input",
+        "like",
+        "lower",
+        "macs",
+        "modder",
+        "nvidia",
+        "post",
+        "reflex"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-20T13:42:44+00:00"
+    },
+    {
+      "tokens": [
+        "base",
+        "clock",
+        "drops",
+        "intel",
+        "lake",
+        "nova",
+        "overclocking",
+        "soc",
+        "support"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-20T14:32:14+00:00"
+    },
+    {
+      "tokens": [
+        "brings",
+        "destruction",
+        "mod",
+        "object",
+        "procedural",
+        "skyrim",
+        "true"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-20T14:34:39+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "d5bbcaf747837b755b26",
+      "title": "This Skyrim Mod Brings True Procedural Object Destruction",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/this-skyrim-mod-brings-true-procedural-object-destruction/",
+      "summary": "Modder ‘AlhimikPh’ has released an amazing new mod for Skyrim Special Edition that brings true procedural object destruction to the game. With this mod, you can destroy almost everything in the world of Skyrim. Weapons, power attacks, shouts, and spells can damage furniture, barrels, barricades, and even structures. Each type of object has its own … Continue reading This Skyrim Mod Brings True Procedural Object Destr",
+      "published_utc": "2026-12-20T14:34:39+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "08a266bf02d09d39c99d",
+      "title": "Intel Nova Lake reportedly drops SoC base clock overclocking support",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/intel-nova-lake-reportedly-drops-soc-base-clock-overclocking-support",
+      "summary": "Intel Nova Lake overclocking leak reveals new restrictions for Z990 motherboards Intel Nova Lake to restrict external clock tuning to compute tiles Intel's upcoming Core Ultra Series 4 desktop processors...\nKeep on reading: Intel Nova Lake reportedly drops SoC base clock overclocking support",
+      "published_utc": "2026-12-20T14:32:14+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "edb988c2590e869a5cfd",
       "title": "God of War Laufey Collector Box Pre-Orders Cancelled as Sony Prepares “Enhanced Shopping Experience”",
@@ -6315,6 +6295,18 @@
       "summary": "Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics of the company's chief creative officer as \"the low IQ crowd\".\nRead more",
       "published_utc": "2026-12-20T13:56:10+00:00",
       "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "9c3775f65ed42a7a5884",
+      "title": "Modder builds NVIDIA Reflex-like technology for Apple Silicon Macs with up to 72% lower post-input delay",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/modder-builds-nvidia-reflex-like-technology-for-apple-silicon-macs-with-up-to-72-lower-post-input-delay",
+      "summary": "Open-source macOS gaming tool removes 120 FPS limit, cuts post-input delay by up to 72% Developer Aleksandr Oreshkin has released HedgehogWSI, an open-source project designed to reduce gaming latency on...\nKeep on reading: Modder builds NVIDIA Reflex-like technology for Apple Silicon Macs with up to 72% lower post-input delay",
+      "published_utc": "2026-12-20T13:42:44+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -6817,7 +6809,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 14:28:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 14:52:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -6828,17 +6820,17 @@
       "last_modified": "Sat, 19 Dec 2026 18:07:41 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
+      "etag": "W/\"ba61e5bb3b97f2a1ff7a8006fa8242bc\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b27e688-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 14:30:32 GMT"
+      "etag": "W/\"6b27eb38-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 14:50:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 13:56:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 14:28:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 14:52:40 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -6849,5 +6841,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T14:31:29.218535+00:00"
+  "updated_utc": "2026-12-20T14:55:21.178429+00:00"
 }
