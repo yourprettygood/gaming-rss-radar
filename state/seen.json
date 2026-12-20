@@ -1,5 +1,7 @@
 {
   "seen": {
+    "242e7d713d297be01ffe": "2026-12-20T23:25:47+00:00",
+    "974d19992f3cda0b3aff": "2026-12-20T23:01:40.691000+00:00",
     "9f32a2a7df8a2958b9c5": "2026-12-20T21:53:52+00:00",
     "3085a3d68655d5d07302": "2026-12-20T21:30:18+00:00",
     "cb308cd3c6a066f6af55": "2026-12-20T21:24:43+00:00",
@@ -3942,14 +3944,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "paradox-interactive-mandatory-generative-ai-development",
-      "summary": "Paradox makes generative AI mandatory for internal development",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-17T23:01:25.854725+00:00",
-      "url": "https://insider-gaming.com/paradox-makes-generative-ai-mandatory/",
-      "tier": "RED"
-    },
-    {
       "topic": "zotac-rejects-gpu-warranty-pcie-wear",
       "summary": "Zotac rejects RTX 4070 Ti SUPER warranty over PCIe wear",
       "source": "VideoCardz",
@@ -4236,6 +4230,14 @@
       "sent_utc": "2026-12-20T22:01:22.543799+00:00",
       "url": "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/",
       "tier": "HOT"
+    },
+    {
+      "topic": "sony-tariff-lawsuit-dismissed",
+      "summary": "Judge dismisses gamer lawsuit seeking tariff refunds from Sony",
+      "source": "Bluesky: Stephen Totilo",
+      "sent_utc": "2026-12-20T23:31:11.587953+00:00",
+      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n554wpzn322f",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4247,48 +4249,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "check",
-        "down",
-        "find",
-        "if",
-        "is",
-        "offline",
-        "server",
-        "status"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T22:38:13+00:00"
-    },
-    {
-      "tokens": [
-        "as",
-        "down",
-        "globally",
-        "goes",
-        "kicks",
-        "off",
-        "sale"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T22:46:25+00:00"
-    },
-    {
-      "tokens": [
-        "creators",
-        "dumpster",
-        "gang",
-        "of",
-        "on",
-        "raccoon",
-        "talking",
-        "trash",
-        "viral"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-18T23:00:00+00:00"
-    },
     {
       "tokens": [
         "663",
@@ -4426,17 +4386,6 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-19T07:12:53+00:00"
-    },
-    {
-      "tokens": [
-        "duel",
-        "in",
-        "naruto",
-        "ninja",
-        "worldwide"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-18T23:30:59+00:00"
     },
     {
       "tokens": [
@@ -5609,9 +5558,69 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-20T21:53:52+00:00"
+    },
+    {
+      "tokens": [
+        "500",
+        "earlier",
+        "gamers",
+        "illegal",
+        "it",
+        "million",
+        "obligated",
+        "of",
+        "pass",
+        "peop",
+        "refund",
+        "saying"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-20T23:01:40.691000+00:00"
+    },
+    {
+      "tokens": [
+        "03",
+        "3",
+        "5",
+        "online",
+        "released",
+        "version",
+        "witcher"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-20T23:25:47+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "sony-tariff-lawsuit-dismissed",
+      "title": "Суд отклонил иск игроков к Sony о возврате денег за «тарифные» повышения цен на PS5",
+      "source": "Bluesky: Stephen Totilo",
+      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n554wpzn322f",
+      "summary": "Федеральный судья Чарльз Брейер в Калифорнии встал на сторону Sony и отклонил коллективный иск геймеров, требовавших вернуть часть из 500 млн долларов правительственных субсидий за незаконные импортные пошлины США. Истцы утверждали, что Sony обязана была компенсировать покупателям рост цен на PS5 (подорожавшую с $500 до $650 менее чем за год). Аналогичный иск против Microsoft также практически завершен — истец Тревор",
+      "published_utc": "2026-12-20T23:31:11.587953+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 13,
+        "reposts": 3,
+        "replies": 0
+      },
+      "verification_ru": "🔎 Первоисточник: Game File (Stephen Totilo)"
+    },
+    {
+      "id": "242e7d713d297be01ffe",
+      "title": "The Witcher 3 Online Version 5.03 Released & Detailed",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/the-witcher-3-online-version-5-03-released-detailed/",
+      "summary": "Over the past few days, the team behind The Witcher 3’s Multiplayer Online Mod has released several updates. The latest version is now 5.03. So, let’s take a look at what’s new in these updates. Let’s start with Update 5.01. This update brings several changes to party play. Enemy upscaling is now synced across all … Continue reading The Witcher 3 Online Version 5.03 Released & Detailed →",
+      "published_utc": "2026-12-20T23:25:47+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "lady-gaga-witcher-4-motion-capture",
       "title": "Леди Гага сыграет персонажа по имени Аурелия в The Witcher 4",
@@ -6140,18 +6149,6 @@
         "reposts": 1,
         "replies": 0
       }
-    },
-    {
-      "id": "c27565fe5571d0f9afda",
-      "title": "First Look at the HD Fan Remasters of Mortal Kombat 2, Trilogy, and Killer Instinct",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/videotrailer-news/first-look-at-the-hd-fan-remasters-of-mortal-kombat-1-2-trilogy-and-killer-instinct/",
-      "summary": "Mortal Kombat and Killer Instinct fans, get ready for a treat. People are currently working on HD remasters of Mortal Kombat 2, Mortal Kombat Trilogy, and Killer Instinct. And although there is no ETA for when they will come out, you can find their latest gameplay showcase videos below. Let’s start with the project that … Continue reading First Look at the HD Fan Remasters of Mortal Kombat 2, Trilogy, and Killer Inst",
-      "published_utc": "2026-12-19T22:44:05+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6167,7 +6164,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 22:34:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 23:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -6178,17 +6175,17 @@
       "last_modified": "Sun, 20 Dec 2026 21:56:28 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"869cae2ccc8d622cd286cb00b1416f49\""
+      "etag": "W/\"365e6d4ad3a5509b9b1443f991637934\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b285834-a48\"",
-      "last_modified": "Sun, 20 Dec 2026 22:35:32 GMT"
+      "etag": "W/\"6b286518-a48\"",
+      "last_modified": "Sun, 20 Dec 2026 23:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 22:31:12 GMT"
+      "last_modified": "Sun, 20 Dec 2026 23:27:44 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6199,5 +6196,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-20T22:36:15.875336+00:00"
+  "updated_utc": "2026-12-20T23:31:12.055731+00:00"
 }
