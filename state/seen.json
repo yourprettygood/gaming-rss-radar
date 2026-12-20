@@ -4564,21 +4564,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "3",
-        "digital",
-        "four",
-        "million",
-        "persona",
-        "reload",
-        "sales",
-        "shipments",
-        "top"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-18T05:50:43+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "22",
         "forgotten",
@@ -5400,16 +5385,6 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-18T15:28:38+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "broadcast",
-        "injustice",
-        "teased"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-18T06:00:00+00:00"
     },
     {
       "tokens": [
@@ -7431,7 +7406,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 05:28:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 05:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7445,14 +7420,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2767f8-a48\"",
-      "last_modified": "Sun, 20 Dec 2026 05:30:32 GMT"
+      "etag": "W/\"6b276f00-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 06:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 05:30:52 GMT"
+      "last_modified": "Sun, 20 Dec 2026 05:59:33 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7463,5 +7438,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T05:31:02.037201+00:00"
+  "updated_utc": "2026-12-20T06:01:11.001980+00:00"
 }
