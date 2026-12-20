@@ -1,5 +1,6 @@
 {
   "seen": {
+    "a32f8b3e7f211a1fb1dc": "2026-12-20T11:57:30+00:00",
     "ee3922dac91e5c6b079b": "2026-12-20T11:25:55+00:00",
     "eee6ab1b5163f37b4fc7": "2026-12-20T10:38:37+00:00",
     "56265ab56bf4c5c0ffe9": "2026-12-20T10:00:00+00:00",
@@ -3913,38 +3914,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-22-hour-speedrun-world-record",
-      "summary": "GTA 6 any% speedrun record set at 21 hours",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-17T11:32:26.567032+00:00",
-      "url": "https://insider-gaming.com/gta-6-speedrun-under-24-hours/",
-      "tier": "RED"
-    },
-    {
-      "topic": "gamemaker-engine-announces-layoffs",
-      "summary": "Разработчики движка GameMaker объявили о массовых увольнениях",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-17T11:32:26.567032+00:00",
-      "url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
-      "tier": "HOT"
-    },
-    {
-      "topic": "asus-radeon-rx-9060-xt-egpu-launch",
-      "summary": "ASUS launches 75W RX 9060 XT eGPU for 1199 EUR",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-17T11:32:26.567032+00:00",
-      "url": "https://videocardz.com/newz/asus-launches-75w-radeon-rx-9060-xt-lp-external-gpu-for-e1199",
-      "tier": "HOT"
-    },
-    {
-      "topic": "original-halo-veteran-joins-activision-halo-studio",
-      "summary": "Original Halo veteran joins Activision new studio",
-      "source": "VGC",
-      "sent_utc": "2026-12-17T11:58:07.831510+00:00",
-      "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
-      "tier": "HOT"
-    },
-    {
       "topic": "persona-4-revival-pc-requirements",
       "summary": "Persona 4 Revival official PC system requirements revealed",
       "source": "DSOGaming",
@@ -4495,6 +4464,14 @@
       "sent_utc": "2026-12-20T10:02:30.386065+00:00",
       "url": "https://videocardz.com/newz/gta-vi-gets-up-to-120-fps-on-ps5-pro-with-open-source-frame-generation-mod",
       "tier": "RED"
+    },
+    {
+      "topic": "like-a-dragon-boss-apology-grown-men-controversy",
+      "summary": "Like a Dragon boss apologizes for female fan comments",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-20T12:01:27.833574+00:00",
+      "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4506,103 +4483,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "6",
-        "car",
-        "fastest",
-        "fathom",
-        "fr36",
-        "gta",
-        "location",
-        "vehicle"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-18T11:39:15+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "cars",
-        "fastest",
-        "gta",
-        "location",
-        "thrax",
-        "truffade",
-        "vehicle"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-18T11:40:09+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "auto",
-        "complete",
-        "grand",
-        "hub",
-        "theft",
-        "walkthrough"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-18T11:42:06+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "3",
-        "mod",
-        "multiplayer",
-        "oblivion",
-        "released",
-        "remastered",
-        "v1"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-18T11:42:20+00:00"
-    },
-    {
-      "tokens": [
-        "frank",
-        "garden",
-        "his",
-        "impressed",
-        "invading",
-        "isn",
-        "peacock"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-18T11:45:02.996000+00:00"
-    },
-    {
-      "tokens": [
-        "27",
-        "49",
-        "720hz",
-        "750hz",
-        "expands",
-        "inch",
-        "lineup",
-        "monitors",
-        "msi",
-        "oled",
-        "qd"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-18T11:45:05+00:00"
-    },
-    {
-      "tokens": [
-        "best",
-        "esports",
-        "mobile",
-        "most",
-        "ranked",
-        "valuable"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T11:58:22+00:00"
-    },
     {
       "tokens": [
         "blade",
@@ -6579,9 +6459,75 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-20T11:25:55+00:00"
+    },
+    {
+      "tokens": [
+        "8",
+        "ace",
+        "combat",
+        "demo",
+        "flying",
+        "four",
+        "free",
+        "high",
+        "in",
+        "missions",
+        "of",
+        "play"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-18T16:09:50+00:00"
+    },
+    {
+      "tokens": [
+        "aggressively",
+        "as",
+        "ceo",
+        "generational",
+        "in",
+        "no",
+        "ps6",
+        "push",
+        "remain",
+        "rush",
+        "sales",
+        "sony"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-18T17:55:10+00:00"
+    },
+    {
+      "tokens": [
+        "boss",
+        "but",
+        "dragon",
+        "fans",
+        "grown",
+        "he",
+        "keep",
+        "like",
+        "making",
+        "men",
+        "sorry",
+        "truly"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-20T11:57:30+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "like-a-dragon-boss-apology-grown-men-controversy",
+      "title": "Глава RGG Studio извинился за скандальные слова о фанатках Like a Dragon",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+      "summary": "Масаёси Ёкояма извинился в соцсетях перед фанатами за свои слова в ноябре на стриме ABEMA Prime, где он заявлял, что серия обойдется без женщин-игроков, если их заменят мужчины. При этом он подчеркнул, что концепция Like a Dragon остается неизменной уже 20 лет — это игры для «взрослых мужчин», хотя он ценит фанатов любого пола и возраста.",
+      "published_utc": "2026-12-20T12:01:27.833574+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ee3922dac91e5c6b079b",
       "title": "HP’s first 34-inch QD-OLED business monitor features 120Hz refresh rate and costs $899",
@@ -7103,18 +7049,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Eurogamer, Kotaku, IGN, GamesRadar+)"
-    },
-    {
-      "id": "4b12a0916fba8447b6fe",
-      "title": "Guide: These 9+ PS5 & PS Plus Games Are Coming Out Next Week (21st-27th December)",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-next-week-21st-27th-december",
-      "summary": "DungeonBox! Merge Match March! Creature Kitchen!\nNext week is the final week before Xmas, so you’d expect the PS Store to take a break. And it is – kinda.\nThere are a few new titles making their way out, but the highlight is probably the remaining PS Plus Extra additions for subscribers in the UK, USA, and Japan.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-19T12:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7130,7 +7064,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 11:28:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 11:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -7144,14 +7078,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b27bc58-a46\"",
-      "last_modified": "Sun, 20 Dec 2026 11:30:32 GMT"
+      "etag": "W/\"6b27c360-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 12:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
+      "last_modified": "Sun, 20 Dec 2026 11:57:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 11:26:09 GMT"
+      "last_modified": "Sun, 20 Dec 2026 12:01:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7162,5 +7096,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T11:31:21.736048+00:00"
+  "updated_utc": "2026-12-20T12:01:28.146261+00:00"
 }
