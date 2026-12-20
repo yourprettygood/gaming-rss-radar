@@ -1,5 +1,6 @@
 {
   "seen": {
+    "75e6561020a7c4651dc6": "2026-12-20T00:10:10.862000+00:00",
     "c27565fe5571d0f9afda": "2026-12-19T22:44:05+00:00",
     "cdcd7e1fe4ec20d3d686": "2026-12-19T21:00:00+00:00",
     "93da923c8ae552895023": "2026-12-19T20:09:51+00:00",
@@ -4558,16 +4559,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "foretold",
-        "grail",
-        "king",
-        "tainted"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-18T00:03:41+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "hyped",
         "in",
@@ -6970,9 +6961,43 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-18T10:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "battery",
+        "both",
+        "crazy",
+        "drain",
+        "finally",
+        "firmware",
+        "fixed",
+        "issues",
+        "like",
+        "logitech",
+        "looks",
+        "mouse"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-20T00:10:10.862000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "75e6561020a7c4651dc6",
+      "title": "looks like Logitech finally fixed the crazy battery drain issues on the PRO X3 SUPERSTRIKE. New firmware updates for both the mouse and rece",
+      "source": "Bluesky: Tom Warren",
+      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n52qccdcxk24",
+      "summary": "looks like Logitech finally fixed the crazy battery drain issues on the PRO X3 SUPERSTRIKE. New firmware updates for both the mouse and receiver 👍\n[Bluesky engagement: 4 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-20T00:10:10.862000+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 4,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
     {
       "id": "c27565fe5571d0f9afda",
       "title": "First Look at the HD Fan Remasters of Mortal Kombat 2, Trilogy, and Killer Instinct",
@@ -7512,7 +7537,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 23:58:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 00:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7526,14 +7551,14 @@
       "etag": "W/\"b10fcd85e9ddeab1ebabaf268f88aae6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b271aa3-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 00:00:35 GMT"
+      "etag": "W/\"6b2721a8-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 00:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 00:01:25 GMT"
+      "last_modified": "Sun, 20 Dec 2026 00:30:53 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7544,5 +7569,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T00:01:40.836888+00:00"
+  "updated_utc": "2026-12-20T00:31:38.781988+00:00"
 }
