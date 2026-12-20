@@ -1,5 +1,6 @@
 {
   "seen": {
+    "aa6ae4275b6e55247858": "2026-12-20T18:41:39+00:00",
     "f5ac5bdfe0c13ea5f1c6": "2026-12-20T17:51:05+00:00",
     "b86149e3467f874da03e": "2026-12-20T17:30:39+00:00",
     "cd1205d327cf72ece602": "2026-12-20T17:18:10+00:00",
@@ -3935,46 +3936,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "amd-fsr-4-1-2-unity-plugin-radeon",
-      "summary": "AMD releases open-source FSR 4.1.2 plugin for Unity",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-17T18:31:40.700237+00:00",
-      "url": "https://videocardz.com/newz/amd-brings-fsr-4-1-2-to-unity-with-support-for-radeon-rx-6000-7000-and-9000-gpus",
-      "tier": "HOT"
-    },
-    {
-      "topic": "destiny-2-preservation-projects-shut-down-bungie",
-      "summary": "Destiny 2 preservation projects shut down after Bungie meeting",
-      "source": "Reddit: r/pcmasterrace",
-      "sent_utc": "2026-12-17T18:31:40.700237+00:00",
-      "url": "https://www.reddit.com/r/pcmasterrace/comments/1yn9cju/destiny_2_preservation_projects_shut-down_after/",
-      "tier": "HOT"
-    },
-    {
-      "topic": "china-ai-giants-memory-deals-ram-ssd-prices",
-      "summary": "China AI giants shrink memory deals, bringing hope for RAM",
-      "source": "Reddit: r/pcmasterrace",
-      "sent_utc": "2026-12-17T18:31:40.700237+00:00",
-      "url": "https://www.reddit.com/r/pcmasterrace/comments/1yn96oh/chinas_ai_giants_are_trying_to_back_out_of/",
-      "tier": "HOT"
-    },
-    {
-      "topic": "lords-of-the-fallen-2-aggression-system-gameplay-trailer",
-      "summary": "Lords of the Fallen 2 gameplay trailer and release date",
-      "source": "YouTube: PlayStation",
-      "sent_utc": "2026-12-17T19:01:45.438999+00:00",
-      "url": "https://www.youtube.com/watch?v=ZQCi0ekM3Tc",
-      "tier": "RED"
-    },
-    {
-      "topic": "sony-ceo-hiroki-totoki-open-minded-sceptical-ai",
-      "summary": "Sony CEO Hiroki Totoki shares skepticism about AI content",
-      "source": "Push Square",
-      "sent_utc": "2026-12-17T19:01:45.438999+00:00",
-      "url": "https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
-      "tier": "HOT"
-    },
-    {
       "topic": "outlast-live-action-film-neon",
       "summary": "Live-action Outlast film in development by NEON",
       "source": "Bluesky: Shinobi602",
@@ -4304,55 +4265,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "18",
-        "21",
-        "4",
-        "call",
-        "duty",
-        "free",
-        "modern",
-        "of",
-        "trial",
-        "warfare"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T18:35:49+00:00"
-    },
-    {
-      "tokens": [
-        "at",
-        "free",
-        "friends",
-        "happy",
-        "holidays",
-        "it",
-        "maker",
-        "party",
-        "rocks",
-        "short",
-        "surprise",
-        "survivors"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-18T18:36:00+00:00"
-    },
-    {
-      "tokens": [
-        "at",
-        "blacklyte",
-        "chair",
-        "comfort",
-        "kraken",
-        "premium",
-        "price",
-        "pro",
-        "review"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T18:55:44+00:00"
-    },
     {
       "tokens": [
         "capcom",
@@ -5024,24 +4936,6 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-19T16:00:29+00:00"
-    },
-    {
-      "tokens": [
-        "as",
-        "blast",
-        "boss",
-        "demo",
-        "heaven",
-        "is",
-        "on",
-        "put",
-        "rgg",
-        "roasted",
-        "stranger",
-        "studio"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-18T18:45:00+00:00"
     },
     {
       "tokens": [
@@ -5807,9 +5701,53 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-20T17:51:05+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "4",
+        "call",
+        "duty",
+        "free",
+        "live",
+        "modern",
+        "of",
+        "on",
+        "psa",
+        "trial",
+        "warfare"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-19T02:55:00+00:00"
+    },
+    {
+      "tokens": [
+        "1289",
+        "21",
+        "answers",
+        "connections",
+        "hints",
+        "monday",
+        "nyt",
+        "today"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-20T18:41:39+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "aa6ae4275b6e55247858",
+      "title": "NYT Connections Hints Today (#1289)—Answers for Monday, December 21",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-21-1289/",
+      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
+      "published_utc": "2026-12-20T18:41:39+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "f5ac5bdfe0c13ea5f1c6",
       "title": "IESF World Esports Championship 2026 Winners Crowned",
@@ -6326,18 +6264,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: Push Square"
-    },
-    {
-      "id": "e52a55e9c54ddc3f44ed",
-      "title": "Fallout 4 Gets a Destructible Objects Mod That Lets You Smash Trees, Sandbags, Fenses, Street Lamps, and More",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/fallout-4-gets-a-destructible-objects-mod-that-lets-you-smash-trees-sandbags-fenses-street-lamps-and-more/",
-      "summary": "Modder ‘Bryant21’ has released a really cool mod for Fallout 4 that lets you break over 900 objects. This mod will make the game’s world feel a bit more alive and reactive. So, if you hate the vanilla “static world,” you should definitely download it. Going into more detail, the modder spent hundreds of hours … Continue reading Fallout 4 Gets a Destructible Objects Mod That Lets You Smash Trees, Sandbags, Fenses, Str",
-      "published_utc": "2026-12-19T18:31:55+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6353,28 +6279,28 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 18:28:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 19:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
       "last_modified": "Sun, 20 Dec 2026 07:27:19 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"e9d400fe20cbf4bbd140351fb75331d7\"",
-      "last_modified": "Sun, 20 Dec 2026 17:51:07 GMT"
+      "etag": "W/\"651b5910b0e396376156022d2eab79cf\"",
+      "last_modified": "Sun, 20 Dec 2026 18:41:41 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"cad173166fb70fea29931ac7849f1e39\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b281ec9-a48\"",
-      "last_modified": "Sun, 20 Dec 2026 18:30:33 GMT"
+      "etag": "W/\"6b2825d1-a48\"",
+      "last_modified": "Sun, 20 Dec 2026 19:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 18:30:25 GMT"
+      "last_modified": "Sun, 20 Dec 2026 18:56:40 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6384,6 +6310,6 @@
       "last_modified": "Sat, 19 Dec 2026 12:23:20 GMT"
     }
   },
-  "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T18:31:10.488804+00:00"
+  "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
+  "updated_utc": "2026-12-20T19:01:49.706467+00:00"
 }
