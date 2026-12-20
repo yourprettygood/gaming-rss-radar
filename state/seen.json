@@ -4558,19 +4558,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "8",
-        "ace",
-        "combat",
-        "demo",
-        "of",
-        "theve",
-        "wing"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-18T00:00:30+00:00"
-    },
-    {
-      "tokens": [
         "foretold",
         "grail",
         "king",
@@ -6966,6 +6953,23 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-19T22:44:05+00:00"
+    },
+    {
+      "tokens": [
+        "8",
+        "ace",
+        "best",
+        "combat",
+        "demo",
+        "free",
+        "lets",
+        "of",
+        "one",
+        "sample",
+        "you"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-18T10:15:00+00:00"
     }
   ],
   "brief_pool": [
@@ -7508,7 +7512,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 19 Dec 2026 23:32:00 GMT"
+      "last_modified": "Sat, 19 Dec 2026 23:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7522,14 +7526,14 @@
       "etag": "W/\"b10fcd85e9ddeab1ebabaf268f88aae6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2714c5-a48\"",
-      "last_modified": "Sat, 19 Dec 2026 23:35:33 GMT"
+      "etag": "W/\"6b271aa3-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 00:00:35 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 19 Dec 2026 23:32:27 GMT"
+      "last_modified": "Sun, 20 Dec 2026 00:01:25 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7540,5 +7544,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-19T23:37:06.516452+00:00"
+  "updated_utc": "2026-12-20T00:01:40.836888+00:00"
 }
