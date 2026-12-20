@@ -1,5 +1,8 @@
 {
   "seen": {
+    "cb8bbd2c6e2d5ca00408": "2026-12-20T15:22:40+00:00",
+    "45ebbc3e13d4f071196c": "2026-12-20T15:15:00+00:00",
+    "db46dfa25322d4daa95a": "2026-12-20T15:05:53+00:00",
     "d5bbcaf747837b755b26": "2026-12-20T14:34:39+00:00",
     "08a266bf02d09d39c99d": "2026-12-20T14:32:14+00:00",
     "edb988c2590e869a5cfd": "2026-12-20T14:18:08+00:00",
@@ -4398,137 +4401,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "007",
-        "amazon",
-        "an",
-        "as",
-        "developer",
-        "ioi",
-        "light",
-        "on",
-        "outstanding",
-        "partner",
-        "praises",
-        "stay"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-18T15:03:10+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "3",
-        "6",
-        "boost",
-        "by",
-        "gta",
-        "helps",
-        "in",
-        "index",
-        "ons",
-        "retail",
-        "sales"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-18T15:12:30+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "25",
-        "ago",
-        "america",
-        "fantasy",
-        "final",
-        "in",
-        "launched",
-        "north",
-        "on",
-        "today",
-        "years"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-18T15:13:46.740000+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "celebrates",
-        "highlights",
-        "reel"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-18T15:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "allows",
-        "exploit",
-        "gta",
-        "players",
-        "register",
-        "tank",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T15:18:14+00:00"
-    },
-    {
-      "tokens": [
-        "bankruptcy",
-        "cs",
-        "division",
-        "files",
-        "gg",
-        "og"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T15:18:34+00:00"
-    },
-    {
-      "tokens": [
-        "eorzea",
-        "los",
-        "money",
-        "problem",
-        "same",
-        "santos"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-18T15:20:18+00:00"
-    },
-    {
-      "tokens": [
-        "aero",
-        "gigabyte",
-        "pictured",
-        "wood",
-        "z990"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-18T15:28:38+00:00"
-    },
-    {
-      "tokens": [
-        "beat",
-        "calling",
-        "crusaders",
-        "em",
-        "fans",
-        "fun",
-        "like",
-        "looks",
-        "on",
-        "time",
-        "toxic",
-        "up"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-18T15:30:00+00:00"
-    },
-    {
-      "tokens": [
         "courtesy",
         "dedicated",
         "direct",
@@ -6185,9 +6057,87 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-20T14:34:39+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "bc",
+        "extremesland",
+        "lan",
+        "s1mple",
+        "score",
+        "win"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-20T15:05:53+00:00"
+    },
+    {
+      "tokens": [
+        "asmr",
+        "complete",
+        "cosy",
+        "sounds",
+        "wallpaper"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-20T15:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "along",
+        "audience",
+        "dani",
+        "developer",
+        "do",
+        "he",
+        "his",
+        "hit",
+        "it",
+        "made",
+        "megabonk",
+        "prove"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-20T15:22:40+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "cb8bbd2c6e2d5ca00408",
+      "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+      "summary": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person.\nRead more",
+      "published_utc": "2026-12-20T15:22:40+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "45ebbc3e13d4f071196c",
+      "title": "PS5 Gets Cosy with New Animated Wallpaper, Complete with ASMR Sounds",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/ps5-gets-cosy-with-new-animated-wallpaper-complete-with-asmr-sounds",
+      "summary": "This is fire.\nIf you’re planning to have your PS5 running a lot of the holidays, why not deck it out with a festive hearth?\nSony’s added a new animated Welcome Hub wallpaper featuring a roaring fireplace and crackling ASMR sound effects.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-20T15:15:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "db46dfa25322d4daa95a",
+      "title": "s1mple’s BC.Game Score LAN Win at eXTREMESLAND",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/s1mples-bc-game-score-lan-win-at-extremesland/",
+      "summary": "BC.Game has captured a rare LAN title, winning the ZOWIE eXTREMESLAND Asia Open to bring about the org's second LAN title.",
+      "published_utc": "2026-12-20T15:05:53+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "d5bbcaf747837b755b26",
       "title": "This Skyrim Mod Brings True Procedural Object Destruction",
@@ -6683,42 +6633,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "4f6674e40881fa7b8692",
-      "title": "FSP launches ATX power supplies with built-in batteries for desktop PCs",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/fsp-launches-atx-power-supplies-with-built-in-batteries-for-desktop-pcs",
-      "summary": "FSP EnerXCube offers up to 25 minutes of backup power FSP has launched its EnerXCube series of desktop PC power supplies with integrated battery backup units. The company is offering...\nKeep on reading: FSP launches ATX power supplies with built-in batteries for desktop PCs",
-      "published_utc": "2026-12-19T15:16:57+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "9accfd4ebdbddb468486",
-      "title": "Best Mobile Games That Are Actually Good (Including Free Games)",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/best-mobile-games-that-are-actually-good/",
-      "summary": "Are you of the impression that there are no 'good' mobile games? Check out this list, which is some of the most entertaining mobile games.",
-      "published_utc": "2026-12-19T15:11:06+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "a1c67c4bbb7fe0605e30",
-      "title": "Is Budget PC Gaming DEAD? Building a $660 1440p Gaming PC",
-      "source": "YouTube: The Game Awards",
-      "url": "https://www.youtube.com/watch?v=d8i5ExaGl1g",
-      "summary": "Would you rather buy a $649 PS5 or build a $660 gaming PC? I built both a budget-friendly and surprisingly powerful 1440p gaming PC to see if PC gaming is still worth the money heading into 2027!\nI've built hundreds of budget gaming PCs over the years, and with RAM, SSDs, and graphics card prices getting absolutely ridiculous, building an affordable gaming PC has become harder than ever.\nSo I hunted down deals on Ama",
-      "published_utc": "2026-12-19T15:10:51+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6734,28 +6648,28 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 14:58:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 15:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
       "last_modified": "Sun, 20 Dec 2026 07:27:19 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"8aa1d97ab66e6b41491874ad20681f77\"",
-      "last_modified": "Sat, 19 Dec 2026 18:07:41 GMT"
+      "etag": "W/\"719d861ff1fb3bcd08f19eecb3dc3d9a\"",
+      "last_modified": "Sun, 20 Dec 2026 15:05:54 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"ba61e5bb3b97f2a1ff7a8006fa8242bc\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b27ed91-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 15:00:33 GMT"
+      "etag": "W/\"6b27f498-a48\"",
+      "last_modified": "Sun, 20 Dec 2026 15:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Sun, 20 Dec 2026 13:56:10 GMT"
+      "last_modified": "Sun, 20 Dec 2026 15:22:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 15:01:05 GMT"
+      "last_modified": "Sun, 20 Dec 2026 15:30:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -6766,5 +6680,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T15:01:20.126282+00:00"
+  "updated_utc": "2026-12-20T15:31:33.080787+00:00"
 }
