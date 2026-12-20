@@ -4398,57 +4398,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "6",
-        "baller",
-        "gallivanter",
-        "gta",
-        "location",
-        "st",
-        "vehicle"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-18T14:55:53+00:00"
-    },
-    {
-      "tokens": [
-        "21",
-        "25",
-        "next",
-        "on",
-        "to",
-        "week"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-18T15:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "action",
-        "before",
-        "live",
-        "movie",
-        "sony",
-        "to",
-        "xmas",
-        "zelda"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-18T15:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "demo",
-        "extra",
-        "fate",
-        "on",
-        "record",
-        "today"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-18T15:01:06+00:00"
-    },
-    {
-      "tokens": [
         "007",
         "amazon",
         "an",
@@ -6770,30 +6719,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "4c53195f6794575e4783",
-      "title": "The Polycade Sente In Depth: The Modular Home Arcade System Ft. Tyler Bushnell",
-      "source": "YouTube: Digital Foundry",
-      "url": "https://www.youtube.com/watch?v=gj836-4DBBM",
-      "summary": "00:00 Introduction: Polycade & Tyler Bushnell\n01:05 How Polycade started\n03:30 Modern arcade games & controller mapping\n05:08 Growing up with Atari\n07:53 Chassis design & modular controls\n11:16 Moving from wood to metal\n14:30 Hardware, software, & Polycade AGS\n17:11 Display, motion clarity, & modding\n21:54 Pricing & upcoming form factors\n23:42 Digital marquee, lighting, & audio\n25:04 Mini PC performance & game testin",
-      "published_utc": "2026-12-19T15:00:23+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "09db02603bdffd8f3d08",
-      "title": "cyubeVR - Update 60 Launch Trailer | PS VR2 Games",
-      "source": "YouTube: PlayStation",
-      "url": "https://www.youtube.com/watch?v=YuSQ1P_imwE",
-      "summary": "Unleash Your Adventure In An Awe-Inspiring World! Step into the most visually stunning voxel universe, custom-crafted for the unparalleled immersion of VR. Explore a massive world, gather resources, naturally craft with your hands in 3D, and build anything you can imagine!\nChoose Your Own Path: Allow your creativity and imagination to run free, or follow the objectives that guide you through the progression of the ga",
-      "published_utc": "2026-12-19T15:00:17+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6809,7 +6734,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 14:52:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 14:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -6823,14 +6748,14 @@
       "etag": "W/\"ba61e5bb3b97f2a1ff7a8006fa8242bc\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b27eb38-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 14:50:32 GMT"
+      "etag": "W/\"6b27ed91-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 15:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 13:56:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 14:52:40 GMT"
+      "last_modified": "Sun, 20 Dec 2026 15:01:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -6841,5 +6766,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T14:55:21.178429+00:00"
+  "updated_utc": "2026-12-20T15:01:20.126282+00:00"
 }
