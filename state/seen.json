@@ -1,5 +1,7 @@
 {
   "seen": {
+    "cb308cd3c6a066f6af55": "2026-12-20T21:24:43+00:00",
+    "3b0c97bdcd971316d304": "2026-12-20T21:02:55+00:00",
     "dfde557ae9f8530b2ec6": "2026-12-20T19:46:18+00:00",
     "65327a3926a4668be64a": "2026-12-20T19:19:15+00:00",
     "aa6ae4275b6e55247858": "2026-12-20T18:41:39+00:00",
@@ -3938,14 +3940,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "guild-wars-3-vahti-playable-species",
-      "summary": "Guild Wars 3 reveals new vahti playable species",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-17T21:01:58.418149+00:00",
-      "url": "https://insider-gaming.com/guild-wars-3-unveils-new-playable-species/",
-      "tier": "RED"
-    },
-    {
       "topic": "sideshow-rockstar-official-gta-6-figures",
       "summary": "Rockstar and Sideshow announce official GTA 6 figures",
       "source": "Insider Gaming",
@@ -4259,20 +4253,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1287",
-        "19",
-        "answers",
-        "connections",
-        "hints",
-        "nyt",
-        "saturday",
-        "today"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T21:04:19+00:00"
-    },
     {
       "tokens": [
         "accept",
@@ -5623,9 +5603,64 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-20T19:46:18+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "better",
+        "brings",
+        "galaxy",
+        "improved",
+        "mario",
+        "path",
+        "performances",
+        "person",
+        "super",
+        "tracing"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-20T21:02:55+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "blender",
+        "gentle",
+        "mates",
+        "phase",
+        "project",
+        "win"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-20T21:24:43+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "cb308cd3c6a066f6af55",
+      "title": "Gentle Mates Win Project Blender 2026 Phase 3",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gentle-mates-win-project-blender-2026-phase-3/",
+      "summary": "Gentle Mates' Valorant roster has set down a strong pre-season marker by winning Project Blender 2026 Phase 3.",
+      "published_utc": "2026-12-20T21:24:43+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "3b0c97bdcd971316d304",
+      "title": "Super Mario Galaxy 2 PC Update 1.1.1 Brings First-Person VR, Better Performances, Improved Path Tracing, and More",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/patches/super-mario-galaxy-2-pc-update-1-1-1-brings-first-person-vr-performance-improvements-improved-path-tracing-and-more/",
+      "summary": "Tangerineturtle1 has released and detailed Update 1.1.1 for the unofficial PC port of Super Mario Galaxy 2. So, let’s see what this new update brings to the table. Version 1.1.1 adds native mod support, new VR modes, better path tracing, and many other features. It also brings support for more game regions and languages. FaceShip … Continue reading Super Mario Galaxy 2 PC Update 1.1.1 Brings First-Person VR, Better P",
+      "published_utc": "2026-12-20T21:02:55+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "dfde557ae9f8530b2ec6",
       "title": "Ubisoft Cuts Huge Sum From Rainbow Six Esports Budget",
@@ -6132,28 +6167,28 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 20:58:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 21:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
       "last_modified": "Sun, 20 Dec 2026 07:27:19 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"577191cae8b6d360f1d2afb6bd6e540e\"",
-      "last_modified": "Sun, 20 Dec 2026 19:47:49 GMT"
+      "etag": "W/\"ec48c324014f8f0b353447a710b15d08\"",
+      "last_modified": "Sun, 20 Dec 2026 21:26:05 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"cad173166fb70fea29931ac7849f1e39\""
+      "etag": "W/\"869cae2ccc8d622cd286cb00b1416f49\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2841f0-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 21:00:32 GMT"
+      "etag": "W/\"6b2848f8-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 21:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 21:00:24 GMT"
+      "last_modified": "Sun, 20 Dec 2026 21:30:15 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6164,5 +6199,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-20T21:01:21.480874+00:00"
+  "updated_utc": "2026-12-20T21:31:41.099260+00:00"
 }
