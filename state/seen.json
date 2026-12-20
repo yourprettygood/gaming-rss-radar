@@ -1,5 +1,7 @@
 {
   "seen": {
+    "e855480ee9d2790c9556": "2026-12-20T08:07:55+00:00",
+    "ef22e1be9704a830c358": "2026-12-20T08:00:00+00:00",
     "02fe1eb0df8445b57552": "2026-12-20T06:55:00+00:00",
     "222d561d8eb723c29b0c": "2026-12-20T03:00:32+00:00",
     "23825e9cd9994d3f871f": "2026-12-20T01:14:29+00:00",
@@ -3906,22 +3908,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "intel-nova-lake-s-bfc-die-image-leaks",
-      "summary": "Intel Nova Lake-S BFC die layout image leaks",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-17T08:02:20.109135+00:00",
-      "url": "https://videocardz.com/newz/intel-nova-lake-s-bfc-die-image-leaks-showing-28-core-cpu-design-with-144mb-cache",
-      "tier": "HOT"
-    },
-    {
-      "topic": "trails-in-the-sky-the-3rd-and-trails-from-zero-3d-remakes",
-      "summary": "Nihon Falcom announces 3D remakes for two Trails games",
-      "source": "Reddit: r/PS5",
-      "sent_utc": "2026-12-17T08:02:20.109135+00:00",
-      "url": "https://www.reddit.com/r/PS5/comments/1ymudn3/trails_in_the_sky_the_3rd_and_trails_from_zero/",
-      "tier": "HOT"
-    },
-    {
       "topic": "hideo-kojima-od-refinement-phase",
       "summary": "Hideo Kojima confirms OD has entered refinement phase",
       "source": "MP1st",
@@ -4555,23 +4541,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "gpu",
-        "joins",
-        "list",
-        "naughty",
-        "normal",
-        "pcie",
-        "rejects",
-        "santa",
-        "warranty",
-        "wear",
-        "zotac"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-18T08:05:28+00:00"
-    },
     {
       "tokens": [
         "acceleration",
@@ -6807,9 +6776,63 @@
       ],
       "source": "YouTube: PlayStation",
       "first_seen_utc": "2026-12-20T03:00:32+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "another",
+        "at",
+        "duskbloods",
+        "gallery",
+        "limited"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-20T08:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "16gb",
+        "247",
+        "9000",
+        "9060",
+        "by",
+        "hikes",
+        "japanese",
+        "just",
+        "price",
+        "prices",
+        "radeon",
+        "responds"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-20T08:07:55+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "e855480ee9d2790c9556",
+      "title": "Japanese retailer responds to rumored January Radeon RX 9000 price hikes by slashing prices, RX 9060 XT 16GB for just $247",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/japanese-retailer-responds-to-rumored-january-radeon-rx-9000-price-hikes-by-slashing-prices-rx-9060-xt-16gb-for-just-247",
+      "summary": "Japanese PC store discounts Radeon GPUs instead of raising prices Radeon RX 9060 XT 16GB for just $247. Japanese PC hardware retailer Applied has responded to reports of another Radeon...\nKeep on reading: Japanese retailer responds to rumored January Radeon RX 9000 price hikes by slashing prices, RX 9060 XT 16GB for just $247",
+      "published_utc": "2026-12-20T08:07:55+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "ef22e1be9704a830c358",
+      "title": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
+      "summary": "Releasing next March.\nLast week, Nintendo and FromSoftware unveiled a \"limited edition\" Switch 2 console, which will release alongside The Duskbloods on 18th March 2027 .\nIf you haven't already seen it, here's a closer look. It comes with the following items and is priced at $519.99 USD (or your regional equivalent), with pre-orders now live in select locations. N ote: a copy of the game is not included.\nRead the ful",
+      "published_utc": "2026-12-20T08:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "02fe1eb0df8445b57552",
       "title": "Avatar Legends: The Fighting Game Bolsters Roster With New DLC Fighter",
@@ -7309,7 +7332,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 07:58:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 08:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -7323,14 +7346,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b278b21-a48\"",
-      "last_modified": "Sun, 20 Dec 2026 08:00:33 GMT"
+      "etag": "W/\"6b279228-a48\"",
+      "last_modified": "Sun, 20 Dec 2026 08:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 07:59:55 GMT"
+      "last_modified": "Sun, 20 Dec 2026 08:27:31 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7341,5 +7364,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T08:01:29.000979+00:00"
+  "updated_utc": "2026-12-20T08:31:15.065205+00:00"
 }
