@@ -4557,20 +4557,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "anchor",
-        "fortnite",
-        "how",
-        "in",
-        "infinite",
-        "them",
-        "to",
-        "use"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T07:43:23+00:00"
-    },
-    {
-      "tokens": [
         "gpu",
         "joins",
         "list",
@@ -7308,22 +7294,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "87d93049c0661a5d59c3",
-      "title": "Jujutsu Kaisen Rumble: Survivaton adds Panda, Aoi Todo www.gematsu.com/2026/12/juju...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n4yzh6gmv22p",
-      "summary": "Jujutsu Kaisen Rumble: Survivaton adds Panda, Aoi Todo www.gematsu.com/2026/12/juju...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-19T07:48:38.748000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -7339,11 +7309,11 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 07:28:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 07:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"6b26da92-135c\"",
-      "last_modified": "Sat, 19 Dec 2026 19:27:14 GMT"
+      "etag": "W/\"6b278357-135b\"",
+      "last_modified": "Sun, 20 Dec 2026 07:27:19 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"8aa1d97ab66e6b41491874ad20681f77\"",
@@ -7353,14 +7323,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b278418-a49\"",
-      "last_modified": "Sun, 20 Dec 2026 07:30:32 GMT"
+      "etag": "W/\"6b278b21-a48\"",
+      "last_modified": "Sun, 20 Dec 2026 08:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 07:30:57 GMT"
+      "last_modified": "Sun, 20 Dec 2026 07:59:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7371,5 +7341,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T07:31:06.480987+00:00"
+  "updated_utc": "2026-12-20T08:01:29.000979+00:00"
 }
