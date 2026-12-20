@@ -3916,22 +3916,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "neowiz-lies-of-p-miracles-of-o-trademark",
-      "summary": "Neowiz trademarks Miracles of O for potential sequel",
-      "source": "Reddit: r/GamingLeaksAndRumours",
-      "sent_utc": "2026-12-17T13:03:04.034999+00:00",
-      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1yn221l/neowiz_lies_of_p_trademarks_miracles_of_o/",
-      "tier": "HOT"
-    },
-    {
-      "topic": "the-witcher-4-iorveth-key-character",
-      "summary": "Iorveth confirmed as key character in The Witcher 4",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-17T13:03:04.034999+00:00",
-      "url": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
-      "tier": "RED"
-    },
-    {
       "topic": "methodical-games-hires-bungie-veteran-cj-cowan-halo",
       "summary": "Bungie veteran CJ Cowan joins Methodical Games for Halo",
       "source": "Eurogamer",
@@ -4461,24 +4445,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "4",
-        "an",
-        "cd",
-        "content",
-        "dedicated",
-        "entire",
-        "projekt",
-        "red",
-        "side",
-        "team",
-        "to",
-        "witcher"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-18T13:30:00+00:00"
-    },
     {
       "tokens": [
         "5",
@@ -6933,30 +6899,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "0bd67291c8050f98d3c8",
-      "title": "HP’s $199 Snapdragon laptop can run GameCube games, but bloatware eats up most of its 4GB of RAM",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/hps-199-snapdragon-laptop-can-run-gamecube-games-but-bloatware-eats-up-most-of-its-4gb-of-ram",
-      "summary": "HP's budget laptop has just 200 MB of available RAM out of the box ETA PRIME has tested one of the cheapest Windows 11 laptops currently available in the US....\nKeep on reading: HP’s $199 Snapdragon laptop can run GameCube games, but bloatware eats up most of its 4GB of RAM",
-      "published_utc": "2026-12-19T13:21:35+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "4103d7923152ef8a0354",
-      "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-      "summary": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance.\nRead more",
-      "published_utc": "2026-12-19T13:02:40+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6972,7 +6914,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 12:58:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 13:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -6986,14 +6928,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b27d170-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 13:00:32 GMT"
+      "etag": "W/\"6b27d878-a48\"",
+      "last_modified": "Sun, 20 Dec 2026 13:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 12:31:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 13:01:08 GMT"
+      "last_modified": "Sun, 20 Dec 2026 13:30:53 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7004,5 +6946,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T13:01:54.740931+00:00"
+  "updated_utc": "2026-12-20T13:31:06.781887+00:00"
 }
