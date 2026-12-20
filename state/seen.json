@@ -1,5 +1,6 @@
 {
   "seen": {
+    "23825e9cd9994d3f871f": "2026-12-20T01:14:29+00:00",
     "b02d2452f8a86012460e": "2026-12-20T01:00:00+00:00",
     "f843b14b53b4e0998bf9": "2026-12-20T00:51:18.796000+00:00",
     "46490702a088044d6b06": "2026-12-20T00:30:23+00:00",
@@ -4570,43 +4571,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "added",
-        "mario",
-        "music",
-        "osts",
-        "picross",
-        "super",
-        "to"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-18T01:02:01.737000+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "bounty",
-        "sisters"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-18T01:16:16+00:00"
-    },
-    {
-      "tokens": [
-        "brand",
-        "completely",
-        "enthusiasm",
-        "fan",
-        "producer",
-        "random",
-        "rayman",
-        "smash",
-        "understands"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-18T01:30:00+00:00"
-    },
-    {
-      "tokens": [
         "danmaku",
         "fighting",
         "niku",
@@ -7005,9 +6969,48 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-20T01:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "8",
+        "ace",
+        "combat",
+        "cracked",
+        "denuvo",
+        "of",
+        "theve",
+        "wings"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-19T18:08:26+00:00"
+    },
+    {
+      "tokens": [
+        "fan",
+        "hd",
+        "kombat",
+        "mk",
+        "mortal",
+        "platinum",
+        "released"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-20T01:14:29+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "23825e9cd9994d3f871f",
+      "title": "MK HD Fan Remaster, Mortal Kombat Platinum, Released",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/mk-hd-fan-remaster-mortal-kombat-platinum-released/",
+      "summary": "A few hours ago, I informed you about the HD fan remasters of Mortal Kombat 2 and Mortal Kombat Trilogy. But you know what? There was another HD fan remaster I did not include in that list. The reason I excluded it was that its creator was planning to release its first public version later … Continue reading MK HD Fan Remaster, Mortal Kombat Platinum, Released →",
+      "published_utc": "2026-12-20T01:14:29+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "sony-enhanced-shopping-experience-ps-direct-2027",
       "title": "Sony массово отменяет предзаказы: подготовка к «улучшенному магазину» в 2027 году",
@@ -7592,7 +7595,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 00:58:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 01:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7603,17 +7606,17 @@
       "last_modified": "Sat, 19 Dec 2026 18:07:41 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"b10fcd85e9ddeab1ebabaf268f88aae6\""
+      "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2728b0-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 01:00:32 GMT"
+      "etag": "W/\"6b272fb8-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 01:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 01:01:01 GMT"
+      "last_modified": "Sun, 20 Dec 2026 01:29:38 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7624,5 +7627,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T01:01:48.342111+00:00"
+  "updated_utc": "2026-12-20T01:31:35.970539+00:00"
 }
