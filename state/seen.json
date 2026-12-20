@@ -7486,35 +7486,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "8cfc3f9c2503dd71c351",
-      "title": "XBOX and Skydance Partner for Halo Film and Warcraft Series",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/xbox-teams-with-skydance-halo-and-warcraft/",
-      "summary": "XBOX Wire announced an expanded partnership with Skydance to develop the first-ever official Halo feature film and new Warcraft adaptations..",
-      "published_utc": "2026-12-19T02:08:26+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "halo-film-warcraft-tv-series-skydance",
-      "title": "Skydance разрабатывает фильм по Halo и сериал по Warcraft",
-      "source": "Bluesky: Shinobi602",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4yfku4be223",
-      "summary": "Компания Skydance официально работает над игровым фильмом по вселенной Halo и телевизионным сериалом по франшизе Warcraft. Анонс подтвержден первоисточником на официальном сайте Xbox.",
-      "published_utc": "2026-12-19T02:01:21.564390+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 3,
-        "reposts": 1,
-        "replies": 3
-      },
-      "verification_ru": "🔎 Первоисточник: Shinobi602"
     }
   ],
   "feed_cache": {
@@ -7530,7 +7501,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 01:58:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 02:20:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7544,14 +7515,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2736c0-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 02:00:32 GMT"
+      "etag": "W/\"6b273b71-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 02:20:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 02:00:55 GMT"
+      "last_modified": "Sun, 20 Dec 2026 02:24:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7562,5 +7533,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T02:01:08.847332+00:00"
+  "updated_utc": "2026-12-20T02:24:17.698205+00:00"
 }
