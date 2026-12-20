@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ee3922dac91e5c6b079b": "2026-12-20T11:25:55+00:00",
     "eee6ab1b5163f37b4fc7": "2026-12-20T10:38:37+00:00",
     "56265ab56bf4c5c0ffe9": "2026-12-20T10:00:00+00:00",
     "c02aba8905d45a1bb3ca": "2026-12-20T09:39:06+00:00",
@@ -3912,38 +3913,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-nsfw-real-dimez-song-lyrics",
-      "summary": "GTA 6 Real Dimez song lyrics officially confirmed",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-17T11:02:36.309029+00:00",
-      "url": "https://insider-gaming.com/gta-6-nsfw-real-dimez-song-out-now-true-lyrics-confirmed/",
-      "tier": "HOT"
-    },
-    {
-      "topic": "fortnite-update-v44-10-winterfest-post-malone",
-      "summary": "Fortnite v44.10 update adds Winterfest and Post Malone",
-      "source": "MP1st",
-      "sent_utc": "2026-12-17T11:02:36.309029+00:00",
-      "url": "https://mp1st.com/title-updates-and-patches/fortnite-update-v44-10-released-as-patch-1-000-242",
-      "tier": "HOT"
-    },
-    {
-      "topic": "world-of-warcraft-forever-raids-nerfed",
-      "summary": "WoW: Forever raids nerfed after low clear rates",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-17T11:02:36.309029+00:00",
-      "url": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
-      "tier": "HOT"
-    },
-    {
-      "topic": "tekken-king-nike-sneaker-collab",
-      "summary": "Tekken x Nike Air Max 1 King collaboration announced",
-      "source": "VGC",
-      "sent_utc": "2026-12-17T11:02:36.309029+00:00",
-      "url": "https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/",
-      "tier": "HOT"
-    },
-    {
       "topic": "gta-6-22-hour-speedrun-world-record",
       "summary": "GTA 6 any% speedrun record set at 21 hours",
       "source": "Insider Gaming",
@@ -4537,54 +4506,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "5",
-        "chronicles",
-        "engine",
-        "fan",
-        "is",
-        "porting",
-        "to",
-        "unreal",
-        "xenoblade"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-18T11:22:14+00:00"
-    },
-    {
-      "tokens": [
-        "ai",
-        "choice",
-        "company",
-        "direction",
-        "generative",
-        "interactive",
-        "makes",
-        "mandating",
-        "not",
-        "paradox",
-        "personal",
-        "policy"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-18T11:22:30+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "4",
-        "atlus",
-        "million",
-        "persona",
-        "reload",
-        "sold",
-        "surpassed",
-        "units"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-18T11:30:00+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -6640,9 +6561,39 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-20T10:38:37+00:00"
+    },
+    {
+      "tokens": [
+        "120hz",
+        "34",
+        "899",
+        "business",
+        "costs",
+        "hp",
+        "inch",
+        "monitor",
+        "oled",
+        "qd",
+        "rate",
+        "refresh"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-20T11:25:55+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ee3922dac91e5c6b079b",
+      "title": "HP’s first 34-inch QD-OLED business monitor features 120Hz refresh rate and costs $899",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/hps-first-34-inch-qd-oled-business-monitor-features-120hz-refresh-rate-and-costs-899",
+      "summary": "HP Series 7 Pro 734wx brings 120Hz Penta Tandem QD-OLED to business monitor HP has published specifications for its Series 7 Pro 734wx, the company's first 34-inch QD-OLED monitor designed...\nKeep on reading: HP’s first 34-inch QD-OLED business monitor features 120Hz refresh rate and costs $899",
+      "published_utc": "2026-12-20T11:25:55+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "eee6ab1b5163f37b4fc7",
       "title": "AMD investigates video playback issues affecting its latest Radeon driver",
@@ -7164,18 +7115,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ef2bb3edd9cbcbaf13a0",
-      "title": "MSI’s 40th anniversary GeForce RTX 5080 sells out at $2,480 in Japanese preorders",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/msis-40th-anniversary-geforce-rtx-5080-sells-out-at-2480-in-japanese-preorders",
-      "summary": "MSI's anniversary RTX 5080 arrives on Christmas Day MSI Japan has confirmed pricing and availability for its DRACO EPIC EDITION hardware series. The GeForce RTX 5080 16G SUPRIM DRACO EPIC...\nKeep on reading: MSI’s 40th anniversary GeForce RTX 5080 sells out at $2,480 in Japanese preorders",
-      "published_utc": "2026-12-19T11:12:01+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7191,7 +7130,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 11:00:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 11:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -7205,14 +7144,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b27b550-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 11:00:32 GMT"
+      "etag": "W/\"6b27bc58-a46\"",
+      "last_modified": "Sun, 20 Dec 2026 11:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 11:01:05 GMT"
+      "last_modified": "Sun, 20 Dec 2026 11:26:09 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7223,5 +7162,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T11:01:54.076011+00:00"
+  "updated_utc": "2026-12-20T11:31:21.736048+00:00"
 }
