@@ -1,5 +1,7 @@
 {
   "seen": {
+    "b86149e3467f874da03e": "2026-12-20T17:30:39+00:00",
+    "cd1205d327cf72ece602": "2026-12-20T17:18:10+00:00",
     "626255a1a1bd5058ccca": "2026-12-20T16:55:34+00:00",
     "f6566ce39280314ec954": "2026-12-20T16:47:46+00:00",
     "044634d476420e0decbb": "2026-12-20T16:00:00+00:00",
@@ -3932,38 +3934,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "digital-foundry-nintendo-switch-2-ndsr-upscaler",
-      "summary": "Digital Foundry explains Nintendo Switch 2 NDSR upscaler",
-      "source": "YouTube: Digital Foundry",
-      "sent_utc": "2026-12-17T17:02:04.282069+00:00",
-      "url": "https://www.youtube.com/watch?v=-k4gAVq6DzA",
-      "tier": "RED"
-    },
-    {
-      "topic": "sony-no-rush-playstation-6-ceo",
-      "summary": "Sony не спешит с PlayStation 6: CEO компании доволен продажами PS5",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-17T17:02:04.282069+00:00",
-      "url": "https://insider-gaming.com/sony-in-no-rush-to-push-next-gen-playstation-6-ceo-says/",
-      "tier": "HOT"
-    },
-    {
-      "topic": "gta-6-unofficial-pc-port-gtx-1060",
-      "summary": "GTA VI запустили на легендарной GTX 1060: реальные цифры FPS",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-17T17:02:04.282069+00:00",
-      "url": "https://videocardz.com/newz/gta-vi-is-now-playable-on-pc-with-a-10-year-old-geforce-gtx-1060",
-      "tier": "HOT"
-    },
-    {
-      "topic": "bethesda-dlc-packs-xbox-game-pass",
-      "summary": "Bethesda раздает DLC для подписчиков Xbox Game Pass",
-      "source": "Xbox Wire",
-      "sent_utc": "2026-12-17T17:02:04.282069+00:00",
-      "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
-      "tier": "HOT"
-    },
-    {
       "topic": "the-game-awards-2026-record-205m-livestreams",
       "summary": "The Game Awards 2026 hits 205 million global livestreams",
       "source": "Bluesky: Shinobi602",
@@ -4362,6 +4332,14 @@
       "sent_utc": "2026-12-20T17:01:51.504713+00:00",
       "url": "https://videocardz.com/newz/asus-ces-2027-oled-monitor-lineup-leaks-includes-4k-360hz-and-qhd-750hz-triple-mode-models",
       "tier": "RED"
+    },
+    {
+      "topic": "steam-2026-playtime-new-releases-share",
+      "summary": "Only 10 percent of Steam playtime in 2026 went to new games",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-20T17:32:04.124684+00:00",
+      "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4373,17 +4351,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "0",
-        "4",
-        "version",
-        "waves",
-        "wuthering"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-18T17:04:43+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -5531,21 +5498,6 @@
     },
     {
       "tokens": [
-        "3",
-        "android",
-        "flip",
-        "handheld",
-        "hinge",
-        "pocket",
-        "redesigned",
-        "retroid",
-        "teases"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-18T17:17:39+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "character",
         "nitsa",
@@ -5973,9 +5925,81 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-20T16:55:34+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "bioshock",
+        "less",
+        "million",
+        "passes",
+        "than",
+        "week",
+        "wishlists"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-19T16:31:10+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "as",
+        "in",
+        "just",
+        "of",
+        "older",
+        "percent",
+        "players",
+        "playtime",
+        "stick",
+        "to",
+        "went"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-20T17:18:10+00:00"
+    },
+    {
+      "tokens": [
+        "addresses",
+        "free",
+        "gpu",
+        "issue",
+        "laptop",
+        "nvidia",
+        "old",
+        "throttling",
+        "tool",
+        "years"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-20T17:30:39+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "steam-2026-playtime-new-releases-share",
+      "title": "Игроки в Steam игнорируют новинки: лишь 10% времени ушло на игры 2026 года",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+      "summary": "Согласно глобальной статистике Steam Replay 2026, на игры текущего года пришлось всего 10% общего времени игроков (в 2025 году было 14%, а в 2024 — 15%). При этом 42% времени ушло на проекты возрастом от 1 до 7 лет, а 46% — на игры, которым 8 лет и больше. Медианный пользователь Steam за год сыграл в 4 игры.",
+      "published_utc": "2026-12-20T17:32:04.124684+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "b86149e3467f874da03e",
+      "title": "Free tool addresses years-old NVIDIA laptop GPU throttling issue",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/free-tool-addresses-years-old-nvidia-laptop-gpu-throttling-issue",
+      "summary": "NVIDIA laptop GPUs can get stuck at 210 MHz due to incorrect power readings A developer known as SimphiweGithub has released an open-source tool that restores performance on NVIDIA laptop...\nKeep on reading: Free tool addresses years-old NVIDIA laptop GPU throttling issue",
+      "published_utc": "2026-12-20T17:30:39+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "asus-ces-2027-oled-monitor-lineup-leaks-4k-360hz-qhd-750hz",
       "title": "Утечка CES 2027: ASUS готовит OLED-мониторы с 4K 360Hz и QHD 750Hz",
@@ -6543,7 +6567,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 16:58:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 17:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -6557,14 +6581,14 @@
       "etag": "W/\"cad173166fb70fea29931ac7849f1e39\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2809b0-a48\"",
-      "last_modified": "Sun, 20 Dec 2026 17:00:32 GMT"
+      "etag": "W/\"6b2810b8-a48\"",
+      "last_modified": "Sun, 20 Dec 2026 17:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Sun, 20 Dec 2026 15:22:40 GMT"
+      "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 17:00:05 GMT"
+      "last_modified": "Sun, 20 Dec 2026 17:26:19 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -6575,5 +6599,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T17:01:51.878990+00:00"
+  "updated_utc": "2026-12-20T17:32:04.647902+00:00"
 }
