@@ -1,5 +1,6 @@
 {
   "seen": {
+    "56265ab56bf4c5c0ffe9": "2026-12-20T10:00:00+00:00",
     "c02aba8905d45a1bb3ca": "2026-12-20T09:39:06+00:00",
     "9bfbf77a57df1739bc36": "2026-12-20T09:05:00+00:00",
     "e855480ee9d2790c9556": "2026-12-20T08:07:55+00:00",
@@ -4553,56 +4554,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "10",
-        "2",
-        "3",
-        "amd",
-        "apu",
-        "go",
-        "gpu",
-        "improves",
-        "including",
-        "legion",
-        "lenovo",
-        "performance"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-18T10:12:51+00:00"
-    },
-    {
-      "tokens": [
-        "1286",
-        "18",
-        "answers",
-        "connections",
-        "friday",
-        "hints",
-        "nyt",
-        "today"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T10:13:07+00:00"
-    },
-    {
-      "tokens": [
-        "000",
-        "33",
-        "at",
-        "ballpark",
-        "blast",
-        "capacity",
-        "counter",
-        "las",
-        "major",
-        "playoffs",
-        "strike",
-        "vegas"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T10:23:36+00:00"
-    },
-    {
-      "tokens": [
         "breaks",
         "console",
         "gta",
@@ -6545,24 +6496,6 @@
     },
     {
       "tokens": [
-        "1",
-        "2",
-        "an",
-        "dispatch",
-        "fully",
-        "going",
-        "in",
-        "is",
-        "on",
-        "uncensored",
-        "upcoming",
-        "update"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-18T10:15:00+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "at",
         "fan",
@@ -6577,23 +6510,6 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-19T22:44:05+00:00"
-    },
-    {
-      "tokens": [
-        "8",
-        "ace",
-        "best",
-        "combat",
-        "demo",
-        "free",
-        "lets",
-        "of",
-        "one",
-        "sample",
-        "you"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-18T10:15:00+00:00"
     },
     {
       "tokens": [
@@ -6772,6 +6688,21 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-20T09:39:06+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "art",
+        "best",
+        "box",
+        "is",
+        "man",
+        "mega",
+        "poll",
+        "which"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-20T10:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -6787,6 +6718,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: VideoCardz"
+    },
+    {
+      "id": "56265ab56bf4c5c0ffe9",
+      "title": "Poll: Which Mega Man 5 Box Art Is The Best?",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/poll-which-mega-man-5-box-art-is-the-best",
+      "summary": "5 alive.\nHello chums, and welcome back to another edition of Box Art Brawl !\nLast week, we looked at the Wii title Red Steel 2 in a classic three-way brawl. It was a close one too: Europe just about managed to seize the win with its design, nabbing 49% of the vote. Japan came in second with 43%, and North America... well, folks didn't like that it was basically the European design zoomed in. It managed 8%.\nRead the f",
+      "published_utc": "2026-12-20T10:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "9bfbf77a57df1739bc36",
@@ -7284,18 +7227,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ffa7c6a06581bdd62533",
-      "title": "Intel makes The Elder Scrolls 12.6% faster on Xe3 graphics with a single line of code",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/intel-makes-the-elder-scrolls-12-6-faster-on-xe3-graphics-with-a-single-line-of-code",
-      "summary": "Intel doubles the subgroup size for Xe3 graphics Intel has merged another gaming performance optimization into its open-source Linux graphics driver. This time, the change involves a single conditional statement...\nKeep on reading: Intel makes The Elder Scrolls 12.6% faster on Xe3 graphics with a single line of code",
-      "published_utc": "2026-12-19T10:12:38+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7311,7 +7242,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 09:58:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 10:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -7325,14 +7256,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b27a740-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 10:00:32 GMT"
+      "etag": "W/\"6b27ae49-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 10:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 09:56:37 GMT"
+      "last_modified": "Sun, 20 Dec 2026 10:30:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7343,5 +7274,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T10:02:30.748393+00:00"
+  "updated_utc": "2026-12-20T10:31:21.786540+00:00"
 }
