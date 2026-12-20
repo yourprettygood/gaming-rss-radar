@@ -1,5 +1,7 @@
 {
   "seen": {
+    "9f32a2a7df8a2958b9c5": "2026-12-20T21:53:52+00:00",
+    "3085a3d68655d5d07302": "2026-12-20T21:30:18+00:00",
     "cb308cd3c6a066f6af55": "2026-12-20T21:24:43+00:00",
     "3b0c97bdcd971316d304": "2026-12-20T21:02:55+00:00",
     "dfde557ae9f8530b2ec6": "2026-12-20T19:46:18+00:00",
@@ -3940,22 +3942,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "sideshow-rockstar-official-gta-6-figures",
-      "summary": "Rockstar and Sideshow announce official GTA 6 figures",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-17T21:32:16.747969+00:00",
-      "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures/",
-      "tier": "RED"
-    },
-    {
-      "topic": "dune-20k-3d-fan-remake-released",
-      "summary": "Dune 2 gets a 3D fan remake DUNE 20K",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-17T21:32:16.747969+00:00",
-      "url": "https://www.dsogaming.com/news/dune-2-gets-an-amazing-3d-fan-remake-available-now/",
-      "tier": "HOT"
-    },
-    {
       "topic": "paradox-interactive-mandatory-generative-ai-development",
       "summary": "Paradox makes generative AI mandatory for internal development",
       "source": "Insider Gaming",
@@ -4242,6 +4228,14 @@
       "sent_utc": "2026-12-20T17:32:04.124684+00:00",
       "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
       "tier": "HOT"
+    },
+    {
+      "topic": "lady-gaga-witcher-4-motion-capture",
+      "summary": "Lady Gaga discusses her motion capture role in The Witcher 4",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-20T22:01:22.543799+00:00",
+      "url": "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4253,30 +4247,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "accept",
-        "cancellation",
-        "demo",
-        "events",
-        "fest",
-        "next",
-        "post",
-        "valve",
-        "won"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T21:46:13+00:00"
-    },
-    {
-      "tokens": [
-        "light",
-        "town",
-        "up"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-18T21:56:00+00:00"
-    },
     {
       "tokens": [
         "capcom",
@@ -5634,9 +5604,63 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-20T21:24:43+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "capture",
+        "felt",
+        "freeing",
+        "gaga",
+        "lady",
+        "motion",
+        "so",
+        "witcher"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-20T21:30:18+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "director",
+        "gaga",
+        "in",
+        "lady",
+        "sing",
+        "witcher",
+        "won"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-20T21:53:52+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "lady-gaga-witcher-4-motion-capture",
+      "title": "Леди Гага сыграет персонажа по имени Аурелия в The Witcher 4",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/",
+      "summary": "На The Game Awards 2026 представили трейлер The Witcher 4 от CD Projekt Red, где раскрыли участие Леди Гаги. Певица озвучила персонажа Аурелию, а также подарила ей свою внешность и записала motion capture. По ее словам, процесс работы над mocap оказался «освобождающим» из-за отсутствия грима и костюмов, а релиз игры намечен на 2028 год.",
+      "published_utc": "2026-12-20T22:01:22.543799+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Подтверждено Insider Gaming с презентации на TGA 2026 и интервью IGN."
+    },
+    {
+      "id": "9f32a2a7df8a2958b9c5",
+      "title": "Lady Gaga Won’t Sing in The Witcher 4, Director Confirms",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/cd-projekt-red-lady-gaga-wont-sing-the-witcher-4/",
+      "summary": "Lady Gaga will not sing in The Witcher 4, director Sebastian Kalemba stated in a recent interview. Still, he promises her performance will not disappoint fans.",
+      "published_utc": "2026-12-20T21:53:52+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "cb308cd3c6a066f6af55",
       "title": "Gentle Mates Win Project Blender 2026 Phase 3",
@@ -6167,28 +6191,28 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 21:30:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 21:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
       "last_modified": "Sun, 20 Dec 2026 07:27:19 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"ec48c324014f8f0b353447a710b15d08\"",
-      "last_modified": "Sun, 20 Dec 2026 21:26:05 GMT"
+      "etag": "W/\"701bf7b0a07a22d11da2250870276dec\"",
+      "last_modified": "Sun, 20 Dec 2026 21:56:28 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"869cae2ccc8d622cd286cb00b1416f49\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2848f8-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 21:30:32 GMT"
+      "etag": "W/\"6b285000-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 22:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 21:30:15 GMT"
+      "last_modified": "Sun, 20 Dec 2026 21:59:40 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6199,5 +6223,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-20T21:31:41.099260+00:00"
+  "updated_utc": "2026-12-20T22:01:23.088934+00:00"
 }
