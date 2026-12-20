@@ -1,5 +1,8 @@
 {
   "seen": {
+    "b02d2452f8a86012460e": "2026-12-20T01:00:00+00:00",
+    "f843b14b53b4e0998bf9": "2026-12-20T00:51:18.796000+00:00",
+    "46490702a088044d6b06": "2026-12-20T00:30:23+00:00",
     "75e6561020a7c4651dc6": "2026-12-20T00:10:10.862000+00:00",
     "c27565fe5571d0f9afda": "2026-12-19T22:44:05+00:00",
     "cdcd7e1fe4ec20d3d686": "2026-12-19T21:00:00+00:00",
@@ -4546,6 +4549,14 @@
       "sent_utc": "2026-12-19T19:01:51.995906+00:00",
       "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
       "tier": "RED"
+    },
+    {
+      "topic": "sony-enhanced-shopping-experience-ps-direct-2027",
+      "summary": "Sony cancels PS Direct pre-orders for 2027 store update",
+      "source": "Push Square",
+      "sent_utc": "2026-12-20T01:01:47.841918+00:00",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4557,18 +4568,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "hyped",
-        "in",
-        "massive",
-        "minute",
-        "montage"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-18T01:00:00+00:00"
-    },
     {
       "tokens": [
         "added",
@@ -6979,9 +6978,77 @@
       ],
       "source": "Bluesky: Tom Warren",
       "first_seen_utc": "2026-12-20T00:10:10.862000+00:00"
+    },
+    {
+      "tokens": [
+        "avatar",
+        "fighting",
+        "legends",
+        "tagah"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-20T00:30:23+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "cancelled",
+        "enhanced",
+        "experience",
+        "in",
+        "many",
+        "orders",
+        "pre",
+        "preparing",
+        "shopping",
+        "sony"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-20T01:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "sony-enhanced-shopping-experience-ps-direct-2027",
+      "title": "Sony массово отменяет предзаказы: подготовка к «улучшенному магазину» в 2027 году",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
+      "summary": "Sony рассылает уведомления об отмене предзаказов на God of War Laufey Collector’s Box и контроллер FlexStrike из-за запуска «улучшенного опыта покупок» на PS Direct в 2027 году. Компания заверяет, что оплата не списывалась, однако пользователи Reddit сообщают, что на сайте заказы пока числятся активными. Вероятно, клиентам придется оформлять покупку заново после обновления платформы.",
+      "published_utc": "2026-12-20T01:01:47.841918+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Информация подтверждена рассылкой писем пользователям, данные о статусе заказов на сайте разнятся."
+    },
+    {
+      "id": "f843b14b53b4e0998bf9",
+      "title": "Tagah Reveal Trailer (Avatar Legends: The Fighting Game) - DLC free to claim from Dec 21 - Dec 27 www.youtube.com/watch?v=hF62...",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n52sltwwl22k",
+      "summary": "Tagah Reveal Trailer (Avatar Legends: The Fighting Game) - DLC free to claim from Dec 21 - Dec 27 www.youtube.com/watch?v=hF62...\n[Bluesky engagement: 17 likes, 0 reposts, 1 replies]",
+      "published_utc": "2026-12-20T00:51:18.796000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 17,
+        "reposts": 0,
+        "replies": 1
+      }
+    },
+    {
+      "id": "46490702a088044d6b06",
+      "title": "Avatar Legends: The Fighting Game - Tagah Reveal Trailer | PS5 Games",
+      "source": "YouTube: PlayStation",
+      "url": "https://www.youtube.com/watch?v=7hFJpLbZnl4",
+      "summary": "After 5,000 years, Tagah breaks free and joins Avatar Legends: The Fighting Game in Patch 5.0, dropping 12/21 on Playstation 5!\n#ps5 #ps5games #avatarlegendsthefightinggame",
+      "published_utc": "2026-12-20T00:30:23+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "75e6561020a7c4651dc6",
       "title": "looks like Logitech finally fixed the crazy battery drain issues on the PRO X3 SUPERSTRIKE. New firmware updates for both the mouse and rece",
@@ -7510,18 +7577,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "da6d66099c3b2368d6f7",
-      "title": "Rocket League – Season 25 Gameplay Trailer – Nintendo Switch",
-      "source": "YouTube: Nintendo America",
-      "url": "https://www.youtube.com/watch?v=MDiWfsEztBk",
-      "summary": "Rocket League Season 25 is live now on Nintendo Switch:\nEarn rewards with the Auto Tournament Refresh, see the first inductees into the Rocket League Hall of Fame, play new and returning limited-time events, and explore a new Rocket Pass!\n#RocketLeague\nVisit Nintendo.com for more info:\nFollow Nintendo of America",
-      "published_utc": "2026-12-19T01:00:10+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7537,7 +7592,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 00:30:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 00:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7551,14 +7606,14 @@
       "etag": "W/\"b10fcd85e9ddeab1ebabaf268f88aae6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2721a8-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 00:30:32 GMT"
+      "etag": "W/\"6b2728b0-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 01:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 00:30:53 GMT"
+      "last_modified": "Sun, 20 Dec 2026 01:01:01 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7569,5 +7624,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T00:31:38.781988+00:00"
+  "updated_utc": "2026-12-20T01:01:48.342111+00:00"
 }
