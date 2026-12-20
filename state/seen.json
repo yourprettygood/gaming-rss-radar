@@ -1,5 +1,6 @@
 {
   "seen": {
+    "eee6ab1b5163f37b4fc7": "2026-12-20T10:38:37+00:00",
     "56265ab56bf4c5c0ffe9": "2026-12-20T10:00:00+00:00",
     "c02aba8905d45a1bb3ca": "2026-12-20T09:39:06+00:00",
     "9bfbf77a57df1739bc36": "2026-12-20T09:05:00+00:00",
@@ -3911,22 +3912,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "hideo-kojima-od-refinement-phase",
-      "summary": "Hideo Kojima confirms OD has entered refinement phase",
-      "source": "MP1st",
-      "sent_utc": "2026-12-17T10:31:25.257321+00:00",
-      "url": "https://mp1st.com/news/od-entered-refinement-phase-hideo-kojima-confirms",
-      "tier": "RED"
-    },
-    {
-      "topic": "gigabyte-denies-rtth-4090-warranty-pcb-deformation",
-      "summary": "Gigabyte denies RTX 4090 warranty over PCB deformation",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-17T10:31:25.257321+00:00",
-      "url": "https://videocardz.com/newz/gigabyte-denies-warranty-on-2kg-rtx-4090-over-pcb-deformation-despite-owner-claiming-to-be-using-anti-sag-support",
-      "tier": "HOT"
-    },
-    {
       "topic": "gta-6-nsfw-real-dimez-song-lyrics",
       "summary": "GTA 6 Real Dimez song lyrics officially confirmed",
       "source": "Insider Gaming",
@@ -4552,68 +4537,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "breaks",
-        "console",
-        "gta",
-        "records",
-        "sales",
-        "surges",
-        "time",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-18T10:43:44+00:00"
-    },
-    {
-      "tokens": [
-        "3070",
-        "3080",
-        "geforce",
-        "gpu",
-        "repurposed",
-        "returns",
-        "rtx",
-        "ti",
-        "uses"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-18T10:45:37+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "400",
-        "9070",
-        "backplates",
-        "devil",
-        "powercolor",
-        "radeon",
-        "reactive",
-        "red",
-        "relics",
-        "rx",
-        "uv"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-18T10:48:54+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "based",
-        "classic",
-        "fallout",
-        "isometric",
-        "mod",
-        "rpg",
-        "turn",
-        "turns"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-18T10:59:04+00:00"
-    },
     {
       "tokens": [
         "5",
@@ -6703,9 +6626,35 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-20T10:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "affecting",
+        "amd",
+        "driver",
+        "investigates",
+        "issues",
+        "latest",
+        "playback",
+        "radeon"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-20T10:38:37+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "eee6ab1b5163f37b4fc7",
+      "title": "AMD investigates video playback issues affecting its latest Radeon driver",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/amd-investigates-video-playback-issues-affecting-its-latest-radeon-driver",
+      "summary": "AMD Radeon users report broken video playback after Adrenalin 26.12.1 driver update Radeon RX 6000 and RX 7000 users affected AMD's latest graphics driver reportedly introduces a bug affecting hardware-accelerated...\nKeep on reading: AMD investigates video playback issues affecting its latest Radeon driver",
+      "published_utc": "2026-12-20T10:38:37+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "gta-6-ps5-pro-120-fps-frame-generation-mod",
       "title": "Моддеры разогнали GTA VI до 120 FPS на PS5 Pro с помощью генерации кадров",
@@ -7242,7 +7191,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 10:30:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 11:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -7256,14 +7205,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b27ae49-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 10:30:33 GMT"
+      "etag": "W/\"6b27b550-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 11:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 10:30:58 GMT"
+      "last_modified": "Sun, 20 Dec 2026 11:01:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7274,5 +7223,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T10:31:21.786540+00:00"
+  "updated_utc": "2026-12-20T11:01:54.076011+00:00"
 }
