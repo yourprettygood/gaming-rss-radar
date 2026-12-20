@@ -4261,33 +4261,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "by",
-        "palworld",
-        "side",
-        "update"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-18T20:03:14+00:00"
-    },
-    {
-      "tokens": [
-        "arcade",
-        "available",
-        "em",
-        "horde",
-        "in",
-        "on",
-        "outbreak",
-        "slay",
-        "take",
-        "up",
-        "vengeance"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-18T20:30:00+00:00"
-    },
-    {
-      "tokens": [
         "delays",
         "estimates",
         "shipping",
@@ -6169,18 +6142,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "93da923c8ae552895023",
-      "title": "Capcom Wants More Onimusha Games and Hopes Fans Won’t Wait “Another 20 Years”",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/capcom-wants-more-onimusha-games",
-      "summary": "After 20 years since the previous mainline entry, Onimusha: Way of the Sword marked the series’ return with a new main instalment.\nThe game has already sold over 2 million copies, which is great news for Capcom and the future of the series.\nNow, the company has shared its thoughts on what comes next, and it seems there could be more Onimusha games in the future.\nRELATED\nSony Uses Cigarette Smoke to Test PS5's Durabil",
-      "published_utc": "2026-12-19T20:09:51+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6196,7 +6157,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 19:58:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 20:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -6210,14 +6171,14 @@
       "etag": "W/\"cad173166fb70fea29931ac7849f1e39\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2833e0-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 20:00:32 GMT"
+      "etag": "W/\"6b283ae8-a46\"",
+      "last_modified": "Sun, 20 Dec 2026 20:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 19:59:05 GMT"
+      "last_modified": "Sun, 20 Dec 2026 20:30:50 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6228,5 +6189,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-20T20:01:49.396068+00:00"
+  "updated_utc": "2026-12-20T20:31:05.739809+00:00"
 }
