@@ -4564,24 +4564,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "28",
-        "beloved",
-        "blessing",
-        "god",
-        "in",
-        "japan",
-        "konosuba",
-        "on",
-        "prosperity",
-        "to",
-        "town",
-        "wonderful"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-18T03:48:53+00:00"
-    },
-    {
-      "tokens": [
         "adds",
         "albums",
         "every",
@@ -7476,7 +7458,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 03:28:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 03:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7490,14 +7472,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b274bd8-a48\"",
-      "last_modified": "Sun, 20 Dec 2026 03:30:32 GMT"
+      "etag": "W/\"6b2752e0-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 04:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 03:25:52 GMT"
+      "last_modified": "Sun, 20 Dec 2026 04:01:21 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7508,5 +7490,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T03:31:29.730090+00:00"
+  "updated_utc": "2026-12-20T04:01:35.211498+00:00"
 }
