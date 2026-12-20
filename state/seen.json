@@ -1,5 +1,6 @@
 {
   "seen": {
+    "02fe1eb0df8445b57552": "2026-12-20T06:55:00+00:00",
     "222d561d8eb723c29b0c": "2026-12-20T03:00:32+00:00",
     "23825e9cd9994d3f871f": "2026-12-20T01:14:29+00:00",
     "b02d2452f8a86012460e": "2026-12-20T01:00:00+00:00",
@@ -6812,24 +6813,6 @@
     },
     {
       "tokens": [
-        "12",
-        "com",
-        "drag",
-        "dragon",
-        "early",
-        "free",
-        "gematsu",
-        "monsters",
-        "quest",
-        "update",
-        "withered",
-        "world"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-18T07:06:07.958000+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "character",
         "nitsa",
@@ -6841,6 +6824,18 @@
     }
   ],
   "brief_pool": [
+    {
+      "id": "02fe1eb0df8445b57552",
+      "title": "Avatar Legends: The Fighting Game Bolsters Roster With New DLC Fighter",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-bolsters-roster-with-new-dlc-fighter",
+      "summary": "Tagah is free to download until 27th December.\nFollowing a performance update on the Switch 2 last month, Avatar Legends: The Fighting Game has now lifted the lid on Patch 5.0 .\nThis will include the arrival of the character Tagah, who breaks free after 5,000 years. He will be \"free to download and keep\" between the 21st - 27th December 2026 , and comes with alternate colours and a new HUD. After this you'll have to ",
+      "published_utc": "2026-12-20T06:55:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "222d561d8eb723c29b0c",
       "title": "NTE - V1.6 \"Nitsa\" Character Trailer | PS5 Games",
@@ -7329,18 +7324,6 @@
         "reposts": 0,
         "replies": 0
       }
-    },
-    {
-      "id": "5f657f08efe0d17bfe39",
-      "title": "New Screenshots for Crysis RTX Remix Path Tracing Mod",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/pc-performance-analyses/new-screenshots-for-crysis-rtx-remix-path-tracing-mod/",
-      "summary": "NVIDIA’s Jacob Freeman has shared some new screenshots from xoxor4d’s upcoming RTX Remix Path Tracing Mod for Crysis. These screenshots show what the game currently looks like with this unreleased WIP RTX Remix Mod. From what I can see, the new screenshots seem to match the game’s original colors and saturation. A lot of readers … Continue reading New Screenshots for Crysis RTX Remix Path Tracing Mod →",
-      "published_utc": "2026-12-19T07:12:53+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7356,7 +7339,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 06:58:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 07:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7370,14 +7353,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b277d11-a48\"",
-      "last_modified": "Sun, 20 Dec 2026 07:00:33 GMT"
+      "etag": "W/\"6b278418-a49\"",
+      "last_modified": "Sun, 20 Dec 2026 07:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 07:00:11 GMT"
+      "last_modified": "Sun, 20 Dec 2026 07:30:57 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7388,5 +7371,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T07:01:22.618723+00:00"
+  "updated_utc": "2026-12-20T07:31:06.480987+00:00"
 }
