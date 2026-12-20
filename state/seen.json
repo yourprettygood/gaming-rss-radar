@@ -1,6 +1,8 @@
 {
   "seen": {
+    "044634d476420e0decbb": "2026-12-20T16:00:00+00:00",
     "f9f404e55cca047866a9": "2026-12-20T15:59:12+00:00",
+    "b6925d7ac46f72bf515b": "2026-12-20T15:36:21+00:00",
     "7230fd47df2246e3c7ef": "2026-12-20T15:34:29+00:00",
     "cb8bbd2c6e2d5ca00408": "2026-12-20T15:22:40+00:00",
     "45ebbc3e13d4f071196c": "2026-12-20T15:15:00+00:00",
@@ -3928,14 +3930,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "stalker-shadow-of-chernobyl-path-tracing-mod",
-      "summary": "S.T.A.L.K.E.R. Shadow of Chernobyl gets Path Tracing mod",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-17T16:02:44.071591+00:00",
-      "url": "https://www.dsogaming.com/mods/s-t-a-l-k-e-r-shadow-of-chernobyl-mod-adds-path-tracing/",
-      "tier": "HOT"
-    },
-    {
       "topic": "gta-6-november-2026-us-spending-boost",
       "summary": "GTA 6 and Zelda boost US spending to $7.14bn",
       "source": "Reddit: r/Games",
@@ -4366,6 +4360,14 @@
       "sent_utc": "2026-12-20T12:01:27.833574+00:00",
       "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
       "tier": "HOT"
+    },
+    {
+      "topic": "dlss-5-web-browser-nvidia-endorsement",
+      "summary": "Developer runs DLSS 5 in custom web browser with NVIDIA endorsement",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-20T16:32:09.107856+00:00",
+      "url": "https://videocardz.com/newz/someone-figured-out-how-to-run-dlss-5-in-a-web-browser-earns-endorsement-from-nvidias-dlss-research-director",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4377,99 +4379,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "3d",
-        "abyss",
-        "goddess",
-        "metroidvania",
-        "moonblade",
-        "of"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-18T16:03:29+00:00"
-    },
-    {
-      "tokens": [
-        "20",
-        "before",
-        "consider",
-        "deals",
-        "feature",
-        "members",
-        "plus",
-        "ps",
-        "sale",
-        "store"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-18T16:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "adds",
-        "cpu",
-        "multithreading",
-        "physx",
-        "several",
-        "support",
-        "to",
-        "unhobblex"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-18T16:19:20+00:00"
-    },
-    {
-      "tokens": [
-        "11",
-        "199",
-        "good",
-        "how",
-        "is",
-        "laptop",
-        "walmart",
-        "windows"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-18T16:19:28+00:00"
-    },
-    {
-      "tokens": [
-        "connector",
-        "intel",
-        "itx",
-        "maxsun",
-        "mcio",
-        "mini",
-        "motherboard",
-        "to",
-        "z990"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-18T16:19:42+00:00"
-    },
-    {
-      "tokens": [
-        "collab",
-        "fortnite",
-        "palworld",
-        "pulled",
-        "suddenly"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T16:23:04+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "bioshock",
-        "hits",
-        "million",
-        "wishlists"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T16:23:23+00:00"
-    },
     {
       "tokens": [
         "75",
@@ -5842,24 +5751,6 @@
     },
     {
       "tokens": [
-        "8",
-        "ace",
-        "combat",
-        "demo",
-        "flying",
-        "four",
-        "free",
-        "high",
-        "in",
-        "missions",
-        "of",
-        "play"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-18T16:09:50+00:00"
-    },
-    {
-      "tokens": [
         "aggressively",
         "as",
         "ceo",
@@ -6087,9 +5978,69 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-20T15:59:12+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "browser",
+        "director",
+        "dlss",
+        "earns",
+        "endorsement",
+        "figured",
+        "how",
+        "in",
+        "nvidia",
+        "research",
+        "run"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-20T15:36:21+00:00"
+    },
+    {
+      "tokens": [
+        "can",
+        "convinced",
+        "cycles",
+        "day",
+        "do",
+        "me",
+        "night",
+        "one",
+        "opinion",
+        "real",
+        "time"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-20T16:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "dlss-5-web-browser-nvidia-endorsement",
+      "title": "Энтузиаст запустил DLSS 5 в веб-браузере — и получил похвалу от NVIDIA",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/someone-figured-out-how-to-run-dlss-5-in-a-web-browser-earns-endorsement-from-nvidias-dlss-research-director",
+      "summary": "Инди-разработчик Павел запустил нейронный рендеринг NVIDIA DLSS 5 прямо в кастомном браузере MegaBrowser, используя публичные библиотеки RTX Remix 1.6. Технология работает на уровне браузера для любых веб-игр без их адаптации. Директор по прикладным исследованиям глубокого обучения NVIDIA Эдвард Лю оценил проект словами «Наконец-то кто-то это попробовал». Для официальной работы DLSS 5 требуется серия RTX 50, хотя мод",
+      "published_utc": "2026-12-20T16:32:09.107856+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Подтверждено публикацией VideoCardz и постом Эдварда Лю в X."
+    },
+    {
+      "id": "044634d476420e0decbb",
+      "title": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
+      "summary": "Timey whiney.\nIn an unlikely twist for me, I spent most of my Switch 2 time this year in life sims. It's a genre that I've never really been all that deep on in the past, but if any games were going to do it, a Pokémon-meets-Animal-Crossing mash-up and a sequel to one of my favourite 3DS titles feel like a fair shout.\nAnd so I found myself dedicating just about all of my time to Pokopia and Tomodachi Life: Living the",
+      "published_utc": "2026-12-20T16:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "f9f404e55cca047866a9",
       "title": "Mesen3D Aims to Let You Play Your Favourite SNES Games in Full 3D",
@@ -6604,22 +6555,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "a704efe5eacd15cbb362",
-      "title": "Baby 🔥🥘",
-      "source": "Bluesky: Shinobi602",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4zvvvdnsc2t",
-      "summary": "Baby 🔥🥘\n[Bluesky engagement: 22 likes, 0 reposts, 4 replies]",
-      "published_utc": "2026-12-19T16:17:57.285000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 22,
-        "reposts": 0,
-        "replies": 4
-      }
     }
   ],
   "feed_cache": {
@@ -6635,7 +6570,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 16:00:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 16:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -6646,17 +6581,17 @@
       "last_modified": "Sun, 20 Dec 2026 15:34:30 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"c34da6107bfd797d265e14c7ef284f06\""
+      "etag": "W/\"cad173166fb70fea29931ac7849f1e39\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b27fba0-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 16:00:32 GMT"
+      "etag": "W/\"6b2802a8-a48\"",
+      "last_modified": "Sun, 20 Dec 2026 16:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 15:22:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 16:01:18 GMT"
+      "last_modified": "Sun, 20 Dec 2026 16:25:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -6667,5 +6602,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T16:02:04.292582+00:00"
+  "updated_utc": "2026-12-20T16:32:09.462350+00:00"
 }
