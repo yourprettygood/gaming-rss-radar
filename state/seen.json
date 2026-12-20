@@ -3904,14 +3904,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "california-police-recover-200m-stolen-nvidia-chips",
-      "summary": "California police recover $200M in stolen Nvidia chips",
-      "source": "Reddit: r/pcmasterrace",
-      "sent_utc": "2026-12-17T01:31:53.213461+00:00",
-      "url": "https://www.reddit.com/r/pcmasterrace/comments/1ymqcnt/california_police_chase_uncovers_more_than_200m/",
-      "tier": "RED"
-    },
-    {
       "topic": "the-legend-of-heroes-trails-beyond-the-horizon-2-announced",
       "summary": "Trails beyond the Horizon II announced for 2027",
       "source": "Reddit: r/Games",
@@ -4569,17 +4561,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "danmaku",
-        "fighting",
-        "niku",
-        "project",
-        "touhou"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-18T01:43:45+00:00"
-    },
     {
       "tokens": [
         "3",
@@ -6164,24 +6145,6 @@
     },
     {
       "tokens": [
-        "2",
-        "art",
-        "box",
-        "capcom",
-        "card",
-        "dual",
-        "key",
-        "man",
-        "mega",
-        "notice",
-        "override",
-        "updates"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-18T02:00:00+00:00"
-    },
-    {
-      "tokens": [
         "663",
         "issue",
         "playing",
@@ -7552,34 +7515,6 @@
         "replies": 3
       },
       "verification_ru": "🔎 Первоисточник: Shinobi602"
-    },
-    {
-      "id": "726eeb8aaf88f7d853ec",
-      "title": "Xbox x Skydance - \"Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series w",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n4yf3ox2pk25",
-      "summary": "Xbox x Skydance - \"Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series will be executive produced by Kilter Films’ Jonathan Nolan, Lisa Joy, and Athena Wickham.\" news.xbox.com/en-us/2026/1...\n[Bluesky engagement: 3 likes, 0 reposts, 1 replies]",
-      "published_utc": "2026-12-19T01:44:18.575000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 3,
-        "reposts": 0,
-        "replies": 1
-      }
-    },
-    {
-      "id": "8982e0bba63c8e4c82c4",
-      "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
-      "summary": "Today, we’re excited to share that we’re expanding our partnership with Skydance to bring two of our most iconic worlds to new screens. Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series will be executive produced by Kilter Films’ Jonathan Nolan, Lisa Joy, and Athena Wickham.\nHalo and Warcraft are two of the most beloved franchises in video gaming. ",
-      "published_utc": "2026-12-19T01:42:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7595,7 +7530,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 01:28:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 01:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b26da92-135c\"",
@@ -7609,14 +7544,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b272fb8-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 01:30:32 GMT"
+      "etag": "W/\"6b2736c0-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 02:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 19 Dec 2026 16:31:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 01:29:38 GMT"
+      "last_modified": "Sun, 20 Dec 2026 02:00:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7627,5 +7562,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T01:31:35.970539+00:00"
+  "updated_utc": "2026-12-20T02:01:08.847332+00:00"
 }
