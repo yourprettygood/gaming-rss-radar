@@ -1,5 +1,6 @@
 {
   "seen": {
+    "dfde557ae9f8530b2ec6": "2026-12-20T19:46:18+00:00",
     "65327a3926a4668be64a": "2026-12-20T19:19:15+00:00",
     "aa6ae4275b6e55247858": "2026-12-20T18:41:39+00:00",
     "f5ac5bdfe0c13ea5f1c6": "2026-12-20T17:51:05+00:00",
@@ -3937,14 +3938,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "outlast-live-action-film-neon",
-      "summary": "Live-action Outlast film in development by NEON",
-      "source": "Bluesky: Shinobi602",
-      "sent_utc": "2026-12-17T19:31:48.440493+00:00",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n4v7obobrs2v",
-      "tier": "RED"
-    },
-    {
       "topic": "guild-wars-3-vahti-playable-species",
       "summary": "Guild Wars 3 reveals new vahti playable species",
       "source": "Insider Gaming",
@@ -4266,50 +4259,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "555",
-        "cheer",
-        "episode",
-        "goty",
-        "holiday",
-        "podcast"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-18T19:32:21+00:00"
-    },
-    {
-      "tokens": [
-        "adds",
-        "bethesda",
-        "mod",
-        "ray",
-        "starfield",
-        "starlight",
-        "to",
-        "tracing"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-18T20:01:15+00:00"
-    },
-    {
-      "tokens": [
-        "ai",
-        "as",
-        "bioshock",
-        "but",
-        "can",
-        "co",
-        "creative",
-        "creator",
-        "dev",
-        "in",
-        "incredibly",
-        "interested"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-18T20:01:20+00:00"
-    },
     {
       "tokens": [
         "by",
@@ -5700,9 +5649,35 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-20T19:19:15+00:00"
+    },
+    {
+      "tokens": [
+        "budget",
+        "cuts",
+        "esports",
+        "huge",
+        "rainbow",
+        "six",
+        "sum",
+        "ubisoft"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-20T19:46:18+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "dfde557ae9f8530b2ec6",
+      "title": "Ubisoft Cuts Huge Sum From Rainbow Six Esports Budget",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/ubisoft-cut-rainbow-six-budget-millions/",
+      "summary": "Ubisoft has revealed massive changes to the Rainbow Six Siege esports ecosystem that includes millions of dollars of cuts from prize pools.",
+      "published_utc": "2026-12-20T19:46:18+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "65327a3926a4668be64a",
       "title": "Rainbow Six Esports Receives Major Overhaul for 2027",
@@ -6206,18 +6181,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "56b37ab9bc50f7f4adfc",
-      "title": "Feature: Going Platinum: God of War Ragnarok, a Tremendous Sequel and a Pleasure to Plat",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/going-platinum-god-of-war-ragnarok-a-tremendous-sequel-and-a-pleasure-to-plat",
-      "summary": "Thor winner.\nPlatinum Trophy #41: God of War Ragnarok\nDate Earned: 21st November 2022\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-19T20:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6233,28 +6196,28 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 19:28:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 19:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
       "last_modified": "Sun, 20 Dec 2026 07:27:19 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"5563655387524443087276a6b4d8d8a6\"",
-      "last_modified": "Sun, 20 Dec 2026 19:19:17 GMT"
+      "etag": "W/\"577191cae8b6d360f1d2afb6bd6e540e\"",
+      "last_modified": "Sun, 20 Dec 2026 19:47:49 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"cad173166fb70fea29931ac7849f1e39\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b282cd8-a48\"",
-      "last_modified": "Sun, 20 Dec 2026 19:30:32 GMT"
+      "etag": "W/\"6b2833e0-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 20:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 19:30:52 GMT"
+      "last_modified": "Sun, 20 Dec 2026 19:59:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6265,5 +6228,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-20T19:31:12.577645+00:00"
+  "updated_utc": "2026-12-20T20:01:49.396068+00:00"
 }
