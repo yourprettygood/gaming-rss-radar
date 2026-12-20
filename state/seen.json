@@ -1,5 +1,7 @@
 {
   "seen": {
+    "ef8b842cfedbf851fd85": "2026-12-20T13:56:10+00:00",
+    "0ca8644b211d9a85e5e0": "2026-12-20T13:30:00+00:00",
     "74f711330ccd32792f23": "2026-12-20T12:31:00+00:00",
     "066efc1031fc253e3c82": "2026-12-20T12:13:18+00:00",
     "a32f8b3e7f211a1fb1dc": "2026-12-20T11:57:30+00:00",
@@ -3916,30 +3918,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "methodical-games-hires-bungie-veteran-cj-cowan-halo",
-      "summary": "Bungie veteran CJ Cowan joins Methodical Games for Halo",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-17T13:32:10.719129+00:00",
-      "url": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
-      "tier": "HOT"
-    },
-    {
-      "topic": "super-mario-galaxy-2-remastered-pc-path-tracing",
-      "summary": "Super Mario Galaxy 2 unofficial PC port released with path tracing",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-17T13:32:10.719129+00:00",
-      "url": "https://www.dsogaming.com/news/super-mario-galaxy-2-remastered-on-pc-with-path-tracing/",
-      "tier": "HOT"
-    },
-    {
-      "topic": "gigabyte-aorus-master-intel-nova-lake-laptop-ces-2027",
-      "summary": "GIGABYTE teases ultra-thin AORUS MASTER laptop with Intel Nova Lake",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-17T13:32:10.719129+00:00",
-      "url": "https://videocardz.com/newz/gigabyte-teases-ultra-thin-aorus-master-gaming-laptop-with-intel-nova-lake",
-      "tier": "HOT"
-    },
-    {
       "topic": "witcher-4-lady-gaga-villain-reveal",
       "summary": "Lady Gaga designed as main villain for Witcher 4",
       "source": "MP1st",
@@ -4445,71 +4423,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "5",
-        "6",
-        "actor",
-        "better",
-        "gta",
-        "is",
-        "luke",
-        "michael",
-        "much",
-        "ned",
-        "than"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-18T13:34:19+00:00"
-    },
-    {
-      "tokens": [
-        "55",
-        "6",
-        "according",
-        "accounts",
-        "data",
-        "gta",
-        "of",
-        "players",
-        "still",
-        "three",
-        "time",
-        "to"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-18T13:34:20+00:00"
-    },
-    {
-      "tokens": [
-        "260w",
-        "32gb",
-        "arc",
-        "b65",
-        "blower",
-        "board",
-        "cooling",
-        "intel",
-        "introduces",
-        "maxsun",
-        "power",
-        "pro"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-18T13:39:31+00:00"
-    },
-    {
-      "tokens": [
-        "best",
-        "by",
-        "chosen",
-        "composers",
-        "of",
-        "soundtracks"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-18T13:46:09+00:00"
-    },
     {
       "tokens": [
         "25th",
@@ -6221,24 +6134,6 @@
     },
     {
       "tokens": [
-        "12",
-        "blades",
-        "com",
-        "daughter",
-        "devil",
-        "gematsu",
-        "mura",
-        "muramasa",
-        "of",
-        "rebellion",
-        "revenant",
-        "tale"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-18T13:56:49.694000+00:00"
-    },
-    {
-      "tokens": [
         "champions",
         "future",
         "mon",
@@ -6401,9 +6296,62 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-20T12:31:00+00:00"
+    },
+    {
+      "tokens": [
+        "ananta",
+        "free",
+        "microtransactions",
+        "open",
+        "world"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-20T13:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "advice",
+        "ai",
+        "calls",
+        "critics",
+        "crowd",
+        "developers",
+        "epic",
+        "exec",
+        "former",
+        "iq",
+        "kotaku",
+        "lead"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-20T13:56:10+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ef8b842cfedbf851fd85",
+      "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+      "summary": "Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics of the company's chief creative officer as \"the low IQ crowd\".\nRead more",
+      "published_utc": "2026-12-20T13:56:10+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "0ca8644b211d9a85e5e0",
+      "title": "Free PS5 Open World Ananta's Microtransactions Revealed",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
+      "summary": "Cosmix invasion.\nThere have been massive questions about how free-to-play open world Ananta will be monetised, and finally we have our first hint.\nAs part of its pre-release listing, the App Store has assigned several microtransactions to the NetEase published title, which give us a look at the type of currencies that will be available in the final game.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-20T13:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "74f711330ccd32792f23",
       "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
@@ -6887,18 +6835,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "5d29ac769c04d695e32c",
-      "title": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
-      "summary": "Update 1.1.1 arrives next month.\nRuneScape developer Jagex launched its new open-world survival game RuneScape: Dragonwilds on the Switch 2 in September, and while it wasn't exactly where the team wanted it to be at launch , it has slowly updated this version.\nAs part of its end of year post (and January 2027 preview), the developer has now announced Switch 2 improvements are on the way, including an update to perfor",
-      "published_utc": "2026-12-19T14:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6914,7 +6850,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 13:30:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 13:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -6928,14 +6864,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b27d878-a48\"",
-      "last_modified": "Sun, 20 Dec 2026 13:30:32 GMT"
+      "etag": "W/\"6b27df81-a48\"",
+      "last_modified": "Sun, 20 Dec 2026 14:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Sun, 20 Dec 2026 12:31:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 13:56:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 13:30:53 GMT"
+      "last_modified": "Sun, 20 Dec 2026 14:01:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -6946,5 +6882,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T13:31:06.781887+00:00"
+  "updated_utc": "2026-12-20T14:01:29.515829+00:00"
 }
