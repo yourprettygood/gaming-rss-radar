@@ -4306,62 +4306,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "10",
-        "bloomberg",
-        "com",
-        "is",
-        "it",
-        "my",
-        "news",
-        "newslet",
-        "of",
-        "top",
-        "www"
-      ],
-      "source": "Bluesky: Jason Schreier",
-      "first_seen_utc": "2026-12-18T18:03:53.893000+00:00"
-    },
-    {
-      "tokens": [
-        "available",
-        "four",
-        "party",
-        "player",
-        "poncle",
-        "vampire"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-18T18:12:00+00:00"
-    },
-    {
-      "tokens": [
-        "highlights",
-        "in",
-        "is",
-        "plus",
-        "podcast",
-        "ps6",
-        "soon",
-        "too",
-        "year"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-18T18:18:34+00:00"
-    },
-    {
-      "tokens": [
-        "esports",
-        "hongq",
-        "jiaqi",
-        "lpl",
-        "roster",
-        "top"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T18:21:22+00:00"
-    },
-    {
-      "tokens": [
         "18",
         "21",
         "4",
@@ -6394,42 +6338,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "8d5fc1b6ed6256804bee",
-      "title": "Sony Uses Cigarette Smoke to Test PS5’s Durability, Always Choosing the Same Brand for One Reason",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/sony-uses-cigarette-smoke-to-test-ps5-durability",
-      "summary": "Every console goes through a series of tests before reaching players, but some of the methods used by manufacturers are quite unusual. Sony, for example, has been testing the PlayStation 5 against dust, drops, radiation, and even cigarette smoke.\nInterestingly, the company always uses the same cigarette brand for these tests, and there is a simple reason behind that decision.\nIn a post on its official PlayStation Blo",
-      "published_utc": "2026-12-19T18:30:16+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "268ecf7c17ff5eb2645f",
-      "title": "ASUS lists four 26.5-inch 1440p 240Hz TUF QD-OLED monitors, HDMI tops out at 144Hz",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/asus-lists-four-26-5-inch-1440p-240hz-tuf-qd-oled-monitors-hdmi-tops-out-at-144hz",
-      "summary": "ASUS expands its TUF Gaming lineup with QD-OLED monitors ASUS has listed four new QD-OLED gaming monitors under its TUF Gaming brand. The VG27AQDM5A, VG27AQDM5F, VG27AQDML5A and VG27AQDML5F share the...\nKeep on reading: ASUS lists four 26.5-inch 1440p 240Hz TUF QD-OLED monitors, HDMI tops out at 144Hz",
-      "published_utc": "2026-12-19T18:12:49+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "30d6c372e7e8b71994f6",
-      "title": "The Witcher 4 Teases Future Sequels in New Trilogy",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/the-witcher-4-teases-future-sequels-in-new-trilogy/",
-      "summary": "CDPR narrative director Philipp Weber says The Witcher 4 has teases for future sequels that players might only appreciate down the line.",
-      "published_utc": "2026-12-19T18:07:21+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6445,7 +6353,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 17:58:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 18:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -6459,14 +6367,14 @@
       "etag": "W/\"cad173166fb70fea29931ac7849f1e39\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2817c1-a48\"",
-      "last_modified": "Sun, 20 Dec 2026 18:00:33 GMT"
+      "etag": "W/\"6b281ec9-a48\"",
+      "last_modified": "Sun, 20 Dec 2026 18:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 18:00:08 GMT"
+      "last_modified": "Sun, 20 Dec 2026 18:30:25 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6477,5 +6385,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T18:01:38.241934+00:00"
+  "updated_utc": "2026-12-20T18:31:10.488804+00:00"
 }
