@@ -1,5 +1,6 @@
 {
   "seen": {
+    "066efc1031fc253e3c82": "2026-12-20T12:13:18+00:00",
     "a32f8b3e7f211a1fb1dc": "2026-12-20T11:57:30+00:00",
     "ee3922dac91e5c6b079b": "2026-12-20T11:25:55+00:00",
     "eee6ab1b5163f37b4fc7": "2026-12-20T10:38:37+00:00",
@@ -4485,48 +4486,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "blade",
-        "fromsoftware",
-        "ninja",
-        "path",
-        "port",
-        "tracing",
-        "unofficial"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-18T12:03:02+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "best",
-        "explained",
-        "gta",
-        "like",
-        "mobile",
-        "open",
-        "world"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T12:04:56+00:00"
-    },
-    {
-      "tokens": [
-        "already",
-        "finally",
-        "go",
-        "lets",
-        "offline",
-        "players",
-        "re",
-        "they",
-        "when"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-18T12:29:23+00:00"
-    },
-    {
-      "tokens": [
         "40",
         "added",
         "discounts",
@@ -6513,9 +6472,35 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-20T11:57:30+00:00"
+    },
+    {
+      "tokens": [
+        "ant272tue",
+        "antgamer",
+        "display",
+        "lg",
+        "oled",
+        "panel",
+        "rgb",
+        "stripe"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-20T12:13:18+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "066efc1031fc253e3c82",
+      "title": "ANTGAMER ANT272TUE launches with LG Display’s RGB Stripe OLED panel",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/antgamer-ant272tue-launches-with-lg-displays-rgb-stripe-oled-panel",
+      "summary": "ANTGAMER launches 4K 240Hz Tandem RGB OLED monitor at 21% below announced price ANTGAMER ANT272TUE features LG Display's Tandem OLED panel without white subpixels ANTGAMER has launched its ANT272TUE gaming...\nKeep on reading: ANTGAMER ANT272TUE launches with LG Display’s RGB Stripe OLED panel",
+      "published_utc": "2026-12-20T12:13:18+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "like-a-dragon-boss-apology-grown-men-controversy",
       "title": "Глава RGG Studio извинился за скандальные слова о фанатках Like a Dragon",
@@ -7024,31 +7009,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Факты подтверждены релизным патчноутом из VideoCardz"
-    },
-    {
-      "id": "ae82656d25382aef7e7d",
-      "title": "An Outlast movie is once again in the works",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
-      "summary": "An Outlast movie is in the works with JT Petty, who wrote the games, writing the script.\nRead more",
-      "published_utc": "2026-12-19T12:05:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "rgg-studio-boss-like-a-dragon-female-fanbase-controversy",
-      "title": "Глава RGG Studio заявил, что уход фанаток Like a Dragon его не пугает",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
-      "summary": "Глава RGG Studio Масаёси Ёкояма заявил на стриме ABEMA Prime, что женщины составляют около 40% игроков серии (против 1% в 2005 году) и 90% посетителей фан-ивентов. На вопрос об изменениях ради аудитории он ответил, что будет «нормально», если они все уйдут, пока их заменят мужчины и не упадут продажи.",
-      "published_utc": "2026-12-19T12:01:54.197179+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Eurogamer, Kotaku, IGN, GamesRadar+)"
     }
   ],
   "feed_cache": {
@@ -7064,7 +7024,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 11:58:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 12:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -7078,14 +7038,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b27c360-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 12:00:32 GMT"
+      "etag": "W/\"6b27ca68-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 12:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 11:57:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 12:01:02 GMT"
+      "last_modified": "Sun, 20 Dec 2026 12:30:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7096,5 +7056,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T12:01:28.146261+00:00"
+  "updated_utc": "2026-12-20T12:31:16.389791+00:00"
 }
