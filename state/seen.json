@@ -1,5 +1,6 @@
 {
   "seen": {
+    "74f711330ccd32792f23": "2026-12-20T12:31:00+00:00",
     "066efc1031fc253e3c82": "2026-12-20T12:13:18+00:00",
     "a32f8b3e7f211a1fb1dc": "2026-12-20T11:57:30+00:00",
     "ee3922dac91e5c6b079b": "2026-12-20T11:25:55+00:00",
@@ -3915,30 +3916,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "persona-4-revival-pc-requirements",
-      "summary": "Persona 4 Revival official PC system requirements revealed",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-17T12:32:22.413590+00:00",
-      "url": "https://www.dsogiman.com/news/persona-4-revival-gets-official-pc-system-requirements/",
-      "tier": "HOT"
-    },
-    {
-      "topic": "ea-2k-remove-denuvo-star-wars-midnight-suns",
-      "summary": "EA and 2K remove Denuvo from multiple titles",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-17T12:32:22.413590+00:00",
-      "url": "https://www.dsogaming.com/news/ea-and-2k-games-removed-denuvo-from-star-wars-squadrons-and-marvels-midnight-suns/",
-      "tier": "HOT"
-    },
-    {
-      "topic": "trails-beyond-the-horizon-2-switch-2",
-      "summary": "Trails Beyond the Horizon II coming to Switch 2",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-17T12:32:22.413590+00:00",
-      "url": "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
-      "tier": "HOT"
-    },
-    {
       "topic": "neowiz-lies-of-p-miracles-of-o-trademark",
       "summary": "Neowiz trademarks Miracles of O for potential sequel",
       "source": "Reddit: r/GamingLeaksAndRumours",
@@ -4484,52 +4461,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "40",
-        "added",
-        "discounts",
-        "even",
-        "fanatical",
-        "galactic",
-        "including",
-        "just",
-        "nearly",
-        "off",
-        "racer",
-        "sale"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-18T12:59:34+00:00"
-    },
-    {
-      "tokens": [
-        "250",
-        "another",
-        "brings",
-        "fixes",
-        "legends",
-        "notes",
-        "patch",
-        "rayman",
-        "retold",
-        "second",
-        "update"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-18T13:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "blog",
-        "of",
-        "ps",
-        "winners",
-        "year"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-18T13:01:49+00:00"
-    },
     {
       "tokens": [
         "4",
@@ -6486,9 +6417,39 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-20T12:13:18+00:00"
+    },
+    {
+      "tokens": [
+        "000",
+        "500",
+        "copies",
+        "domain",
+        "hit",
+        "in",
+        "indie",
+        "less",
+        "months",
+        "person",
+        "queen",
+        "sells"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-20T12:31:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "74f711330ccd32792f23",
+      "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+      "summary": "Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch.\nRead more",
+      "published_utc": "2026-12-20T12:31:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "066efc1031fc253e3c82",
       "title": "ANTGAMER ANT272TUE launches with LG Display’s RGB Stripe OLED panel",
@@ -6996,19 +6957,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "lossless-scaling-3-3-lsfg-4-0",
-      "title": "Lossless Scaling 3.3 получил модель LSFG 4.0 с меньшей задержкой и чистым UI",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/lossless-scaling-3-3-introduces-lsfg-4-0-with-improved-image-quality-and-lower-latency",
-      "summary": "Обновление 3.3 добавляет модель LSFG 4.0, которая снижает артефакты, уменьшает шлейфы (ghosting) и улучшает обработку интерфейса и резких движений камеры. Генерация первого кадра требует на 60% больше GPU, чем LSFG 3.1, но на режимах 3X–4X и выше затраты выравниваются или становятся ниже. На Windows 11 24H2 по умолчанию теперь используется WGC с Queue Target 0.",
-      "published_utc": "2026-12-19T12:32:13.858623+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Факты подтверждены релизным патчноутом из VideoCardz"
     }
   ],
   "feed_cache": {
@@ -7024,7 +6972,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 12:26:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 12:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -7038,14 +6986,14 @@
       "etag": "W/\"8ff062bf336f81d97883811f92196e20\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b27ca68-a47\"",
-      "last_modified": "Sun, 20 Dec 2026 12:30:32 GMT"
+      "etag": "W/\"6b27d170-a47\"",
+      "last_modified": "Sun, 20 Dec 2026 13:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Sun, 20 Dec 2026 11:57:30 GMT"
+      "last_modified": "Sun, 20 Dec 2026 12:31:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 12:30:51 GMT"
+      "last_modified": "Sun, 20 Dec 2026 13:01:08 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -7056,5 +7004,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T12:31:16.389791+00:00"
+  "updated_utc": "2026-12-20T13:01:54.740931+00:00"
 }
