@@ -4267,29 +4267,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "capcom",
-        "diana",
-        "gift",
-        "holiday",
-        "sale"
-      ],
-      "source": "YouTube: Capcom USA",
-      "first_seen_utc": "2026-12-18T19:01:55+00:00"
-    },
-    {
-      "tokens": [
-        "1047",
-        "away",
-        "live",
-        "service",
-        "shifts",
-        "shooters"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-18T19:13:31+00:00"
-    },
-    {
-      "tokens": [
         "developer",
         "drops",
         "party",
@@ -6239,31 +6216,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "95bd35323640ca153d0d",
-      "title": "MAXSUN launches Z890 Vertex Pro motherboard with dedicated clock generator for overclocking",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/maxsun-launches-z890-vertex-pro-motherboard-with-dedicated-clock-generator-for-overclocking",
-      "summary": "MAXSUN updates its Z890 motherboard ahead of Nova Lake-S MAXSUN is not done with Intel's LGA1851 platform. The company has introduced the MS-iCraft Z890 Vertex Pro, an updated version of...\nKeep on reading: MAXSUN launches Z890 Vertex Pro motherboard with dedicated clock generator for overclocking",
-      "published_utc": "2026-12-19T19:11:39+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "ps5-social-engineering-scandal-bleaker",
-      "title": "Скандал со взломом аккаунтов PS5: подозрения падают на инсайдеров Sony",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
-      "summary": "Ютубер SpawnPoiint столкнулся со взломом аккаунта PSN несмотря на то, что никогда не публиковал свой ID транзакции. Представитель службы безопасности Sony заявил, что утечка ID «могла произойти через другого агента» компании. Злоумышленники использовали украденный ID, сменили почту и накупили сотен бесплатных игр и DLC, заблокировав владельцу возможность восстановления по старым чекам.",
-      "published_utc": "2026-12-19T19:01:51.995906+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: Push Square"
     }
   ],
   "feed_cache": {
@@ -6279,7 +6231,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 19:00:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 19:14:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -6293,14 +6245,14 @@
       "etag": "W/\"cad173166fb70fea29931ac7849f1e39\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2825d1-a48\"",
-      "last_modified": "Sun, 20 Dec 2026 19:00:33 GMT"
+      "etag": "W/\"6b282954-a48\"",
+      "last_modified": "Sun, 20 Dec 2026 19:15:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 18:56:40 GMT"
+      "last_modified": "Sun, 20 Dec 2026 19:16:19 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6311,5 +6263,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-20T19:01:49.706467+00:00"
+  "updated_utc": "2026-12-20T19:16:32.169207+00:00"
 }
