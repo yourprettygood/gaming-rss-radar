@@ -1,5 +1,7 @@
 {
   "seen": {
+    "626255a1a1bd5058ccca": "2026-12-20T16:55:34+00:00",
+    "f6566ce39280314ec954": "2026-12-20T16:47:46+00:00",
     "044634d476420e0decbb": "2026-12-20T16:00:00+00:00",
     "f9f404e55cca047866a9": "2026-12-20T15:59:12+00:00",
     "b6925d7ac46f72bf515b": "2026-12-20T15:36:21+00:00",
@@ -3930,22 +3932,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-november-2026-us-spending-boost",
-      "summary": "GTA 6 and Zelda boost US spending to $7.14bn",
-      "source": "Reddit: r/Games",
-      "sent_utc": "2026-12-17T16:32:30.447382+00:00",
-      "url": "https://www.reddit.com/r/Games/comments/1yn3cgo/gta-6-and-ocarina_of_time_boost_us_video_game/",
-      "tier": "RED"
-    },
-    {
-      "topic": "amd-ryzen-ai-500-medusa-point-zen6-apu",
-      "summary": "AMD Medusa Point 22-core Zen6 APU spotted",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-17T16:32:30.447382+00:00",
-      "url": "https://videocardz.com/newz/amd-ryzen-ai-500-medusa-point-22-core-zen6-apu-spotted-with-radeon-960m-graphics",
-      "tier": "HOT"
-    },
-    {
       "topic": "digital-foundry-nintendo-switch-2-ndsr-upscaler",
       "summary": "Digital Foundry explains Nintendo Switch 2 NDSR upscaler",
       "source": "YouTube: Digital Foundry",
@@ -4368,6 +4354,14 @@
       "sent_utc": "2026-12-20T16:32:09.107856+00:00",
       "url": "https://videocardz.com/newz/someone-figured-out-how-to-run-dlss-5-in-a-web-browser-earns-endorsement-from-nvidias-dlss-research-director",
       "tier": "HOT"
+    },
+    {
+      "topic": "asus-ces-2027-oled-monitor-lineup-leaks-4k-360hz-qhd-750hz",
+      "summary": "ASUS CES 2027 OLED monitor lineup leaks with 4K 360Hz and QHD 750Hz",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-20T17:01:51.504713+00:00",
+      "url": "https://videocardz.com/newz/asus-ces-2027-oled-monitor-lineup-leaks-includes-4k-360hz-and-qhd-750hz-triple-mode-models",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4379,85 +4373,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "75",
-        "avengers",
-        "beating",
-        "box",
-        "brand",
-        "breaks",
-        "day",
-        "doomsday",
-        "in",
-        "man",
-        "million",
-        "office"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-18T16:40:52.862000+00:00"
-    },
-    {
-      "tokens": [
-        "ai",
-        "amidst",
-        "backlash",
-        "crusader",
-        "developer",
-        "developers",
-        "fan",
-        "generative",
-        "interactive",
-        "introduces",
-        "kings",
-        "mandate"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-18T16:52:20+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "5",
-        "controller",
-        "fun",
-        "making",
-        "nano",
-        "of",
-        "ounces"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-18T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "2",
-        "70",
-        "best",
-        "deals",
-        "discounted",
-        "europe",
-        "guide",
-        "holiday",
-        "in",
-        "of",
-        "sale"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-18T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "3",
-        "injustice",
-        "order",
-        "pre"
-      ],
-      "source": "YouTube: Nintendo America",
-      "first_seen_utc": "2026-12-18T17:00:26+00:00"
-    },
     {
       "tokens": [
         "0",
@@ -6013,9 +5928,79 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-20T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "best",
+        "guide",
+        "party"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-19T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "360hz",
+        "4k",
+        "750hz",
+        "asus",
+        "ces",
+        "includes",
+        "leaks",
+        "lineup",
+        "mode",
+        "models",
+        "monitor",
+        "oled"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-20T16:47:46+00:00"
+    },
+    {
+      "tokens": [
+        "cup",
+        "esports",
+        "goodbye",
+        "pro",
+        "pubg",
+        "roster",
+        "to",
+        "virtus",
+        "winning",
+        "world"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-20T16:55:34+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "asus-ces-2027-oled-monitor-lineup-leaks-4k-360hz-qhd-750hz",
+      "title": "Утечка CES 2027: ASUS готовит OLED-мониторы с 4K 360Hz и QHD 750Hz",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/asus-ces-2027-oled-monitor-lineup-leaks-includes-4k-360hz-and-qhd-750hz-triple-mode-models",
+      "summary": "Сайт ASUS случайно раскрыл линейку из пяти новых OLED-мониторов ROG для CES 2027. Среди них — флагманский 31.5-дюймовый ROG Swift OLED PG3 с разрешением 4K и 360Hz (также поддерживает QHD 520Hz и FHD 680Hz), а также модель ROG Strix OLED XG27AQDNGR с QHD 400Hz и экстремальным HD-режимом на 750Hz.",
+      "published_utc": "2026-12-20T17:01:51.504713+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: VideoCardz"
+    },
+    {
+      "id": "626255a1a1bd5058ccca",
+      "title": "Virtus.pro Says Goodbye to Esports World Cup-Winning PUBG Roster",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/virtus-pro-says-goodbye-to-esports-world-cup-winning-pubg-roster/",
+      "summary": "Virtus.pro has announced the sudden departure of its PUBG roster. The team is widely regarded as one of the best in the scene.",
+      "published_utc": "2026-12-20T16:55:34+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "dlss-5-web-browser-nvidia-endorsement",
       "title": "Энтузиаст запустил DLSS 5 в веб-браузере — и получил похвалу от NVIDIA",
@@ -6543,18 +6528,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "a60f589b8773261fb78f",
-      "title": "Gigabyte officially relaunches GeForce RTX 3070 Ti Gaming OC with GA102 GPU",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gigabyte-officially-relaunches-geforce-rtx-3070-ti-gaming-oc-with-ga102-gpu",
-      "summary": "GIGABYTE GeForce RTX 3070 Ti with apparent GA102 GPU listed in Europe GeForce RTX 3070 Ti comeback may not be limited to China. Following Gainward's GeForce RTX 3070 Ti launch...\nKeep on reading: Gigabyte officially relaunches GeForce RTX 3070 Ti Gaming OC with GA102 GPU",
-      "published_utc": "2026-12-19T16:56:59+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6570,28 +6543,28 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 16:28:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 16:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
       "last_modified": "Sun, 20 Dec 2026 07:27:19 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"7b36bb04a65853a151a072da6c3765d9\"",
-      "last_modified": "Sun, 20 Dec 2026 15:34:30 GMT"
+      "etag": "W/\"a70b307f88008de4415544ddbb56ad72\"",
+      "last_modified": "Sun, 20 Dec 2026 16:55:35 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"cad173166fb70fea29931ac7849f1e39\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2802a8-a48\"",
-      "last_modified": "Sun, 20 Dec 2026 16:30:32 GMT"
+      "etag": "W/\"6b2809b0-a48\"",
+      "last_modified": "Sun, 20 Dec 2026 17:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 15:22:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 16:25:51 GMT"
+      "last_modified": "Sun, 20 Dec 2026 17:00:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"949d20ffcbae617ea1ccb96df05450e7\"",
@@ -6602,5 +6575,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-19T18:31:07.569799+00:00",
-  "updated_utc": "2026-12-20T16:32:09.462350+00:00"
+  "updated_utc": "2026-12-20T17:01:51.878990+00:00"
 }
