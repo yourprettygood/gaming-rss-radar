@@ -1,5 +1,11 @@
 {
   "seen": {
+    "ddbc4817402fc2288417": "2026-12-21T10:58:04+00:00",
+    "f80cc724790ddfc43c41": "2026-12-21T10:55:30+00:00",
+    "63319f695ad38816fefd": "2026-12-21T10:41:54+00:00",
+    "a0605c1b3b4a9bf5daf7": "2026-12-21T10:40:48+00:00",
+    "f7c380ca51c10c0a754e": "2026-12-21T10:36:01.568000+00:00",
+    "4ecfa7168aa31ec011bc": "2026-12-21T10:34:52+00:00",
     "d4cec1a4c26837fae61b": "2026-12-21T10:30:47+00:00",
     "133e8b3ec00334cc4e4e": "2026-12-21T10:28:20+00:00",
     "ab652ae1c5997ca7e86d": "2026-12-21T10:26:52+00:00",
@@ -3959,30 +3965,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "steamos-3-10-3-lenovo-legion-go-2-gpu-performance",
-      "summary": "SteamOS 3.10.3 improves AMD APU GPU performance",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-18T10:32:01.110530+00:00",
-      "url": "https://videocardz.com/newz/steamos-3-10-3-improves-amd-apu-gpu-performance-including-lenovo-legion-go-2",
-      "tier": "RED"
-    },
-    {
-      "topic": "dispatch-fully-uncensored-switch-1-2",
-      "summary": "Dispatch game coming uncensored to Switch 1 and 2",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-18T10:32:01.110530+00:00",
-      "url": "https://www.nintendolife.com/news/2026/12/dispatch-is-going-fully-uncensored-on-switch-1-and-2-in-an-upcoming-update",
-      "tier": "HOT"
-    },
-    {
-      "topic": "atomic-heart-the-cube-pve-extraction-previews",
-      "summary": "Atomic Heart: The CUBE extraction shooter details revealed",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-18T10:32:01.110530+00:00",
-      "url": "https://insider-gaming.com/atomic-heart-the-cube-previews-promising-pve-shooter/",
-      "tier": "HOT"
-    },
-    {
       "topic": "gta-6-us-sales-record-breaking-launch",
       "summary": "GTA VI sets all-time US sales records",
       "source": "RockstarINTEL",
@@ -5676,9 +5658,157 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-21T10:30:47+00:00"
+    },
+    {
+      "tokens": [
+        "back",
+        "customers",
+        "doesn",
+        "government",
+        "judge",
+        "pay",
+        "refunds",
+        "rules",
+        "sony",
+        "tariff",
+        "to",
+        "us"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-21T10:34:52+00:00"
+    },
+    {
+      "tokens": [
+        "21",
+        "answer",
+        "contexto",
+        "hints"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-21T10:40:48+00:00"
+    },
+    {
+      "tokens": [
+        "battle",
+        "fivem",
+        "gta",
+        "in",
+        "made",
+        "mode",
+        "online",
+        "royale"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-21T10:41:54+00:00"
+    },
+    {
+      "tokens": [
+        "100",
+        "city",
+        "classic",
+        "sen",
+        "thieves",
+        "win"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-21T10:55:30+00:00"
+    },
+    {
+      "tokens": [
+        "17",
+        "395",
+        "ai",
+        "amd",
+        "hardware",
+        "max",
+        "mini",
+        "palit",
+        "pcs",
+        "returns",
+        "ryzen",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-21T10:58:04+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ddbc4817402fc2288417",
+      "title": "PALIT returns to AMD hardware after 17 years with Ryzen AI Max+ 395 mini-PCs",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/palit-returns-to-amd-hardware-after-17-years-with-ryzen-ai-max-395-mini-pcs",
+      "summary": "PALIT enters AMD Strix Halo mini-PC market with Ryzen AI Max+ 395 systems Just a week after announcing its NVIDIA RTX Spark mini-PC, PALIT has introduced three systems based on...\nKeep on reading: PALIT returns to AMD hardware after 17 years with Ryzen AI Max+ 395 mini-PCs",
+      "published_utc": "2026-12-21T10:58:04+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "f80cc724790ddfc43c41",
+      "title": "100 Thieves Win the Sen City Classic 2026",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/100-thieves-win-the-sen-city-classic-2026/",
+      "summary": "100 Thieves defeated Fnatic 2-0 to win the Valorant offseason tournament, the Sen City Classic 2026, without dropping a single map.",
+      "published_utc": "2026-12-21T10:55:30+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "63319f695ad38816fefd",
+      "title": "New GTA Online Battle Royale Mode Made In FiveM",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/new-gta-online-battle-royale-mode-made-in-fivem/",
+      "summary": "Grapple onto a rooftop in freefall, dive while firing and fly off the island in a helicopter if your squad wins. Inspired by the Resurgence mode in Call of Duty: Warzone , KoZeuh is building WARBREACH , a FiveM server with its own island, five PvP arenas and a progression system for each weapon.\nKoZeuh is aiming for a early 2027 launch.\nAn airstrike reshapes the island as players drop in\nFrom the docks to the airport",
+      "published_utc": "2026-12-21T10:41:54+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a0605c1b3b4a9bf5daf7",
+      "title": "Contexto Hints & Answer For December 21, 2026",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/contexto-hints-answer-for-december-21-2026/",
+      "summary": "Are you stuck trying to guess today’s Contexto answer? Get today’s hints and full answer for December 21, 2026.",
+      "published_utc": "2026-12-21T10:40:48+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "f7c380ca51c10c0a754e",
+      "title": "🚨 EXCLUSIVE 🚨",
+      "source": "Bluesky: billbil-kun",
+      "url": "https://bsky.app/profile/billbil-kun.bsky.social/post/3n56dqcwoc22k",
+      "summary": "🚨 EXCLUSIVE 🚨\n\nJBL Clip 6 - the next portable speaker\nNo leak or rumor seems to have mentioned it so far 👀\n\nWe did some digging and found almost everything about it\n\nWe reveal\n🖼️ Design\n🗒️ Specs and new features vs Clip 5\n🎨 Colors\n💰 Pricing in EUR\n\n🔽\n🔗 www.dealabs.com/magazine/jbl...\n[Link]: JBL Clip 6 : on vous dévoile les caractéristiques, design et prix de la future enceinte audio en exclusivité — Design, caractér",
+      "published_utc": "2026-12-21T10:36:01.568000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "4ecfa7168aa31ec011bc",
+      "title": "Sony doesn’t have to pay back PlayStation customers for tariff refunds from the US government, judge rules",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
+      "summary": "A lawsuit argued that Sony should have to pay back the difference after Trump's tariffs were struck down…\nSource",
+      "published_utc": "2026-12-21T10:34:52+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "destiny-rising-shut-down-netease",
       "title": "Мобильный шутер Destiny: Rising закрывают всего через полтора года после релиза",
@@ -6253,18 +6383,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "eee6ab1b5163f37b4fc7",
-      "title": "AMD investigates video playback issues affecting its latest Radeon driver",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/amd-investigates-video-playback-issues-affecting-its-latest-radeon-driver",
-      "summary": "AMD Radeon users report broken video playback after Adrenalin 26.12.1 driver update Radeon RX 6000 and RX 7000 users affected AMD's latest graphics driver reportedly introduces a bug affecting hardware-accelerated...\nKeep on reading: AMD investigates video playback issues affecting its latest Radeon driver",
-      "published_utc": "2026-12-20T10:38:37+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6280,37 +6398,37 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 10:28:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 11:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cfce20375d8e993efb90e7c7826b18b1\"",
       "last_modified": "Mon, 21 Dec 2026 05:20:23 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"a6a65607e7e108be94d187a73f79053b\"",
-      "last_modified": "Mon, 21 Dec 2026 10:28:21 GMT"
+      "etag": "W/\"9995ba2c0a3d2bf464a3260a471705a0\"",
+      "last_modified": "Mon, 21 Dec 2026 10:55:32 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"73cf221c8bd3a1a2bca73652d3880ad0\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b28ffc9-a47\"",
-      "last_modified": "Mon, 21 Dec 2026 10:30:33 GMT"
+      "etag": "W/\"6b2906d1-a40\"",
+      "last_modified": "Mon, 21 Dec 2026 11:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 10:18:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 10:30:59 GMT"
+      "last_modified": "Mon, 21 Dec 2026 11:01:09 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
-      "last_modified": "Sun, 20 Dec 2026 17:44:18 GMT"
+      "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
+      "last_modified": "Mon, 21 Dec 2026 10:41:57 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 10:10:40 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T10:31:41.169271+00:00"
+  "updated_utc": "2026-12-21T11:01:24.916443+00:00"
 }
