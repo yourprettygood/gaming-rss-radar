@@ -4261,18 +4261,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "40th",
-        "anniversary",
-        "fantasy",
-        "final",
-        "range",
-        "uniqlo"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-19T01:05:00+00:00"
-    },
-    {
-      "tokens": [
         "expanding",
         "halo",
         "of",
@@ -6149,31 +6137,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "23825e9cd9994d3f871f",
-      "title": "MK HD Fan Remaster, Mortal Kombat Platinum, Released",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/mk-hd-fan-remaster-mortal-kombat-platinum-released/",
-      "summary": "A few hours ago, I informed you about the HD fan remasters of Mortal Kombat 2 and Mortal Kombat Trilogy. But you know what? There was another HD fan remaster I did not include in that list. The reason I excluded it was that its creator was planning to release its first public version later … Continue reading MK HD Fan Remaster, Mortal Kombat Platinum, Released →",
-      "published_utc": "2026-12-20T01:14:29+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "sony-enhanced-shopping-experience-ps-direct-2027",
-      "title": "Sony массово отменяет предзаказы: подготовка к «улучшенному магазину» в 2027 году",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
-      "summary": "Sony рассылает уведомления об отмене предзаказов на God of War Laufey Collector’s Box и контроллер FlexStrike из-за запуска «улучшенного опыта покупок» на PS Direct в 2027 году. Компания заверяет, что оплата не списывалась, однако пользователи Reddit сообщают, что на сайте заказы пока числятся активными. Вероятно, клиентам придется оформлять покупку заново после обновления платформы.",
-      "published_utc": "2026-12-20T01:01:47.841918+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Информация подтверждена рассылкой писем пользователям, данные о статусе заказов на сайте разнятся."
     }
   ],
   "feed_cache": {
@@ -6189,7 +6152,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 01:00:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 01:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -6203,14 +6166,14 @@
       "etag": "W/\"73cf221c8bd3a1a2bca73652d3880ad0\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b287a30-a47\"",
-      "last_modified": "Mon, 21 Dec 2026 01:00:32 GMT"
+      "etag": "W/\"6b288139-a48\"",
+      "last_modified": "Mon, 21 Dec 2026 01:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 00:56:08 GMT"
+      "last_modified": "Mon, 21 Dec 2026 01:30:50 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6221,5 +6184,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T01:01:12.694048+00:00"
+  "updated_utc": "2026-12-21T01:31:01.887783+00:00"
 }
