@@ -1,5 +1,10 @@
 {
   "seen": {
+    "46b11f9f68ee19413658": "2026-12-21T17:30:00+00:00",
+    "4c157199b897d1d9bed8": "2026-12-21T17:22:35+00:00",
+    "25906a74c0eee198c55b": "2026-12-21T17:00:40+00:00",
+    "31f97f3e06f0cc316fb2": "2026-12-21T17:00:32+00:00",
+    "5b2961da6e8d9f4c9b97": "2026-12-21T17:00:14+00:00",
     "3647f4b28c8cf8995655": "2026-12-21T17:00:09+00:00",
     "8a34176c76faff135179": "2026-12-21T16:59:09+00:00",
     "c596d5c0051cea3b1c4d": "2026-12-21T16:42:38+00:00",
@@ -4276,6 +4281,14 @@
       "sent_utc": "2026-12-21T17:01:53.786103+00:00",
       "url": "https://insider-gaming.com/epics-ai-friendly-ceo-defends-fortnite-ai-training-ban/",
       "tier": "HOT"
+    },
+    {
+      "topic": "wolverine-ps5-shirtless-logan-update",
+      "summary": "Marvel's Wolverine PS5 update adds shirtless Logan suit variant",
+      "source": "Push Square",
+      "sent_utc": "2026-12-21T17:31:09.788342+00:00",
+      "url": "https://www.pushsquare.com/news/2026/12/wolverine-ps5-adds-a-shirtless-logan-for-thirsty-players",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -6080,9 +6093,70 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-21T17:00:09+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "doomsday",
+        "fortnite",
+        "reload"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-21T17:00:14+00:00"
+    },
+    {
+      "tokens": [
+        "legendary",
+        "lpl",
+        "ming",
+        "play",
+        "pro",
+        "returns",
+        "support",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-21T17:22:35+00:00"
+    },
+    {
+      "tokens": [
+        "adds",
+        "logan",
+        "players",
+        "shirtless",
+        "thirsty",
+        "wolverine"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-21T17:30:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "wolverine-ps5-shirtless-logan-update",
+      "title": "В Marvel's Wolverine на PS5 добавили костюм Логана без рубашки",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/wolverine-ps5-adds-a-shirtless-logan-for-thirsty-players",
+      "summary": "Разработчики из Insomniac Games выпустили бесплатное обновление для Marvel's Wolverine на PS5, добавив два новых варианта культового Желтого костюма. Помимо модели без рукавов, игрокам стал доступен полностью обнаженный по торсу вариант Логана с волосатой грудью.",
+      "published_utc": "2026-12-21T17:31:09.788342+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Факты подтверждены текстом Push Square: два новых варианта костюма доступны бесплатно."
+    },
+    {
+      "id": "4c157199b897d1d9bed8",
+      "title": "Legendary LPL Support Ming Returns to Pro Play",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/legendary-lpl-support-ming-returns-to-lol-esports/",
+      "summary": "After a two year break, Ming has returned to LoL esports and the LPL with Weibo Gaming, reuniting with GALA and Xiaohu",
+      "published_utc": "2026-12-21T17:22:35+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "modder-releases-noexcuse-fsr4-frame-gen-mod",
       "title": "Modder brings 6x FSR 4 ML-based Multi Frame Generation to three Radeon generations before AMD does, calls it “NoExcuse”",
@@ -6129,6 +6203,42 @@
       "published_utc": "2026-12-21T17:01:53.786103+00:00",
       "tier": "HOT",
       "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "25906a74c0eee198c55b",
+      "title": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
+      "source": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
+      "summary": "After 5,000 years, Tagah breaks free and joins Avatar Legends: The Fighting Game in Patch 5.0, out today on PlayStation 5!\nPlay Video\nMeet Tagah\nTagah makes his fighting game debut after his big-screen introduction in Avatar Aang: The Last Airbender. Born a nonbender, he earned his airbending powers from Avatar Sonam’s staff thousands of years ago and became one of her most gifted and powerful students. He shares Aan",
+      "published_utc": "2026-12-21T17:00:40+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "31f97f3e06f0cc316fb2",
+      "title": "Avatar Legends: The Fighting Game - Patch 5.0 Features | PS5 Games",
+      "source": "YouTube: PlayStation",
+      "url": "https://www.youtube.com/watch?v=fO9nLtc4ej8",
+      "summary": "Patch 5.0 is here!\nAfter 5,000 years, Tagah joins Avatar Legends: The Fighting Game, free to claim until December 27, and he’s yours to keep!\nPatch 5.0 also brings the new Jharana Temple stage from Avatar Aang: The Last Airbender, the Winter and Baby Support Packs with six new support character skins and matching fighter colors, new announcer voices from Aang, Korra, Sokka and Tagah, an updated Air Temple Island stag",
+      "published_utc": "2026-12-21T17:00:32+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "5b2961da6e8d9f4c9b97",
+      "title": "Fortnite Reload – Doomsday Trailer – Nintendo Switch 2",
+      "source": "YouTube: Nintendo America",
+      "url": "https://www.youtube.com/watch?v=yQp2XzK9eyk",
+      "summary": "Play Fortnite Reload x Doomsday today on Nintendo Switch 2 and Nintendo Switch:\nFight alongside the Avengers or Doctor Doom on the new Doomsday Island in Fortnite Reload! Wield Stormbreaker, Cyclops’ Visor and Gambit’s Cards, or capture Doctor Doom’s Cauldron on the map to Ultra Doom yourself.\nDrop into Doomsday Island and fight for your side at the returning Doom’s Castle, Doomstadt, the Raft, and the all-new X-Mans",
+      "published_utc": "2026-12-21T17:00:14+00:00",
+      "tier": "T1",
+      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -6861,18 +6971,6 @@
       "engagement": {}
     },
     {
-      "id": "94cb3d7f2dd3ed782896",
-      "title": "Soulcalibur's 30th Anniversary Begins With Official Logo Reveal",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal",
-      "summary": "\"The Legend Will Never Die\".\nThis year is coming to an end, but many companies are busy preparing for some rather big anniversaries. With this in mind, Bandai Namco has now officially begun its 30th anniversary celebrations for its popular fighting game series, Soulcalibur .\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-21T00:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "killzone-2-unofficial-pc-port",
       "title": "Killzone 2 получила неофициальный ПК-порт с поддержкой 4K и мыши",
       "source": "DSOGaming",
@@ -7022,18 +7120,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "b86149e3467f874da03e",
-      "title": "Free tool addresses years-old NVIDIA laptop GPU throttling issue",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/free-tool-addresses-years-old-nvidia-laptop-gpu-throttling-issue",
-      "summary": "NVIDIA laptop GPUs can get stuck at 210 MHz due to incorrect power readings A developer known as SimphiweGithub has released an open-source tool that restores performance on NVIDIA laptop...\nKeep on reading: Free tool addresses years-old NVIDIA laptop GPU throttling issue",
-      "published_utc": "2026-12-20T17:30:39+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7045,32 +7131,32 @@
       "last_modified": "Mon, 21 Dec 2026 14:19:06 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"a31541761f81883abb976c2eda3e99cd\"",
-      "last_modified": "Mon, 21 Dec 2026 16:39:24 GMT"
+      "etag": "\"997dbf26a91de36665d2adccaf236f6c\"",
+      "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 16:58:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 17:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"96d699cc4c7af67540e4205a192a8a29\"",
       "last_modified": "Mon, 21 Dec 2026 16:39:37 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"205418c32349ce84c54728385104a2f2\"",
-      "last_modified": "Mon, 21 Dec 2026 16:59:11 GMT"
+      "etag": "W/\"9c5eb35cc2812808ce6e51f0b225b375\"",
+      "last_modified": "Mon, 21 Dec 2026 17:22:36 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"549687b08f22cec330c53d1d80974e48\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b295b30-ad0\"",
-      "last_modified": "Mon, 21 Dec 2026 17:00:32 GMT"
+      "etag": "W/\"6b296238-ad0\"",
+      "last_modified": "Mon, 21 Dec 2026 17:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 13:59:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 17:01:09 GMT"
+      "last_modified": "Mon, 21 Dec 2026 17:30:49 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7081,5 +7167,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T17:01:54.251517+00:00"
+  "updated_utc": "2026-12-21T17:31:10.213270+00:00"
 }
