@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6e7e744b2ee5fae883cf": "2026-12-21T22:25:49.126000+00:00",
     "98fac59e93aaf49098e2": "2026-12-21T21:45:38+00:00",
     "69b6de42625bb8ff3c7a": "2026-12-21T21:33:30+00:00",
     "1670aec454603e7ca2c9": "2026-12-21T21:23:28+00:00",
@@ -4043,14 +4044,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "valve-rejects-third-party-demo-events-after-next-fest- честно",
-      "summary": "Valve rejects third-party demo events after Next Fest",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-18T22:02:06.047738+00:00",
-      "url": "https://insider-gaming.com/valve-not-accepting-steam-demo-events/",
-      "tier": "RED"
-    },
-    {
       "topic": "steam-goes-down-globally-winter-sale",
       "summary": "Steam goes down globally as Winter Sale starts",
       "source": "Insider Gaming",
@@ -6269,9 +6262,33 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-21T21:45:38+00:00"
+    },
+    {
+      "tokens": [
+        "duval",
+        "jason"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-21T22:25:49.126000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "6e7e744b2ee5fae883cf",
+      "title": "Jason Duval",
+      "source": "Bluesky: Shinobi602",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n57lfjlsfk2g",
+      "summary": "Jason Duval\n\n10/10 people skills\n[Bluesky engagement: 7 likes, 0 reposts, 1 replies]",
+      "published_utc": "2026-12-21T22:25:49.126000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 7,
+        "reposts": 0,
+        "replies": 1
+      }
+    },
     {
       "id": "98fac59e93aaf49098e2",
       "title": "LoL Ranked Rush Explained: Start Date, Iron IV Reset and Timeless Victorious Skins",
@@ -7268,24 +7285,11 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "lady-gaga-witcher-4-motion-capture",
-      "title": "Леди Гага сыграет персонажа по имени Аурелия в The Witcher 4",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/",
-      "summary": "На The Game Awards 2026 представили трейлер The Witcher 4 от CD Projekt Red, где раскрыли участие Леди Гаги. Певица озвучила персонажа Аурелию, а также подарила ей свою внешность и записала motion capture. По ее словам, процесс работы над mocap оказался «освобождающим» из-за отсутствия грима и костюмов, а релиз игры намечен на 2028 год.",
-      "published_utc": "2026-12-20T22:01:22.543799+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Подтверждено Insider Gaming с презентации на TGA 2026 и интервью IGN."
     }
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"741a41eaf461a9de011d3880eb5c3ea4\""
+      "etag": "\"ef633817f869f86b9d9ab57271c9b26b\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"421e677ea4bd2997e11c53cf042f1495\"",
@@ -7296,7 +7300,7 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 21:58:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 22:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"e361ba83b694d7019fad9160fd0bd4c8\"",
@@ -7310,14 +7314,14 @@
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b29a180-ad0\"",
-      "last_modified": "Mon, 21 Dec 2026 22:00:32 GMT"
+      "etag": "W/\"6b29a888-ad0\"",
+      "last_modified": "Mon, 21 Dec 2026 22:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 22:01:16 GMT"
+      "last_modified": "Mon, 21 Dec 2026 22:26:26 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7328,5 +7332,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-21T22:01:17.081565+00:00"
+  "updated_utc": "2026-12-21T22:31:03.008441+00:00"
 }
