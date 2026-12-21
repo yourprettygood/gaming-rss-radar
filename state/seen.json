@@ -1,5 +1,7 @@
 {
   "seen": {
+    "683bef77f9dd2a28bcc4": "2026-12-21T20:25:12.083000+00:00",
+    "a30d75463fb63a954664": "2026-12-21T20:04:30+00:00",
     "5da7567279272a8f44c2": "2026-12-21T19:40:04.223000+00:00",
     "db3137bcbb6765c1450f": "2026-12-21T19:32:50.622000+00:00",
     "991d0e18dbc7a2db1ae1": "2026-12-21T19:30:08+00:00",
@@ -4319,22 +4321,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "20",
-        "another",
-        "capcom",
-        "fans",
-        "hopes",
-        "onimusha",
-        "wait",
-        "wants",
-        "won",
-        "years"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-19T20:09:51+00:00"
-    },
-    {
-      "tokens": [
         "getaway",
         "groundbreaking",
         "how",
@@ -6168,9 +6154,88 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-21T19:40:04.223000+00:00"
+    },
+    {
+      "tokens": [
+        "another",
+        "capcom",
+        "do",
+        "does",
+        "hopes",
+        "if",
+        "it",
+        "make",
+        "of",
+        "onimusha",
+        "six",
+        "sword"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-21T13:59:10+00:00"
+    },
+    {
+      "tokens": [
+        "but",
+        "dark",
+        "doom",
+        "down",
+        "fallout",
+        "fps",
+        "head",
+        "id",
+        "ideas",
+        "of",
+        "once",
+        "perfect"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-21T20:04:30+00:00"
+    },
+    {
+      "tokens": [
+        "bliss",
+        "classic",
+        "microsoft",
+        "modern",
+        "recreated",
+        "twist",
+        "wallpaper",
+        "windows",
+        "xp"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-21T20:25:12.083000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "683bef77f9dd2a28bcc4",
+      "title": "Microsoft has recreated the classic Bliss wallpaper from Windows XP with a modern twist",
+      "source": "Bluesky: Tom Warren",
+      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n57entsrls26",
+      "summary": "Microsoft has recreated the classic Bliss wallpaper from Windows XP with a modern twist\n[Bluesky engagement: 7 likes, 1 reposts, 4 replies]",
+      "published_utc": "2026-12-21T20:25:12.083000+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 7,
+        "reposts": 1,
+        "replies": 4
+      }
+    },
+    {
+      "id": "a30d75463fb63a954664",
+      "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
+      "summary": "Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios . There's been a lot of speculation about where the Doomslayer's makers go from here, but studio head Marty Stratton has now offered a little bit of insight. A Fallout FPS isn't happening, at least not at id Software, though the team did tinker with a concept for Perfect Dark once upon a time.\n",
+      "published_utc": "2026-12-21T20:04:30+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "5da7567279272a8f44c2",
       "title": "Pre-orders for the Asian English import version of Atelier: The Alchemist of Arland 1-2-3 DX are up at VGP:",
@@ -6744,18 +6809,6 @@
       "engagement": {}
     },
     {
-      "id": "a0a188c0c91ca62e0f8d",
-      "title": "UK Charts: Nintendo's Dominating With 6 Games In The Top 10",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/uk-charts-nintendos-dominating-with-6-games-in-the-top-10",
-      "summary": "Nintendoomsday.\nThe UK Charts for the final full week before Christmas reveals that Nintendo is killing it. Not the biggest surprise considering its strong grasp on physical releases, but it seems people are flocking to pick up Switch and Switch 2 games ahead of the big day.\nIn fact, 6 of the top 10 here are first-party published Nintendo games, while the company has a total of 19 published games in the charts full s",
-      "published_utc": "2026-12-21T13:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "34f3d7619255610c8a7f",
       "title": "MSI GeForce RTX 5070 Doctor Doom Edition goes on sale in the US at $940",
       "source": "VideoCardz",
@@ -6763,18 +6816,6 @@
       "summary": "MSI's Marvel-themed RTX 5070 reaches the US MSI's GeForce RTX 5070 12G DOCTOR DOOM EDITION OC is now available in the United States. Newegg is selling the graphics card for...\nKeep on reading: MSI GeForce RTX 5070 Doctor Doom Edition goes on sale in the US at $940",
       "published_utc": "2026-12-21T13:18:12+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "2944165336b14380346b",
-      "title": "This is why Grand Theft Auto 6 is VGC’s Game of the Year 2026",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/",
-      "summary": "Rockstar's modern masterpiece set the bar to unfathomable heights…\nSource",
-      "published_utc": "2026-12-21T13:15:23+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7191,7 +7232,7 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 19:58:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 20:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"e361ba83b694d7019fad9160fd0bd4c8\"",
@@ -7205,14 +7246,14 @@
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b298560-acf\"",
-      "last_modified": "Mon, 21 Dec 2026 20:00:32 GMT"
+      "etag": "W/\"6b298c69-ace\"",
+      "last_modified": "Mon, 21 Dec 2026 20:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Mon, 21 Dec 2026 19:00:20 GMT"
+      "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 20:00:09 GMT"
+      "last_modified": "Mon, 21 Dec 2026 20:28:47 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7223,5 +7264,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-21T20:01:11.947281+00:00"
+  "updated_utc": "2026-12-21T20:31:06.893951+00:00"
 }
