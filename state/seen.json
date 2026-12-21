@@ -1,5 +1,8 @@
 {
   "seen": {
+    "ef7ad186ed23aa9a457e": "2026-12-21T11:48:10+00:00",
+    "02b8b0f4930b0733b3b8": "2026-12-21T11:45:00+00:00",
+    "adde7994613870858e44": "2026-12-21T11:33:28+00:00",
     "074fa961acecc585da30": "2026-12-21T11:26:23+00:00",
     "6baee4b17801a7e39b07": "2026-12-21T11:19:20+00:00",
     "7dcff27269026b790900": "2026-12-21T11:09:35+00:00",
@@ -4271,6 +4274,14 @@
       "sent_utc": "2026-12-21T11:31:34.914528+00:00",
       "url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
       "tier": "HOT"
+    },
+    {
+      "topic": "gta-6-pc-port-vodka-090-update",
+      "summary": "Unofficial GTA 6 PC port Vodka gets 0.9.0 update",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-21T12:01:28.183045+00:00",
+      "url": "https://www.dsogaming.com/videotrailer-news/gta-6-pc-port-vodka-0-9-0-improves-frame-pacing-reduces-stutters/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4282,38 +4293,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "be",
-        "boss",
-        "disappeared",
-        "dragon",
-        "fanbase",
-        "female",
-        "fine",
-        "growing",
-        "if",
-        "it",
-        "like",
-        "rgg"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-19T11:33:50+00:00"
-    },
-    {
-      "tokens": [
-        "21st",
-        "27th",
-        "9",
-        "guide",
-        "next",
-        "plus",
-        "ps",
-        "week"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-19T12:00:00+00:00"
-    },
     {
       "tokens": [
         "again",
@@ -5154,17 +5133,6 @@
     },
     {
       "tokens": [
-        "1",
-        "2",
-        "best",
-        "guide",
-        "party"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-19T12:00:00+00:00"
-    },
-    {
-      "tokens": [
         "360hz",
         "4k",
         "750hz",
@@ -5792,9 +5760,39 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-21T11:26:23+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "6",
+        "9",
+        "frame",
+        "gta",
+        "improves",
+        "pacing",
+        "port",
+        "reduces",
+        "stutters",
+        "vodka"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-21T11:48:10+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-pc-port-vodka-090-update",
+      "title": "Неофициальный ПК-порт GTA 6 под названием Vodka получил обновление 0.9.0",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/videotrailer-news/gta-6-pc-port-vodka-0-9-0-improves-frame-pacing-reduces-stutters/",
+      "summary": "Разработчик SKUZA выпустил обновление 0.9.0 для неофициального ПК-порта GTA 6 под названием Vodka. Новая версия направлена на улучшение эмуляции фреймплейсинга и уменьшение микрофризов. Новая система включена по умолчанию.",
+      "published_utc": "2026-12-21T12:01:28.183045+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (DSOGaming, GameGPU)"
+    },
     {
       "id": "cliff-bleszinski-ai-dev-industry-secret",
       "title": "Клифф Блезински: почти все разработчики тайно используют ИИ",
@@ -6469,18 +6467,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "like-a-dragon-boss-apology-grown-men-controversy",
-      "title": "Глава RGG Studio извинился за скандальные слова о фанатках Like a Dragon",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
-      "summary": "Масаёси Ёкояма извинился в соцсетях перед фанатами за свои слова в ноябре на стриме ABEMA Prime, где он заявлял, что серия обойдется без женщин-игроков, если их заменят мужчины. При этом он подчеркнул, что концепция Like a Dragon остается неизменной уже 20 лет — это игры для «взрослых мужчин», хотя он ценит фанатов любого пола и возраста.",
-      "published_utc": "2026-12-20T12:01:27.833574+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6496,7 +6482,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 11:30:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 11:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cfce20375d8e993efb90e7c7826b18b1\"",
@@ -6507,17 +6493,17 @@
       "last_modified": "Mon, 21 Dec 2026 11:03:36 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"73cf221c8bd3a1a2bca73652d3880ad0\""
+      "etag": "W/\"9ceaf87f62abd1b4944710048c358fae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b290dd8-aaf\"",
-      "last_modified": "Mon, 21 Dec 2026 11:30:32 GMT"
+      "etag": "W/\"6b2914e1-aaf\"",
+      "last_modified": "Mon, 21 Dec 2026 12:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Mon, 21 Dec 2026 10:18:30 GMT"
+      "last_modified": "Mon, 21 Dec 2026 11:45:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 11:31:01 GMT"
+      "last_modified": "Mon, 21 Dec 2026 11:58:23 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -6528,5 +6514,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T11:31:35.397078+00:00"
+  "updated_utc": "2026-12-21T12:01:28.576942+00:00"
 }
