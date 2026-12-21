@@ -1,5 +1,12 @@
 {
   "seen": {
+    "34f3d7619255610c8a7f": "2026-12-21T13:18:12+00:00",
+    "2944165336b14380346b": "2026-12-21T13:15:23+00:00",
+    "29588639c3bb75cae5f6": "2026-12-21T13:07:05+00:00",
+    "7df7b9a3ba0f784efee6": "2026-12-21T13:04:00+00:00",
+    "ff5028a304af1aac45b4": "2026-12-21T13:01:48+00:00",
+    "8cd04efe15abdaaa43bc": "2026-12-21T13:00:39+00:00",
+    "66353183ae3181465f23": "2026-12-21T13:00:13+00:00",
     "59f468de84cfaafd9d24": "2026-12-21T13:00:00+00:00",
     "8c2f38fa7f0aefc4d48c": "2026-12-21T12:27:04+00:00",
     "c499ab60e2f3bb9e39cd": "2026-12-21T12:17:01+00:00",
@@ -3977,14 +3984,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "cdpr-witcher-4-natural-side-content-exploration",
-      "summary": "CDPR has a dedicated team for Witcher 4 side content",
-      "source": "Push Square",
-      "sent_utc": "2026-12-18T13:31:31.844408+00:00",
-      "url": "https://www.pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content",
-      "tier": "HOT"
-    },
-    {
       "topic": "gta-6-story-better-than-gta-5-ned-luke",
       "summary": "Ned Luke claims GTA 6 story surpasses GTA 5",
       "source": "MP1st",
@@ -4274,42 +4273,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "as",
-        "deal",
-        "expands",
-        "fallout",
-        "finally",
-        "getting",
-        "halo",
-        "is",
-        "making",
-        "movie",
-        "producers",
-        "skydance"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-19T13:02:40+00:00"
-    },
-    {
-      "tokens": [
-        "199",
-        "4gb",
-        "bloatware",
-        "but",
-        "can",
-        "eats",
-        "gamecube",
-        "hp",
-        "laptop",
-        "most",
-        "of",
-        "ram"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-19T13:21:35+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -5789,9 +5752,177 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-21T13:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "21",
+        "holiday",
+        "promotion",
+        "sale",
+        "starts",
+        "store"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-21T13:00:13+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "carx",
+        "date",
+        "drift",
+        "online",
+        "racing"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-21T13:00:39+00:00"
+    },
+    {
+      "tokens": [
+        "babybay",
+        "signing",
+        "weibo"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-21T13:01:48+00:00"
+    },
+    {
+      "tokens": [
+        "actor",
+        "aliens",
+        "bishop",
+        "died",
+        "effect",
+        "famed",
+        "henriksen",
+        "in",
+        "lance",
+        "mass",
+        "starred",
+        "who"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-21T13:04:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "auto",
+        "grand",
+        "is",
+        "of",
+        "theft",
+        "vgc",
+        "why",
+        "year"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-21T13:15:23+00:00"
+    },
+    {
+      "tokens": [
+        "5070",
+        "940",
+        "at",
+        "doctor",
+        "doom",
+        "geforce",
+        "goes",
+        "in",
+        "msi",
+        "on",
+        "rtx",
+        "sale"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-21T13:18:12+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "34f3d7619255610c8a7f",
+      "title": "MSI GeForce RTX 5070 Doctor Doom Edition goes on sale in the US at $940",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/msi-geforce-rtx-5070-doctor-doom-edition-goes-on-sale-in-the-us-at-940",
+      "summary": "MSI's Marvel-themed RTX 5070 reaches the US MSI's GeForce RTX 5070 12G DOCTOR DOOM EDITION OC is now available in the United States. Newegg is selling the graphics card for...\nKeep on reading: MSI GeForce RTX 5070 Doctor Doom Edition goes on sale in the US at $940",
+      "published_utc": "2026-12-21T13:18:12+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "2944165336b14380346b",
+      "title": "This is why Grand Theft Auto 6 is VGC’s Game of the Year 2026",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/",
+      "summary": "Rockstar's modern masterpiece set the bar to unfathomable heights…\nSource",
+      "published_utc": "2026-12-21T13:15:23+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "29588639c3bb75cae5f6",
+      "title": "Sony Wins Dismissal of Lawsuit as Judge Rules It Doesn’t Have to Share US Tariff Refunds With PS5 Buyers",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/sony-wins-dismissal-of-lawsuit-as-judge-rules-it-doesnt-have-to-share-us-tariff-refunds-with-ps5-buyers",
+      "summary": "Buying a PS5 has become more expensive over the past year , not just because of rising memory costs but also due to the tariffs introduced by the Trump administration.\nNow that Sony is getting some of that tariff money back from the U.S. government, some PlayStation owners believe they should get a share of it too.\nHowever, a U.S. judge has now ruled against the consumers who took Sony to court.\nRELATED\nSony Uses Cig",
+      "published_utc": "2026-12-21T13:07:05+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "7df7b9a3ba0f784efee6",
+      "title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
+      "summary": "Lance Henriksen, the actor famed for playing Bishop in the Aliens film and Frank Black in Millennium, and who appeared in numerous video games, has died. He was 86 years old.\nRead more",
+      "published_utc": "2026-12-21T13:04:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "ff5028a304af1aac45b4",
+      "title": "Weibo Confirms BABYBAY Signing",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/weibo-confirms-babybay-signing/",
+      "summary": "Chinese organization Weibo Gaming has confirmed the signing of Andrej 'BABYBAY' Francisty to its Valorant roster.",
+      "published_utc": "2026-12-21T13:01:48+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "8cd04efe15abdaaa43bc",
+      "title": "CarX Drift Racing Online 2 - Release Date Announcement | PS5 Games",
+      "source": "YouTube: PlayStation",
+      "url": "https://www.youtube.com/watch?v=xnBhEvK_gvQ",
+      "summary": "CarX Drift Racing Online 2 brings authentic drift competition formats and modern championship judging to the next chapter of the series. Experience realistic vehicle physics and a detailed tire model. Develop your driving skills and prepare for competitive drifting.\nComing to Sony PlayStation on May 27, 2027.\n#ps5 #ps5games",
+      "published_utc": "2026-12-21T13:00:39+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "66353183ae3181465f23",
+      "title": "PlayStation Store’s Holiday Sale promotion starts December 21",
+      "source": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/",
+      "summary": "Plan out your gaming holiday early with PlayStation Store’s latest promotion. For a limited time*, enjoy a wide range of discounts across multiple games, from blockbuster franchises, family-friendly cooperative adventures and many more. The sale runs through to January 20, and some titles leave before the promotion’s end, so be sure to check the dedicated promotion page for updates and discount pricing in your region",
+      "published_utc": "2026-12-21T13:00:13+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "59f468de84cfaafd9d24",
       "title": "Feature: 50+ PS5 Games to Buy in PS Store's Massive January Sale",
@@ -6503,18 +6634,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "0ca8644b211d9a85e5e0",
-      "title": "Free PS5 Open World Ananta's Microtransactions Revealed",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
-      "summary": "Cosmix invasion.\nThere have been massive questions about how free-to-play open world Ananta will be monetised, and finally we have our first hint.\nAs part of its pre-release listing, the App Store has assigned several microtransactions to the NetEase published title, which give us a look at the type of currencies that will be available in the final game.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-20T13:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6526,32 +6645,32 @@
       "last_modified": "Sat, 19 Dec 2026 03:43:22 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"70201703ddf9258953bc6a8db787aebe\"",
-      "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
+      "etag": "\"9e6202ae9e1bede02034730d24bebed4\"",
+      "last_modified": "Mon, 21 Dec 2026 13:00:33 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 12:58:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 13:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cfce20375d8e993efb90e7c7826b18b1\"",
       "last_modified": "Mon, 21 Dec 2026 05:20:23 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"6293d0df22321acf304336c73ed5991e\"",
-      "last_modified": "Mon, 21 Dec 2026 11:03:36 GMT"
+      "etag": "W/\"00cd420e05e7f3968cf1b5f370fbd7f5\"",
+      "last_modified": "Mon, 21 Dec 2026 13:06:06 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"549687b08f22cec330c53d1d80974e48\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2922f1-aaf\"",
-      "last_modified": "Mon, 21 Dec 2026 13:00:33 GMT"
+      "etag": "W/\"6b2929f9-b01\"",
+      "last_modified": "Mon, 21 Dec 2026 13:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Mon, 21 Dec 2026 12:01:50 GMT"
+      "last_modified": "Mon, 21 Dec 2026 13:04:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 13:01:14 GMT"
+      "last_modified": "Mon, 21 Dec 2026 13:27:28 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -6562,5 +6681,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T13:01:35.957736+00:00"
+  "updated_utc": "2026-12-21T13:31:58.893919+00:00"
 }
