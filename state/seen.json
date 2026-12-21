@@ -1,5 +1,6 @@
 {
   "seen": {
+    "43bbae30118d44f2cc1a": "2026-12-21T15:39:32.090000+00:00",
     "52e1df3e5051654eb86e": "2026-12-21T15:00:28+00:00",
     "9c630a818c168c6a3ccb": "2026-12-21T15:00:13+00:00",
     "04c342158264723e422b": "2026-12-21T15:00:09+00:00",
@@ -4001,38 +4002,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "zelda-live-action-trailer-date",
-      "summary": "Rumored Zelda movie trailer release date",
-      "source": "Push Square",
-      "sent_utc": "2026-12-18T15:32:09.253061+00:00",
-      "url": "https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas",
-      "tier": "RED"
-    },
-    {
-      "topic": "gta-6-tank-exploit",
-      "summary": "GTA 6 exploit allows tank registration",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-18T15:32:09.253061+00:00",
-      "url": "https://insider-gaming.com/gta-6-exploit-allows-players-to-register-a-tank/",
-      "tier": "HOT"
-    },
-    {
-      "topic": "og-cs-bankruptcy",
-      "summary": "OG CS division files for bankruptcy",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-18T15:32:09.253061+00:00",
-      "url": "https://insider-gaming.com/gg-for-og-ogs-cs-division-files-for-bankruptcy/",
-      "tier": "HOT"
-    },
-    {
-      "topic": "ace-combat-8-demo",
-      "summary": "PC demo released for Ace Combat 8",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-18T15:32:09.253061+00:00",
-      "url": "https://www.dsogaming.com/news/pc-demo-released-for-ace-combat-8-wings-of-theve/",
-      "tier": "HOT"
-    },
-    {
       "topic": "zelda-movie-first-trailer-nintendo-direct-december",
       "summary": "First Legend of Zelda live-action movie trailer coming soon",
       "source": "Eurogamer",
@@ -4263,6 +4232,14 @@
       "sent_utc": "2026-12-21T15:31:14.940309+00:00",
       "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
       "tier": "HOT"
+    },
+    {
+      "topic": "43bbae30118d44f2cc1a",
+      "summary": "ReStory now available for iOS, Android www.gematsu.com/2026/12/rest...",
+      "source": "Bluesky: Gematsu",
+      "sent_utc": "2026-12-21T16:02:15.246242+00:00",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n56uoztr522f",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4274,38 +4251,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "9070",
-        "amd",
-        "but",
-        "dlss",
-        "half",
-        "loses",
-        "performance",
-        "radeon",
-        "ray",
-        "reconstruction",
-        "review",
-        "runs"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-19T16:00:29+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "apology",
-        "chronicles",
-        "feature",
-        "public",
-        "rex",
-        "to",
-        "xenoblade"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-19T16:00:00+00:00"
-    },
     {
       "tokens": [
         "3070",
@@ -5953,9 +5898,60 @@
       ],
       "source": "PlayStation Blog",
       "first_seen_utc": "2026-12-21T15:00:28+00:00"
+    },
+    {
+      "tokens": [
+        "8bitdo",
+        "abxy",
+        "controller",
+        "interchangeable",
+        "layout",
+        "premium",
+        "teases"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-21T15:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "android",
+        "available",
+        "ios",
+        "restory"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-21T15:39:15+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "43bbae30118d44f2cc1a",
+      "title": "ReStory now available for iOS, Android www.gematsu.com/2026/12/rest...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n56uoztr522f",
+      "summary": "ReStory now available for iOS, Android www.gematsu.com/2026/12/rest...",
+      "published_utc": "2026-12-21T16:02:15.246242+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 8,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "986df5c36728506abbb4",
+      "title": "ReStory now available for iOS, Android",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/restory-now-available-for-ios-android",
+      "summary": "Y2K-era Japan electronics repair shop simulation game ReStory is now available for iOS via App …\nSource",
+      "published_utc": "2026-12-21T15:39:15+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "stalker-2-ps5-official-mods-launch",
       "title": "S.T.A.L.K.E.R. 2 получила официальную поддержку модов на PS5!",
@@ -5968,6 +5964,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Официальный запуск поддержки модов на PS5 через внутриигровой Mod Browser подтвержден PlayStation Blog."
+    },
+    {
+      "id": "09f1fb16b50b7bf198b3",
+      "title": "8BitDo Teases Premium Controller With Interchangeable ABXY Layout",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/8bitdo-teases-premium-controller-with-interchangeable-abxy-layout",
+      "summary": "Full reveal coming in January.\nAccessory maker 8BitDo has teased a new premium controller with an interchangeable ABXY layout, with a full reveal coming in January.\nHaving created the excellent Pro 3 controller , 8BitDo has garnered a strong reputation as one of the best third-party accessory manufacturers, so we'll be keeping a close eye on the full reveal for this thing at CES on 4th January 2027 .\nRead the full ar",
+      "published_utc": "2026-12-21T15:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "9c630a818c168c6a3ccb",
@@ -6780,42 +6788,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Подтверждено публикацией VideoCardz и постом Эдварда Лю в X."
-    },
-    {
-      "id": "044634d476420e0decbb",
-      "title": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
-      "summary": "Timey whiney.\nIn an unlikely twist for me, I spent most of my Switch 2 time this year in life sims. It's a genre that I've never really been all that deep on in the past, but if any games were going to do it, a Pokémon-meets-Animal-Crossing mash-up and a sequel to one of my favourite 3DS titles feel like a fair shout.\nAnd so I found myself dedicating just about all of my time to Pokopia and Tomodachi Life: Living the",
-      "published_utc": "2026-12-20T16:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "f9f404e55cca047866a9",
-      "title": "Mesen3D Aims to Let You Play Your Favourite SNES Games in Full 3D",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/mesen3d-aims-to-let-you-play-your-favourite-snes-games-in-full-3d/",
-      "summary": "Remember 3dSen? The emulator that let you play your favourite NES games in 3D? Well, as I said back then, it would have been awesome if we had gotten a similar emulator for SNES. And that’s precisely what we might get with Mesen3D. Mesen3D aims to run standard ROMs and apply a 3D graphics pack … Continue reading Mesen3D Aims to Let You Play Your Favourite SNES Games in Full 3D →",
-      "published_utc": "2026-12-20T15:59:12+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "7230fd47df2246e3c7ef",
-      "title": "M8 World Championship Opening Matches and Anthem Revealed",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/m8-world-championship-opening-matches-and-anthem-revealed/",
-      "summary": "The opening matches for the M8 World Championship have been revealed alongside the title and artist of the event's anthem.",
-      "published_utc": "2026-12-20T15:34:29+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6831,11 +6803,11 @@
       "last_modified": "Mon, 21 Dec 2026 15:00:37 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 15:28:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 15:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"c903652a4e688ada7781945083f241e9\"",
-      "last_modified": "Mon, 21 Dec 2026 14:42:21 GMT"
+      "etag": "\"8cb99403fedcfffafb798c390d68a07d\"",
+      "last_modified": "Mon, 21 Dec 2026 15:39:15 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"00cd420e05e7f3968cf1b5f370fbd7f5\"",
@@ -6845,14 +6817,14 @@
       "etag": "W/\"549687b08f22cec330c53d1d80974e48\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b294619-acf\"",
-      "last_modified": "Mon, 21 Dec 2026 15:30:33 GMT"
+      "etag": "W/\"6b294d21-acf\"",
+      "last_modified": "Mon, 21 Dec 2026 16:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 13:59:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 15:30:56 GMT"
+      "last_modified": "Mon, 21 Dec 2026 16:01:25 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -6863,5 +6835,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T15:31:15.337022+00:00"
+  "updated_utc": "2026-12-21T16:02:15.790318+00:00"
 }
