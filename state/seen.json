@@ -5360,24 +5360,6 @@
     },
     {
       "tokens": [
-        "2",
-        "4",
-        "call",
-        "duty",
-        "free",
-        "live",
-        "modern",
-        "of",
-        "on",
-        "psa",
-        "trial",
-        "warfare"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-19T02:55:00+00:00"
-    },
-    {
-      "tokens": [
         "1289",
         "21",
         "answers",
@@ -6113,18 +6095,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "222d561d8eb723c29b0c",
-      "title": "NTE - V1.6 \"Nitsa\" Character Trailer | PS5 Games",
-      "source": "YouTube: PlayStation",
-      "url": "https://www.youtube.com/watch?v=QPcCdK9FyCc",
-      "summary": "NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23! Meet the new S-class character Nitsa, and check out fresh gameplay and outfits!\nWeather, temperature, coordinates, time, the scent of takoyaki, a passing office worker's sigh, a bird's shadow across the ground, the rumble of a tram rolling by... Dots connect into lines, lines build into planes, and scattered clues come together into a puzzle waiting to be s",
-      "published_utc": "2026-12-20T03:00:32+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6140,7 +6110,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 01:58:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 02:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -6154,14 +6124,14 @@
       "etag": "W/\"73cf221c8bd3a1a2bca73652d3880ad0\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b288841-a47\"",
-      "last_modified": "Mon, 21 Dec 2026 02:00:33 GMT"
+      "etag": "W/\"6b289650-a47\"",
+      "last_modified": "Mon, 21 Dec 2026 03:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 02:00:54 GMT"
+      "last_modified": "Mon, 21 Dec 2026 03:01:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6172,5 +6142,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T02:01:39.421147+00:00"
+  "updated_utc": "2026-12-21T03:01:17.720192+00:00"
 }
