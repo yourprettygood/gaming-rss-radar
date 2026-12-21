@@ -3,6 +3,7 @@
     "ca29e1107b1e9f8fb773": "2026-12-21T19:00:20+00:00",
     "24cf78aa699e3e0e9d92": "2026-12-21T19:00:00+00:00",
     "a19cfb26596659a96c63": "2026-12-21T18:56:53+00:00",
+    "620f31bc7abaa14fd31b": "2026-12-21T18:42:09+00:00",
     "04b946503cd7edaad35e": "2026-12-21T18:39:25+00:00",
     "43a15e4b240ebaf1f9e8": "2026-12-21T18:39:06+00:00",
     "138599c7d47a41006a20": "2026-12-21T18:19:46.331000+00:00",
@@ -4322,21 +4323,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "clock",
-        "dedicated",
-        "generator",
-        "maxsun",
-        "motherboard",
-        "overclocking",
-        "pro",
-        "vertex",
-        "z890"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-19T19:11:39+00:00"
-    },
-    {
-      "tokens": [
         "feature",
         "god",
         "going",
@@ -6155,6 +6141,23 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-21T19:00:20+00:00"
+    },
+    {
+      "tokens": [
+        "16gb",
+        "3200",
+        "5",
+        "90",
+        "buys",
+        "ddr4",
+        "gamer",
+        "just",
+        "memory",
+        "of",
+        "rgb"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-21T18:42:09+00:00"
     }
   ],
   "brief_pool": [
@@ -6177,6 +6180,18 @@
       "url": "https://www.dsogaming.com/mods/this-mod-adds-a-fully-playable-batwing-in-batman-arkham-knight/",
       "summary": "Modder ‘excinus’ has released a cool mod that brings the Batwing to Batman: Arkham Knight. Thanks to this mod, you can fly the Batwing and fight your enemies with it. As such, Batman can now have access to both his Batwing and Batmobile. Going into more detail, the Playable Batwing mod lets Batman call his … Continue reading This Mod Adds a Fully Playable Batwing in Batman: Arkham Knight →",
       "published_utc": "2026-12-21T18:56:53+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "620f31bc7abaa14fd31b",
+      "title": "Gamer buys 16GB of DDR4-3200 RGB memory for just $5.90",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/gamer-buys-16gb-of-ddr4-3200-rgb-memory-for-just-5-90",
+      "summary": "Someone managed to buy RAM for less than $6 in 2026 A Redditor going by the name AdamSocal1 visited a local GameStop store to see if it had any PC...\nKeep on reading: Gamer buys 16GB of DDR4-3200 RGB memory for just $5.90",
+      "published_utc": "2026-12-21T18:42:09+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -7143,18 +7158,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "65327a3926a4668be64a",
-      "title": "Rainbow Six Esports Receives Major Overhaul for 2027",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/rainbow-six-esports-major-changes/",
-      "summary": "Ubisoft has unveiled major changes coming to the Rainbow Six Siege esports landscape, starting as soon as May 2027.",
-      "published_utc": "2026-12-20T19:19:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7170,7 +7173,7 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 19:00:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 19:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"359bc94987210eecb6ca7063631900a2\"",
@@ -7184,14 +7187,14 @@
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b297750-ad0\"",
-      "last_modified": "Mon, 21 Dec 2026 19:00:32 GMT"
+      "etag": "W/\"6b297e58-ad0\"",
+      "last_modified": "Mon, 21 Dec 2026 19:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 19:00:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 19:01:35 GMT"
+      "last_modified": "Mon, 21 Dec 2026 19:30:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7202,5 +7205,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-21T19:01:41.113744+00:00"
+  "updated_utc": "2026-12-21T19:31:03.075581+00:00"
 }
