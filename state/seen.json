@@ -6176,34 +6176,6 @@
         "reposts": 0,
         "replies": 1
       }
-    },
-    {
-      "id": "46490702a088044d6b06",
-      "title": "Avatar Legends: The Fighting Game - Tagah Reveal Trailer | PS5 Games",
-      "source": "YouTube: PlayStation",
-      "url": "https://www.youtube.com/watch?v=7hFJpLbZnl4",
-      "summary": "After 5,000 years, Tagah breaks free and joins Avatar Legends: The Fighting Game in Patch 5.0, dropping 12/21 on Playstation 5!\n#ps5 #ps5games #avatarlegendsthefightinggame",
-      "published_utc": "2026-12-20T00:30:23+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "75e6561020a7c4651dc6",
-      "title": "looks like Logitech finally fixed the crazy battery drain issues on the PRO X3 SUPERSTRIKE. New firmware updates for both the mouse and rece",
-      "source": "Bluesky: Tom Warren",
-      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n52qccdcxk24",
-      "summary": "looks like Logitech finally fixed the crazy battery drain issues on the PRO X3 SUPERSTRIKE. New firmware updates for both the mouse and receiver 👍\n[Bluesky engagement: 4 likes, 1 reposts, 0 replies]",
-      "published_utc": "2026-12-20T00:10:10.862000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 4,
-        "reposts": 1,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -6219,7 +6191,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 23:58:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 00:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -6230,17 +6202,17 @@
       "last_modified": "Sun, 20 Dec 2026 21:56:28 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"9726be0408210402a555eb384ea27dcb\""
+      "etag": "W/\"73cf221c8bd3a1a2bca73652d3880ad0\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b286c21-a48\"",
-      "last_modified": "Mon, 21 Dec 2026 00:00:33 GMT"
+      "etag": "W/\"6b287328-a47\"",
+      "last_modified": "Mon, 21 Dec 2026 00:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 00:01:28 GMT"
+      "last_modified": "Mon, 21 Dec 2026 00:28:31 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6251,5 +6223,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T00:01:49.412088+00:00"
+  "updated_utc": "2026-12-21T00:30:59.507061+00:00"
 }
