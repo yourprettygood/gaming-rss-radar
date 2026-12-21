@@ -1,6 +1,11 @@
 {
   "seen": {
+    "3647f4b28c8cf8995655": "2026-12-21T17:00:09+00:00",
+    "8a34176c76faff135179": "2026-12-21T16:59:09+00:00",
+    "c596d5c0051cea3b1c4d": "2026-12-21T16:42:38+00:00",
+    "3d3a35e322af3a38ff8e": "2026-12-21T16:38:27+00:00",
     "9b919e0ae957bb8c036f": "2026-12-21T16:12:45+00:00",
+    "d49c95b557c65ce4c8e6": "2026-12-21T16:12:28+00:00",
     "411d9df07cabcb3a8207": "2026-12-21T16:08:48+00:00",
     "9c9167aa01f663b2b12d": "2026-12-21T16:05:14.555000+00:00",
     "5d2d9d5b51e9336758ca": "2026-12-21T16:05:03+00:00",
@@ -4009,22 +4014,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "fortnite-palworld-collab-canceled",
-      "summary": "Fortnite x Palworld collaboration canceled after launch",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-18T16:32:03.132170+00:00",
-      "url": "https://insider-gaming.com/fortnite-palworld-canceled-indefinitely/",
-      "tier": "RED"
-    },
-    {
-      "topic": "bioshock-remake-wishlist-milestone",
-      "summary": "BioShock Remake hits 1 million wishlists",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-18T16:32:03.132170+00:00",
-      "url": "https://insider-gaming.com/bioshock-remake-hits-over-1-million-wishlists/",
-      "tier": "HOT"
-    },
-    {
       "topic": "injustice-3-nintendo-switch-2-preorder-trailer",
       "summary": "Injustice 3 officially announced for Nintendo Switch 2 launching April 2027",
       "source": "YouTube: Nintendo America",
@@ -4255,6 +4244,38 @@
       "sent_utc": "2026-12-21T16:31:23.279610+00:00",
       "url": "https://insider-gaming.com/gta-6-dlc-ernesto-raymond-interview-actor/",
       "tier": "HOT"
+    },
+    {
+      "topic": "modder-releases-noexcuse-fsr4-frame-gen-mod",
+      "summary": "Modder brings 6x FSR 4 ML-based Multi Frame Generation to three Radeon generations before ",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-21T17:01:53.786103+00:00",
+      "url": "https://videocardz.com/newz/modder-brings-6x-fsr-4-ml-based-multi-frame-generation-to-three-radeon-generations-before-amd-does-calls-it-noexcuse",
+      "tier": "RED"
+    },
+    {
+      "topic": "digital-foundry-ps3-disc-failure-warning",
+      "summary": "DF Direct Weekly #295: Hands-On With Clutch, Sony In No Rush For PS6, PS3 Discs Starting T",
+      "source": "YouTube: Digital Foundry",
+      "sent_utc": "2026-12-21T17:01:53.786103+00:00",
+      "url": "https://www.youtube.com/watch?v=lW3RD_4COw8",
+      "tier": "HOT"
+    },
+    {
+      "topic": "nvidia-relaunching-rtx-3070-ti",
+      "summary": "Nvidia Officially Relaunching a 5-Year-Old Graphics Card",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-21T17:01:53.786103+00:00",
+      "url": "https://insider-gaming.com/nvidia-officially-relaunching-a-5-year-old-graphics-card/",
+      "tier": "HOT"
+    },
+    {
+      "topic": "epic-games-ai-training-ban-defense",
+      "summary": "Epic’s AI-Friendly CEO Defends Fortnite ‘AI Training Ban’",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-21T17:01:53.786103+00:00",
+      "url": "https://insider-gaming.com/epics-ai-friendly-ceo-defends-fortnite-ai-training-ban/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4266,21 +4287,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "3070",
-        "ga102",
-        "geforce",
-        "gigabyte",
-        "gpu",
-        "oc",
-        "relaunches",
-        "rtx",
-        "ti"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-19T16:56:59+00:00"
-    },
     {
       "tokens": [
         "5",
@@ -5980,9 +5986,164 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-21T16:12:45+00:00"
+    },
+    {
+      "tokens": [
+        "3070",
+        "based",
+        "cards",
+        "ga102",
+        "geforce",
+        "gpu",
+        "lists",
+        "msi",
+        "on",
+        "plus",
+        "rtx",
+        "ti"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-21T11:33:28+00:00"
+    },
+    {
+      "tokens": [
+        "295",
+        "clutch",
+        "df",
+        "direct",
+        "discs",
+        "fail",
+        "hands",
+        "in",
+        "no",
+        "on",
+        "ps3",
+        "ps6"
+      ],
+      "source": "YouTube: Digital Foundry",
+      "first_seen_utc": "2026-12-21T16:12:28+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "ban",
+        "ceo",
+        "defends",
+        "epic",
+        "fortnite",
+        "friendly",
+        "training"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-21T16:38:27+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "card",
+        "graphics",
+        "nvidia",
+        "old",
+        "relaunching",
+        "year"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-21T16:42:38+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "5",
+        "available",
+        "browser",
+        "mod",
+        "on",
+        "stalker"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-21T16:59:09+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "6x",
+        "amd",
+        "based",
+        "before",
+        "brings",
+        "calls",
+        "does",
+        "frame",
+        "fsr",
+        "generation",
+        "generations"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-21T17:00:09+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "modder-releases-noexcuse-fsr4-frame-gen-mod",
+      "title": "Modder brings 6x FSR 4 ML-based Multi Frame Generation to three Radeon generations before AMD does, calls it “NoExcuse”",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/modder-brings-6x-fsr-4-ml-based-multi-frame-generation-to-three-radeon-generations-before-amd-does-calls-it-noexcuse",
+      "summary": "Now AMD really has no excuse\nFSR 4 Multi Frame Generation works on RDNA 2, RDNA 3 and RDNA 4\nA student developer has released a mod called NoExcuse, which brings Multi Frame Generation to three generations of AMD Radeon graphics cards. We have seen other mods enable this functionality on Radeon GPUs before, but this one uses AMD’s latest ML-based FSR Frame G",
+      "published_utc": "2026-12-21T17:01:53.786103+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (VideoCardz, Wccftech)"
+    },
+    {
+      "id": "digital-foundry-ps3-disc-failure-warning",
+      "title": "DF Direct Weekly #295: Hands-On With Clutch, Sony In No Rush For PS6, PS3 Discs Starting To Fail?",
+      "source": "YouTube: Digital Foundry",
+      "url": "https://www.youtube.com/watch?v=lW3RD_4COw8",
+      "summary": "Tom returns to the DF Direct panel to tell us about his hands-on experiences with Maverick Games' Clutch before the discussion moves on to Sony's latest investor disclosures, revealing that there'll likely be a bit of a wait until PS6 arrives. The mysterious case of the RTX 3070 Ti's return leaves us with mixed feelings, as does the odd timing of Sony's PS5",
+      "published_utc": "2026-12-21T17:01:53.786103+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "nvidia-relaunching-rtx-3070-ti",
+      "title": "Nvidia Officially Relaunching a 5-Year-Old Graphics Card",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/nvidia-officially-relaunching-a-5-year-old-graphics-card/",
+      "summary": "Nvidia is bringing back the GeForce RTX 3070 Ti Gaming OC. The new name is GeForce RTX 3070 Ti GAMING OC 8G Rev. 2.0. The original was launched in 2021. The new version seems to have many similarities to the original.\nGeForce RTX 3070 Ti GAMING OC 8G Rev. 2.0 Could Be Coming Soon\nWhile there isn’t a confirmed date for the U.S. release of the GeForce RTX 3070",
+      "published_utc": "2026-12-21T17:01:53.786103+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "epic-games-ai-training-ban-defense",
+      "title": "Epic’s AI-Friendly CEO Defends Fortnite ‘AI Training Ban’",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/epics-ai-friendly-ceo-defends-fortnite-ai-training-ban/",
+      "summary": "P PLATFORMS PlayStation 5 Xbox Nintendo Switch Nintendo Switch 2 Android iOS PC\nG GENRES Action Shooter Adventure Fighting Role-Playing Games Battle Royale Strategy Sports Puzzle Idle Racing Simulation Fighting Horror Survival MOBA MMORPG Survival Card games\n[](https://facebook.com/100086037187658)\n[](https://x.com/InsiderGamingIG)\n[](https://youtube.com/@in",
+      "published_utc": "2026-12-21T17:01:53.786103+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "8a34176c76faff135179",
+      "title": "STALKER 2 Mod Browser Now Available on PlayStation 5",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/stalker-2-mod-browser-now-available-on-playstation-5/",
+      "summary": "Official mod support and the mod browser for Stalker 2 on PS5 has arrived with update 2.1.5. Here are more details.",
+      "published_utc": "2026-12-21T16:59:09+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ps5-native-windows-11-mod",
       "title": "PS5 превратили в полноценный ПК: Windows 11 теперь работает на консоли нативно",
@@ -6873,44 +7034,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "asus-ces-2027-oled-monitor-lineup-leaks-4k-360hz-qhd-750hz",
-      "title": "Утечка CES 2027: ASUS готовит OLED-мониторы с 4K 360Hz и QHD 750Hz",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/asus-ces-2027-oled-monitor-lineup-leaks-includes-4k-360hz-and-qhd-750hz-triple-mode-models",
-      "summary": "Сайт ASUS случайно раскрыл линейку из пяти новых OLED-мониторов ROG для CES 2027. Среди них — флагманский 31.5-дюймовый ROG Swift OLED PG3 с разрешением 4K и 360Hz (также поддерживает QHD 520Hz и FHD 680Hz), а также модель ROG Strix OLED XG27AQDNGR с QHD 400Hz и экстремальным HD-режимом на 750Hz.",
-      "published_utc": "2026-12-20T17:01:51.504713+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: VideoCardz"
-    },
-    {
-      "id": "626255a1a1bd5058ccca",
-      "title": "Virtus.pro Says Goodbye to Esports World Cup-Winning PUBG Roster",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/virtus-pro-says-goodbye-to-esports-world-cup-winning-pubg-roster/",
-      "summary": "Virtus.pro has announced the sudden departure of its PUBG roster. The team is widely regarded as one of the best in the scene.",
-      "published_utc": "2026-12-20T16:55:34+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "dlss-5-web-browser-nvidia-endorsement",
-      "title": "Энтузиаст запустил DLSS 5 в веб-браузере — и получил похвалу от NVIDIA",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/someone-figured-out-how-to-run-dlss-5-in-a-web-browser-earns-endorsement-from-nvidias-dlss-research-director",
-      "summary": "Инди-разработчик Павел запустил нейронный рендеринг NVIDIA DLSS 5 прямо в кастомном браузере MegaBrowser, используя публичные библиотеки RTX Remix 1.6. Технология работает на уровне браузера для любых веб-игр без их адаптации. Директор по прикладным исследованиям глубокого обучения NVIDIA Эдвард Лю оценил проект словами «Наконец-то кто-то это попробовал». Для официальной работы DLSS 5 требуется серия RTX 50, хотя мод",
-      "published_utc": "2026-12-20T16:32:09.107856+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Подтверждено публикацией VideoCardz и постом Эдварда Лю в X."
     }
   ],
   "feed_cache": {
@@ -6922,32 +7045,32 @@
       "last_modified": "Mon, 21 Dec 2026 14:19:06 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"d81c362ec2d257a16c681721026af597\"",
-      "last_modified": "Mon, 21 Dec 2026 16:00:46 GMT"
+      "etag": "\"a31541761f81883abb976c2eda3e99cd\"",
+      "last_modified": "Mon, 21 Dec 2026 16:39:24 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 16:28:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 16:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"74dd8e63a5d61abe272d71967bf0a7f2\"",
-      "last_modified": "Mon, 21 Dec 2026 16:05:03 GMT"
+      "etag": "\"96d699cc4c7af67540e4205a192a8a29\"",
+      "last_modified": "Mon, 21 Dec 2026 16:39:37 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"0fa95208ffd2e12c469ba4363b4fc384\"",
-      "last_modified": "Mon, 21 Dec 2026 16:08:51 GMT"
+      "etag": "W/\"205418c32349ce84c54728385104a2f2\"",
+      "last_modified": "Mon, 21 Dec 2026 16:59:11 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"549687b08f22cec330c53d1d80974e48\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b295429-acf\"",
-      "last_modified": "Mon, 21 Dec 2026 16:30:33 GMT"
+      "etag": "W/\"6b295b30-ad0\"",
+      "last_modified": "Mon, 21 Dec 2026 17:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 13:59:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 16:28:41 GMT"
+      "last_modified": "Mon, 21 Dec 2026 17:01:09 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -6958,5 +7081,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T16:31:23.705317+00:00"
+  "updated_utc": "2026-12-21T17:01:54.251517+00:00"
 }
