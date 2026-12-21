@@ -1,5 +1,6 @@
 {
   "seen": {
+    "0b9ba14c48482d533abd": "2026-12-21T17:47:50+00:00",
     "46b11f9f68ee19413658": "2026-12-21T17:30:00+00:00",
     "4c157199b897d1d9bed8": "2026-12-21T17:22:35+00:00",
     "25906a74c0eee198c55b": "2026-12-21T17:00:40+00:00",
@@ -4294,22 +4295,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "god",
-        "laufey",
-        "most",
-        "of",
-        "on",
-        "ordered",
-        "pre",
-        "puts",
-        "top",
-        "war"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-19T18:00:00+00:00"
-    },
-    {
-      "tokens": [
         "4",
         "future",
         "in",
@@ -6107,9 +6092,37 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-21T17:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "ace",
+        "cpus",
+        "intel",
+        "lake",
+        "meg",
+        "motherboard",
+        "msi",
+        "nova",
+        "teases",
+        "z990"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-21T17:47:50+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "0b9ba14c48482d533abd",
+      "title": "MSI teases MEG Z990 ACE motherboard for Intel Nova Lake CPUs",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/msi-teases-meg-z990-ace-motherboard-for-intel-nova-lake-cpus",
+      "summary": "MSI MEG series is coming to the LGA-1954 platform MSI has published another teaser for its upcoming Intel Z990 motherboard series. This time, the company is showing the MEG Z990...\nKeep on reading: MSI teases MEG Z990 ACE motherboard for Intel Nova Lake CPUs",
+      "published_utc": "2026-12-21T17:47:50+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "wolverine-ps5-shirtless-logan-update",
       "title": "В Marvel's Wolverine на PS5 добавили костюм Логана без рубашки",
@@ -7089,7 +7102,7 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 17:52:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 18:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"96d699cc4c7af67540e4205a192a8a29\"",
@@ -7103,14 +7116,14 @@
       "etag": "W/\"549687b08f22cec330c53d1d80974e48\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2966e9-ad0\"",
-      "last_modified": "Mon, 21 Dec 2026 17:50:33 GMT"
+      "etag": "W/\"6b296941-acf\"",
+      "last_modified": "Mon, 21 Dec 2026 18:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 13:59:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 17:49:51 GMT"
+      "last_modified": "Mon, 21 Dec 2026 18:01:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7121,5 +7134,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T17:52:04.886191+00:00"
+  "updated_utc": "2026-12-21T18:01:06.136630+00:00"
 }
