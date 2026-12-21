@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ed9be5bb8651fd9b11a8": "2026-12-21T13:59:10+00:00",
     "34f3d7619255610c8a7f": "2026-12-21T13:18:12+00:00",
     "2944165336b14380346b": "2026-12-21T13:15:23+00:00",
     "29588639c3bb75cae5f6": "2026-12-21T13:07:05+00:00",
@@ -224,6 +225,7 @@
     "b4555b5f973df9b68786": "2026-12-18T14:15:26+00:00",
     "10d738c89f87aa07f6fb": "2026-12-18T14:15:00+00:00",
     "135dc49d4f733bb28d6b": "2026-12-18T14:14:00+00:00",
+    "83788690aed5a9e2d9b0": "2026-12-18T14:14:00+00:00",
     "cc5c6d84e7dc63d4b9cd": "2026-12-18T14:10:14+00:00",
     "13ed53ec79a1bc4531be": "2026-12-18T14:07:39.768000+00:00",
     "a879fca575c381503063": "2026-12-18T14:07:16+00:00",
@@ -4275,19 +4277,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2",
-        "dragonwilds",
-        "on",
-        "performance",
-        "runescape",
-        "update",
-        "way"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-19T14:00:00+00:00"
-    },
-    {
-      "tokens": [
         "aomedia",
         "av2",
         "encoder",
@@ -5836,9 +5825,186 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-21T13:18:12+00:00"
+    },
+    {
+      "tokens": [
+        "apologises",
+        "boss",
+        "comments",
+        "continue",
+        "controversial",
+        "grown",
+        "ll",
+        "make",
+        "men",
+        "resonate",
+        "to",
+        "we"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-21T13:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "6",
+        "charts",
+        "dominating",
+        "in",
+        "top",
+        "uk"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-21T13:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "63",
+        "continues",
+        "discounts",
+        "fanatical",
+        "of",
+        "off",
+        "on",
+        "sale",
+        "to",
+        "up",
+        "week"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-21T13:31:48+00:00"
+    },
+    {
+      "tokens": [
+        "admit",
+        "ai",
+        "bleszinski",
+        "cliff",
+        "creator",
+        "devs",
+        "doing",
+        "gears",
+        "it",
+        "majority",
+        "nobody",
+        "of"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-21T13:47:10+00:00"
+    },
+    {
+      "tokens": [
+        "actors",
+        "aftra",
+        "do",
+        "effect",
+        "file",
+        "in",
+        "me",
+        "not",
+        "order",
+        "recent",
+        "remains",
+        "rep"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-21T13:59:47.665000+00:00"
+    },
+    {
+      "tokens": [
+        "countless",
+        "four",
+        "generations",
+        "holiday",
+        "of",
+        "one",
+        "pass",
+        "play",
+        "subscription",
+        "to",
+        "ways"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-21T14:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "b6e4f915052d19ba7ed5",
+      "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
+      "source": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/",
+      "summary": "As the holidays draw near and our calendars clear up for the year, there’s no better time to start thinking about the games we’re going to play over the festive break. From new adventures still sitting on our backlogs to familiar worlds we’re longing to revisit – there’s something for everyone to enjoy across XBOX.\nThis holiday season is a special one for XBOX players. As XBOX passes the 25-year milestone, we’re look",
+      "published_utc": "2026-12-21T14:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "d76a12ab17cde13f7d8d",
+      "title": "From a recent Game File: a rep for actors' union SAG-AFTRA confirmed to me that the union's March 2026 Do Not Work order remains in effect f",
+      "source": "Bluesky: Stephen Totilo",
+      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n56p4onwtk2p",
+      "summary": "From a recent Game File: a rep for actors' union SAG-AFTRA confirmed to me that the union's March 2026 Do Not Work order remains in effect for the next Mega Man game\n\nContext for last week's news of a new actor playing Mega Man in the 2027 game\n\nItem 2: www.gamefile.news/i/229959931/...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-21T13:59:47.665000+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "0775b8ec736cf3e755c1",
+      "title": "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\"",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it",
+      "summary": "Gears of War creator Cliff Bleszinski has said that the \"vast majority\" of developers are using AI, though \"nobody's willing to admit they're doing it\".\nRead more",
+      "published_utc": "2026-12-21T13:47:10+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "3fd6f26feb7eb2fa39ad",
+      "title": "Fanatical’s Winter Sale continues this week, with discounts of up to 63% off PlayStation games on PC",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-continues-this-week-with-discounts-of-up-to-63-off-playstation-games-on-pc/",
+      "summary": "Spider-Man, The Last of Us and God of War are among the thousands of games in the sale…\nSource",
+      "published_utc": "2026-12-21T13:31:48+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "4b05c57e0af92fc92495",
+      "title": "'We'll Continue to Make Games That Resonate with Grown Men': Yakuza Boss Apologises for Controversial Comments",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/well-continue-to-make-games-that-resonate-with-grown-men-yakuza-boss-apologises-for-controversial-comments",
+      "summary": "\"I consider all of you fans\".\nMasayoshi Yokoyama, the boss of Yakuza dev RGG Studio, has apologised for his controversial comments about female fans but said his team will continue making games that “resonate with grown men”.\nWriting on X (or Twitter ) in Japanese, he said his comments were “taken out of context” but that he’s “truly sorry” for what he said.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-21T13:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a0a188c0c91ca62e0f8d",
+      "title": "UK Charts: Nintendo's Dominating With 6 Games In The Top 10",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/uk-charts-nintendos-dominating-with-6-games-in-the-top-10",
+      "summary": "Nintendoomsday.\nThe UK Charts for the final full week before Christmas reveals that Nintendo is killing it. Not the biggest surprise considering its strong grasp on physical releases, but it seems people are flocking to pick up Switch and Switch 2 games ahead of the big day.\nIn fact, 6 of the top 10 here are first-party published Nintendo games, while the company has a total of 19 published games in the charts full s",
+      "published_utc": "2026-12-21T13:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "34f3d7619255610c8a7f",
       "title": "MSI GeForce RTX 5070 Doctor Doom Edition goes on sale in the US at $940",
@@ -6598,42 +6764,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "2fdac48951a5a815ac60",
-      "title": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/guides/here-are-50plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america",
-      "summary": "Discounted until 2027.\nAs you (hopefully) put your feet up and relax over the holidays, we'd wager you'll be playing a video game or two - possibly one gifted by Santa or a beloved member of the family.\nThese could take the form of an actual physical cart, but it's equally likely that Granny got you a gift card. If it's the latter, you may find yourself with an awkward amount of leftover credit and nothing obvious to",
-      "published_utc": "2026-12-20T14:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "ef8b842cfedbf851fd85",
-      "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
-      "summary": "Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics of the company's chief creative officer as \"the low IQ crowd\".\nRead more",
-      "published_utc": "2026-12-20T13:56:10+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "9c3775f65ed42a7a5884",
-      "title": "Modder builds NVIDIA Reflex-like technology for Apple Silicon Macs with up to 72% lower post-input delay",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/modder-builds-nvidia-reflex-like-technology-for-apple-silicon-macs-with-up-to-72-lower-post-input-delay",
-      "summary": "Open-source macOS gaming tool removes 120 FPS limit, cuts post-input delay by up to 72% Developer Aleksandr Oreshkin has released HedgehogWSI, an open-source project designed to reduce gaming latency on...\nKeep on reading: Modder builds NVIDIA Reflex-like technology for Apple Silicon Macs with up to 72% lower post-input delay",
-      "published_utc": "2026-12-20T13:42:44+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6641,15 +6771,15 @@
       "etag": "\"d1e5a3fe014a3d25d385ed4a4e97c668\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"ea340d220d1485350a3396003bb4e538\"",
-      "last_modified": "Sat, 19 Dec 2026 03:43:22 GMT"
+      "etag": "W/\"0847291d6c2b16f00178d117ebd78e9a\"",
+      "last_modified": "Mon, 21 Dec 2026 14:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"9e6202ae9e1bede02034730d24bebed4\"",
       "last_modified": "Mon, 21 Dec 2026 13:00:33 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 13:30:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 13:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cfce20375d8e993efb90e7c7826b18b1\"",
@@ -6663,23 +6793,23 @@
       "etag": "W/\"549687b08f22cec330c53d1d80974e48\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2929f9-b01\"",
-      "last_modified": "Mon, 21 Dec 2026 13:30:33 GMT"
+      "etag": "W/\"6b293100-acf\"",
+      "last_modified": "Mon, 21 Dec 2026 14:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Mon, 21 Dec 2026 13:04:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 13:59:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 13:27:28 GMT"
+      "last_modified": "Mon, 21 Dec 2026 14:01:23 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
       "last_modified": "Mon, 21 Dec 2026 10:41:57 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
-      "last_modified": "Mon, 21 Dec 2026 11:19:20 GMT"
+      "last_modified": "Mon, 21 Dec 2026 13:47:10 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T13:31:58.893919+00:00"
+  "updated_utc": "2026-12-21T14:02:13.978152+00:00"
 }
