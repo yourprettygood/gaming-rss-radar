@@ -1,5 +1,6 @@
 {
   "seen": {
+    "63cabb91aab1bd3cbd49": "2026-12-21T02:55:00+00:00",
     "3b148cbbed7017170ee5": "2026-12-21T01:30:00+00:00",
     "94cb3d7f2dd3ed782896": "2026-12-21T00:30:00+00:00",
     "201aeb78e42b2603f04e": "2026-12-20T23:57:34+00:00",
@@ -4262,34 +4263,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2",
-        "fallout",
-        "in",
-        "lost",
-        "rebuilds",
-        "vegas"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-19T03:13:46+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "dead",
-        "foliage",
-        "got",
-        "just",
-        "like",
-        "red",
-        "redemption",
-        "responsive",
-        "skyrim"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-19T03:29:43+00:00"
-    },
-    {
-      "tokens": [
         "christmas",
         "couch",
         "dev",
@@ -5579,9 +5552,36 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-21T01:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "age",
+        "art",
+        "at",
+        "box",
+        "calamity",
+        "hyrule",
+        "of",
+        "warriors"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-21T02:55:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "63cabb91aab1bd3cbd49",
+      "title": "Here's A Look At Hyrule Warriors: Age Of Calamity Box Art For Switch 2",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
+      "summary": "ICYMI: It's a Game-Key Card release.\nNintendo has already confirmed Hyrule Warriors: Age Of Calamity - Definitive Edition will be a Game-Key Card release on the Switch 2, but in case you missed this news alongside the initial announcement , we've now seemingly got a look at the \"updated\" box art which will be available in stores.\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-21T02:55:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "3b148cbbed7017170ee5",
       "title": "Pragmata Producer Says There's Definitely A Chance To Go Beyond One Game",
@@ -6110,7 +6110,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 02:58:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 03:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -6124,14 +6124,14 @@
       "etag": "W/\"73cf221c8bd3a1a2bca73652d3880ad0\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b289650-a47\"",
-      "last_modified": "Mon, 21 Dec 2026 03:00:32 GMT"
+      "etag": "W/\"6b289d58-a48\"",
+      "last_modified": "Mon, 21 Dec 2026 03:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 03:01:05 GMT"
+      "last_modified": "Mon, 21 Dec 2026 03:28:13 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6142,5 +6142,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T03:01:17.720192+00:00"
+  "updated_utc": "2026-12-21T03:31:03.632576+00:00"
 }
