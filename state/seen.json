@@ -4264,19 +4264,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "crysis",
-        "mod",
-        "path",
-        "remix",
-        "rtx",
-        "screenshots",
-        "tracing"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-19T07:12:53+00:00"
-    },
-    {
-      "tokens": [
         "app",
         "but",
         "fails",
@@ -6115,7 +6102,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 06:58:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 07:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cfce20375d8e993efb90e7c7826b18b1\"",
@@ -6129,14 +6116,14 @@
       "etag": "W/\"73cf221c8bd3a1a2bca73652d3880ad0\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b28ce90-a48\"",
-      "last_modified": "Mon, 21 Dec 2026 07:00:32 GMT"
+      "etag": "W/\"6b28d599-a48\"",
+      "last_modified": "Mon, 21 Dec 2026 07:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 06:58:20 GMT"
+      "last_modified": "Mon, 21 Dec 2026 07:31:00 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6147,5 +6134,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T07:01:46.277504+00:00"
+  "updated_utc": "2026-12-21T07:31:09.773515+00:00"
 }
