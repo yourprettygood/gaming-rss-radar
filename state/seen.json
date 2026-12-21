@@ -1,5 +1,7 @@
 {
   "seen": {
+    "52e1df3e5051654eb86e": "2026-12-21T15:00:28+00:00",
+    "9c630a818c168c6a3ccb": "2026-12-21T15:00:13+00:00",
     "04c342158264723e422b": "2026-12-21T15:00:09+00:00",
     "77df9b759523a87894f4": "2026-12-21T14:45:00+00:00",
     "15b561efa74639cd10c0": "2026-12-21T14:40:04+00:00",
@@ -4253,6 +4255,14 @@
       "sent_utc": "2026-12-21T12:31:24.206697+00:00",
       "url": "https://www.dsogaming.com/news/first-version-of-star-wars-jedi-knight-jedi-academy-unreal-engine-5-fan-remaster-released/",
       "tier": "HOT"
+    },
+    {
+      "topic": "stalker-2-ps5-official-mods-launch",
+      "summary": "S.T.A.L.K.E.R. 2 official mod support launches on PS5 today",
+      "source": "PlayStation Blog",
+      "sent_utc": "2026-12-21T15:31:14.940309+00:00",
+      "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4264,45 +4274,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1440p",
-        "660",
-        "budget",
-        "building",
-        "dead",
-        "is"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-19T15:10:51+00:00"
-    },
-    {
-      "tokens": [
-        "actually",
-        "best",
-        "free",
-        "good",
-        "including",
-        "mobile"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-19T15:11:06+00:00"
-    },
-    {
-      "tokens": [
-        "atx",
-        "batteries",
-        "built",
-        "desktop",
-        "fsp",
-        "in",
-        "pcs",
-        "power",
-        "supplies"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-19T15:16:57+00:00"
-    },
     {
       "tokens": [
         "9070",
@@ -5308,24 +5279,6 @@
     },
     {
       "tokens": [
-        "4",
-        "call",
-        "dmz",
-        "duty",
-        "free",
-        "including",
-        "is",
-        "mode",
-        "modern",
-        "of",
-        "play",
-        "to"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-19T15:20:50+00:00"
-    },
-    {
-      "tokens": [
         "aren",
         "consumers",
         "dismissing",
@@ -5973,9 +5926,61 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-21T15:00:09+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "chornobyl",
+        "community",
+        "heart",
+        "mods",
+        "of",
+        "spotlight"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-21T15:00:13+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "arrive",
+        "install",
+        "mods",
+        "on",
+        "ready",
+        "to",
+        "today"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-21T15:00:28+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "stalker-2-ps5-official-mods-launch",
+      "title": "S.T.A.L.K.E.R. 2 получила официальную поддержку модов на PS5!",
+      "source": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
+      "summary": "GSC Game World добавили встроенный браузер модов на PS5 с поддержкой установки в один клик. На старте доступны популярные модификации, включая Better Ballistics Redux, Dynamic Weather Overhaul и Living Zone, но их использование отключает достижения.",
+      "published_utc": "2026-12-21T15:31:14.940309+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Официальный запуск поддержки модов на PS5 через внутриигровой Mod Browser подтвержден PlayStation Blog."
+    },
+    {
+      "id": "9c630a818c168c6a3ccb",
+      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - PS5 Mods Community Spotlight | PS5 Games",
+      "source": "YouTube: PlayStation",
+      "url": "https://www.youtube.com/watch?v=VRMTEPDWgBE",
+      "summary": "Mods for S.T.A.L.K.E.R. 2: Heart of Chornobyl are now on PS5! Pick from the community's most popular mods in the in-game Mod Browser and install them with one click: small tweaks, new mechanics, weather and combat overhauls. More mods are on the way.\nTo celebrate the mod launch, please enjoy this amazing trailer made by our community member Mozi. And a huge thank-you to the whole S.T.A.L.K.E.R. modding community for ",
+      "published_utc": "2026-12-21T15:00:13+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "04c342158264723e422b",
       "title": "HP’s HyperX OMEN Transcend 14 gaming laptop with NVIDIA RTX Spark leaked ahead of launch",
@@ -6811,42 +6816,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "cb8bbd2c6e2d5ca00408",
-      "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
-      "summary": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person.\nRead more",
-      "published_utc": "2026-12-20T15:22:40+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "45ebbc3e13d4f071196c",
-      "title": "PS5 Gets Cosy with New Animated Wallpaper, Complete with ASMR Sounds",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/ps5-gets-cosy-with-new-animated-wallpaper-complete-with-asmr-sounds",
-      "summary": "This is fire.\nIf you’re planning to have your PS5 running a lot of the holidays, why not deck it out with a festive hearth?\nSony’s added a new animated Welcome Hub wallpaper featuring a roaring fireplace and crackling ASMR sound effects.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-20T15:15:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "db46dfa25322d4daa95a",
-      "title": "s1mple’s BC.Game Score LAN Win at eXTREMESLAND",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/s1mples-bc-game-score-lan-win-at-extremesland/",
-      "summary": "BC.Game has captured a rare LAN title, winning the ZOWIE eXTREMESLAND Asia Open to bring about the org's second LAN title.",
-      "published_utc": "2026-12-20T15:05:53+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6858,11 +6827,11 @@
       "last_modified": "Mon, 21 Dec 2026 14:19:06 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"9e6202ae9e1bede02034730d24bebed4\"",
-      "last_modified": "Mon, 21 Dec 2026 13:00:33 GMT"
+      "etag": "\"2639fcfc7c9d2ff4bf563ebec20672d9\"",
+      "last_modified": "Mon, 21 Dec 2026 15:00:37 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 14:58:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 15:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"c903652a4e688ada7781945083f241e9\"",
@@ -6876,14 +6845,14 @@
       "etag": "W/\"549687b08f22cec330c53d1d80974e48\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b293f10-ad0\"",
-      "last_modified": "Mon, 21 Dec 2026 15:00:32 GMT"
+      "etag": "W/\"6b294619-acf\"",
+      "last_modified": "Mon, 21 Dec 2026 15:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 13:59:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 14:57:32 GMT"
+      "last_modified": "Mon, 21 Dec 2026 15:30:56 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -6894,5 +6863,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T15:01:48.551547+00:00"
+  "updated_utc": "2026-12-21T15:31:15.337022+00:00"
 }
