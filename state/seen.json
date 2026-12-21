@@ -1,5 +1,6 @@
 {
   "seen": {
+    "1755f35ed9a00c6ab8b1": "2026-12-21T08:00:21+00:00",
     "c8c281b93914a5fe5cb5": "2026-12-21T05:45:00+00:00",
     "63cabb91aab1bd3cbd49": "2026-12-21T02:55:00+00:00",
     "3b148cbbed7017170ee5": "2026-12-21T01:30:00+00:00",
@@ -5507,9 +5508,41 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-21T05:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "halo",
+        "movie",
+        "partners",
+        "skydance",
+        "tv",
+        "warcraft"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-19T12:23:20+00:00"
+    },
+    {
+      "tokens": [
+        "cast",
+        "chill"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-21T08:00:21+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "1755f35ed9a00c6ab8b1",
+      "title": "Cast n Chill - Launch Trailer | PS5 Games",
+      "source": "YouTube: PlayStation",
+      "url": "https://www.youtube.com/watch?v=VUR3L_6f-YA",
+      "summary": "Cast n Chill is available now on Playstation 5 🎣\nUnwind as you explore serene lakes, rivers and oceans, catch rare fish, upgrade your gear and reel in legendary catches, all with your loyal companion by your side.\nCast a line, sit back and relax.\n#ps5 #ps5games",
+      "published_utc": "2026-12-21T08:00:21+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "c8c281b93914a5fe5cb5",
       "title": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales",
@@ -6011,18 +6044,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "e855480ee9d2790c9556",
-      "title": "Japanese retailer responds to rumored January Radeon RX 9000 price hikes by slashing prices, RX 9060 XT 16GB for just $247",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/japanese-retailer-responds-to-rumored-january-radeon-rx-9000-price-hikes-by-slashing-prices-rx-9060-xt-16gb-for-just-247",
-      "summary": "Japanese PC store discounts Radeon GPUs instead of raising prices Radeon RX 9060 XT 16GB for just $247. Japanese PC hardware retailer Applied has responded to reports of another Radeon...\nKeep on reading: Japanese retailer responds to rumored January Radeon RX 9000 price hikes by slashing prices, RX 9060 XT 16GB for just $247",
-      "published_utc": "2026-12-20T08:07:55+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6038,7 +6059,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 07:58:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 08:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cfce20375d8e993efb90e7c7826b18b1\"",
@@ -6052,23 +6073,23 @@
       "etag": "W/\"73cf221c8bd3a1a2bca73652d3880ad0\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b28dca1-a48\"",
-      "last_modified": "Mon, 21 Dec 2026 08:00:33 GMT"
+      "etag": "W/\"6b28e3a8-a48\"",
+      "last_modified": "Mon, 21 Dec 2026 08:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 08:01:02 GMT"
+      "last_modified": "Mon, 21 Dec 2026 08:30:15 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
       "last_modified": "Sun, 20 Dec 2026 17:44:18 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
-      "last_modified": "Sat, 19 Dec 2026 12:23:20 GMT"
+      "last_modified": "Mon, 21 Dec 2026 08:12:40 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T08:01:17.108381+00:00"
+  "updated_utc": "2026-12-21T08:31:35.639484+00:00"
 }
