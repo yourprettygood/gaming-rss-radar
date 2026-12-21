@@ -1,5 +1,9 @@
 {
   "seen": {
+    "5da7567279272a8f44c2": "2026-12-21T19:40:04.223000+00:00",
+    "db3137bcbb6765c1450f": "2026-12-21T19:32:50.622000+00:00",
+    "991d0e18dbc7a2db1ae1": "2026-12-21T19:30:08+00:00",
+    "ad792910c7e619cc758e": "2026-12-21T19:29:42+00:00",
     "ca29e1107b1e9f8fb773": "2026-12-21T19:00:20+00:00",
     "24cf78aa699e3e0e9d92": "2026-12-21T19:00:00+00:00",
     "a19cfb26596659a96c63": "2026-12-21T18:56:53+00:00",
@@ -4032,14 +4036,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "vampire-survivors-developer-shadow-drops-vampire-party",
-      "summary": "Vampire Survivors developer releases new game Vampire Party",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-18T19:32:30.071057+00:00",
-      "url": "https://insider-gaming.com/vampire-survivors-developer-shadow-drops-new-game-vampire-party/",
-      "tier": "HOT"
-    },
-    {
       "topic": "valve-rejects-third-party-demo-events-after-next-fest- честно",
       "summary": "Valve rejects third-party demo events after Next Fest",
       "source": "Insider Gaming",
@@ -4321,23 +4317,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "feature",
-        "god",
-        "going",
-        "of",
-        "plat",
-        "platinum",
-        "pleasure",
-        "ragnarok",
-        "to",
-        "tremendous",
-        "war"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-19T20:00:00+00:00"
-    },
     {
       "tokens": [
         "20",
@@ -6158,9 +6137,84 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-21T18:42:09+00:00"
+    },
+    {
+      "tokens": [
+        "adds",
+        "am",
+        "battle",
+        "in",
+        "manga",
+        "saturday",
+        "version"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-21T19:30:08+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "3",
+        "alchemist",
+        "arland",
+        "asian",
+        "at",
+        "atelier",
+        "dx",
+        "english",
+        "import",
+        "of"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-21T19:40:04.223000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "5da7567279272a8f44c2",
+      "title": "Pre-orders for the Asian English import version of Atelier: The Alchemist of Arland 1-2-3 DX are up at VGP:",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n57c55fizc2f",
+      "summary": "Pre-orders for the Asian English import version of Atelier: The Alchemist of Arland 1-2-3 DX are up at VGP:\n\nPS4: videogamesplus.ca/collections/...\nSwitch: videogamesplus.ca/collections/...\n[Bluesky engagement: 4 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-21T19:40:04.223000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 4,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
+    {
+      "id": "db3137bcbb6765c1450f",
+      "title": "Saturday AM: Battle Manga adds PS5 version, launches in 2027 www.gematsu.com/2026/12/satu...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n57bq7vqys2f",
+      "summary": "Saturday AM: Battle Manga adds PS5 version, launches in 2027 www.gematsu.com/2026/12/satu...\n[Bluesky engagement: 1 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-21T19:32:50.622000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 1,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
+    {
+      "id": "991d0e18dbc7a2db1ae1",
+      "title": "Saturday AM: Battle Manga adds PS5 version, launches in 2027",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/saturday-am-battle-manga-adds-ps5-version-launches-in-2027",
+      "summary": "Two-versus-two tag-team fighting game Saturday AM: Battle Manga will launch for PlayStation 5 and PC …\nSource",
+      "published_utc": "2026-12-21T19:30:08+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ca29e1107b1e9f8fb773",
       "title": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
@@ -6738,18 +6792,6 @@
       "engagement": {}
     },
     {
-      "id": "7df7b9a3ba0f784efee6",
-      "title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
-      "summary": "Lance Henriksen, the actor famed for playing Bishop in the Aliens film and Frank Black in Millennium, and who appeared in numerous video games, has died. He was 86 years old.\nRead more",
-      "published_utc": "2026-12-21T13:04:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "ff5028a304af1aac45b4",
       "title": "Weibo Confirms BABYBAY Signing",
       "source": "Insider Gaming",
@@ -6793,18 +6835,6 @@
       "summary": "Looking for the right gift for the player in your life? This year’s guide has something for every kind of gamer and every budget. You’ll find deals on custom controllers with XBOX Design Lab, limited editions inspired by Gears of War: E-Day and Forza Horizon 6 , and Designed for XBOX headsets, storage and charging gear from our partners. XBOX also turned 25 this year, so we’ve included anniversary gear for fans. You ",
       "published_utc": "2026-12-21T13:00:00+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "59f468de84cfaafd9d24",
-      "title": "Feature: 50+ PS5 Games to Buy in PS Store's Massive January Sale",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/50plus-ps5-games-to-buy-in-ps-stores-massive-january-sale",
-      "summary": "Prepare those wallets.\nThe January sale on PS Store is now live, and as you'd expect, it's a big one.\nRunning now through to 9th January 2027, thousands of PS5 and PS4 games are going cheap over the holiday period, and it's a lot to look through.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-21T13:00:00+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7146,18 +7176,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "dfde557ae9f8530b2ec6",
-      "title": "Ubisoft Cuts Huge Sum From Rainbow Six Esports Budget",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/ubisoft-cut-rainbow-six-budget-millions/",
-      "summary": "Ubisoft has revealed massive changes to the Rainbow Six Siege esports ecosystem that includes millions of dollars of cuts from prize pools.",
-      "published_utc": "2026-12-20T19:46:18+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7173,28 +7191,28 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 19:30:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 19:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"359bc94987210eecb6ca7063631900a2\"",
-      "last_modified": "Mon, 21 Dec 2026 18:03:03 GMT"
+      "etag": "\"e361ba83b694d7019fad9160fd0bd4c8\"",
+      "last_modified": "Mon, 21 Dec 2026 19:32:39 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"9c5eb35cc2812808ce6e51f0b225b375\"",
-      "last_modified": "Mon, 21 Dec 2026 17:22:36 GMT"
+      "etag": "W/\"eb31c33fbfa2ad0d311cc5f10c468ebe\"",
+      "last_modified": "Mon, 21 Dec 2026 19:29:44 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b297e58-ad0\"",
-      "last_modified": "Mon, 21 Dec 2026 19:30:32 GMT"
+      "etag": "W/\"6b298560-acf\"",
+      "last_modified": "Mon, 21 Dec 2026 20:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 19:00:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 19:30:11 GMT"
+      "last_modified": "Mon, 21 Dec 2026 20:00:09 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7205,5 +7223,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-21T19:31:03.075581+00:00"
+  "updated_utc": "2026-12-21T20:01:11.947281+00:00"
 }
