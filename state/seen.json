@@ -6023,18 +6023,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ef22e1be9704a830c358",
-      "title": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
-      "summary": "Releasing next March.\nLast week, Nintendo and FromSoftware unveiled a \"limited edition\" Switch 2 console, which will release alongside The Duskbloods on 18th March 2027 .\nIf you haven't already seen it, here's a closer look. It comes with the following items and is priced at $519.99 USD (or your regional equivalent), with pre-orders now live in select locations. N ote: a copy of the game is not included.\nRead the ful",
-      "published_utc": "2026-12-20T08:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6050,7 +6038,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 07:48:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 07:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cfce20375d8e993efb90e7c7826b18b1\"",
@@ -6064,14 +6052,14 @@
       "etag": "W/\"73cf221c8bd3a1a2bca73652d3880ad0\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b28da48-a48\"",
-      "last_modified": "Mon, 21 Dec 2026 07:50:32 GMT"
+      "etag": "W/\"6b28dca1-a48\"",
+      "last_modified": "Mon, 21 Dec 2026 08:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 07:49:52 GMT"
+      "last_modified": "Mon, 21 Dec 2026 08:01:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6082,5 +6070,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T07:52:46.377819+00:00"
+  "updated_utc": "2026-12-21T08:01:17.108381+00:00"
 }
