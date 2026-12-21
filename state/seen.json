@@ -1,5 +1,8 @@
 {
   "seen": {
+    "04c342158264723e422b": "2026-12-21T15:00:09+00:00",
+    "77df9b759523a87894f4": "2026-12-21T14:45:00+00:00",
+    "15b561efa74639cd10c0": "2026-12-21T14:40:04+00:00",
     "88f983c18319f94d65a9": "2026-12-21T14:25:56.197000+00:00",
     "824473e46f073c2ef6fd": "2026-12-21T14:01:05+00:00",
     "b6e4f915052d19ba7ed5": "2026-12-21T14:00:00+00:00",
@@ -3996,14 +3999,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "007-first-light-sequel-announced-io-interactive",
-      "summary": "IO Interactive and Amazon announce 007 First Light sequel",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-18T14:32:07.154670+00:00",
-      "url": "https://insider-gaming.com/007-first-light-sequel-confirmed-to-be-in-development/",
-      "tier": "RED"
-    },
-    {
       "topic": "zelda-live-action-trailer-date",
       "summary": "Rumored Zelda movie trailer release date",
       "source": "Push Square",
@@ -4269,34 +4264,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "60",
-        "cyubevr",
-        "ps",
-        "update",
-        "vr2"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-19T15:00:17+00:00"
-    },
-    {
-      "tokens": [
-        "arcade",
-        "bushnell",
-        "depth",
-        "ft",
-        "home",
-        "in",
-        "modular",
-        "polycade",
-        "sente",
-        "system",
-        "tyler"
-      ],
-      "source": "YouTube: Digital Foundry",
-      "first_seen_utc": "2026-12-19T15:00:23+00:00"
-    },
     {
       "tokens": [
         "1440p",
@@ -5977,9 +5944,74 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-21T14:01:05+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "be",
+        "best",
+        "of",
+        "one",
+        "to"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-21T14:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "14",
+        "hp",
+        "hyperx",
+        "laptop",
+        "leaked",
+        "nvidia",
+        "of",
+        "omen",
+        "rtx",
+        "spark",
+        "transcend"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-21T15:00:09+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "04c342158264723e422b",
+      "title": "HP’s HyperX OMEN Transcend 14 gaming laptop with NVIDIA RTX Spark leaked ahead of launch",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/hps-hyperx-omen-transcend-14-gaming-laptop-with-nvidia-rtx-spark-leaked-ahead-of-launch",
+      "summary": "Another NVIDIA RTX Spark gaming laptop ahead of CES 2027 HP is bringing NVIDIA RTX Spark to its HyperX OMEN gaming laptop series. Pictures of the upcoming OMEN Transcend 14...\nKeep on reading: HP’s HyperX OMEN Transcend 14 gaming laptop with NVIDIA RTX Spark leaked ahead of launch",
+      "published_utc": "2026-12-21T15:00:09+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "77df9b759523a87894f4",
+      "title": "One Of 2025's Best Games Could Be Coming To Switch 2",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/one-of-2025s-best-games-could-be-coming-to-switch-2",
+      "summary": "That Alters things.\n11 Bit Studios' The Alters could be coming to Switch 2, as the game has been rated by the USK.\nSpotted by Twisted Voxel, the classification date was 8th December 2026, just a few weeks ago, with Silver Lining Interactive publishing.\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-21T14:45:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "15b561efa74639cd10c0",
+      "title": "GTA 6 Runs at Up to 120 FPS on PS5 Pro Thanks to a New Mod",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/gta-6-runs-up-to-120-fps-on-ps5-pro",
+      "summary": "GTA 6 has been a huge success since its release, but not everything about the game has impressed players.\nOne of the biggest complaints has been its 30 FPS limit across all consoles, including PS5 Pro, which has left some players hoping for a smoother experience.\nNow, modders have taken things a step further with a new mod that pushes the frame rate up to 120 FPS on PS5 and PS5 Pro.\nRELATED\nGTA 6's Story Is \"Much Bet",
+      "published_utc": "2026-12-21T14:40:04+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "824473e46f073c2ef6fd",
       "title": "Linux 7.4 officially released with AMD Radeon HDMI 2.1 support enabled by default",
@@ -6815,30 +6847,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "d5bbcaf747837b755b26",
-      "title": "This Skyrim Mod Brings True Procedural Object Destruction",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/this-skyrim-mod-brings-true-procedural-object-destruction/",
-      "summary": "Modder ‘AlhimikPh’ has released an amazing new mod for Skyrim Special Edition that brings true procedural object destruction to the game. With this mod, you can destroy almost everything in the world of Skyrim. Weapons, power attacks, shouts, and spells can damage furniture, barrels, barricades, and even structures. Each type of object has its own … Continue reading This Skyrim Mod Brings True Procedural Object Destr",
-      "published_utc": "2026-12-20T14:34:39+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "08a266bf02d09d39c99d",
-      "title": "Intel Nova Lake reportedly drops SoC base clock overclocking support",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/intel-nova-lake-reportedly-drops-soc-base-clock-overclocking-support",
-      "summary": "Intel Nova Lake overclocking leak reveals new restrictions for Z990 motherboards Intel Nova Lake to restrict external clock tuning to compute tiles Intel's upcoming Core Ultra Series 4 desktop processors...\nKeep on reading: Intel Nova Lake reportedly drops SoC base clock overclocking support",
-      "published_utc": "2026-12-20T14:32:14+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6854,11 +6862,11 @@
       "last_modified": "Mon, 21 Dec 2026 13:00:33 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 14:28:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 14:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"5d7b4dcd8620ea5956ffe6a6f565292d\"",
-      "last_modified": "Mon, 21 Dec 2026 14:25:30 GMT"
+      "etag": "\"c903652a4e688ada7781945083f241e9\"",
+      "last_modified": "Mon, 21 Dec 2026 14:42:21 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"00cd420e05e7f3968cf1b5f370fbd7f5\"",
@@ -6868,14 +6876,14 @@
       "etag": "W/\"549687b08f22cec330c53d1d80974e48\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b293809-acf\"",
-      "last_modified": "Mon, 21 Dec 2026 14:30:33 GMT"
+      "etag": "W/\"6b293f10-ad0\"",
+      "last_modified": "Mon, 21 Dec 2026 15:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 13:59:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 14:31:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 14:57:32 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -6886,5 +6894,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T14:31:16.659829+00:00"
+  "updated_utc": "2026-12-21T15:01:48.551547+00:00"
 }
