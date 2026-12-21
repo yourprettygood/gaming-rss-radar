@@ -1,5 +1,9 @@
 {
   "seen": {
+    "8c2f38fa7f0aefc4d48c": "2026-12-21T12:27:04+00:00",
+    "c499ab60e2f3bb9e39cd": "2026-12-21T12:17:01+00:00",
+    "75386e6b21d15c31eeb5": "2026-12-21T12:01:50+00:00",
+    "914d2787ddabef2073d2": "2026-12-21T12:00:00+00:00",
     "ef7ad186ed23aa9a457e": "2026-12-21T11:48:10+00:00",
     "02b8b0f4930b0733b3b8": "2026-12-21T11:45:00+00:00",
     "adde7994613870858e44": "2026-12-21T11:33:28+00:00",
@@ -3972,22 +3976,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "msi-5th-gen-qd-oled-750hz-720hz-monitors",
-      "summary": "MSI announces 5th Gen QD-OLED monitors up to 750Hz",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-18T12:01:51.165382+00:00",
-      "url": "https://videocardz.com/newz/msi-expands-qd-oled-lineup-with-27-inch-750hz-and-49-inch-720hz-gaming-monitors",
-      "tier": "HOT"
-    },
-    {
-      "topic": "persona-3-reload-4-million-sales-milestone",
-      "summary": "Persona 3 Reload surpasses 4 million copies sold",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-18T12:01:51.165382+00:00",
-      "url": "https://www.nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold",
-      "tier": "HOT"
-    },
-    {
       "topic": "ninja-blade-unofficial-pc-port-path-tracing",
       "summary": "FromSoftware Ninja Blade gets unofficial PC port with path tracing",
       "source": "DSOGaming",
@@ -4282,6 +4270,14 @@
       "sent_utc": "2026-12-21T12:01:28.183045+00:00",
       "url": "https://www.dsogaming.com/videotrailer-news/gta-6-pc-port-vodka-0-9-0-improves-frame-pacing-reduces-stutters/",
       "tier": "RED"
+    },
+    {
+      "topic": "star-wars-jedi-academy-ue5-fan-remaster",
+      "summary": "First version of Jedi Academy Unreal Engine 5 fan remaster released",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-21T12:31:24.206697+00:00",
+      "url": "https://www.dsogaming.com/news/first-version-of-star-wars-jedi-knight-jedi-academy-unreal-engine-5-fan-remaster-released/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4293,38 +4289,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "again",
-        "an",
-        "in",
-        "is",
-        "movie",
-        "once",
-        "outlast",
-        "works"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-19T12:05:00+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "3",
-        "4",
-        "image",
-        "improved",
-        "introduces",
-        "latency",
-        "lossless",
-        "lower",
-        "lsfg",
-        "quality",
-        "scaling"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-19T12:13:30+00:00"
-    },
     {
       "tokens": [
         "as",
@@ -5435,18 +5399,6 @@
     },
     {
       "tokens": [
-        "halo",
-        "movie",
-        "partners",
-        "skydance",
-        "tv",
-        "warcraft"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-19T12:23:20+00:00"
-    },
-    {
-      "tokens": [
         "cast",
         "chill"
       ],
@@ -5777,9 +5729,105 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-21T11:48:10+00:00"
+    },
+    {
+      "tokens": [
+        "21st",
+        "27th",
+        "9",
+        "guide",
+        "plus",
+        "ps",
+        "week"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-21T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "007",
+        "be",
+        "bond",
+        "films",
+        "ioi",
+        "light",
+        "linked",
+        "pattinson",
+        "robert",
+        "to",
+        "won"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-21T12:01:50+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "academy",
+        "engine",
+        "fan",
+        "jedi",
+        "knight",
+        "of",
+        "released",
+        "star",
+        "unreal",
+        "version",
+        "wars"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-21T12:17:01+00:00"
+    },
+    {
+      "tokens": [
+        "asus",
+        "ces",
+        "laptops",
+        "rog",
+        "teases",
+        "zephyrus"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-21T12:27:04+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "star-wars-jedi-academy-ue5-fan-remaster",
+      "title": "Вышла первая версия фанатского ремастера Star Wars Jedi Academy на Unreal Engine 5",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/first-version-of-star-wars-jedi-knight-jedi-academy-unreal-engine-5-fan-remaster-released/",
+      "summary": "Моддер под ником ExclamationPointGames выпустил ранюю версию ремастера Star Wars Jedi Knight: Jedi Academy на движке Unreal Engine 5 под названием Jedi Knight Luminous. Проект находится в статусе WIP-демо, но в игре уже можно пройти от начала до конца первый уровень t1_fatal.",
+      "published_utc": "2026-12-21T12:31:24.206697+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "8c2f38fa7f0aefc4d48c",
+      "title": "ASUS teases new ROG Zephyrus gaming laptops for CES 2027",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/asus-teases-new-rog-zephyrus-gaming-laptops-for-ces-2027",
+      "summary": "ROG Zephyrus approaches its 10th anniversary ASUS has released a 15-second teaser for its next generation of ROG Zephyrus laptops. The company confirms that the new systems will be presented...\nKeep on reading: ASUS teases new ROG Zephyrus gaming laptops for CES 2027",
+      "published_utc": "2026-12-21T12:27:04+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "75386e6b21d15c31eeb5",
+      "title": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
+      "summary": "IO Interactive boss Hakan Abrak has emphasised that the James Bond films and games remain \"completely different things\", as Hollywood actor Robert Pattinson becomes the next cinematic Bond and slides the famous vodka Martini-drenched tuxedo on.\nRead more",
+      "published_utc": "2026-12-21T12:01:50+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "gta-6-pc-port-vodka-090-update",
       "title": "Неофициальный ПК-порт GTA 6 под названием Vodka получил обновление 0.9.0",
@@ -5792,6 +5840,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (DSOGaming, GameGPU)"
+    },
+    {
+      "id": "914d2787ddabef2073d2",
+      "title": "Guide: These 9+ PS5 & PS Plus Games Are Coming Out This Week (21st-27th December)",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-this-week-21st-27th-december",
+      "summary": "DungeonBox! Merge Match March! Creature Kitchen!\nThis week is the final week before Xmas, so you’d expect the PS Store to take a break. And it is – kinda.\nThere are a few new titles making their way out, but the highlight is probably the remaining PS Plus Extra additions for subscribers in the UK, USA, and Japan.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-21T12:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "cliff-bleszinski-ai-dev-industry-secret",
@@ -6443,30 +6503,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "74f711330ccd32792f23",
-      "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
-      "summary": "Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch.\nRead more",
-      "published_utc": "2026-12-20T12:31:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "066efc1031fc253e3c82",
-      "title": "ANTGAMER ANT272TUE launches with LG Display’s RGB Stripe OLED panel",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/antgamer-ant272tue-launches-with-lg-displays-rgb-stripe-oled-panel",
-      "summary": "ANTGAMER launches 4K 240Hz Tandem RGB OLED monitor at 21% below announced price ANTGAMER ANT272TUE features LG Display's Tandem OLED panel without white subpixels ANTGAMER has launched its ANT272TUE gaming...\nKeep on reading: ANTGAMER ANT272TUE launches with LG Display’s RGB Stripe OLED panel",
-      "published_utc": "2026-12-20T12:13:18+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6482,7 +6518,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 11:58:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 12:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cfce20375d8e993efb90e7c7826b18b1\"",
@@ -6493,17 +6529,17 @@
       "last_modified": "Mon, 21 Dec 2026 11:03:36 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"9ceaf87f62abd1b4944710048c358fae\""
+      "etag": "W/\"549687b08f22cec330c53d1d80974e48\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2914e1-aaf\"",
-      "last_modified": "Mon, 21 Dec 2026 12:00:33 GMT"
+      "etag": "W/\"6b291be8-aaf\"",
+      "last_modified": "Mon, 21 Dec 2026 12:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Mon, 21 Dec 2026 11:45:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 12:01:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 11:58:23 GMT"
+      "last_modified": "Mon, 21 Dec 2026 12:30:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -6514,5 +6550,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T12:01:28.576942+00:00"
+  "updated_utc": "2026-12-21T12:31:24.558431+00:00"
 }
