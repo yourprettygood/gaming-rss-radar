@@ -1,6 +1,7 @@
 {
   "seen": {
     "70f1c7848959f6dd383f": "2026-12-21T09:29:10+00:00",
+    "af3dc915d92c64d6a6b0": "2026-12-21T09:20:29+00:00",
     "41b9a57a9353b6f5ea0b": "2026-12-21T08:33:47+00:00",
     "1755f35ed9a00c6ab8b1": "2026-12-21T08:00:21+00:00",
     "c8c281b93914a5fe5cb5": "2026-12-21T05:45:00+00:00",
@@ -5401,19 +5402,6 @@
     },
     {
       "tokens": [
-        "19th",
-        "playing",
-        "point",
-        "talking",
-        "weekend",
-        "what",
-        "you"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-19T10:00:00+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "4k",
         "an",
@@ -5559,6 +5547,22 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-21T09:29:10+00:00"
+    },
+    {
+      "tokens": [
+        "builder",
+        "costs",
+        "ddr4",
+        "expands",
+        "japanese",
+        "lineup",
+        "memory",
+        "reduce",
+        "refurbished",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-21T09:20:29+00:00"
     }
   ],
   "brief_pool": [
@@ -5570,6 +5574,18 @@
       "summary": "Sony has won in the lawsuit brought against it by consumers requesting it pass on tariff refunds it received from the US government.\nRead more",
       "published_utc": "2026-12-21T09:29:10+00:00",
       "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "af3dc915d92c64d6a6b0",
+      "title": "Japanese PC builder expands gaming PC lineup with refurbished DDR4 memory to reduce costs",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/japanese-pc-builder-expands-gaming-pc-lineup-with-refurbished-ddr4-memory-to-reduce-costs",
+      "summary": "Japanese PC builder expands gaming PC lineup with refurbished DDR4 memory to reduce costs Unitcom sells new gaming PCs with second-hand RAM Japanese system builder Unitcom has expanded its lineup...\nKeep on reading: Japanese PC builder expands gaming PC lineup with refurbished DDR4 memory to reduce costs",
+      "published_utc": "2026-12-21T09:20:29+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -6075,18 +6091,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: VideoCardz"
-    },
-    {
-      "id": "56265ab56bf4c5c0ffe9",
-      "title": "Poll: Which Mega Man 5 Box Art Is The Best?",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/poll-which-mega-man-5-box-art-is-the-best",
-      "summary": "5 alive.\nHello chums, and welcome back to another edition of Box Art Brawl !\nLast week, we looked at the Wii title Red Steel 2 in a classic three-way brawl. It was a close one too: Europe just about managed to seize the win with its design, nabbing 49% of the vote. Japan came in second with 43%, and North America... well, folks didn't like that it was basically the European design zoomed in. It managed 8%.\nRead the f",
-      "published_utc": "2026-12-20T10:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6102,7 +6106,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 09:28:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 09:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cfce20375d8e993efb90e7c7826b18b1\"",
@@ -6116,14 +6120,14 @@
       "etag": "W/\"73cf221c8bd3a1a2bca73652d3880ad0\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b28f1b8-a47\"",
-      "last_modified": "Mon, 21 Dec 2026 09:30:32 GMT"
+      "etag": "W/\"6b28f8c1-a48\"",
+      "last_modified": "Mon, 21 Dec 2026 10:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 09:29:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 09:31:14 GMT"
+      "last_modified": "Mon, 21 Dec 2026 10:01:09 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6134,5 +6138,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T09:31:58.580986+00:00"
+  "updated_utc": "2026-12-21T10:01:32.040564+00:00"
 }
