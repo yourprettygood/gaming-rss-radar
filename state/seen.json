@@ -4019,14 +4019,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "injustice-3-nintendo-switch-2-preorder-trailer",
-      "summary": "Injustice 3 officially announced for Nintendo Switch 2 launching April 2027",
-      "source": "YouTube: Nintendo America",
-      "sent_utc": "2026-12-18T17:31:56.538197+00:00",
-      "url": "https://www.youtube.com/watch?v=9R32SLUqUyM",
-      "tier": "RED"
-    },
-    {
       "topic": "vampire-survivors-developer-shadow-drops-vampire-party",
       "summary": "Vampire Survivors developer releases new game Vampire Party",
       "source": "Insider Gaming",
@@ -4300,20 +4292,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "5",
-        "cruis",
-        "engine",
-        "fan",
-        "hd",
-        "released",
-        "unreal",
-        "usa"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-19T17:50:23+00:00"
-    },
     {
       "tokens": [
         "god",
@@ -7096,30 +7074,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "f5ac5bdfe0c13ea5f1c6",
-      "title": "IESF World Esports Championship 2026 Winners Crowned",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/iesf-world-esports-championship-2026-winners-crowned/",
-      "summary": "Seven winners across five esports have been crowned at the IESF World Esports Championship 2026 in Banten, Indonesia.",
-      "published_utc": "2026-12-20T17:51:05+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "steam-2026-playtime-new-releases-share",
-      "title": "Игроки в Steam игнорируют новинки: лишь 10% времени ушло на игры 2026 года",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
-      "summary": "Согласно глобальной статистике Steam Replay 2026, на игры текущего года пришлось всего 10% общего времени игроков (в 2025 году было 14%, а в 2024 — 15%). При этом 42% времени ушло на проекты возрастом от 1 до 7 лет, а 46% — на игры, которым 8 лет и больше. Медианный пользователь Steam за год сыграл в 4 игры.",
-      "published_utc": "2026-12-20T17:32:04.124684+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7135,7 +7089,7 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 17:26:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 17:52:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"96d699cc4c7af67540e4205a192a8a29\"",
@@ -7149,14 +7103,14 @@
       "etag": "W/\"549687b08f22cec330c53d1d80974e48\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b296238-ad0\"",
-      "last_modified": "Mon, 21 Dec 2026 17:30:32 GMT"
+      "etag": "W/\"6b2966e9-ad0\"",
+      "last_modified": "Mon, 21 Dec 2026 17:50:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 13:59:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 17:30:49 GMT"
+      "last_modified": "Mon, 21 Dec 2026 17:49:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7167,5 +7121,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T17:31:10.213270+00:00"
+  "updated_utc": "2026-12-21T17:52:04.886191+00:00"
 }
