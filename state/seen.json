@@ -1,5 +1,11 @@
 {
   "seen": {
+    "138599c7d47a41006a20": "2026-12-21T18:19:46.331000+00:00",
+    "6152560532980ccbc680": "2026-12-21T18:10:20+00:00",
+    "a8a86d43379fe55ada8d": "2026-12-21T18:05:00+00:00",
+    "01b1376ee7004260fa3c": "2026-12-21T18:01:56.465000+00:00",
+    "4e2ed3474cbfa1ba0546": "2026-12-21T18:01:31+00:00",
+    "cab7e1f57eb00c38484b": "2026-12-21T18:00:17+00:00",
     "0b9ba14c48482d533abd": "2026-12-21T17:47:50+00:00",
     "46b11f9f68ee19413658": "2026-12-21T17:30:00+00:00",
     "4c157199b897d1d9bed8": "2026-12-21T17:22:35+00:00",
@@ -4282,6 +4288,22 @@
       "sent_utc": "2026-12-21T17:31:09.788342+00:00",
       "url": "https://www.pushsquare.com/news/2026/12/wolverine-ps5-adds-a-shirtless-logan-for-thirsty-players",
       "tier": "HOT"
+    },
+    {
+      "topic": "limited-run-games-cancels-hellblade-2-castlevania-publishing",
+      "summary": "Limited Run Games cancels Hellblade 2 and Castlevania publishing",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-21T18:31:38.825667+00:00",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n575nkp2fshc",
+      "tier": "RED"
+    },
+    {
+      "topic": "mass-effect-universe-gameplay-leaks-after-bioware-shutdown",
+      "summary": "Mass Effect Universe gameplay prototypes leak after BioWare shutdown",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-21T18:31:38.825667+00:00",
+      "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4293,71 +4315,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "4",
-        "future",
-        "in",
-        "sequels",
-        "teases",
-        "trilogy",
-        "witcher"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-19T18:07:21+00:00"
-    },
-    {
-      "tokens": [
-        "always",
-        "brand",
-        "choosing",
-        "cigarette",
-        "durability",
-        "one",
-        "reason",
-        "same",
-        "smoke",
-        "sony",
-        "test",
-        "to"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-19T18:30:16+00:00"
-    },
-    {
-      "tokens": [
-        "1440p",
-        "144hz",
-        "240hz",
-        "26",
-        "5",
-        "asus",
-        "at",
-        "four",
-        "hdmi",
-        "inch",
-        "lists",
-        "monitors"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-19T18:12:49+00:00"
-    },
-    {
-      "tokens": [
-        "an",
-        "bleaker",
-        "by",
-        "day",
-        "engineering",
-        "inside",
-        "is",
-        "job",
-        "scandal",
-        "social"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-19T18:30:00+00:00"
-    },
     {
       "tokens": [
         "4",
@@ -4499,20 +4456,6 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-20T01:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "8",
-        "ace",
-        "combat",
-        "cracked",
-        "denuvo",
-        "of",
-        "theve",
-        "wings"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-19T18:08:26+00:00"
     },
     {
       "tokens": [
@@ -6108,9 +6051,161 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-21T17:47:50+00:00"
+    },
+    {
+      "tokens": [
+        "come",
+        "most",
+        "of",
+        "ordered",
+        "pre",
+        "two"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-21T11:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "console",
+        "experience",
+        "podcast",
+        "up",
+        "wrap"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-21T18:00:17+00:00"
+    },
+    {
+      "tokens": [
+        "ii",
+        "million",
+        "mortal",
+        "one",
+        "sales",
+        "shell",
+        "top"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-21T18:01:31+00:00"
+    },
+    {
+      "tokens": [
+        "bioware",
+        "continues",
+        "demise",
+        "developer",
+        "effect",
+        "mass",
+        "months",
+        "to",
+        "trickle",
+        "two",
+        "universe"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-21T18:10:20+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "blood",
+        "cancelled",
+        "castlevania",
+        "cobra",
+        "hellblade",
+        "joe",
+        "lrg",
+        "of",
+        "plans",
+        "publishing",
+        "rondo"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-21T18:19:46.331000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "limited-run-games-cancels-hellblade-2-castlevania-publishing",
+      "title": "Limited Run Games отменила физические издания Hellblade 2 и Castlevania",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n575nkp2fshc",
+      "summary": "Limited Run Games свернула планы по изданию физических версий Castlevania: Rondo of Blood, G.I. Joe: Wrath of Cobra и Hellblade 2. При этом в разработке для предзаказов на 2027 год и позже остаются Earthion Genesis, Katana Zero, Little Samson, Onimusha 1 & 2, Sam and Max: The Devil’s Playhouse и Slam City: Respect Edition с Скотти Пиппеном.",
+      "published_utc": "2026-12-21T18:31:38.825667+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 13,
+        "reposts": 6,
+        "replies": 8
+      },
+      "verification_ru": "🔎 Первоисточник: Wario64"
+    },
+    {
+      "id": "mass-effect-universe-gameplay-leaks-after-bioware-shutdown",
+      "title": "Утекли геймплейные прототипы отмененной Mass Effect Universe",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
+      "summary": "Спустя два месяца после закрытия BioWare бывший старший аниматор Чарльз Икай показал кадры раннего прототипа Mass Effect Universe (Mass Effect 5). Ролики демонстрируют новую биопатическую способность, объединяющую телепортацию, урон по площади (AoE) и стан. Проект создавался с учетом идей Baldur's Gate 3 и The Witcher, но был отменен после того, как EA уволила 400 сотрудников.",
+      "published_utc": "2026-12-21T18:31:38.825667+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a8a86d43379fe55ada8d",
+      "title": "2026 XBOX Console Experience Wrap Up | Official XBOX Podcast",
+      "source": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast/",
+      "summary": "On this episode of the Official XBOX Podcast, we’re sitting down with Jason Beaumont of the XBOX Experiences Team to go over all of the big updates to the console experience from this past year.\nTRANSCRIPT\nSPEAKER 1: Games in this podcast range from E to M.\n[ XBOX Sound ]\nJOSH STEIN: Hey, everybody.\nWelcome to the Official XBOX Podcast.\nIt’s the only podcast coming to you from inside XBOX.\nI’m Josh, and with 2026 qui",
+      "published_utc": "2026-12-21T18:05:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "01b1376ee7004260fa3c",
+      "title": "Mortal Shell II sales top one million www.gematsu.com/2026/12/mort...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n574nofeek2f",
+      "summary": "Mortal Shell II sales top one million www.gematsu.com/2026/12/mort...\n[Bluesky engagement: 8 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-21T18:01:56.465000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 8,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "4e2ed3474cbfa1ba0546",
+      "title": "Mortal Shell II sales top one million",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million",
+      "summary": "Total sales for Soulslike action RPG sequel Mortal Shell II have surpassed one million units…\nSource",
+      "published_utc": "2026-12-21T18:01:31+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "cab7e1f57eb00c38484b",
+      "title": "2026 XBOX Console Experience Wrap Up | Official XBOX Podcast",
+      "source": "YouTube: Xbox",
+      "url": "https://www.youtube.com/watch?v=UeJmKV8v2Lw",
+      "summary": "On this episode of the Official XBOX Podcast, we're sitting down with Jason Beaumont of the XBOX Experiences Team to go over all of the big updates to the console experience from this past year.\n00:00 Introduction\n00:40 XBOX console changes\n01:47 Is there a theme to these updates?\n03:40 What do you think players will be most excited to see?\n06:25 Achievement hunter community\n08:44 Smaller updates\n10:08 XBOX Insiders ",
+      "published_utc": "2026-12-21T18:00:17+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "0b9ba14c48482d533abd",
       "title": "MSI teases MEG Z990 ACE motherboard for Intel Nova Lake CPUs",
@@ -6866,30 +6961,6 @@
       "engagement": {}
     },
     {
-      "id": "775543c2211471f79013",
-      "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
-      "source": "GamesIndustry.biz",
-      "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
-      "summary": "Void Interactive has formed a new publishing label, expanding beyond its self-published tactical FPS Ready or Not to publish games developed by external studios, including original IP.\nRead more",
-      "published_utc": "2026-12-21T10:10:40+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "70f1c7848959f6dd383f",
-      "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
-      "summary": "Sony has won in the lawsuit brought against it by consumers requesting it pass on tariff refunds it received from the US government.\nRead more",
-      "published_utc": "2026-12-21T09:29:10+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "af3dc915d92c64d6a6b0",
       "title": "Japanese PC builder expands gaming PC lineup with refurbished DDR4 memory to reduce costs",
       "source": "VideoCardz",
@@ -6921,42 +6992,6 @@
       "summary": "Cast n Chill is available now on Playstation 5 🎣\nUnwind as you explore serene lakes, rivers and oceans, catch rare fish, upgrade your gear and reel in legendary catches, all with your loyal companion by your side.\nCast a line, sit back and relax.\n#ps5 #ps5games",
       "published_utc": "2026-12-21T08:00:21+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "c8c281b93914a5fe5cb5",
-      "title": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales",
-      "summary": "\"Thank you for playing!\".\nThe mainline Monster Hunter series has become an absolute powerhouse for Capcom, and while its turn-based spin-off series Monster Hunter Stories might not be quite as popular, it is starting to gain serious traction.\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-21T05:45:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "63cabb91aab1bd3cbd49",
-      "title": "Here's A Look At Hyrule Warriors: Age Of Calamity Box Art For Switch 2",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
-      "summary": "ICYMI: It's a Game-Key Card release.\nNintendo has already confirmed Hyrule Warriors: Age Of Calamity - Definitive Edition will be a Game-Key Card release on the Switch 2, but in case you missed this news alongside the initial announcement , we've now seemingly got a look at the \"updated\" box art which will be available in stores.\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-21T02:55:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "3b148cbbed7017170ee5",
-      "title": "Pragmata Producer Says There's Definitely A Chance To Go Beyond One Game",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game",
-      "summary": "\"I want everyone to imagine\".\nPragmata has officially sold more than three million copies worldwide and it's once again led to discussion about this new IP's future.\nCapcom has previously suggested the \" likelihood of a sequel is high \", and now Pragmata producer Naoto Oyama has chimed in, saying it's definitely a possibility to go beyond \"just this one game\", and is aware many players want more after the ending. Unf",
-      "published_utc": "2026-12-21T01:30:00+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7091,22 +7126,22 @@
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"d1e5a3fe014a3d25d385ed4a4e97c668\""
+      "etag": "\"fd1588c5da44f22716cb5efb202a93a8\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"4017113a27aaf5d794f66e1639a2539b\"",
-      "last_modified": "Mon, 21 Dec 2026 14:19:06 GMT"
+      "etag": "W/\"421e677ea4bd2997e11c53cf042f1495\"",
+      "last_modified": "Mon, 21 Dec 2026 18:05:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"997dbf26a91de36665d2adccaf236f6c\"",
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 18:00:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 18:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"96d699cc4c7af67540e4205a192a8a29\"",
-      "last_modified": "Mon, 21 Dec 2026 16:39:37 GMT"
+      "etag": "\"359bc94987210eecb6ca7063631900a2\"",
+      "last_modified": "Mon, 21 Dec 2026 18:03:03 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"9c5eb35cc2812808ce6e51f0b225b375\"",
@@ -7116,14 +7151,14 @@
       "etag": "W/\"549687b08f22cec330c53d1d80974e48\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b296941-acf\"",
-      "last_modified": "Mon, 21 Dec 2026 18:00:33 GMT"
+      "etag": "W/\"6b297049-acf\"",
+      "last_modified": "Mon, 21 Dec 2026 18:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Mon, 21 Dec 2026 13:59:10 GMT"
+      "last_modified": "Mon, 21 Dec 2026 18:10:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 18:01:03 GMT"
+      "last_modified": "Mon, 21 Dec 2026 18:31:18 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7134,5 +7169,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T18:01:06.136630+00:00"
+  "updated_utc": "2026-12-21T18:31:39.417631+00:00"
 }
