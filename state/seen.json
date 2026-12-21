@@ -1,5 +1,7 @@
 {
   "seen": {
+    "1670aec454603e7ca2c9": "2026-12-21T21:23:28+00:00",
+    "c27365b4abf379dcc227": "2026-12-21T21:08:24+00:00",
     "4a55d812f01c7715f9dd": "2026-12-21T20:41:12+00:00",
     "683bef77f9dd2a28bcc4": "2026-12-21T20:25:12.083000+00:00",
     "a30d75463fb63a954664": "2026-12-21T20:04:30+00:00",
@@ -6205,9 +6207,62 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-21T20:41:12+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "bob",
+        "bug",
+        "explained",
+        "gta",
+        "in",
+        "is",
+        "license",
+        "plate",
+        "ru",
+        "what"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-21T21:08:24+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "characters",
+        "gta",
+        "hottest",
+        "sexiest",
+        "which"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-21T21:23:28+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "1670aec454603e7ca2c9",
+      "title": "Hottest GTA 6 Characters—Which GTA 6 Characters Are The Sexiest?",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/hottest-gta-6-characters-sexiest-characters/",
+      "summary": "As you might know, there are stacks of attractive folks in GTA 6. In this ranking, we'll break down the hottest GTA 6 characters.",
+      "published_utc": "2026-12-21T21:23:28+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "c27365b4abf379dcc227",
+      "title": "What is BOB RU in GTA 6? License Plate Bug, Explained",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/what-is-bob-ru-in-gta-6-license-plate-bug-explained/",
+      "summary": "What the hell is BOB RU in GTA 6 and why does it appear on almost every license plate imaginable? Find out here.",
+      "published_utc": "2026-12-21T21:08:24+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "4a55d812f01c7715f9dd",
       "title": "New Mass Effect Universe Development Footage Surfaces Online",
@@ -7193,30 +7248,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "cb308cd3c6a066f6af55",
-      "title": "Gentle Mates Win Project Blender 2026 Phase 3",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/gentle-mates-win-project-blender-2026-phase-3/",
-      "summary": "Gentle Mates' Valorant roster has set down a strong pre-season marker by winning Project Blender 2026 Phase 3.",
-      "published_utc": "2026-12-20T21:24:43+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "3b0c97bdcd971316d304",
-      "title": "Super Mario Galaxy 2 PC Update 1.1.1 Brings First-Person VR, Better Performances, Improved Path Tracing, and More",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/patches/super-mario-galaxy-2-pc-update-1-1-1-brings-first-person-vr-performance-improvements-improved-path-tracing-and-more/",
-      "summary": "Tangerineturtle1 has released and detailed Update 1.1.1 for the unofficial PC port of Super Mario Galaxy 2. So, let’s see what this new update brings to the table. Version 1.1.1 adds native mod support, new VR modes, better path tracing, and many other features. It also brings support for more game regions and languages. FaceShip … Continue reading Super Mario Galaxy 2 PC Update 1.1.1 Brings First-Person VR, Better P",
-      "published_utc": "2026-12-20T21:02:55+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7232,28 +7263,28 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 20:58:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 21:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"e361ba83b694d7019fad9160fd0bd4c8\"",
       "last_modified": "Mon, 21 Dec 2026 19:32:39 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"9e823685abbb0f7bb73f7759213ced44\"",
-      "last_modified": "Mon, 21 Dec 2026 20:45:36 GMT"
+      "etag": "W/\"0f88b088deec88db2ed3f94c8ab95817\"",
+      "last_modified": "Mon, 21 Dec 2026 21:26:13 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b299371-acf\"",
-      "last_modified": "Mon, 21 Dec 2026 21:00:33 GMT"
+      "etag": "W/\"6b299a79-acf\"",
+      "last_modified": "Mon, 21 Dec 2026 21:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 21:01:05 GMT"
+      "last_modified": "Mon, 21 Dec 2026 21:30:53 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7264,5 +7295,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-21T21:01:07.489830+00:00"
+  "updated_utc": "2026-12-21T21:30:56.503594+00:00"
 }
