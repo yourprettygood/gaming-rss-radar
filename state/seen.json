@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4a55d812f01c7715f9dd": "2026-12-21T20:41:12+00:00",
     "683bef77f9dd2a28bcc4": "2026-12-21T20:25:12.083000+00:00",
     "a30d75463fb63a954664": "2026-12-21T20:04:30+00:00",
     "5da7567279272a8f44c2": "2026-12-21T19:40:04.223000+00:00",
@@ -4321,20 +4322,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "getaway",
-        "groundbreaking",
-        "how",
-        "it",
-        "modded",
-        "of",
-        "ps2",
-        "version"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-19T21:00:00+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "at",
         "fan",
@@ -6205,9 +6192,34 @@
       ],
       "source": "Bluesky: Tom Warren",
       "first_seen_utc": "2026-12-21T20:25:12.083000+00:00"
+    },
+    {
+      "tokens": [
+        "development",
+        "effect",
+        "footage",
+        "mass",
+        "online",
+        "surfaces",
+        "universe"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-21T20:41:12+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "4a55d812f01c7715f9dd",
+      "title": "New Mass Effect Universe Development Footage Surfaces Online",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/new-mass-effect-universe-development-footage-surfaces-online/",
+      "summary": "New in-development footage for Mass Effect Universe has surfaced online, showcasing the cancelled title's gameplay.",
+      "published_utc": "2026-12-21T20:41:12+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "683bef77f9dd2a28bcc4",
       "title": "Microsoft has recreated the classic Bliss wallpaper from Windows XP with a modern twist",
@@ -6797,18 +6809,6 @@
       "engagement": {}
     },
     {
-      "id": "4b05c57e0af92fc92495",
-      "title": "'We'll Continue to Make Games That Resonate with Grown Men': Yakuza Boss Apologises for Controversial Comments",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/well-continue-to-make-games-that-resonate-with-grown-men-yakuza-boss-apologises-for-controversial-comments",
-      "summary": "\"I consider all of you fans\".\nMasayoshi Yokoyama, the boss of Yakuza dev RGG Studio, has apologised for his controversial comments about female fans but said his team will continue making games that “resonate with grown men”.\nWriting on X (or Twitter ) in Japanese, he said his comments were “taken out of context” but that he’s “truly sorry” for what he said.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-21T13:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "34f3d7619255610c8a7f",
       "title": "MSI GeForce RTX 5070 Doctor Doom Edition goes on sale in the US at $940",
       "source": "VideoCardz",
@@ -7232,28 +7232,28 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 20:28:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 20:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"e361ba83b694d7019fad9160fd0bd4c8\"",
       "last_modified": "Mon, 21 Dec 2026 19:32:39 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"eb31c33fbfa2ad0d311cc5f10c468ebe\"",
-      "last_modified": "Mon, 21 Dec 2026 19:29:44 GMT"
+      "etag": "W/\"9e823685abbb0f7bb73f7759213ced44\"",
+      "last_modified": "Mon, 21 Dec 2026 20:45:36 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b298c69-ace\"",
-      "last_modified": "Mon, 21 Dec 2026 20:30:33 GMT"
+      "etag": "W/\"6b299371-acf\"",
+      "last_modified": "Mon, 21 Dec 2026 21:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 20:28:47 GMT"
+      "last_modified": "Mon, 21 Dec 2026 21:01:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7264,5 +7264,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-21T20:31:06.893951+00:00"
+  "updated_utc": "2026-12-21T21:01:07.489830+00:00"
 }
