@@ -1,6 +1,13 @@
 {
   "seen": {
+    "9b919e0ae957bb8c036f": "2026-12-21T16:12:45+00:00",
+    "411d9df07cabcb3a8207": "2026-12-21T16:08:48+00:00",
+    "9c9167aa01f663b2b12d": "2026-12-21T16:05:14.555000+00:00",
+    "5d2d9d5b51e9336758ca": "2026-12-21T16:05:03+00:00",
+    "f51b49918a28dc8d8129": "2026-12-21T15:55:31+00:00",
     "43bbae30118d44f2cc1a": "2026-12-21T15:39:32.090000+00:00",
+    "986df5c36728506abbb4": "2026-12-21T15:39:15+00:00",
+    "09f1fb16b50b7bf198b3": "2026-12-21T15:30:00+00:00",
     "52e1df3e5051654eb86e": "2026-12-21T15:00:28+00:00",
     "9c630a818c168c6a3ccb": "2026-12-21T15:00:13+00:00",
     "04c342158264723e422b": "2026-12-21T15:00:09+00:00",
@@ -4002,14 +4009,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "zelda-movie-first-trailer-nintendo-direct-december",
-      "summary": "First Legend of Zelda live-action movie trailer coming soon",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-18T16:02:30.084311+00:00",
-      "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
-      "tier": "RED"
-    },
-    {
       "topic": "fortnite-palworld-collab-canceled",
       "summary": "Fortnite x Palworld collaboration canceled after launch",
       "source": "Insider Gaming",
@@ -4240,6 +4239,22 @@
       "sent_utc": "2026-12-21T16:02:15.246242+00:00",
       "url": "https://bsky.app/profile/gematsu.com/post/3n56uoztr522f",
       "tier": "RED"
+    },
+    {
+      "topic": "ps5-native-windows-11-mod",
+      "summary": "PS5 now runs Windows 11 natively via PSWloader",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-21T16:31:23.279610+00:00",
+      "url": "https://videocardz.com/newz/playstation-5-now-runs-windows-11-natively-with-amd-gpu-drivers-and-dualsense-support",
+      "tier": "RED"
+    },
+    {
+      "topic": "gta-6-ernesto-dlc-tease",
+      "summary": "GTA 6 actor discusses potential Ernesto and Raymond DLC",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-21T16:31:23.279610+00:00",
+      "url": "https://insider-gaming.com/gta-6-dlc-ernesto-raymond-interview-actor/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4930,20 +4945,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-20T16:55:34+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "bioshock",
-        "less",
-        "million",
-        "passes",
-        "than",
-        "week",
-        "wishlists"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-19T16:31:10+00:00"
     },
     {
       "tokens": [
@@ -5921,9 +5922,119 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-21T15:39:15+00:00"
+    },
+    {
+      "tokens": [
+        "cheapest",
+        "is",
+        "lake",
+        "m2",
+        "mini",
+        "minisforum",
+        "panther"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-21T15:55:31+00:00"
+    },
+    {
+      "tokens": [
+        "be",
+        "birmingham",
+        "by",
+        "devolver",
+        "digital",
+        "god",
+        "published",
+        "save",
+        "to"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-21T16:05:03+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "actor",
+        "addresses",
+        "dlc",
+        "ernesto",
+        "gta",
+        "potential",
+        "raymond"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-21T16:08:48+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "5",
+        "amd",
+        "drivers",
+        "dualsense",
+        "gpu",
+        "natively",
+        "runs",
+        "support",
+        "windows"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-21T16:12:45+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ps5-native-windows-11-mod",
+      "title": "PS5 превратили в полноценный ПК: Windows 11 теперь работает на консоли нативно",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/playstation-5-now-runs-windows-11-natively-with-amd-gpu-drivers-and-dualsense-support",
+      "summary": "Разработчик mr-Native выпустил проект PSWloader, позволяющий запускать Windows 11 на взломанных PS5 через кастомный UEFI. Система поддерживает DirectX 12 Ultimate, Vulkan, OpenGL 4.6, а также позволяет разблокировать все 40 GPU-ядер на PS5/Slim и 60 ядер на PS5 Pro. Античиты вроде Vanguard или BattlEye не работают из-за отсутствия цифровой подписи драйверов.",
+      "published_utc": "2026-12-21T16:31:23.279610+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "gta-6-ernesto-dlc-tease",
+      "title": "Актер GTA 6 высказался о возможном DLC про Эрнесто и Рэймонда",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gta-6-dlc-ernesto-raymond-interview-actor/",
+      "summary": "Эд Трукко, подаривший голос Эрнесто, признался в интервью, что записывал реплики еще в 2021 году и забыл о роли до выхода игры. Актер подтвердил, что предыстория конфликта Эрнесто и Рэймонда осталась нераскрытой, и выразил надежду на выход DLC, хотя официальной информации от Rockstar Games пока нет.",
+      "published_utc": "2026-12-21T16:31:23.279610+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "9c9167aa01f663b2b12d",
+      "title": "God Save Birmingham to be published by Devolver Digital www.gematsu.com/2026/12/god-...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n56w4yu4ks2f",
+      "summary": "God Save Birmingham to be published by Devolver Digital www.gematsu.com/2026/12/god-...\n[Bluesky engagement: 4 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-21T16:05:14.555000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 4,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
+    {
+      "id": "5d2d9d5b51e9336758ca",
+      "title": "God Save Birmingham to be published by Devolver Digital",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/god-save-birmingham-to-be-published-by-devolver-digital",
+      "summary": "Medieval Birmingham-set physics-driven zombie survival simulator God Save Birmingham, formerly published by Kakao Games, will …\nSource",
+      "published_utc": "2026-12-21T16:05:03+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "43bbae30118d44f2cc1a",
       "title": "ReStory now available for iOS, Android www.gematsu.com/2026/12/rest...",
@@ -5939,6 +6050,18 @@
         "reposts": 0,
         "replies": 0
       }
+    },
+    {
+      "id": "f51b49918a28dc8d8129",
+      "title": "The CHEAPEST Panther Lake Mini PC Is Here! Minisforum M2 First Look!",
+      "source": "YouTube: The Game Awards",
+      "url": "https://www.youtube.com/watch?v=T0fi6WolBNc",
+      "summary": "The all-new Minisforum M2 is the cheapest Panther Lake-powered barebones mini PC on the market right now, featuring the Intel Core Ultra 7 356H! In this video, we tear down the M2, check out the internals, and put the 16-core CPU and 4 Xe3 core Intel Arc iGPU to the test. We run through system benchmarks and push real-world PC gaming performance with titles like Cyberpunk 2077 and Crimson Desert, utilizing the latest",
+      "published_utc": "2026-12-21T15:55:31+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "986df5c36728506abbb4",
@@ -6799,32 +6922,32 @@
       "last_modified": "Mon, 21 Dec 2026 14:19:06 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"2639fcfc7c9d2ff4bf563ebec20672d9\"",
-      "last_modified": "Mon, 21 Dec 2026 15:00:37 GMT"
+      "etag": "\"d81c362ec2d257a16c681721026af597\"",
+      "last_modified": "Mon, 21 Dec 2026 16:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 15:58:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 16:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"8cb99403fedcfffafb798c390d68a07d\"",
-      "last_modified": "Mon, 21 Dec 2026 15:39:15 GMT"
+      "etag": "\"74dd8e63a5d61abe272d71967bf0a7f2\"",
+      "last_modified": "Mon, 21 Dec 2026 16:05:03 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"00cd420e05e7f3968cf1b5f370fbd7f5\"",
-      "last_modified": "Mon, 21 Dec 2026 13:06:06 GMT"
+      "etag": "W/\"0fa95208ffd2e12c469ba4363b4fc384\"",
+      "last_modified": "Mon, 21 Dec 2026 16:08:51 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"549687b08f22cec330c53d1d80974e48\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b294d21-acf\"",
-      "last_modified": "Mon, 21 Dec 2026 16:00:33 GMT"
+      "etag": "W/\"6b295429-acf\"",
+      "last_modified": "Mon, 21 Dec 2026 16:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 13:59:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 16:01:25 GMT"
+      "last_modified": "Mon, 21 Dec 2026 16:28:41 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -6835,5 +6958,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T16:02:15.790318+00:00"
+  "updated_utc": "2026-12-21T16:31:23.705317+00:00"
 }
