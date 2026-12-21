@@ -1,5 +1,7 @@
 {
   "seen": {
+    "b5ce75f1967ba452cf1e": "2026-12-21T22:55:29+00:00",
+    "3a8a86cf5b3052ac063b": "2026-12-21T22:47:03.691000+00:00",
     "6e7e744b2ee5fae883cf": "2026-12-21T22:25:49.126000+00:00",
     "98fac59e93aaf49098e2": "2026-12-21T21:45:38+00:00",
     "69b6de42625bb8ff3c7a": "2026-12-21T21:33:30+00:00",
@@ -4044,14 +4046,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "steam-goes-down-globally-winter-sale",
-      "summary": "Steam goes down globally as Winter Sale starts",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-18T23:01:31.014734+00:00",
-      "url": "https://insider-gaming.com/steam-down-globally-winter-sale-starts/",
-      "tier": "RED"
-    },
-    {
       "topic": "halo-film-warcraft-tv-series-skydance",
       "summary": "Live-action Halo film and Warcraft TV series at Skydance",
       "source": "Bluesky: Shinobi602",
@@ -4317,23 +4311,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "at",
-        "fan",
-        "hd",
-        "instinct",
-        "killer",
-        "kombat",
-        "mortal",
-        "of",
-        "remasters",
-        "trilogy"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-19T22:44:05+00:00"
-    },
     {
       "tokens": [
         "battery",
@@ -6270,9 +6247,71 @@
       ],
       "source": "Bluesky: Shinobi602",
       "first_seen_utc": "2026-12-21T22:25:49.126000+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "controller",
+        "elite",
+        "face",
+        "known",
+        "leaked",
+        "ones",
+        "plates",
+        "some",
+        "swappable",
+        "theverge",
+        "thoughts"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-21T22:47:03.691000+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "already",
+        "designs",
+        "elite",
+        "fable",
+        "faceplates",
+        "feature",
+        "halo",
+        "leaked",
+        "swappable"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-21T22:55:29+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "b5ce75f1967ba452cf1e",
+      "title": "Report: Xbox Elite Series 3 Will Feature Swappable Faceplates, With Halo and Fable Designs Already Leaked",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/xbox-elite-series-3-feature-swappable-faceplates",
+      "summary": "Xbox fans have been waiting for Microsoft to reveal its next Elite controller, and while an official announcement is still missing, new leaks are starting to give us a better idea of what to expect.\nThe Xbox Elite Series 3 is already shaping up to be a major upgrade over its predecessor, with several new features and more ways to customize its appearance.\nAccording to a new report from Jez Corden at Windows Central, ",
+      "published_utc": "2026-12-21T22:55:29+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "3a8a86cf5b3052ac063b",
+      "title": "we’ve known for a while that the Xbox Elite 3 controller has swappable face plates, and some new ones leaked today. Thoughts? www.theverge.c",
+      "source": "Bluesky: Tom Warren",
+      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n57mlj4iqc2o",
+      "summary": "we’ve known for a while that the Xbox Elite 3 controller has swappable face plates, and some new ones leaked today. Thoughts? www.theverge.com/tech/1060167...\n[Bluesky engagement: 15 likes, 0 reposts, 4 replies]",
+      "published_utc": "2026-12-21T22:47:03.691000+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 15,
+        "reposts": 0,
+        "replies": 4
+      }
+    },
     {
       "id": "6e7e744b2ee5fae883cf",
       "title": "Jason Duval",
@@ -6886,18 +6925,6 @@
       "engagement": {}
     },
     {
-      "id": "4d0d3878340e15fe9b7d",
-      "title": "Judge Sides with Sony on PS5 Tariff Refunds, Tosses Case in the Trash",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/judge-sides-with-sony-on-ps5-tariff-refunds-tosses-case-in-the-trash",
-      "summary": "And that's the end of that.\nA judge has thrown out a consumer lawsuit that requested Sony pass on refunds from the US government due to President Donald Trump’s tariffs.\nThe Japanese giant raised the price of the PS5 in order to offset import costs enforced by America. These tariffs were then ruled illegal by the US Supreme Court , allowing impacted organisations like Sony to claim refunds from the government.\nRead t",
-      "published_utc": "2026-12-21T14:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "d76a12ab17cde13f7d8d",
       "title": "From a recent Game File: a rep for actors' union SAG-AFTRA confirmed to me that the union's March 2026 Do Not Work order remains in effect f",
       "source": "Bluesky: Stephen Totilo",
@@ -6912,18 +6939,6 @@
         "reposts": 0,
         "replies": 0
       }
-    },
-    {
-      "id": "0775b8ec736cf3e755c1",
-      "title": "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\"",
-      "source": "GamesIndustry.biz",
-      "url": "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it",
-      "summary": "Gears of War creator Cliff Bleszinski has said that the \"vast majority\" of developers are using AI, though \"nobody's willing to admit they're doing it\".\nRead more",
-      "published_utc": "2026-12-21T13:47:10+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "34f3d7619255610c8a7f",
@@ -7300,7 +7315,7 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 22:28:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 22:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"e361ba83b694d7019fad9160fd0bd4c8\"",
@@ -7314,14 +7329,14 @@
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b29a888-ad0\"",
-      "last_modified": "Mon, 21 Dec 2026 22:30:32 GMT"
+      "etag": "W/\"6b29af91-acf\"",
+      "last_modified": "Mon, 21 Dec 2026 23:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 22:26:26 GMT"
+      "last_modified": "Mon, 21 Dec 2026 23:01:06 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7332,5 +7347,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-21T22:31:03.008441+00:00"
+  "updated_utc": "2026-12-21T23:01:40.949755+00:00"
 }
