@@ -1,5 +1,9 @@
 {
   "seen": {
+    "074fa961acecc585da30": "2026-12-21T11:26:23+00:00",
+    "6baee4b17801a7e39b07": "2026-12-21T11:19:20+00:00",
+    "7dcff27269026b790900": "2026-12-21T11:09:35+00:00",
+    "ae6e811694e628c78560": "2026-12-21T11:03:35+00:00",
     "ddbc4817402fc2288417": "2026-12-21T10:58:04+00:00",
     "f80cc724790ddfc43c41": "2026-12-21T10:55:30+00:00",
     "63319f695ad38816fefd": "2026-12-21T10:41:54+00:00",
@@ -3965,14 +3969,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-us-sales-record-breaking-launch",
-      "summary": "GTA VI sets all-time US sales records",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-18T11:01:37.403815+00:00",
-      "url": "https://rockstarintel.com/gta-vi-breaks-all-time-sales-records-and-surges-console-sales/",
-      "tier": "RED"
-    },
-    {
       "topic": "msi-5th-gen-qd-oled-750hz-720hz-monitors",
       "summary": "MSI announces 5th Gen QD-OLED monitors up to 750Hz",
       "source": "VideoCardz",
@@ -4259,6 +4255,22 @@
       "sent_utc": "2026-12-21T10:31:40.687121+00:00",
       "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
       "tier": "HOT"
+    },
+    {
+      "topic": "cliff-bleszinski-ai-dev-industry-secret",
+      "summary": "Cliff Bleszinski says most developers secretly use AI",
+      "source": "VGC",
+      "sent_utc": "2026-12-21T11:31:34.914528+00:00",
+      "url": "https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/",
+      "tier": "HOT"
+    },
+    {
+      "topic": "1047-games-abandons-live-service-model",
+      "summary": "Splitgate dev 1047 Games abandons live-service model",
+      "source": "GamesIndustry.biz",
+      "sent_utc": "2026-12-21T11:31:34.914528+00:00",
+      "url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4270,24 +4282,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "40th",
-        "480",
-        "5080",
-        "anniversary",
-        "at",
-        "geforce",
-        "in",
-        "japanese",
-        "msi",
-        "preorders",
-        "rtx"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-19T11:12:01+00:00"
-    },
     {
       "tokens": [
         "be",
@@ -5730,9 +5724,125 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-21T10:58:04+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "4",
+        "come",
+        "date",
+        "does",
+        "explained",
+        "times",
+        "waves",
+        "when",
+        "wuthering"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-21T11:03:35+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "106",
+        "21",
+        "792",
+        "bug",
+        "fixes",
+        "on",
+        "palworld",
+        "rolls",
+        "update"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-21T11:09:35+00:00"
+    },
+    {
+      "tokens": [
+        "1047",
+        "abandons",
+        "budget",
+        "costs",
+        "dev",
+        "don",
+        "focus",
+        "indies",
+        "live",
+        "millions",
+        "need",
+        "no"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-21T11:19:20+00:00"
+    },
+    {
+      "tokens": [
+        "admits",
+        "ai",
+        "bleszinski",
+        "but",
+        "cliff",
+        "devs",
+        "he",
+        "it",
+        "knows",
+        "letter",
+        "majority",
+        "nobody"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-21T11:26:23+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "cliff-bleszinski-ai-dev-industry-secret",
+      "title": "Клифф Блезински: почти все разработчики тайно используют ИИ",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/",
+      "summary": "Создатель Gears of War заявил, что большинство знакомых ему девелоперов используют ИИ в работе, но скрывают это из-за страха перед «клеймом». Блезински отметил, что индустрия стала «бинарной»: даже минимальное использование ИИ, как в случае с Expedition 33, приводит к травле и лишению наград. По его мнению, вместо запретов нужно обсуждать полезные аспекты ИИ, например, оптимизацию кода или создание звуков.",
+      "published_utc": "2026-12-21T11:31:34.914528+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "1047-games-abandons-live-service-model",
+      "title": "Авторы Splitgate уходят от live-service к дешевым инди-играм",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
+      "summary": "Студия 1047 Games сократила штат с 90 до 25 человек и официально отказалась от разработки live-service шутеров. Теперь команда сфокусируется на небольших проектах с ценой до $10, которые не требуют серверов и покупки миллионами игроков. Сооснователи Иэн Пру и Николас Багамиан признали ошибки в развитии Splitgate и Empulse, назвав увольнения самой тяжелой частью трансформации.",
+      "published_utc": "2026-12-21T11:31:34.914528+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "7dcff27269026b790900",
+      "title": "Palworld Update 1.106.792 Rolls Out on December 21 With Bug Fixes",
+      "source": "MP1st",
+      "url": "https://mp1st.com/title-updates-and-patches/palworld-update-1-106-792-rolls-out-december-21",
+      "summary": "Pocketpair has rolled out Palworld version v1.1.1 on December 21. Console players will see the update listed as update 1.106.792.\nThis is a bug-fix hotfix following last week’s Side by Side update. According to the patch notes, the latest update addresses four specific issues.\nRead on to find out what the update brings.\nRELATED\nReport: GTA 6 Still Takes Up 55% of Players' Gaming Time Weeks After Launch\nIt's been seve",
+      "published_utc": "2026-12-21T11:09:35+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "ae6e811694e628c78560",
+      "title": "When Does Wuthering Waves 4.0 Come Out? Release Date & Times, Explained",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/wuthering-waves-4-update-release-date-time/",
+      "summary": "Wuthering Waves 4.0 is almost here, but when does it release, and what time can you start downloading and experiencing it?",
+      "published_utc": "2026-12-21T11:03:35+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ddbc4817402fc2288417",
       "title": "PALIT returns to AMD hardware after 17 years with Ryzen AI Max+ 395 mini-PCs",
@@ -6371,18 +6481,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ee3922dac91e5c6b079b",
-      "title": "HP’s first 34-inch QD-OLED business monitor features 120Hz refresh rate and costs $899",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/hps-first-34-inch-qd-oled-business-monitor-features-120hz-refresh-rate-and-costs-899",
-      "summary": "HP Series 7 Pro 734wx brings 120Hz Penta Tandem QD-OLED to business monitor HP has published specifications for its Series 7 Pro 734wx, the company's first 34-inch QD-OLED monitor designed...\nKeep on reading: HP’s first 34-inch QD-OLED business monitor features 120Hz refresh rate and costs $899",
-      "published_utc": "2026-12-20T11:25:55+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6398,37 +6496,37 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 11:00:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 11:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cfce20375d8e993efb90e7c7826b18b1\"",
       "last_modified": "Mon, 21 Dec 2026 05:20:23 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"9995ba2c0a3d2bf464a3260a471705a0\"",
-      "last_modified": "Mon, 21 Dec 2026 10:55:32 GMT"
+      "etag": "W/\"6293d0df22321acf304336c73ed5991e\"",
+      "last_modified": "Mon, 21 Dec 2026 11:03:36 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"73cf221c8bd3a1a2bca73652d3880ad0\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2906d1-a40\"",
-      "last_modified": "Mon, 21 Dec 2026 11:00:33 GMT"
+      "etag": "W/\"6b290dd8-aaf\"",
+      "last_modified": "Mon, 21 Dec 2026 11:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 10:18:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 11:01:09 GMT"
+      "last_modified": "Mon, 21 Dec 2026 11:31:01 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
       "last_modified": "Mon, 21 Dec 2026 10:41:57 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
-      "last_modified": "Mon, 21 Dec 2026 10:10:40 GMT"
+      "last_modified": "Mon, 21 Dec 2026 11:19:20 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T11:01:24.916443+00:00"
+  "updated_utc": "2026-12-21T11:31:35.397078+00:00"
 }
