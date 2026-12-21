@@ -1,5 +1,6 @@
 {
   "seen": {
+    "59f468de84cfaafd9d24": "2026-12-21T13:00:00+00:00",
     "8c2f38fa7f0aefc4d48c": "2026-12-21T12:27:04+00:00",
     "c499ab60e2f3bb9e39cd": "2026-12-21T12:17:01+00:00",
     "75386e6b21d15c31eeb5": "2026-12-21T12:01:50+00:00",
@@ -3976,22 +3977,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "ninja-blade-unofficial-pc-port-path-tracing",
-      "summary": "FromSoftware Ninja Blade gets unofficial PC port with path tracing",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-18T12:31:51.781809+00:00",
-      "url": "https://www.dsogaming.com/news/fromsoftwares-ninja-blade-gets-unofficial-pc-port-with-path-tracing/",
-      "tier": "RED"
-    },
-    {
-      "topic": "steam-offline-mode-update",
-      "summary": "Valve updates Steam offline mode to work without prior connection",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-18T12:31:51.781809+00:00",
-      "url": "https://videocardz.com/newz/steam-no-longer-requires-gamers-to-go-online-before-going-offline",
-      "tier": "HOT"
-    },
-    {
       "topic": "cdpr-witcher-4-natural-side-content-exploration",
       "summary": "CDPR has a dedicated team for Witcher 4 side content",
       "source": "Push Square",
@@ -5789,9 +5774,36 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-21T12:27:04+00:00"
+    },
+    {
+      "tokens": [
+        "50",
+        "buy",
+        "feature",
+        "in",
+        "massive",
+        "ps",
+        "sale",
+        "store",
+        "to"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-21T13:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "59f468de84cfaafd9d24",
+      "title": "Feature: 50+ PS5 Games to Buy in PS Store's Massive January Sale",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/50plus-ps5-games-to-buy-in-ps-stores-massive-january-sale",
+      "summary": "Prepare those wallets.\nThe January sale on PS Store is now live, and as you'd expect, it's a big one.\nRunning now through to 9th January 2027, thousands of PS5 and PS4 games are going cheap over the holiday period, and it's a lot to look through.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-21T13:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "star-wars-jedi-academy-ue5-fan-remaster",
       "title": "Вышла первая версия фанатского ремастера Star Wars Jedi Academy на Unreal Engine 5",
@@ -6518,7 +6530,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 12:28:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 12:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cfce20375d8e993efb90e7c7826b18b1\"",
@@ -6532,14 +6544,14 @@
       "etag": "W/\"549687b08f22cec330c53d1d80974e48\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b291be8-aaf\"",
-      "last_modified": "Mon, 21 Dec 2026 12:30:32 GMT"
+      "etag": "W/\"6b2922f1-aaf\"",
+      "last_modified": "Mon, 21 Dec 2026 13:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 12:01:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 12:30:58 GMT"
+      "last_modified": "Mon, 21 Dec 2026 13:01:14 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -6550,5 +6562,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T12:31:24.558431+00:00"
+  "updated_utc": "2026-12-21T13:01:35.957736+00:00"
 }
