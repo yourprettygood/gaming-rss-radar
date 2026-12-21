@@ -1,5 +1,10 @@
 {
   "seen": {
+    "ca29e1107b1e9f8fb773": "2026-12-21T19:00:20+00:00",
+    "24cf78aa699e3e0e9d92": "2026-12-21T19:00:00+00:00",
+    "a19cfb26596659a96c63": "2026-12-21T18:56:53+00:00",
+    "04b946503cd7edaad35e": "2026-12-21T18:39:25+00:00",
+    "43a15e4b240ebaf1f9e8": "2026-12-21T18:39:06+00:00",
     "138599c7d47a41006a20": "2026-12-21T18:19:46.331000+00:00",
     "6152560532980ccbc680": "2026-12-21T18:10:20+00:00",
     "a8a86d43379fe55ada8d": "2026-12-21T18:05:00+00:00",
@@ -4317,24 +4322,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "4",
-        "destructible",
-        "fallout",
-        "fenses",
-        "lamps",
-        "lets",
-        "mod",
-        "objects",
-        "sandbags",
-        "smash",
-        "street",
-        "trees"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-19T18:31:55+00:00"
-    },
-    {
-      "tokens": [
         "clock",
         "dedicated",
         "generator",
@@ -6122,9 +6109,103 @@
       ],
       "source": "Bluesky: Wario64",
       "first_seen_utc": "2026-12-21T18:19:46.331000+00:00"
+    },
+    {
+      "tokens": [
+        "cool",
+        "destructible",
+        "environments",
+        "fallout",
+        "got",
+        "mod",
+        "vegas"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-21T18:39:25+00:00"
+    },
+    {
+      "tokens": [
+        "adds",
+        "arkham",
+        "batman",
+        "batwing",
+        "fully",
+        "in",
+        "knight",
+        "mod",
+        "playable"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-21T18:56:53+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "destiny",
+        "down",
+        "final",
+        "following",
+        "fps",
+        "is",
+        "mmo",
+        "mobile",
+        "next",
+        "off",
+        "shutting"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-21T19:00:20+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ca29e1107b1e9f8fb773",
+      "title": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
+      "summary": "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update , the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future.\nRead more",
+      "published_utc": "2026-12-21T19:00:20+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a19cfb26596659a96c63",
+      "title": "This Mod Adds a Fully Playable Batwing in Batman: Arkham Knight",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/this-mod-adds-a-fully-playable-batwing-in-batman-arkham-knight/",
+      "summary": "Modder ‘excinus’ has released a cool mod that brings the Batwing to Batman: Arkham Knight. Thanks to this mod, you can fly the Batwing and fight your enemies with it. As such, Batman can now have access to both his Batwing and Batmobile. Going into more detail, the Playable Batwing mod lets Batman call his … Continue reading This Mod Adds a Fully Playable Batwing in Batman: Arkham Knight →",
+      "published_utc": "2026-12-21T18:56:53+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "04b946503cd7edaad35e",
+      "title": "Fallout: New Vegas Got a Cool Destructible Environments Mod",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/fallout-new-vegas-got-a-cool-destructible-environments-mod/",
+      "summary": "Modder ‘Momus Digital’ has released a cool destructible environments mod for Fallout: New Vegas. As such, there are three Bethesda games that now have destructible environments. These are Fallout: New Vegas, Fallout 4, and Skyrim. So, let’s take a closer look at this mod for FNV. NV Destruction – Breakable Cover lets you blast holes … Continue reading Fallout: New Vegas Got a Cool Destructible Environments Mod →",
+      "published_utc": "2026-12-21T18:39:25+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "43a15e4b240ebaf1f9e8",
+      "title": "Tagah Character Trailer | Avatar Legends: The Fighting Game",
+      "source": "YouTube: Xbox",
+      "url": "https://www.youtube.com/watch?v=ZGayuopOv6Q",
+      "summary": "After 5,000 years, Tagah breaks free and joins Avatar Legends: The Fighting Game in Patch 5.0. Available Dec 21 on the XBOX Series X|S!\nSUBSCRIBE TO XBOX:",
+      "published_utc": "2026-12-21T18:39:06+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "limited-run-games-cancels-hellblade-2-castlevania-publishing",
       "title": "Limited Run Games отменила физические издания Hellblade 2 и Castlevania",
@@ -6738,18 +6819,6 @@
       "engagement": {}
     },
     {
-      "id": "75386e6b21d15c31eeb5",
-      "title": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
-      "summary": "IO Interactive boss Hakan Abrak has emphasised that the James Bond films and games remain \"completely different things\", as Hollywood actor Robert Pattinson becomes the next cinematic Bond and slides the famous vodka Martini-drenched tuxedo on.\nRead more",
-      "published_utc": "2026-12-21T12:01:50+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "gta-6-pc-port-vodka-090-update",
       "title": "Неофициальный ПК-порт GTA 6 под названием Vodka получил обновление 0.9.0",
       "source": "DSOGaming",
@@ -6761,18 +6830,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (DSOGaming, GameGPU)"
-    },
-    {
-      "id": "914d2787ddabef2073d2",
-      "title": "Guide: These 9+ PS5 & PS Plus Games Are Coming Out This Week (21st-27th December)",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-this-week-21st-27th-december",
-      "summary": "DungeonBox! Merge Match March! Creature Kitchen!\nThis week is the final week before Xmas, so you’d expect the PS Store to take a break. And it is – kinda.\nThere are a few new titles making their way out, but the highlight is probably the remaining PS Plus Extra additions for subscribers in the UK, USA, and Japan.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-21T12:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "cliff-bleszinski-ai-dev-industry-secret",
@@ -6885,18 +6942,6 @@
         "reposts": 0,
         "replies": 0
       }
-    },
-    {
-      "id": "4ecfa7168aa31ec011bc",
-      "title": "Sony doesn’t have to pay back PlayStation customers for tariff refunds from the US government, judge rules",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
-      "summary": "A lawsuit argued that Sony should have to pay back the difference after Trump's tariffs were struck down…\nSource",
-      "published_utc": "2026-12-21T10:34:52+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "destiny-rising-shut-down-netease",
@@ -7110,18 +7155,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "aa6ae4275b6e55247858",
-      "title": "NYT Connections Hints Today (#1289)—Answers for Monday, December 21",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-21-1289/",
-      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
-      "published_utc": "2026-12-20T18:41:39+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7137,7 +7170,7 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 18:28:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 19:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"359bc94987210eecb6ca7063631900a2\"",
@@ -7148,17 +7181,17 @@
       "last_modified": "Mon, 21 Dec 2026 17:22:36 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"549687b08f22cec330c53d1d80974e48\""
+      "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b297049-acf\"",
-      "last_modified": "Mon, 21 Dec 2026 18:30:33 GMT"
+      "etag": "W/\"6b297750-ad0\"",
+      "last_modified": "Mon, 21 Dec 2026 19:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Mon, 21 Dec 2026 18:10:20 GMT"
+      "last_modified": "Mon, 21 Dec 2026 19:00:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 18:31:18 GMT"
+      "last_modified": "Mon, 21 Dec 2026 19:01:35 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7168,6 +7201,6 @@
       "last_modified": "Mon, 21 Dec 2026 13:47:10 GMT"
     }
   },
-  "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T18:31:39.417631+00:00"
+  "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
+  "updated_utc": "2026-12-21T19:01:41.113744+00:00"
 }
