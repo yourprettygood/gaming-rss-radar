@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e344a4360962d6bf589c": "2026-12-22T00:00:00+00:00",
     "b5ce75f1967ba452cf1e": "2026-12-21T22:55:29+00:00",
     "3a8a86cf5b3052ac063b": "2026-12-21T22:47:03.691000+00:00",
     "6e7e744b2ee5fae883cf": "2026-12-21T22:25:49.126000+00:00",
@@ -6281,9 +6282,38 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-21T22:55:29+00:00"
+    },
+    {
+      "tokens": [
+        "gacha",
+        "goes",
+        "good",
+        "holmes",
+        "in",
+        "palace",
+        "review",
+        "rpg",
+        "sherlock",
+        "silver",
+        "surprisingly"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-22T00:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "e344a4360962d6bf589c",
+      "title": "Review: Silver Palace (PS5) - Sherlock Holmes Goes Gacha in This Surprisingly Good RPG",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/reviews/ps5/silver-palace",
+      "summary": "Elementary.\nAnime-style gacha games have become dime-a-dozen on the PS5, but Silver Palace manages to set itself apart from the crowd with a Sherlock Holmes -inspired detective storyline and a Victorian aesthetic that gives it a ton more identity compared to its peers.\nIn this free-to-play RPG, you’ll assume the role of a Detective – male or female – who returns to the steampunk city of Silvernia several years after ",
+      "published_utc": "2026-12-22T00:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "b5ce75f1967ba452cf1e",
       "title": "Report: Xbox Elite Series 3 Will Feature Swappable Faceplates, With Halo and Fable Designs Already Leaked",
@@ -7271,35 +7301,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: DSOGaming"
-    },
-    {
-      "id": "sony-tariff-lawsuit-dismissed",
-      "title": "Суд отклонил иск игроков к Sony о возврате денег за «тарифные» повышения цен на PS5",
-      "source": "Bluesky: Stephen Totilo",
-      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n554wpzn322f",
-      "summary": "Федеральный судья Чарльз Брейер в Калифорнии встал на сторону Sony и отклонил коллективный иск геймеров, требовавших вернуть часть из 500 млн долларов правительственных субсидий за незаконные импортные пошлины США. Истцы утверждали, что Sony обязана была компенсировать покупателям рост цен на PS5 (подорожавшую с $500 до $650 менее чем за год). Аналогичный иск против Microsoft также практически завершен — истец Тревор",
-      "published_utc": "2026-12-20T23:31:11.587953+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 13,
-        "reposts": 3,
-        "replies": 0
-      },
-      "verification_ru": "🔎 Первоисточник: Game File (Stephen Totilo)"
-    },
-    {
-      "id": "242e7d713d297be01ffe",
-      "title": "The Witcher 3 Online Version 5.03 Released & Detailed",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/the-witcher-3-online-version-5-03-released-detailed/",
-      "summary": "Over the past few days, the team behind The Witcher 3’s Multiplayer Online Mod has released several updates. The latest version is now 5.03. So, let’s take a look at what’s new in these updates. Let’s start with Update 5.01. This update brings several changes to party play. Enemy upscaling is now synced across all … Continue reading The Witcher 3 Online Version 5.03 Released & Detailed →",
-      "published_utc": "2026-12-20T23:25:47+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7315,7 +7316,7 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 22:58:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 23:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"e361ba83b694d7019fad9160fd0bd4c8\"",
@@ -7329,14 +7330,14 @@
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b29af91-acf\"",
-      "last_modified": "Mon, 21 Dec 2026 23:00:33 GMT"
+      "etag": "W/\"6b29b699-acf\"",
+      "last_modified": "Mon, 21 Dec 2026 23:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 23:01:06 GMT"
+      "last_modified": "Mon, 21 Dec 2026 23:30:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7347,5 +7348,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-21T23:01:40.949755+00:00"
+  "updated_utc": "2026-12-21T23:31:24.816894+00:00"
 }
