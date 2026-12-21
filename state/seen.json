@@ -1,6 +1,14 @@
 {
   "seen": {
+    "88f983c18319f94d65a9": "2026-12-21T14:25:56.197000+00:00",
+    "824473e46f073c2ef6fd": "2026-12-21T14:01:05+00:00",
+    "b6e4f915052d19ba7ed5": "2026-12-21T14:00:00+00:00",
+    "4d0d3878340e15fe9b7d": "2026-12-21T14:00:00+00:00",
+    "d76a12ab17cde13f7d8d": "2026-12-21T13:59:47.665000+00:00",
     "ed9be5bb8651fd9b11a8": "2026-12-21T13:59:10+00:00",
+    "3fd6f26feb7eb2fa39ad": "2026-12-21T13:31:48+00:00",
+    "4b05c57e0af92fc92495": "2026-12-21T13:30:00+00:00",
+    "a0a188c0c91ca62e0f8d": "2026-12-21T13:30:00+00:00",
     "34f3d7619255610c8a7f": "2026-12-21T13:18:12+00:00",
     "2944165336b14380346b": "2026-12-21T13:15:23+00:00",
     "29588639c3bb75cae5f6": "2026-12-21T13:07:05+00:00",
@@ -9,6 +17,7 @@
     "8cd04efe15abdaaa43bc": "2026-12-21T13:00:39+00:00",
     "66353183ae3181465f23": "2026-12-21T13:00:13+00:00",
     "59f468de84cfaafd9d24": "2026-12-21T13:00:00+00:00",
+    "b91152aee303c957f714": "2026-12-21T13:00:00+00:00",
     "8c2f38fa7f0aefc4d48c": "2026-12-21T12:27:04+00:00",
     "c499ab60e2f3bb9e39cd": "2026-12-21T12:17:01+00:00",
     "75386e6b21d15c31eeb5": "2026-12-21T12:01:50+00:00",
@@ -32,6 +41,7 @@
     "5f5bfc9b05530abdbdd7": "2026-12-21T10:18:30+00:00",
     "440817c7a3c0b1206080": "2026-12-21T10:14:08+00:00",
     "775543c2211471f79013": "2026-12-21T10:10:40+00:00",
+    "69ee6442642e268c61ed": "2026-12-21T10:00:06+00:00",
     "70f1c7848959f6dd383f": "2026-12-21T09:29:10+00:00",
     "af3dc915d92c64d6a6b0": "2026-12-21T09:20:29+00:00",
     "41b9a57a9353b6f5ea0b": "2026-12-21T08:33:47+00:00",
@@ -3986,22 +3996,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-story-better-than-gta-5-ned-luke",
-      "summary": "Ned Luke claims GTA 6 story surpasses GTA 5",
-      "source": "MP1st",
-      "sent_utc": "2026-12-18T14:03:29.672053+00:00",
-      "url": "https://mp1st.com/news/gta-6-story-much-better-than-gta-5",
-      "tier": "RED"
-    },
-    {
-      "topic": "gta-6-retains-55-percent-gaming-time-three-weeks-after-launch",
-      "summary": "GTA 6 holds 55% of player time three weeks post-launch",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-18T14:03:29.672053+00:00",
-      "url": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
-      "tier": "HOT"
-    },
-    {
       "topic": "007-first-light-sequel-announced-io-interactive",
       "summary": "IO Interactive and Amazon announce 007 First Light sequel",
       "source": "Insider Gaming",
@@ -4275,18 +4269,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "aomedia",
-        "av2",
-        "encoder",
-        "open",
-        "source",
-        "svt"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-19T14:06:42+00:00"
-    },
     {
       "tokens": [
         "60",
@@ -5926,9 +5908,90 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-21T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "22nd",
+        "direct",
+        "legend",
+        "movie",
+        "of",
+        "week",
+        "zelda"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-21T05:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "7",
+        "buster",
+        "demo",
+        "kai",
+        "navinosuke",
+        "yo"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-21T10:00:06+00:00"
+    },
+    {
+      "tokens": [
+        "accessories",
+        "gear",
+        "holidays",
+        "up"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-21T13:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "case",
+        "in",
+        "judge",
+        "on",
+        "refunds",
+        "sides",
+        "sony",
+        "tariff",
+        "tosses",
+        "trash"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-21T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "4",
+        "7",
+        "amd",
+        "by",
+        "default",
+        "enabled",
+        "hdmi",
+        "linux",
+        "radeon",
+        "released"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-21T14:01:05+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "824473e46f073c2ef6fd",
+      "title": "Linux 7.4 officially released with AMD Radeon HDMI 2.1 support enabled by default",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/linux-7-4-officially-released-with-amd-radeon-hdmi-2-1-support-enabled-by-default",
+      "summary": "AMD Radeon users no longer need to manually enable HDMI 2.1 FRL Linus Torvalds released Linux 7.4 on December 20, marking the final major kernel release of 2026. The new...\nKeep on reading: Linux 7.4 officially released with AMD Radeon HDMI 2.1 support enabled by default",
+      "published_utc": "2026-12-21T14:01:05+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "b6e4f915052d19ba7ed5",
       "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
@@ -5942,17 +6005,29 @@
       "engagement": {}
     },
     {
+      "id": "4d0d3878340e15fe9b7d",
+      "title": "Judge Sides with Sony on PS5 Tariff Refunds, Tosses Case in the Trash",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/judge-sides-with-sony-on-ps5-tariff-refunds-tosses-case-in-the-trash",
+      "summary": "And that's the end of that.\nA judge has thrown out a consumer lawsuit that requested Sony pass on refunds from the US government due to President Donald Trump’s tariffs.\nThe Japanese giant raised the price of the PS5 in order to offset import costs enforced by America. These tariffs were then ruled illegal by the US Supreme Court , allowing impacted organisations like Sony to claim refunds from the government.\nRead t",
+      "published_utc": "2026-12-21T14:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
       "id": "d76a12ab17cde13f7d8d",
       "title": "From a recent Game File: a rep for actors' union SAG-AFTRA confirmed to me that the union's March 2026 Do Not Work order remains in effect f",
       "source": "Bluesky: Stephen Totilo",
       "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n56p4onwtk2p",
-      "summary": "From a recent Game File: a rep for actors' union SAG-AFTRA confirmed to me that the union's March 2026 Do Not Work order remains in effect for the next Mega Man game\n\nContext for last week's news of a new actor playing Mega Man in the 2027 game\n\nItem 2: www.gamefile.news/i/229959931/...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
+      "summary": "From a recent Game File: a rep for actors' union SAG-AFTRA confirmed to me that the union's March 2026 Do Not Work order remains in effect for the next Mega Man game\n\nContext for last week's news of a new actor playing Mega Man in the 2027 game\n\nItem 2: www.gamefile.news/i/229959931/...\n[Bluesky engagement: 9 likes, 0 reposts, 0 replies]",
       "published_utc": "2026-12-21T13:59:47.665000+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {
-        "likes": 1,
+        "likes": 9,
         "reposts": 0,
         "replies": 0
       }
@@ -6084,6 +6159,18 @@
       "url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/",
       "summary": "Plan out your gaming holiday early with PlayStation Store’s latest promotion. For a limited time*, enjoy a wide range of discounts across multiple games, from blockbuster franchises, family-friendly cooperative adventures and many more. The sale runs through to January 20, and some titles leave before the promotion’s end, so be sure to check the dedicated promotion page for updates and discount pricing in your region",
       "published_utc": "2026-12-21T13:00:13+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "b91152aee303c957f714",
+      "title": "Gear Up For The Holidays With XBOX Accessories",
+      "source": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/21/designed-for-xbox-holiday-gift-guide-2026/",
+      "summary": "Looking for the right gift for the player in your life? This year’s guide has something for every kind of gamer and every budget. You’ll find deals on custom controllers with XBOX Design Lab, limited editions inspired by Gears of War: E-Day and Forza Horizon 6 , and Designed for XBOX headsets, storage and charging gear from our partners. XBOX also turned 25 this year, so we’ve included anniversary gear for fans. You ",
+      "published_utc": "2026-12-21T13:00:00+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -6752,18 +6839,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "edb988c2590e869a5cfd",
-      "title": "God of War Laufey Collector Box Pre-Orders Cancelled as Sony Prepares “Enhanced Shopping Experience”",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/god-of-war-laufey-collector-box-pre-orders-cancelled",
-      "summary": "If you have pre-ordered the God of War Laufey Collector Box, keep an eye on your email, as Sony has started cancelling orders and issuing refunds to customers.\nThe cancellation is surprising given that the Collector Box was already available for pre-order, and Sony’s decision to refund customers makes it even more unusual.\nSo, why is the company suddenly cancelling these purchases?\nRELATED\nSony Uses Cigarette Smoke t",
-      "published_utc": "2026-12-20T14:18:08+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6771,19 +6846,19 @@
       "etag": "\"d1e5a3fe014a3d25d385ed4a4e97c668\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"0847291d6c2b16f00178d117ebd78e9a\"",
-      "last_modified": "Mon, 21 Dec 2026 14:00:00 GMT"
+      "etag": "W/\"4017113a27aaf5d794f66e1639a2539b\"",
+      "last_modified": "Mon, 21 Dec 2026 14:19:06 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"9e6202ae9e1bede02034730d24bebed4\"",
       "last_modified": "Mon, 21 Dec 2026 13:00:33 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 13:58:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 14:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"cfce20375d8e993efb90e7c7826b18b1\"",
-      "last_modified": "Mon, 21 Dec 2026 05:20:23 GMT"
+      "etag": "\"5d7b4dcd8620ea5956ffe6a6f565292d\"",
+      "last_modified": "Mon, 21 Dec 2026 14:25:30 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"00cd420e05e7f3968cf1b5f370fbd7f5\"",
@@ -6793,14 +6868,14 @@
       "etag": "W/\"549687b08f22cec330c53d1d80974e48\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b293100-acf\"",
-      "last_modified": "Mon, 21 Dec 2026 14:00:32 GMT"
+      "etag": "W/\"6b293809-acf\"",
+      "last_modified": "Mon, 21 Dec 2026 14:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 13:59:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 14:01:23 GMT"
+      "last_modified": "Mon, 21 Dec 2026 14:31:00 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -6811,5 +6886,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T14:02:13.978152+00:00"
+  "updated_utc": "2026-12-21T14:31:16.659829+00:00"
 }
