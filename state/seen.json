@@ -1,5 +1,6 @@
 {
   "seen": {
+    "c8c281b93914a5fe5cb5": "2026-12-21T05:45:00+00:00",
     "63cabb91aab1bd3cbd49": "2026-12-21T02:55:00+00:00",
     "3b148cbbed7017170ee5": "2026-12-21T01:30:00+00:00",
     "94cb3d7f2dd3ed782896": "2026-12-21T00:30:00+00:00",
@@ -4276,20 +4277,6 @@
     },
     {
       "tokens": [
-        "adds",
-        "aoi",
-        "jujutsu",
-        "kaisen",
-        "panda",
-        "rumble",
-        "survivaton",
-        "todo"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-19T07:00:07+00:00"
-    },
-    {
-      "tokens": [
         "app",
         "but",
         "fails",
@@ -5549,9 +5536,57 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-21T02:55:00+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "adds",
+        "aoi",
+        "com",
+        "gematsu",
+        "juju",
+        "jujutsu",
+        "kaisen",
+        "panda",
+        "rumble",
+        "survivaton",
+        "todo"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-19T07:48:38.748000+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "capcom",
+        "celebrate",
+        "discounts",
+        "five",
+        "hunter",
+        "million",
+        "monster",
+        "off",
+        "sales",
+        "spin",
+        "stories"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-21T05:45:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "c8c281b93914a5fe5cb5",
+      "title": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales",
+      "summary": "\"Thank you for playing!\".\nThe mainline Monster Hunter series has become an absolute powerhouse for Capcom, and while its turn-based spin-off series Monster Hunter Stories might not be quite as popular, it is starting to gain serious traction.\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-21T05:45:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "63cabb91aab1bd3cbd49",
       "title": "Here's A Look At Hyrule Warriors: Age Of Calamity Box Art For Switch 2",
@@ -6065,18 +6100,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "02fe1eb0df8445b57552",
-      "title": "Avatar Legends: The Fighting Game Bolsters Roster With New DLC Fighter",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-bolsters-roster-with-new-dlc-fighter",
-      "summary": "Tagah is free to download until 27th December.\nFollowing a performance update on the Switch 2 last month, Avatar Legends: The Fighting Game has now lifted the lid on Patch 5.0 .\nThis will include the arrival of the character Tagah, who breaks free after 5,000 years. He will be \"free to download and keep\" between the 21st - 27th December 2026 , and comes with alternate colours and a new HUD. After this you'll have to ",
-      "published_utc": "2026-12-20T06:55:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6092,7 +6115,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 06:28:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 06:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cfce20375d8e993efb90e7c7826b18b1\"",
@@ -6106,14 +6129,14 @@
       "etag": "W/\"73cf221c8bd3a1a2bca73652d3880ad0\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b28c080-a47\"",
-      "last_modified": "Mon, 21 Dec 2026 06:00:32 GMT"
+      "etag": "W/\"6b28ce90-a48\"",
+      "last_modified": "Mon, 21 Dec 2026 07:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 06:31:04 GMT"
+      "last_modified": "Mon, 21 Dec 2026 06:58:20 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6124,5 +6147,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T06:31:13.055160+00:00"
+  "updated_utc": "2026-12-21T07:01:46.277504+00:00"
 }
