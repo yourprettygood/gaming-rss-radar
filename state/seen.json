@@ -1,5 +1,6 @@
 {
   "seen": {
+    "41b9a57a9353b6f5ea0b": "2026-12-21T08:33:47+00:00",
     "1755f35ed9a00c6ab8b1": "2026-12-21T08:00:21+00:00",
     "c8c281b93914a5fe5cb5": "2026-12-21T05:45:00+00:00",
     "63cabb91aab1bd3cbd49": "2026-12-21T02:55:00+00:00",
@@ -3950,14 +3951,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "zotac-rejects-gpu-warranty-pcie-wear",
-      "summary": "Zotac rejects RTX 4070 Ti SUPER warranty over PCIe wear",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-18T08:31:45.405653+00:00",
-      "url": "https://videocardz.com/newz/zotac-joins-santas-naughty-list-rejects-gpu-warranty-over-normal-pcie-wear",
-      "tier": "HOT"
-    },
-    {
       "topic": "steamos-3-10-3-lenovo-legion-go-2-gpu-performance",
       "summary": "SteamOS 3.10.3 improves AMD APU GPU performance",
       "source": "VideoCardz",
@@ -5528,9 +5521,36 @@
       ],
       "source": "YouTube: PlayStation",
       "first_seen_utc": "2026-12-21T08:00:21+00:00"
+    },
+    {
+      "tokens": [
+        "7900",
+        "design",
+        "finally",
+        "inspired",
+        "radeon",
+        "rx",
+        "vii",
+        "xtx",
+        "zephyr"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-21T08:33:47+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "41b9a57a9353b6f5ea0b",
+      "title": "Zephyr finally reveals Radeon RX 7900 XTX with Radeon VII-inspired design",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/zephyr-finally-reveals-radeon-rx-7900-xtx-with-radeon-vii-inspired-design",
+      "summary": "Radeon VII design returns with RDNA 3 Zephyr is preparing to release a new Radeon RX 7900 XTX graphics card featuring a design inspired by AMD's Radeon VII. The Chinese...\nKeep on reading: Zephyr finally reveals Radeon RX 7900 XTX with Radeon VII-inspired design",
+      "published_utc": "2026-12-21T08:33:47+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "1755f35ed9a00c6ab8b1",
       "title": "Cast n Chill - Launch Trailer | PS5 Games",
@@ -6059,7 +6079,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 08:30:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 08:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cfce20375d8e993efb90e7c7826b18b1\"",
@@ -6073,14 +6093,14 @@
       "etag": "W/\"73cf221c8bd3a1a2bca73652d3880ad0\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b28e3a8-a48\"",
-      "last_modified": "Mon, 21 Dec 2026 08:30:32 GMT"
+      "etag": "W/\"6b28eab0-a46\"",
+      "last_modified": "Mon, 21 Dec 2026 09:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 08:30:15 GMT"
+      "last_modified": "Mon, 21 Dec 2026 09:01:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6091,5 +6111,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T08:31:35.639484+00:00"
+  "updated_utc": "2026-12-21T09:01:18.436698+00:00"
 }
