@@ -1,5 +1,6 @@
 {
   "seen": {
+    "201aeb78e42b2603f04e": "2026-12-20T23:57:34+00:00",
     "242e7d713d297be01ffe": "2026-12-20T23:25:47+00:00",
     "974d19992f3cda0b3aff": "2026-12-20T23:01:40.691000+00:00",
     "9f32a2a7df8a2958b9c5": "2026-12-20T21:53:52+00:00",
@@ -4238,6 +4239,14 @@
       "sent_utc": "2026-12-20T23:31:11.587953+00:00",
       "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n554wpzn322f",
       "tier": "RED"
+    },
+    {
+      "topic": "killzone-2-unofficial-pc-port",
+      "summary": "Killzone 2 gets unofficial optimized PC port with 4K support",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-21T00:01:48.885448+00:00",
+      "url": "https://www.dsogaming.com/news/killzone-2-finally-gets-an-optimized-pc-port-with-4k-uncapped-fps-and-keyboard-mouse-support/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4249,20 +4258,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "663",
-        "issue",
-        "playing",
-        "point",
-        "talking",
-        "weekend",
-        "what",
-        "you"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-19T00:00:00+00:00"
-    },
     {
       "tokens": [
         "25",
@@ -5589,9 +5584,69 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-20T23:25:47+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "com",
+        "duel",
+        "gematsu",
+        "in",
+        "naru",
+        "naruto",
+        "ninja",
+        "worldwide",
+        "www"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-19T07:47:48.011000+00:00"
+    },
+    {
+      "tokens": [
+        "19th",
+        "playing",
+        "point",
+        "talking",
+        "weekend",
+        "what",
+        "you"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-19T10:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "4k",
+        "an",
+        "finally",
+        "fps",
+        "keyboard",
+        "killzone",
+        "mouse",
+        "optimized",
+        "port",
+        "support",
+        "uncapped"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-20T23:57:34+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "killzone-2-unofficial-pc-port",
+      "title": "Killzone 2 получила неофициальный ПК-порт с поддержкой 4K и мыши",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/killzone-2-finally-gets-an-optimized-pc-port-with-4k-uncapped-fps-and-keyboard-mouse-support/",
+      "summary": "Вышел оптимизированный неофициальный ПК-порт шутера Killzone 2 с PS3. Проект предлагает полноценную поддержку клавиатуры и мыши, разрешение 4K и разблокированную частоту кадров.",
+      "published_utc": "2026-12-21T00:01:48.885448+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: DSOGaming"
+    },
     {
       "id": "sony-tariff-lawsuit-dismissed",
       "title": "Суд отклонил иск игроков к Sony о возврате денег за «тарифные» повышения цен на PS5",
@@ -6164,7 +6219,7 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 20 Dec 2026 23:28:00 GMT"
+      "last_modified": "Sun, 20 Dec 2026 23:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b278357-135b\"",
@@ -6175,17 +6230,17 @@
       "last_modified": "Sun, 20 Dec 2026 21:56:28 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"365e6d4ad3a5509b9b1443f991637934\""
+      "etag": "W/\"9726be0408210402a555eb384ea27dcb\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b286518-a48\"",
-      "last_modified": "Sun, 20 Dec 2026 23:30:32 GMT"
+      "etag": "W/\"6b286c21-a48\"",
+      "last_modified": "Mon, 21 Dec 2026 00:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sun, 20 Dec 2026 17:18:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 20 Dec 2026 23:27:44 GMT"
+      "last_modified": "Mon, 21 Dec 2026 00:01:28 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
@@ -6196,5 +6251,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-20T23:31:12.055731+00:00"
+  "updated_utc": "2026-12-21T00:01:49.412088+00:00"
 }
