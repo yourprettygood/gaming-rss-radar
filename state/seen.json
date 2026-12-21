@@ -1,5 +1,11 @@
 {
   "seen": {
+    "d4cec1a4c26837fae61b": "2026-12-21T10:30:47+00:00",
+    "133e8b3ec00334cc4e4e": "2026-12-21T10:28:20+00:00",
+    "ab652ae1c5997ca7e86d": "2026-12-21T10:26:52+00:00",
+    "5f5bfc9b05530abdbdd7": "2026-12-21T10:18:30+00:00",
+    "440817c7a3c0b1206080": "2026-12-21T10:14:08+00:00",
+    "775543c2211471f79013": "2026-12-21T10:10:40+00:00",
     "70f1c7848959f6dd383f": "2026-12-21T09:29:10+00:00",
     "af3dc915d92c64d6a6b0": "2026-12-21T09:20:29+00:00",
     "41b9a57a9353b6f5ea0b": "2026-12-21T08:33:47+00:00",
@@ -4247,6 +4253,30 @@
       "sent_utc": "2026-12-21T00:01:48.885448+00:00",
       "url": "https://www.dsogaming.com/news/killzone-2-finally-gets-an-optimized-pc-port-with-4k-uncapped-fps-and-keyboard-mouse-support/",
       "tier": "RED"
+    },
+    {
+      "topic": "destiny-rising-shut-down-netease",
+      "summary": "NetEase shuts down mobile shooter Destiny Rising",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-21T10:31:40.687121+00:00",
+      "url": "https://insider-gaming.com/destiny-rising-being-shut-down-2027/",
+      "tier": "RED"
+    },
+    {
+      "topic": "lance-henriksen-passes-away",
+      "summary": "Legendary actor Lance Henriksen passes away at 86",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-21T10:31:40.687121+00:00",
+      "url": "https://insider-gaming.com/call-of-duty-detroit-actor-lance-henriksen-dies-at-age-86/",
+      "tier": "RED"
+    },
+    {
+      "topic": "soul-calibur-30th-anniversary-tease",
+      "summary": "Soul Calibur 30th anniversary tease sparks revival hopes",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-21T10:31:40.687121+00:00",
+      "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4258,24 +4288,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "12",
-        "6",
-        "code",
-        "elder",
-        "faster",
-        "graphics",
-        "intel",
-        "line",
-        "makes",
-        "of",
-        "on",
-        "scrolls"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-19T10:12:38+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -5563,9 +5575,184 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-21T09:20:29+00:00"
+    },
+    {
+      "tokens": [
+        "dev",
+        "indie",
+        "interactive",
+        "is",
+        "label",
+        "latest",
+        "not",
+        "or",
+        "publishing",
+        "ready",
+        "spinoff",
+        "starting"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-21T10:10:40+00:00"
+    },
+    {
+      "tokens": [
+        "86",
+        "actor",
+        "age",
+        "at",
+        "call",
+        "detroit",
+        "dies",
+        "duty",
+        "henriksen",
+        "lance",
+        "of"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-21T10:14:08+00:00"
+    },
+    {
+      "tokens": [
+        "30th",
+        "anniversary",
+        "as",
+        "calibur",
+        "die",
+        "erupt",
+        "fans",
+        "hopes",
+        "in",
+        "legend",
+        "message",
+        "never"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-21T10:18:30+00:00"
+    },
+    {
+      "tokens": [
+        "55",
+        "6",
+        "gta",
+        "of",
+        "players",
+        "still",
+        "takes",
+        "time",
+        "up",
+        "weeks"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-21T10:26:52+00:00"
+    },
+    {
+      "tokens": [
+        "be",
+        "destiny",
+        "down",
+        "in",
+        "months",
+        "rising",
+        "shut",
+        "two"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-21T10:28:20+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "a30x",
+        "core",
+        "count",
+        "double",
+        "gpu",
+        "modder",
+        "nearly",
+        "nvidia",
+        "pi",
+        "pico",
+        "raspberry"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-21T10:30:47+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "destiny-rising-shut-down-netease",
+      "title": "Мобильный шутер Destiny: Rising закрывают всего через полтора года после релиза",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/destiny-rising-being-shut-down-2027/",
+      "summary": "NetEase объявила о закрытии мобильного шутера Destiny: Rising 21 февраля 2027 года. Регистрация новых пользователей и внутриигровые покупки были отключены уже 20 декабря. Игра вышла в августе 2025 года, получила номинацию на The Game Awards и преодолела отметку в миллион загрузок на iOS за первую неделю.",
+      "published_utc": "2026-12-21T10:31:40.687121+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: Insider Gaming"
+    },
+    {
+      "id": "lance-henriksen-passes-away",
+      "title": "Ушел из жизни Лэнс Хенриксен — генерал Шепард из MW2 и Карл из Detroit: Become Human",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/call-of-duty-detroit-actor-lance-henriksen-dies-at-age-86/",
+      "summary": "Легендарный актер Лэнс Хенриксен скончался 17 декабря 2026 года в возрасте 86 лет, о чем сообщила его семья. За свою 60-тную карьеру он подарил голос и внешность культовым персонажам видеоигр: генералу Шепарду в Modern Warfare 2, Карлу в Detroit: Become Human, адмиралу Хакетту в Mass Effect и Томасу Макрадеру в Gun.",
+      "published_utc": "2026-12-21T10:31:40.687121+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Insider Gaming, Unboxholics, Nacionale)"
+    },
+    {
+      "id": "soul-calibur-30th-anniversary-tease",
+      "title": "Bandai Namco тизерит 30-летие Soul Calibur, взбудоражив фанатов надеждами на возрождение",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
+      "summary": "Официальный аккаунт Soul Calibur отметил 30-летие релиза Soul Blade в Японии праздничным роликом с Мицуруги и новым юбилейным логотипом под слоганом «Легенда никогда не умирает». Анонса новой игры не последовало, но пост спровоцировал волну обсуждений среди фанатов и киберспортсменов, включая Джастина Вонга и Каян.",
+      "published_utc": "2026-12-21T10:31:40.687121+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "d4cec1a4c26837fae61b",
+      "title": "Modder uses $5 Raspberry Pi Pico to nearly double NVIDIA A30X GPU core count",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/modder-uses-5-raspberry-pi-pico-to-nearly-double-nvidia-a30x-gpu-core-count",
+      "summary": "Modders enable more disabled hardware on NVIDIA Ampere GPUs GPU repair specialist Greg Sky has demonstrated a modification that enables around 50 additional Streaming Multiprocessors (SMs) on the NVIDIA A30X...\nKeep on reading: Modder uses $5 Raspberry Pi Pico to nearly double NVIDIA A30X GPU core count",
+      "published_utc": "2026-12-21T10:30:47+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "ab652ae1c5997ca7e86d",
+      "title": "Report: GTA 6 Still Takes Up 55% of Players’ Gaming Time Weeks After Launch",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/gta-6-takes-55-of-players-gaming-time",
+      "summary": "It’s been several weeks since Grand Theft Auto 6 came out, but players are still spending most of their gaming time in Vice City.\nEven though other games have released new updates to bring players back, many are still choosing to spend their time with playing GTA 6.\nA new study from gaming research firm Open World found that GTA 6 still takes up 55% of players’ total gaming time, even three weeks after launch. The st",
+      "published_utc": "2026-12-21T10:26:52+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "775543c2211471f79013",
+      "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
+      "summary": "Void Interactive has formed a new publishing label, expanding beyond its self-published tactical FPS Ready or Not to publish games developed by external studios, including original IP.\nRead more",
+      "published_utc": "2026-12-21T10:10:40+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "70f1c7848959f6dd383f",
       "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
@@ -6078,19 +6265,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "gta-6-ps5-pro-120-fps-frame-generation-mod",
-      "title": "Моддеры разогнали GTA VI до 120 FPS на PS5 Pro с помощью генерации кадров",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gta-vi-gets-up-to-120-fps-on-ps5-pro-with-open-source-frame-generation-mod",
-      "summary": "Разработчики Sword и bsk193 выпустили бесплатный мод FGNG 1.0 для GTA VI (версия 01.002.001) на взломанных PS5 и PS5 Pro, использующий AMD FSR 3.1 и собственную генерацию MOTION на основе векторов движения игры. Мод позволяет поднять кадровую частоту с 30 до 60 FPS на базовой PS5 и с 40 до 120 FPS на PS5 Pro, а отдельная сборка с Lossless Scaling LSFG 4.0 выдаёт 102–114 FPS с PSSR. При этом Rockstar официально целит ",
-      "published_utc": "2026-12-20T10:02:30.386065+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: VideoCardz"
     }
   ],
   "feed_cache": {
@@ -6106,37 +6280,37 @@
       "last_modified": "Fri, 18 Dec 2026 19:32:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 09:58:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 10:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cfce20375d8e993efb90e7c7826b18b1\"",
       "last_modified": "Mon, 21 Dec 2026 05:20:23 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"701bf7b0a07a22d11da2250870276dec\"",
-      "last_modified": "Sun, 20 Dec 2026 21:56:28 GMT"
+      "etag": "W/\"a6a65607e7e108be94d187a73f79053b\"",
+      "last_modified": "Mon, 21 Dec 2026 10:28:21 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"73cf221c8bd3a1a2bca73652d3880ad0\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b28f8c1-a48\"",
-      "last_modified": "Mon, 21 Dec 2026 10:00:33 GMT"
+      "etag": "W/\"6b28ffc9-a47\"",
+      "last_modified": "Mon, 21 Dec 2026 10:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Mon, 21 Dec 2026 09:29:10 GMT"
+      "last_modified": "Mon, 21 Dec 2026 10:18:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 10:01:09 GMT"
+      "last_modified": "Mon, 21 Dec 2026 10:30:59 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"637ffb7bd01deab911b819b2e1ddd958\"",
       "last_modified": "Sun, 20 Dec 2026 17:44:18 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
-      "last_modified": "Mon, 21 Dec 2026 08:12:40 GMT"
+      "last_modified": "Mon, 21 Dec 2026 10:10:40 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-20T19:01:00.691311+00:00",
-  "updated_utc": "2026-12-21T10:01:32.040564+00:00"
+  "updated_utc": "2026-12-21T10:31:41.169271+00:00"
 }
