@@ -1,5 +1,6 @@
 {
   "seen": {
+    "64ff2dc205a827566f54": "2026-12-22T14:37:40+00:00",
     "514a1747e340177ba300": "2026-12-22T14:27:06+00:00",
     "fa4652a40d03d694d2a8": "2026-12-22T14:26:50+00:00",
     "dcb6c24214581a8f587c": "2026-12-22T14:19:37.378000+00:00",
@@ -4497,34 +4498,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "base",
-        "clock",
-        "drops",
-        "intel",
-        "lake",
-        "nova",
-        "overclocking",
-        "soc",
-        "support"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-20T14:32:14+00:00"
-    },
-    {
-      "tokens": [
-        "brings",
-        "destruction",
-        "mod",
-        "object",
-        "procedural",
-        "skyrim",
-        "true"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-20T14:34:39+00:00"
-    },
-    {
-      "tokens": [
         "at",
         "bc",
         "extremesland",
@@ -8067,7 +8040,7 @@
       "last_modified": "Tue, 22 Dec 2026 10:22:02 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 14:28:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 14:38:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"9b380d4b7eb84d6eb4ed51715bfae22f\"",
@@ -8081,14 +8054,14 @@
       "etag": "W/\"79d218f216d735836ce2c1d0e42a6fcd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a8988-aed\"",
-      "last_modified": "Tue, 22 Dec 2026 14:30:32 GMT"
+      "etag": "W/\"6b2a8ab4-aed\"",
+      "last_modified": "Tue, 22 Dec 2026 14:35:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Tue, 22 Dec 2026 14:26:50 GMT"
+      "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 14:28:04 GMT"
+      "last_modified": "Tue, 22 Dec 2026 14:35:16 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8099,5 +8072,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T14:31:40.055996+00:00"
+  "updated_utc": "2026-12-22T14:39:57.721568+00:00"
 }
