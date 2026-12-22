@@ -1,6 +1,7 @@
 {
   "seen": {
     "e344a4360962d6bf589c": "2026-12-22T00:00:00+00:00",
+    "4a6d1c149cc088ea4b23": "2026-12-21T23:39:09+00:00",
     "b5ce75f1967ba452cf1e": "2026-12-21T22:55:29+00:00",
     "3a8a86cf5b3052ac063b": "2026-12-21T22:47:03.691000+00:00",
     "6e7e744b2ee5fae883cf": "2026-12-21T22:25:49.126000+00:00",
@@ -4301,6 +4302,14 @@
       "sent_utc": "2026-12-21T18:31:38.825667+00:00",
       "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
       "tier": "HOT"
+    },
+    {
+      "topic": "star-wars-kotor-remake-rewritten-from-scratch",
+      "summary": "KOTOR Remake script rewritten entirely for voiced protagonist",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-22T00:01:18.192188+00:00",
+      "url": "https://insider-gaming.com/star-wars-kotor-remake-rewritten/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -6299,9 +6308,33 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-22T00:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "kotor",
+        "rewritten",
+        "scratch",
+        "star",
+        "wars"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-21T23:39:09+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "star-wars-kotor-remake-rewritten-from-scratch",
+      "title": "Сценарий ремейка Star Wars: KOTOR переписали с нуля из-за озвучки",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/star-wars-kotor-remake-rewritten/",
+      "summary": "Разработчики из Saber Interactive полностью переписали сценарий ремейка Star Wars: Knights of the Old Republic из-за внедрения полностью озвученных главных героев, кинематографичных диалогов и новой системы повествования. Главные роли озвучивают Бен Старр и Алекс Уилтон Риган. По словам директора Уроша Баньешевича, сюжет не пойдет в неожиданном или чуждом для фанатов направлении — персонажи останутся прежними, но час",
+      "published_utc": "2026-12-22T00:01:18.192188+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Insider Gaming: KotOR remake script rewritten from scratch for voiced protagonist by Saber Interactive."
+    },
     {
       "id": "e344a4360962d6bf589c",
       "title": "Review: Silver Palace (PS5) - Sherlock Holmes Goes Gacha in This Surprisingly Good RPG",
@@ -7316,28 +7349,28 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 23:26:00 GMT"
+      "last_modified": "Mon, 21 Dec 2026 23:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"e361ba83b694d7019fad9160fd0bd4c8\"",
       "last_modified": "Mon, 21 Dec 2026 19:32:39 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"6ec690404eb7ac476bb468dd4cecf684\"",
-      "last_modified": "Mon, 21 Dec 2026 21:55:26 GMT"
+      "etag": "W/\"a40340291a287b136fac3e60b6140b5e\"",
+      "last_modified": "Mon, 21 Dec 2026 23:39:10 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b29b699-acf\"",
-      "last_modified": "Mon, 21 Dec 2026 23:30:33 GMT"
+      "etag": "W/\"6b29bda2-acf\"",
+      "last_modified": "Tue, 22 Dec 2026 00:00:34 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 21 Dec 2026 23:30:03 GMT"
+      "last_modified": "Tue, 22 Dec 2026 00:01:06 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7348,5 +7381,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-21T23:31:24.816894+00:00"
+  "updated_utc": "2026-12-22T00:01:18.631794+00:00"
 }
