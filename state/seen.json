@@ -1,6 +1,10 @@
 {
   "seen": {
+    "536132aa00e12b03a29c": "2026-12-22T11:09:21+00:00",
+    "e1cd75e7a9c2feabb336": "2026-12-22T11:07:10+00:00",
     "a11e16c653edabc59e54": "2026-12-22T11:00:00+00:00",
+    "6addb50a75140bdf54d4": "2026-12-22T11:00:00+00:00",
+    "becf15ec7c7cc6c1cc76": "2026-12-22T11:00:00+00:00",
     "4a059c864c8366d6f7df": "2026-12-22T10:48:29+00:00",
     "feb4e37d1fd0e777d566": "2026-12-22T10:47:05+00:00",
     "9d6182e21aeae85a0f16": "2026-12-22T10:30:00+00:00",
@@ -4368,6 +4372,14 @@
       "sent_utc": "2026-12-22T11:01:47.906278+00:00",
       "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
       "tier": "RED"
+    },
+    {
+      "topic": "riot-games-forces-dplus-kia-lck-slot-sale",
+      "summary": "Riot Games forces sale of Dplus KIA LCK slot",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-22T11:31:36.660473+00:00",
+      "url": "https://insider-gaming.com/dplus-kia-lck-slot-sale-missed-wages/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4379,24 +4391,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "120hz",
-        "34",
-        "899",
-        "business",
-        "costs",
-        "hp",
-        "inch",
-        "monitor",
-        "oled",
-        "qd",
-        "rate",
-        "refresh"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-20T11:25:55+00:00"
-    },
     {
       "tokens": [
         "boss",
@@ -6580,9 +6574,95 @@
       ],
       "source": "GamesIndustry.biz",
       "first_seen_utc": "2026-12-22T11:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "aaron",
+        "of",
+        "top",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-22T11:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "be",
+        "collection",
+        "coolest",
+        "merch",
+        "might",
+        "museum",
+        "yet",
+        "zelda"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-22T11:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "despite",
+        "epic",
+        "fortnite",
+        "gen",
+        "in",
+        "is",
+        "itself",
+        "on",
+        "prohibits",
+        "re",
+        "reading"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-22T11:07:10+00:00"
+    },
+    {
+      "tokens": [
+        "amid",
+        "dplus",
+        "kia",
+        "lck",
+        "lead",
+        "of",
+        "riot",
+        "sale",
+        "slot",
+        "to",
+        "unpaid",
+        "wages"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T11:09:21+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "riot-games-forces-dplus-kia-lck-slot-sale",
+      "title": "Riot Games принудительно продает слот Dplus KIA в LCK из-за долгов по зарплате",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/dplus-kia-lck-slot-sale-missed-wages/",
+      "summary": "Riot Games берет под контроль продажу слота Dplus KIA в LCK после того, как материнская компания AD-ESPORTS неоднократно нарушила условия Team Participation Agreement (TPA) из-за невыплаты зарплат игрокам и тренерам. Несмотря на попытки организации решить финансовые проблемы через продажу доли, сроки были сорваны, и теперь LCK лично займется поиском покупателя, чтобы погасить долги перед составом 2027 года и сохранит",
+      "published_utc": "2026-12-22T11:31:36.660473+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Sheep Esports, Inven Global, Insider Gaming)"
+    },
+    {
+      "id": "e1cd75e7a9c2feabb336",
+      "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
+      "summary": "Epic Games might be all-in on supporting generative AI tools and language models, but it doesn't want them trained on games it publishes. The company has released new terms of service agreements for games like Fortnite and Fall Guys , and others, prohibiting the training of LLMs on them.\nRead more",
+      "published_utc": "2026-12-22T11:07:10+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "gta-6-spoiler-interview-rockstar-boss-ending",
       "title": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
@@ -6602,6 +6682,30 @@
       "source": "GamesIndustry.biz",
       "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
       "summary": "NetEase's live-service mobile spin-off Destiny: Rising will \"cease operations\" on February 21, 2027.\nRead more",
+      "published_utc": "2026-12-22T11:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "6addb50a75140bdf54d4",
+      "title": "Game of the Year: Aaron's Top 5 PS5 Games of 2026",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-aarons-top-5-ps5-games-of-2026",
+      "summary": "Lovin' Leonida.\nOur individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of video producer Aaron Bayne .\n5. Escape the Backrooms\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-22T11:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "becf15ec7c7cc6c1cc76",
+      "title": "The Nintendo Museum's New Zelda Merch Might Be Its Coolest Collection Yet",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/the-nintendo-museums-new-zelda-merch-might-be-its-coolest-collection-yet",
+      "summary": "Rupees at the ready.\nAside from being able to see the company's rich history and play with some novelty games along the way, one of the Nintendo Museum's biggest selling points is its shop. From obscure Virtual Boy-branded items to giant Wiimote plushies, we long for most of the exclusive merchandise the museum has to offer. And as of today, that longing has only gotten stronger.\nNintendo shared on its museum socials",
       "published_utc": "2026-12-22T11:00:00+00:00",
       "tier": "T2",
       "is_alert": false,
@@ -7496,54 +7600,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (DSOGaming, GameGPU)"
-    },
-    {
-      "id": "cliff-bleszinski-ai-dev-industry-secret",
-      "title": "Клифф Блезински: почти все разработчики тайно используют ИИ",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/",
-      "summary": "Создатель Gears of War заявил, что большинство знакомых ему девелоперов используют ИИ в работе, но скрывают это из-за страха перед «клеймом». Блезински отметил, что индустрия стала «бинарной»: даже минимальное использование ИИ, как в случае с Expedition 33, приводит к травле и лишению наград. По его мнению, вместо запретов нужно обсуждать полезные аспекты ИИ, например, оптимизацию кода или создание звуков.",
-      "published_utc": "2026-12-21T11:31:34.914528+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "1047-games-abandons-live-service-model",
-      "title": "Авторы Splitgate уходят от live-service к дешевым инди-играм",
-      "source": "GamesIndustry.biz",
-      "url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
-      "summary": "Студия 1047 Games сократила штат с 90 до 25 человек и официально отказалась от разработки live-service шутеров. Теперь команда сфокусируется на небольших проектах с ценой до $10, которые не требуют серверов и покупки миллионами игроков. Сооснователи Иэн Пру и Николас Багамиан признали ошибки в развитии Splitgate и Empulse, назвав увольнения самой тяжелой частью трансформации.",
-      "published_utc": "2026-12-21T11:31:34.914528+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "7dcff27269026b790900",
-      "title": "Palworld Update 1.106.792 Rolls Out on December 21 With Bug Fixes",
-      "source": "MP1st",
-      "url": "https://mp1st.com/title-updates-and-patches/palworld-update-1-106-792-rolls-out-december-21",
-      "summary": "Pocketpair has rolled out Palworld version v1.1.1 on December 21. Console players will see the update listed as update 1.106.792.\nThis is a bug-fix hotfix following last week’s Side by Side update. According to the patch notes, the latest update addresses four specific issues.\nRead on to find out what the update brings.\nRELATED\nReport: GTA 6 Still Takes Up 55% of Players' Gaming Time Weeks After Launch\nIt's been seve",
-      "published_utc": "2026-12-21T11:09:35+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "ae6e811694e628c78560",
-      "title": "When Does Wuthering Waves 4.0 Come Out? Release Date & Times, Explained",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/wuthering-waves-4-update-release-date-time/",
-      "summary": "Wuthering Waves 4.0 is almost here, but when does it release, and what time can you start downloading and experiencing it?",
-      "published_utc": "2026-12-21T11:03:35+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7559,28 +7615,28 @@
       "last_modified": "Tue, 22 Dec 2026 10:22:02 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 10:58:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 11:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"88964bbfdc02cee6a7de4c0d478cbfd9\"",
       "last_modified": "Tue, 22 Dec 2026 05:53:29 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"11ed1945240cfb1fbba075a74c33631d\"",
-      "last_modified": "Tue, 22 Dec 2026 09:07:48 GMT"
+      "etag": "W/\"7151df34881d6b4e1eb51caf7e5a16e4\"",
+      "last_modified": "Tue, 22 Dec 2026 11:09:22 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a5850-ac7\"",
-      "last_modified": "Tue, 22 Dec 2026 11:00:32 GMT"
+      "etag": "W/\"6b2a5f58-ac7\"",
+      "last_modified": "Tue, 22 Dec 2026 11:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Tue, 22 Dec 2026 09:55:40 GMT"
+      "last_modified": "Tue, 22 Dec 2026 11:07:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 11:01:04 GMT"
+      "last_modified": "Tue, 22 Dec 2026 11:25:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7591,5 +7647,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T11:01:48.372977+00:00"
+  "updated_utc": "2026-12-22T11:31:37.007854+00:00"
 }
