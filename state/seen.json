@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4cc0e118833f5736b43b": "2026-12-22T03:30:00+00:00",
     "e2faf4442fb63f248f47": "2026-12-22T01:45:00+00:00",
     "783b0cbc1025be25d0d5": "2026-12-22T01:30:00+00:00",
     "074eef51663db64cf2d5": "2026-12-22T00:55:00+00:00",
@@ -4306,6 +4307,14 @@
       "sent_utc": "2026-12-22T00:01:18.192188+00:00",
       "url": "https://insider-gaming.com/star-wars-kotor-remake-rewritten/",
       "tier": "HOT"
+    },
+    {
+      "topic": "gta-6-biggest-video-game-launch-us-history-circana",
+      "summary": "GTA 6 sets record for biggest US game launch",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-22T04:02:03.157018+00:00",
+      "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns-us",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -6329,9 +6338,40 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-22T01:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "bananza",
+        "biggest",
+        "debuts",
+        "delivers",
+        "dk",
+        "gta",
+        "history",
+        "in",
+        "returns",
+        "second",
+        "us"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-22T03:30:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-biggest-video-game-launch-us-history-circana",
+      "title": "GTA 6 — крупнейший запуск в истории США. Рекорды ноября 2026",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns-us",
+      "summary": "По данным аналитика Circana Мэта Пискателлы, GTA 6 официально показала самый успешный старт продаж в истории США. Второе место занял ремейк Zelda: Ocarina of Time для Switch 2, ставший самой продаваемой игрой консоли за всё время. Switch 2 продолжает доминировать: продажи консоли на 19% опережают темпы оригинальной Switch спустя 18 месяцев после релиза.",
+      "published_utc": "2026-12-22T04:02:03.157018+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Circana, VGC, ScreenRant, Inven Global)"
+    },
     {
       "id": "e2faf4442fb63f248f47",
       "title": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
@@ -6565,18 +6605,6 @@
       "summary": "Two-versus-two tag-team fighting game Saturday AM: Battle Manga will launch for PlayStation 5 and PC …\nSource",
       "published_utc": "2026-12-21T19:30:08+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "ca29e1107b1e9f8fb773",
-      "title": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
-      "summary": "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update , the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future.\nRead more",
-      "published_utc": "2026-12-21T19:00:20+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7358,7 +7386,7 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 03:30:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 03:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"e361ba83b694d7019fad9160fd0bd4c8\"",
@@ -7372,14 +7400,14 @@
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b29eed8-ad0\"",
-      "last_modified": "Tue, 22 Dec 2026 03:30:32 GMT"
+      "etag": "W/\"6b29f5e1-ad0\"",
+      "last_modified": "Tue, 22 Dec 2026 04:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 03:30:54 GMT"
+      "last_modified": "Tue, 22 Dec 2026 03:57:01 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7390,5 +7418,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T03:30:56.856398+00:00"
+  "updated_utc": "2026-12-22T04:02:03.690500+00:00"
 }
