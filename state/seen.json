@@ -1,5 +1,9 @@
 {
   "seen": {
+    "7f356c181e0007411f16": "2026-12-22T17:13:33+00:00",
+    "82730e86f1d66d8a05ca": "2026-12-22T17:11:47+00:00",
+    "08d4cabd5fe63b3de92b": "2026-12-22T17:05:41.888000+00:00",
+    "27b6ed1b74e7bdf688c6": "2026-12-22T17:01:20+00:00",
     "a287555cb757fab7f780": "2026-12-22T17:00:47+00:00",
     "414681fe8c7ba4e3cba9": "2026-12-22T17:00:00+00:00",
     "462c39a412ed317e8f24": "2026-12-22T16:48:23+00:00",
@@ -4500,6 +4504,14 @@
       "sent_utc": "2026-12-22T15:31:47.541997+00:00",
       "url": "https://www.youtube.com/watch?v=kXroXrxKtLY",
       "tier": "RED"
+    },
+    {
+      "topic": "castlevania-artist-ayami-kojima-koji-igarashi-bloodstained",
+      "summary": "Ayami Kojima reunites with Koji Igarashi for Bloodstained art",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-22T17:31:47.486987+00:00",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5bjxzmyfs2b",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4511,40 +4523,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "10",
-        "as",
-        "in",
-        "just",
-        "of",
-        "older",
-        "percent",
-        "players",
-        "playtime",
-        "stick",
-        "to",
-        "went"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-20T17:18:10+00:00"
-    },
-    {
-      "tokens": [
-        "addresses",
-        "free",
-        "gpu",
-        "issue",
-        "laptop",
-        "nvidia",
-        "old",
-        "throttling",
-        "tool",
-        "years"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-20T17:30:39+00:00"
-    },
     {
       "tokens": [
         "championship",
@@ -7054,9 +7032,128 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-22T17:00:47+00:00"
+    },
+    {
+      "tokens": [
+        "15",
+        "5060",
+        "65w",
+        "an",
+        "enough",
+        "is",
+        "lenovo",
+        "loq",
+        "rtx",
+        "test"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-22T17:01:20+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "art",
+        "artist",
+        "ayami",
+        "bloodstained",
+        "castlevania",
+        "com",
+        "engagement",
+        "exclusive",
+        "gameinformer",
+        "igarashi",
+        "is"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-22T17:05:41.888000+00:00"
+    },
+    {
+      "tokens": [
+        "admit",
+        "afraid",
+        "ai",
+        "but",
+        "claims",
+        "creator",
+        "developers",
+        "gears",
+        "it",
+        "most",
+        "of",
+        "secretly"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-22T17:11:47+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "5",
+        "alpha",
+        "arrives",
+        "citizen",
+        "host",
+        "of",
+        "star"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-22T17:13:33+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "castlevania-artist-ayami-kojima-koji-igarashi-bloodstained",
+      "title": "Легендарный дуэт воссоединяется: Аями Кодзима рисует для Bloodstained: The Scarlet Engagement",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5bjxzmyfs2b",
+      "summary": "Художница серии Castlevania Аями Кодзима официально возвращается к работе с Кодзи Игараси. Она займется созданием артов для новой игры Bloodstained: The Scarlet Engagement. Эксклюзивный анонс был опубликован Game Informer 22 декабря 2026 года.",
+      "published_utc": "2026-12-22T17:31:47.486987+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 343,
+        "reposts": 160,
+        "replies": 5
+      },
+      "verification_ru": "✅ Подтверждено (Game Informer)"
+    },
+    {
+      "id": "7f356c181e0007411f16",
+      "title": "Star Citizen Alpha 5.0 Arrives With a Host of New Features",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/star-citizen-alpha-5-0-arrives-with-a-host-of-new-features/",
+      "summary": "Cloud Imperium Games has released Star Citizen 5.0. According to the team, this is a major update for the game as it adds a new planet, new tech, fresh missions, new ships, and the first vehicles that let players craft gear. So, let’s dive in. The biggest new feature of Alpha 5.0 is Nyx I. … Continue reading Star Citizen Alpha 5.0 Arrives With a Host of New Features →",
+      "published_utc": "2026-12-22T17:13:33+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "82730e86f1d66d8a05ca",
+      "title": "Gears of War Creator Claims Most Game Developers Secretly Use AI But Are Afraid to Admit It",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/gears-of-war-creator-claims-game-developers-use-ai",
+      "summary": "Artificial Intelligence has become one of the most controversial topics in gaming in recent times, with several studios facing backlash after admitting to using generative AI during development.\nHowever, according to Gears of War creator Cliff Bleszinski, many more developers could already be using the technology without openly talking about it.\nIn fact, he believes the vast majority of developers he knows are using ",
+      "published_utc": "2026-12-22T17:11:47+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "27b6ed1b74e7bdf688c6",
+      "title": "Is 65W Enough for an RTX 5060? Lenovo LOQ 15 Gaming Test",
+      "source": "YouTube: The Game Awards",
+      "url": "https://www.youtube.com/watch?v=fd4WQv9vOuI",
+      "summary": "Lenovo capped the RTX 5060 at 65W in this budget gaming laptop, so I tested five games at 1080p on the 2026 Lenovo LOQ 15 with frame generation turned off. Resident Evil Requiem surprised me. It stayed close to the 120 FPS cap on High without DLSS.\nMy LOQ Essential 15IRX11 pairs an Intel Core i7-13650HX with the 8GB RTX 5060 Laptop GPU. It came with 16GB of DDR5, a 512GB SSD and a 15.6-inch 144Hz IPS display. I also ",
+      "published_utc": "2026-12-22T17:01:20+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "a287555cb757fab7f780",
       "title": "Qualcomm releases Adreno 2026.12.1 GPU drivers for Snapdragon X and X2",
@@ -7969,80 +8066,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "wolverine-ps5-shirtless-logan-update",
-      "title": "В Marvel's Wolverine на PS5 добавили костюм Логана без рубашки",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/wolverine-ps5-adds-a-shirtless-logan-for-thirsty-players",
-      "summary": "Разработчики из Insomniac Games выпустили бесплатное обновление для Marvel's Wolverine на PS5, добавив два новых варианта культового Желтого костюма. Помимо модели без рукавов, игрокам стал доступен полностью обнаженный по торсу вариант Логана с волосатой грудью.",
-      "published_utc": "2026-12-21T17:31:09.788342+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Факты подтверждены текстом Push Square: два новых варианта костюма доступны бесплатно."
-    },
-    {
-      "id": "4c157199b897d1d9bed8",
-      "title": "Legendary LPL Support Ming Returns to Pro Play",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/legendary-lpl-support-ming-returns-to-lol-esports/",
-      "summary": "After a two year break, Ming has returned to LoL esports and the LPL with Weibo Gaming, reuniting with GALA and Xiaohu",
-      "published_utc": "2026-12-21T17:22:35+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "modder-releases-noexcuse-fsr4-frame-gen-mod",
-      "title": "Modder brings 6x FSR 4 ML-based Multi Frame Generation to three Radeon generations before AMD does, calls it “NoExcuse”",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/modder-brings-6x-fsr-4-ml-based-multi-frame-generation-to-three-radeon-generations-before-amd-does-calls-it-noexcuse",
-      "summary": "Now AMD really has no excuse\nFSR 4 Multi Frame Generation works on RDNA 2, RDNA 3 and RDNA 4\nA student developer has released a mod called NoExcuse, which brings Multi Frame Generation to three generations of AMD Radeon graphics cards. We have seen other mods enable this functionality on Radeon GPUs before, but this one uses AMD’s latest ML-based FSR Frame G",
-      "published_utc": "2026-12-21T17:01:53.786103+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (VideoCardz, Wccftech)"
-    },
-    {
-      "id": "digital-foundry-ps3-disc-failure-warning",
-      "title": "DF Direct Weekly #295: Hands-On With Clutch, Sony In No Rush For PS6, PS3 Discs Starting To Fail?",
-      "source": "YouTube: Digital Foundry",
-      "url": "https://www.youtube.com/watch?v=lW3RD_4COw8",
-      "summary": "Tom returns to the DF Direct panel to tell us about his hands-on experiences with Maverick Games' Clutch before the discussion moves on to Sony's latest investor disclosures, revealing that there'll likely be a bit of a wait until PS6 arrives. The mysterious case of the RTX 3070 Ti's return leaves us with mixed feelings, as does the odd timing of Sony's PS5",
-      "published_utc": "2026-12-21T17:01:53.786103+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "nvidia-relaunching-rtx-3070-ti",
-      "title": "Nvidia Officially Relaunching a 5-Year-Old Graphics Card",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/nvidia-officially-relaunching-a-5-year-old-graphics-card/",
-      "summary": "Nvidia is bringing back the GeForce RTX 3070 Ti Gaming OC. The new name is GeForce RTX 3070 Ti GAMING OC 8G Rev. 2.0. The original was launched in 2021. The new version seems to have many similarities to the original.\nGeForce RTX 3070 Ti GAMING OC 8G Rev. 2.0 Could Be Coming Soon\nWhile there isn’t a confirmed date for the U.S. release of the GeForce RTX 3070",
-      "published_utc": "2026-12-21T17:01:53.786103+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "epic-games-ai-training-ban-defense",
-      "title": "Epic’s AI-Friendly CEO Defends Fortnite ‘AI Training Ban’",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/epics-ai-friendly-ceo-defends-fortnite-ai-training-ban/",
-      "summary": "P PLATFORMS PlayStation 5 Xbox Nintendo Switch Nintendo Switch 2 Android iOS PC\nG GENRES Action Shooter Adventure Fighting Role-Playing Games Battle Royale Strategy Sports Puzzle Idle Racing Simulation Fighting Horror Survival MOBA MMORPG Survival Card games\n[](https://facebook.com/100086037187658)\n[](https://x.com/InsiderGamingIG)\n[](https://youtube.com/@in",
-      "published_utc": "2026-12-21T17:01:53.786103+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8058,28 +8081,28 @@
       "last_modified": "Tue, 22 Dec 2026 16:00:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 16:58:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 17:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"f8557fd83507832d9e04fd4d802ac620\"",
       "last_modified": "Tue, 22 Dec 2026 14:58:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"f327451eba2f8cd404d828f725a79dda\"",
-      "last_modified": "Tue, 22 Dec 2026 16:48:25 GMT"
+      "etag": "W/\"22f1a5c1a6acf11bee0e708d84891d86\"",
+      "last_modified": "Tue, 22 Dec 2026 17:19:21 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"79d218f216d735836ce2c1d0e42a6fcd\""
+      "etag": "W/\"495430c8d89d35cd82c1527a47353486\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2aacb0-aee\"",
-      "last_modified": "Tue, 22 Dec 2026 17:00:32 GMT"
+      "etag": "W/\"6b2ab3b9-aee\"",
+      "last_modified": "Tue, 22 Dec 2026 17:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 17:01:12 GMT"
+      "last_modified": "Tue, 22 Dec 2026 17:30:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8090,5 +8113,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T17:01:14.948954+00:00"
+  "updated_utc": "2026-12-22T17:31:48.275150+00:00"
 }
