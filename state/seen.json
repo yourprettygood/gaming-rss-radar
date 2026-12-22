@@ -1,6 +1,8 @@
 {
   "seen": {
+    "d12f89766dd7241e53ea": "2026-12-22T20:26:42+00:00",
     "134fe8c2dacf87058370": "2026-12-22T20:02:18.882000+00:00",
+    "6205e030c4484cb8f81f": "2026-12-22T20:00:00+00:00",
     "60e57c06047beb23b22a": "2026-12-22T19:30:00+00:00",
     "7b6199f375d80900e753": "2026-12-22T19:23:54+00:00",
     "26f24dd49cca5bc684c4": "2026-12-22T18:45:00+00:00",
@@ -4553,6 +4555,14 @@
       "sent_utc": "2026-12-22T20:31:21.365023+00:00",
       "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n5btttoqyk2k",
       "tier": "RED"
+    },
+    {
+      "topic": "steamos-310-geforce-rtx-4060-support",
+      "summary": "SteamOS 3.10 runs games on RTX 4060 without extra drivers",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-22T20:37:11.317352+00:00",
+      "url": "https://videocardz.com/newz/steamos-3-10-now-runs-games-on-geforce-rtx-4060-without-additional-drivers",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -7316,9 +7326,49 @@
       ],
       "source": "Bluesky: Stephen Totilo",
       "first_seen_utc": "2026-12-22T20:02:18.882000+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "of",
+        "or",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-22T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "3",
+        "4060",
+        "additional",
+        "drivers",
+        "geforce",
+        "on",
+        "rtx",
+        "runs",
+        "steamos",
+        "without"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-22T20:26:42+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "steamos-310-geforce-rtx-4060-support",
+      "title": "SteamOS 3.10 запустил игры на видеокарте GeForce RTX 4060 без сторонних драйверов",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/steamos-3-10-now-runs-games-on-geforce-rtx-4060-without-additional-drivers",
+      "summary": "Энтузиаст с Reddit запустил SteamOS 3.10 Preview на системе с GeForce RTX 4060, используя встроенные драйверы Nouveau и Mesa NVK Vulkan. В игре THE FINALS видеокарта выдала 140–160 FPS (против 150–175 FPS на официальных драйверах NVIDIA), а общая производительность составила 70–90% от стандартных драйверов Linux. Также зафиксирована работа экспериментального DLSS в Cities: Skylines II, но возникли проблемы со сном и ",
+      "published_utc": "2026-12-22T20:37:11.317352+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: VideoCardz"
+    },
     {
       "id": "saber-ceo-kotor-remake-interview-gamefile",
       "title": "Глава Saber о ремейке KOTOR: «Хотел бы выпустить его завтра»",
@@ -7335,6 +7385,18 @@
         "replies": 1
       },
       "verification_ru": "🔎 Первоисточник: Game File (Stephen Totilo)"
+    },
+    {
+      "id": "6205e030c4484cb8f81f",
+      "title": "Game of the Year: Best PS5 Remake or Remaster of 2026",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-remake-or-remaster-of-2026",
+      "summary": "Not another one.\nAlongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 remake or remaster of 2026 .\nBronze Trophy: Dragon Quest 7 Reimagined\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-22T20:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "60e57c06047beb23b22a",
@@ -8301,7 +8363,7 @@
       "last_modified": "Tue, 22 Dec 2026 20:16:54 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 20:28:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 20:34:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"628af4f85b7a955482091400855edbcc\"",
@@ -8315,14 +8377,14 @@
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ad6e0-aec\"",
-      "last_modified": "Tue, 22 Dec 2026 20:00:32 GMT"
+      "etag": "W/\"6b2adf14-aed\"",
+      "last_modified": "Tue, 22 Dec 2026 20:35:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 20:31:11 GMT"
+      "last_modified": "Tue, 22 Dec 2026 20:36:33 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8333,5 +8395,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-22T20:31:21.901868+00:00"
+  "updated_utc": "2026-12-22T20:37:11.921796+00:00"
 }
