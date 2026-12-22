@@ -1,5 +1,7 @@
 {
   "seen": {
+    "4a17cb9e9d30ff6d12fb": "2026-12-22T08:11:40+00:00",
+    "77384f91b1f1bafc42b8": "2026-12-22T08:00:48+00:00",
     "d22f428f16c8cacfb7fb": "2026-12-22T08:00:37+00:00",
     "9f51ad973e8d8ed36aaa": "2026-12-22T06:30:00+00:00",
     "90f0176fd3d88bb2b413": "2026-12-22T05:52:41.538000+00:00",
@@ -4329,6 +4331,14 @@
       "sent_utc": "2026-12-22T08:01:20.342910+00:00",
       "url": "https://www.youtube.com/watch?v=vjX9xCTXrVE",
       "tier": "RED"
+    },
+    {
+      "topic": "asus-rog-oled-ces-2027-750hz",
+      "summary": "ASUS confirms five ROG OLED monitors for CES 2027",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-22T08:31:02.503303+00:00",
+      "url": "https://videocardz.com/newz/asus-confirms-five-rog-oled-gaming-monitors-for-ces-2027-up-to-750hz-and-1800-nits",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4340,24 +4350,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "16gb",
-        "247",
-        "9000",
-        "9060",
-        "by",
-        "hikes",
-        "japanese",
-        "just",
-        "price",
-        "prices",
-        "radeon",
-        "responds"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-20T08:07:55+00:00"
-    },
     {
       "tokens": [
         "champions",
@@ -6375,9 +6367,56 @@
       ],
       "source": "YouTube: Capcom USA",
       "first_seen_utc": "2026-12-22T08:00:37+00:00"
+    },
+    {
+      "tokens": [
+        "bundle",
+        "fortnite",
+        "holiday",
+        "how",
+        "in",
+        "items",
+        "kardashian",
+        "kim",
+        "price",
+        "skin",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T08:00:48+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "750hz",
+        "800",
+        "asus",
+        "ces",
+        "five",
+        "monitors",
+        "nits",
+        "oled",
+        "rog",
+        "to",
+        "up"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-22T08:11:40+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "asus-rog-oled-ces-2027-750hz",
+      "title": "ASUS анонсировала пять мониторов ROG OLED для CES 2027 с частотой до 750 Гц",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/asus-confirms-five-rog-oled-gaming-monitors-for-ces-2027-up-to-750hz-and-1800-nits",
+      "summary": "Компания ASUS официально подтвердила линейку из пяти OLED-мониторов ROG для CES 2027 с пиковой яркостью до 1800 нит. Флагманский 31.5-дюймовый ROG Swift OLED PG32UCDN получил режим 4K 360 Гц, а 26.5-дюймовый ROG Strix OLED XG27AQDNG Gen2 поддерживает разрешение HD на рекордной частоте 750 Гц.",
+      "published_utc": "2026-12-22T08:31:02.503303+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "pragmata-cupnoodles-pack-nintendo-switch-2",
       "title": "PRAGMATA - CUPNOODLES PACK",
@@ -6390,6 +6429,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (AUTOMATON, se7en.ws)"
+    },
+    {
+      "id": "77384f91b1f1bafc42b8",
+      "title": "How to Get the Holiday Kim K (Kim Kardashian) Skin in Fortnite—Bundle Items & Price",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/kim-kardashian-holiday-kim-k-skin-fortnite/",
+      "summary": "Kim Kardashian has returned to Fortnite with the Holiday Kim K skin bundle, which features 64 different style combinations and cosmetics.",
+      "published_utc": "2026-12-22T08:00:48+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "9f51ad973e8d8ed36aaa",
@@ -6435,30 +6486,6 @@
       "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
       "summary": "\"Stylish outfits are now being added\".\nIf you like Cup Noodles and also happen to be a fan of Capcom's new game Pragmata , this latest collab might be of interest.\nIt was actually announced back in September, and the third-party gaming giant has now released a first look at this rather unique crossover. It shows Hugh's android companion Diana dressed up as a giant cup of noodles! Hugh's suit also has Cup Noodle brand",
       "published_utc": "2026-12-22T01:45:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "783b0cbc1025be25d0d5",
-      "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0",
-      "summary": "Tagah is free to download until 27th December.\nFollowing a performance update on the Switch 2 last month, Avatar Legends: The Fighting Game has now lifted the lid on Patch 5.0 .\nThis will include the arrival of the character Tagah, who breaks free after 5,000 years. He will be \"free to download and keep\" between the 21st - 27th December 2026 , and comes with alternate colours and a new HUD. After this you'll have to ",
-      "published_utc": "2026-12-22T01:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "074eef51663db64cf2d5",
-      "title": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update",
-      "summary": "Switch 1 & 2 players can now adventure together.\nLast December, Larian Studios released a Switch 2 version of its critically acclaimed RPG Divinity: Original Sin 2 - Definitive Edition .\nNow, in a \"small\" but significant update this week, the team has added cross-generation multiplayer to the title. This works with Switch and Switch 2, and users playing between PlayStation 4 and PlayStation 5 can now also adventure t",
-      "published_utc": "2026-12-22T00:55:00+00:00",
       "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
@@ -7406,28 +7433,28 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 07:58:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 08:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"88964bbfdc02cee6a7de4c0d478cbfd9\"",
       "last_modified": "Tue, 22 Dec 2026 05:53:29 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"a40340291a287b136fac3e60b6140b5e\"",
-      "last_modified": "Mon, 21 Dec 2026 23:39:10 GMT"
+      "etag": "W/\"125afdb86d436094083d7f4dc33ecba1\"",
+      "last_modified": "Tue, 22 Dec 2026 08:25:08 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a2e21-ad0\"",
-      "last_modified": "Tue, 22 Dec 2026 08:00:33 GMT"
+      "etag": "W/\"6b2a3528-ad0\"",
+      "last_modified": "Tue, 22 Dec 2026 08:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 07:57:46 GMT"
+      "last_modified": "Tue, 22 Dec 2026 08:27:20 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7438,5 +7465,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T08:01:20.850652+00:00"
+  "updated_utc": "2026-12-22T08:31:03.038218+00:00"
 }
