@@ -1,6 +1,8 @@
 {
   "seen": {
+    "50bf0ab3bb5d7da3f5c0": "2026-12-22T21:16:17+00:00",
     "e2946382070dacce5908": "2026-12-22T21:00:43+00:00",
+    "6e431b9f115eef5d0c4c": "2026-12-22T21:00:34+00:00",
     "d12f89766dd7241e53ea": "2026-12-22T20:26:42+00:00",
     "134fe8c2dacf87058370": "2026-12-22T20:02:18.882000+00:00",
     "6205e030c4484cb8f81f": "2026-12-22T20:00:00+00:00",
@@ -4585,52 +4587,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "1",
-        "2",
-        "better",
-        "brings",
-        "galaxy",
-        "improved",
-        "mario",
-        "path",
-        "performances",
-        "person",
-        "super",
-        "tracing"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-20T21:02:55+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "blender",
-        "gentle",
-        "mates",
-        "phase",
-        "project",
-        "win"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-20T21:24:43+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "capture",
-        "felt",
-        "freeing",
-        "gaga",
-        "lady",
-        "motion",
-        "so",
-        "witcher"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-20T21:30:18+00:00"
-    },
-    {
-      "tokens": [
         "4",
         "director",
         "gaga",
@@ -7376,9 +7332,46 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-22T21:00:43+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "flags",
+        "reanimal",
+        "red"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-22T21:00:34+00:00"
+    },
+    {
+      "tokens": [
+        "ceo",
+        "changed",
+        "developers",
+        "explains",
+        "kotor",
+        "saber",
+        "star",
+        "wars",
+        "why"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T21:16:17+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "50bf0ab3bb5d7da3f5c0",
+      "title": "Saber CEO Explains Why Star Wars: KOTOR Remake Changed Developers",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/kotor-remake-why-development-changed-developers/",
+      "summary": "Saber Interactive CEO Matt Karch has explained why Star Wars: KOTOR Remake was pulled from Aspyr and handed to Mad Head Studios.",
+      "published_utc": "2026-12-22T21:16:17+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "star-wars-kotor-remake-xbox-game-pass-denied",
       "title": "Ремейк Star Wars: KOTOR не выйдет в Xbox Game Pass на релизе",
@@ -7391,6 +7384,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Подтверждено генеральным директором Saber Interactive Мэттом Карчем"
+    },
+    {
+      "id": "6e431b9f115eef5d0c4c",
+      "title": "REANIMAL: Red Flags – Launch Trailer – Nintendo Switch 2",
+      "source": "YouTube: Nintendo America",
+      "url": "https://www.youtube.com/watch?v=_pIeXLY1pTA",
+      "summary": "Play REANIMAL: Red Flags now on Nintendo Switch 2:\nThe second chapter in the three-part REANIMAL Expanded World DLC campaign is available now! Continue the journey of The Prisoner and The Soldier as they awaken all-new horrors within the walls of an old office building.\nVisit Nintendo.com for more info:\nFollow Nintendo of America",
+      "published_utc": "2026-12-22T21:00:34+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "steamos-310-geforce-rtx-4060-support",
@@ -8348,35 +8353,11 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "1670aec454603e7ca2c9",
-      "title": "Hottest GTA 6 Characters—Which GTA 6 Characters Are The Sexiest?",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/hottest-gta-6-characters-sexiest-characters/",
-      "summary": "As you might know, there are stacks of attractive folks in GTA 6. In this ranking, we'll break down the hottest GTA 6 characters.",
-      "published_utc": "2026-12-21T21:23:28+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "c27365b4abf379dcc227",
-      "title": "What is BOB RU in GTA 6? License Plate Bug, Explained",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/what-is-bob-ru-in-gta-6-license-plate-bug-explained/",
-      "summary": "What the hell is BOB RU in GTA 6 and why does it appear on almost every license plate imaginable? Find out here.",
-      "published_utc": "2026-12-21T21:08:24+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"5b8b7ccd6cce593cea0dcce727331ed3\""
+      "etag": "\"05ca5b97b3e88b89c298f40fa32dab86\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"e97993faaf197ca4b3e26a36c989ce2a\"",
@@ -8387,28 +8368,28 @@
       "last_modified": "Tue, 22 Dec 2026 20:16:54 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 20:58:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 21:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"628af4f85b7a955482091400855edbcc\"",
       "last_modified": "Tue, 22 Dec 2026 18:15:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"a2234a75c8e30c09357be00a369686f8\"",
-      "last_modified": "Tue, 22 Dec 2026 21:00:46 GMT"
+      "etag": "W/\"7562ee2fb94775c1eda4a97d6d872ad1\"",
+      "last_modified": "Tue, 22 Dec 2026 21:16:20 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ae4f0-aed\"",
-      "last_modified": "Tue, 22 Dec 2026 21:00:32 GMT"
+      "etag": "W/\"6b2aebf8-aed\"",
+      "last_modified": "Tue, 22 Dec 2026 21:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 21:01:05 GMT"
+      "last_modified": "Tue, 22 Dec 2026 21:31:13 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8419,5 +8400,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-22T21:01:17.720241+00:00"
+  "updated_utc": "2026-12-22T21:31:34.265479+00:00"
 }
