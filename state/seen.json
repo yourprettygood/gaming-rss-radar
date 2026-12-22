@@ -1,5 +1,8 @@
 {
   "seen": {
+    "c5dbbe356c8ff0bea34e": "2026-12-22T10:16:59+00:00",
+    "5d280ec9dd08612503d1": "2026-12-22T10:15:00+00:00",
+    "2c4d902505869af3b954": "2026-12-22T10:00:00+00:00",
     "4f37008a5e711294ef48": "2026-12-22T09:55:40+00:00",
     "7765b11101336290a126": "2026-12-22T09:46:04+00:00",
     "ab68b3709380718f41f2": "2026-12-22T09:06:49+00:00",
@@ -6468,9 +6471,90 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-22T09:55:40+00:00"
+    },
+    {
+      "tokens": [
+        "annual",
+        "begins",
+        "bonanza",
+        "of",
+        "push",
+        "square",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-22T10:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "any",
+        "got",
+        "life",
+        "missed",
+        "reviews",
+        "we",
+        "year",
+        "you"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-22T10:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "asking",
+        "big",
+        "content",
+        "fans",
+        "much",
+        "next",
+        "palworld",
+        "plans",
+        "pocketpair",
+        "re",
+        "so"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-22T10:16:59+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "c5dbbe356c8ff0bea34e",
+      "title": "Palworld Fans Want “So Much More Content” That They’re Asking for a New Game as Pocketpair Plans Its “Next Big Thing”",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/palworld-fans-want-more-content-new-game",
+      "summary": "Palworld has received plenty of updates since its launch, but it seems players still have many ideas for what they want to see added to the game.\nWhile Pocketpair has plans to keep expanding the experience, some of the requests from fans could be too ambitious for the current game to handle. This has also led the studio to think about what comes next and whether some of these ideas would work better as entirely new p",
+      "published_utc": "2026-12-22T10:16:59+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "5d280ec9dd08612503d1",
+      "title": "Missed Any Nintendo Life Video Reviews This Year? We Got You",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/missed-any-nintendo-life-video-reviews-this-year-we-got-you",
+      "summary": "Catch up right here.\nWe've reviewed a lot of games this year. Our lovely video team has adapted quite a few of them too – over 80 of them, in fact!\nSo it's only natural that a few have slipped under your radar. If that's the case, Alex and Mai have gone ahead and edited every single video review from 2026 into one 'Ultra Marathon'. Clocking in at almost 10 hours in length, it could well be the ideal background video ",
+      "published_utc": "2026-12-22T10:15:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "2c4d902505869af3b954",
+      "title": "Push Square's Annual Game of the Year Bonanza Begins Now",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/push-squares-annual-game-of-the-year-bonanza-begins-now",
+      "summary": "The fun never stops.\nExciting news, folks – our smorgasbord of annual Game of the Year content begins today!\nThis year, we’re following our tried and trusted format, with a full top ten that will slowly unfold over the coming days, with our eventual winner announced on 1st January, 2027. (Bet you can’t guess it!)\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-22T10:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "4f37008a5e711294ef48",
       "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
@@ -6519,18 +6603,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (VideoCardz, GameGPU, KarloBag.eu)"
-    },
-    {
-      "id": "d2d00ae4dc1fbcf3cff5",
-      "title": "New satirical comedy based on Bungie's development of Halo in the works",
-      "source": "GamesIndustry.biz",
-      "url": "https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works",
-      "summary": "A satirical comedy film about Bungie's development of Halo has been announced, titled Halo'd.\nRead more",
-      "published_utc": "2026-12-22T09:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "asus-rog-oled-ces-2027-750hz",
@@ -7461,30 +7533,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "d4cec1a4c26837fae61b",
-      "title": "Modder uses $5 Raspberry Pi Pico to nearly double NVIDIA A30X GPU core count",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/modder-uses-5-raspberry-pi-pico-to-nearly-double-nvidia-a30x-gpu-core-count",
-      "summary": "Modders enable more disabled hardware on NVIDIA Ampere GPUs GPU repair specialist Greg Sky has demonstrated a modification that enables around 50 additional Streaming Multiprocessors (SMs) on the NVIDIA A30X...\nKeep on reading: Modder uses $5 Raspberry Pi Pico to nearly double NVIDIA A30X GPU core count",
-      "published_utc": "2026-12-21T10:30:47+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "ab652ae1c5997ca7e86d",
-      "title": "Report: GTA 6 Still Takes Up 55% of Players’ Gaming Time Weeks After Launch",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/gta-6-takes-55-of-players-gaming-time",
-      "summary": "It’s been several weeks since Grand Theft Auto 6 came out, but players are still spending most of their gaming time in Vice City.\nEven though other games have released new updates to bring players back, many are still choosing to spend their time with playing GTA 6.\nA new study from gaming research firm Open World found that GTA 6 still takes up 55% of players’ total gaming time, even three weeks after launch. The st",
-      "published_utc": "2026-12-21T10:26:52+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7496,11 +7544,11 @@
       "last_modified": "Mon, 21 Dec 2026 18:05:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"997dbf26a91de36665d2adccaf236f6c\"",
-      "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
+      "etag": "\"76a2c4f78a2859a75c0ab7ec879abf8b\"",
+      "last_modified": "Tue, 22 Dec 2026 10:22:02 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 10:00:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 10:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"88964bbfdc02cee6a7de4c0d478cbfd9\"",
@@ -7514,14 +7562,14 @@
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a4a40-acf\"",
-      "last_modified": "Tue, 22 Dec 2026 10:00:32 GMT"
+      "etag": "W/\"6b2a5149-ace\"",
+      "last_modified": "Tue, 22 Dec 2026 10:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 09:55:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 09:56:55 GMT"
+      "last_modified": "Tue, 22 Dec 2026 10:30:53 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7532,5 +7580,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T10:01:17.847996+00:00"
+  "updated_utc": "2026-12-22T10:31:32.502149+00:00"
 }
