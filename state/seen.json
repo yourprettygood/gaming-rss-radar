@@ -1,5 +1,7 @@
 {
   "seen": {
+    "783b0cbc1025be25d0d5": "2026-12-22T01:30:00+00:00",
+    "074eef51663db64cf2d5": "2026-12-22T00:55:00+00:00",
     "971326fef3008f96bdb6": "2026-12-22T00:00:18+00:00",
     "e344a4360962d6bf589c": "2026-12-22T00:00:00+00:00",
     "4a6d1c149cc088ea4b23": "2026-12-21T23:39:09+00:00",
@@ -4324,19 +4326,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "fan",
-        "hd",
-        "kombat",
-        "mk",
-        "mortal",
-        "platinum",
-        "released"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-20T01:14:29+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "character",
         "nitsa",
@@ -6329,9 +6318,50 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-20T14:18:08+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "adds",
+        "cross",
+        "divinity",
+        "gen",
+        "in",
+        "multiplayer",
+        "original",
+        "sin",
+        "surprise",
+        "update"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-22T00:55:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "783b0cbc1025be25d0d5",
+      "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0",
+      "summary": "Tagah is free to download until 27th December.\nFollowing a performance update on the Switch 2 last month, Avatar Legends: The Fighting Game has now lifted the lid on Patch 5.0 .\nThis will include the arrival of the character Tagah, who breaks free after 5,000 years. He will be \"free to download and keep\" between the 21st - 27th December 2026 , and comes with alternate colours and a new HUD. After this you'll have to ",
+      "published_utc": "2026-12-22T01:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "074eef51663db64cf2d5",
+      "title": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update",
+      "summary": "Switch 1 & 2 players can now adventure together.\nLast December, Larian Studios released a Switch 2 version of its critically acclaimed RPG Divinity: Original Sin 2 - Definitive Edition .\nNow, in a \"small\" but significant update this week, the team has added cross-generation multiplayer to the title. This works with Switch and Switch 2, and users playing between PlayStation 4 and PlayStation 5 can now also adventure t",
+      "published_utc": "2026-12-22T00:55:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "star-wars-kotor-remake-rewritten-from-scratch",
       "title": "Сценарий ремейка Star Wars: KOTOR переписали с нуля из-за озвучки",
@@ -6950,18 +6980,6 @@
       "engagement": {}
     },
     {
-      "id": "77df9b759523a87894f4",
-      "title": "One Of 2025's Best Games Could Be Coming To Switch 2",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/one-of-2025s-best-games-could-be-coming-to-switch-2",
-      "summary": "That Alters things.\n11 Bit Studios' The Alters could be coming to Switch 2, as the game has been rated by the USK.\nSpotted by Twisted Voxel, the classification date was 8th December 2026, just a few weeks ago, with Silver Lining Interactive publishing.\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-21T14:45:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "15b561efa74639cd10c0",
       "title": "GTA 6 Runs at Up to 120 FPS on PS5 Pro Thanks to a New Mod",
       "source": "MP1st",
@@ -7346,7 +7364,7 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 00:58:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 01:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"e361ba83b694d7019fad9160fd0bd4c8\"",
@@ -7360,14 +7378,14 @@
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b29cbb0-ad0\"",
-      "last_modified": "Tue, 22 Dec 2026 01:00:32 GMT"
+      "etag": "W/\"6b29d2b9-acf\"",
+      "last_modified": "Tue, 22 Dec 2026 01:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 01:01:04 GMT"
+      "last_modified": "Tue, 22 Dec 2026 01:30:50 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7378,5 +7396,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T01:01:08.970849+00:00"
+  "updated_utc": "2026-12-22T01:31:00.204071+00:00"
 }
