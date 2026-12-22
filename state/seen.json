@@ -4324,23 +4324,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "as",
-        "cancelled",
-        "enhanced",
-        "experience",
-        "in",
-        "many",
-        "orders",
-        "pre",
-        "preparing",
-        "shopping",
-        "sony"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-20T01:00:00+00:00"
-    },
-    {
-      "tokens": [
         "fan",
         "hd",
         "kombat",
@@ -6328,6 +6311,24 @@
       ],
       "source": "YouTube: Xbox",
       "first_seen_utc": "2026-12-21T18:39:06+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "box",
+        "cancelled",
+        "collector",
+        "enhanced",
+        "experience",
+        "god",
+        "laufey",
+        "of",
+        "orders",
+        "pre",
+        "prepares"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-20T14:18:08+00:00"
     }
   ],
   "brief_pool": [
@@ -7345,7 +7346,7 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 00:28:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 00:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"e361ba83b694d7019fad9160fd0bd4c8\"",
@@ -7359,14 +7360,14 @@
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b29c4a9-acf\"",
-      "last_modified": "Tue, 22 Dec 2026 00:30:33 GMT"
+      "etag": "W/\"6b29cbb0-ad0\"",
+      "last_modified": "Tue, 22 Dec 2026 01:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 00:30:11 GMT"
+      "last_modified": "Tue, 22 Dec 2026 01:01:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7377,5 +7378,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T00:31:24.127871+00:00"
+  "updated_utc": "2026-12-22T01:01:08.970849+00:00"
 }
