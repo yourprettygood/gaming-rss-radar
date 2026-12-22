@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e2946382070dacce5908": "2026-12-22T21:00:43+00:00",
     "d12f89766dd7241e53ea": "2026-12-22T20:26:42+00:00",
     "134fe8c2dacf87058370": "2026-12-22T20:02:18.882000+00:00",
     "6205e030c4484cb8f81f": "2026-12-22T20:00:00+00:00",
@@ -4563,6 +4564,14 @@
       "sent_utc": "2026-12-22T20:37:11.317352+00:00",
       "url": "https://videocardz.com/newz/steamos-3-10-now-runs-games-on-geforce-rtx-4060-without-additional-drivers",
       "tier": "RED"
+    },
+    {
+      "topic": "star-wars-kotor-remake-xbox-game-pass-denied",
+      "summary": "Star Wars KOTOR Remake won't launch on Xbox Game Pass",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-22T21:01:17.250699+00:00",
+      "url": "https://insider-gaming.com/kotor-remake-not-coming-to-game-pass-at-launch/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -7353,9 +7362,36 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-22T20:26:42+00:00"
+    },
+    {
+      "tokens": [
+        "be",
+        "day",
+        "kotor",
+        "one",
+        "pass",
+        "star",
+        "wars",
+        "won"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T21:00:43+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "star-wars-kotor-remake-xbox-game-pass-denied",
+      "title": "Ремейк Star Wars: KOTOR не выйдет в Xbox Game Pass на релизе",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/kotor-remake-not-coming-to-game-pass-at-launch/",
+      "summary": "Генеральный директор Saber Interactive Мэтт Карч подтвердил в интервью Стивену Тотило из Game File, что ремейк Knights of the Old Republic не появится в Game Pass на старте. Логотип сервиса случайно попал в слитый перед The Game Awards трейлер. Игра разрабатывается для PC, PS5, Xbox Series X|S и Nintendo Switch 2.",
+      "published_utc": "2026-12-22T21:01:17.250699+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Подтверждено генеральным директором Saber Interactive Мэттом Карчем"
+    },
     {
       "id": "steamos-310-geforce-rtx-4060-support",
       "title": "SteamOS 3.10 запустил игры на видеокарте GeForce RTX 4060 без сторонних драйверов",
@@ -8336,18 +8372,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "4a55d812f01c7715f9dd",
-      "title": "New Mass Effect Universe Development Footage Surfaces Online",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/new-mass-effect-universe-development-footage-surfaces-online/",
-      "summary": "New in-development footage for Mass Effect Universe has surfaced online, showcasing the cancelled title's gameplay.",
-      "published_utc": "2026-12-21T20:41:12+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8363,28 +8387,28 @@
       "last_modified": "Tue, 22 Dec 2026 20:16:54 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 20:34:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 20:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"628af4f85b7a955482091400855edbcc\"",
       "last_modified": "Tue, 22 Dec 2026 18:15:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"24a8767656da1d85bb808ca1f1d00fd5\"",
-      "last_modified": "Tue, 22 Dec 2026 19:06:30 GMT"
+      "etag": "W/\"a2234a75c8e30c09357be00a369686f8\"",
+      "last_modified": "Tue, 22 Dec 2026 21:00:46 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2adf14-aed\"",
-      "last_modified": "Tue, 22 Dec 2026 20:35:32 GMT"
+      "etag": "W/\"6b2ae4f0-aed\"",
+      "last_modified": "Tue, 22 Dec 2026 21:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 20:36:33 GMT"
+      "last_modified": "Tue, 22 Dec 2026 21:01:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8395,5 +8419,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-22T20:37:11.921796+00:00"
+  "updated_utc": "2026-12-22T21:01:17.720241+00:00"
 }
