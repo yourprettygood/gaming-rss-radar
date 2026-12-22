@@ -1,5 +1,11 @@
 {
   "seen": {
+    "26f24dd49cca5bc684c4": "2026-12-22T18:45:00+00:00",
+    "fedff7a5f8604cc9e1fa": "2026-12-22T18:45:00+00:00",
+    "bf5cf92bdee183f62a17": "2026-12-22T18:41:44.637000+00:00",
+    "55aa890b7c1f818a5165": "2026-12-22T18:38:19+00:00",
+    "59af19fef4422720a182": "2026-12-22T18:32:52+00:00",
+    "26358ff316d94dc4d8a5": "2026-12-22T18:32:29+00:00",
     "64e0374e6a2edf29b42b": "2026-12-22T18:30:00+00:00",
     "0ca14216dd8e4d5c8e18": "2026-12-22T18:30:00+00:00",
     "13d7b11ebd4cb68ae5b5": "2026-12-22T18:16:26+00:00",
@@ -4527,6 +4533,22 @@
       "sent_utc": "2026-12-22T18:31:27.956598+00:00",
       "url": "https://insider-gaming.com/injustice-3-hal-jordan-skin-revealed-in-new-listing/",
       "tier": "RED"
+    },
+    {
+      "topic": "take-two-github-dmca-takedown",
+      "summary": "Take-Two Interactive files new DMCA notice on GitHub",
+      "source": "GitHub DMCA",
+      "sent_utc": "2026-12-22T19:01:39.874689+00:00",
+      "url": "https://github.com/github/dmca/commit/6c5742d2b272d44480b6deeee1a35fc8b954fae0",
+      "tier": "RED"
+    },
+    {
+      "topic": "aion-shutting-down-north-america",
+      "summary": "Aion servers closing in North America after 17 years",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-22T19:01:39.874689+00:00",
+      "url": "https://insider-gaming.com/aion-shutting-down-in-north-america-after-17-years/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4538,20 +4560,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1289",
-        "21",
-        "answers",
-        "connections",
-        "hints",
-        "monday",
-        "nyt",
-        "today"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-20T18:41:39+00:00"
-    },
     {
       "tokens": [
         "esports",
@@ -7185,9 +7193,173 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-22T18:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "22376",
+        "github",
+        "merge",
+        "pull",
+        "request",
+        "updates"
+      ],
+      "source": "GitHub DMCA",
+      "first_seen_utc": "2026-12-22T18:32:29+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "atlantis",
+        "legacy",
+        "minutes",
+        "of",
+        "raider",
+        "tomb"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-22T18:32:52+00:00"
+    },
+    {
+      "tokens": [
+        "17",
+        "aion",
+        "america",
+        "down",
+        "in",
+        "north",
+        "shutting",
+        "years"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T18:38:19+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "6",
+        "as",
+        "at",
+        "avengers",
+        "billion",
+        "box",
+        "brand",
+        "crosses",
+        "day",
+        "doomsday",
+        "fastest"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-22T18:41:44.637000+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "finally",
+        "kairosoft",
+        "kochikame",
+        "on",
+        "update"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-22T18:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "favourite",
+        "figures",
+        "industry",
+        "japan",
+        "ocarina",
+        "of",
+        "time",
+        "top",
+        "vote",
+        "year",
+        "zelda"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-22T18:45:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "take-two-github-dmca-takedown",
+      "title": "Take-Two Interactive подала новый DMCA-запрос на GitHub",
+      "source": "GitHub DMCA",
+      "url": "https://github.com/github/dmca/commit/6c5742d2b272d44480b6deeee1a35fc8b954fae0",
+      "summary": "Компания Take-Two Interactive инициировала очередной DMCA-запрос, информация о котором была официально добавлена в публичный репозиторий GitHub 22 декабря 2026 года. Детали претензии зафиксированы в файле 2026-12-22-take-two.md.",
+      "published_utc": "2026-12-22T19:01:39.874689+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: GitHub"
+    },
+    {
+      "id": "aion-shutting-down-north-america",
+      "title": "Эпоха уходит: Aion закрывает серверы в Северной Америке",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/aion-shutting-down-in-north-america-after-17-years/",
+      "summary": "MMORPG Aion официально прекращает работу серверов в Северной Америке 19 января 2027 года в 15:00 по тихоокеанскому времени. Игрокам вернут деньги за покупки, совершенные после 20 октября, а поддержка аккаунтов продлится до 19 февраля.",
+      "published_utc": "2026-12-22T19:01:39.874689+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "26f24dd49cca5bc684c4",
+      "title": "Finally, an Update on Kairosoft's KochiKame Game for PS5",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/finally-an-update-on-kairosofts-kochikame-game-for-ps5",
+      "summary": "Ryo-san's billion-yen beat.\nKairosoft has been one of the most prolific pixel art devs in modern times, and it’s gradually been expanding its output to licensed properties, like Doraemon Dorayaki Shop Story and One Piece: Grand Gourmet .\nBut I’ve been particularly looking forward to its adaptation of the long-running comedy manga KochiKame , which is being billed as a tycoon title where protagonist Kankichi Ryotsu mu",
+      "published_utc": "2026-12-22T18:45:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "fedff7a5f8604cc9e1fa",
+      "title": "Japan's Top Industry Figures Vote Zelda: Ocarina Of Time As Their Favourite Game Of The Year",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/japans-top-industry-figures-vote-zelda-ocarina-of-time-as-their-favourite-game-of-the-year",
+      "summary": "About time this little game got some recognition.\nJapanese publication Famitsu has revealed its Game of the Year, as decided by a total of 186 industry developers, producers, and voice actors (thanks, Kotaku ).\nAlthough a lot of award shows have recognised Grand Theft Auto VI as Game of the Year (quite rightly too; it's awesome), all participants involved with Famitsu's event submitted their top five games of 2026, w",
+      "published_utc": "2026-12-22T18:45:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "bf5cf92bdee183f62a17",
+      "title": "Avengers: Doomsday crosses $1 billion at global box office, tied with Spider-Man: Brand New Day as the fastest to reach the milestone in 6 d",
+      "source": "Bluesky: Shinobi602",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n5bpdrfkgc24",
+      "summary": "Avengers: Doomsday crosses $1 billion at global box office, tied with Spider-Man: Brand New Day as the fastest to reach the milestone in 6 days\n\n➡️ deadline.com/2026/12/box-...\n[Bluesky engagement: 15 likes, 1 reposts, 1 replies]",
+      "published_utc": "2026-12-22T18:41:44.637000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 15,
+        "reposts": 1,
+        "replies": 1
+      }
+    },
+    {
+      "id": "59af19fef4422720a182",
+      "title": "Here Are 10 Minutes of New Gameplay From Tomb Raider: Legacy of Atlantis",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/videotrailer-news/here-are-10-minute-of-new-gameplay-from-tomb-raider-legacy-of-atlantis/",
+      "summary": "GameInformer has shared a video showcasing 10 minutes of new gameplay footage from Tomb Raider: Legacy of Atlantis. This video gives us a first look at the Greece level as GI explores the Palace of King Midas. Tomb Raider: Legacy of Atlantis is a remake/reimagination of the first Tomb Raider game. It will run on … Continue reading Here Are 10 Minutes of New Gameplay From Tomb Raider: Legacy of Atlantis →",
+      "published_utc": "2026-12-22T18:32:52+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "injustice-3-pre-orders-hal-jordan-skin-leak",
       "title": "Утечка Injustice 3: образ Хэла Джордана и детали предзаказов",
@@ -8085,88 +8257,11 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "a19cfb26596659a96c63",
-      "title": "This Mod Adds a Fully Playable Batwing in Batman: Arkham Knight",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/this-mod-adds-a-fully-playable-batwing-in-batman-arkham-knight/",
-      "summary": "Modder ‘excinus’ has released a cool mod that brings the Batwing to Batman: Arkham Knight. Thanks to this mod, you can fly the Batwing and fight your enemies with it. As such, Batman can now have access to both his Batwing and Batmobile. Going into more detail, the Playable Batwing mod lets Batman call his … Continue reading This Mod Adds a Fully Playable Batwing in Batman: Arkham Knight →",
-      "published_utc": "2026-12-21T18:56:53+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "620f31bc7abaa14fd31b",
-      "title": "Gamer buys 16GB of DDR4-3200 RGB memory for just $5.90",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gamer-buys-16gb-of-ddr4-3200-rgb-memory-for-just-5-90",
-      "summary": "Someone managed to buy RAM for less than $6 in 2026 A Redditor going by the name AdamSocal1 visited a local GameStop store to see if it had any PC...\nKeep on reading: Gamer buys 16GB of DDR4-3200 RGB memory for just $5.90",
-      "published_utc": "2026-12-21T18:42:09+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "04b946503cd7edaad35e",
-      "title": "Fallout: New Vegas Got a Cool Destructible Environments Mod",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/fallout-new-vegas-got-a-cool-destructible-environments-mod/",
-      "summary": "Modder ‘Momus Digital’ has released a cool destructible environments mod for Fallout: New Vegas. As such, there are three Bethesda games that now have destructible environments. These are Fallout: New Vegas, Fallout 4, and Skyrim. So, let’s take a closer look at this mod for FNV. NV Destruction – Breakable Cover lets you blast holes … Continue reading Fallout: New Vegas Got a Cool Destructible Environments Mod →",
-      "published_utc": "2026-12-21T18:39:25+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "43a15e4b240ebaf1f9e8",
-      "title": "Tagah Character Trailer | Avatar Legends: The Fighting Game",
-      "source": "YouTube: Xbox",
-      "url": "https://www.youtube.com/watch?v=ZGayuopOv6Q",
-      "summary": "After 5,000 years, Tagah breaks free and joins Avatar Legends: The Fighting Game in Patch 5.0. Available Dec 21 on the XBOX Series X|S!\nSUBSCRIBE TO XBOX:",
-      "published_utc": "2026-12-21T18:39:06+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "limited-run-games-cancels-hellblade-2-castlevania-publishing",
-      "title": "Limited Run Games отменила физические издания Hellblade 2 и Castlevania",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n575nkp2fshc",
-      "summary": "Limited Run Games свернула планы по изданию физических версий Castlevania: Rondo of Blood, G.I. Joe: Wrath of Cobra и Hellblade 2. При этом в разработке для предзаказов на 2027 год и позже остаются Earthion Genesis, Katana Zero, Little Samson, Onimusha 1 & 2, Sam and Max: The Devil’s Playhouse и Slam City: Respect Edition с Скотти Пиппеном.",
-      "published_utc": "2026-12-21T18:31:38.825667+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 13,
-        "reposts": 6,
-        "replies": 8
-      },
-      "verification_ru": "🔎 Первоисточник: Wario64"
-    },
-    {
-      "id": "mass-effect-universe-gameplay-leaks-after-bioware-shutdown",
-      "title": "Утекли геймплейные прототипы отмененной Mass Effect Universe",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
-      "summary": "Спустя два месяца после закрытия BioWare бывший старший аниматор Чарльз Икай показал кадры раннего прототипа Mass Effect Universe (Mass Effect 5). Ролики демонстрируют новую биопатическую способность, объединяющую телепортацию, урон по площади (AoE) и стан. Проект создавался с учетом идей Baldur's Gate 3 и The Witcher, но был отменен после того, как EA уволила 400 сотрудников.",
-      "published_utc": "2026-12-21T18:31:38.825667+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"ef633817f869f86b9d9ab57271c9b26b\""
+      "etag": "\"5b8b7ccd6cce593cea0dcce727331ed3\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"e97993faaf197ca4b3e26a36c989ce2a\"",
@@ -8177,28 +8272,28 @@
       "last_modified": "Tue, 22 Dec 2026 16:00:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 18:28:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 18:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"628af4f85b7a955482091400855edbcc\"",
       "last_modified": "Tue, 22 Dec 2026 18:15:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"fdb502637580bf3b95e00ba07fc7a76d\"",
-      "last_modified": "Tue, 22 Dec 2026 18:17:48 GMT"
+      "etag": "W/\"0b919cd3e8fbfe791947926d23968348\"",
+      "last_modified": "Tue, 22 Dec 2026 18:38:21 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"495430c8d89d35cd82c1527a47353486\""
+      "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ac1c8-aec\"",
-      "last_modified": "Tue, 22 Dec 2026 18:30:32 GMT"
+      "etag": "W/\"6b2ac8d0-aee\"",
+      "last_modified": "Tue, 22 Dec 2026 19:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 18:29:45 GMT"
+      "last_modified": "Tue, 22 Dec 2026 19:01:18 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8209,5 +8304,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T18:31:28.392719+00:00"
+  "updated_utc": "2026-12-22T19:01:40.405088+00:00"
 }
