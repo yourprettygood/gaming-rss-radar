@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e2faf4442fb63f248f47": "2026-12-22T01:45:00+00:00",
     "783b0cbc1025be25d0d5": "2026-12-22T01:30:00+00:00",
     "074eef51663db64cf2d5": "2026-12-22T00:55:00+00:00",
     "971326fef3008f96bdb6": "2026-12-22T00:00:18+00:00",
@@ -6335,9 +6336,33 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-22T00:55:00+00:00"
+    },
+    {
+      "tokens": [
+        "capcom",
+        "cup",
+        "diana",
+        "noodle",
+        "outfit",
+        "pragmata"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-22T01:45:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "e2faf4442fb63f248f47",
+      "title": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
+      "summary": "\"Stylish outfits are now being added\".\nIf you like Cup Noodles and also happen to be a fan of Capcom's new game Pragmata , this latest collab might be of interest.\nIt was actually announced back in September, and the third-party gaming giant has now released a first look at this rather unique crossover. It shows Hugh's android companion Diana dressed up as a giant cup of noodles! Hugh's suit also has Cup Noodle brand",
+      "published_utc": "2026-12-22T01:45:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "783b0cbc1025be25d0d5",
       "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
@@ -6944,18 +6969,6 @@
       "verification_ru": "Официальный запуск поддержки модов на PS5 через внутриигровой Mod Browser подтвержден PlayStation Blog."
     },
     {
-      "id": "09f1fb16b50b7bf198b3",
-      "title": "8BitDo Teases Premium Controller With Interchangeable ABXY Layout",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/8bitdo-teases-premium-controller-with-interchangeable-abxy-layout",
-      "summary": "Full reveal coming in January.\nAccessory maker 8BitDo has teased a new premium controller with an interchangeable ABXY layout, with a full reveal coming in January.\nHaving created the excellent Pro 3 controller , 8BitDo has garnered a strong reputation as one of the best third-party accessory manufacturers, so we'll be keeping a close eye on the full reveal for this thing at CES on 4th January 2027 .\nRead the full ar",
-      "published_utc": "2026-12-21T15:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "9c630a818c168c6a3ccb",
       "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - PS5 Mods Community Spotlight | PS5 Games",
       "source": "YouTube: PlayStation",
@@ -7364,7 +7377,7 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 01:28:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 01:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"e361ba83b694d7019fad9160fd0bd4c8\"",
@@ -7378,14 +7391,14 @@
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b29d2b9-acf\"",
-      "last_modified": "Tue, 22 Dec 2026 01:30:33 GMT"
+      "etag": "W/\"6b29d9c0-ad0\"",
+      "last_modified": "Tue, 22 Dec 2026 02:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 01:30:50 GMT"
+      "last_modified": "Tue, 22 Dec 2026 01:57:39 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7396,5 +7409,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T01:31:00.204071+00:00"
+  "updated_utc": "2026-12-22T02:01:08.127024+00:00"
 }
