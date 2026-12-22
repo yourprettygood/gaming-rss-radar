@@ -4587,20 +4587,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "4",
-        "director",
-        "gaga",
-        "in",
-        "lady",
-        "sing",
-        "witcher",
-        "won"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-20T21:53:52+00:00"
-    },
-    {
-      "tokens": [
         "500",
         "earlier",
         "gamers",
@@ -8329,35 +8315,11 @@
         "reposts": 0,
         "replies": 1
       }
-    },
-    {
-      "id": "98fac59e93aaf49098e2",
-      "title": "LoL Ranked Rush Explained: Start Date, Iron IV Reset and Timeless Victorious Skins",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/lol-ranked-rush-explained-iron-reset-timeless-victorious-skins/",
-      "summary": "Riot Games has revealed more details about LoL Ranked Rush, including it's start date, how to get Timless Victorious skins and the Iron reset",
-      "published_utc": "2026-12-21T21:45:38+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "69b6de42625bb8ff3c7a",
-      "title": "Nintendo Holiday Sale Has Tons of Amazing Digital Deals",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/nintendo-holiday-sale-2026/",
-      "summary": "Nintendo's Black Friday sales are over, but a new collection of holiday discounts give plenty of ways to spend your Christmas money.",
-      "published_utc": "2026-12-21T21:33:30+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"05ca5b97b3e88b89c298f40fa32dab86\""
+      "etag": "\"ec24d7ccec19bb77fa04de9d7dbf1d7b\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"e97993faaf197ca4b3e26a36c989ce2a\"",
@@ -8368,7 +8330,7 @@
       "last_modified": "Tue, 22 Dec 2026 20:16:54 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 21:30:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 22:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"628af4f85b7a955482091400855edbcc\"",
@@ -8382,14 +8344,14 @@
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2aebf8-aed\"",
-      "last_modified": "Tue, 22 Dec 2026 21:30:32 GMT"
+      "etag": "W/\"6b2af300-aed\"",
+      "last_modified": "Tue, 22 Dec 2026 22:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 21:31:13 GMT"
+      "last_modified": "Tue, 22 Dec 2026 21:59:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8400,5 +8362,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-22T21:31:34.265479+00:00"
+  "updated_utc": "2026-12-22T22:01:08.223501+00:00"
 }
