@@ -1,5 +1,6 @@
 {
   "seen": {
+    "971326fef3008f96bdb6": "2026-12-22T00:00:18+00:00",
     "e344a4360962d6bf589c": "2026-12-22T00:00:00+00:00",
     "4a6d1c149cc088ea4b23": "2026-12-21T23:39:09+00:00",
     "b5ce75f1967ba452cf1e": "2026-12-21T22:55:29+00:00",
@@ -4323,34 +4324,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "battery",
-        "both",
-        "crazy",
-        "drain",
-        "finally",
-        "firmware",
-        "fixed",
-        "issues",
-        "like",
-        "logitech",
-        "looks",
-        "mouse"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-20T00:10:10.862000+00:00"
-    },
-    {
-      "tokens": [
-        "avatar",
-        "fighting",
-        "legends",
-        "tagah"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-20T00:30:23+00:00"
-    },
-    {
-      "tokens": [
         "as",
         "cancelled",
         "enhanced",
@@ -6319,6 +6292,42 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-21T23:39:09+00:00"
+    },
+    {
+      "tokens": [
+        "avatar",
+        "bolsters",
+        "dlc",
+        "fighter",
+        "fighting",
+        "legends",
+        "roster"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-20T06:55:00+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "5",
+        "avatar",
+        "fighting",
+        "legends",
+        "patch"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-21T17:00:32+00:00"
+    },
+    {
+      "tokens": [
+        "avatar",
+        "character",
+        "fighting",
+        "legends",
+        "tagah"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-21T18:39:06+00:00"
     }
   ],
   "brief_pool": [
@@ -7321,19 +7330,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "killzone-2-unofficial-pc-port",
-      "title": "Killzone 2 получила неофициальный ПК-порт с поддержкой 4K и мыши",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/killzone-2-finally-gets-an-optimized-pc-port-with-4k-uncapped-fps-and-keyboard-mouse-support/",
-      "summary": "Вышел оптимизированный неофициальный ПК-порт шутера Killzone 2 с PS3. Проект предлагает полноценную поддержку клавиатуры и мыши, разрешение 4K и разблокированную частоту кадров.",
-      "published_utc": "2026-12-21T00:01:48.885448+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: DSOGaming"
     }
   ],
   "feed_cache": {
@@ -7349,7 +7345,7 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 21 Dec 2026 23:58:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 00:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"e361ba83b694d7019fad9160fd0bd4c8\"",
@@ -7363,14 +7359,14 @@
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b29bda2-acf\"",
-      "last_modified": "Tue, 22 Dec 2026 00:00:34 GMT"
+      "etag": "W/\"6b29c4a9-acf\"",
+      "last_modified": "Tue, 22 Dec 2026 00:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 00:01:06 GMT"
+      "last_modified": "Tue, 22 Dec 2026 00:30:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7381,5 +7377,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T00:01:18.631794+00:00"
+  "updated_utc": "2026-12-22T00:31:24.127871+00:00"
 }
