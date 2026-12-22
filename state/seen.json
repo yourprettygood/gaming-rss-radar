@@ -1,11 +1,13 @@
 {
   "seen": {
+    "7b6199f375d80900e753": "2026-12-22T19:23:54+00:00",
     "26f24dd49cca5bc684c4": "2026-12-22T18:45:00+00:00",
     "fedff7a5f8604cc9e1fa": "2026-12-22T18:45:00+00:00",
     "bf5cf92bdee183f62a17": "2026-12-22T18:41:44.637000+00:00",
     "55aa890b7c1f818a5165": "2026-12-22T18:38:19+00:00",
     "59af19fef4422720a182": "2026-12-22T18:32:52+00:00",
     "26358ff316d94dc4d8a5": "2026-12-22T18:32:29+00:00",
+    "0383a97bc0608a85c4b9": "2026-12-22T18:31:37+00:00",
     "64e0374e6a2edf29b42b": "2026-12-22T18:30:00+00:00",
     "0ca14216dd8e4d5c8e18": "2026-12-22T18:30:00+00:00",
     "13d7b11ebd4cb68ae5b5": "2026-12-22T18:16:26+00:00",
@@ -4151,14 +4153,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "ps5-social-engineering-scandal-bleaker",
-      "summary": "PS5 social engineering scandal points to inside job leak",
-      "source": "Push Square",
-      "sent_utc": "2026-12-19T19:01:51.995906+00:00",
-      "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
-      "tier": "RED"
-    },
-    {
       "topic": "sony-enhanced-shopping-experience-ps-direct-2027",
       "summary": "Sony cancels PS Direct pre-orders for 2027 store update",
       "source": "Push Square",
@@ -4560,18 +4554,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "esports",
-        "major",
-        "overhaul",
-        "rainbow",
-        "receives",
-        "six"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-20T19:19:15+00:00"
-    },
     {
       "tokens": [
         "budget",
@@ -7280,9 +7262,53 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-22T18:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "core",
+        "dgpu",
+        "graphics",
+        "lake",
+        "laptop",
+        "msi",
+        "no",
+        "panther",
+        "xe3"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-22T18:31:37+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "already",
+        "before",
+        "deck",
+        "gta",
+        "made",
+        "pregnancy",
+        "test",
+        "to",
+        "way"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-22T19:23:54+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "7b6199f375d80900e753",
+      "title": "Before its official PC release GTA 6 has already made its way to Steam Deck and a… pregnancy test",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/before-its-official-pc-release-gta-6-has-already-made-its-way-to-steam-deck-and-a-pregnancy-test",
+      "summary": "Modders run GTA 6 on Steam Deck and stream it to a pregnancy test While PC gamers are still waiting for Rockstar Games to release the official PC version of...\nKeep on reading: Before its official PC release GTA 6 has already made its way to Steam Deck and a… pregnancy test",
+      "published_utc": "2026-12-22T19:23:54+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "take-two-github-dmca-takedown",
       "title": "Take-Two Interactive подала новый DMCA-запрос на GitHub",
@@ -7355,6 +7381,18 @@
       "url": "https://www.dsogaming.com/videotrailer-news/here-are-10-minute-of-new-gameplay-from-tomb-raider-legacy-of-atlantis/",
       "summary": "GameInformer has shared a video showcasing 10 minutes of new gameplay footage from Tomb Raider: Legacy of Atlantis. This video gives us a first look at the Greece level as GI explores the Palace of King Midas. Tomb Raider: Legacy of Atlantis is a remake/reimagination of the first Tomb Raider game. It will run on … Continue reading Here Are 10 Minutes of New Gameplay From Tomb Raider: Legacy of Atlantis →",
       "published_utc": "2026-12-22T18:32:52+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "0383a97bc0608a85c4b9",
+      "title": "MSI launches gaming laptop with Panther Lake 12-core Xe3 graphics and no dGPU",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/msi-launches-gaming-laptop-with-panther-lake-12-core-xe3-graphics-and-no-dgpu",
+      "summary": "MSI claims 201 FPS in Cyberpunk 2077 with its Arc B390 gaming laptop and 4x frame generation MSI has introduced the Cyborg 15 C3M, a new gaming laptop based on...\nKeep on reading: MSI launches gaming laptop with Panther Lake 12-core Xe3 graphics and no dGPU",
+      "published_utc": "2026-12-22T18:31:37+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -8245,18 +8283,6 @@
         "reposts": 1,
         "replies": 0
       }
-    },
-    {
-      "id": "991d0e18dbc7a2db1ae1",
-      "title": "Saturday AM: Battle Manga adds PS5 version, launches in 2027",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/saturday-am-battle-manga-adds-ps5-version-launches-in-2027",
-      "summary": "Two-versus-two tag-team fighting game Saturday AM: Battle Manga will launch for PlayStation 5 and PC …\nSource",
-      "published_utc": "2026-12-21T19:30:08+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8272,28 +8298,28 @@
       "last_modified": "Tue, 22 Dec 2026 16:00:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 18:58:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 19:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"628af4f85b7a955482091400855edbcc\"",
       "last_modified": "Tue, 22 Dec 2026 18:15:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"0b919cd3e8fbfe791947926d23968348\"",
-      "last_modified": "Tue, 22 Dec 2026 18:38:21 GMT"
+      "etag": "W/\"24a8767656da1d85bb808ca1f1d00fd5\"",
+      "last_modified": "Tue, 22 Dec 2026 19:06:30 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ac8d0-aee\"",
-      "last_modified": "Tue, 22 Dec 2026 19:00:32 GMT"
+      "etag": "W/\"6b2acfd8-aee\"",
+      "last_modified": "Tue, 22 Dec 2026 19:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 19:01:18 GMT"
+      "last_modified": "Tue, 22 Dec 2026 19:31:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8303,6 +8329,6 @@
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
-  "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T19:01:40.405088+00:00"
+  "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
+  "updated_utc": "2026-12-22T19:31:13.026440+00:00"
 }
