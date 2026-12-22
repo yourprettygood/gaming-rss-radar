@@ -1,5 +1,6 @@
 {
   "seen": {
+    "60e57c06047beb23b22a": "2026-12-22T19:30:00+00:00",
     "7b6199f375d80900e753": "2026-12-22T19:23:54+00:00",
     "26f24dd49cca5bc684c4": "2026-12-22T18:45:00+00:00",
     "fedff7a5f8604cc9e1fa": "2026-12-22T18:45:00+00:00",
@@ -4556,20 +4557,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "budget",
-        "cuts",
-        "esports",
-        "huge",
-        "rainbow",
-        "six",
-        "sum",
-        "ubisoft"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-20T19:46:18+00:00"
-    },
-    {
-      "tokens": [
         "1",
         "2",
         "better",
@@ -7294,9 +7281,39 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-22T19:23:54+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "60",
+        "america",
+        "best",
+        "discounted",
+        "guide",
+        "hits",
+        "in",
+        "north",
+        "of",
+        "play"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-22T19:30:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "60e57c06047beb23b22a",
+      "title": "Guide: 60+ Of The Best Switch 1 & 2 Games Discounted In Nintendo's 'Play The Hits' Sale (North America)",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america",
+      "summary": "Every game we scored 9/10 or higher.\nHot off the back of Europe's ' Holiday Deals ' sale, Nintendo of America has introduced one of its own for those across the pond.\nThe ' Play the Hits ' eShop sale is now live and will be sticking around until 3rd January at 11:59pm PT . This is a huge one, with hundreds of games seeing a price cut for the holiday season. If only there was some way that you could see the best of th",
+      "published_utc": "2026-12-22T19:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "7b6199f375d80900e753",
       "title": "Before its official PC release GTA 6 has already made its way to Steam Deck and a… pregnancy test",
@@ -8251,38 +8268,6 @@
         "reposts": 1,
         "replies": 4
       }
-    },
-    {
-      "id": "5da7567279272a8f44c2",
-      "title": "Pre-orders for the Asian English import version of Atelier: The Alchemist of Arland 1-2-3 DX are up at VGP:",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n57c55fizc2f",
-      "summary": "Pre-orders for the Asian English import version of Atelier: The Alchemist of Arland 1-2-3 DX are up at VGP:\n\nPS4: videogamesplus.ca/collections/...\nSwitch: videogamesplus.ca/collections/...\n[Bluesky engagement: 4 likes, 1 reposts, 0 replies]",
-      "published_utc": "2026-12-21T19:40:04.223000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 4,
-        "reposts": 1,
-        "replies": 0
-      }
-    },
-    {
-      "id": "db3137bcbb6765c1450f",
-      "title": "Saturday AM: Battle Manga adds PS5 version, launches in 2027 www.gematsu.com/2026/12/satu...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n57bq7vqys2f",
-      "summary": "Saturday AM: Battle Manga adds PS5 version, launches in 2027 www.gematsu.com/2026/12/satu...\n[Bluesky engagement: 1 likes, 1 reposts, 0 replies]",
-      "published_utc": "2026-12-21T19:32:50.622000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 1,
-        "reposts": 1,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -8298,7 +8283,7 @@
       "last_modified": "Tue, 22 Dec 2026 16:00:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 19:30:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 20:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"628af4f85b7a955482091400855edbcc\"",
@@ -8312,14 +8297,14 @@
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2acfd8-aee\"",
-      "last_modified": "Tue, 22 Dec 2026 19:30:32 GMT"
+      "etag": "W/\"6b2ad6e0-aec\"",
+      "last_modified": "Tue, 22 Dec 2026 20:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 19:31:04 GMT"
+      "last_modified": "Tue, 22 Dec 2026 20:00:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8330,5 +8315,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-22T19:31:13.026440+00:00"
+  "updated_utc": "2026-12-22T20:01:37.203594+00:00"
 }
