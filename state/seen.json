@@ -1,6 +1,14 @@
 {
   "seen": {
+    "a1a64b2f44223f943bd1": "2026-12-22T13:01:06+00:00",
+    "689dae66ae1072d960c5": "2026-12-22T12:57:48+00:00",
+    "23e172c2571f7a38cb7a": "2026-12-22T12:53:27+00:00",
+    "320973d76ad0425c5cff": "2026-12-22T12:44:52+00:00",
+    "053b0f0186741fc65326": "2026-12-22T12:44:28+00:00",
+    "5a1ae988dd7f5327c959": "2026-12-22T12:42:42+00:00",
+    "686cd5e4b1528f237e0f": "2026-12-22T12:31:57+00:00",
     "50aded5d896a18364be8": "2026-12-22T12:30:11+00:00",
+    "822d1cb4e0da3cb9283a": "2026-12-22T12:30:00+00:00",
     "3d2708f706e1e1c26f4a": "2026-12-22T12:28:48+00:00",
     "2df99f4a40bbe5c58475": "2026-12-22T12:25:40+00:00",
     "ca9a18f2321703b58d48": "2026-12-22T12:18:06.173000+00:00",
@@ -4088,14 +4096,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "lossless-scaling-3-3-lsfg-4-0",
-      "summary": "Lossless Scaling 3.3 update brings LSFG 4.0 frame generation",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-19T12:32:13.858623+00:00",
-      "url": "https://videocardz.com/newz/lossless-scaling-3-3-introduces-lsfg-4-0-with-improved-image-quality-and-lower-latency",
-      "tier": "HOT"
-    },
-    {
       "topic": "amd-radeon-rx-9070-xt-dlss-ray-reconstruction-performance-drop",
       "summary": "AMD RX 9070 XT loses performance running DLSS Ray Reconstruction",
       "source": "VideoCardz",
@@ -4406,6 +4406,30 @@
       "sent_utc": "2026-12-22T12:31:36.756086+00:00",
       "url": "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
       "tier": "RED"
+    },
+    {
+      "topic": "xbox-global-outage-login-failure",
+      "summary": "Global Xbox outage prevents user logins and game access",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-22T13:01:53.459897+00:00",
+      "url": "https://insider-gaming.com/xbox-outage-prevents-users-signing-in-all-platform/",
+      "tier": "RED"
+    },
+    {
+      "topic": "gta-6-actress-mandy-secret-filming",
+      "summary": "GTA 6 actress Mandy didn't know she was filming GTA",
+      "source": "MP1st",
+      "sent_utc": "2026-12-22T13:01:53.459897+00:00",
+      "url": "https://mp1st.com/news/mandy-actress-didnt-know-working-on-gta-6",
+      "tier": "HOT"
+    },
+    {
+      "topic": "methodical-games-hiring-next-halo",
+      "summary": "Methodical Games hiring leads for new Halo title",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-22T13:01:53.459897+00:00",
+      "url": "https://insider-gaming.com/methodical-games-hiring-halo-game/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -6757,9 +6781,198 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-22T12:30:11+00:00"
+    },
+    {
+      "tokens": [
+        "content",
+        "control",
+        "escape",
+        "locked",
+        "pvp",
+        "season",
+        "tarkov",
+        "to",
+        "untar",
+        "until"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T12:31:57+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "6",
+        "adds",
+        "deformation",
+        "gta",
+        "inspired",
+        "mod",
+        "vehicle"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-22T12:42:42+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "actress",
+        "didn",
+        "during",
+        "even",
+        "filming",
+        "gta",
+        "know",
+        "mandy",
+        "on",
+        "plays",
+        "she"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-22T12:44:28+00:00"
+    },
+    {
+      "tokens": [
+        "devs",
+        "of",
+        "onimusha",
+        "regular",
+        "sword",
+        "want",
+        "way"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-22T12:44:52+00:00"
+    },
+    {
+      "tokens": [
+        "halo",
+        "hiring",
+        "lead",
+        "methodical",
+        "multiple",
+        "next",
+        "positions",
+        "started"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T12:53:27+00:00"
+    },
+    {
+      "tokens": [
+        "in",
+        "on",
+        "outage",
+        "platforms",
+        "prevents",
+        "signing",
+        "users"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T12:57:48+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "9",
+        "99",
+        "beta",
+        "fan",
+        "in",
+        "released",
+        "tournament",
+        "ue",
+        "unreal"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-22T13:01:06+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "xbox-global-outage-login-failure",
+      "title": "Глобальный сбой Xbox: пользователи не могут войти в аккаунты и запустить игры",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/xbox-outage-prevents-users-signing-in-all-platform/",
+      "summary": "22 декабря 2026 года Microsoft официально подтвердила масштабный сбой, затрагивающий все платформы Xbox. Проблема блокирует вход в профили, доступ к облачным сервисам и запуск большинства игр и приложений.",
+      "published_utc": "2026-12-22T13:01:53.459897+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Insider Gaming, GAMINGbible, TrueAchievements, The Independent)"
+    },
+    {
+      "id": "methodical-games-hiring-next-halo",
+      "title": "Студия Methodical Games начала набор ведущих разработчиков для новой Halo",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/methodical-games-hiring-halo-game/",
+      "summary": "Студия ищет арт-директора, рендер-инженера и ведущих геймдизайнеров для работы над новой Halo. В вакансиях не упоминается Unreal Engine 5, что порождает слухи об использовании собственного движка.",
+      "published_utc": "2026-12-22T13:01:53.459897+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "gta-6-actress-mandy-secret-filming",
+      "title": "Актриса GTA 6 не знала, что снимается в новой части игры",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/mandy-actress-didnt-know-working-on-gta-6",
+      "summary": "Лекси Шоаиби, озвучившая Мэнди, призналась IGN, что Rockstar не называла название проекта в процессе работы. Она догадалась о контексте только по упоминанию персонажа по имени Джейсон и специфике съемок.",
+      "published_utc": "2026-12-22T13:01:53.459897+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a1a64b2f44223f943bd1",
+      "title": "Unreal Tournament 99 Fan Remake in UE 5.9 Released in Beta",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/unreal-tournament-99-fan-remake-in-ue-5-9-released-in-beta/",
+      "summary": "Unreal Tournament fans, here is something for you. Two ex-Bethesda devs have released Project Tournament, a fan remake of Unreal Tournament 99 in Unreal Engine 5.9. Going into more detail, this first version of the fan remake is in a beta phase. It runs on desktop and has a browser build. Online play works out … Continue reading Unreal Tournament 99 Fan Remake in UE 5.9 Released in Beta →",
+      "published_utc": "2026-12-22T13:01:06+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "320973d76ad0425c5cff",
+      "title": "Way of the Sword devs want more regular Onimusha releases",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
+      "summary": "Capcom leads share vague ideas for what the next Onimusha game could look like…\nSource",
+      "published_utc": "2026-12-22T12:44:52+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "5a1ae988dd7f5327c959",
+      "title": "This GTA 5 Mod Adds GTA 6-Inspired Full Vehicle Deformation",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/this-gta-5-mod-adds-gta-6-inspired-full-vehicle-deformation/",
+      "summary": "Modder ‘friedifx’ has released a really cool mod that brings a GTA VI-inspired full vehicle-body deformation system to GTA 5 Enhanced. So, let’s see what this new mod is all about. Vehicle Damage VI gives cars in GTA 5 Enhanced a wider range of damage. When a car crashes, its roof, cabin, doors, and body … Continue reading This GTA 5 Mod Adds GTA 6-Inspired Full Vehicle Deformation →",
+      "published_utc": "2026-12-22T12:42:42+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "686cd5e4b1528f237e0f",
+      "title": "Escape from Tarkov’s UNTAR Control Content Locked to PvP Season Until 2027",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/escape-from-tarkov-untar-control-content-locked-2027/",
+      "summary": "Battlestate Games has confirmed that Escape from Tarkov's UNTAR Control content will be available ONLY for PvP Season players for now.",
+      "published_utc": "2026-12-22T12:31:57+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "sony-ps6-controller-negative-latency-patent",
       "title": "Патентом Sony для PS6 предусмотрен контроллер с «отрицательной задержкой»",
@@ -6937,30 +7150,6 @@
       "engagement": {}
     },
     {
-      "id": "6addb50a75140bdf54d4",
-      "title": "Game of the Year: Aaron's Top 5 PS5 Games of 2026",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-aarons-top-5-ps5-games-of-2026",
-      "summary": "Lovin' Leonida.\nOur individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of video producer Aaron Bayne .\n5. Escape the Backrooms\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-22T11:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "becf15ec7c7cc6c1cc76",
-      "title": "The Nintendo Museum's New Zelda Merch Might Be Its Coolest Collection Yet",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/the-nintendo-museums-new-zelda-merch-might-be-its-coolest-collection-yet",
-      "summary": "Rupees at the ready.\nAside from being able to see the company's rich history and play with some novelty games along the way, one of the Nintendo Museum's biggest selling points is its shop. From obscure Virtual Boy-branded items to giant Wiimote plushies, we long for most of the exclusive merchandise the museum has to offer. And as of today, that longing has only gotten stronger.\nNintendo shared on its museum socials",
-      "published_utc": "2026-12-22T11:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "feb4e37d1fd0e777d566",
       "title": "Samsung announces Exynos 2700 mobile SoC, makes no mention of AMD RDNA5 graphics",
       "source": "VideoCardz",
@@ -6968,18 +7157,6 @@
       "summary": "Samsung announces Exynos 2700 mobile SoC, rumored to feature an RDNA 5-derived GPU, but makes no mention of AMD Samsung unveils Xclipse 970 graphics with up to 33% higher performance...\nKeep on reading: Samsung announces Exynos 2700 mobile SoC, makes no mention of AMD RDNA5 graphics",
       "published_utc": "2026-12-22T10:47:05+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "9d6182e21aeae85a0f16",
-      "title": "3 New PS Plus Extra Games Available Now in Final Update of 2026",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/3-new-ps-plus-extra-games-available-now-in-final-update-of-2026",
-      "summary": "Merry Christmas.\nThe final three PS Plus Extra games of 2026 are available to download now – assuming you’re in the UK, USA, or Japan.\nDue to Sony’s experimental scheduling, subscribers elsewhere in the world will have already received your final update last week.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-22T10:30:00+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7727,54 +7904,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ff5028a304af1aac45b4",
-      "title": "Weibo Confirms BABYBAY Signing",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/weibo-confirms-babybay-signing/",
-      "summary": "Chinese organization Weibo Gaming has confirmed the signing of Andrej 'BABYBAY' Francisty to its Valorant roster.",
-      "published_utc": "2026-12-21T13:01:48+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "8cd04efe15abdaaa43bc",
-      "title": "CarX Drift Racing Online 2 - Release Date Announcement | PS5 Games",
-      "source": "YouTube: PlayStation",
-      "url": "https://www.youtube.com/watch?v=xnBhEvK_gvQ",
-      "summary": "CarX Drift Racing Online 2 brings authentic drift competition formats and modern championship judging to the next chapter of the series. Experience realistic vehicle physics and a detailed tire model. Develop your driving skills and prepare for competitive drifting.\nComing to Sony PlayStation on May 27, 2027.\n#ps5 #ps5games",
-      "published_utc": "2026-12-21T13:00:39+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "66353183ae3181465f23",
-      "title": "PlayStation Store’s Holiday Sale promotion starts December 21",
-      "source": "PlayStation Blog",
-      "url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/",
-      "summary": "Plan out your gaming holiday early with PlayStation Store’s latest promotion. For a limited time*, enjoy a wide range of discounts across multiple games, from blockbuster franchises, family-friendly cooperative adventures and many more. The sale runs through to January 20, and some titles leave before the promotion’s end, so be sure to check the dedicated promotion page for updates and discount pricing in your region",
-      "published_utc": "2026-12-21T13:00:13+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "b91152aee303c957f714",
-      "title": "Gear Up For The Holidays With XBOX Accessories",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/21/designed-for-xbox-holiday-gift-guide-2026/",
-      "summary": "Looking for the right gift for the player in your life? This year’s guide has something for every kind of gamer and every budget. You’ll find deals on custom controllers with XBOX Design Lab, limited editions inspired by Gears of War: E-Day and Forza Horizon 6 , and Designed for XBOX headsets, storage and charging gear from our partners. XBOX also turned 25 this year, so we’ve included anniversary gear for fans. You ",
-      "published_utc": "2026-12-21T13:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7790,28 +7919,28 @@
       "last_modified": "Tue, 22 Dec 2026 10:22:02 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 12:28:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 13:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"88964bbfdc02cee6a7de4c0d478cbfd9\"",
       "last_modified": "Tue, 22 Dec 2026 05:53:29 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"0921f3b0db888aa65fda707cc04ff7bd\"",
-      "last_modified": "Tue, 22 Dec 2026 12:04:02 GMT"
+      "etag": "W/\"3234f8d94b822714f726d4f995639f4a\"",
+      "last_modified": "Tue, 22 Dec 2026 12:59:48 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"98687dd885fbd425b21d85bdd62a76ca\""
+      "etag": "W/\"4aea8dec038d5ee59ae51b7e16d40b25\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a6d68-aeb\"",
-      "last_modified": "Tue, 22 Dec 2026 12:30:32 GMT"
+      "etag": "W/\"6b2a7470-af4\"",
+      "last_modified": "Tue, 22 Dec 2026 13:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 12:25:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 12:26:23 GMT"
+      "last_modified": "Tue, 22 Dec 2026 13:00:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7822,5 +7951,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T12:31:37.406266+00:00"
+  "updated_utc": "2026-12-22T13:01:53.762128+00:00"
 }
