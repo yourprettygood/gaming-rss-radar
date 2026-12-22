@@ -1,5 +1,6 @@
 {
   "seen": {
+    "9f51ad973e8d8ed36aaa": "2026-12-22T06:30:00+00:00",
     "90f0176fd3d88bb2b413": "2026-12-22T05:52:41.538000+00:00",
     "4cc0e118833f5736b43b": "2026-12-22T03:30:00+00:00",
     "253070ec18555ebaea8a": "2026-12-22T03:30:00+00:00",
@@ -6262,19 +6263,6 @@
     },
     {
       "tokens": [
-        "avatar",
-        "bolsters",
-        "dlc",
-        "fighter",
-        "fighting",
-        "legends",
-        "roster"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-20T06:55:00+00:00"
-    },
-    {
-      "tokens": [
         "0",
         "5",
         "avatar",
@@ -6372,9 +6360,30 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-22T02:00:16+00:00"
+    },
+    {
+      "tokens": [
+        "metacritic",
+        "of",
+        "worst"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-22T06:30:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "9f51ad973e8d8ed36aaa",
+      "title": "Metacritic Reveals \"The Worst Video Games Of 2026\"",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/metacritic-reveals-the-worst-video-games-of-2026",
+      "summary": "Did you play any of these games?\nIt's that time of year when everyone announces their favourite games, and as usual, the review aggregate website Metacritic is back at it with another \"worst games\" list.\n\"The worst video games of 2026\" covers the lowest-scoring games released between 1st January 2026 and 31st December 2026 . A Metascore requries at least four reviews from professional critics and any titles with \"few",
+      "published_utc": "2026-12-22T06:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "gta-6-biggest-video-game-launch-us-history-circana",
       "title": "GTA 6 — крупнейший запуск в истории США. Рекорды ноября 2026",
@@ -6448,18 +6457,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Insider Gaming: KotOR remake script rewritten from scratch for voiced protagonist by Saber Interactive."
-    },
-    {
-      "id": "e344a4360962d6bf589c",
-      "title": "Review: Silver Palace (PS5) - Sherlock Holmes Goes Gacha in This Surprisingly Good RPG",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/reviews/ps5/silver-palace",
-      "summary": "Elementary.\nAnime-style gacha games have become dime-a-dozen on the PS5, but Silver Palace manages to set itself apart from the crowd with a Sherlock Holmes -inspired detective storyline and a Victorian aesthetic that gives it a ton more identity compared to its peers.\nIn this free-to-play RPG, you’ll assume the role of a Detective – male or female – who returns to the steampunk city of Silvernia several years after ",
-      "published_utc": "2026-12-22T00:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "b5ce75f1967ba452cf1e",
@@ -7402,7 +7399,7 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 06:34:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 06:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"88964bbfdc02cee6a7de4c0d478cbfd9\"",
@@ -7416,14 +7413,14 @@
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a1a34-ad0\"",
-      "last_modified": "Tue, 22 Dec 2026 06:35:32 GMT"
+      "etag": "W/\"6b2a2011-ad0\"",
+      "last_modified": "Tue, 22 Dec 2026 07:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 06:32:32 GMT"
+      "last_modified": "Tue, 22 Dec 2026 07:00:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7434,5 +7431,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T06:37:16.438980+00:00"
+  "updated_utc": "2026-12-22T07:01:15.325212+00:00"
 }
