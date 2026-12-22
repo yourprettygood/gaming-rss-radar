@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ab68b3709380718f41f2": "2026-12-22T09:06:49+00:00",
     "5903bdb2dee74d871b83": "2026-12-22T09:00:36+00:00",
     "d2d00ae4dc1fbcf3cff5": "2026-12-22T09:00:00+00:00",
     "4a17cb9e9d30ff6d12fb": "2026-12-22T08:11:40+00:00",
@@ -4363,20 +4364,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "champions",
-        "future",
-        "mon",
-        "outlines",
-        "plans",
-        "pok",
-        "producer",
-        "updates"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-20T09:05:00+00:00"
-    },
-    {
-      "tokens": [
         "120",
         "fps",
         "frame",
@@ -6444,9 +6431,37 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-22T09:00:36+00:00"
+    },
+    {
+      "tokens": [
+        "bundle",
+        "date",
+        "fortnite",
+        "friends",
+        "how",
+        "in",
+        "items",
+        "skins",
+        "smiling",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T09:06:49+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ab68b3709380718f41f2",
+      "title": "How to Get Smiling Friends Skins in Fortnite—Release Date & Bundle Items",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/smiling-friends-skins-bundle-fortnite/",
+      "summary": "Here is the expected release time for the Smiling Friends bundle in Fortnite, along with rumors of what items the bundle will include.",
+      "published_utc": "2026-12-22T09:06:49+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "original-stalker-dx12-path-tracing-dlss",
       "title": "S.T.A.L.K.E.R. 2007 года получил полноценный Path Tracing и DLSS",
@@ -7449,18 +7464,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "af3dc915d92c64d6a6b0",
-      "title": "Japanese PC builder expands gaming PC lineup with refurbished DDR4 memory to reduce costs",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/japanese-pc-builder-expands-gaming-pc-lineup-with-refurbished-ddr4-memory-to-reduce-costs",
-      "summary": "Japanese PC builder expands gaming PC lineup with refurbished DDR4 memory to reduce costs Unitcom sells new gaming PCs with second-hand RAM Japanese system builder Unitcom has expanded its lineup...\nKeep on reading: Japanese PC builder expands gaming PC lineup with refurbished DDR4 memory to reduce costs",
-      "published_utc": "2026-12-21T09:20:29+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7476,28 +7479,28 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 09:00:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 09:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"88964bbfdc02cee6a7de4c0d478cbfd9\"",
       "last_modified": "Tue, 22 Dec 2026 05:53:29 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"125afdb86d436094083d7f4dc33ecba1\"",
-      "last_modified": "Tue, 22 Dec 2026 08:25:08 GMT"
+      "etag": "W/\"11ed1945240cfb1fbba075a74c33631d\"",
+      "last_modified": "Tue, 22 Dec 2026 09:07:48 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a3c31-ad0\"",
-      "last_modified": "Tue, 22 Dec 2026 09:00:33 GMT"
+      "etag": "W/\"6b2a4339-ad0\"",
+      "last_modified": "Tue, 22 Dec 2026 09:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 09:01:04 GMT"
+      "last_modified": "Tue, 22 Dec 2026 09:30:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7508,5 +7511,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T09:01:24.527221+00:00"
+  "updated_utc": "2026-12-22T09:31:28.051031+00:00"
 }
