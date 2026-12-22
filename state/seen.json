@@ -1,5 +1,9 @@
 {
   "seen": {
+    "77bea11e1a5671b373bd": "2026-12-22T11:58:30+00:00",
+    "8199227a2359b070e840": "2026-12-22T11:35:34+00:00",
+    "f7b7dba229d9253a2410": "2026-12-22T11:33:23+00:00",
+    "cba2ecfc41572d2d0fa0": "2026-12-22T11:31:04+00:00",
     "536132aa00e12b03a29c": "2026-12-22T11:09:21+00:00",
     "e1cd75e7a9c2feabb336": "2026-12-22T11:07:10+00:00",
     "a11e16c653edabc59e54": "2026-12-22T11:00:00+00:00",
@@ -4380,6 +4384,14 @@
       "sent_utc": "2026-12-22T11:31:36.660473+00:00",
       "url": "https://insider-gaming.com/dplus-kia-lck-slot-sale-missed-wages/",
       "tier": "RED"
+    },
+    {
+      "topic": "playstation-germany-christmas-disc-controversy",
+      "summary": "PlayStation Germany deletes awkward Christmas disc nostalgia post",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-22T12:01:45.471615+00:00",
+      "url": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4391,24 +4403,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "boss",
-        "but",
-        "dragon",
-        "fans",
-        "grown",
-        "he",
-        "keep",
-        "like",
-        "making",
-        "men",
-        "sorry",
-        "truly"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-20T11:57:30+00:00"
-    },
     {
       "tokens": [
         "ant272tue",
@@ -6635,9 +6629,116 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-22T11:09:21+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "2",
+        "arknights",
+        "devs",
+        "endfield",
+        "expanding",
+        "how",
+        "on",
+        "re",
+        "rethinking",
+        "they",
+        "version"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-22T11:31:04+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "come",
+        "control",
+        "does",
+        "escape",
+        "explained",
+        "season",
+        "tarkov",
+        "untar",
+        "update",
+        "when"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T11:33:23+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "4",
+        "available",
+        "frame",
+        "generation",
+        "hdr",
+        "is",
+        "linux",
+        "lossless",
+        "lsfg",
+        "on",
+        "scaling"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-22T11:35:34+00:00"
+    },
+    {
+      "tokens": [
+        "apparently",
+        "asking",
+        "at",
+        "christmas",
+        "discs",
+        "dunked",
+        "ending",
+        "forgetting",
+        "it",
+        "of",
+        "on",
+        "players"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-22T11:58:30+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "playstation-germany-christmas-disc-controversy",
+      "title": "Sony подняли на смех за ностальгию по дискам на фоне их отмены",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
+      "summary": "Аккаунт PlayStation Germany удалил праздничный пост с вопросом об играх под ёлкой после шквала критики. Игроки и аккаунт сохранения игр «Does it play?» обвинили Sony в лицемерии на фоне решения свернуть производство физических дисков к январю 2028 года. Ответное сообщение собрало более 202 тысяч лайков и 13 тысяч репостов.",
+      "published_utc": "2026-12-22T12:01:45.471615+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "8199227a2359b070e840",
+      "title": "Lossless Scaling’s LSFG 4.0 frame generation is now available on Linux with HDR support",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/lossless-scalings-lsfg-4-0-frame-generation-is-now-available-on-linux-with-hdr-support",
+      "summary": "Linux gets LSFG 4.0 just days after Windows Developer PancakeTAS has released version 2.1.0 of lsfg-vk, a project that brings Lossless Scaling's frame generation technology to Linux through Vulkan. The...\nKeep on reading: Lossless Scaling’s LSFG 4.0 frame generation is now available on Linux with HDR support",
+      "published_utc": "2026-12-22T11:35:34+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "f7b7dba229d9253a2410",
+      "title": "When Does Escape from Tarkov Season 2 Come Out? UNTAR Control Update, Explained",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/when-tarkov-season-2-comes-out-untar-control-explained/",
+      "summary": "Escape from Tarkov's second season is called UNTAR Control and it's set to drop very soon. When will it be released? Find out here.",
+      "published_utc": "2026-12-22T11:33:23+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "riot-games-forces-dplus-kia-lck-slot-sale",
       "title": "Riot Games принудительно продает слот Dplus KIA в LCK из-за долгов по зарплате",
@@ -6650,6 +6751,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Sheep Esports, Inven Global, Insider Gaming)"
+    },
+    {
+      "id": "cba2ecfc41572d2d0fa0",
+      "title": "Arknights: Endfield devs on how they’re expanding and rethinking gameplay with Version 2.0",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/arknights-endfield-devs-on-how-theyre-expanding-and-rethinking-gameplay-with-version-2-0/",
+      "summary": "Arknights: Endfield's developers discuss what's next for the free-to-play RPG…\nSource",
+      "published_utc": "2026-12-22T11:31:04+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "e1cd75e7a9c2feabb336",
@@ -7587,19 +7700,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "gta-6-pc-port-vodka-090-update",
-      "title": "Неофициальный ПК-порт GTA 6 под названием Vodka получил обновление 0.9.0",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/videotrailer-news/gta-6-pc-port-vodka-0-9-0-improves-frame-pacing-reduces-stutters/",
-      "summary": "Разработчик SKUZA выпустил обновление 0.9.0 для неофициального ПК-порта GTA 6 под названием Vodka. Новая версия направлена на улучшение эмуляции фреймплейсинга и уменьшение микрофризов. Новая система включена по умолчанию.",
-      "published_utc": "2026-12-21T12:01:28.183045+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (DSOGaming, GameGPU)"
     }
   ],
   "feed_cache": {
@@ -7615,28 +7715,28 @@
       "last_modified": "Tue, 22 Dec 2026 10:22:02 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 11:28:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 11:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"88964bbfdc02cee6a7de4c0d478cbfd9\"",
       "last_modified": "Tue, 22 Dec 2026 05:53:29 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"7151df34881d6b4e1eb51caf7e5a16e4\"",
-      "last_modified": "Tue, 22 Dec 2026 11:09:22 GMT"
+      "etag": "W/\"d7617b381b476064f41fcae49374bf81\"",
+      "last_modified": "Tue, 22 Dec 2026 11:55:29 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a5f58-ac7\"",
-      "last_modified": "Tue, 22 Dec 2026 11:30:32 GMT"
+      "etag": "W/\"6b2a6661-ad7\"",
+      "last_modified": "Tue, 22 Dec 2026 12:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Tue, 22 Dec 2026 11:07:10 GMT"
+      "last_modified": "Tue, 22 Dec 2026 11:58:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 11:25:55 GMT"
+      "last_modified": "Tue, 22 Dec 2026 11:58:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7647,5 +7747,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T11:31:37.007854+00:00"
+  "updated_utc": "2026-12-22T12:01:46.047960+00:00"
 }
