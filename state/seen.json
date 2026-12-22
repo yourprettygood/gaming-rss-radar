@@ -8299,22 +8299,6 @@
         "reposts": 0,
         "replies": 4
       }
-    },
-    {
-      "id": "6e7e744b2ee5fae883cf",
-      "title": "Jason Duval",
-      "source": "Bluesky: Shinobi602",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n57lfjlsfk2g",
-      "summary": "Jason Duval\n\n10/10 people skills\n[Bluesky engagement: 7 likes, 0 reposts, 1 replies]",
-      "published_utc": "2026-12-21T22:25:49.126000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 7,
-        "reposts": 0,
-        "replies": 1
-      }
     }
   ],
   "feed_cache": {
@@ -8330,7 +8314,7 @@
       "last_modified": "Tue, 22 Dec 2026 20:16:54 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 22:00:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 22:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"628af4f85b7a955482091400855edbcc\"",
@@ -8344,14 +8328,14 @@
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2af300-aed\"",
-      "last_modified": "Tue, 22 Dec 2026 22:00:32 GMT"
+      "etag": "W/\"6b2afa08-aed\"",
+      "last_modified": "Tue, 22 Dec 2026 22:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 21:59:04 GMT"
+      "last_modified": "Tue, 22 Dec 2026 22:30:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8362,5 +8346,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-22T22:01:08.223501+00:00"
+  "updated_utc": "2026-12-22T22:31:00.546995+00:00"
 }
