@@ -1,5 +1,10 @@
 {
   "seen": {
+    "ae7f3cc16a366d38c7ad": "2026-12-22T23:18:20+00:00",
+    "85ba952a8d08ec0a60a5": "2026-12-22T23:06:51.529000+00:00",
+    "ffdb677d639ad9e6e394": "2026-12-22T23:04:27+00:00",
+    "6d340a0e561f523d7a73": "2026-12-22T23:04:11+00:00",
+    "4bae14b1755defa45b32": "2026-12-22T23:04:09+00:00",
     "68368f1a1f364d442887": "2026-12-22T22:39:52+00:00",
     "50bf0ab3bb5d7da3f5c0": "2026-12-22T21:16:17+00:00",
     "e2946382070dacce5908": "2026-12-22T21:00:43+00:00",
@@ -4588,37 +4593,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "500",
-        "earlier",
-        "gamers",
-        "illegal",
-        "it",
-        "million",
-        "obligated",
-        "of",
-        "pass",
-        "peop",
-        "refund",
-        "saying"
-      ],
-      "source": "Bluesky: Stephen Totilo",
-      "first_seen_utc": "2026-12-20T23:01:40.691000+00:00"
-    },
-    {
-      "tokens": [
-        "03",
-        "3",
-        "5",
-        "online",
-        "released",
-        "version",
-        "witcher"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-20T23:25:47+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "4k",
         "an",
@@ -7356,9 +7330,116 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-22T22:39:52+00:00"
+    },
+    {
+      "tokens": [
+        "action",
+        "beginner",
+        "commentary",
+        "director",
+        "of",
+        "onimusha",
+        "sword",
+        "tips",
+        "way"
+      ],
+      "source": "YouTube: Capcom USA",
+      "first_seen_utc": "2026-12-22T23:04:09+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "be",
+        "ceo",
+        "karch",
+        "kotor",
+        "logical",
+        "matt",
+        "move",
+        "next",
+        "saber"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-22T23:06:51.529000+00:00"
+    },
+    {
+      "tokens": [
+        "anyone",
+        "legend",
+        "lpl",
+        "re",
+        "shanks",
+        "signs"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T23:18:20+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ae7f3cc16a366d38c7ad",
+      "title": "Shanks Re-Signs With Anyone’s Legend for the LPL 2027",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/shanks-stays-anyones-legend-lpl-2027/",
+      "summary": "Anyone's Legend have confirmed the contract extension of Chinese midlaner Shanks ahead of the 2027 LPL season",
+      "published_utc": "2026-12-22T23:18:20+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "85ba952a8d08ec0a60a5",
+      "title": "KOTOR 2 remake would be a \"logical next move\", says Saber CEO Matt Karch:",
+      "source": "Bluesky: Shinobi602",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n5c65tftc22o",
+      "summary": "KOTOR 2 remake would be a \"logical next move\", says Saber CEO Matt Karch:\n\n\"It would be a very, very logical next move for us, given the time, the energy, the effort, and the expense of doing the first one\"\n\n➡️ www.gamefile.news/p/sabers-ceo...\n[Bluesky engagement: 28 likes, 4 reposts, 0 replies]",
+      "published_utc": "2026-12-22T23:06:51.529000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 28,
+        "reposts": 4,
+        "replies": 0
+      }
+    },
+    {
+      "id": "ffdb677d639ad9e6e394",
+      "title": "Onimusha: Way of the Sword - Director's Commentary | Dairdara",
+      "source": "YouTube: Capcom USA",
+      "url": "https://www.youtube.com/watch?v=lHZlzpMYVAA",
+      "summary": "In Onimusha: Way of the Sword, Miyamoto Musashi's path will bring him into conflict with numerous formidable bosses. This time we'll be taking a look at the gluttonous Genma, Daidara. (Commentary: Director, Satoru Nihei)\nDemo available now!\nExperience the exhilarating swordplay action and earn yourself the save data bonus!\nCheck out the official site and social media account for the latest info.\nOfficial Site:\nOffici",
+      "published_utc": "2026-12-22T23:04:27+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "6d340a0e561f523d7a73",
+      "title": "Onimusha: Way of the Sword - Director's Commentary | Swordplay Fundamentals",
+      "source": "YouTube: Capcom USA",
+      "url": "https://www.youtube.com/watch?v=8-kMrpmxRQo",
+      "summary": "In Onimusha: Way of the Sword, Miyamoto Musashi's path will bring him into conflict with numerous formidable bosses. Let's go over some more core battle tips, with the Byakue fight as an example. (Commentary: Director, Satoru Nihei)\nDemo available now!\nExperience the exhilarating swordplay action and earn yourself the save data bonus!\nCheck out the official site and social media account for the latest info.\nOfficial ",
+      "published_utc": "2026-12-22T23:04:11+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "4bae14b1755defa45b32",
+      "title": "Onimusha: Way of the Sword - Director's Commentary | Beginner Action Tips",
+      "source": "YouTube: Capcom USA",
+      "url": "https://www.youtube.com/watch?v=Dk77l3EY_Ro",
+      "summary": "Play the demo to experience the exhilarating swordplay action and earn yourself the save data bonus!\nCheck out the official site and social media account for the latest info.\nOfficial Site:\nOfficial X Channel:\nSome footage was captured with enemy dismemberment death effects disabled.\nOnimusha: Way of the Sword, an all-new entry in the Onimusha series, plunges the Oni Gauntlet wielding protagonist, Miyamoto Musashi in",
+      "published_utc": "2026-12-22T23:04:09+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "68368f1a1f364d442887",
       "title": "Best Mobile Games To Play With Friends Online",
@@ -8311,28 +8392,28 @@
       "last_modified": "Tue, 22 Dec 2026 20:16:55 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 22:58:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 23:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"628af4f85b7a955482091400855edbcc\"",
       "last_modified": "Tue, 22 Dec 2026 18:15:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"344278d38721f1edf06f1f7aa5f863a8\"",
-      "last_modified": "Tue, 22 Dec 2026 22:39:53 GMT"
+      "etag": "W/\"c13dbc69934af62ca08437ddc312753b\"",
+      "last_modified": "Tue, 22 Dec 2026 23:18:21 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b0110-aed\"",
-      "last_modified": "Tue, 22 Dec 2026 23:00:32 GMT"
+      "etag": "W/\"6b2b0818-aee\"",
+      "last_modified": "Tue, 22 Dec 2026 23:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 23:01:06 GMT"
+      "last_modified": "Tue, 22 Dec 2026 23:29:29 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8343,5 +8424,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-22T23:01:26.915623+00:00"
+  "updated_utc": "2026-12-22T23:31:12.035528+00:00"
 }
