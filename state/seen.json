@@ -1,6 +1,8 @@
 {
   "seen": {
+    "fb925959ea124675fa8b": "2026-12-22T13:30:00+00:00",
     "a1a64b2f44223f943bd1": "2026-12-22T13:01:06+00:00",
+    "ed08e6efb8891caa7fcf": "2026-12-22T13:00:15+00:00",
     "689dae66ae1072d960c5": "2026-12-22T12:57:48+00:00",
     "23e172c2571f7a38cb7a": "2026-12-22T12:53:27+00:00",
     "320973d76ad0425c5cff": "2026-12-22T12:44:52+00:00",
@@ -176,6 +178,7 @@
     "08a266bf02d09d39c99d": "2026-12-20T14:32:14+00:00",
     "edb988c2590e869a5cfd": "2026-12-20T14:18:08+00:00",
     "2fdac48951a5a815ac60": "2026-12-20T14:00:00+00:00",
+    "ba07b99c0e96763a3ebb": "2026-12-20T14:00:00+00:00",
     "ef8b842cfedbf851fd85": "2026-12-20T13:56:10+00:00",
     "9c3775f65ed42a7a5884": "2026-12-20T13:42:44+00:00",
     "0ca8644b211d9a85e5e0": "2026-12-20T13:30:00+00:00",
@@ -4443,17 +4446,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "ananta",
-        "free",
-        "microtransactions",
-        "open",
-        "world"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-20T13:30:00+00:00"
-    },
-    {
-      "tokens": [
         "advice",
         "ai",
         "calls",
@@ -6885,9 +6877,47 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-22T13:01:06+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "building",
+        "dune",
+        "helldivers",
+        "otherworldly",
+        "weapons"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-22T13:00:15+00:00"
+    },
+    {
+      "tokens": [
+        "building",
+        "city",
+        "iconic",
+        "in",
+        "sell",
+        "sony",
+        "to",
+        "tokyo"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-22T13:30:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "fb925959ea124675fa8b",
+      "title": "Sony to Sell Iconic Sony City Building in Tokyo",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-to-sell-iconic-sony-city-building-in-tokyo",
+      "summary": "We built this city.\nSony will sell its iconic Sony City building in Tokyo’s Minato City to an undisclosed bidder.\nThe company’s global headquarters – owned and operated by Sony Life Insurance – provides a home to various subsidiaries, including PlayStation.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-22T13:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "xbox-global-outage-login-failure",
       "title": "Глобальный сбой Xbox: пользователи не могут войти в аккаунты и запустить игры",
@@ -6932,6 +6962,18 @@
       "url": "https://www.dsogaming.com/news/unreal-tournament-99-fan-remake-in-ue-5-9-released-in-beta/",
       "summary": "Unreal Tournament fans, here is something for you. Two ex-Bethesda devs have released Project Tournament, a fan remake of Unreal Tournament 99 in Unreal Engine 5.9. Going into more detail, this first version of the fan remake is in a beta phase. It runs on desktop and has a browser build. Online play works out … Continue reading Unreal Tournament 99 Fan Remake in UE 5.9 Released in Beta →",
       "published_utc": "2026-12-22T13:01:06+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "ed08e6efb8891caa7fcf",
+      "title": "Helldivers 2 x Dune - Building Otherworldly Weapons | PS5 & PC Games",
+      "source": "YouTube: PlayStation",
+      "url": "https://www.youtube.com/watch?v=4S7FO2VLn30",
+      "summary": "Niklas Malmborg, Combat Area Director and Magnus Nyström, Expert 3D Artist from Arrowhead sit with Finley Harlocker, Property Master of Dune Part Three, to discuss HELLDIVERS 2's latest Legendary Warbond, Desert Legionnaires.\n#ps5 #ps5games #pcgames #helldivers2 #dunemovie\nRated Mature",
+      "published_utc": "2026-12-22T13:00:15+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -7880,30 +7922,6 @@
         "reposts": 0,
         "replies": 0
       }
-    },
-    {
-      "id": "34f3d7619255610c8a7f",
-      "title": "MSI GeForce RTX 5070 Doctor Doom Edition goes on sale in the US at $940",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/msi-geforce-rtx-5070-doctor-doom-edition-goes-on-sale-in-the-us-at-940",
-      "summary": "MSI's Marvel-themed RTX 5070 reaches the US MSI's GeForce RTX 5070 12G DOCTOR DOOM EDITION OC is now available in the United States. Newegg is selling the graphics card for...\nKeep on reading: MSI GeForce RTX 5070 Doctor Doom Edition goes on sale in the US at $940",
-      "published_utc": "2026-12-21T13:18:12+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "29588639c3bb75cae5f6",
-      "title": "Sony Wins Dismissal of Lawsuit as Judge Rules It Doesn’t Have to Share US Tariff Refunds With PS5 Buyers",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/sony-wins-dismissal-of-lawsuit-as-judge-rules-it-doesnt-have-to-share-us-tariff-refunds-with-ps5-buyers",
-      "summary": "Buying a PS5 has become more expensive over the past year , not just because of rising memory costs but also due to the tariffs introduced by the Trump administration.\nNow that Sony is getting some of that tariff money back from the U.S. government, some PlayStation owners believe they should get a share of it too.\nHowever, a U.S. judge has now ruled against the consumers who took Sony to court.\nRELATED\nSony Uses Cig",
-      "published_utc": "2026-12-21T13:07:05+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7919,28 +7937,28 @@
       "last_modified": "Tue, 22 Dec 2026 10:22:02 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 13:00:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 13:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"88964bbfdc02cee6a7de4c0d478cbfd9\"",
       "last_modified": "Tue, 22 Dec 2026 05:53:29 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"3234f8d94b822714f726d4f995639f4a\"",
-      "last_modified": "Tue, 22 Dec 2026 12:59:48 GMT"
+      "etag": "W/\"d22d14a26f401e431e59a70cb795a380\"",
+      "last_modified": "Tue, 22 Dec 2026 13:07:15 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"4aea8dec038d5ee59ae51b7e16d40b25\""
+      "etag": "W/\"79d218f216d735836ce2c1d0e42a6fcd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a7470-af4\"",
-      "last_modified": "Tue, 22 Dec 2026 13:00:32 GMT"
+      "etag": "W/\"6b2a7b79-af5\"",
+      "last_modified": "Tue, 22 Dec 2026 13:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 12:25:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 13:00:52 GMT"
+      "last_modified": "Tue, 22 Dec 2026 13:31:08 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7951,5 +7969,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T13:01:53.762128+00:00"
+  "updated_utc": "2026-12-22T13:31:30.661575+00:00"
 }
