@@ -1,5 +1,9 @@
 {
   "seen": {
+    "f9d28c1109f860dbb660": "2026-12-22T16:12:26+00:00",
+    "1220e455b88e4ffb1c35": "2026-12-22T16:00:12+00:00",
+    "b5fe14be0c64a31bd50c": "2026-12-22T16:00:00+00:00",
+    "ba8b7ae0648513e3f9d0": "2026-12-22T15:58:09+00:00",
     "8e662b066212f5809f4c": "2026-12-22T15:20:00+00:00",
     "13c7f6e8aaf21510e3ca": "2026-12-22T15:19:54.737000+00:00",
     "6d665c7541027bb6bfd7": "2026-12-22T15:15:37+00:00",
@@ -4126,14 +4130,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "amd-radeon-rx-9070-xt-dlss-ray-reconstruction-performance-drop",
-      "summary": "AMD RX 9070 XT loses performance running DLSS Ray Reconstruction",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-19T16:01:31.189197+00:00",
-      "url": "https://videocardz.com/newz/amd-radeon-rx-9070-xt-runs-dlss-ray-reconstruction-but-loses-up-to-half-its-performance-review-shows",
-      "tier": "HOT"
-    },
-    {
       "topic": "ps5-social-engineering-scandal-bleaker",
       "summary": "PS5 social engineering scandal points to inside job leak",
       "source": "Push Square",
@@ -6977,9 +6973,116 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-22T15:20:00+00:00"
+    },
+    {
+      "tokens": [
+        "astralis",
+        "bucharest",
+        "depart",
+        "pgl",
+        "staehr",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T15:58:09+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "classic",
+        "in",
+        "of",
+        "onimusha",
+        "revives",
+        "style",
+        "sublime",
+        "sword",
+        "utterly",
+        "way",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-22T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "added",
+        "classics",
+        "in",
+        "plus",
+        "ps",
+        "revisiting",
+        "worth"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-22T16:00:12+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "5",
+        "asrock",
+        "b760",
+        "ddr4",
+        "motherboards",
+        "pcie",
+        "support",
+        "two"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-22T16:12:26+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "f9d28c1109f860dbb660",
+      "title": "ASRock launches two B760 motherboards with DDR4 and PCIe 5.0 support",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/asrock-launches-two-b760-motherboards-with-ddr4-and-pcie-5-0-support",
+      "summary": "ASRock continues to release LGA1700 motherboards in 2026 ASRock has started selling two Intel B760 motherboards that combine DDR4 memory support with PCI Express 5.0 graphics connectivity. The B760 Pro...\nKeep on reading: ASRock launches two B760 motherboards with DDR4 and PCIe 5.0 support",
+      "published_utc": "2026-12-22T16:12:26+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "1220e455b88e4ffb1c35",
+      "title": "10 PlayStation PS Plus Classics added in 2026 worth revisiting",
+      "source": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/",
+      "summary": "The PlayStation Plus Classics Catalog is brimming with big names, hidden gems, and timeless classics – and 2026’s inclusions have only added to that growing number. As we shuffle towards the end of the year, it’s the perfect time to highlight some of the timeless games available to PlayStation Plus Premium members that you might have missed or should revisit. Read on to ensure there’s never a dull moment during your ",
+      "published_utc": "2026-12-22T16:00:12+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "b5fe14be0c64a31bd50c",
+      "title": "Game of the Year: #10 - Onimusha: Way of the Sword Revives a Classic Series in Utterly Sublime Style",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-10-onimusha-way-of-the-sword-revives-a-classic-series-in-utterly-sublime-style",
+      "summary": "Next-Genma.\nMany had thought Capcom's once beloved series had been completely abandoned, but Onimusha: Way of the Sword brought it back with one hell of a bang.\nThere's no question that this is a different kind of Onimusha — a much more modern interpretation of the property. But if there's one thing Capcom knows, it's action — and the action in Way of the Sword is absolutely peak.\nRead the full article on pushsquare.",
+      "published_utc": "2026-12-22T16:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "ba8b7ae0648513e3f9d0",
+      "title": "Staehr to Depart Astralis After PGL Bucharest 2027",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/staehr-to-depart-astralis-after-pgl-bucharest-2027/",
+      "summary": "Astralis has announced the departure of Victor 'Staehr' Staehr from its Counter-Strike roster, but not before PGL Bucharest 2027.",
+      "published_utc": "2026-12-22T15:58:09+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "digital-foundry-best-game-graphics-2026",
       "title": "Digital Foundry назвала игры с лучшей графикой за 2026 год",
@@ -7918,74 +8021,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ps5-native-windows-11-mod",
-      "title": "PS5 превратили в полноценный ПК: Windows 11 теперь работает на консоли нативно",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/playstation-5-now-runs-windows-11-natively-with-amd-gpu-drivers-and-dualsense-support",
-      "summary": "Разработчик mr-Native выпустил проект PSWloader, позволяющий запускать Windows 11 на взломанных PS5 через кастомный UEFI. Система поддерживает DirectX 12 Ultimate, Vulkan, OpenGL 4.6, а также позволяет разблокировать все 40 GPU-ядер на PS5/Slim и 60 ядер на PS5 Pro. Античиты вроде Vanguard или BattlEye не работают из-за отсутствия цифровой подписи драйверов.",
-      "published_utc": "2026-12-21T16:31:23.279610+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "gta-6-ernesto-dlc-tease",
-      "title": "Актер GTA 6 высказался о возможном DLC про Эрнесто и Рэймонда",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/gta-6-dlc-ernesto-raymond-interview-actor/",
-      "summary": "Эд Трукко, подаривший голос Эрнесто, признался в интервью, что записывал реплики еще в 2021 году и забыл о роли до выхода игры. Актер подтвердил, что предыстория конфликта Эрнесто и Рэймонда осталась нераскрытой, и выразил надежду на выход DLC, хотя официальной информации от Rockstar Games пока нет.",
-      "published_utc": "2026-12-21T16:31:23.279610+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "9c9167aa01f663b2b12d",
-      "title": "God Save Birmingham to be published by Devolver Digital www.gematsu.com/2026/12/god-...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n56w4yu4ks2f",
-      "summary": "God Save Birmingham to be published by Devolver Digital www.gematsu.com/2026/12/god-...\n[Bluesky engagement: 4 likes, 1 reposts, 0 replies]",
-      "published_utc": "2026-12-21T16:05:14.555000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 4,
-        "reposts": 1,
-        "replies": 0
-      }
-    },
-    {
-      "id": "5d2d9d5b51e9336758ca",
-      "title": "God Save Birmingham to be published by Devolver Digital",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/god-save-birmingham-to-be-published-by-devolver-digital",
-      "summary": "Medieval Birmingham-set physics-driven zombie survival simulator God Save Birmingham, formerly published by Kakao Games, will …\nSource",
-      "published_utc": "2026-12-21T16:05:03+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "43bbae30118d44f2cc1a",
-      "title": "ReStory now available for iOS, Android www.gematsu.com/2026/12/rest...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n56uoztr522f",
-      "summary": "ReStory now available for iOS, Android www.gematsu.com/2026/12/rest...",
-      "published_utc": "2026-12-21T16:02:15.246242+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 8,
-        "reposts": 0,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -7997,32 +8032,32 @@
       "last_modified": "Mon, 21 Dec 2026 18:05:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"76a2c4f78a2859a75c0ab7ec879abf8b\"",
-      "last_modified": "Tue, 22 Dec 2026 10:22:02 GMT"
+      "etag": "\"133ed746ab7e30ac662ad5a8e7a0e6e9\"",
+      "last_modified": "Tue, 22 Dec 2026 16:00:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 16:00:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 16:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"f8557fd83507832d9e04fd4d802ac620\"",
       "last_modified": "Tue, 22 Dec 2026 14:58:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"20ea7d92dde1f61074fce39537034931\"",
-      "last_modified": "Tue, 22 Dec 2026 15:00:49 GMT"
+      "etag": "W/\"99ecde02b878a1fedf05b4afc633cda9\"",
+      "last_modified": "Tue, 22 Dec 2026 15:58:11 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"79d218f216d735836ce2c1d0e42a6fcd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a9ea0-aee\"",
-      "last_modified": "Tue, 22 Dec 2026 16:00:32 GMT"
+      "etag": "W/\"6b2aa5a8-aee\"",
+      "last_modified": "Tue, 22 Dec 2026 16:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 15:58:40 GMT"
+      "last_modified": "Tue, 22 Dec 2026 16:29:27 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8033,5 +8068,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T16:01:08.841775+00:00"
+  "updated_utc": "2026-12-22T16:31:34.320495+00:00"
 }
