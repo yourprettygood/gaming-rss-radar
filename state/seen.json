@@ -1,5 +1,6 @@
 {
   "seen": {
+    "134fe8c2dacf87058370": "2026-12-22T20:02:18.882000+00:00",
     "60e57c06047beb23b22a": "2026-12-22T19:30:00+00:00",
     "7b6199f375d80900e753": "2026-12-22T19:23:54+00:00",
     "26f24dd49cca5bc684c4": "2026-12-22T18:45:00+00:00",
@@ -4544,6 +4545,14 @@
       "sent_utc": "2026-12-22T19:01:39.874689+00:00",
       "url": "https://insider-gaming.com/aion-shutting-down-in-north-america-after-17-years/",
       "tier": "HOT"
+    },
+    {
+      "topic": "saber-ceo-kotor-remake-interview-gamefile",
+      "summary": "Saber CEO discusses KOTOR remake status and development",
+      "source": "Bluesky: Stephen Totilo",
+      "sent_utc": "2026-12-22T20:31:21.365023+00:00",
+      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n5btttoqyk2k",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -7299,9 +7308,34 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-22T19:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "tomorrow",
+        "wish"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-22T20:02:18.882000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "saber-ceo-kotor-remake-interview-gamefile",
+      "title": "Глава Saber о ремейке KOTOR: «Хотел бы выпустить его завтра»",
+      "source": "Bluesky: Stephen Totilo",
+      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n5btttoqyk2k",
+      "summary": "CEO Saber Мэтт Карч заявил, что ремейк KOTOR — самый дорогой проект в истории студии. Разработка была перенесена из Aspyr в Mad Head Studios (ныне Saber Serbia), а после утечки трейлера перед The Game Awards Джефф Кигли потребовал оплату за показ ролика, который изначально должен был быть бесплатным.",
+      "published_utc": "2026-12-22T20:31:21.365023+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 15,
+        "reposts": 3,
+        "replies": 1
+      },
+      "verification_ru": "🔎 Первоисточник: Game File (Stephen Totilo)"
+    },
     {
       "id": "60e57c06047beb23b22a",
       "title": "Guide: 60+ Of The Best Switch 1 & 2 Games Discounted In Nintendo's 'Play The Hits' Sale (North America)",
@@ -8252,22 +8286,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "683bef77f9dd2a28bcc4",
-      "title": "Microsoft has recreated the classic Bliss wallpaper from Windows XP with a modern twist",
-      "source": "Bluesky: Tom Warren",
-      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n57entsrls26",
-      "summary": "Microsoft has recreated the classic Bliss wallpaper from Windows XP with a modern twist\n[Bluesky engagement: 7 likes, 1 reposts, 4 replies]",
-      "published_utc": "2026-12-21T20:25:12.083000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 7,
-        "reposts": 1,
-        "replies": 4
-      }
     }
   ],
   "feed_cache": {
@@ -8279,11 +8297,11 @@
       "last_modified": "Tue, 22 Dec 2026 18:30:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"133ed746ab7e30ac662ad5a8e7a0e6e9\"",
-      "last_modified": "Tue, 22 Dec 2026 16:00:29 GMT"
+      "etag": "\"2217984a7c744dd8fb90e0dc3f13a6d6\"",
+      "last_modified": "Tue, 22 Dec 2026 20:16:54 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 20:00:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 20:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"628af4f85b7a955482091400855edbcc\"",
@@ -8304,7 +8322,7 @@
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 20:00:03 GMT"
+      "last_modified": "Tue, 22 Dec 2026 20:31:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8315,5 +8333,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-22T20:01:37.203594+00:00"
+  "updated_utc": "2026-12-22T20:31:21.901868+00:00"
 }
