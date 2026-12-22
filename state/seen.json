@@ -1,5 +1,16 @@
 {
   "seen": {
+    "514a1747e340177ba300": "2026-12-22T14:27:06+00:00",
+    "fa4652a40d03d694d2a8": "2026-12-22T14:26:50+00:00",
+    "dcb6c24214581a8f587c": "2026-12-22T14:19:37.378000+00:00",
+    "002750df8d9fb1bbccae": "2026-12-22T14:19:26+00:00",
+    "3df11e995b1594c484f4": "2026-12-22T14:15:00+00:00",
+    "26d22a18a2a041596486": "2026-12-22T14:11:45+00:00",
+    "4ee624e71e00ce86d342": "2026-12-22T14:08:49.965000+00:00",
+    "dd509f1aca12e022cad9": "2026-12-22T14:08:00+00:00",
+    "0fcc24f5239781220169": "2026-12-22T14:07:52+00:00",
+    "10113313485b5a8cbf37": "2026-12-22T14:05:58.036000+00:00",
+    "ee161d9ded901491950e": "2026-12-22T14:03:22.883000+00:00",
     "16da8f0391aff0038d4b": "2026-12-22T13:56:31.181000+00:00",
     "16d79578ba7bb8f5046e": "2026-12-22T13:53:24+00:00",
     "aa5d96ece8bb661ae153": "2026-12-22T13:50:26+00:00",
@@ -4449,6 +4460,30 @@
       "sent_utc": "2026-12-22T14:02:19.470488+00:00",
       "url": "https://mp1st.com/news/xbox-live-down-december-22-players-unable-sign-in",
       "tier": "RED"
+    },
+    {
+      "topic": "zelda-live-action-movie-first-trailer",
+      "summary": "Nintendo releases first live-action Zelda movie trailer",
+      "source": "Gematsu",
+      "sent_utc": "2026-12-22T14:31:39.700492+00:00",
+      "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer",
+      "tier": "RED"
+    },
+    {
+      "topic": "bungie-marathon-symbiosis-update-pve",
+      "summary": "Marathon Symbiosis update brings record high player satisfaction",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-22T14:31:39.700492+00:00",
+      "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
+      "tier": "HOT"
+    },
+    {
+      "topic": "doom-3-running-on-3d-printer",
+      "summary": "Modders run DOOM 3 at 30 FPS on 3D printer",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-22T14:31:39.700492+00:00",
+      "url": "https://videocardz.com/newz/modders-get-doom-3-running-at-30-fps-on-a-3d-printer",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -6192,24 +6227,6 @@
     },
     {
       "tokens": [
-        "as",
-        "box",
-        "cancelled",
-        "collector",
-        "enhanced",
-        "experience",
-        "god",
-        "laufey",
-        "of",
-        "orders",
-        "pre",
-        "prepares"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-20T14:18:08+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "adds",
         "cross",
@@ -6922,9 +6939,178 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-22T13:53:24+00:00"
+    },
+    {
+      "tokens": [
+        "adds",
+        "cast",
+        "legend",
+        "of",
+        "zelda"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-22T14:05:58.036000+00:00"
+    },
+    {
+      "tokens": [
+        "com",
+        "legend",
+        "nij2",
+        "of",
+        "www",
+        "youtube",
+        "zelda"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-22T14:08:49.965000+00:00"
+    },
+    {
+      "tokens": [
+        "cast",
+        "in",
+        "movie",
+        "photos",
+        "released",
+        "sony",
+        "zelda"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-22T14:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "action",
+        "debut",
+        "legend",
+        "live",
+        "movie",
+        "of",
+        "zelda"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-22T14:19:26+00:00"
+    },
+    {
+      "tokens": [
+        "bones",
+        "broke",
+        "bungie",
+        "ever",
+        "highest",
+        "in",
+        "marathon",
+        "move",
+        "pve",
+        "reset",
+        "resulted",
+        "satisfaction"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-22T14:26:50+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "30",
+        "3d",
+        "at",
+        "doom",
+        "fps",
+        "modders",
+        "on",
+        "printer",
+        "running"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-22T14:27:06+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "zelda-live-action-movie-first-trailer",
+      "title": "Вышел первый трейлер игрового фильма по The Legend of Zelda!",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer",
+      "summary": "Nintendo, Sony Pictures Entertainment, Columbia Pictures и A2 Productions выпустили дебютный трейлер полнометражного фильма по The Legend of Zelda в ходе презентации Nintendo Direct 22 декабря 2026 года.",
+      "published_utc": "2026-12-22T14:31:39.700492+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Gematsu, IGN, Entertainment Weekly, UPI)"
+    },
+    {
+      "id": "doom-3-running-on-3d-printer",
+      "title": "Энтузиасты запустили DOOM 3 на 3D-принтере со скоростью 30 FPS",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/modders-get-doom-3-running-at-30-fps-on-a-3d-printer",
+      "summary": "Разработчики Дамиан Борковский и Павел Ярчак запустили DOOM 3 на материнской плате 3D-принтера Snapmaker U1 со средним показателем около 30 FPS. Проект использует кастомную прошивку Fluid U1 с аппаратным ускорением графического процессора Arm Mali-G52.",
+      "published_utc": "2026-12-22T14:31:39.700492+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "bungie-marathon-symbiosis-update-pve",
+      "title": "Обновление Symbiosis спасло Marathon и дало рекордный уровень счастья игроков",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
+      "summary": "Генеральный менеджер Marathon Джош Дин сообщил, что переход на PvE с патчем Symbiosis привел к «самым высоким показателям удовлетворенности в игре за всю историю». В марте выйдет крупное обновление Evolved и бесплатная версия Free Starter Edition.",
+      "published_utc": "2026-12-22T14:31:39.700492+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "dcb6c24214581a8f587c",
+      "title": "The Legend of Zelda live-action movie debut trailer www.gematsu.com/2026/12/the-...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5bap2phak2w",
+      "summary": "The Legend of Zelda live-action movie debut trailer www.gematsu.com/2026/12/the-...\n[Bluesky engagement: 10 likes, 2 reposts, 0 replies]",
+      "published_utc": "2026-12-22T14:19:37.378000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 10,
+        "reposts": 2,
+        "replies": 0
+      }
+    },
+    {
+      "id": "4ee624e71e00ce86d342",
+      "title": "The Legend of Zelda – Official Trailer www.youtube.com/watch?v=nij2...",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5ba3rc3vc2r",
+      "summary": "The Legend of Zelda – Official Trailer www.youtube.com/watch?v=nij2...\n[Quoted @wario64.bsky.social]: The Legend of Zelda (movie)\n[Bluesky engagement: 119 likes, 51 reposts, 10 replies]",
+      "published_utc": "2026-12-22T14:08:49.965000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 119,
+        "reposts": 51,
+        "replies": 10
+      }
+    },
+    {
+      "id": "10113313485b5a8cbf37",
+      "title": "The Legend of Zelda cast adds:",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5b7wndic22r",
+      "summary": "The Legend of Zelda cast adds:\n\n-Uli Latukefu - Ganandorf\n-Dichen Lachman - Impa\n-Sam Neill - King Rhoam\n-Simon Helberg - Beedle\n[Bluesky engagement: 284 likes, 93 reposts, 16 replies]",
+      "published_utc": "2026-12-22T14:05:58.036000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 284,
+        "reposts": 93,
+        "replies": 16
+      }
+    },
     {
       "id": "xbox-live-global-outage-devember-2026",
       "title": "Сервисы Xbox Live упали: игроки не могут войти в аккаунты",
@@ -6946,18 +7132,6 @@
       "summary": "FaZe Clan has announced the signing of four new players to its Counter-Strike academy roster as part of its FaZe Up Next academy project.",
       "published_utc": "2026-12-22T13:50:26+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "fb925959ea124675fa8b",
-      "title": "Sony to Sell Iconic Sony City Building in Tokyo",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/sony-to-sell-iconic-sony-city-building-in-tokyo",
-      "summary": "We built this city.\nSony will sell its iconic Sony City building in Tokyo’s Minato City to an undisclosed bidder.\nThe company’s global headquarters – owned and operated by Sony Life Insurance – provides a home to various subsidiaries, including PlayStation.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-22T13:30:00+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7031,18 +7205,6 @@
       "summary": "Niklas Malmborg, Combat Area Director and Magnus Nyström, Expert 3D Artist from Arrowhead sit with Finley Harlocker, Property Master of Dune Part Three, to discuss HELLDIVERS 2's latest Legendary Warbond, Desert Legionnaires.\n#ps5 #ps5games #pcgames #helldivers2 #dunemovie\nRated Mature",
       "published_utc": "2026-12-22T13:00:15+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "320973d76ad0425c5cff",
-      "title": "Way of the Sword devs want more regular Onimusha releases",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
-      "summary": "Capcom leads share vague ideas for what the next Onimusha game could look like…\nSource",
-      "published_utc": "2026-12-22T12:44:52+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7122,18 +7284,6 @@
       "engagement": {}
     },
     {
-      "id": "2df99f4a40bbe5c58475",
-      "title": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
-      "summary": "BioShock lead creator Ken Levine was apparently very briefly consulted about the BioShock Remake, he's revealed, despite no longer working on the franchise and making a spiritual successor to it, called Judas.\nRead more",
-      "published_utc": "2026-12-22T12:25:40+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "ca9a18f2321703b58d48",
       "title": "🚨 UPCOMING RELEASE 🚨",
       "source": "Bluesky: billbil-kun",
@@ -7199,30 +7349,6 @@
       "verification_ru": "✅ Подтверждено (Sheep Esports, Inven Global, Insider Gaming)"
     },
     {
-      "id": "cba2ecfc41572d2d0fa0",
-      "title": "Arknights: Endfield devs on how they’re expanding and rethinking gameplay with Version 2.0",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/arknights-endfield-devs-on-how-theyre-expanding-and-rethinking-gameplay-with-version-2-0/",
-      "summary": "Arknights: Endfield's developers discuss what's next for the free-to-play RPG…\nSource",
-      "published_utc": "2026-12-22T11:31:04+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "e1cd75e7a9c2feabb336",
-      "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
-      "summary": "Epic Games might be all-in on supporting generative AI tools and language models, but it doesn't want them trained on games it publishes. The company has released new terms of service agreements for games like Fortnite and Fall Guys , and others, prohibiting the training of LLMs on them.\nRead more",
-      "published_utc": "2026-12-22T11:07:10+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "gta-6-spoiler-interview-rockstar-boss-ending",
       "title": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
       "source": "VGC",
@@ -7234,18 +7360,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Video Games Chronicle)"
-    },
-    {
-      "id": "a11e16c653edabc59e54",
-      "title": "NetEase live-service title Destiny: Rising to \"cease operations\" in February 2027",
-      "source": "GamesIndustry.biz",
-      "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
-      "summary": "NetEase's live-service mobile spin-off Destiny: Rising will \"cease operations\" on February 21, 2027.\nRead more",
-      "published_utc": "2026-12-22T11:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "feb4e37d1fd0e777d566",
@@ -7953,11 +8067,11 @@
       "last_modified": "Tue, 22 Dec 2026 10:22:02 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 13:58:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 14:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"d85d4fe0e94d5586ac9124c687e48b54\"",
-      "last_modified": "Tue, 22 Dec 2026 13:41:17 GMT"
+      "etag": "\"9b380d4b7eb84d6eb4ed51715bfae22f\"",
+      "last_modified": "Tue, 22 Dec 2026 14:20:49 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"c10edb4b69a3b0fe19134f11f7676fc5\"",
@@ -7967,14 +8081,14 @@
       "etag": "W/\"79d218f216d735836ce2c1d0e42a6fcd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a8280-afb\"",
-      "last_modified": "Tue, 22 Dec 2026 14:00:32 GMT"
+      "etag": "W/\"6b2a8988-aed\"",
+      "last_modified": "Tue, 22 Dec 2026 14:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Tue, 22 Dec 2026 12:25:40 GMT"
+      "last_modified": "Tue, 22 Dec 2026 14:26:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 13:56:40 GMT"
+      "last_modified": "Tue, 22 Dec 2026 14:28:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7985,5 +8099,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T14:02:19.872804+00:00"
+  "updated_utc": "2026-12-22T14:31:40.055996+00:00"
 }
