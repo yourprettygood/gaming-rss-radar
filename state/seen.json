@@ -1,5 +1,11 @@
 {
   "seen": {
+    "50aded5d896a18364be8": "2026-12-22T12:30:11+00:00",
+    "3d2708f706e1e1c26f4a": "2026-12-22T12:28:48+00:00",
+    "2df99f4a40bbe5c58475": "2026-12-22T12:25:40+00:00",
+    "ca9a18f2321703b58d48": "2026-12-22T12:18:06.173000+00:00",
+    "65728fb7166f412a2c34": "2026-12-22T12:07:26+00:00",
+    "16378f80a5868f95ecc9": "2026-12-22T12:04:00+00:00",
     "77bea11e1a5671b373bd": "2026-12-22T11:58:30+00:00",
     "8199227a2359b070e840": "2026-12-22T11:35:34+00:00",
     "f7b7dba229d9253a2410": "2026-12-22T11:33:23+00:00",
@@ -4082,14 +4088,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "rgg-studio-boss-like-a-dragon-female-fanbase-controversy",
-      "summary": "RGG Studio boss says female Like a Dragon fans leaving would be fine",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-19T12:01:54.197179+00:00",
-      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
-      "tier": "RED"
-    },
-    {
       "topic": "lossless-scaling-3-3-lsfg-4-0",
       "summary": "Lossless Scaling 3.3 update brings LSFG 4.0 frame generation",
       "source": "VideoCardz",
@@ -4392,6 +4390,22 @@
       "sent_utc": "2026-12-22T12:01:45.471615+00:00",
       "url": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
       "tier": "HOT"
+    },
+    {
+      "topic": "sony-ps6-controller-negative-latency-patent",
+      "summary": "Sony patent outlines PS6 controller negative latency tech",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-22T12:31:36.756086+00:00",
+      "url": "https://insider-gaming.com/sony-patent-ps6-negative-latency/",
+      "tier": "RED"
+    },
+    {
+      "topic": "mass-effect-5-cancelled-combat-footage-leak",
+      "summary": "Cancelled Mass Effect project combat footage leaks online",
+      "source": "VGC",
+      "sent_utc": "2026-12-22T12:31:36.756086+00:00",
+      "url": "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4403,38 +4417,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "ant272tue",
-        "antgamer",
-        "display",
-        "lg",
-        "oled",
-        "panel",
-        "rgb",
-        "stripe"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-20T12:13:18+00:00"
-    },
-    {
-      "tokens": [
-        "000",
-        "500",
-        "copies",
-        "domain",
-        "hit",
-        "in",
-        "indie",
-        "less",
-        "months",
-        "person",
-        "queen",
-        "sells"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-20T12:31:00+00:00"
-    },
     {
       "tokens": [
         "ananta",
@@ -6700,9 +6682,162 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-22T11:58:30+00:00"
+    },
+    {
+      "tokens": [
+        "achieve",
+        "controller",
+        "how",
+        "latency",
+        "negative",
+        "patent",
+        "ps6",
+        "sony",
+        "suggests"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T12:04:00+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "appears",
+        "effect",
+        "footage",
+        "mass",
+        "online",
+        "planned"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-22T12:07:26+00:00"
+    },
+    {
+      "tokens": [
+        "always",
+        "bioshock",
+        "briefly",
+        "but",
+        "consulted",
+        "creator",
+        "going",
+        "is",
+        "it",
+        "ken",
+        "levine",
+        "of"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-22T12:25:40+00:00"
+    },
+    {
+      "tokens": [
+        "aero",
+        "aion",
+        "ces",
+        "gigabyte",
+        "laptop",
+        "of",
+        "pictured",
+        "rtx",
+        "spark"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-22T12:28:48+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "5",
+        "notes",
+        "patch",
+        "released",
+        "stalker",
+        "update"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-22T12:30:11+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "sony-ps6-controller-negative-latency-patent",
+      "title": "Патентом Sony для PS6 предусмотрен контроллер с «отрицательной задержкой»",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/sony-patent-ps6-negative-latency/",
+      "summary": "Sony опубликовала патент 20260402569 «Multi-sensor controller button system» от 17 декабря 2026 года. Нейросеть с магнитными датчиками в кнопках анализирует микродвижения и предсказывает нажатие до того, как игрок полностью нажмет клавишу.",
+      "published_utc": "2026-12-22T12:31:36.756086+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: Insider Gaming"
+    },
+    {
+      "id": "mass-effect-5-cancelled-combat-footage-leak",
+      "title": "В сеть слили геймплей отмененной Mass Effect с новой биобиотической гранатой",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
+      "summary": "Бывший старший аниматор BioWare Чарльз Икай выложил ролики по отмененному проекту Mass Effect Universe. На видео показана настраиваемая биограната, позволяющая игроку телепортироваться к ней с взрывом и AoE-уроном.",
+      "published_utc": "2026-12-22T12:31:36.756086+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (VGC, Polygon, IGN)"
+    },
+    {
+      "id": "50aded5d896a18364be8",
+      "title": "STALKER 2 Update 2.1.5 Released – Full Patch Notes",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/patches/stalker-2-update-2-1-5-released-full-patch-notes/",
+      "summary": "GSC GameWorld has just released Title Update 2.1.5 for STALKER 2 and shared its full patch notes. So, let’s see what this new update brings to the table. Patch 2.1.5 for STALKER 2 fixes several high-priority crashes and adds new tools for modders. The Mod Browser also lets you mute an author from any of … Continue reading STALKER 2 Update 2.1.5 Released – Full Patch Notes →",
+      "published_utc": "2026-12-22T12:30:11+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "3d2708f706e1e1c26f4a",
+      "title": "GIGABYTE AERO AION RTX Spark laptop pictured ahead of CES 2027",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/gigabyte-aero-aion-rtx-spark-laptop-pictured-ahead-of-ces-2027",
+      "summary": "GIGABYTE prepares its first NVIDIA RTX Spark laptop Following the pictures of Lenovo's Legion 7n and HP's HyperX OMEN Transcend 14, we now have a look at another laptop series...\nKeep on reading: GIGABYTE AERO AION RTX Spark laptop pictured ahead of CES 2027",
+      "published_utc": "2026-12-22T12:28:48+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "2df99f4a40bbe5c58475",
+      "title": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
+      "summary": "BioShock lead creator Ken Levine was apparently very briefly consulted about the BioShock Remake, he's revealed, despite no longer working on the franchise and making a spiritual successor to it, called Judas.\nRead more",
+      "published_utc": "2026-12-22T12:25:40+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "ca9a18f2321703b58d48",
+      "title": "🚨 UPCOMING RELEASE 🚨",
+      "source": "Bluesky: billbil-kun",
+      "url": "https://bsky.app/profile/billbil-kun.bsky.social/post/3n5azvrbjuc2l",
+      "summary": "🚨 UPCOMING RELEASE 🚨\n\nInsta360 Ace Pro 3\nAlready out in China, the global launch is taking shape 👀\n\nHere’s a first look at what to expect:\n📅 Launch date\n💰 Pricing in EUR & USD\n📦 Bundles & contents\n🎨 Colors\n\n🔽\n🔗 www.dealabs.com/magazine/ins...\n[Link]: Insta360 Ace Pro 3 : voici un aperçu de ses prix en Europe et aux États-Unis, et sa date de sortie — Insta360 Ace Pro 3 : prix en Europe et aux États-Unis, date de lance",
+      "published_utc": "2026-12-22T12:18:06.173000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
     {
       "id": "playstation-germany-christmas-disc-controversy",
       "title": "Sony подняли на смех за ностальгию по дискам на фоне их отмены",
@@ -6857,42 +6992,6 @@
       "summary": "Palworld has received plenty of updates since its launch, but it seems players still have many ideas for what they want to see added to the game.\nWhile Pocketpair has plans to keep expanding the experience, some of the requests from fans could be too ambitious for the current game to handle. This has also led the studio to think about what comes next and whether some of these ideas would work better as entirely new p",
       "published_utc": "2026-12-22T10:16:59+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "5d280ec9dd08612503d1",
-      "title": "Missed Any Nintendo Life Video Reviews This Year? We Got You",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/missed-any-nintendo-life-video-reviews-this-year-we-got-you",
-      "summary": "Catch up right here.\nWe've reviewed a lot of games this year. Our lovely video team has adapted quite a few of them too – over 80 of them, in fact!\nSo it's only natural that a few have slipped under your radar. If that's the case, Alex and Mai have gone ahead and edited every single video review from 2026 into one 'Ultra Marathon'. Clocking in at almost 10 hours in length, it could well be the ideal background video ",
-      "published_utc": "2026-12-22T10:15:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "2c4d902505869af3b954",
-      "title": "Push Square's Annual Game of the Year Bonanza Begins Now",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/push-squares-annual-game-of-the-year-bonanza-begins-now",
-      "summary": "The fun never stops.\nExciting news, folks – our smorgasbord of annual Game of the Year content begins today!\nThis year, we’re following our tried and trusted format, with a full top ten that will slowly unfold over the coming days, with our eventual winner announced on 1st January, 2027. (Bet you can’t guess it!)\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-22T10:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "4f37008a5e711294ef48",
-      "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
-      "summary": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually finished the game.\nRead more",
-      "published_utc": "2026-12-22T09:55:40+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7676,30 +7775,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "star-wars-jedi-academy-ue5-fan-remaster",
-      "title": "Вышла первая версия фанатского ремастера Star Wars Jedi Academy на Unreal Engine 5",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/first-version-of-star-wars-jedi-knight-jedi-academy-unreal-engine-5-fan-remaster-released/",
-      "summary": "Моддер под ником ExclamationPointGames выпустил ранюю версию ремастера Star Wars Jedi Knight: Jedi Academy на движке Unreal Engine 5 под названием Jedi Knight Luminous. Проект находится в статусе WIP-демо, но в игре уже можно пройти от начала до конца первый уровень t1_fatal.",
-      "published_utc": "2026-12-21T12:31:24.206697+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "8c2f38fa7f0aefc4d48c",
-      "title": "ASUS teases new ROG Zephyrus gaming laptops for CES 2027",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/asus-teases-new-rog-zephyrus-gaming-laptops-for-ces-2027",
-      "summary": "ROG Zephyrus approaches its 10th anniversary ASUS has released a 15-second teaser for its next generation of ROG Zephyrus laptops. The company confirms that the new systems will be presented...\nKeep on reading: ASUS teases new ROG Zephyrus gaming laptops for CES 2027",
-      "published_utc": "2026-12-21T12:27:04+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7715,28 +7790,28 @@
       "last_modified": "Tue, 22 Dec 2026 10:22:02 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 11:58:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 12:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"88964bbfdc02cee6a7de4c0d478cbfd9\"",
       "last_modified": "Tue, 22 Dec 2026 05:53:29 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"d7617b381b476064f41fcae49374bf81\"",
-      "last_modified": "Tue, 22 Dec 2026 11:55:29 GMT"
+      "etag": "W/\"0921f3b0db888aa65fda707cc04ff7bd\"",
+      "last_modified": "Tue, 22 Dec 2026 12:04:02 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
+      "etag": "W/\"98687dd885fbd425b21d85bdd62a76ca\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a6661-ad7\"",
-      "last_modified": "Tue, 22 Dec 2026 12:00:33 GMT"
+      "etag": "W/\"6b2a6d68-aeb\"",
+      "last_modified": "Tue, 22 Dec 2026 12:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Tue, 22 Dec 2026 11:58:30 GMT"
+      "last_modified": "Tue, 22 Dec 2026 12:25:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 11:58:03 GMT"
+      "last_modified": "Tue, 22 Dec 2026 12:26:23 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7747,5 +7822,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T12:01:46.047960+00:00"
+  "updated_utc": "2026-12-22T12:31:37.406266+00:00"
 }
