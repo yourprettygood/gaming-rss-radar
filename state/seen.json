@@ -1,5 +1,9 @@
 {
   "seen": {
+    "a11e16c653edabc59e54": "2026-12-22T11:00:00+00:00",
+    "4a059c864c8366d6f7df": "2026-12-22T10:48:29+00:00",
+    "feb4e37d1fd0e777d566": "2026-12-22T10:47:05+00:00",
+    "9d6182e21aeae85a0f16": "2026-12-22T10:30:00+00:00",
     "c5dbbe356c8ff0bea34e": "2026-12-22T10:16:59+00:00",
     "5d280ec9dd08612503d1": "2026-12-22T10:15:00+00:00",
     "2c4d902505869af3b954": "2026-12-22T10:00:00+00:00",
@@ -4356,6 +4360,14 @@
       "sent_utc": "2026-12-22T09:01:24.083776+00:00",
       "url": "https://videocardz.com/newz/original-2007-s-t-a-l-k-e-r-gets-native-dx12-path-tracing-and-dlss-ray-reconstruction",
       "tier": "RED"
+    },
+    {
+      "topic": "gta-6-spoiler-interview-rockstar-boss-ending",
+      "summary": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and",
+      "source": "VGC",
+      "sent_utc": "2026-12-22T11:01:47.906278+00:00",
+      "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4367,20 +4379,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "affecting",
-        "amd",
-        "driver",
-        "investigates",
-        "issues",
-        "latest",
-        "playback",
-        "radeon"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-20T10:38:37+00:00"
-    },
     {
       "tokens": [
         "120hz",
@@ -6516,9 +6514,124 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-22T10:16:59+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "available",
+        "extra",
+        "final",
+        "in",
+        "of",
+        "plus",
+        "ps",
+        "update"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-22T10:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "2700",
+        "amd",
+        "exynos",
+        "graphics",
+        "makes",
+        "mention",
+        "mobile",
+        "no",
+        "of",
+        "rdna5",
+        "samsung",
+        "soc"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-22T10:47:05+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "4",
+        "6",
+        "ending",
+        "explains",
+        "gta",
+        "influences",
+        "interview",
+        "pt",
+        "rockstar",
+        "spoiler"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-22T10:48:29+00:00"
+    },
+    {
+      "tokens": [
+        "cease",
+        "destiny",
+        "in",
+        "live",
+        "netease",
+        "operations",
+        "rising",
+        "service",
+        "title",
+        "to"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-22T11:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-spoiler-interview-rockstar-boss-ending",
+      "title": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
+      "summary": "Our hour-long chat with the Rockstar boss brings the curtain down on GTA 6…\nSource\n[Fact-Check Verified Context]: VGC published Part 2 of their spoiler interview with Rockstar Games on December 22, 2026, discussing GTA 6's ending, GTA 4 influences, and more.\n[Verified Primary URL]: https://www.videogameschronicle.com",
+      "published_utc": "2026-12-22T11:01:47.906278+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Video Games Chronicle)"
+    },
+    {
+      "id": "a11e16c653edabc59e54",
+      "title": "NetEase live-service title Destiny: Rising to \"cease operations\" in February 2027",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
+      "summary": "NetEase's live-service mobile spin-off Destiny: Rising will \"cease operations\" on February 21, 2027.\nRead more",
+      "published_utc": "2026-12-22T11:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "feb4e37d1fd0e777d566",
+      "title": "Samsung announces Exynos 2700 mobile SoC, makes no mention of AMD RDNA5 graphics",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/samsung-announces-exynos-2700-mobile-soc-makes-no-mention-of-amd-rdna5-graphics",
+      "summary": "Samsung announces Exynos 2700 mobile SoC, rumored to feature an RDNA 5-derived GPU, but makes no mention of AMD Samsung unveils Xclipse 970 graphics with up to 33% higher performance...\nKeep on reading: Samsung announces Exynos 2700 mobile SoC, makes no mention of AMD RDNA5 graphics",
+      "published_utc": "2026-12-22T10:47:05+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "9d6182e21aeae85a0f16",
+      "title": "3 New PS Plus Extra Games Available Now in Final Update of 2026",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/3-new-ps-plus-extra-games-available-now-in-final-update-of-2026",
+      "summary": "Merry Christmas.\nThe final three PS Plus Extra games of 2026 are available to download now – assuming you’re in the UK, USA, or Japan.\nDue to Sony’s experimental scheduling, subscribers elsewhere in the world will have already received your final update last week.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-22T10:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "c5dbbe356c8ff0bea34e",
       "title": "Palworld Fans Want “So Much More Content” That They’re Asking for a New Game as Pocketpair Plans Its “Next Big Thing”",
@@ -7431,108 +7544,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ddbc4817402fc2288417",
-      "title": "PALIT returns to AMD hardware after 17 years with Ryzen AI Max+ 395 mini-PCs",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/palit-returns-to-amd-hardware-after-17-years-with-ryzen-ai-max-395-mini-pcs",
-      "summary": "PALIT enters AMD Strix Halo mini-PC market with Ryzen AI Max+ 395 systems Just a week after announcing its NVIDIA RTX Spark mini-PC, PALIT has introduced three systems based on...\nKeep on reading: PALIT returns to AMD hardware after 17 years with Ryzen AI Max+ 395 mini-PCs",
-      "published_utc": "2026-12-21T10:58:04+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "f80cc724790ddfc43c41",
-      "title": "100 Thieves Win the Sen City Classic 2026",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/100-thieves-win-the-sen-city-classic-2026/",
-      "summary": "100 Thieves defeated Fnatic 2-0 to win the Valorant offseason tournament, the Sen City Classic 2026, without dropping a single map.",
-      "published_utc": "2026-12-21T10:55:30+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "63319f695ad38816fefd",
-      "title": "New GTA Online Battle Royale Mode Made In FiveM",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/new-gta-online-battle-royale-mode-made-in-fivem/",
-      "summary": "Grapple onto a rooftop in freefall, dive while firing and fly off the island in a helicopter if your squad wins. Inspired by the Resurgence mode in Call of Duty: Warzone , KoZeuh is building WARBREACH , a FiveM server with its own island, five PvP arenas and a progression system for each weapon.\nKoZeuh is aiming for a early 2027 launch.\nAn airstrike reshapes the island as players drop in\nFrom the docks to the airport",
-      "published_utc": "2026-12-21T10:41:54+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "a0605c1b3b4a9bf5daf7",
-      "title": "Contexto Hints & Answer For December 21, 2026",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/contexto-hints-answer-for-december-21-2026/",
-      "summary": "Are you stuck trying to guess today’s Contexto answer? Get today’s hints and full answer for December 21, 2026.",
-      "published_utc": "2026-12-21T10:40:48+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "f7c380ca51c10c0a754e",
-      "title": "🚨 EXCLUSIVE 🚨",
-      "source": "Bluesky: billbil-kun",
-      "url": "https://bsky.app/profile/billbil-kun.bsky.social/post/3n56dqcwoc22k",
-      "summary": "🚨 EXCLUSIVE 🚨\n\nJBL Clip 6 - the next portable speaker\nNo leak or rumor seems to have mentioned it so far 👀\n\nWe did some digging and found almost everything about it\n\nWe reveal\n🖼️ Design\n🗒️ Specs and new features vs Clip 5\n🎨 Colors\n💰 Pricing in EUR\n\n🔽\n🔗 www.dealabs.com/magazine/jbl...\n[Link]: JBL Clip 6 : on vous dévoile les caractéristiques, design et prix de la future enceinte audio en exclusivité — Design, caractér",
-      "published_utc": "2026-12-21T10:36:01.568000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 1,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "destiny-rising-shut-down-netease",
-      "title": "Мобильный шутер Destiny: Rising закрывают всего через полтора года после релиза",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/destiny-rising-being-shut-down-2027/",
-      "summary": "NetEase объявила о закрытии мобильного шутера Destiny: Rising 21 февраля 2027 года. Регистрация новых пользователей и внутриигровые покупки были отключены уже 20 декабря. Игра вышла в августе 2025 года, получила номинацию на The Game Awards и преодолела отметку в миллион загрузок на iOS за первую неделю.",
-      "published_utc": "2026-12-21T10:31:40.687121+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: Insider Gaming"
-    },
-    {
-      "id": "lance-henriksen-passes-away",
-      "title": "Ушел из жизни Лэнс Хенриксен — генерал Шепард из MW2 и Карл из Detroit: Become Human",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/call-of-duty-detroit-actor-lance-henriksen-dies-at-age-86/",
-      "summary": "Легендарный актер Лэнс Хенриксен скончался 17 декабря 2026 года в возрасте 86 лет, о чем сообщила его семья. За свою 60-тную карьеру он подарил голос и внешность культовым персонажам видеоигр: генералу Шепарду в Modern Warfare 2, Карлу в Detroit: Become Human, адмиралу Хакетту в Mass Effect и Томасу Макрадеру в Gun.",
-      "published_utc": "2026-12-21T10:31:40.687121+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Insider Gaming, Unboxholics, Nacionale)"
-    },
-    {
-      "id": "soul-calibur-30th-anniversary-tease",
-      "title": "Bandai Namco тизерит 30-летие Soul Calibur, взбудоражив фанатов надеждами на возрождение",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
-      "summary": "Официальный аккаунт Soul Calibur отметил 30-летие релиза Soul Blade в Японии праздничным роликом с Мицуруги и новым юбилейным логотипом под слоганом «Легенда никогда не умирает». Анонса новой игры не последовало, но пост спровоцировал волну обсуждений среди фанатов и киберспортсменов, включая Джастина Вонга и Каян.",
-      "published_utc": "2026-12-21T10:31:40.687121+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7548,7 +7559,7 @@
       "last_modified": "Tue, 22 Dec 2026 10:22:02 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 10:28:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 10:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"88964bbfdc02cee6a7de4c0d478cbfd9\"",
@@ -7562,23 +7573,23 @@
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a5149-ace\"",
-      "last_modified": "Tue, 22 Dec 2026 10:30:33 GMT"
+      "etag": "W/\"6b2a5850-ac7\"",
+      "last_modified": "Tue, 22 Dec 2026 11:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 09:55:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 10:30:53 GMT"
+      "last_modified": "Tue, 22 Dec 2026 11:01:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
       "last_modified": "Mon, 21 Dec 2026 10:41:57 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
-      "last_modified": "Tue, 22 Dec 2026 09:00:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T10:31:32.502149+00:00"
+  "updated_utc": "2026-12-22T11:01:48.372977+00:00"
 }
