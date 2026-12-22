@@ -1,5 +1,8 @@
 {
   "seen": {
+    "5ba67341fdf397928c87": "2026-12-22T17:49:30+00:00",
+    "e801f7013687466d8a22": "2026-12-22T17:47:09+00:00",
+    "2c31b89e0784a486c1a0": "2026-12-22T17:32:50+00:00",
     "7f356c181e0007411f16": "2026-12-22T17:13:33+00:00",
     "82730e86f1d66d8a05ca": "2026-12-22T17:11:47+00:00",
     "08d4cabd5fe63b3de92b": "2026-12-22T17:05:41.888000+00:00",
@@ -4525,18 +4528,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "championship",
-        "crowned",
-        "esports",
-        "iesf",
-        "winners",
-        "world"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-20T17:51:05+00:00"
-    },
-    {
-      "tokens": [
         "1289",
         "21",
         "answers",
@@ -7098,9 +7089,89 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-22T17:13:33+00:00"
+    },
+    {
+      "tokens": [
+        "controller",
+        "feel",
+        "gameshare",
+        "host",
+        "vibration",
+        "viewers"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T17:32:50+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "controller",
+        "explores",
+        "input",
+        "latency",
+        "magnetic",
+        "negative",
+        "predict",
+        "sensors",
+        "sony",
+        "technology",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-22T17:47:09+00:00"
+    },
+    {
+      "tokens": [
+        "blg",
+        "coach",
+        "daeny",
+        "head",
+        "keep",
+        "lpl",
+        "two",
+        "years"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T17:49:30+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "5ba67341fdf397928c87",
+      "title": "BLG Keep LPL Head Coach Daeny For Two More Years",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/blg-keep-lpl-head-coach-daeny-2028/",
+      "summary": "BLG have re-signed LPL head coach Daeny through until the end of 2028, and have also signed Diable and three other LPL players",
+      "published_utc": "2026-12-22T17:49:30+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "e801f7013687466d8a22",
+      "title": "Sony explores “negative latency” controller technology using AI and magnetic sensors to predict user input",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/sony-explores-negative-latency-controller-technology-using-ai-and-magnetic-sensors-to-predict-user-input",
+      "summary": "Sony patent describes AI-powered controller buttons that register inputs before they are fully pressed Sony wants to predict button presses to reduce gaming latency. Sony Interactive Entertainment has published a...\nKeep on reading: Sony explores “negative latency” controller technology using AI and magnetic sensors to predict user input",
+      "published_utc": "2026-12-22T17:47:09+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "2c31b89e0784a486c1a0",
+      "title": "Nintendo Could Have GameShare Viewers Feel the Host’s Controller Vibration",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/nintendo-patent-viewers-vibration/",
+      "summary": "Nintendo has filed a patent that could introduce a feature to share vibrations of a host player with the viewer's device controller.",
+      "published_utc": "2026-12-22T17:32:50+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "castlevania-artist-ayami-kojima-koji-igarashi-bloodstained",
       "title": "Легендарный дуэт воссоединяется: Аями Кодзима рисует для Bloodstained: The Scarlet Engagement",
@@ -8030,42 +8101,6 @@
         "reposts": 0,
         "replies": 0
       }
-    },
-    {
-      "id": "4e2ed3474cbfa1ba0546",
-      "title": "Mortal Shell II sales top one million",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million",
-      "summary": "Total sales for Soulslike action RPG sequel Mortal Shell II have surpassed one million units…\nSource",
-      "published_utc": "2026-12-21T18:01:31+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "cab7e1f57eb00c38484b",
-      "title": "2026 XBOX Console Experience Wrap Up | Official XBOX Podcast",
-      "source": "YouTube: Xbox",
-      "url": "https://www.youtube.com/watch?v=UeJmKV8v2Lw",
-      "summary": "On this episode of the Official XBOX Podcast, we're sitting down with Jason Beaumont of the XBOX Experiences Team to go over all of the big updates to the console experience from this past year.\n00:00 Introduction\n00:40 XBOX console changes\n01:47 Is there a theme to these updates?\n03:40 What do you think players will be most excited to see?\n06:25 Achievement hunter community\n08:44 Smaller updates\n10:08 XBOX Insiders ",
-      "published_utc": "2026-12-21T18:00:17+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "0b9ba14c48482d533abd",
-      "title": "MSI teases MEG Z990 ACE motherboard for Intel Nova Lake CPUs",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/msi-teases-meg-z990-ace-motherboard-for-intel-nova-lake-cpus",
-      "summary": "MSI MEG series is coming to the LGA-1954 platform MSI has published another teaser for its upcoming Intel Z990 motherboard series. This time, the company is showing the MEG Z990...\nKeep on reading: MSI teases MEG Z990 ACE motherboard for Intel Nova Lake CPUs",
-      "published_utc": "2026-12-21T17:47:50+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8081,28 +8116,28 @@
       "last_modified": "Tue, 22 Dec 2026 16:00:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 17:28:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 17:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"f8557fd83507832d9e04fd4d802ac620\"",
       "last_modified": "Tue, 22 Dec 2026 14:58:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"22f1a5c1a6acf11bee0e708d84891d86\"",
-      "last_modified": "Tue, 22 Dec 2026 17:19:21 GMT"
+      "etag": "W/\"34f0227fc1d815beca84c5cf8f0cca69\"",
+      "last_modified": "Tue, 22 Dec 2026 17:49:31 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"495430c8d89d35cd82c1527a47353486\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ab3b9-aee\"",
-      "last_modified": "Tue, 22 Dec 2026 17:30:33 GMT"
+      "etag": "W/\"6b2abac0-aec\"",
+      "last_modified": "Tue, 22 Dec 2026 18:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 17:30:58 GMT"
+      "last_modified": "Tue, 22 Dec 2026 18:01:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8113,5 +8148,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T17:31:48.275150+00:00"
+  "updated_utc": "2026-12-22T18:01:39.925041+00:00"
 }
