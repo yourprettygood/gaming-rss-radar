@@ -1,6 +1,13 @@
 {
   "seen": {
+    "16da8f0391aff0038d4b": "2026-12-22T13:56:31.181000+00:00",
+    "16d79578ba7bb8f5046e": "2026-12-22T13:53:24+00:00",
+    "aa5d96ece8bb661ae153": "2026-12-22T13:50:26+00:00",
+    "60cea184edc9b3cdc790": "2026-12-22T13:44:45.077000+00:00",
+    "c0f4ade22b484cfdb380": "2026-12-22T13:41:36.999000+00:00",
     "fb925959ea124675fa8b": "2026-12-22T13:30:00+00:00",
+    "dfeac8e820e41ee67819": "2026-12-22T13:30:00+00:00",
+    "643f7de6917234e85df2": "2026-12-22T13:25:25+00:00",
     "a1a64b2f44223f943bd1": "2026-12-22T13:01:06+00:00",
     "ed08e6efb8891caa7fcf": "2026-12-22T13:00:15+00:00",
     "689dae66ae1072d960c5": "2026-12-22T12:57:48+00:00",
@@ -33,6 +40,7 @@
     "2c4d902505869af3b954": "2026-12-22T10:00:00+00:00",
     "4f37008a5e711294ef48": "2026-12-22T09:55:40+00:00",
     "7765b11101336290a126": "2026-12-22T09:46:04+00:00",
+    "c7a89fcf0816314a47c2": "2026-12-22T09:30:49+00:00",
     "ab68b3709380718f41f2": "2026-12-22T09:06:49+00:00",
     "5903bdb2dee74d871b83": "2026-12-22T09:00:36+00:00",
     "d2d00ae4dc1fbcf3cff5": "2026-12-22T09:00:00+00:00",
@@ -4433,6 +4441,14 @@
       "sent_utc": "2026-12-22T13:01:53.459897+00:00",
       "url": "https://insider-gaming.com/methodical-games-hiring-halo-game/",
       "tier": "HOT"
+    },
+    {
+      "topic": "xbox-live-global-outage-devember-2026",
+      "summary": "Xbox Live global outage prevents players from signing in",
+      "source": "MP1st",
+      "sent_utc": "2026-12-22T14:02:19.470488+00:00",
+      "url": "https://mp1st.com/news/xbox-live-down-december-22-players-unable-sign-in",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4444,59 +4460,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "advice",
-        "ai",
-        "calls",
-        "critics",
-        "crowd",
-        "developers",
-        "epic",
-        "exec",
-        "former",
-        "iq",
-        "kotaku",
-        "lead"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-20T13:56:10+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "50",
-        "america",
-        "eshop",
-        "guide",
-        "holidays",
-        "north",
-        "pick",
-        "to",
-        "under",
-        "up"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-20T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "72",
-        "apple",
-        "builds",
-        "delay",
-        "input",
-        "like",
-        "lower",
-        "macs",
-        "modder",
-        "nvidia",
-        "post",
-        "reflex"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-20T13:42:44+00:00"
-    },
     {
       "tokens": [
         "base",
@@ -6903,9 +6866,90 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-22T13:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "album2",
+        "enhanced",
+        "visual",
+        "white"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-22T09:30:49+00:00"
+    },
+    {
+      "tokens": [
+        "500",
+        "amd",
+        "ces",
+        "leaks",
+        "medusa",
+        "mini",
+        "minisforum",
+        "of",
+        "pcs",
+        "ryzen",
+        "zen6"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-22T13:25:25+00:00"
+    },
+    {
+      "tokens": [
+        "academy",
+        "cs2",
+        "faze",
+        "next",
+        "revamped",
+        "roster",
+        "unveil",
+        "up"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T13:50:26+00:00"
+    },
+    {
+      "tokens": [
+        "down",
+        "in",
+        "is",
+        "live",
+        "players",
+        "right",
+        "sign",
+        "to",
+        "unable"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-22T13:53:24+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "xbox-live-global-outage-devember-2026",
+      "title": "Сервисы Xbox Live упали: игроки не могут войти в аккаунты",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/xbox-live-down-december-22-players-unable-sign-in",
+      "summary": "22 декабря 2026 года пользователи столкнулись с глобальным сбоем Xbox Live, затрагивающим консоли и приложение Xbox на ПК. Официальная поддержка Microsoft подтвердила проблему с входом в профили, но причины и сроки восстановления пока не названы.",
+      "published_utc": "2026-12-22T14:02:19.470488+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (The Verge, TrueAchievements, Kotaku, NDTV Profit)"
+    },
+    {
+      "id": "aa5d96ece8bb661ae153",
+      "title": "FaZe Unveil Revamped FaZe Up Next CS2 Academy Roster",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/faze-unveil-revamped-faze-up-next-cs2-academy-roster/",
+      "summary": "FaZe Clan has announced the signing of four new players to its Counter-Strike academy roster as part of its FaZe Up Next academy project.",
+      "published_utc": "2026-12-22T13:50:26+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "fb925959ea124675fa8b",
       "title": "Sony to Sell Iconic Sony City Building in Tokyo",
@@ -6914,6 +6958,18 @@
       "summary": "We built this city.\nSony will sell its iconic Sony City building in Tokyo’s Minato City to an undisclosed bidder.\nThe company’s global headquarters – owned and operated by Sony Life Insurance – provides a home to various subsidiaries, including PlayStation.\nRead the full article on pushsquare.com",
       "published_utc": "2026-12-22T13:30:00+00:00",
       "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "643f7de6917234e85df2",
+      "title": "MINISFORUM leaks AMD Ryzen 500 Zen6 “Medusa” Mini-PCs ahead of CES 2027",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/minisforum-leaks-amd-ryzen-500-zen6-medusa-mini-pcs-ahead-of-ces-2027",
+      "summary": "MINISFORUM prepares three AMD Ryzen 500 Mini-PCs for CES 2027 MINISFORUM has published its CES 2027 product preview, revealing three upcoming Mini-PCs based on AMD's unreleased Medusa platform. The company...\nKeep on reading: MINISFORUM leaks AMD Ryzen 500 Zen6 “Medusa” Mini-PCs ahead of CES 2027",
+      "published_utc": "2026-12-22T13:25:25+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7882,46 +7938,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "824473e46f073c2ef6fd",
-      "title": "Linux 7.4 officially released with AMD Radeon HDMI 2.1 support enabled by default",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/linux-7-4-officially-released-with-amd-radeon-hdmi-2-1-support-enabled-by-default",
-      "summary": "AMD Radeon users no longer need to manually enable HDMI 2.1 FRL Linus Torvalds released Linux 7.4 on December 20, marking the final major kernel release of 2026. The new...\nKeep on reading: Linux 7.4 officially released with AMD Radeon HDMI 2.1 support enabled by default",
-      "published_utc": "2026-12-21T14:01:05+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "b6e4f915052d19ba7ed5",
-      "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/",
-      "summary": "As the holidays draw near and our calendars clear up for the year, there’s no better time to start thinking about the games we’re going to play over the festive break. From new adventures still sitting on our backlogs to familiar worlds we’re longing to revisit – there’s something for everyone to enjoy across XBOX.\nThis holiday season is a special one for XBOX players. As XBOX passes the 25-year milestone, we’re look",
-      "published_utc": "2026-12-21T14:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "d76a12ab17cde13f7d8d",
-      "title": "From a recent Game File: a rep for actors' union SAG-AFTRA confirmed to me that the union's March 2026 Do Not Work order remains in effect f",
-      "source": "Bluesky: Stephen Totilo",
-      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n56p4onwtk2p",
-      "summary": "From a recent Game File: a rep for actors' union SAG-AFTRA confirmed to me that the union's March 2026 Do Not Work order remains in effect for the next Mega Man game\n\nContext for last week's news of a new actor playing Mega Man in the 2027 game\n\nItem 2: www.gamefile.news/i/229959931/...\n[Bluesky engagement: 9 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-21T13:59:47.665000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 9,
-        "reposts": 0,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -7937,28 +7953,28 @@
       "last_modified": "Tue, 22 Dec 2026 10:22:02 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 13:30:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 13:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"88964bbfdc02cee6a7de4c0d478cbfd9\"",
-      "last_modified": "Tue, 22 Dec 2026 05:53:29 GMT"
+      "etag": "\"d85d4fe0e94d5586ac9124c687e48b54\"",
+      "last_modified": "Tue, 22 Dec 2026 13:41:17 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"d22d14a26f401e431e59a70cb795a380\"",
-      "last_modified": "Tue, 22 Dec 2026 13:07:15 GMT"
+      "etag": "W/\"c10edb4b69a3b0fe19134f11f7676fc5\"",
+      "last_modified": "Tue, 22 Dec 2026 13:50:28 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"79d218f216d735836ce2c1d0e42a6fcd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a7b79-af5\"",
-      "last_modified": "Tue, 22 Dec 2026 13:30:33 GMT"
+      "etag": "W/\"6b2a8280-afb\"",
+      "last_modified": "Tue, 22 Dec 2026 14:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 12:25:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 13:31:08 GMT"
+      "last_modified": "Tue, 22 Dec 2026 13:56:40 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7969,5 +7985,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T13:31:30.661575+00:00"
+  "updated_utc": "2026-12-22T14:02:19.872804+00:00"
 }
