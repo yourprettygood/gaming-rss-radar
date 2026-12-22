@@ -1,5 +1,7 @@
 {
   "seen": {
+    "658d7697a39028fc0e46": "2026-12-22T15:00:00+00:00",
+    "de92485b90a80cdcbd32": "2026-12-22T14:43:33+00:00",
     "64ff2dc205a827566f54": "2026-12-22T14:37:40+00:00",
     "514a1747e340177ba300": "2026-12-22T14:27:06+00:00",
     "fa4652a40d03d694d2a8": "2026-12-22T14:26:50+00:00",
@@ -6996,9 +6998,30 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-22T14:27:06+00:00"
+    },
+    {
+      "tokens": [
+        "dates",
+        "guide",
+        "in"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-22T15:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "658d7697a39028fc0e46",
+      "title": "Guide: New PS5 Games Release Dates in 2027",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/guides/ps5-release-dates",
+      "summary": "The biggest upcoming games.\nWhat new PS5 games are coming out in 2027? There are never a shortage of titles to play, but if you’re looking for something new, our regularly updated guide to 2027’s PS5 release dates can help you out.\nThis page includes all of the major and most important upcoming PS5 launches.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-22T15:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "zelda-live-action-movie-first-trailer",
       "title": "Вышел первый трейлер игрового фильма по The Legend of Zelda!",
@@ -7989,42 +8012,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Официальный запуск поддержки модов на PS5 через внутриигровой Mod Browser подтвержден PlayStation Blog."
-    },
-    {
-      "id": "9c630a818c168c6a3ccb",
-      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - PS5 Mods Community Spotlight | PS5 Games",
-      "source": "YouTube: PlayStation",
-      "url": "https://www.youtube.com/watch?v=VRMTEPDWgBE",
-      "summary": "Mods for S.T.A.L.K.E.R. 2: Heart of Chornobyl are now on PS5! Pick from the community's most popular mods in the in-game Mod Browser and install them with one click: small tweaks, new mechanics, weather and combat overhauls. More mods are on the way.\nTo celebrate the mod launch, please enjoy this amazing trailer made by our community member Mozi. And a huge thank-you to the whole S.T.A.L.K.E.R. modding community for ",
-      "published_utc": "2026-12-21T15:00:13+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "04c342158264723e422b",
-      "title": "HP’s HyperX OMEN Transcend 14 gaming laptop with NVIDIA RTX Spark leaked ahead of launch",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/hps-hyperx-omen-transcend-14-gaming-laptop-with-nvidia-rtx-spark-leaked-ahead-of-launch",
-      "summary": "Another NVIDIA RTX Spark gaming laptop ahead of CES 2027 HP is bringing NVIDIA RTX Spark to its HyperX OMEN gaming laptop series. Pictures of the upcoming OMEN Transcend 14...\nKeep on reading: HP’s HyperX OMEN Transcend 14 gaming laptop with NVIDIA RTX Spark leaked ahead of launch",
-      "published_utc": "2026-12-21T15:00:09+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "15b561efa74639cd10c0",
-      "title": "GTA 6 Runs at Up to 120 FPS on PS5 Pro Thanks to a New Mod",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/gta-6-runs-up-to-120-fps-on-ps5-pro",
-      "summary": "GTA 6 has been a huge success since its release, but not everything about the game has impressed players.\nOne of the biggest complaints has been its 30 FPS limit across all consoles, including PS5 Pro, which has left some players hoping for a smoother experience.\nNow, modders have taken things a step further with a new mod that pushes the frame rate up to 120 FPS on PS5 and PS5 Pro.\nRELATED\nGTA 6's Story Is \"Much Bet",
-      "published_utc": "2026-12-21T14:40:04+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8040,28 +8027,28 @@
       "last_modified": "Tue, 22 Dec 2026 10:22:02 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 14:38:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 14:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"9b380d4b7eb84d6eb4ed51715bfae22f\"",
-      "last_modified": "Tue, 22 Dec 2026 14:20:49 GMT"
+      "etag": "\"f8557fd83507832d9e04fd4d802ac620\"",
+      "last_modified": "Tue, 22 Dec 2026 14:58:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"c10edb4b69a3b0fe19134f11f7676fc5\"",
-      "last_modified": "Tue, 22 Dec 2026 13:50:28 GMT"
+      "etag": "W/\"3961a406c4fa652c4f4c798061bdd0fb\"",
+      "last_modified": "Tue, 22 Dec 2026 14:51:30 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"79d218f216d735836ce2c1d0e42a6fcd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a8ab4-aed\"",
-      "last_modified": "Tue, 22 Dec 2026 14:35:32 GMT"
+      "etag": "W/\"6b2a9091-aee\"",
+      "last_modified": "Tue, 22 Dec 2026 15:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 14:35:16 GMT"
+      "last_modified": "Tue, 22 Dec 2026 15:01:15 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8072,5 +8059,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T14:39:57.721568+00:00"
+  "updated_utc": "2026-12-22T15:01:50.762055+00:00"
 }
