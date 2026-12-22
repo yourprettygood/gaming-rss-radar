@@ -1,5 +1,6 @@
 {
   "seen": {
+    "68368f1a1f364d442887": "2026-12-22T22:39:52+00:00",
     "50bf0ab3bb5d7da3f5c0": "2026-12-22T21:16:17+00:00",
     "e2946382070dacce5908": "2026-12-22T21:00:43+00:00",
     "6e431b9f115eef5d0c4c": "2026-12-22T21:00:34+00:00",
@@ -7343,9 +7344,33 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-22T21:16:17+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "friends",
+        "mobile",
+        "online",
+        "play",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T22:39:52+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "68368f1a1f364d442887",
+      "title": "Best Mobile Games To Play With Friends Online",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/best-mobile-games-to-play-with-friends-online/",
+      "summary": "Are you looking for more mobile experiences that you can enjoy alongside your friends online? Here are the best games that do just that.",
+      "published_utc": "2026-12-22T22:39:52+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "50bf0ab3bb5d7da3f5c0",
       "title": "Saber CEO Explains Why Star Wars: KOTOR Remake Changed Developers",
@@ -8271,34 +8296,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Insider Gaming: KotOR remake script rewritten from scratch for voiced protagonist by Saber Interactive."
-    },
-    {
-      "id": "b5ce75f1967ba452cf1e",
-      "title": "Report: Xbox Elite Series 3 Will Feature Swappable Faceplates, With Halo and Fable Designs Already Leaked",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/xbox-elite-series-3-feature-swappable-faceplates",
-      "summary": "Xbox fans have been waiting for Microsoft to reveal its next Elite controller, and while an official announcement is still missing, new leaks are starting to give us a better idea of what to expect.\nThe Xbox Elite Series 3 is already shaping up to be a major upgrade over its predecessor, with several new features and more ways to customize its appearance.\nAccording to a new report from Jez Corden at Windows Central, ",
-      "published_utc": "2026-12-21T22:55:29+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "3a8a86cf5b3052ac063b",
-      "title": "we’ve known for a while that the Xbox Elite 3 controller has swappable face plates, and some new ones leaked today. Thoughts? www.theverge.c",
-      "source": "Bluesky: Tom Warren",
-      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n57mlj4iqc2o",
-      "summary": "we’ve known for a while that the Xbox Elite 3 controller has swappable face plates, and some new ones leaked today. Thoughts? www.theverge.com/tech/1060167...\n[Bluesky engagement: 15 likes, 0 reposts, 4 replies]",
-      "published_utc": "2026-12-21T22:47:03.691000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 15,
-        "reposts": 0,
-        "replies": 4
-      }
     }
   ],
   "feed_cache": {
@@ -8310,32 +8307,32 @@
       "last_modified": "Tue, 22 Dec 2026 18:30:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"2217984a7c744dd8fb90e0dc3f13a6d6\"",
-      "last_modified": "Tue, 22 Dec 2026 20:16:54 GMT"
+      "etag": "\"079034bce6bbaa32708c5baa91feed1f\"",
+      "last_modified": "Tue, 22 Dec 2026 20:16:55 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 22:28:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 22:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"628af4f85b7a955482091400855edbcc\"",
       "last_modified": "Tue, 22 Dec 2026 18:15:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"7562ee2fb94775c1eda4a97d6d872ad1\"",
-      "last_modified": "Tue, 22 Dec 2026 21:16:20 GMT"
+      "etag": "W/\"344278d38721f1edf06f1f7aa5f863a8\"",
+      "last_modified": "Tue, 22 Dec 2026 22:39:53 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2afa08-aed\"",
-      "last_modified": "Tue, 22 Dec 2026 22:30:32 GMT"
+      "etag": "W/\"6b2b0110-aed\"",
+      "last_modified": "Tue, 22 Dec 2026 23:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 22:30:52 GMT"
+      "last_modified": "Tue, 22 Dec 2026 23:01:06 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8346,5 +8343,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-22T22:31:00.546995+00:00"
+  "updated_utc": "2026-12-22T23:01:26.915623+00:00"
 }
