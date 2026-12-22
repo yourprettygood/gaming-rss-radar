@@ -6,6 +6,7 @@
     "e9bde4efae3d7b467b87": "2026-12-22T02:00:16+00:00",
     "e2faf4442fb63f248f47": "2026-12-22T01:45:00+00:00",
     "783b0cbc1025be25d0d5": "2026-12-22T01:30:00+00:00",
+    "733b6e651b13e5ef52db": "2026-12-22T01:30:00+00:00",
     "074eef51663db64cf2d5": "2026-12-22T00:55:00+00:00",
     "971326fef3008f96bdb6": "2026-12-22T00:00:18+00:00",
     "e344a4360962d6bf589c": "2026-12-22T00:00:00+00:00",
@@ -7401,7 +7402,7 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 05:58:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 06:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"88964bbfdc02cee6a7de4c0d478cbfd9\"",
@@ -7415,14 +7416,14 @@
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a1201-acf\"",
-      "last_modified": "Tue, 22 Dec 2026 06:00:33 GMT"
+      "etag": "W/\"6b2a1908-ad0\"",
+      "last_modified": "Tue, 22 Dec 2026 06:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 05:56:34 GMT"
+      "last_modified": "Tue, 22 Dec 2026 06:30:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -7433,5 +7434,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T06:01:03.898312+00:00"
+  "updated_utc": "2026-12-22T06:31:15.642014+00:00"
 }
