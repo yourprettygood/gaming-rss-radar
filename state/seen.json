@@ -1,5 +1,10 @@
 {
   "seen": {
+    "8e662b066212f5809f4c": "2026-12-22T15:20:00+00:00",
+    "13c7f6e8aaf21510e3ca": "2026-12-22T15:19:54.737000+00:00",
+    "6d665c7541027bb6bfd7": "2026-12-22T15:15:37+00:00",
+    "ee0f5c5e08463671b334": "2026-12-22T15:00:47+00:00",
+    "919904f25bf7850aecd6": "2026-12-22T15:00:27+00:00",
     "658d7697a39028fc0e46": "2026-12-22T15:00:00+00:00",
     "de92485b90a80cdcbd32": "2026-12-22T14:43:33+00:00",
     "64ff2dc205a827566f54": "2026-12-22T14:37:40+00:00",
@@ -4487,6 +4492,14 @@
       "sent_utc": "2026-12-22T14:31:39.700492+00:00",
       "url": "https://videocardz.com/newz/modders-get-doom-3-running-at-30-fps-on-a-3d-printer",
       "tier": "HOT"
+    },
+    {
+      "topic": "digital-foundry-best-game-graphics-2026",
+      "summary": "Digital Foundry reveals best game graphics of 2026",
+      "source": "YouTube: Digital Foundry",
+      "sent_utc": "2026-12-22T15:31:47.541997+00:00",
+      "url": "https://www.youtube.com/watch?v=kXroXrxKtLY",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4498,48 +4511,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "at",
-        "bc",
-        "extremesland",
-        "lan",
-        "s1mple",
-        "score",
-        "win"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-20T15:05:53+00:00"
-    },
-    {
-      "tokens": [
-        "asmr",
-        "complete",
-        "cosy",
-        "sounds",
-        "wallpaper"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-20T15:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "along",
-        "audience",
-        "dani",
-        "developer",
-        "do",
-        "he",
-        "his",
-        "hit",
-        "it",
-        "made",
-        "megabonk",
-        "prove"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-20T15:22:40+00:00"
-    },
     {
       "tokens": [
         "anthem",
@@ -7007,17 +6978,120 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-22T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "best",
+        "digital",
+        "foundry",
+        "graphics",
+        "of"
+      ],
+      "source": "YouTube: Digital Foundry",
+      "first_seen_utc": "2026-12-22T15:00:27+00:00"
+    },
+    {
+      "tokens": [
+        "16",
+        "990g",
+        "chassis",
+        "gram",
+        "inch",
+        "intel",
+        "lake",
+        "lg",
+        "oled",
+        "panther",
+        "pro"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-22T15:15:37+00:00"
+    },
+    {
+      "tokens": [
+        "always",
+        "be",
+        "better",
+        "big",
+        "but",
+        "challenge",
+        "damn",
+        "expected",
+        "going",
+        "it",
+        "looks",
+        "screen"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-22T15:19:54.737000+00:00"
+    },
+    {
+      "tokens": [
+        "did",
+        "movie",
+        "of",
+        "point",
+        "talking",
+        "think",
+        "what",
+        "you",
+        "zelda"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-22T15:20:00+00:00"
     }
   ],
   "brief_pool": [
     {
-      "id": "658d7697a39028fc0e46",
-      "title": "Guide: New PS5 Games Release Dates in 2027",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/guides/ps5-release-dates",
-      "summary": "The biggest upcoming games.\nWhat new PS5 games are coming out in 2027? There are never a shortage of titles to play, but if you’re looking for something new, our regularly updated guide to 2027’s PS5 release dates can help you out.\nThis page includes all of the major and most important upcoming PS5 launches.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-22T15:00:00+00:00",
+      "id": "digital-foundry-best-game-graphics-2026",
+      "title": "Digital Foundry назвала игры с лучшей графикой за 2026 год",
+      "source": "YouTube: Digital Foundry",
+      "url": "https://www.youtube.com/watch?v=kXroXrxKtLY",
+      "summary": "В традиционном итоговом 78-минутном видео Digital Foundry отобрала главные визуальные достижения года. В топ вошли Сара (10 место), Pragmata (9 место), Resident Evil Requiem (8 место), ремастер Assassin's Creed Black Flag Resynced (7 место), 007 First Light (6 место), Halo: Campaign Evolved (5 место), ремейк The Legend of Zelda: Ocarina of Time (4 место), Crimson Desert (3 место) и Gears of War: E-Day на 2 месте.",
+      "published_utc": "2026-12-22T15:31:47.541997+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "⚠️ Слух (1 источник)"
+    },
+    {
+      "id": "8e662b066212f5809f4c",
+      "title": "Talking Point: What Did You Think Of The First Zelda Movie Trailer?",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/talking-point-what-did-you-think-of-the-first-zelda-movie-trailer",
+      "summary": "Will you be parting with your rupees?\nThe first trailer for The Legend of Zelda move has dropped, and of course everyone has opinions.\nDirected by Wes Ball and starring Benjamin Evan Ainsworth as Link and Bo Bragason as Zelda, the film is pulling from various different Zelda games, but most notably, Breath of the Wild with a touch of Ocarina of Time.\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-22T15:20:00+00:00",
       "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "13c7f6e8aaf21510e3ca",
+      "title": "Translating Zelda to the big screen was always going to be a challenge but damn, it looks way better than I expected!",
+      "source": "Bluesky: Shinobi602",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n5be2ujjls2g",
+      "summary": "Translating Zelda to the big screen was always going to be a challenge but damn, it looks way better than I expected!\n\nLOTR shots, CGI looks excellent, Sam Neill's last role as King Rhoam hitting me (RIP Sam 💔). Feels like OoT mixed with BotW/TotK. Really excited for this now 😮\n\n#TheLegendofZelda\n[Bluesky engagement: 37 likes, 4 reposts, 4 replies]",
+      "published_utc": "2026-12-22T15:19:54.737000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 37,
+        "reposts": 4,
+        "replies": 4
+      }
+    },
+    {
+      "id": "6d665c7541027bb6bfd7",
+      "title": "LG gram Pro 2027 features a 990g chassis, 16-inch OLED and Intel Panther Lake",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/lg-gram-pro-2027-features-a-990g-chassis-16-inch-oled-and-intel-panther-lake",
+      "summary": "LG's 16-inch OLED laptop now weighs less than 1 kg LG has announced its 2027 gram Pro laptop series ahead of CES 2027. The new 16-inch gram Pro AI (16Z99V)...\nKeep on reading: LG gram Pro 2027 features a 990g chassis, 16-inch OLED and Intel Panther Lake",
+      "published_utc": "2026-12-22T15:15:37+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7999,19 +8073,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "stalker-2-ps5-official-mods-launch",
-      "title": "S.T.A.L.K.E.R. 2 получила официальную поддержку модов на PS5!",
-      "source": "PlayStation Blog",
-      "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
-      "summary": "GSC Game World добавили встроенный браузер модов на PS5 с поддержкой установки в один клик. На старте доступны популярные модификации, включая Better Ballistics Redux, Dynamic Weather Overhaul и Living Zone, но их использование отключает достижения.",
-      "published_utc": "2026-12-21T15:31:14.940309+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Официальный запуск поддержки модов на PS5 через внутриигровой Mod Browser подтвержден PlayStation Blog."
     }
   ],
   "feed_cache": {
@@ -8027,28 +8088,28 @@
       "last_modified": "Tue, 22 Dec 2026 10:22:02 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 14:58:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 15:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"f8557fd83507832d9e04fd4d802ac620\"",
       "last_modified": "Tue, 22 Dec 2026 14:58:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"3961a406c4fa652c4f4c798061bdd0fb\"",
-      "last_modified": "Tue, 22 Dec 2026 14:51:30 GMT"
+      "etag": "W/\"20ea7d92dde1f61074fce39537034931\"",
+      "last_modified": "Tue, 22 Dec 2026 15:00:49 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"79d218f216d735836ce2c1d0e42a6fcd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a9091-aee\"",
-      "last_modified": "Tue, 22 Dec 2026 15:00:33 GMT"
+      "etag": "W/\"6b2a9799-aee\"",
+      "last_modified": "Tue, 22 Dec 2026 15:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 15:01:15 GMT"
+      "last_modified": "Tue, 22 Dec 2026 15:30:40 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8059,5 +8120,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T15:01:50.762055+00:00"
+  "updated_utc": "2026-12-22T15:31:47.925574+00:00"
 }
