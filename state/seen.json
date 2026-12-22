@@ -4513,69 +4513,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "anthem",
-        "championship",
-        "m8",
-        "matches",
-        "opening",
-        "world"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-20T15:34:29+00:00"
-    },
-    {
-      "tokens": [
-        "3d",
-        "aims",
-        "favourite",
-        "in",
-        "let",
-        "mesen3d",
-        "play",
-        "snes",
-        "to",
-        "you"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-20T15:59:12+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "browser",
-        "director",
-        "dlss",
-        "earns",
-        "endorsement",
-        "figured",
-        "how",
-        "in",
-        "nvidia",
-        "research",
-        "run"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-20T15:36:21+00:00"
-    },
-    {
-      "tokens": [
-        "can",
-        "convinced",
-        "cycles",
-        "day",
-        "do",
-        "me",
-        "night",
-        "one",
-        "opinion",
-        "real",
-        "time"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-20T16:00:00+00:00"
-    },
-    {
-      "tokens": [
         "360hz",
         "4k",
         "750hz",
@@ -8049,30 +7986,6 @@
         "reposts": 0,
         "replies": 0
       }
-    },
-    {
-      "id": "f51b49918a28dc8d8129",
-      "title": "The CHEAPEST Panther Lake Mini PC Is Here! Minisforum M2 First Look!",
-      "source": "YouTube: The Game Awards",
-      "url": "https://www.youtube.com/watch?v=T0fi6WolBNc",
-      "summary": "The all-new Minisforum M2 is the cheapest Panther Lake-powered barebones mini PC on the market right now, featuring the Intel Core Ultra 7 356H! In this video, we tear down the M2, check out the internals, and put the 16-core CPU and 4 Xe3 core Intel Arc iGPU to the test. We run through system benchmarks and push real-world PC gaming performance with titles like Cyberpunk 2077 and Crimson Desert, utilizing the latest",
-      "published_utc": "2026-12-21T15:55:31+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "986df5c36728506abbb4",
-      "title": "ReStory now available for iOS, Android",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/restory-now-available-for-ios-android",
-      "summary": "Y2K-era Japan electronics repair shop simulation game ReStory is now available for iOS via App …\nSource",
-      "published_utc": "2026-12-21T15:39:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8088,7 +8001,7 @@
       "last_modified": "Tue, 22 Dec 2026 10:22:02 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 15:28:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 16:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"f8557fd83507832d9e04fd4d802ac620\"",
@@ -8102,14 +8015,14 @@
       "etag": "W/\"79d218f216d735836ce2c1d0e42a6fcd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a9799-aee\"",
-      "last_modified": "Tue, 22 Dec 2026 15:30:33 GMT"
+      "etag": "W/\"6b2a9ea0-aee\"",
+      "last_modified": "Tue, 22 Dec 2026 16:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 15:30:40 GMT"
+      "last_modified": "Tue, 22 Dec 2026 15:58:40 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8120,5 +8033,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T15:31:47.925574+00:00"
+  "updated_utc": "2026-12-22T16:01:08.841775+00:00"
 }
