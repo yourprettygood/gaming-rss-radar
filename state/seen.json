@@ -1,5 +1,9 @@
 {
   "seen": {
+    "a287555cb757fab7f780": "2026-12-22T17:00:47+00:00",
+    "414681fe8c7ba4e3cba9": "2026-12-22T17:00:00+00:00",
+    "462c39a412ed317e8f24": "2026-12-22T16:48:23+00:00",
+    "60575e19cabea6cab7bc": "2026-12-22T16:40:00+00:00",
     "f9d28c1109f860dbb660": "2026-12-22T16:12:26+00:00",
     "1220e455b88e4ffb1c35": "2026-12-22T16:00:12+00:00",
     "b5fe14be0c64a31bd50c": "2026-12-22T16:00:00+00:00",
@@ -4509,40 +4513,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "360hz",
-        "4k",
-        "750hz",
-        "asus",
-        "ces",
-        "includes",
-        "leaks",
-        "lineup",
-        "mode",
-        "models",
-        "monitor",
-        "oled"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-20T16:47:46+00:00"
-    },
-    {
-      "tokens": [
-        "cup",
-        "esports",
-        "goodbye",
-        "pro",
-        "pubg",
-        "roster",
-        "to",
-        "virtus",
-        "winning",
-        "world"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-20T16:55:34+00:00"
-    },
-    {
-      "tokens": [
         "10",
         "as",
         "in",
@@ -7032,9 +7002,109 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-22T16:12:26+00:00"
+    },
+    {
+      "tokens": [
+        "25",
+        "feature",
+        "in",
+        "might",
+        "missed",
+        "movie",
+        "you",
+        "zelda"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-22T16:40:00+00:00"
+    },
+    {
+      "tokens": [
+        "300",
+        "beast",
+        "different",
+        "dlc",
+        "dying",
+        "light",
+        "original",
+        "plan"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-22T16:48:23+00:00"
+    },
+    {
+      "tokens": [
+        "creations",
+        "impossible",
+        "simple",
+        "tools"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-22T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "12",
+        "adreno",
+        "drivers",
+        "gpu",
+        "qualcomm",
+        "snapdragon",
+        "x2"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-22T17:00:47+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "a287555cb757fab7f780",
+      "title": "Qualcomm releases Adreno 2026.12.1 GPU drivers for Snapdragon X and X2",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/qualcomm-releases-adreno-2026-12-1-gpu-drivers-for-snapdragon-x-and-x2",
+      "summary": "Snapdragon X and X2 receive new Adreno drivers with Star Wars Outlaws improvements New Snapdragon drivers target gaming and AI performance. Qualcomm has released a new graphics driver package for...\nKeep on reading: Qualcomm releases Adreno 2026.12.1 GPU drivers for Snapdragon X and X2",
+      "published_utc": "2026-12-22T17:00:47+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "414681fe8c7ba4e3cba9",
+      "title": "Simple Tools, Impossible Creations",
+      "source": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/",
+      "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine . You can see the original article, and so much more, right here .\nMany XBOX games allow you to create within them. Building maps, inventing modes, designing liveries, and birthing entire worlds are all possible.\nBut sometimes, players push things further than even the developers themselves could have expected. Using simple toolsets, our studios",
+      "published_utc": "2026-12-22T17:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "462c39a412ed317e8f24",
+      "title": "Dying Light: The Beast Was ‘300% Different’ From The Original DLC Plan",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/dying-light-the-beast-different-original-vision/",
+      "summary": "Techland has revealed the secrets behind Dying Light: The Beast's origin, including how it was something much different to start with.",
+      "published_utc": "2026-12-22T16:48:23+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "60575e19cabea6cab7bc",
+      "title": "Feature: 25 Details You Might Have Missed In The Zelda Movie Trailer",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/25-details-you-might-have-missed-in-the-zelda-movie-trailer",
+      "summary": "It's dangerous to watch alone.\nWell folks, Nintendo has given us our first look at The Legend of Zelda movie, and it's all...very much as we'd expect, honestly!\nThe two-minute trailer was absolutely jammed with details. There's a good bit of Breath of the Wild and Tears of the Kingdom in here (which makes sense, for the new fans), but expect elements from other series entries to make an appearance, too.\nRead the full",
+      "published_utc": "2026-12-22T16:40:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "f9d28c1109f860dbb660",
       "title": "ASRock launches two B760 motherboards with DDR4 and PCIe 5.0 support",
@@ -7973,54 +8043,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "25906a74c0eee198c55b",
-      "title": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
-      "source": "PlayStation Blog",
-      "url": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
-      "summary": "After 5,000 years, Tagah breaks free and joins Avatar Legends: The Fighting Game in Patch 5.0, out today on PlayStation 5!\nPlay Video\nMeet Tagah\nTagah makes his fighting game debut after his big-screen introduction in Avatar Aang: The Last Airbender. Born a nonbender, he earned his airbending powers from Avatar Sonam’s staff thousands of years ago and became one of her most gifted and powerful students. He shares Aan",
-      "published_utc": "2026-12-21T17:00:40+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "31f97f3e06f0cc316fb2",
-      "title": "Avatar Legends: The Fighting Game - Patch 5.0 Features | PS5 Games",
-      "source": "YouTube: PlayStation",
-      "url": "https://www.youtube.com/watch?v=fO9nLtc4ej8",
-      "summary": "Patch 5.0 is here!\nAfter 5,000 years, Tagah joins Avatar Legends: The Fighting Game, free to claim until December 27, and he’s yours to keep!\nPatch 5.0 also brings the new Jharana Temple stage from Avatar Aang: The Last Airbender, the Winter and Baby Support Packs with six new support character skins and matching fighter colors, new announcer voices from Aang, Korra, Sokka and Tagah, an updated Air Temple Island stag",
-      "published_utc": "2026-12-21T17:00:32+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "5b2961da6e8d9f4c9b97",
-      "title": "Fortnite Reload – Doomsday Trailer – Nintendo Switch 2",
-      "source": "YouTube: Nintendo America",
-      "url": "https://www.youtube.com/watch?v=yQp2XzK9eyk",
-      "summary": "Play Fortnite Reload x Doomsday today on Nintendo Switch 2 and Nintendo Switch:\nFight alongside the Avengers or Doctor Doom on the new Doomsday Island in Fortnite Reload! Wield Stormbreaker, Cyclops’ Visor and Gambit’s Cards, or capture Doctor Doom’s Cauldron on the map to Ultra Doom yourself.\nDrop into Doomsday Island and fight for your side at the returning Doom’s Castle, Doomstadt, the Raft, and the all-new X-Mans",
-      "published_utc": "2026-12-21T17:00:14+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "8a34176c76faff135179",
-      "title": "STALKER 2 Mod Browser Now Available on PlayStation 5",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/stalker-2-mod-browser-now-available-on-playstation-5/",
-      "summary": "Official mod support and the mod browser for Stalker 2 on PS5 has arrived with update 2.1.5. Here are more details.",
-      "published_utc": "2026-12-21T16:59:09+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8028,36 +8050,36 @@
       "etag": "\"ef633817f869f86b9d9ab57271c9b26b\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"421e677ea4bd2997e11c53cf042f1495\"",
-      "last_modified": "Mon, 21 Dec 2026 18:05:00 GMT"
+      "etag": "W/\"e6b1de020c8d33391900defd761b44f4\"",
+      "last_modified": "Tue, 22 Dec 2026 17:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"133ed746ab7e30ac662ad5a8e7a0e6e9\"",
       "last_modified": "Tue, 22 Dec 2026 16:00:29 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 16:28:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 16:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"f8557fd83507832d9e04fd4d802ac620\"",
       "last_modified": "Tue, 22 Dec 2026 14:58:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"99ecde02b878a1fedf05b4afc633cda9\"",
-      "last_modified": "Tue, 22 Dec 2026 15:58:11 GMT"
+      "etag": "W/\"f327451eba2f8cd404d828f725a79dda\"",
+      "last_modified": "Tue, 22 Dec 2026 16:48:25 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"79d218f216d735836ce2c1d0e42a6fcd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2aa5a8-aee\"",
-      "last_modified": "Tue, 22 Dec 2026 16:30:32 GMT"
+      "etag": "W/\"6b2aacb0-aee\"",
+      "last_modified": "Tue, 22 Dec 2026 17:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 16:29:27 GMT"
+      "last_modified": "Tue, 22 Dec 2026 17:01:12 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8068,5 +8090,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T16:31:34.320495+00:00"
+  "updated_utc": "2026-12-22T17:01:14.948954+00:00"
 }
