@@ -1,5 +1,7 @@
 {
   "seen": {
+    "5903bdb2dee74d871b83": "2026-12-22T09:00:36+00:00",
+    "d2d00ae4dc1fbcf3cff5": "2026-12-22T09:00:00+00:00",
     "4a17cb9e9d30ff6d12fb": "2026-12-22T08:11:40+00:00",
     "77384f91b1f1bafc42b8": "2026-12-22T08:00:48+00:00",
     "d22f428f16c8cacfb7fb": "2026-12-22T08:00:37+00:00",
@@ -71,6 +73,7 @@
     "4d0d3878340e15fe9b7d": "2026-12-21T14:00:00+00:00",
     "d76a12ab17cde13f7d8d": "2026-12-21T13:59:47.665000+00:00",
     "ed9be5bb8651fd9b11a8": "2026-12-21T13:59:10+00:00",
+    "0775b8ec736cf3e755c1": "2026-12-21T13:47:10+00:00",
     "3fd6f26feb7eb2fa39ad": "2026-12-21T13:31:48+00:00",
     "4b05c57e0af92fc92495": "2026-12-21T13:30:00+00:00",
     "a0a188c0c91ca62e0f8d": "2026-12-21T13:30:00+00:00",
@@ -4339,6 +4342,14 @@
       "sent_utc": "2026-12-22T08:31:02.503303+00:00",
       "url": "https://videocardz.com/newz/asus-confirms-five-rog-oled-gaming-monitors-for-ces-2027-up-to-750hz-and-1800-nits",
       "tier": "HOT"
+    },
+    {
+      "topic": "original-stalker-dx12-path-tracing-dlss",
+      "summary": "Original S.T.A.L.K.E.R. gets native DX12 path tracing",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-22T09:01:24.083776+00:00",
+      "url": "https://videocardz.com/newz/original-2007-s-t-a-l-k-e-r-gets-native-dx12-path-tracing-and-dlss-ray-reconstruction",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -6402,9 +6413,65 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-22T08:11:40+00:00"
+    },
+    {
+      "tokens": [
+        "based",
+        "bungie",
+        "comedy",
+        "development",
+        "halo",
+        "in",
+        "of",
+        "on",
+        "satirical",
+        "works"
+      ],
+      "source": "GamesIndustry.biz",
+      "first_seen_utc": "2026-12-22T09:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2007",
+        "dlss",
+        "dx12",
+        "native",
+        "original",
+        "path",
+        "ray",
+        "reconstruction",
+        "tracing"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-22T09:00:36+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "original-stalker-dx12-path-tracing-dlss",
+      "title": "S.T.A.L.K.E.R. 2007 года получил полноценный Path Tracing и DLSS",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/original-2007-s-t-a-l-k-e-r-gets-native-dx12-path-tracing-and-dlss-ray-reconstruction",
+      "summary": "Энтузиасты выпустили проект X-Ray DXR, который внедряет в оригинальный S.T.A.L.K.E.R. нативный рендерер DX12 1.1 без использования RTX Remix. Мод добавляет глобальное освещение, мягкие тени и DLSS Ray Reconstruction: на RTX 3080 в 1080p (апскейл с 720p) игра выдает 65–85 FPS. Требуется версия игры 1.0006 и видеокарта серии RTX 20 или новее.",
+      "published_utc": "2026-12-22T09:01:24.083776+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (VideoCardz, GameGPU, KarloBag.eu)"
+    },
+    {
+      "id": "d2d00ae4dc1fbcf3cff5",
+      "title": "New satirical comedy based on Bungie's development of Halo in the works",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works",
+      "summary": "A satirical comedy film about Bungie's development of Halo has been announced, titled Halo'd.\nRead more",
+      "published_utc": "2026-12-22T09:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "asus-rog-oled-ces-2027-750hz",
       "title": "ASUS анонсировала пять мониторов ROG OLED для CES 2027 с частотой до 750 Гц",
@@ -6474,18 +6541,6 @@
       "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
       "summary": "Here are the best-selling games of November in the US.\nNovember was a huge month in video game history, and we've now got a look at the US chart data.\nRead the full article on nintendolife.com",
       "published_utc": "2026-12-22T03:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "e2faf4442fb63f248f47",
-      "title": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
-      "summary": "\"Stylish outfits are now being added\".\nIf you like Cup Noodles and also happen to be a fan of Capcom's new game Pragmata , this latest collab might be of interest.\nIt was actually announced back in September, and the third-party gaming giant has now released a first look at this rather unique crossover. It shows Hugh's android companion Diana dressed up as a giant cup of noodles! Hugh's suit also has Cup Noodle brand",
-      "published_utc": "2026-12-22T01:45:00+00:00",
       "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
@@ -7406,18 +7461,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "41b9a57a9353b6f5ea0b",
-      "title": "Zephyr finally reveals Radeon RX 7900 XTX with Radeon VII-inspired design",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/zephyr-finally-reveals-radeon-rx-7900-xtx-with-radeon-vii-inspired-design",
-      "summary": "Radeon VII design returns with RDNA 3 Zephyr is preparing to release a new Radeon RX 7900 XTX graphics card featuring a design inspired by AMD's Radeon VII. The Chinese...\nKeep on reading: Zephyr finally reveals Radeon RX 7900 XTX with Radeon VII-inspired design",
-      "published_utc": "2026-12-21T08:33:47+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7433,7 +7476,7 @@
       "last_modified": "Mon, 21 Dec 2026 17:00:46 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 08:28:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 09:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"88964bbfdc02cee6a7de4c0d478cbfd9\"",
@@ -7447,23 +7490,23 @@
       "etag": "W/\"21bd1932a72677cb725815d339c0b31a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2a3528-ad0\"",
-      "last_modified": "Tue, 22 Dec 2026 08:30:32 GMT"
+      "etag": "W/\"6b2a3c31-ad0\"",
+      "last_modified": "Tue, 22 Dec 2026 09:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 21 Dec 2026 20:04:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 08:27:20 GMT"
+      "last_modified": "Tue, 22 Dec 2026 09:01:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
       "last_modified": "Mon, 21 Dec 2026 10:41:57 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
-      "last_modified": "Mon, 21 Dec 2026 13:47:10 GMT"
+      "last_modified": "Tue, 22 Dec 2026 09:00:00 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-21T19:01:20.903483+00:00",
-  "updated_utc": "2026-12-22T08:31:03.038218+00:00"
+  "updated_utc": "2026-12-22T09:01:24.527221+00:00"
 }
