@@ -1,5 +1,7 @@
 {
   "seen": {
+    "3a0f030148f9f7e7cb90": "2026-12-23T10:24:17+00:00",
+    "ea1ebcde070b97715e6c": "2026-12-23T10:16:00+00:00",
     "16433c6db9afe616e335": "2026-12-23T09:57:51+00:00",
     "a8cc711e8a30c053b985": "2026-12-23T09:57:10+00:00",
     "173a3e3cbdd939166aaf": "2026-12-23T09:37:00+00:00",
@@ -4201,14 +4203,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-ps5-pro-120-fps-frame-generation-mod",
-      "summary": "Open-source FGNG mod brings 120 FPS to GTA VI on jailbroken PS5 Pro",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-20T10:02:30.386065+00:00",
-      "url": "https://videocardz.com/newz/gta-vi-gets-up-to-120-fps-on-ps5-pro-with-open-source-frame-generation-mod",
-      "tier": "RED"
-    },
-    {
       "topic": "like-a-dragon-boss-apology-grown-men-controversy",
       "summary": "Like a Dragon boss apologizes for female fan comments",
       "source": "Eurogamer",
@@ -4674,107 +4668,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "dev",
-        "indie",
-        "interactive",
-        "is",
-        "label",
-        "latest",
-        "not",
-        "or",
-        "publishing",
-        "ready",
-        "spinoff",
-        "starting"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-21T10:10:40+00:00"
-    },
-    {
-      "tokens": [
-        "86",
-        "actor",
-        "age",
-        "at",
-        "call",
-        "detroit",
-        "dies",
-        "duty",
-        "henriksen",
-        "lance",
-        "of"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-21T10:14:08+00:00"
-    },
-    {
-      "tokens": [
-        "30th",
-        "anniversary",
-        "as",
-        "calibur",
-        "die",
-        "erupt",
-        "fans",
-        "hopes",
-        "in",
-        "legend",
-        "message",
-        "never"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-21T10:18:30+00:00"
-    },
-    {
-      "tokens": [
-        "55",
-        "6",
-        "gta",
-        "of",
-        "players",
-        "still",
-        "takes",
-        "time",
-        "up",
-        "weeks"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-21T10:26:52+00:00"
-    },
-    {
-      "tokens": [
-        "be",
-        "destiny",
-        "down",
-        "in",
-        "months",
-        "rising",
-        "shut",
-        "two"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-21T10:28:20+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "a30x",
-        "core",
-        "count",
-        "double",
-        "gpu",
-        "modder",
-        "nearly",
-        "nvidia",
-        "pi",
-        "pico",
-        "raspberry"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-21T10:30:47+00:00"
-    },
     {
       "tokens": [
         "back",
@@ -7701,9 +7594,52 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-23T09:57:51+00:00"
+    },
+    {
+      "tokens": [
+        "boss",
+        "departures",
+        "gg",
+        "hold",
+        "major",
+        "no",
+        "on",
+        "platinum",
+        "project",
+        "regrets"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-23T10:16:00+00:00"
+    },
+    {
+      "tokens": [
+        "23rd",
+        "29th",
+        "christmas",
+        "event",
+        "gta",
+        "online",
+        "update",
+        "week",
+        "weekly"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-23T10:24:17+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "3a0f030148f9f7e7cb90",
+      "title": "GTA Online Event Week: Christmas Weekly Update (December 23rd-29th)",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+      "summary": "A new GTA Online Weekly Update has gone live and it’s Christmas! Seasonal-themed content spreads across Los Santos and Blain County! Rockstar have rotated some content but there is a bunch of stuff the same from the previous week. Check out everything happening in this GTA Online during this Event Week which will run from December 23rd through 29th.\nSeasonal Changes And Modes\nSnow has covered Southern San Andreas plu",
+      "published_utc": "2026-12-23T10:24:17+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "gta-6-boobie-ike-actor-death-threats-lucia",
       "title": "Актёр озвучки из GTA 6 получил угрозы убийством из-за сюжета",
@@ -8664,18 +8600,6 @@
       "engagement": {}
     },
     {
-      "id": "ed08e6efb8891caa7fcf",
-      "title": "Helldivers 2 x Dune - Building Otherworldly Weapons | PS5 & PC Games",
-      "source": "YouTube: PlayStation",
-      "url": "https://www.youtube.com/watch?v=4S7FO2VLn30",
-      "summary": "Niklas Malmborg, Combat Area Director and Magnus Nyström, Expert 3D Artist from Arrowhead sit with Finley Harlocker, Property Master of Dune Part Three, to discuss HELLDIVERS 2's latest Legendary Warbond, Desert Legionnaires.\n#ps5 #ps5games #pcgames #helldivers2 #dunemovie\nRated Mature",
-      "published_utc": "2026-12-22T13:00:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "sony-ps6-controller-negative-latency-patent",
       "title": "Патентом Sony для PS6 предусмотрен контроллер с «отрицательной задержкой»",
       "source": "Insider Gaming",
@@ -8769,7 +8693,7 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 09:58:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 10:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"9e192d48f088fa7a724bd06cba2840c8\"",
@@ -8783,23 +8707,23 @@
       "etag": "W/\"ca38010ab4d3a20376a323b485d638ed\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b9bc1-aed\"",
-      "last_modified": "Wed, 23 Dec 2026 10:00:33 GMT"
+      "etag": "W/\"6b2ba2c9-b13\"",
+      "last_modified": "Wed, 23 Dec 2026 10:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 09:57:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 09:59:39 GMT"
+      "last_modified": "Wed, 23 Dec 2026 10:30:19 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
-      "last_modified": "Mon, 21 Dec 2026 10:41:57 GMT"
+      "etag": "\"7d0a9cbbef25a50cf805ac3b359b1b8f\"",
+      "last_modified": "Wed, 23 Dec 2026 10:24:21 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T10:01:23.359549+00:00"
+  "updated_utc": "2026-12-23T10:31:01.875356+00:00"
 }
