@@ -1,6 +1,7 @@
 {
   "seen": {
     "5d635d2b288dada73195": "2026-12-23T01:30:00+00:00",
+    "44208552ce1313e2faf5": "2026-12-23T01:25:00+00:00",
     "d9ea7708054726a9c605": "2026-12-23T01:15:10.888000+00:00",
     "f5a5e8724164315a108c": "2026-12-23T01:11:45.415000+00:00",
     "cc33baef1c8fc8d95bfa": "2026-12-23T01:11:25+00:00",
@@ -7462,6 +7463,23 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-23T01:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "1",
+        "3",
+        "mon",
+        "notes",
+        "patch",
+        "pok",
+        "pokopia",
+        "to",
+        "updated",
+        "version"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-23T01:25:00+00:00"
     }
   ],
   "brief_pool": [
@@ -7506,6 +7524,18 @@
         "reposts": 16,
         "replies": 5
       }
+    },
+    {
+      "id": "44208552ce1313e2faf5",
+      "title": "Pokémon Pokopia Updated To Version 3.0.1, Here Are The Full Patch Notes",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-1-here-are-the-full-patch-notes",
+      "summary": "Following a major update earlier this month.\nJust weeks after the major game update for Pokémon Pokopia , a new patch has now been released for the Switch 2 exclusive bumping the title up to Version 3.0.1.\nThis update isn't quite as exciting as the previous one, but it does include some handy fixes. Here's the full rundown courtesy of Nintendo's official support page:\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-23T01:25:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "f5a5e8724164315a108c",
@@ -7737,18 +7767,6 @@
       "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-remake-or-remaster-of-2026",
       "summary": "Not another one.\nAlongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 remake or remaster of 2026 .\nBronze Trophy: Dragon Quest 7 Reimagined\nRead the full article on pushsquare.com",
       "published_utc": "2026-12-22T20:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "60e57c06047beb23b22a",
-      "title": "Guide: 60+ Of The Best Switch 1 & 2 Games Discounted In Nintendo's 'Play The Hits' Sale (North America)",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america",
-      "summary": "Every game we scored 9/10 or higher.\nHot off the back of Europe's ' Holiday Deals ' sale, Nintendo of America has introduced one of its own for those across the pond.\nThe ' Play the Hits ' eShop sale is now live and will be sticking around until 3rd January at 11:59pm PT . This is a huge one, with hundreds of games seeing a price cut for the holiday season. If only there was some way that you could see the best of th",
-      "published_utc": "2026-12-22T19:30:00+00:00",
       "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
@@ -8502,11 +8520,11 @@
       "last_modified": "Tue, 22 Dec 2026 18:30:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"128050dd5dd6ad021f5af7efaa4115da\"",
-      "last_modified": "Wed, 23 Dec 2026 00:00:00 GMT"
+      "etag": "\"d148db96441948797ef016b657c46f28\"",
+      "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 01:30:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 01:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"29ff005e80a13a1e3b4804f161f42370\"",
@@ -8520,14 +8538,14 @@
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b2438-aee\"",
-      "last_modified": "Wed, 23 Dec 2026 01:30:32 GMT"
+      "etag": "W/\"6b2b2b41-aee\"",
+      "last_modified": "Wed, 23 Dec 2026 02:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 01:30:53 GMT"
+      "last_modified": "Wed, 23 Dec 2026 02:00:56 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8538,5 +8556,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T01:31:32.285611+00:00"
+  "updated_utc": "2026-12-23T02:01:02.186101+00:00"
 }
