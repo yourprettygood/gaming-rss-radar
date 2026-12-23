@@ -85,6 +85,7 @@
     "38901917295170890964": "2026-12-23T09:30:00+00:00",
     "bb19892548e75fad419f": "2026-12-23T09:15:44+00:00",
     "802c912d2b05dfa4d826": "2026-12-23T09:05:13+00:00",
+    "4d712438436b7cf205d2": "2026-12-23T09:00:48+00:00",
     "9ba0047407ca0567f5dc": "2026-12-23T08:30:42+00:00",
     "9e7a8cd0423ac9b6da3c": "2026-12-23T07:45:12+00:00",
     "900f10e487d754b02f98": "2026-12-23T07:10:45+00:00",
@@ -4278,14 +4279,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "lady-gaga-witcher-4-motion-capture",
-      "summary": "Lady Gaga discusses her motion capture role in The Witcher 4",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-20T22:01:22.543799+00:00",
-      "url": "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/",
-      "tier": "HOT"
-    },
-    {
       "topic": "sony-tariff-lawsuit-dismissed",
       "summary": "Judge dismisses gamer lawsuit seeking tariff refunds from Sony",
       "source": "Bluesky: Stephen Totilo",
@@ -4759,14 +4752,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "duval",
-        "jason"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-21T22:25:49.126000+00:00"
-    },
     {
       "tokens": [
         "3",
@@ -7446,6 +7431,20 @@
       ],
       "source": "Bluesky: Tom Warren",
       "first_seen_utc": "2026-12-23T20:58:52.019000+00:00"
+    },
+    {
+      "tokens": [
+        "25",
+        "aria",
+        "blue",
+        "delayed",
+        "in",
+        "japan",
+        "natsuoto",
+        "to"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-23T09:00:48+00:00"
     }
   ],
   "brief_pool": [
@@ -8496,11 +8495,11 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 21:58:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 22:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"f5068bf9c019e78f7d442b32be004a75\"",
-      "last_modified": "Wed, 23 Dec 2026 17:51:45 GMT"
+      "etag": "\"7a0489c4a46e333ee7637e35d0d507e4\"",
+      "last_modified": "Wed, 23 Dec 2026 22:20:14 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"aaa3da361565bfabb0a9bad1028922f4\"",
@@ -8510,14 +8509,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c4481-ad0\"",
-      "last_modified": "Wed, 23 Dec 2026 22:00:33 GMT"
+      "etag": "W/\"6b2c4b88-ad0\"",
+      "last_modified": "Wed, 23 Dec 2026 22:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 22:00:59 GMT"
+      "last_modified": "Wed, 23 Dec 2026 22:26:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8528,5 +8527,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-23T22:01:03.323272+00:00"
+  "updated_utc": "2026-12-23T22:30:55.327100+00:00"
 }
