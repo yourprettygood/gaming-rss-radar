@@ -4266,14 +4266,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "steam-2026-playtime-new-releases-share",
-      "summary": "Only 10 percent of Steam playtime in 2026 went to new games",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-20T17:32:04.124684+00:00",
-      "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
-      "tier": "HOT"
-    },
-    {
       "topic": "lady-gaga-witcher-4-motion-capture",
       "summary": "Lady Gaga discusses her motion capture role in The Witcher 4",
       "source": "Insider Gaming",
@@ -4747,33 +4739,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "ace",
-        "cpus",
-        "intel",
-        "lake",
-        "meg",
-        "motherboard",
-        "msi",
-        "nova",
-        "teases",
-        "z990"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-21T17:47:50+00:00"
-    },
-    {
-      "tokens": [
-        "console",
-        "experience",
-        "podcast",
-        "up",
-        "wrap"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-21T18:00:17+00:00"
-    },
     {
       "tokens": [
         "ii",
@@ -8601,23 +8566,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Insider Gaming, The Direct, OpenCritic, TheGamer)"
-    },
-    {
-      "id": "castlevania-artist-ayami-kojima-koji-igarashi-bloodstained",
-      "title": "Легендарный дуэт воссоединяется: Аями Кодзима рисует для Bloodstained: The Scarlet Engagement",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5bjxzmyfs2b",
-      "summary": "Художница серии Castlevania Аями Кодзима официально возвращается к работе с Кодзи Игараси. Она займется созданием артов для новой игры Bloodstained: The Scarlet Engagement. Эксклюзивный анонс был опубликован Game Informer 22 декабря 2026 года.",
-      "published_utc": "2026-12-22T17:31:47.486987+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 343,
-        "reposts": 160,
-        "replies": 5
-      },
-      "verification_ru": "✅ Подтверждено (Game Informer)"
     }
   ],
   "feed_cache": {
@@ -8633,11 +8581,11 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 17:28:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 18:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"f6f7a801039dba571e9fca6a1dce91f7\"",
-      "last_modified": "Wed, 23 Dec 2026 14:43:26 GMT"
+      "etag": "\"f5068bf9c019e78f7d442b32be004a75\"",
+      "last_modified": "Wed, 23 Dec 2026 17:51:45 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"6d01f2a32b5a44bd939a646bb513c2fe\"",
@@ -8647,14 +8595,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c0538-acd\"",
-      "last_modified": "Wed, 23 Dec 2026 17:30:32 GMT"
+      "etag": "W/\"6b2c0c40-acd\"",
+      "last_modified": "Wed, 23 Dec 2026 18:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 14:10:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 17:30:57 GMT"
+      "last_modified": "Wed, 23 Dec 2026 18:01:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"15c2395df221c937a6d678e96e37ad3d\"",
@@ -8665,5 +8613,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T17:31:24.431009+00:00"
+  "updated_utc": "2026-12-23T18:01:06.983578+00:00"
 }
