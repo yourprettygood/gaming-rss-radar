@@ -5217,19 +5217,6 @@
     },
     {
       "tokens": [
-        "22nd",
-        "direct",
-        "legend",
-        "movie",
-        "of",
-        "week",
-        "zelda"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-21T05:00:00+00:00"
-    },
-    {
-      "tokens": [
         "7",
         "buster",
         "demo",
@@ -8556,7 +8543,7 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 04:28:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 04:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1f300b77a7f06863e624ca0a58fb62bd\"",
@@ -8570,14 +8557,14 @@
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b4e68-aee\"",
-      "last_modified": "Wed, 23 Dec 2026 04:30:32 GMT"
+      "etag": "W/\"6b2b5570-aee\"",
+      "last_modified": "Wed, 23 Dec 2026 05:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 04:30:56 GMT"
+      "last_modified": "Wed, 23 Dec 2026 04:59:48 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8588,5 +8575,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T04:30:57.640664+00:00"
+  "updated_utc": "2026-12-23T05:01:11.033732+00:00"
 }
