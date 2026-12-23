@@ -4754,40 +4754,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "3",
-        "controller",
-        "elite",
-        "face",
-        "known",
-        "leaked",
-        "ones",
-        "plates",
-        "some",
-        "swappable",
-        "theverge",
-        "thoughts"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-21T22:47:03.691000+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "already",
-        "designs",
-        "elite",
-        "fable",
-        "faceplates",
-        "feature",
-        "halo",
-        "leaked",
-        "swappable"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-21T22:55:29+00:00"
-    },
-    {
-      "tokens": [
         "gacha",
         "goes",
         "good",
@@ -8468,18 +8434,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "68368f1a1f364d442887",
-      "title": "Best Mobile Games To Play With Friends Online",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/best-mobile-games-to-play-with-friends-online/",
-      "summary": "Are you looking for more mobile experiences that you can enjoy alongside your friends online? Here are the best games that do just that.",
-      "published_utc": "2026-12-22T22:39:52+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8495,11 +8449,11 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 22:30:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 23:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"7a0489c4a46e333ee7637e35d0d507e4\"",
-      "last_modified": "Wed, 23 Dec 2026 22:20:14 GMT"
+      "etag": "\"a14385e86b46690c617297709ffb8ed6\"",
+      "last_modified": "Wed, 23 Dec 2026 22:20:27 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"aaa3da361565bfabb0a9bad1028922f4\"",
@@ -8509,14 +8463,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c4b88-ad0\"",
-      "last_modified": "Wed, 23 Dec 2026 22:30:32 GMT"
+      "etag": "W/\"6b2c5290-ad0\"",
+      "last_modified": "Wed, 23 Dec 2026 23:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 22:26:52 GMT"
+      "last_modified": "Wed, 23 Dec 2026 23:00:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8527,5 +8481,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-23T22:30:55.327100+00:00"
+  "updated_utc": "2026-12-23T23:01:12.353324+00:00"
 }
