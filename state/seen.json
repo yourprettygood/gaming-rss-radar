@@ -1,5 +1,6 @@
 {
   "seen": {
+    "9ba0047407ca0567f5dc": "2026-12-23T08:30:42+00:00",
     "9e7a8cd0423ac9b6da3c": "2026-12-23T07:45:12+00:00",
     "900f10e487d754b02f98": "2026-12-23T07:10:45+00:00",
     "b9aefd4d6f781aa04692": "2026-12-23T06:12:48.172000+00:00",
@@ -7623,9 +7624,39 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-23T07:45:12+00:00"
+    },
+    {
+      "tokens": [
+        "drivers",
+        "fp8",
+        "gain",
+        "graphics",
+        "in",
+        "intel",
+        "lake",
+        "linux",
+        "native",
+        "nova",
+        "support",
+        "xe3p"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-23T08:30:42+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "9ba0047407ca0567f5dc",
+      "title": "Intel Nova Lake-P Xe3P graphics gain native FP8 support in Linux drivers",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/intel-nova-lake-p-xe3p-graphics-gain-native-fp8-support-in-linux-drivers",
+      "summary": "Intel prepares Xe3P graphics for 8-bit floating-point operations Intel has merged native FP8 support for its upcoming Xe3P graphics architecture into Mesa 27.0. The changes target Xe35 (Gfx35) hardware, which...\nKeep on reading: Intel Nova Lake-P Xe3P graphics gain native FP8 support in Linux drivers",
+      "published_utc": "2026-12-23T08:30:42+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "9e7a8cd0423ac9b6da3c",
       "title": "Samsung Display announces 5,200-nit QD-OLED TV panels and its first 83-inch model",
@@ -8660,19 +8691,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "pragmata-cupnoodles-pack-nintendo-switch-2",
-      "title": "PRAGMATA - CUPNOODLES PACK",
-      "source": "YouTube: Capcom USA",
-      "url": "https://www.youtube.com/watch?v=vjX9xCTXrVE",
-      "summary": "Capcom’s newest IP—PRAGMATA. An all-new Science Fiction action adventure with its own unique hacking twist!\nIt is the near future, and protagonists Hugh and his android companion Diana, must work together as they make their way through the cold lunar research station.\n■Platforms: PlayStation®5, Xbox Series X|S, Steam, Nintendo Switch 2\n■Official X:\n■Official",
-      "published_utc": "2026-12-22T08:01:20.342910+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (AUTOMATON, se7en.ws)"
     }
   ],
   "feed_cache": {
@@ -8688,7 +8706,7 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 07:58:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 08:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"9e192d48f088fa7a724bd06cba2840c8\"",
@@ -8702,14 +8720,14 @@
       "etag": "W/\"d5515accfc78c1d47eff8933b437d5e2\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b7fa1-aef\"",
-      "last_modified": "Wed, 23 Dec 2026 08:00:33 GMT"
+      "etag": "W/\"6b2b86a8-aee\"",
+      "last_modified": "Wed, 23 Dec 2026 08:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 08:01:01 GMT"
+      "last_modified": "Wed, 23 Dec 2026 08:26:14 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8720,5 +8738,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T08:01:08.122557+00:00"
+  "updated_utc": "2026-12-23T08:30:58.003287+00:00"
 }
