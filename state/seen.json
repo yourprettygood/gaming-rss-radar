@@ -1,5 +1,9 @@
 {
   "seen": {
+    "8e74258c46aa8076c6dd": "2026-12-23T12:48:46.371000+00:00",
+    "82941e1f08df444d1ce0": "2026-12-23T12:48:25.340000+00:00",
+    "1890d89a9a7c5e7baad9": "2026-12-23T12:43:22+00:00",
+    "c44a1b651e0047e9f67e": "2026-12-23T12:30:00+00:00",
     "7827741815d513e784b4": "2026-12-23T12:21:00+00:00",
     "530e1c7fe684da9b3cb2": "2026-12-23T12:10:31+00:00",
     "e6300e3da490f8adff95": "2026-12-23T12:00:00+00:00",
@@ -12,6 +16,7 @@
     "b8dc06ab4b9e7187fa0c": "2026-12-23T10:30:00+00:00",
     "3a0f030148f9f7e7cb90": "2026-12-23T10:24:17+00:00",
     "ea1ebcde070b97715e6c": "2026-12-23T10:16:00+00:00",
+    "3698b9bbdb7b56b06d3e": "2026-12-23T10:05:10+00:00",
     "16433c6db9afe616e335": "2026-12-23T09:57:51+00:00",
     "a8cc711e8a30c053b985": "2026-12-23T09:57:10+00:00",
     "173a3e3cbdd939166aaf": "2026-12-23T09:37:00+00:00",
@@ -21,6 +26,7 @@
     "c5df0758e8edc81d8d9f": "2026-12-23T09:30:19+00:00",
     "38901917295170890964": "2026-12-23T09:30:00+00:00",
     "bb19892548e75fad419f": "2026-12-23T09:15:44+00:00",
+    "802c912d2b05dfa4d826": "2026-12-23T09:05:13+00:00",
     "9ba0047407ca0567f5dc": "2026-12-23T08:30:42+00:00",
     "9e7a8cd0423ac9b6da3c": "2026-12-23T07:45:12+00:00",
     "900f10e487d754b02f98": "2026-12-23T07:10:45+00:00",
@@ -4696,45 +4702,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "50",
-        "buy",
-        "feature",
-        "in",
-        "massive",
-        "ps",
-        "sale",
-        "store",
-        "to"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-21T13:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "21",
-        "holiday",
-        "promotion",
-        "sale",
-        "starts",
-        "store"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-21T13:00:13+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "carx",
-        "date",
-        "drift",
-        "online",
-        "racing"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-21T13:00:39+00:00"
-    },
-    {
-      "tokens": [
         "babybay",
         "signing",
         "weibo"
@@ -4893,16 +4860,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-21T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "accessories",
-        "gear",
-        "holidays",
-        "up"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-21T13:00:00+00:00"
     },
     {
       "tokens": [
@@ -7521,9 +7478,87 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-23T12:21:00+00:00"
+    },
+    {
+      "tokens": [
+        "24",
+        "arcade",
+        "archives",
+        "gaiapolis"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-23T09:05:13+00:00"
+    },
+    {
+      "tokens": [
+        "24",
+        "archives",
+        "console",
+        "dx",
+        "raiden"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-23T10:05:10+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "delayed",
+        "eleven",
+        "inazuma",
+        "level"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-23T12:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "4",
+        "based",
+        "cpu",
+        "driver",
+        "google",
+        "in",
+        "open",
+        "rust",
+        "sources",
+        "vrooom",
+        "vulkan"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-23T12:43:22+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "8e74258c46aa8076c6dd",
+      "title": "Console Archives Raiden DX launches December 24 www.gematsu.com/2026/12/cons...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5dm3joq6c2k",
+      "summary": "Console Archives Raiden DX launches December 24 www.gematsu.com/2026/12/cons...\n[Bluesky engagement: 4 likes, 2 reposts, 0 replies]",
+      "published_utc": "2026-12-23T12:48:46.371000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 4,
+        "reposts": 2,
+        "replies": 0
+      }
+    },
+    {
+      "id": "1890d89a9a7c5e7baad9",
+      "title": "Google open-sources VROOOM, a CPU-based Vulkan 1.4 driver written in Rust",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/google-open-sources-vrooom-a-cpu-based-vulkan-1-4-driver-written-in-rust",
+      "summary": "Google develops Rust-based alternative to Mesa's Lavapipe Vulkan driver Another Vulkan driver that does not require GPU acceleration. Google has published the source code for VROOOM (Vulkan Rust Out-of-Order Machine),...\nKeep on reading: Google open-sources VROOOM, a CPU-based Vulkan 1.4 driver written in Rust",
+      "published_utc": "2026-12-23T12:43:22+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ftc-sues-roblox-child-safety-lawsuit",
       "title": "ФТК США и два штата подали в суд на Roblox из-за хищников",
@@ -7593,6 +7628,18 @@
       "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
       "summary": "A new GTA Online Weekly Update has gone live and it’s Christmas! Seasonal-themed content spreads across Los Santos and Blain County! Rockstar have rotated some content but there is a bunch of stuff the same from the previous week. Check out everything happening in this GTA Online during this Event Week which will run from December 23rd through 29th.\nSeasonal Changes And Modes\nSnow has covered Southern San Andreas plu",
       "published_utc": "2026-12-23T10:24:17+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "3698b9bbdb7b56b06d3e",
+      "title": "Console Archives Raiden DX launches December 24",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/console-archives-raiden-dx-launches-december-24",
+      "summary": "Console Archives Raiden DX will launch for PlayStation 5 and Switch 2 on December 24 for …\nSource",
+      "published_utc": "2026-12-23T10:05:10+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -7670,6 +7717,18 @@
       "url": "https://mp1st.com/news/star-wars-kotor-2-remake-is-a-very-logical-next-move-and-much-more-likely-than-not-says-saber-interactive-ceo",
       "summary": "Star Wars: Knights of the Old Republic Remake was finally shown again at The Game Awards 2026, giving fans a new look at the project after years of uncertainty, rumors, and reports suggesting that the game had been cancelled .\nWhile we still don’t have a release date, its return has also raised questions about whether Saber Interactive could bring back the second game as well.\nNow, the studio’s CEO has shared his tho",
       "published_utc": "2026-12-23T09:15:44+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "802c912d2b05dfa4d826",
+      "title": "Arcade Archives Gaiapolis launches December 24",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/arcade-archives-gaiapolis-launches-december-24",
+      "summary": "Arcade Archives 2 Gaiapolis will launch for PlayStation 5, Xbox Series, and Switch 2, and Arcade …\nSource",
+      "published_utc": "2026-12-23T09:05:13+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -8485,18 +8544,6 @@
       "verification_ru": "✅ Подтверждено (The Verge, TrueAchievements, Kotaku, NDTV Profit)"
     },
     {
-      "id": "aa5d96ece8bb661ae153",
-      "title": "FaZe Unveil Revamped FaZe Up Next CS2 Academy Roster",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/faze-unveil-revamped-faze-up-next-cs2-academy-roster/",
-      "summary": "FaZe Clan has announced the signing of four new players to its Counter-Strike academy roster as part of its FaZe Up Next academy project.",
-      "published_utc": "2026-12-22T13:50:26+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "xbox-global-outage-login-failure",
       "title": "Глобальный сбой Xbox: пользователи не могут войти в аккаунты и запустить игры",
       "source": "Insider Gaming",
@@ -8532,32 +8579,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "sony-ps6-controller-negative-latency-patent",
-      "title": "Патентом Sony для PS6 предусмотрен контроллер с «отрицательной задержкой»",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/sony-patent-ps6-negative-latency/",
-      "summary": "Sony опубликовала патент 20260402569 «Multi-sensor controller button system» от 17 декабря 2026 года. Нейросеть с магнитными датчиками в кнопках анализирует микродвижения и предсказывает нажатие до того, как игрок полностью нажмет клавишу.",
-      "published_utc": "2026-12-22T12:31:36.756086+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: Insider Gaming"
-    },
-    {
-      "id": "mass-effect-5-cancelled-combat-footage-leak",
-      "title": "В сеть слили геймплей отмененной Mass Effect с новой биобиотической гранатой",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
-      "summary": "Бывший старший аниматор BioWare Чарльз Икай выложил ролики по отмененному проекту Mass Effect Universe. На видео показана настраиваемая биограната, позволяющая игроку телепортироваться к ней с взрывом и AoE-уроном.",
-      "published_utc": "2026-12-22T12:31:36.756086+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (VGC, Polygon, IGN)"
     }
   ],
   "feed_cache": {
@@ -8573,11 +8594,11 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 12:28:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 12:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"9e192d48f088fa7a724bd06cba2840c8\"",
-      "last_modified": "Wed, 23 Dec 2026 06:09:53 GMT"
+      "etag": "\"90756f095042650a00547490b11c0f11\"",
+      "last_modified": "Wed, 23 Dec 2026 12:48:37 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"0727710e01494790843e8e7e909ac806\"",
@@ -8587,14 +8608,14 @@
       "etag": "W/\"ca38010ab4d3a20376a323b485d638ed\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2bbee8-acd\"",
-      "last_modified": "Wed, 23 Dec 2026 12:30:32 GMT"
+      "etag": "W/\"6b2bc5f0-acc\"",
+      "last_modified": "Wed, 23 Dec 2026 13:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 12:21:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 12:31:11 GMT"
+      "last_modified": "Wed, 23 Dec 2026 12:57:18 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"15c2395df221c937a6d678e96e37ad3d\"",
@@ -8605,5 +8626,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T12:31:33.182295+00:00"
+  "updated_utc": "2026-12-23T13:01:44.363713+00:00"
 }
