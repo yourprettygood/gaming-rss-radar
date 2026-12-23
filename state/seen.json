@@ -1,7 +1,12 @@
 {
   "seen": {
+    "f727a9e858be98f3148d": "2026-12-23T14:15:31+00:00",
+    "9ca197a2fe52aaa68110": "2026-12-23T14:12:29+00:00",
+    "947b321fb5868afa0cf2": "2026-12-23T14:10:20+00:00",
     "98c838b4c4061634fffb": "2026-12-23T14:00:33.942000+00:00",
     "533bda295cb2ff929da1": "2026-12-23T14:00:00+00:00",
+    "15249248a6b7bb9127d8": "2026-12-23T14:00:00+00:00",
+    "944a01558d6de7aab727": "2026-12-23T13:53:09+00:00",
     "03a1ab68fe2426b5a7ed": "2026-12-23T13:47:26.470000+00:00",
     "0953c183618b819113c6": "2026-12-23T13:45:00+00:00",
     "c2b73e47d75c7efd240d": "2026-12-23T13:30:04.816000+00:00",
@@ -4712,6 +4717,14 @@
       "sent_utc": "2026-12-23T13:31:37.416891+00:00",
       "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n5doffcwl22l",
       "tier": "HOT"
+    },
+    {
+      "topic": "xqc-ai-cloning-indie-game-backlash",
+      "summary": "xQc faces backlash for AI-cloning indie game live",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-23T14:28:39.778022+00:00",
+      "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -7048,23 +7061,6 @@
     },
     {
       "tokens": [
-        "12",
-        "7",
-        "buster",
-        "com",
-        "demo",
-        "gematsu",
-        "kai",
-        "navi",
-        "navinosuke",
-        "www",
-        "yo"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-21T14:25:56.197000+00:00"
-    },
-    {
-      "tokens": [
         "4080",
         "73",
         "compute",
@@ -7450,9 +7446,106 @@
       ],
       "source": "Bluesky: Wario64",
       "first_seen_utc": "2026-12-23T14:00:33.942000+00:00"
+    },
+    {
+      "tokens": [
+        "charging",
+        "community",
+        "designed",
+        "faceplate",
+        "jsaux",
+        "machine",
+        "product",
+        "retail",
+        "turns"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-23T13:53:09+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "as",
+        "backlash",
+        "camera",
+        "clones",
+        "erupts",
+        "indie",
+        "live",
+        "on",
+        "popular",
+        "streamer",
+        "xqc"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-23T14:10:20+00:00"
+    },
+    {
+      "tokens": [
+        "8k",
+        "angle",
+        "camera",
+        "filming",
+        "insta360",
+        "lets",
+        "me",
+        "pick",
+        "tiny",
+        "x6"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-23T14:12:29+00:00"
+    },
+    {
+      "tokens": [
+        "192gb",
+        "machine",
+        "mini",
+        "steamos",
+        "turned"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-23T14:15:31+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "xqc-ai-cloning-indie-game-backlash",
+      "title": "xQc в центре скандала: стример клонировал инди-игру с помощью ИИ в прямом эфире",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
+      "summary": "Стример xQc на трансляции в Kick 21 декабря использовал генеративный ИИ для создания клона игры Basement to the Sky сразу после прохождения её демо. Разработчик Orange3000K заявил, что обеспокоен влиянием стримера, так как это может спровоцировать волну копий до официального релиза. Глава издателя Pretty Soon Якуб Радковский отметил, что подобные действия подрывают веру в авторское право и агентность разработчиков.",
+      "published_utc": "2026-12-23T14:28:39.778022+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: Eurogamer"
+    },
+    {
+      "id": "f727a9e858be98f3148d",
+      "title": "I Turned This 192GB Mini PC Into A SteamOS Gaming Machine!",
+      "source": "YouTube: The Game Awards",
+      "url": "https://www.youtube.com/watch?v=kBcIzTJcKPw",
+      "summary": "What happens when you install SteamOS on one of the most powerful AMD-powered mini PCs available? In this video, we find out!\nLearn More About the BOSGAME M5 Max Here:\nToday we're taking the BOSGAME M5 Max, powered by the AMD Ryzen AI Max+ PRO 495 with a massive 192GB of unified memory, and turning it into an incredibly powerful SteamOS gaming console!\nWith 16 cores, 32 threads, and up to 160GB of memory allocated to",
+      "published_utc": "2026-12-23T14:15:31+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "9ca197a2fe52aaa68110",
+      "title": "This Tiny 8K Camera Lets Me Pick The Angle AFTER Filming! Insta360 X6",
+      "source": "YouTube: The Game Awards",
+      "url": "https://www.youtube.com/watch?v=qmCFoKZMmd4",
+      "summary": "I took one walk with the Insta360 X6 and got both a widescreen YouTube video and a vertical Short out of the same recording. The part that surprised me? I didn’t even use 360 mode for that shot.\nSpecial offer on the Insta360 X6\nGet 10% off the X6 series and save up to $80 through December 28.\nShop the Insta360 Official Store\nIn this video, I test the Insta360 X6 outdoors and show you two ways to pick your shot after ",
+      "published_utc": "2026-12-23T14:12:29+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "98c838b4c4061634fffb",
       "title": "ANYTHING BUT GHOSTS - Official Trailer (Curry Barker) www.youtube.com/watch?v=4uzj...",
@@ -7476,6 +7569,18 @@
       "url": "https://insider-gaming.com/year-in-review-where-does-bungie-go-in-2027-after-destiny-marathon/",
       "summary": "Bungie had quite the tumultuous 2026, so what does the studio's future look like as we head into 2027 and beyond?",
       "published_utc": "2026-12-23T14:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "944a01558d6de7aab727",
+      "title": "JSAUX turns community-designed Steam Machine charging faceplate into a retail product",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/jsaux-turns-community-designed-steam-machine-charging-faceplate-into-a-retail-product",
+      "summary": "Steam Machine Chargeplate goes commercial JSAUX has partnered with designer Watt IV to release a commercial version of the Chargeplate, a custom Steam Machine faceplate first shared with the community...\nKeep on reading: JSAUX turns community-designed Steam Machine charging faceplate into a retail product",
+      "published_utc": "2026-12-23T13:53:09+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -8463,67 +8568,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "dcb6c24214581a8f587c",
-      "title": "The Legend of Zelda live-action movie debut trailer www.gematsu.com/2026/12/the-...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5bap2phak2w",
-      "summary": "The Legend of Zelda live-action movie debut trailer www.gematsu.com/2026/12/the-...\n[Bluesky engagement: 10 likes, 2 reposts, 0 replies]",
-      "published_utc": "2026-12-22T14:19:37.378000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 10,
-        "reposts": 2,
-        "replies": 0
-      }
-    },
-    {
-      "id": "4ee624e71e00ce86d342",
-      "title": "The Legend of Zelda – Official Trailer www.youtube.com/watch?v=nij2...",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5ba3rc3vc2r",
-      "summary": "The Legend of Zelda – Official Trailer www.youtube.com/watch?v=nij2...\n[Quoted @wario64.bsky.social]: The Legend of Zelda (movie)\n[Bluesky engagement: 119 likes, 51 reposts, 10 replies]",
-      "published_utc": "2026-12-22T14:08:49.965000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 119,
-        "reposts": 51,
-        "replies": 10
-      }
-    },
-    {
-      "id": "10113313485b5a8cbf37",
-      "title": "The Legend of Zelda cast adds:",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5b7wndic22r",
-      "summary": "The Legend of Zelda cast adds:\n\n-Uli Latukefu - Ganandorf\n-Dichen Lachman - Impa\n-Sam Neill - King Rhoam\n-Simon Helberg - Beedle\n[Bluesky engagement: 284 likes, 93 reposts, 16 replies]",
-      "published_utc": "2026-12-22T14:05:58.036000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 284,
-        "reposts": 93,
-        "replies": 16
-      }
-    },
-    {
-      "id": "xbox-live-global-outage-devember-2026",
-      "title": "Сервисы Xbox Live упали: игроки не могут войти в аккаунты",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/xbox-live-down-december-22-players-unable-sign-in",
-      "summary": "22 декабря 2026 года пользователи столкнулись с глобальным сбоем Xbox Live, затрагивающим консоли и приложение Xbox на ПК. Официальная поддержка Microsoft подтвердила проблему с входом в профили, но причины и сроки восстановления пока не названы.",
-      "published_utc": "2026-12-22T14:02:19.470488+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (The Verge, TrueAchievements, Kotaku, NDTV Profit)"
     }
   ],
   "feed_cache": {
@@ -8539,7 +8583,7 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 13:58:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 14:24:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"e9d2958c8f76c5dba3cb3a5375012e52\"",
@@ -8553,14 +8597,14 @@
       "etag": "W/\"ca38010ab4d3a20376a323b485d638ed\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2bd400-acd\"",
-      "last_modified": "Wed, 23 Dec 2026 14:00:32 GMT"
+      "etag": "W/\"6b2bd9dc-acc\"",
+      "last_modified": "Wed, 23 Dec 2026 14:25:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Wed, 23 Dec 2026 12:21:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 14:10:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 13:58:31 GMT"
+      "last_modified": "Wed, 23 Dec 2026 14:27:43 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"15c2395df221c937a6d678e96e37ad3d\"",
@@ -8571,5 +8615,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T14:01:41.828719+00:00"
+  "updated_utc": "2026-12-23T14:28:40.211134+00:00"
 }
