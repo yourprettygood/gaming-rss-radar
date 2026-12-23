@@ -1,6 +1,10 @@
 {
   "seen": {
+    "b9aefd4d6f781aa04692": "2026-12-23T06:12:48.172000+00:00",
+    "da01305c63ecf4fd1075": "2026-12-23T06:10:01.533000+00:00",
+    "863069ca668b47281e01": "2026-12-23T06:09:53+00:00",
     "c6a8067b1a5eb36efe2b": "2026-12-23T05:30:00+00:00",
+    "305dbe5b559f663f5c08": "2026-12-23T05:30:00+00:00",
     "433bbed50a394cb2143c": "2026-12-23T05:19:30.452000+00:00",
     "13e63a162f24487e21e6": "2026-12-23T05:19:19+00:00",
     "aae88632c73938c0ca3b": "2026-12-23T05:12:57.376000+00:00",
@@ -4623,6 +4627,14 @@
       "sent_utc": "2026-12-23T05:31:11.209050+00:00",
       "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
       "tier": "RED"
+    },
+    {
+      "topic": "platinumgames-suspends-project-gg",
+      "summary": "PlatinumGames officially suspends development on Project G.G.",
+      "source": "Gematsu",
+      "sent_utc": "2026-12-23T06:31:11.582275+00:00",
+      "url": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -7562,9 +7574,65 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-23T05:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "development",
+        "on",
+        "platinumgames",
+        "project",
+        "suspends"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-23T06:09:53+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "platinumgames-suspends-project-gg",
+      "title": "PlatinumGames заморозила разработку Project G.G.",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg",
+      "summary": "PlatinumGames официально приостановила разработку супергеройского экшена Project G.G., анонсированного еще в феврале 2020 года. Проект находился под руководством известной студии, но работы над ним в настоящий момент полностью поставлены на паузу.",
+      "published_utc": "2026-12-23T06:31:11.582275+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Gematsu, GoNintendo)"
+    },
+    {
+      "id": "b9aefd4d6f781aa04692",
+      "title": "PlatinumGames suspends development on Project G.G. www.gematsu.com/2026/12/plat...",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5cvxi3xz22r",
+      "summary": "PlatinumGames suspends development on Project G.G. www.gematsu.com/2026/12/plat...\n[Bluesky engagement: 25 likes, 3 reposts, 7 replies]",
+      "published_utc": "2026-12-23T06:12:48.172000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 25,
+        "reposts": 3,
+        "replies": 7
+      }
+    },
+    {
+      "id": "da01305c63ecf4fd1075",
+      "title": "PlatinumGames suspends development on Project G.G. www.gematsu.com/2026/12/plat...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5cvsj6kmc2k",
+      "summary": "PlatinumGames suspends development on Project G.G. www.gematsu.com/2026/12/plat...\n[Bluesky engagement: 9 likes, 0 reposts, 1 replies]",
+      "published_utc": "2026-12-23T06:10:01.533000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 9,
+        "reposts": 0,
+        "replies": 1
+      }
+    },
     {
       "id": "hollow-knight-silksong-steelslayer-expansion",
       "title": "Анонсировано бесплатное дополнение Steelslayer для Hollow Knight: Silksong",
@@ -8531,42 +8599,6 @@
       "verification_ru": "✅ Подтверждено (Video Games Chronicle)"
     },
     {
-      "id": "feb4e37d1fd0e777d566",
-      "title": "Samsung announces Exynos 2700 mobile SoC, makes no mention of AMD RDNA5 graphics",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/samsung-announces-exynos-2700-mobile-soc-makes-no-mention-of-amd-rdna5-graphics",
-      "summary": "Samsung announces Exynos 2700 mobile SoC, rumored to feature an RDNA 5-derived GPU, but makes no mention of AMD Samsung unveils Xclipse 970 graphics with up to 33% higher performance...\nKeep on reading: Samsung announces Exynos 2700 mobile SoC, makes no mention of AMD RDNA5 graphics",
-      "published_utc": "2026-12-22T10:47:05+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "c5dbbe356c8ff0bea34e",
-      "title": "Palworld Fans Want “So Much More Content” That They’re Asking for a New Game as Pocketpair Plans Its “Next Big Thing”",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/palworld-fans-want-more-content-new-game",
-      "summary": "Palworld has received plenty of updates since its launch, but it seems players still have many ideas for what they want to see added to the game.\nWhile Pocketpair has plans to keep expanding the experience, some of the requests from fans could be too ambitious for the current game to handle. This has also led the studio to think about what comes next and whether some of these ideas would work better as entirely new p",
-      "published_utc": "2026-12-22T10:16:59+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "7765b11101336290a126",
-      "title": "Stuttometer is an open-source tool that tells you why PC games stutter",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/stuttometer-is-an-open-source-tool-that-tells-you-why-pc-games-stutter",
-      "summary": "Free Windows utility diagnoses game stutters in real time Developer xdr0p has released Stuttometer, an open-source diagnostic tool for Windows 10 and Windows 11. While popular performance monitoring tools such...\nKeep on reading: Stuttometer is an open-source tool that tells you why PC games stutter",
-      "published_utc": "2026-12-22T09:46:04+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "original-stalker-dx12-path-tracing-dlss",
       "title": "S.T.A.L.K.E.R. 2007 года получил полноценный Path Tracing и DLSS",
       "source": "VideoCardz",
@@ -8618,11 +8650,11 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 05:58:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 06:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"1ed7f9ea1f52f79831633a15da8813c6\"",
-      "last_modified": "Wed, 23 Dec 2026 05:21:57 GMT"
+      "etag": "\"9e192d48f088fa7a724bd06cba2840c8\"",
+      "last_modified": "Wed, 23 Dec 2026 06:09:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"100afd2b7b1e61778bbca8688761083b\"",
@@ -8632,14 +8664,14 @@
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b6380-aef\"",
-      "last_modified": "Wed, 23 Dec 2026 06:00:32 GMT"
+      "etag": "W/\"6b2b6a88-aef\"",
+      "last_modified": "Wed, 23 Dec 2026 06:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 05:56:17 GMT"
+      "last_modified": "Wed, 23 Dec 2026 06:26:16 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8650,5 +8682,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T06:01:08.335160+00:00"
+  "updated_utc": "2026-12-23T06:31:11.963737+00:00"
 }
