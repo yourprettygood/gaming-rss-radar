@@ -1,5 +1,8 @@
 {
   "seen": {
+    "24b8b46081fb245efeb8": "2026-12-23T00:30:13.198000+00:00",
+    "5dccd9d26bdae0f0f966": "2026-12-23T00:29:55+00:00",
+    "e9348c7354e8dc383a3d": "2026-12-23T00:00:00+00:00",
     "ae7f3cc16a366d38c7ad": "2026-12-22T23:18:20+00:00",
     "85ba952a8d08ec0a60a5": "2026-12-22T23:06:51.529000+00:00",
     "ffdb677d639ad9e6e394": "2026-12-22T23:04:27+00:00",
@@ -4593,17 +4596,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "30th",
-        "anniversary",
-        "begins",
-        "logo",
-        "soulcalibur"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-21T00:30:00+00:00"
-    },
-    {
-      "tokens": [
         "beyond",
         "chance",
         "definitely",
@@ -7355,9 +7347,80 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-22T23:18:20+00:00"
+    },
+    {
+      "tokens": [
+        "echoes",
+        "evil",
+        "inside",
+        "live",
+        "of",
+        "orders",
+        "pre",
+        "producer",
+        "requiem",
+        "resident",
+        "spencer",
+        "today"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "13",
+        "crossworlds",
+        "dlc",
+        "evangelion",
+        "pack",
+        "racing",
+        "sonic"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-23T00:29:55+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "24b8b46081fb245efeb8",
+      "title": "Sonic Racing: CrossWorlds DLC 'EVANGELION Pack' launches January 13, 2027 www.gematsu.com/2026/12/soni...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5ccsvdz622k",
+      "summary": "Sonic Racing: CrossWorlds DLC 'EVANGELION Pack' launches January 13, 2027 www.gematsu.com/2026/12/soni...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-23T00:30:13.198000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "5dccd9d26bdae0f0f966",
+      "title": "Sonic Racing: CrossWorlds DLC ‘EVANGELION Pack’ launches January 13, 2027",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027",
+      "summary": "Sonic Racing: CrossWorlds downloadable content “EVANGELION Pack” will launch on January 13, 2027, SEGA announced. It …\nSource",
+      "published_utc": "2026-12-23T00:29:55+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "e9348c7354e8dc383a3d",
+      "title": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
+      "source": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
+      "summary": "Hi everyone! I’m Karim Chaoui, Senior Manager, Brand Marketing at Capcom. I recently sat down with Masato Kumazawa, producer of Resident Evil Requiem, to discuss the upcoming story DLC, spotlighting our new protagonist Canine, and what players can expect when they return to the ruins of Raccoon City.\nRead on for our conversation.\nWhy was Canine the right character to lead this story instead of a familiar series icon ",
+      "published_utc": "2026-12-23T00:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ae7f3cc16a366d38c7ad",
       "title": "Shanks Re-Signs With Anyone’s Legend for the LPL 2027",
@@ -7862,18 +7925,6 @@
       "verification_ru": "⚠️ Слух (1 источник)"
     },
     {
-      "id": "8e662b066212f5809f4c",
-      "title": "Talking Point: What Did You Think Of The First Zelda Movie Trailer?",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/talking-point-what-did-you-think-of-the-first-zelda-movie-trailer",
-      "summary": "Will you be parting with your rupees?\nThe first trailer for The Legend of Zelda move has dropped, and of course everyone has opinions.\nDirected by Wes Ball and starring Benjamin Evan Ainsworth as Link and Bo Bragason as Zelda, the film is pulling from various different Zelda games, but most notably, Breath of the Wild with a touch of Ocarina of Time.\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-22T15:20:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "13c7f6e8aaf21510e3ca",
       "title": "Translating Zelda to the big screen was always going to be a challenge but damn, it looks way better than I expected!",
       "source": "Bluesky: Shinobi602",
@@ -8357,15 +8408,15 @@
       "last_modified": "Tue, 22 Dec 2026 18:30:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"079034bce6bbaa32708c5baa91feed1f\"",
-      "last_modified": "Tue, 22 Dec 2026 20:16:55 GMT"
+      "etag": "\"128050dd5dd6ad021f5af7efaa4115da\"",
+      "last_modified": "Wed, 23 Dec 2026 00:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 23:58:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 00:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"628af4f85b7a955482091400855edbcc\"",
-      "last_modified": "Tue, 22 Dec 2026 18:15:53 GMT"
+      "etag": "\"33eb3dff30bccdb0c2e5bb0488f64c8a\"",
+      "last_modified": "Wed, 23 Dec 2026 00:29:55 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"c13dbc69934af62ca08437ddc312753b\"",
@@ -8375,14 +8426,14 @@
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b0f21-aee\"",
-      "last_modified": "Wed, 23 Dec 2026 00:00:33 GMT"
+      "etag": "W/\"6b2b1628-aee\"",
+      "last_modified": "Wed, 23 Dec 2026 00:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 00:00:20 GMT"
+      "last_modified": "Wed, 23 Dec 2026 00:29:00 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8393,5 +8444,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T00:01:30.225043+00:00"
+  "updated_utc": "2026-12-23T00:31:00.528847+00:00"
 }
