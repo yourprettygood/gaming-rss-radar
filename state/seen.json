@@ -1,5 +1,8 @@
 {
   "seen": {
+    "e6300e3da490f8adff95": "2026-12-23T12:00:00+00:00",
+    "aa6d8e2a185a298d838f": "2026-12-23T11:40:32+00:00",
+    "c3cd5f037bf5a503720c": "2026-12-23T11:36:40+00:00",
     "7260d60673f89f962e59": "2026-12-23T11:05:24+00:00",
     "6ad9ede326d6a1475851": "2026-12-23T11:00:00+00:00",
     "2244c81b5466a79bf001": "2026-12-23T10:38:45+00:00",
@@ -4662,6 +4665,22 @@
       "sent_utc": "2026-12-23T10:01:22.619045+00:00",
       "url": "https://videocardz.com/newz/open-source-nvdriver-outperforms-nvidias-official-linux-driver-in-73-of-rtx-4080-compute-tests",
       "tier": "HOT"
+    },
+    {
+      "topic": "ps5-jailbreak-firmware-14-23-14-42-support",
+      "summary": "PS5 ElNino jailbreak released with firmware 14.23 support",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-23T12:01:23.269017+00:00",
+      "url": "https://videocardz.com/newz/ps5-jailbreak-reaches-firmware-14-23-developers-claim-full-14-42-support-ahead-of-christmas",
+      "tier": "RED"
+    },
+    {
+      "topic": "mortal-shell-2-1-million-copies-sold",
+      "summary": "Mortal Shell 2 surpasses one million copies sold",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-23T12:01:23.269017+00:00",
+      "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4673,36 +4692,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "0",
-        "6",
-        "9",
-        "frame",
-        "gta",
-        "improves",
-        "pacing",
-        "port",
-        "reduces",
-        "stutters",
-        "vodka"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-21T11:48:10+00:00"
-    },
-    {
-      "tokens": [
-        "21st",
-        "27th",
-        "9",
-        "guide",
-        "plus",
-        "ps",
-        "week"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-21T12:00:00+00:00"
-    },
     {
       "tokens": [
         "007",
@@ -5133,24 +5122,6 @@
     },
     {
       "tokens": [
-        "3070",
-        "based",
-        "cards",
-        "ga102",
-        "geforce",
-        "gpu",
-        "lists",
-        "msi",
-        "on",
-        "plus",
-        "rtx",
-        "ti"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-21T11:33:28+00:00"
-    },
-    {
-      "tokens": [
         "295",
         "clutch",
         "df",
@@ -5276,18 +5247,6 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-21T17:47:50+00:00"
-    },
-    {
-      "tokens": [
-        "come",
-        "most",
-        "of",
-        "ordered",
-        "pre",
-        "two"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-21T11:45:00+00:00"
     },
     {
       "tokens": [
@@ -7554,18 +7513,66 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-23T11:05:24+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "an",
+        "brutal",
+        "incredibly",
+        "milestone",
+        "mortal",
+        "most",
+        "of",
+        "one",
+        "reaches",
+        "rewarding",
+        "sales"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-23T11:36:40+00:00"
+    },
+    {
+      "tokens": [
+        "14",
+        "23",
+        "42",
+        "christmas",
+        "claim",
+        "developers",
+        "firmware",
+        "jailbreak",
+        "of",
+        "reaches",
+        "support"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-23T11:40:32+00:00"
     }
   ],
   "brief_pool": [
     {
-      "id": "7260d60673f89f962e59",
-      "title": "Star Wars: KoTOR remake publisher Saber open to Mass Effect revival",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
-      "summary": "Saber says it has internally discussed the possibility of working on Mass Effect…\nSource",
-      "published_utc": "2026-12-23T11:05:24+00:00",
-      "tier": "T2",
-      "is_alert": false,
+      "id": "ps5-jailbreak-firmware-14-23-14-42-support",
+      "title": "Взлом PS5 дошел до прошивки 14.23, а разработчики анонсируют патч CLANKER",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/ps5-jailbreak-reaches-firmware-14-23-developers-claim-full-14-42-support-ahead-of-christmas",
+      "summary": "Моддеры BreadJS, Ascend и GK1899 выпустили джейлбрейк ElNino на базе WebKit для прошивок 14.00, 14.10, 14.22 и 14.23. Разработчик MODDED WARFARE подтвердил стабильность метода, открывающего доступ к отладочным настройкам и homebrew через NexHEN, включая тесты на PS5 Pro. Тем временем разработчик Jordy пообещал рождественский релиз джейлбрейка CLANKER с полной поддержкой FPKG для всех текущих версий прошивок.",
+      "published_utc": "2026-12-23T12:01:23.269017+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (VideoCardz, TwistedVoxel)"
+    },
+    {
+      "id": "mortal-shell-2-1-million-copies-sold",
+      "title": "Тираж хардкорного соулслайка Mortal Shell 2 превысил 1 миллион копий",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
+      "summary": "Издатель Playstack объявил, что экшен-RPG Mortal Shell 2 от студии Cold Symmetry преодолел отметку в 1 миллион проданных копий всего за четыре месяца после августовского релиза на PC, PS5 и Xbox Series X/S. Игра достигла этого результата в шесть раз быстрее первой части. Разработчики также тизернули «существенное обновление» на начало 2027 года.",
+      "published_utc": "2026-12-23T12:01:23.269017+00:00",
+      "tier": "HOT",
+      "is_alert": true,
       "is_reddit": false,
       "engagement": {}
     },
@@ -8504,18 +8511,6 @@
       "engagement": {}
     },
     {
-      "id": "643f7de6917234e85df2",
-      "title": "MINISFORUM leaks AMD Ryzen 500 Zen6 “Medusa” Mini-PCs ahead of CES 2027",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/minisforum-leaks-amd-ryzen-500-zen6-medusa-mini-pcs-ahead-of-ces-2027",
-      "summary": "MINISFORUM prepares three AMD Ryzen 500 Mini-PCs for CES 2027 MINISFORUM has published its CES 2027 product preview, revealing three upcoming Mini-PCs based on AMD's unreleased Medusa platform. The company...\nKeep on reading: MINISFORUM leaks AMD Ryzen 500 Zen6 “Medusa” Mini-PCs ahead of CES 2027",
-      "published_utc": "2026-12-22T13:25:25+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "xbox-global-outage-login-failure",
       "title": "Глобальный сбой Xbox: пользователи не могут войти в аккаунты и запустить игры",
       "source": "Insider Gaming",
@@ -8620,28 +8615,28 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 11:28:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 11:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"9e192d48f088fa7a724bd06cba2840c8\"",
       "last_modified": "Wed, 23 Dec 2026 06:09:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"aeebe354c646260d5ba4028827203dee\"",
-      "last_modified": "Wed, 23 Dec 2026 09:31:52 GMT"
+      "etag": "W/\"9ca75b13a7249337df416855eb129752\"",
+      "last_modified": "Wed, 23 Dec 2026 12:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"ca38010ab4d3a20376a323b485d638ed\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2bb0d9-acc\"",
-      "last_modified": "Wed, 23 Dec 2026 11:30:33 GMT"
+      "etag": "W/\"6b2bb7e1-acc\"",
+      "last_modified": "Wed, 23 Dec 2026 12:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Wed, 23 Dec 2026 09:57:10 GMT"
+      "last_modified": "Wed, 23 Dec 2026 11:36:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 11:00:14 GMT"
+      "last_modified": "Wed, 23 Dec 2026 11:57:00 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"15c2395df221c937a6d678e96e37ad3d\"",
@@ -8652,5 +8647,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T11:31:56.265556+00:00"
+  "updated_utc": "2026-12-23T12:01:23.692247+00:00"
 }
