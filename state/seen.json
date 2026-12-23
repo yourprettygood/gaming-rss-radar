@@ -1,5 +1,13 @@
 {
   "seen": {
+    "16433c6db9afe616e335": "2026-12-23T09:57:51+00:00",
+    "a8cc711e8a30c053b985": "2026-12-23T09:57:10+00:00",
+    "173a3e3cbdd939166aaf": "2026-12-23T09:37:00+00:00",
+    "6561957d9332f6255657": "2026-12-23T09:34:20+00:00",
+    "8e1b4969180b29bb6efe": "2026-12-23T09:32:08.735000+00:00",
+    "10eeb64d03b3b53b1475": "2026-12-23T09:31:51+00:00",
+    "c5df0758e8edc81d8d9f": "2026-12-23T09:30:19+00:00",
+    "38901917295170890964": "2026-12-23T09:30:00+00:00",
     "bb19892548e75fad419f": "2026-12-23T09:15:44+00:00",
     "9ba0047407ca0567f5dc": "2026-12-23T08:30:42+00:00",
     "9e7a8cd0423ac9b6da3c": "2026-12-23T07:45:12+00:00",
@@ -4639,6 +4647,22 @@
       "sent_utc": "2026-12-23T06:31:11.582275+00:00",
       "url": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg",
       "tier": "RED"
+    },
+    {
+      "topic": "gta-6-boobie-ike-actor-death-threats-lucia",
+      "summary": "GTA 6 actor receives death threats over character actions",
+      "source": "MP1st",
+      "sent_utc": "2026-12-23T10:01:22.619045+00:00",
+      "url": "https://mp1st.com/news/gta-6-boobie-ike-actor-received-death-threats",
+      "tier": "RED"
+    },
+    {
+      "topic": "open-source-nvdriver-outperforms-nvidia-linux-driver",
+      "summary": "Open-source NVDRIVER beats official NVIDIA driver in tests",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-23T10:01:22.619045+00:00",
+      "url": "https://videocardz.com/newz/open-source-nvdriver-outperforms-nvidias-official-linux-driver-in-73-of-rtx-4080-compute-tests",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -5167,18 +5191,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-21T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "7",
-        "buster",
-        "demo",
-        "kai",
-        "navinosuke",
-        "yo"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-21T10:00:06+00:00"
     },
     {
       "tokens": [
@@ -7594,9 +7606,169 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-23T08:30:42+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "7",
+        "buster",
+        "com",
+        "demo",
+        "gematsu",
+        "kai",
+        "navi",
+        "navinosuke",
+        "www",
+        "yo"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-21T14:25:56.197000+00:00"
+    },
+    {
+      "tokens": [
+        "4080",
+        "73",
+        "compute",
+        "driver",
+        "in",
+        "linux",
+        "nvdriver",
+        "nvidia",
+        "of",
+        "open",
+        "outperforms",
+        "rtx"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-23T09:30:19+00:00"
+    },
+    {
+      "tokens": [
+        "1291",
+        "23",
+        "answers",
+        "connections",
+        "hints",
+        "nyt",
+        "today",
+        "wednesday"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-23T09:31:51+00:00"
+    },
+    {
+      "tokens": [
+        "capcom",
+        "denuvo",
+        "evil",
+        "removed",
+        "requiem",
+        "resident"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-23T09:34:20+00:00"
+    },
+    {
+      "tokens": [
+        "fundamental",
+        "how",
+        "makes",
+        "mia",
+        "platinumgames",
+        "project",
+        "rethink",
+        "studio",
+        "superhero",
+        "suspends"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-23T09:57:10+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "actor",
+        "boobie",
+        "character",
+        "death",
+        "gta",
+        "he",
+        "his",
+        "how",
+        "ike",
+        "in",
+        "lucia"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-23T09:57:51+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-boobie-ike-actor-death-threats-lucia",
+      "title": "Актёр озвучки из GTA 6 получил угрозы убийством из-за сюжета",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/gta-6-boobie-ike-actor-received-death-threats",
+      "summary": "Майк Форбс, сыгравший Буби Айка в GTA 6, столкнулся с волной хейта и угрозами убийством от фанатов. Игроки приняли сюжетную ненависть персонажа к Люсии на свой счёт и стали заваливать актёра оскорблениями и гневными сообщениями.",
+      "published_utc": "2026-12-23T10:01:22.619045+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (GamesRadar+, Tech4Gamers)"
+    },
+    {
+      "id": "open-source-nvdriver-outperforms-nvidia-linux-driver",
+      "title": "Открытый драйвер NVDRIVER обошёл официальный драйвер NVIDIA",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/open-source-nvdriver-outperforms-nvidias-official-linux-driver-in-73-of-rtx-4080-compute-tests",
+      "summary": "Экспериментальный 오픈소스 драйвер NVDRIVER на Rust обошёл официальный драйвер NVIDIA (версии 620.73.04) в 73% тестов вычислений на RTX 4080 (46 побед из 63). Проект на базе ИИ обходит искусственные ограничения NVIDIA, но пока не даёт вывода изображения.",
+      "published_utc": "2026-12-23T10:01:22.619045+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "6561957d9332f6255657",
+      "title": "Capcom Has Removed Denuvo From Resident Evil Requiem",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/capcom-has-removed-denuvo-from-resident-evil-requiem/",
+      "summary": "Capcom has just removed the Denuvo anti-tamper tech from its latest Resident Evil game, Resident Evil Requiem. As such, those who have boycotted it can now purchase it. Well, that is if they are interested in it. Resident Evil Requiem was released in February 2026. This means that it took Capcom ten months to remove … Continue reading Capcom Has Removed Denuvo From Resident Evil Requiem →",
+      "published_utc": "2026-12-23T09:34:20+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "8e1b4969180b29bb6efe",
+      "title": "🚨 EXCLUSIVE 🚨",
+      "source": "Bluesky: billbil-kun",
+      "url": "https://bsky.app/profile/billbil-kun.bsky.social/post/3n5db3wlfcs2n",
+      "summary": "🚨 EXCLUSIVE 🚨\n\nSpongeBob SquarePants - Nintendo Switch 2\nBattle for Bikini Bottom Rehydrated and The Cosmic Shake are on their way 👀\n\nWe reveal:\n🗓️ Release dates for both games\n💰 Pricing in EUR & GBP\n💿 The physical format 🔑\n\n🔽\n🔗 www.dealabs.com/magazine/bob...\n[Link]: Bob l’éponge : Rehydrated et The Cosmic Shake seront portés sur Switch 2, voici les dates et prix — Bob l’éponge sur Switch 2 : format physique, dates ",
+      "published_utc": "2026-12-23T09:32:08.735000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "10eeb64d03b3b53b1475",
+      "title": "NYT Connections Hints Today (#1291)—Answers for Wednesday, December 23",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-23-1291/",
+      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
+      "published_utc": "2026-12-23T09:31:51+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "bb19892548e75fad419f",
       "title": "Star Wars: KOTOR 2 Remake Is a “Very Logical Next Move” and “Much More Likely Than Not,” Says Saber Interactive CEO",
@@ -8504,30 +8676,6 @@
       "engagement": {}
     },
     {
-      "id": "5a1ae988dd7f5327c959",
-      "title": "This GTA 5 Mod Adds GTA 6-Inspired Full Vehicle Deformation",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/this-gta-5-mod-adds-gta-6-inspired-full-vehicle-deformation/",
-      "summary": "Modder ‘friedifx’ has released a really cool mod that brings a GTA VI-inspired full vehicle-body deformation system to GTA 5 Enhanced. So, let’s see what this new mod is all about. Vehicle Damage VI gives cars in GTA 5 Enhanced a wider range of damage. When a car crashes, its roof, cabin, doors, and body … Continue reading This GTA 5 Mod Adds GTA 6-Inspired Full Vehicle Deformation →",
-      "published_utc": "2026-12-22T12:42:42+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "686cd5e4b1528f237e0f",
-      "title": "Escape from Tarkov’s UNTAR Control Content Locked to PvP Season Until 2027",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/escape-from-tarkov-untar-control-content-locked-2027/",
-      "summary": "Battlestate Games has confirmed that Escape from Tarkov's UNTAR Control content will be available ONLY for PvP Season players for now.",
-      "published_utc": "2026-12-22T12:31:57+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "sony-ps6-controller-negative-latency-patent",
       "title": "Патентом Sony для PS6 предусмотрен контроллер с «отрицательной задержкой»",
       "source": "Insider Gaming",
@@ -8552,30 +8700,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (VGC, Polygon, IGN)"
-    },
-    {
-      "id": "50aded5d896a18364be8",
-      "title": "STALKER 2 Update 2.1.5 Released – Full Patch Notes",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/patches/stalker-2-update-2-1-5-released-full-patch-notes/",
-      "summary": "GSC GameWorld has just released Title Update 2.1.5 for STALKER 2 and shared its full patch notes. So, let’s see what this new update brings to the table. Patch 2.1.5 for STALKER 2 fixes several high-priority crashes and adds new tools for modders. The Mod Browser also lets you mute an author from any of … Continue reading STALKER 2 Update 2.1.5 Released – Full Patch Notes →",
-      "published_utc": "2026-12-22T12:30:11+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "3d2708f706e1e1c26f4a",
-      "title": "GIGABYTE AERO AION RTX Spark laptop pictured ahead of CES 2027",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gigabyte-aero-aion-rtx-spark-laptop-pictured-ahead-of-ces-2027",
-      "summary": "GIGABYTE prepares its first NVIDIA RTX Spark laptop Following the pictures of Lenovo's Legion 7n and HP's HyperX OMEN Transcend 14, we now have a look at another laptop series...\nKeep on reading: GIGABYTE AERO AION RTX Spark laptop pictured ahead of CES 2027",
-      "published_utc": "2026-12-22T12:28:48+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "ca9a18f2321703b58d48",
@@ -8645,28 +8769,28 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 09:28:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 09:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"9e192d48f088fa7a724bd06cba2840c8\"",
       "last_modified": "Wed, 23 Dec 2026 06:09:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"1b12048a3e526ab226ba137b134cbae2\"",
-      "last_modified": "Wed, 23 Dec 2026 08:42:46 GMT"
+      "etag": "W/\"aeebe354c646260d5ba4028827203dee\"",
+      "last_modified": "Wed, 23 Dec 2026 09:31:52 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"d5515accfc78c1d47eff8933b437d5e2\""
+      "etag": "W/\"ca38010ab4d3a20376a323b485d638ed\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b94b9-aef\"",
-      "last_modified": "Wed, 23 Dec 2026 09:30:33 GMT"
+      "etag": "W/\"6b2b9bc1-aed\"",
+      "last_modified": "Wed, 23 Dec 2026 10:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
+      "last_modified": "Wed, 23 Dec 2026 09:57:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 09:29:55 GMT"
+      "last_modified": "Wed, 23 Dec 2026 09:59:39 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8677,5 +8801,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T09:31:21.241719+00:00"
+  "updated_utc": "2026-12-23T10:01:23.359549+00:00"
 }
