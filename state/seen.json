@@ -1,5 +1,8 @@
 {
   "seen": {
+    "f852f301868df93b0d1f": "2026-12-23T15:47:39+00:00",
+    "2c9ef4a903a0b2128cdd": "2026-12-23T15:43:11+00:00",
+    "3618cb0d3853542312c8": "2026-12-23T15:30:00+00:00",
     "bce6f3c4ad05f3124201": "2026-12-23T15:00:23+00:00",
     "478a198dd79dd78c2339": "2026-12-23T15:00:03+00:00",
     "d60af9b83e13cb27c006": "2026-12-23T15:00:00+00:00",
@@ -4750,29 +4753,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "android",
-        "available",
-        "ios",
-        "restory"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-21T15:39:15+00:00"
-    },
-    {
-      "tokens": [
-        "cheapest",
-        "is",
-        "lake",
-        "m2",
-        "mini",
-        "minisforum",
-        "panther"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-21T15:55:31+00:00"
-    },
-    {
-      "tokens": [
         "be",
         "birmingham",
         "by",
@@ -7551,17 +7531,70 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-23T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "greece",
+        "in",
+        "jury",
+        "raider",
+        "still",
+        "tomb"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-23T15:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "238",
+        "710hz",
+        "china",
+        "evnia",
+        "in",
+        "mode",
+        "monitor",
+        "philips",
+        "triple"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-23T15:43:11+00:00"
+    },
+    {
+      "tokens": [
+        "chapter",
+        "did",
+        "end",
+        "future",
+        "genshin",
+        "impact",
+        "speculations",
+        "teyvat"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-23T15:47:39+00:00"
     }
   ],
   "brief_pool": [
     {
-      "id": "d60af9b83e13cb27c006",
-      "title": "Resident Evil Requiem's Grace Becomes the Fourth Member of Babymetal in PS5 DLC",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc",
-      "summary": "Ratatata.\nCapcom has opened pre-orders for Resident Evil Requiem’s expansion pack Echoes of Spencer , launching 19th March on PS5.\nAnd alongside the new story itself, it’s selling an Anniversary Kit for existing owners which includes a bunch of new content, including a Babymetal outfit for Grace.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-23T15:00:00+00:00",
-      "tier": "T2",
+      "id": "f852f301868df93b0d1f",
+      "title": "Did the Genshin Impact Story End? Teyvat Chapter & Future Speculations",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/genshin-impact-story-end/",
+      "summary": "Did the story of Genshin Impact end? Let's look at what HoYoverse has told us so far and what the game suggests will happen in the future.",
+      "published_utc": "2026-12-23T15:47:39+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "2c9ef4a903a0b2128cdd",
+      "title": "Philips Evnia launches 710Hz triple-mode gaming monitor for $238 in China",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/philips-evnia-launches-710hz-triple-mode-gaming-monitor-for-238-in-china",
+      "summary": "Philips upgrades its triple-mode gaming monitor Philips has listed its Evnia 27M4N5500VT gaming monitor on JD.com in China for 1,599 RMB (around $238). The company published the specifications last week,...\nKeep on reading: Philips Evnia launches 710Hz triple-mode gaming monitor for $238 in China",
+      "published_utc": "2026-12-23T15:43:11+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -8603,19 +8636,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "digital-foundry-best-game-graphics-2026",
-      "title": "Digital Foundry назвала игры с лучшей графикой за 2026 год",
-      "source": "YouTube: Digital Foundry",
-      "url": "https://www.youtube.com/watch?v=kXroXrxKtLY",
-      "summary": "В традиционном итоговом 78-минутном видео Digital Foundry отобрала главные визуальные достижения года. В топ вошли Сара (10 место), Pragmata (9 место), Resident Evil Requiem (8 место), ремастер Assassin's Creed Black Flag Resynced (7 место), 007 First Light (6 место), Halo: Campaign Evolved (5 место), ремейк The Legend of Zelda: Ocarina of Time (4 место), Crimson Desert (3 место) и Gears of War: E-Day на 2 месте.",
-      "published_utc": "2026-12-22T15:31:47.541997+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "⚠️ Слух (1 источник)"
     }
   ],
   "feed_cache": {
@@ -8631,28 +8651,28 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 15:28:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 16:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"f6f7a801039dba571e9fca6a1dce91f7\"",
       "last_modified": "Wed, 23 Dec 2026 14:43:26 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"51aa4edb9a2ecd0c915156ebc78695c5\"",
-      "last_modified": "Wed, 23 Dec 2026 14:00:00 GMT"
+      "etag": "W/\"a5dd1f963f66b693ec97842a22311f88\"",
+      "last_modified": "Wed, 23 Dec 2026 15:47:40 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2be919-acd\"",
-      "last_modified": "Wed, 23 Dec 2026 15:30:33 GMT"
+      "etag": "W/\"6b2bf020-acb\"",
+      "last_modified": "Wed, 23 Dec 2026 16:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 14:10:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 15:29:17 GMT"
+      "last_modified": "Wed, 23 Dec 2026 16:01:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"15c2395df221c937a6d678e96e37ad3d\"",
@@ -8663,5 +8683,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T15:31:47.426231+00:00"
+  "updated_utc": "2026-12-23T16:01:15.210249+00:00"
 }
