@@ -1,5 +1,11 @@
 {
   "seen": {
+    "5d635d2b288dada73195": "2026-12-23T01:30:00+00:00",
+    "d9ea7708054726a9c605": "2026-12-23T01:15:10.888000+00:00",
+    "f5a5e8724164315a108c": "2026-12-23T01:11:45.415000+00:00",
+    "cc33baef1c8fc8d95bfa": "2026-12-23T01:11:25+00:00",
+    "c7fe16013277058c22a2": "2026-12-23T01:00:01+00:00",
+    "e545d8c6bf4586d7c450": "2026-12-23T00:55:00+00:00",
     "24b8b46081fb245efeb8": "2026-12-23T00:30:13.198000+00:00",
     "5dccd9d26bdae0f0f966": "2026-12-23T00:29:55+00:00",
     "e9348c7354e8dc383a3d": "2026-12-23T00:00:00+00:00",
@@ -4169,14 +4175,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "sony-enhanced-shopping-experience-ps-direct-2027",
-      "summary": "Sony cancels PS Direct pre-orders for 2027 store update",
-      "source": "Push Square",
-      "sent_utc": "2026-12-20T01:01:47.841918+00:00",
-      "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
-      "tier": "HOT"
-    },
-    {
       "topic": "gta-6-ps5-pro-120-fps-frame-generation-mod",
       "summary": "Open-source FGNG mod brings 120 FPS to GTA VI on jailbroken PS5 Pro",
       "source": "VideoCardz",
@@ -4583,6 +4581,30 @@
       "sent_utc": "2026-12-22T21:01:17.250699+00:00",
       "url": "https://insider-gaming.com/kotor-remake-not-coming-to-game-pass-at-launch/",
       "tier": "HOT"
+    },
+    {
+      "topic": "star-wars-kotor-remake-nintendo-switch-2",
+      "summary": "Star Wars KOTOR Remake announced for Nintendo Switch 2",
+      "source": "YouTube: Nintendo America",
+      "sent_utc": "2026-12-23T01:31:31.808409+00:00",
+      "url": "https://www.youtube.com/watch?v=DQkzaW_jhP0",
+      "tier": "RED"
+    },
+    {
+      "topic": "sony-ps5-security-tips-social-engineering-scandal",
+      "summary": "Sony sends security tips amid PS5 social engineering scandal",
+      "source": "Push Square",
+      "sent_utc": "2026-12-23T01:31:31.808409+00:00",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-sends-security-tips-to-all-ps5-players-amid-ongoing-social-engineering-scandal",
+      "tier": "RED"
+    },
+    {
+      "topic": "evangelion-sonic-racing-crossworlds-crossover",
+      "summary": "Evangelion crossover trailer for Sonic Racing CrossWorlds",
+      "source": "Bluesky: Wario64",
+      "sent_utc": "2026-12-23T01:31:31.808409+00:00",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5cfdc3gpc2r",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4594,21 +4616,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "beyond",
-        "chance",
-        "definitely",
-        "go",
-        "one",
-        "pragmata",
-        "producer",
-        "there",
-        "to"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-21T01:30:00+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -7378,9 +7385,168 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-23T00:29:55+00:00"
+    },
+    {
+      "tokens": [
+        "163",
+        "copies",
+        "globally",
+        "legend",
+        "million",
+        "of",
+        "sold",
+        "zelda"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-23T00:55:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "knights",
+        "of",
+        "old",
+        "republic",
+        "star",
+        "wars"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-23T01:00:01+00:00"
+    },
+    {
+      "tokens": [
+        "bazaar",
+        "digital",
+        "grand",
+        "million",
+        "of",
+        "one",
+        "sales",
+        "seasons",
+        "shipments",
+        "top"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-23T01:11:25+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "com",
+        "crossover",
+        "crossworlds",
+        "evangelion",
+        "jan",
+        "racing",
+        "sonic",
+        "www",
+        "ylgt",
+        "youtube"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-23T01:15:10.888000+00:00"
+    },
+    {
+      "tokens": [
+        "amid",
+        "engineering",
+        "ongoing",
+        "players",
+        "scandal",
+        "security",
+        "sends",
+        "social",
+        "sony",
+        "tips",
+        "to"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-23T01:30:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "star-wars-kotor-remake-nintendo-switch-2",
+      "title": "Слух: Star Wars: Knights of the Old Republic Remake выйдет на Nintendo Switch 2",
+      "source": "YouTube: Nintendo America",
+      "url": "https://www.youtube.com/watch?v=DQkzaW_jhP0",
+      "summary": "Анонсирован ремейк Star Wars: Knights of the Old Republic для Nintendo Switch 2 от студии Saber Interactive в сотрудничестве с Lucasfilm Games. Игра создана с нуля, включает полную озвучку главного героя, компаньонов Бастилу, дроида HK-47 и вуки Заалбара, а также боевку в реальном времени с тактической паузой.",
+      "published_utc": "2026-12-23T01:31:31.808409+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "⚠️ Слух (1 источник)"
+    },
+    {
+      "id": "sony-ps5-security-tips-social-engineering-scandal",
+      "title": "Sony массово рассылает советы по безопасности на фоне скандала с взломами PS5",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-sends-security-tips-to-all-ps5-players-amid-ongoing-social-engineering-scandal",
+      "summary": "Sony разослала игрокам уведомления и email с призывом включить passkeys (привязанные к биометрии) и остерегаться фишинга. Однако ютубер SpawnPoiint сообщает о возможных утечках данных из базы Sony, а эксперты отмечают, что соц-инженерия обходит защиту независимо от наличия passkey.",
+      "published_utc": "2026-12-23T01:31:31.808409+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: Push Square"
+    },
+    {
+      "id": "evangelion-sonic-racing-crossworlds-crossover",
+      "title": "Анонсирован кроссовер Evangelion с аркадой Sonic Racing: CrossWorlds",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5cfdc3gpc2r",
+      "summary": "Опубликован трейлер кроссовера с франшизой Evangelion для игры Sonic Racing: CrossWorlds. Релиз саму игры запланирован на 12 января 2027 года.",
+      "published_utc": "2026-12-23T01:31:31.808409+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 81,
+        "reposts": 16,
+        "replies": 5
+      }
+    },
+    {
+      "id": "f5a5e8724164315a108c",
+      "title": "Story of Seasons: Grand Bazaar shipments and digital sales top one million www.gematsu.com/2026/12/stor...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5cf565d5k2k",
+      "summary": "Story of Seasons: Grand Bazaar shipments and digital sales top one million www.gematsu.com/2026/12/stor...\n[Bluesky engagement: 11 likes, 6 reposts, 0 replies]",
+      "published_utc": "2026-12-23T01:11:45.415000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 11,
+        "reposts": 6,
+        "replies": 0
+      }
+    },
+    {
+      "id": "cc33baef1c8fc8d95bfa",
+      "title": "Story of Seasons: Grand Bazaar shipments and digital sales top one million",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/story-of-seasons-grand-bazaar-shipments-and-digital-sales-top-one-million",
+      "summary": "Total shipments and digital sales for Story of Seasons: Grand Bazaar have surpassed one million …\nSource",
+      "published_utc": "2026-12-23T01:11:25+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "e545d8c6bf4586d7c450",
+      "title": "The Legend Of Zelda Series Has Now Sold Over 163 Million Copies Globally",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
+      "summary": "That's a lot of rupees.\nNintendo has finally released a trailer for The Legend of Zelda live-action movie, and while it said not to expect any game-related updates, there is some news doing the rounds.\nIf you haven't already taken a look at Sony's official website for the new movie , there's a synopsis of the series and included in this is a reported update on the lifetime sales of the Zelda video games. Since starti",
+      "published_utc": "2026-12-23T00:55:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "24b8b46081fb245efeb8",
       "title": "Sonic Racing: CrossWorlds DLC 'EVANGELION Pack' launches January 13, 2027 www.gematsu.com/2026/12/soni...",
@@ -7626,30 +7792,6 @@
       "engagement": {}
     },
     {
-      "id": "26f24dd49cca5bc684c4",
-      "title": "Finally, an Update on Kairosoft's KochiKame Game for PS5",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/finally-an-update-on-kairosofts-kochikame-game-for-ps5",
-      "summary": "Ryo-san's billion-yen beat.\nKairosoft has been one of the most prolific pixel art devs in modern times, and it’s gradually been expanding its output to licensed properties, like Doraemon Dorayaki Shop Story and One Piece: Grand Gourmet .\nBut I’ve been particularly looking forward to its adaptation of the long-running comedy manga KochiKame , which is being billed as a tycoon title where protagonist Kankichi Ryotsu mu",
-      "published_utc": "2026-12-22T18:45:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "fedff7a5f8604cc9e1fa",
-      "title": "Japan's Top Industry Figures Vote Zelda: Ocarina Of Time As Their Favourite Game Of The Year",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/japans-top-industry-figures-vote-zelda-ocarina-of-time-as-their-favourite-game-of-the-year",
-      "summary": "About time this little game got some recognition.\nJapanese publication Famitsu has revealed its Game of the Year, as decided by a total of 186 industry developers, producers, and voice actors (thanks, Kotaku ).\nAlthough a lot of award shows have recognised Grand Theft Auto VI as Game of the Year (quite rightly too; it's awesome), all participants involved with Famitsu's event submitted their top five games of 2026, w",
-      "published_utc": "2026-12-22T18:45:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "bf5cf92bdee183f62a17",
       "title": "Avengers: Doomsday crosses $1 billion at global box office, tied with Spider-Man: Brand New Day as the fastest to reach the milestone in 6 d",
       "source": "Bluesky: Shinobi602",
@@ -7701,30 +7843,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Insider Gaming, The Direct, OpenCritic, TheGamer)"
-    },
-    {
-      "id": "0ca14216dd8e4d5c8e18",
-      "title": "Wuthering Waves' Biggest Ever Update, with Iron Man Gameplay, Is Out on PS5 Now",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/wuthering-waves-biggest-ever-update-with-iron-man-gameplay-is-out-on-ps5-now",
-      "summary": "Chapter of the Year is underway.\nWuthering Waves’ biggest ever update, the sequel-sized ‘Embers of the Everbright’, is available to download and play on the PS5 right now.\nIt’s the first of a series of major updates to PlayStation’s biggest free-to-play games, with Honkai: Star Rail , NTE , and Where Winds Meet all getting major expansions this week.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-22T18:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "ed08a92f5f3b2945683f",
-      "title": "Feature: Here Are Our Games Of The Year 2026 - Nintendo Life Staff Picks",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/here-are-our-games-of-the-year-2026-nintendo-life-staff-picks",
-      "summary": "Our personal picks for the best Switch (2) games this year.\nIn terms of the sheer number of quality video games released, 2026 was a bumper year on Switch 2. Plenty of known quantities from other platforms bolstered the library, certainly, but there's been a thrilling injection of Switch 2 exclusives and day-and-date cross-platform launches, too, which makes picking a personal top five a real challenge.\nStill, it's a",
-      "published_utc": "2026-12-22T18:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "5ba67341fdf397928c87",
@@ -7852,18 +7970,6 @@
       "engagement": {}
     },
     {
-      "id": "60575e19cabea6cab7bc",
-      "title": "Feature: 25 Details You Might Have Missed In The Zelda Movie Trailer",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/25-details-you-might-have-missed-in-the-zelda-movie-trailer",
-      "summary": "It's dangerous to watch alone.\nWell folks, Nintendo has given us our first look at The Legend of Zelda movie, and it's all...very much as we'd expect, honestly!\nThe two-minute trailer was absolutely jammed with details. There's a good bit of Breath of the Wild and Tears of the Kingdom in here (which makes sense, for the new fans), but expect elements from other series entries to make an appearance, too.\nRead the full",
-      "published_utc": "2026-12-22T16:40:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "f9d28c1109f860dbb660",
       "title": "ASRock launches two B760 motherboards with DDR4 and PCIe 5.0 support",
       "source": "VideoCardz",
@@ -7883,18 +7989,6 @@
       "summary": "The PlayStation Plus Classics Catalog is brimming with big names, hidden gems, and timeless classics – and 2026’s inclusions have only added to that growing number. As we shuffle towards the end of the year, it’s the perfect time to highlight some of the timeless games available to PlayStation Plus Premium members that you might have missed or should revisit. Read on to ensure there’s never a dull moment during your ",
       "published_utc": "2026-12-22T16:00:12+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "b5fe14be0c64a31bd50c",
-      "title": "Game of the Year: #10 - Onimusha: Way of the Sword Revives a Classic Series in Utterly Sublime Style",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-10-onimusha-way-of-the-sword-revives-a-classic-series-in-utterly-sublime-style",
-      "summary": "Next-Genma.\nMany had thought Capcom's once beloved series had been completely abandoned, but Onimusha: Way of the Sword brought it back with one hell of a bang.\nThere's no question that this is a different kind of Onimusha — a much more modern interpretation of the property. But if there's one thing Capcom knows, it's action — and the action in Way of the Sword is absolutely peak.\nRead the full article on pushsquare.",
-      "published_utc": "2026-12-22T16:00:00+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -8412,11 +8506,11 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 00:58:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 01:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"2891f089bc09b1dbd09245316f2a43ef\"",
-      "last_modified": "Wed, 23 Dec 2026 00:31:34 GMT"
+      "etag": "\"29ff005e80a13a1e3b4804f161f42370\"",
+      "last_modified": "Wed, 23 Dec 2026 01:20:47 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"c13dbc69934af62ca08437ddc312753b\"",
@@ -8426,14 +8520,14 @@
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b1d31-aee\"",
-      "last_modified": "Wed, 23 Dec 2026 01:00:33 GMT"
+      "etag": "W/\"6b2b2438-aee\"",
+      "last_modified": "Wed, 23 Dec 2026 01:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 01:00:59 GMT"
+      "last_modified": "Wed, 23 Dec 2026 01:30:53 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8444,5 +8538,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T01:01:01.476135+00:00"
+  "updated_utc": "2026-12-23T01:31:32.285611+00:00"
 }
