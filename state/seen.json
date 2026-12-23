@@ -1,5 +1,8 @@
 {
   "seen": {
+    "2244c81b5466a79bf001": "2026-12-23T10:38:45+00:00",
+    "c7abf5822eb91ad3582d": "2026-12-23T10:31:37+00:00",
+    "b8dc06ab4b9e7187fa0c": "2026-12-23T10:30:00+00:00",
     "3a0f030148f9f7e7cb90": "2026-12-23T10:24:17+00:00",
     "ea1ebcde070b97715e6c": "2026-12-23T10:16:00+00:00",
     "16433c6db9afe616e335": "2026-12-23T09:57:51+00:00",
@@ -4670,78 +4673,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "back",
-        "customers",
-        "doesn",
-        "government",
-        "judge",
-        "pay",
-        "refunds",
-        "rules",
-        "sony",
-        "tariff",
-        "to",
-        "us"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-21T10:34:52+00:00"
-    },
-    {
-      "tokens": [
-        "21",
-        "answer",
-        "contexto",
-        "hints"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-21T10:40:48+00:00"
-    },
-    {
-      "tokens": [
-        "battle",
-        "fivem",
-        "gta",
-        "in",
-        "made",
-        "mode",
-        "online",
-        "royale"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-21T10:41:54+00:00"
-    },
-    {
-      "tokens": [
-        "100",
-        "city",
-        "classic",
-        "sen",
-        "thieves",
-        "win"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-21T10:55:30+00:00"
-    },
-    {
-      "tokens": [
-        "17",
-        "395",
-        "ai",
-        "amd",
-        "hardware",
-        "max",
-        "mini",
-        "palit",
-        "pcs",
-        "returns",
-        "ryzen",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-21T10:58:04+00:00"
-    },
-    {
-      "tokens": [
         "0",
         "4",
         "come",
@@ -7625,9 +7556,81 @@
       ],
       "source": "RockstarINTEL",
       "first_seen_utc": "2026-12-23T10:24:17+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "buyers",
+        "dismissal",
+        "doesn",
+        "it",
+        "judge",
+        "lawsuit",
+        "of",
+        "refunds",
+        "rules",
+        "share",
+        "sony"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-21T13:07:05+00:00"
+    },
+    {
+      "tokens": [
+        "city",
+        "gta",
+        "how",
+        "liberty",
+        "online",
+        "plate",
+        "rare",
+        "to",
+        "week"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-23T10:31:37+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "compression",
+        "explores",
+        "file",
+        "lossless",
+        "powered",
+        "reduce",
+        "sizes",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-23T10:38:45+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "2244c81b5466a79bf001",
+      "title": "Nintendo explores AI-powered lossless compression to reduce game file sizes",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/nintendo-explores-ai-powered-lossless-compression-to-reduce-game-file-sizes",
+      "summary": "Nintendo wants to reduce game file sizes using custom AI models A Nintendo patent application published on December 17 describes a method of compressing game data using neural networks. The...\nKeep on reading: Nintendo explores AI-powered lossless compression to reduce game file sizes",
+      "published_utc": "2026-12-23T10:38:45+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "c7abf5822eb91ad3582d",
+      "title": "How To Get The Rare GTA Online Liberty City Plate This Week",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/how-to-get-the-rare-gta-online-liberty-city-plate-this-week-december-2026/",
+      "summary": "In GTA Online this week, there’s an extremely rare Liberty City license plate up for grabs and here’s how to get it. GTA Online’s current Event Week (running from December 23rd through December 29th) features a Salvage Yard Robbery complete with a good deal on a car and rare license plate.\nEach week, Rockstar Games rotate the Salvage Yard Robbery missions with three options plus the vehicles you need to grab. Sometim",
+      "published_utc": "2026-12-23T10:31:37+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "3a0f030148f9f7e7cb90",
       "title": "GTA Online Event Week: Christmas Weekly Update (December 23rd-29th)",
@@ -8588,18 +8591,6 @@
       "engagement": {}
     },
     {
-      "id": "a1a64b2f44223f943bd1",
-      "title": "Unreal Tournament 99 Fan Remake in UE 5.9 Released in Beta",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/unreal-tournament-99-fan-remake-in-ue-5-9-released-in-beta/",
-      "summary": "Unreal Tournament fans, here is something for you. Two ex-Bethesda devs have released Project Tournament, a fan remake of Unreal Tournament 99 in Unreal Engine 5.9. Going into more detail, this first version of the fan remake is in a beta phase. It runs on desktop and has a browser build. Online play works out … Continue reading Unreal Tournament 99 Fan Remake in UE 5.9 Released in Beta →",
-      "published_utc": "2026-12-22T13:01:06+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "sony-ps6-controller-negative-latency-patent",
       "title": "Патентом Sony для PS6 предусмотрен контроллер с «отрицательной задержкой»",
       "source": "Insider Gaming",
@@ -8665,19 +8656,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Sheep Esports, Inven Global, Insider Gaming)"
-    },
-    {
-      "id": "gta-6-spoiler-interview-rockstar-boss-ending",
-      "title": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
-      "summary": "Our hour-long chat with the Rockstar boss brings the curtain down on GTA 6…\nSource\n[Fact-Check Verified Context]: VGC published Part 2 of their spoiler interview with Rockstar Games on December 22, 2026, discussing GTA 6's ending, GTA 4 influences, and more.\n[Verified Primary URL]: https://www.videogameschronicle.com",
-      "published_utc": "2026-12-22T11:01:47.906278+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Video Games Chronicle)"
     }
   ],
   "feed_cache": {
@@ -8693,7 +8671,7 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 10:30:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 10:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"9e192d48f088fa7a724bd06cba2840c8\"",
@@ -8707,23 +8685,23 @@
       "etag": "W/\"ca38010ab4d3a20376a323b485d638ed\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ba2c9-b13\"",
-      "last_modified": "Wed, 23 Dec 2026 10:30:33 GMT"
+      "etag": "W/\"6b2ba9d0-b14\"",
+      "last_modified": "Wed, 23 Dec 2026 11:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 09:57:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 10:30:19 GMT"
+      "last_modified": "Wed, 23 Dec 2026 11:00:14 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"7d0a9cbbef25a50cf805ac3b359b1b8f\"",
-      "last_modified": "Wed, 23 Dec 2026 10:24:21 GMT"
+      "etag": "\"15c2395df221c937a6d678e96e37ad3d\"",
+      "last_modified": "Wed, 23 Dec 2026 10:31:58 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T10:31:01.875356+00:00"
+  "updated_utc": "2026-12-23T11:01:51.240889+00:00"
 }
