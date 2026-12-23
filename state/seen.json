@@ -1,5 +1,6 @@
 {
   "seen": {
+    "92c1843a3223c07093e8": "2026-12-23T02:45:41+00:00",
     "1cab1271686ec710810a": "2026-12-23T02:08:51.605000+00:00",
     "a405572001cef63bded7": "2026-12-23T02:08:29+00:00",
     "44481142771ec84bd0ef": "2026-12-23T02:05:00+00:00",
@@ -4622,21 +4623,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2",
-        "age",
-        "art",
-        "at",
-        "box",
-        "calamity",
-        "hyrule",
-        "of",
-        "warriors"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-21T02:55:00+00:00"
-    },
-    {
-      "tokens": [
         "3",
         "capcom",
         "celebrate",
@@ -7518,9 +7504,37 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-23T02:08:51.605000+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "7",
+        "best",
+        "genshin",
+        "guide",
+        "impact",
+        "onslaught",
+        "strategy",
+        "stygian",
+        "teams"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-23T02:45:41+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "92c1843a3223c07093e8",
+      "title": "Stygian Onslaught 7.3 (December) Guide For Genshin Impact—Best Teams, Strategy, & More",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/genshin-impact-stygian-onslaught-7-3-december/",
+      "summary": "Here's a comprehensive guide on how you can complete the Stygian Onslaught 7.3 (December) cycle in Genshin Impact up to the Fearless mode.",
+      "published_utc": "2026-12-23T02:45:41+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "1cab1271686ec710810a",
       "title": "Danganronpa 2x2 'Characters' trailer www.gematsu.com/2026/12/dang...",
@@ -7545,18 +7559,6 @@
       "summary": "Publisher Spike Chunsoft and developer Gemdrops have released a new trailer for Danganronpa 2×2 introducing …\nSource",
       "published_utc": "2026-12-23T02:08:29+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "44481142771ec84bd0ef",
-      "title": "Nintendo Switch Sports Resort Update Out Now For Switch 2 (Version 1.1.1)",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1",
-      "summary": "Multiple issues have been resolved.\nNintendo Switch Sports Resort splashed onto the Switch 2 in October, and ahead of the holiday celebration, Nintendo has released a new game update.\nThis bumps the title from Version 1.1.0 to Version 1.1.1 and addresses multiple issues across the title. This includes a fix for Tennis, some fixes for online matches, and also various \"other\" fixes tied to the gameplay, which should im",
-      "published_utc": "2026-12-23T02:05:00+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -8566,28 +8568,28 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 02:26:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 02:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1f300b77a7f06863e624ca0a58fb62bd\"",
       "last_modified": "Wed, 23 Dec 2026 02:08:29 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"5ba17d9463337fdd600008a978c2a21b\"",
-      "last_modified": "Wed, 23 Dec 2026 02:01:31 GMT"
+      "etag": "W/\"53790429d4c64c8cf020e5f5817768b2\"",
+      "last_modified": "Wed, 23 Dec 2026 02:52:53 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b3248-aee\"",
-      "last_modified": "Wed, 23 Dec 2026 02:30:32 GMT"
+      "etag": "W/\"6b2b3951-aef\"",
+      "last_modified": "Wed, 23 Dec 2026 03:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 02:30:56 GMT"
+      "last_modified": "Wed, 23 Dec 2026 02:56:39 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8598,5 +8600,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T02:31:18.605739+00:00"
+  "updated_utc": "2026-12-23T03:01:08.203771+00:00"
 }
