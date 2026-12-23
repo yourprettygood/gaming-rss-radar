@@ -4744,69 +4744,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "cool",
-        "destructible",
-        "environments",
-        "fallout",
-        "got",
-        "mod",
-        "vegas"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-21T18:39:25+00:00"
-    },
-    {
-      "tokens": [
-        "adds",
-        "arkham",
-        "batman",
-        "batwing",
-        "fully",
-        "in",
-        "knight",
-        "mod",
-        "playable"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-21T18:56:53+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "destiny",
-        "down",
-        "final",
-        "following",
-        "fps",
-        "is",
-        "mmo",
-        "mobile",
-        "next",
-        "off",
-        "shutting"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-21T19:00:20+00:00"
-    },
-    {
-      "tokens": [
-        "16gb",
-        "3200",
-        "5",
-        "90",
-        "buys",
-        "ddr4",
-        "gamer",
-        "just",
-        "memory",
-        "of",
-        "rgb"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-21T18:42:09+00:00"
-    },
-    {
-      "tokens": [
         "adds",
         "am",
         "battle",
@@ -5011,17 +4948,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-21T23:39:09+00:00"
-    },
-    {
-      "tokens": [
-        "avatar",
-        "character",
-        "fighting",
-        "legends",
-        "tagah"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-21T18:39:06+00:00"
     },
     {
       "tokens": [
@@ -7500,9 +7426,102 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-23T18:25:30+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "2",
+        "5",
+        "avatar",
+        "character",
+        "crossplay",
+        "dlc",
+        "fighting",
+        "in",
+        "legends",
+        "much",
+        "patch"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-22T01:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "acquiring",
+        "back",
+        "bioware",
+        "bringing",
+        "ceo",
+        "consider",
+        "developers",
+        "effect",
+        "former",
+        "interactive",
+        "love",
+        "mass"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-23T18:34:07+00:00"
+    },
+    {
+      "tokens": [
+        "boss",
+        "fights",
+        "free",
+        "hollow",
+        "is",
+        "knight",
+        "lethal",
+        "much",
+        "next",
+        "second",
+        "silksong",
+        "steelslayer"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-23T18:53:00+00:00"
+    },
+    {
+      "tokens": [
+        "cats",
+        "dogs",
+        "living",
+        "naughty",
+        "together"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-23T18:55:31.257000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "9716650c9a7e3c1b3200",
+      "title": "NEW: Naughty Dogs and Naughty Cats living together?",
+      "source": "Bluesky: Stephen Totilo",
+      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n5eald6ipc2y",
+      "summary": "NEW: Naughty Dogs and Naughty Cats living together?\n\nNot quite. But a trademark dispute between Sony PlayStation and a casino-game app maker over those two studio names appears to be over\n\nI first covered the clash last year. Now they've reached an agreement...\n\nwww.gamefile.news/p/naughty-do...\n[Link]: Peace on Earth: Naughty Dog vs. Naughty Cat dispute heads toward resolution — This *might* be the final Game File u",
+      "published_utc": "2026-12-23T18:55:31.257000+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "369a270b7ba15d8c7bde",
+      "title": "Saber Interactive CEO Says “We’d Love to Consider” Acquiring Mass Effect and Bringing Back Former BioWare Developers",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/saber-interactive-love-to-consider-acquiring-mass-effect",
+      "summary": "It’s a real shame that a series as important to RPGs and to gaming as Mass Effect could disappear for good. Unfortunately, that’s where things stand after EA shut down BioWare and cancelled its new game . The series’ future now depends on a company buying the rights and taking the IP away from EA.\nBig companies like PlayStation and Xbox could potentially make that happen, but there may be another studio interested in",
+      "published_utc": "2026-12-23T18:34:07+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "bb7c695b71d0fc6a3710",
       "title": "NVIDIA is back to giving away GeForce RTX 5090 graphics cards",
@@ -8481,18 +8500,6 @@
       "verification_ru": "Подтверждено генеральным директором Saber Interactive Мэттом Карчем"
     },
     {
-      "id": "6e431b9f115eef5d0c4c",
-      "title": "REANIMAL: Red Flags – Launch Trailer – Nintendo Switch 2",
-      "source": "YouTube: Nintendo America",
-      "url": "https://www.youtube.com/watch?v=_pIeXLY1pTA",
-      "summary": "Play REANIMAL: Red Flags now on Nintendo Switch 2:\nThe second chapter in the three-part REANIMAL Expanded World DLC campaign is available now! Continue the journey of The Prisoner and The Soldier as they awaken all-new horrors within the walls of an old office building.\nVisit Nintendo.com for more info:\nFollow Nintendo of America",
-      "published_utc": "2026-12-22T21:00:34+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "steamos-310-geforce-rtx-4060-support",
       "title": "SteamOS 3.10 запустил игры на видеокарте GeForce RTX 4060 без сторонних драйверов",
       "source": "VideoCardz",
@@ -8546,22 +8553,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "bf5cf92bdee183f62a17",
-      "title": "Avengers: Doomsday crosses $1 billion at global box office, tied with Spider-Man: Brand New Day as the fastest to reach the milestone in 6 d",
-      "source": "Bluesky: Shinobi602",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n5bpdrfkgc24",
-      "summary": "Avengers: Doomsday crosses $1 billion at global box office, tied with Spider-Man: Brand New Day as the fastest to reach the milestone in 6 days\n\n➡️ deadline.com/2026/12/box-...\n[Bluesky engagement: 15 likes, 1 reposts, 1 replies]",
-      "published_utc": "2026-12-22T18:41:44.637000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 15,
-        "reposts": 1,
-        "replies": 1
-      }
     }
   ],
   "feed_cache": {
@@ -8577,7 +8568,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 18:28:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 18:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"f5068bf9c019e78f7d442b32be004a75\"",
@@ -8591,14 +8582,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c1348-acd\"",
-      "last_modified": "Wed, 23 Dec 2026 18:30:32 GMT"
+      "etag": "W/\"6b2c1a50-acd\"",
+      "last_modified": "Wed, 23 Dec 2026 19:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Wed, 23 Dec 2026 18:09:30 GMT"
+      "last_modified": "Wed, 23 Dec 2026 18:53:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 18:27:29 GMT"
+      "last_modified": "Wed, 23 Dec 2026 18:59:22 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"15c2395df221c937a6d678e96e37ad3d\"",
@@ -8609,5 +8600,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T18:31:33.100988+00:00"
+  "updated_utc": "2026-12-23T19:01:39.010688+00:00"
 }
