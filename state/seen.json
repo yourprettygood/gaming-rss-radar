@@ -1,6 +1,10 @@
 {
   "seen": {
+    "e6d5c69fb7139f408e2f": "2026-12-23T16:00:00+00:00",
+    "b314dddf1cbe041a718e": "2026-12-23T16:00:00+00:00",
+    "84c62138563b09f1433b": "2026-12-23T16:00:00+00:00",
     "f852f301868df93b0d1f": "2026-12-23T15:47:39+00:00",
+    "02927ede316879c25a7a": "2026-12-23T15:45:00+00:00",
     "2c9ef4a903a0b2128cdd": "2026-12-23T15:43:11+00:00",
     "3618cb0d3853542312c8": "2026-12-23T15:30:00+00:00",
     "bce6f3c4ad05f3124201": "2026-12-23T15:00:23+00:00",
@@ -4753,69 +4757,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "be",
-        "birmingham",
-        "by",
-        "devolver",
-        "digital",
-        "god",
-        "published",
-        "save",
-        "to"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-21T16:05:03+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "actor",
-        "addresses",
-        "dlc",
-        "ernesto",
-        "gta",
-        "potential",
-        "raymond"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-21T16:08:48+00:00"
-    },
-    {
-      "tokens": [
-        "11",
-        "5",
-        "amd",
-        "drivers",
-        "dualsense",
-        "gpu",
-        "natively",
-        "runs",
-        "support",
-        "windows"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-21T16:12:45+00:00"
-    },
-    {
-      "tokens": [
-        "295",
-        "clutch",
-        "df",
-        "direct",
-        "discs",
-        "fail",
-        "hands",
-        "in",
-        "no",
-        "on",
-        "ps3",
-        "ps6"
-      ],
-      "source": "YouTube: Digital Foundry",
-      "first_seen_utc": "2026-12-21T16:12:28+00:00"
-    },
-    {
-      "tokens": [
         "ai",
         "ban",
         "ceo",
@@ -7572,9 +7513,60 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-23T15:47:39+00:00"
+    },
+    {
+      "tokens": [
+        "controls",
+        "guide",
+        "keyboard",
+        "mouse"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-23T15:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "highest",
+        "of",
+        "rated",
+        "top"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-23T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "9",
+        "capcom",
+        "classics",
+        "come",
+        "doesn",
+        "just",
+        "of",
+        "pragmata",
+        "proves",
+        "streak",
+        "winning",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-23T16:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "b314dddf1cbe041a718e",
+      "title": "Top 10 Highest-Rated Video Games of 2026",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/top-10-games-of-2026/",
+      "summary": "2026 was a great year for games, with many titles that deserve their flowers. These ten stood above the rest in terms of critical reviews.",
+      "published_utc": "2026-12-23T16:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "f852f301868df93b0d1f",
       "title": "Did the Genshin Impact Story End? Teyvat Chapter & Future Speculations",
@@ -8597,18 +8589,6 @@
       "engagement": {}
     },
     {
-      "id": "2c31b89e0784a486c1a0",
-      "title": "Nintendo Could Have GameShare Viewers Feel the Host’s Controller Vibration",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/nintendo-patent-viewers-vibration/",
-      "summary": "Nintendo has filed a patent that could introduce a feature to share vibrations of a host player with the viewer's device controller.",
-      "published_utc": "2026-12-22T17:32:50+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "castlevania-artist-ayami-kojima-koji-igarashi-bloodstained",
       "title": "Легендарный дуэт воссоединяется: Аями Кодзима рисует для Bloodstained: The Scarlet Engagement",
       "source": "Bluesky: Wario64",
@@ -8651,28 +8631,28 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 16:00:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 16:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"f6f7a801039dba571e9fca6a1dce91f7\"",
       "last_modified": "Wed, 23 Dec 2026 14:43:26 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"a5dd1f963f66b693ec97842a22311f88\"",
-      "last_modified": "Wed, 23 Dec 2026 15:47:40 GMT"
+      "etag": "W/\"596b02a8dd5cd899ff5f9bb5b912ca81\"",
+      "last_modified": "Wed, 23 Dec 2026 16:01:13 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2bf020-acb\"",
-      "last_modified": "Wed, 23 Dec 2026 16:00:32 GMT"
+      "etag": "W/\"6b2bf728-acd\"",
+      "last_modified": "Wed, 23 Dec 2026 16:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 14:10:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 16:01:05 GMT"
+      "last_modified": "Wed, 23 Dec 2026 16:26:46 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"15c2395df221c937a6d678e96e37ad3d\"",
@@ -8683,5 +8663,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T16:01:15.210249+00:00"
+  "updated_utc": "2026-12-23T16:31:41.061356+00:00"
 }
