@@ -10,6 +10,7 @@
     "03a1ab68fe2426b5a7ed": "2026-12-23T13:47:26.470000+00:00",
     "0953c183618b819113c6": "2026-12-23T13:45:00+00:00",
     "c2b73e47d75c7efd240d": "2026-12-23T13:30:04.816000+00:00",
+    "dd9418614bd2952e52d3": "2026-12-23T13:30:00+00:00",
     "780459e1a5448f1961f7": "2026-12-23T13:28:44+00:00",
     "e8392c08abfdeab84387": "2026-12-23T13:26:00.868000+00:00",
     "12d2e4324d5efd916731": "2026-12-23T13:25:49.557000+00:00",
@@ -7506,6 +7507,22 @@
       ],
       "source": "YouTube: The Game Awards",
       "first_seen_utc": "2026-12-23T14:15:31+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "answered",
+        "answers",
+        "exam",
+        "guide",
+        "persona",
+        "questions",
+        "royal",
+        "school",
+        "test"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-23T13:30:00+00:00"
     }
   ],
   "brief_pool": [
@@ -8583,7 +8600,7 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 14:24:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 14:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"e9d2958c8f76c5dba3cb3a5375012e52\"",
@@ -8597,14 +8614,14 @@
       "etag": "W/\"ca38010ab4d3a20376a323b485d638ed\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2bd9dc-acc\"",
-      "last_modified": "Wed, 23 Dec 2026 14:25:32 GMT"
+      "etag": "W/\"6b2bdb09-acd\"",
+      "last_modified": "Wed, 23 Dec 2026 14:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 14:10:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 14:27:43 GMT"
+      "last_modified": "Wed, 23 Dec 2026 14:30:10 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"15c2395df221c937a6d678e96e37ad3d\"",
@@ -8615,5 +8632,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T14:28:40.211134+00:00"
+  "updated_utc": "2026-12-23T14:31:00.256728+00:00"
 }
