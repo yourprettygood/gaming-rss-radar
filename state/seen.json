@@ -4761,35 +4761,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "6",
-        "bob",
-        "bug",
-        "explained",
-        "gta",
-        "in",
-        "is",
-        "license",
-        "plate",
-        "ru",
-        "what"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-21T21:08:24+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "characters",
-        "gta",
-        "hottest",
-        "sexiest",
-        "which"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-21T21:23:28+00:00"
-    },
-    {
-      "tokens": [
         "amazing",
         "deals",
         "digital",
@@ -8541,31 +8512,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "50bf0ab3bb5d7da3f5c0",
-      "title": "Saber CEO Explains Why Star Wars: KOTOR Remake Changed Developers",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/kotor-remake-why-development-changed-developers/",
-      "summary": "Saber Interactive CEO Matt Karch has explained why Star Wars: KOTOR Remake was pulled from Aspyr and handed to Mad Head Studios.",
-      "published_utc": "2026-12-22T21:16:17+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "star-wars-kotor-remake-xbox-game-pass-denied",
-      "title": "Ремейк Star Wars: KOTOR не выйдет в Xbox Game Pass на релизе",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/kotor-remake-not-coming-to-game-pass-at-launch/",
-      "summary": "Генеральный директор Saber Interactive Мэтт Карч подтвердил в интервью Стивену Тотило из Game File, что ремейк Knights of the Old Republic не появится в Game Pass на старте. Логотип сервиса случайно попал в слитый перед The Game Awards трейлер. Игра разрабатывается для PC, PS5, Xbox Series X|S и Nintendo Switch 2.",
-      "published_utc": "2026-12-22T21:01:17.250699+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Подтверждено генеральным директором Saber Interactive Мэттом Карчем"
     }
   ],
   "feed_cache": {
@@ -8581,7 +8527,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 21:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"f5068bf9c019e78f7d442b32be004a75\"",
@@ -8595,14 +8541,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c3670-ad0\"",
-      "last_modified": "Wed, 23 Dec 2026 21:00:32 GMT"
+      "etag": "W/\"6b2c3d78-ad0\"",
+      "last_modified": "Wed, 23 Dec 2026 21:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 20:56:24 GMT"
+      "last_modified": "Wed, 23 Dec 2026 21:26:10 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8613,5 +8559,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-23T21:01:15.889596+00:00"
+  "updated_utc": "2026-12-23T21:31:00.910438+00:00"
 }
