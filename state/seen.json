@@ -1,5 +1,6 @@
 {
   "seen": {
+    "c7ff0b30c1bca2d5605f": "2026-12-23T20:22:00+00:00",
     "df7c8768df1dc79a1b14": "2026-12-23T20:00:00+00:00",
     "e9f41169b8750fce82de": "2026-12-23T20:00:00+00:00",
     "9716650c9a7e3c1b3200": "2026-12-23T18:55:31.257000+00:00",
@@ -4748,21 +4749,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "bliss",
-        "classic",
-        "microsoft",
-        "modern",
-        "recreated",
-        "twist",
-        "wallpaper",
-        "windows",
-        "xp"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-21T20:25:12.083000+00:00"
-    },
-    {
-      "tokens": [
         "development",
         "effect",
         "footage",
@@ -7456,9 +7442,32 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-23T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "fortress",
+        "released",
+        "team",
+        "update"
+      ],
+      "source": "Steam News",
+      "first_seen_utc": "2026-12-23T20:22:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "c7ff0b30c1bca2d5605f",
+      "title": "Team Fortress 2 Update Released",
+      "source": "Steam News",
+      "url": "https://store.steampowered.com/news/300785/",
+      "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:\nFixed some map scripts not being able to read certain player information\nUpdated item_type_name and pickup/drop sounds for many items (community fix from Chickenman)\nUpdated Boreal Maelstrom Unusual effect to fix an issue with the materials\nUpdated the Company Gift Unus",
+      "published_utc": "2026-12-23T20:22:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "e9f41169b8750fce82de",
       "title": "10 Games That Need a Movie Adaptation",
@@ -8520,7 +8529,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 20:08:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 20:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"f5068bf9c019e78f7d442b32be004a75\"",
@@ -8534,14 +8543,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c298c-acc\"",
-      "last_modified": "Wed, 23 Dec 2026 20:05:32 GMT"
+      "etag": "W/\"6b2c2f68-acf\"",
+      "last_modified": "Wed, 23 Dec 2026 20:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 18:53:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 20:08:45 GMT"
+      "last_modified": "Wed, 23 Dec 2026 20:31:07 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"15c2395df221c937a6d678e96e37ad3d\"",
@@ -8552,5 +8561,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-23T20:10:40.842741+00:00"
+  "updated_utc": "2026-12-23T20:31:11.958737+00:00"
 }
