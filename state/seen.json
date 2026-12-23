@@ -1,5 +1,8 @@
 {
   "seen": {
+    "1cab1271686ec710810a": "2026-12-23T02:08:51.605000+00:00",
+    "a405572001cef63bded7": "2026-12-23T02:08:29+00:00",
+    "44481142771ec84bd0ef": "2026-12-23T02:05:00+00:00",
     "5d635d2b288dada73195": "2026-12-23T01:30:00+00:00",
     "44208552ce1313e2faf5": "2026-12-23T01:25:00+00:00",
     "d9ea7708054726a9c605": "2026-12-23T01:15:10.888000+00:00",
@@ -7480,9 +7483,84 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-23T01:25:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "resort",
+        "sports",
+        "update",
+        "version"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-23T02:05:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "characters",
+        "danganronpa"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-23T02:08:29+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "2x2",
+        "characters",
+        "com",
+        "dang",
+        "danganronpa",
+        "gematsu",
+        "www"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-23T02:08:51.605000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "1cab1271686ec710810a",
+      "title": "Danganronpa 2x2 'Characters' trailer www.gematsu.com/2026/12/dang...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5cidblkgk2k",
+      "summary": "Danganronpa 2x2 'Characters' trailer www.gematsu.com/2026/12/dang...\n[Bluesky engagement: 7 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-23T02:08:51.605000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 7,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
+    {
+      "id": "a405572001cef63bded7",
+      "title": "Danganronpa 2×2 ‘Characters’ trailer",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/danganronpa-2x2-characters-trailer",
+      "summary": "Publisher Spike Chunsoft and developer Gemdrops have released a new trailer for Danganronpa 2×2 introducing …\nSource",
+      "published_utc": "2026-12-23T02:08:29+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "44481142771ec84bd0ef",
+      "title": "Nintendo Switch Sports Resort Update Out Now For Switch 2 (Version 1.1.1)",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1",
+      "summary": "Multiple issues have been resolved.\nNintendo Switch Sports Resort splashed onto the Switch 2 in October, and ahead of the holiday celebration, Nintendo has released a new game update.\nThis bumps the title from Version 1.1.0 to Version 1.1.1 and addresses multiple issues across the title. This includes a fix for Tennis, some fixes for online matches, and also various \"other\" fixes tied to the gameplay, which should im",
+      "published_utc": "2026-12-23T02:05:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "star-wars-kotor-remake-nintendo-switch-2",
       "title": "Слух: Star Wars: Knights of the Old Republic Remake выйдет на Nintendo Switch 2",
@@ -7526,18 +7604,6 @@
       }
     },
     {
-      "id": "44208552ce1313e2faf5",
-      "title": "Pokémon Pokopia Updated To Version 3.0.1, Here Are The Full Patch Notes",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-1-here-are-the-full-patch-notes",
-      "summary": "Following a major update earlier this month.\nJust weeks after the major game update for Pokémon Pokopia , a new patch has now been released for the Switch 2 exclusive bumping the title up to Version 3.0.1.\nThis update isn't quite as exciting as the previous one, but it does include some handy fixes. Here's the full rundown courtesy of Nintendo's official support page:\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-23T01:25:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "f5a5e8724164315a108c",
       "title": "Story of Seasons: Grand Bazaar shipments and digital sales top one million www.gematsu.com/2026/12/stor...",
       "source": "Bluesky: Gematsu",
@@ -7561,18 +7627,6 @@
       "summary": "Total shipments and digital sales for Story of Seasons: Grand Bazaar have surpassed one million …\nSource",
       "published_utc": "2026-12-23T01:11:25+00:00",
       "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "e545d8c6bf4586d7c450",
-      "title": "The Legend Of Zelda Series Has Now Sold Over 163 Million Copies Globally",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
-      "summary": "That's a lot of rupees.\nNintendo has finally released a trailer for The Legend of Zelda live-action movie, and while it said not to expect any game-related updates, there is some news doing the rounds.\nIf you haven't already taken a look at Sony's official website for the new movie , there's a synopsis of the series and included in this is a reported update on the lifetime sales of the Zelda video games. Since starti",
-      "published_utc": "2026-12-23T00:55:00+00:00",
-      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7759,18 +7813,6 @@
         "replies": 1
       },
       "verification_ru": "🔎 Первоисточник: Game File (Stephen Totilo)"
-    },
-    {
-      "id": "6205e030c4484cb8f81f",
-      "title": "Game of the Year: Best PS5 Remake or Remaster of 2026",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-remake-or-remaster-of-2026",
-      "summary": "Not another one.\nAlongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 remake or remaster of 2026 .\nBronze Trophy: Dragon Quest 7 Reimagined\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-22T20:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "7b6199f375d80900e753",
@@ -8524,28 +8566,28 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 01:58:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 02:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"29ff005e80a13a1e3b4804f161f42370\"",
-      "last_modified": "Wed, 23 Dec 2026 01:20:47 GMT"
+      "etag": "\"1f300b77a7f06863e624ca0a58fb62bd\"",
+      "last_modified": "Wed, 23 Dec 2026 02:08:29 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"c13dbc69934af62ca08437ddc312753b\"",
-      "last_modified": "Tue, 22 Dec 2026 23:18:21 GMT"
+      "etag": "W/\"5ba17d9463337fdd600008a978c2a21b\"",
+      "last_modified": "Wed, 23 Dec 2026 02:01:31 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b2b41-aee\"",
-      "last_modified": "Wed, 23 Dec 2026 02:00:33 GMT"
+      "etag": "W/\"6b2b3248-aee\"",
+      "last_modified": "Wed, 23 Dec 2026 02:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 02:00:56 GMT"
+      "last_modified": "Wed, 23 Dec 2026 02:30:56 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8556,5 +8598,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T02:01:02.186101+00:00"
+  "updated_utc": "2026-12-23T02:31:18.605739+00:00"
 }
