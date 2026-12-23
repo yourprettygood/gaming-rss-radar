@@ -1,5 +1,11 @@
 {
   "seen": {
+    "e59200c55128f62e6f21": "2026-12-23T14:45:59+00:00",
+    "b6257c3b216e2dc58909": "2026-12-23T14:43:57.358000+00:00",
+    "8c3e574fd0e72a8289bb": "2026-12-23T14:33:31.563000+00:00",
+    "b36f1b5c5fcd7359dbfd": "2026-12-23T14:33:12+00:00",
+    "052e3b42153f05889711": "2026-12-23T14:30:00+00:00",
+    "03e68822a1a6b12077b1": "2026-12-23T14:30:00+00:00",
     "f727a9e858be98f3148d": "2026-12-23T14:15:31+00:00",
     "9ca197a2fe52aaa68110": "2026-12-23T14:12:29+00:00",
     "947b321fb5868afa0cf2": "2026-12-23T14:10:20+00:00",
@@ -29,6 +35,7 @@
     "aa6d8e2a185a298d838f": "2026-12-23T11:40:32+00:00",
     "c3cd5f037bf5a503720c": "2026-12-23T11:36:40+00:00",
     "7260d60673f89f962e59": "2026-12-23T11:05:24+00:00",
+    "33321132add71c53b732": "2026-12-23T11:00:14+00:00",
     "6ad9ede326d6a1475851": "2026-12-23T11:00:00+00:00",
     "2244c81b5466a79bf001": "2026-12-23T10:38:45+00:00",
     "c7abf5822eb91ad3582d": "2026-12-23T10:31:37+00:00",
@@ -51,6 +58,7 @@
     "9ba0047407ca0567f5dc": "2026-12-23T08:30:42+00:00",
     "9e7a8cd0423ac9b6da3c": "2026-12-23T07:45:12+00:00",
     "900f10e487d754b02f98": "2026-12-23T07:10:45+00:00",
+    "2b565ed52625cc5080d0": "2026-12-23T06:30:45+00:00",
     "b9aefd4d6f781aa04692": "2026-12-23T06:12:48.172000+00:00",
     "da01305c63ecf4fd1075": "2026-12-23T06:10:01.533000+00:00",
     "863069ca668b47281e01": "2026-12-23T06:09:53+00:00",
@@ -4739,62 +4747,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2",
-        "be",
-        "best",
-        "of",
-        "one",
-        "to"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-21T14:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "14",
-        "hp",
-        "hyperx",
-        "laptop",
-        "leaked",
-        "nvidia",
-        "of",
-        "omen",
-        "rtx",
-        "spark",
-        "transcend"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-21T15:00:09+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "chornobyl",
-        "community",
-        "heart",
-        "mods",
-        "of",
-        "spotlight"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-21T15:00:13+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "arrive",
-        "install",
-        "mods",
-        "on",
-        "ready",
-        "to",
-        "today"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-21T15:00:28+00:00"
-    },
-    {
-      "tokens": [
         "8bitdo",
         "abxy",
         "controller",
@@ -5512,24 +5464,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-22T09:06:49+00:00"
-    },
-    {
-      "tokens": [
-        "120",
-        "6",
-        "at",
-        "fps",
-        "gta",
-        "mod",
-        "on",
-        "pro",
-        "runs",
-        "thanks",
-        "to",
-        "up"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-21T14:40:04+00:00"
     },
     {
       "tokens": [
@@ -7523,9 +7457,152 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-23T13:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "delayed",
+        "serial",
+        "to",
+        "world"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-23T06:30:45+00:00"
+    },
+    {
+      "tokens": [
+        "beyond",
+        "campaign",
+        "crowdfunding",
+        "delayed",
+        "haruka",
+        "stars",
+        "to"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-23T11:00:14+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "answers",
+        "crossword",
+        "guide",
+        "persona",
+        "puzzles",
+        "royal",
+        "solved"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-23T14:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "find",
+        "girlfriends",
+        "guide",
+        "options",
+        "persona",
+        "romance",
+        "royal",
+        "them",
+        "to",
+        "where"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-23T14:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "1",
+        "4",
+        "black",
+        "mod",
+        "multiplayer",
+        "myth",
+        "released",
+        "version",
+        "wukong"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-23T14:33:12+00:00"
+    },
+    {
+      "tokens": [
+        "app",
+        "bug",
+        "causes",
+        "cpu",
+        "disk",
+        "excessive",
+        "high",
+        "nvidia",
+        "screenshot",
+        "usage",
+        "writes"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-23T14:45:59+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "e59200c55128f62e6f21",
+      "title": "NVIDIA App screenshot bug reportedly causes high CPU usage and excessive disk writes",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/nvidia-app-screenshot-bug-reportedly-causes-high-cpu-usage-and-excessive-disk-writes",
+      "summary": "Taking screenshots with NVIDIA Overlay may trigger unnecessary gallery rebuilds A Redditor has discovered a potential bug in the NVIDIA App that causes prolonged CPU usage and unnecessary disk writes...\nKeep on reading: NVIDIA App screenshot bug reportedly causes high CPU usage and excessive disk writes",
+      "published_utc": "2026-12-23T14:45:59+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "b6257c3b216e2dc58909",
+      "title": "Serial World delayed to 2027 www.gematsu.com/2026/12/seri...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5dsjijzes2k",
+      "summary": "Serial World delayed to 2027 www.gematsu.com/2026/12/seri...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-23T14:43:57.358000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "8c3e574fd0e72a8289bb",
+      "title": "HARUKA: Beyond the Stars delayed to 2027, crowdfunding campaign announced www.gematsu.com/2026/12/haru...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5drwtpizs2k",
+      "summary": "HARUKA: Beyond the Stars delayed to 2027, crowdfunding campaign announced www.gematsu.com/2026/12/haru...\n[Bluesky engagement: 3 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-23T14:33:31.563000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "b36f1b5c5fcd7359dbfd",
+      "title": "Black Myth: Wukong Multiplayer Mod Version 0.4.1 Released",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/black-myth-wukong-multiplayer-mod-version-0-4-1-released/",
+      "summary": "The modding team behind the multiplayer mod for Black Myth: Wukong has released a brand new version of it. This mod allows you to experience Black Myth: Wukong with your friends. So, let’s see what Version 0.4.1 brings to the table. WukongMP now has chat turned on by default. Server owners can still turn it … Continue reading Black Myth: Wukong Multiplayer Mod Version 0.4.1 Released →",
+      "published_utc": "2026-12-23T14:33:12+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "xqc-ai-cloning-indie-game-backlash",
       "title": "xQc в центре скандала: стример клонировал инди-игру с помощью ИИ в прямом эфире",
@@ -8497,18 +8574,6 @@
       "verification_ru": "✅ Подтверждено (Game Informer)"
     },
     {
-      "id": "7f356c181e0007411f16",
-      "title": "Star Citizen Alpha 5.0 Arrives With a Host of New Features",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/star-citizen-alpha-5-0-arrives-with-a-host-of-new-features/",
-      "summary": "Cloud Imperium Games has released Star Citizen 5.0. According to the team, this is a major update for the game as it adds a new planet, new tech, fresh missions, new ships, and the first vehicles that let players craft gear. So, let’s dive in. The biggest new feature of Alpha 5.0 is Nyx I. … Continue reading Star Citizen Alpha 5.0 Arrives With a Host of New Features →",
-      "published_utc": "2026-12-22T17:13:33+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "27b6ed1b74e7bdf688c6",
       "title": "Is 65W Enough for an RTX 5060? Lenovo LOQ 15 Gaming Test",
       "source": "YouTube: The Game Awards",
@@ -8548,43 +8613,6 @@
         "reposts": 4,
         "replies": 4
       }
-    },
-    {
-      "id": "zelda-live-action-movie-first-trailer",
-      "title": "Вышел первый трейлер игрового фильма по The Legend of Zelda!",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer",
-      "summary": "Nintendo, Sony Pictures Entertainment, Columbia Pictures и A2 Productions выпустили дебютный трейлер полнометражного фильма по The Legend of Zelda в ходе презентации Nintendo Direct 22 декабря 2026 года.",
-      "published_utc": "2026-12-22T14:31:39.700492+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Gematsu, IGN, Entertainment Weekly, UPI)"
-    },
-    {
-      "id": "doom-3-running-on-3d-printer",
-      "title": "Энтузиасты запустили DOOM 3 на 3D-принтере со скоростью 30 FPS",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/modders-get-doom-3-running-at-30-fps-on-a-3d-printer",
-      "summary": "Разработчики Дамиан Борковский и Павел Ярчак запустили DOOM 3 на материнской плате 3D-принтера Snapmaker U1 со средним показателем около 30 FPS. Проект использует кастомную прошивку Fluid U1 с аппаратным ускорением графического процессора Arm Mali-G52.",
-      "published_utc": "2026-12-22T14:31:39.700492+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "bungie-marathon-symbiosis-update-pve",
-      "title": "Обновление Symbiosis спасло Marathon и дало рекордный уровень счастья игроков",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
-      "summary": "Генеральный менеджер Marathon Джош Дин сообщил, что переход на PvE с патчем Symbiosis привел к «самым высоким показателям удовлетворенности в игре за всю историю». В марте выйдет крупное обновление Evolved и бесплатная версия Free Starter Edition.",
-      "published_utc": "2026-12-22T14:31:39.700492+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8600,28 +8628,28 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 14:28:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 14:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"e9d2958c8f76c5dba3cb3a5375012e52\"",
-      "last_modified": "Wed, 23 Dec 2026 13:26:51 GMT"
+      "etag": "\"f6f7a801039dba571e9fca6a1dce91f7\"",
+      "last_modified": "Wed, 23 Dec 2026 14:43:26 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"51aa4edb9a2ecd0c915156ebc78695c5\"",
       "last_modified": "Wed, 23 Dec 2026 14:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"ca38010ab4d3a20376a323b485d638ed\""
+      "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2bdb09-acd\"",
-      "last_modified": "Wed, 23 Dec 2026 14:30:33 GMT"
+      "etag": "W/\"6b2be210-acd\"",
+      "last_modified": "Wed, 23 Dec 2026 15:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 14:10:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 14:30:10 GMT"
+      "last_modified": "Wed, 23 Dec 2026 14:58:43 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"15c2395df221c937a6d678e96e37ad3d\"",
@@ -8632,5 +8660,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T14:31:00.256728+00:00"
+  "updated_utc": "2026-12-23T15:01:16.547855+00:00"
 }
