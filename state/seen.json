@@ -1,5 +1,7 @@
 {
   "seen": {
+    "7827741815d513e784b4": "2026-12-23T12:21:00+00:00",
+    "530e1c7fe684da9b3cb2": "2026-12-23T12:10:31+00:00",
     "e6300e3da490f8adff95": "2026-12-23T12:00:00+00:00",
     "aa6d8e2a185a298d838f": "2026-12-23T11:40:32+00:00",
     "c3cd5f037bf5a503720c": "2026-12-23T11:36:40+00:00",
@@ -4211,14 +4213,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "like-a-dragon-boss-apology-grown-men-controversy",
-      "summary": "Like a Dragon boss apologizes for female fan comments",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-20T12:01:27.833574+00:00",
-      "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
-      "tier": "HOT"
-    },
-    {
       "topic": "dlss-5-web-browser-nvidia-endorsement",
       "summary": "Developer runs DLSS 5 in custom web browser with NVIDIA endorsement",
       "source": "VideoCardz",
@@ -4681,6 +4675,14 @@
       "sent_utc": "2026-12-23T12:01:23.269017+00:00",
       "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
       "tier": "HOT"
+    },
+    {
+      "topic": "ftc-sues-roblox-child-safety-lawsuit",
+      "summary": "FTC and US states sue Roblox over child safety",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-23T12:31:32.590683+00:00",
+      "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4692,53 +4694,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "007",
-        "be",
-        "bond",
-        "films",
-        "ioi",
-        "light",
-        "linked",
-        "pattinson",
-        "robert",
-        "to",
-        "won"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-21T12:01:50+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "academy",
-        "engine",
-        "fan",
-        "jedi",
-        "knight",
-        "of",
-        "released",
-        "star",
-        "unreal",
-        "version",
-        "wars"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-21T12:17:01+00:00"
-    },
-    {
-      "tokens": [
-        "asus",
-        "ces",
-        "laptops",
-        "rog",
-        "teases",
-        "zephyrus"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-21T12:27:04+00:00"
-    },
     {
       "tokens": [
         "50",
@@ -7548,9 +7503,40 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-23T11:40:32+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "children",
+        "commission",
+        "federal",
+        "of",
+        "online",
+        "predation",
+        "putting",
+        "risk",
+        "roblox",
+        "sexual",
+        "sues"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-23T12:21:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ftc-sues-roblox-child-safety-lawsuit",
+      "title": "ФТК США и два штата подали в суд на Roblox из-за хищников",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
+      "summary": "Федеральная торговая комиссия США вместе с властями штатов Юта и Пенсильвания подала в суд на Roblox Corporation и гендиректора Дэвида Башуки. В иск вошли обвинения в утаивании рисков для детей, обмане с родительским контролем ради прибыли и нарушении приватности несовершеннолетних.",
+      "published_utc": "2026-12-23T12:31:32.590683+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Eurogamer, Reuters, Silicon Republic)"
+    },
     {
       "id": "ps5-jailbreak-firmware-14-23-14-42-support",
       "title": "Взлом PS5 дошел до прошивки 14.23, а разработчики анонсируют патч CLANKER",
@@ -8572,34 +8558,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (VGC, Polygon, IGN)"
-    },
-    {
-      "id": "ca9a18f2321703b58d48",
-      "title": "🚨 UPCOMING RELEASE 🚨",
-      "source": "Bluesky: billbil-kun",
-      "url": "https://bsky.app/profile/billbil-kun.bsky.social/post/3n5azvrbjuc2l",
-      "summary": "🚨 UPCOMING RELEASE 🚨\n\nInsta360 Ace Pro 3\nAlready out in China, the global launch is taking shape 👀\n\nHere’s a first look at what to expect:\n📅 Launch date\n💰 Pricing in EUR & USD\n📦 Bundles & contents\n🎨 Colors\n\n🔽\n🔗 www.dealabs.com/magazine/ins...\n[Link]: Insta360 Ace Pro 3 : voici un aperçu de ses prix en Europe et aux États-Unis, et sa date de sortie — Insta360 Ace Pro 3 : prix en Europe et aux États-Unis, date de lance",
-      "published_utc": "2026-12-22T12:18:06.173000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "playstation-germany-christmas-disc-controversy",
-      "title": "Sony подняли на смех за ностальгию по дискам на фоне их отмены",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
-      "summary": "Аккаунт PlayStation Germany удалил праздничный пост с вопросом об играх под ёлкой после шквала критики. Игроки и аккаунт сохранения игр «Does it play?» обвинили Sony в лицемерии на фоне решения свернуть производство физических дисков к январю 2028 года. Ответное сообщение собрало более 202 тысяч лайков и 13 тысяч репостов.",
-      "published_utc": "2026-12-22T12:01:45.471615+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8615,28 +8573,28 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 11:58:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 12:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"9e192d48f088fa7a724bd06cba2840c8\"",
       "last_modified": "Wed, 23 Dec 2026 06:09:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"9ca75b13a7249337df416855eb129752\"",
-      "last_modified": "Wed, 23 Dec 2026 12:00:00 GMT"
+      "etag": "W/\"0727710e01494790843e8e7e909ac806\"",
+      "last_modified": "Wed, 23 Dec 2026 12:10:33 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"ca38010ab4d3a20376a323b485d638ed\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2bb7e1-acc\"",
-      "last_modified": "Wed, 23 Dec 2026 12:00:33 GMT"
+      "etag": "W/\"6b2bbee8-acd\"",
+      "last_modified": "Wed, 23 Dec 2026 12:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Wed, 23 Dec 2026 11:36:40 GMT"
+      "last_modified": "Wed, 23 Dec 2026 12:21:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 11:57:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 12:31:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"15c2395df221c937a6d678e96e37ad3d\"",
@@ -8647,5 +8605,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T12:01:23.692247+00:00"
+  "updated_utc": "2026-12-23T12:31:33.182295+00:00"
 }
