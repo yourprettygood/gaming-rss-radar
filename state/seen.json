@@ -1,5 +1,8 @@
 {
   "seen": {
+    "52c28dc9d3f454efc404": "2026-12-23T16:52:17+00:00",
+    "882776b3071b3a1d1dad": "2026-12-23T16:45:00+00:00",
+    "72947993ca728d09f015": "2026-12-23T16:36:55+00:00",
     "e6d5c69fb7139f408e2f": "2026-12-23T16:00:00+00:00",
     "b314dddf1cbe041a718e": "2026-12-23T16:00:00+00:00",
     "84c62138563b09f1433b": "2026-12-23T16:00:00+00:00",
@@ -4258,14 +4261,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "dlss-5-web-browser-nvidia-endorsement",
-      "summary": "Developer runs DLSS 5 in custom web browser with NVIDIA endorsement",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-20T16:32:09.107856+00:00",
-      "url": "https://videocardz.com/newz/someone-figured-out-how-to-run-dlss-5-in-a-web-browser-earns-endorsement-from-nvidias-dlss-research-director",
-      "tier": "HOT"
-    },
-    {
       "topic": "asus-ces-2027-oled-monitor-lineup-leaks-4k-360hz-qhd-750hz",
       "summary": "ASUS CES 2027 OLED monitor lineup leaks with 4K 360Hz and QHD 750Hz",
       "source": "VideoCardz",
@@ -4757,74 +4752,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "ai",
-        "ban",
-        "ceo",
-        "defends",
-        "epic",
-        "fortnite",
-        "friendly",
-        "training"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-21T16:38:27+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "card",
-        "graphics",
-        "nvidia",
-        "old",
-        "relaunching",
-        "year"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-21T16:42:38+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "5",
-        "available",
-        "browser",
-        "mod",
-        "on",
-        "stalker"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-21T16:59:09+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "6x",
-        "amd",
-        "based",
-        "before",
-        "brings",
-        "calls",
-        "does",
-        "frame",
-        "fsr",
-        "generation",
-        "generations"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-21T17:00:09+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "doomsday",
-        "fortnite",
-        "reload"
-      ],
-      "source": "YouTube: Nintendo America",
-      "first_seen_utc": "2026-12-21T17:00:14+00:00"
-    },
-    {
-      "tokens": [
         "legendary",
         "lpl",
         "ming",
@@ -5193,18 +5120,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-21T23:39:09+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "5",
-        "avatar",
-        "fighting",
-        "legends",
-        "patch"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-21T17:00:32+00:00"
     },
     {
       "tokens": [
@@ -7552,9 +7467,80 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-23T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "270k",
+        "4",
+        "4950k",
+        "5",
+        "7",
+        "9",
+        "at",
+        "blows",
+        "core",
+        "geekbench",
+        "ghz",
+        "in"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-23T16:36:55+00:00"
+    },
+    {
+      "tokens": [
+        "hollow",
+        "is",
+        "knight",
+        "latest",
+        "live",
+        "notes",
+        "patch",
+        "silksong",
+        "update"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-23T16:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "god",
+        "in",
+        "leave",
+        "lpl",
+        "my",
+        "ninjas",
+        "oh",
+        "pyjamas"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-23T16:52:17+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "52c28dc9d3f454efc404",
+      "title": "Ninjas in Pyjamas and Oh My God Leave the LPL",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/ninjas-in-pyjamas-and-oh-my-god-leave-lpl/",
+      "summary": "Ninjas in Pyjamas have dropped out of LoL esports once again as have long-running LPL team OMG after a 14-year run in the League",
+      "published_utc": "2026-12-23T16:52:17+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "72947993ca728d09f015",
+      "title": "Intel Core Ultra 9 4950K at 5.4 GHz trades blows with Core Ultra 7 270K Plus in Geekbench leak",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/intel-core-ultra-9-4950k-at-5-4-ghz-trades-blows-with-core-ultra-7-270k-plus-in-geekbench-leak",
+      "summary": "Intel Core Ultra 9 4950K with 28 cores and 36MB cache surfaces in Geekbench 6 Following our coverage of the Intel Core Ultra 9 4950K performance in Geekbench 4 and...\nKeep on reading: Intel Core Ultra 9 4950K at 5.4 GHz trades blows with Core Ultra 7 270K Plus in Geekbench leak",
+      "published_utc": "2026-12-23T16:36:55+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "b314dddf1cbe041a718e",
       "title": "Top 10 Highest-Rated Video Games of 2026",
@@ -8577,18 +8563,6 @@
       "engagement": {}
     },
     {
-      "id": "e801f7013687466d8a22",
-      "title": "Sony explores “negative latency” controller technology using AI and magnetic sensors to predict user input",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/sony-explores-negative-latency-controller-technology-using-ai-and-magnetic-sensors-to-predict-user-input",
-      "summary": "Sony patent describes AI-powered controller buttons that register inputs before they are fully pressed Sony wants to predict button presses to reduce gaming latency. Sony Interactive Entertainment has published a...\nKeep on reading: Sony explores “negative latency” controller technology using AI and magnetic sensors to predict user input",
-      "published_utc": "2026-12-22T17:47:09+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "castlevania-artist-ayami-kojima-koji-igarashi-bloodstained",
       "title": "Легендарный дуэт воссоединяется: Аями Кодзима рисует для Bloodstained: The Scarlet Engagement",
       "source": "Bluesky: Wario64",
@@ -8604,18 +8578,6 @@
         "replies": 5
       },
       "verification_ru": "✅ Подтверждено (Game Informer)"
-    },
-    {
-      "id": "27b6ed1b74e7bdf688c6",
-      "title": "Is 65W Enough for an RTX 5060? Lenovo LOQ 15 Gaming Test",
-      "source": "YouTube: The Game Awards",
-      "url": "https://www.youtube.com/watch?v=fd4WQv9vOuI",
-      "summary": "Lenovo capped the RTX 5060 at 65W in this budget gaming laptop, so I tested five games at 1080p on the 2026 Lenovo LOQ 15 with frame generation turned off. Resident Evil Requiem surprised me. It stayed close to the 120 FPS cap on High without DLSS.\nMy LOQ Essential 15IRX11 pairs an Intel Core i7-13650HX with the 8GB RTX 5060 Laptop GPU. It came with 16GB of DDR5, a 512GB SSD and a 15.6-inch 144Hz IPS display. I also ",
-      "published_utc": "2026-12-22T17:01:20+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8631,28 +8593,28 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 16:28:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 16:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"f6f7a801039dba571e9fca6a1dce91f7\"",
       "last_modified": "Wed, 23 Dec 2026 14:43:26 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"596b02a8dd5cd899ff5f9bb5b912ca81\"",
-      "last_modified": "Wed, 23 Dec 2026 16:01:13 GMT"
+      "etag": "W/\"be141304e20e01acea6ea8875d28eda0\"",
+      "last_modified": "Wed, 23 Dec 2026 16:52:19 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2bf728-acd\"",
-      "last_modified": "Wed, 23 Dec 2026 16:30:32 GMT"
+      "etag": "W/\"6b2bfe30-acd\"",
+      "last_modified": "Wed, 23 Dec 2026 17:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 14:10:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 16:26:46 GMT"
+      "last_modified": "Wed, 23 Dec 2026 16:57:25 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"15c2395df221c937a6d678e96e37ad3d\"",
@@ -8663,5 +8625,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T16:31:41.061356+00:00"
+  "updated_utc": "2026-12-23T17:01:28.956037+00:00"
 }
