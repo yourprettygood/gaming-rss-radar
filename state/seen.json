@@ -4593,24 +4593,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2",
-        "4k",
-        "an",
-        "finally",
-        "fps",
-        "keyboard",
-        "killzone",
-        "mouse",
-        "optimized",
-        "port",
-        "support",
-        "uncapped"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-20T23:57:34+00:00"
-    },
-    {
-      "tokens": [
         "30th",
         "anniversary",
         "begins",
@@ -8364,19 +8346,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Circana, VGC, ScreenRant, Inven Global)"
-    },
-    {
-      "id": "star-wars-kotor-remake-rewritten-from-scratch",
-      "title": "Сценарий ремейка Star Wars: KOTOR переписали с нуля из-за озвучки",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/star-wars-kotor-remake-rewritten/",
-      "summary": "Разработчики из Saber Interactive полностью переписали сценарий ремейка Star Wars: Knights of the Old Republic из-за внедрения полностью озвученных главных героев, кинематографичных диалогов и новой системы повествования. Главные роли озвучивают Бен Старр и Алекс Уилтон Риган. По словам директора Уроша Баньешевича, сюжет не пойдет в неожиданном или чуждом для фанатов направлении — персонажи останутся прежними, но час",
-      "published_utc": "2026-12-22T00:01:18.192188+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Insider Gaming: KotOR remake script rewritten from scratch for voiced protagonist by Saber Interactive."
     }
   ],
   "feed_cache": {
@@ -8392,7 +8361,7 @@
       "last_modified": "Tue, 22 Dec 2026 20:16:55 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 22 Dec 2026 23:28:00 GMT"
+      "last_modified": "Tue, 22 Dec 2026 23:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"628af4f85b7a955482091400855edbcc\"",
@@ -8406,14 +8375,14 @@
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b0818-aee\"",
-      "last_modified": "Tue, 22 Dec 2026 23:30:32 GMT"
+      "etag": "W/\"6b2b0f21-aee\"",
+      "last_modified": "Wed, 23 Dec 2026 00:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 22 Dec 2026 23:29:29 GMT"
+      "last_modified": "Wed, 23 Dec 2026 00:00:20 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8424,5 +8393,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-22T23:31:12.035528+00:00"
+  "updated_utc": "2026-12-23T00:01:30.225043+00:00"
 }
