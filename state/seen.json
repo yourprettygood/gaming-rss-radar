@@ -1,5 +1,6 @@
 {
   "seen": {
+    "c6a8067b1a5eb36efe2b": "2026-12-23T05:30:00+00:00",
     "433bbed50a394cb2143c": "2026-12-23T05:19:30.452000+00:00",
     "13e63a162f24487e21e6": "2026-12-23T05:19:19+00:00",
     "aae88632c73938c0ca3b": "2026-12-23T05:12:57.376000+00:00",
@@ -4635,24 +4636,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "3",
-        "capcom",
-        "celebrate",
-        "discounts",
-        "five",
-        "hunter",
-        "million",
-        "monster",
-        "off",
-        "sales",
-        "spin",
-        "stories"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-21T05:45:00+00:00"
-    },
-    {
-      "tokens": [
         "cast",
         "chill"
       ],
@@ -7564,6 +7547,21 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-23T05:19:30.452000+00:00"
+    },
+    {
+      "tokens": [
+        "arriving",
+        "dlc",
+        "free",
+        "hollow",
+        "in",
+        "knight",
+        "silksong",
+        "steelslayer",
+        "teased"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-23T05:30:00+00:00"
     }
   ],
   "brief_pool": [
@@ -8620,7 +8618,7 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 05:30:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 05:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1ed7f9ea1f52f79831633a15da8813c6\"",
@@ -8634,14 +8632,14 @@
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b5c78-aee\"",
-      "last_modified": "Wed, 23 Dec 2026 05:30:32 GMT"
+      "etag": "W/\"6b2b6380-aef\"",
+      "last_modified": "Wed, 23 Dec 2026 06:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 05:27:15 GMT"
+      "last_modified": "Wed, 23 Dec 2026 05:56:17 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8652,5 +8650,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T05:31:11.731576+00:00"
+  "updated_utc": "2026-12-23T06:01:08.335160+00:00"
 }
