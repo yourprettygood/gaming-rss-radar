@@ -1,9 +1,13 @@
 {
   "seen": {
+    "109ec8a9fb1bddc6056c": "2026-12-23T20:58:52.019000+00:00",
+    "4c68f18be869a0d3ca54": "2026-12-23T20:58:00+00:00",
+    "39b08f30d45de3e433c9": "2026-12-23T20:38:55+00:00",
     "c7ff0b30c1bca2d5605f": "2026-12-23T20:22:00+00:00",
     "df7c8768df1dc79a1b14": "2026-12-23T20:00:00+00:00",
     "e9f41169b8750fce82de": "2026-12-23T20:00:00+00:00",
     "9716650c9a7e3c1b3200": "2026-12-23T18:55:31.257000+00:00",
+    "100dc7cef9589ef7cce1": "2026-12-23T18:53:00+00:00",
     "369a270b7ba15d8c7bde": "2026-12-23T18:34:07+00:00",
     "bb7c695b71d0fc6a3710": "2026-12-23T18:25:30+00:00",
     "594cfca319f9e38eaeb7": "2026-12-23T18:09:30+00:00",
@@ -4736,6 +4740,14 @@
       "sent_utc": "2026-12-23T14:28:39.778022+00:00",
       "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
       "tier": "RED"
+    },
+    {
+      "topic": "travis-scott-gta-6-music-video-manni-perez",
+      "summary": "Travis Scott releases live-action GTA 6 music video",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-23T21:01:15.520584+00:00",
+      "url": "https://rockstarintel.com/travis-scott-releases-live-action-gta-vi-music-video-starring-lucia-actress-manni-l-perez/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4747,19 +4759,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "development",
-        "effect",
-        "footage",
-        "mass",
-        "online",
-        "surfaces",
-        "universe"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-21T20:41:12+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -7453,9 +7452,92 @@
       ],
       "source": "Steam News",
       "first_seen_utc": "2026-12-23T20:22:00+00:00"
+    },
+    {
+      "tokens": [
+        "action",
+        "actress",
+        "gta",
+        "live",
+        "lucia",
+        "manni",
+        "music",
+        "perez",
+        "scott",
+        "starring",
+        "travis",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-23T20:38:55+00:00"
+    },
+    {
+      "tokens": [
+        "7",
+        "chadley",
+        "choose",
+        "fantasy",
+        "final",
+        "finally",
+        "frequently",
+        "guidance",
+        "how",
+        "is",
+        "letting",
+        "of"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-23T20:58:00+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "at",
+        "by",
+        "company",
+        "day",
+        "email",
+        "getting",
+        "go",
+        "hacked",
+        "important",
+        "moment",
+        "not"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-23T20:58:52.019000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "travis-scott-gta-6-music-video-manni-perez",
+      "title": "Трэвис Скотт выпустил клип с актрисой Люсии из GTA 6 в главной роли",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/travis-scott-releases-live-action-gta-vi-music-video-starring-lucia-actress-manni-l-perez/",
+      "summary": "Рэпер Трэвис Скотт выпустил клип на трек «Burn This Shit Down» в стиле GTA 6, снятый в Майами режиссёром Габриэлем Мозесом. В видео актриса Мэнни Л. Перес вживую исполнила роль Люсии, повторив свои образы из игры, включая побег из горящего дома и ограбление магазинов в паре со Скоттом.",
+      "published_utc": "2026-12-23T21:01:15.520584+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (IGN, BBC, NME)"
+    },
+    {
+      "id": "109ec8a9fb1bddc6056c",
+      "title": "not a day seems to go by at the moment without getting an “Important Update” email from a company that has been hacked 🫠",
+      "source": "Bluesky: Tom Warren",
+      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n5ehhv3tds2r",
+      "summary": "not a day seems to go by at the moment without getting an “Important Update” email from a company that has been hacked 🫠\n[Bluesky engagement: 5 likes, 0 reposts, 1 replies]",
+      "published_utc": "2026-12-23T20:58:52.019000+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 5,
+        "reposts": 0,
+        "replies": 1
+      }
+    },
     {
       "id": "c7ff0b30c1bca2d5605f",
       "title": "Team Fortress 2 Update Released",
@@ -8484,36 +8566,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Подтверждено генеральным директором Saber Interactive Мэттом Карчем"
-    },
-    {
-      "id": "steamos-310-geforce-rtx-4060-support",
-      "title": "SteamOS 3.10 запустил игры на видеокарте GeForce RTX 4060 без сторонних драйверов",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/steamos-3-10-now-runs-games-on-geforce-rtx-4060-without-additional-drivers",
-      "summary": "Энтузиаст с Reddit запустил SteamOS 3.10 Preview на системе с GeForce RTX 4060, используя встроенные драйверы Nouveau и Mesa NVK Vulkan. В игре THE FINALS видеокарта выдала 140–160 FPS (против 150–175 FPS на официальных драйверах NVIDIA), а общая производительность составила 70–90% от стандартных драйверов Linux. Также зафиксирована работа экспериментального DLSS в Cities: Skylines II, но возникли проблемы со сном и ",
-      "published_utc": "2026-12-22T20:37:11.317352+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: VideoCardz"
-    },
-    {
-      "id": "saber-ceo-kotor-remake-interview-gamefile",
-      "title": "Глава Saber о ремейке KOTOR: «Хотел бы выпустить его завтра»",
-      "source": "Bluesky: Stephen Totilo",
-      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n5btttoqyk2k",
-      "summary": "CEO Saber Мэтт Карч заявил, что ремейк KOTOR — самый дорогой проект в истории студии. Разработка была перенесена из Aspyr в Mad Head Studios (ныне Saber Serbia), а после утечки трейлера перед The Game Awards Джефф Кигли потребовал оплату за показ ролика, который изначально должен был быть бесплатным.",
-      "published_utc": "2026-12-22T20:31:21.365023+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 15,
-        "reposts": 3,
-        "replies": 1
-      },
-      "verification_ru": "🔎 Первоисточник: Game File (Stephen Totilo)"
     }
   ],
   "feed_cache": {
@@ -8529,7 +8581,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 20:26:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"f5068bf9c019e78f7d442b32be004a75\"",
@@ -8543,23 +8595,23 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c2f68-acf\"",
-      "last_modified": "Wed, 23 Dec 2026 20:30:32 GMT"
+      "etag": "W/\"6b2c3670-ad0\"",
+      "last_modified": "Wed, 23 Dec 2026 21:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Wed, 23 Dec 2026 18:53:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 20:31:07 GMT"
+      "last_modified": "Wed, 23 Dec 2026 20:56:24 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"15c2395df221c937a6d678e96e37ad3d\"",
-      "last_modified": "Wed, 23 Dec 2026 10:31:58 GMT"
+      "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
+      "last_modified": "Wed, 23 Dec 2026 20:38:58 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-23T20:31:11.958737+00:00"
+  "updated_utc": "2026-12-23T21:01:15.889596+00:00"
 }
