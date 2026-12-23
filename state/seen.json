@@ -1,5 +1,14 @@
 {
   "seen": {
+    "c2b73e47d75c7efd240d": "2026-12-23T13:30:04.816000+00:00",
+    "780459e1a5448f1961f7": "2026-12-23T13:28:44+00:00",
+    "e8392c08abfdeab84387": "2026-12-23T13:26:00.868000+00:00",
+    "12d2e4324d5efd916731": "2026-12-23T13:25:49.557000+00:00",
+    "636e5a49bd0b939e4a58": "2026-12-23T13:15:07+00:00",
+    "3f394988994475e676a8": "2026-12-23T13:11:19.599000+00:00",
+    "fcf30bf1033ad573ebd5": "2026-12-23T13:00:36+00:00",
+    "ed74cf638031cd7b3824": "2026-12-23T13:00:00+00:00",
+    "8dd8abf60c33f726de3a": "2026-12-23T13:00:00+00:00",
     "8e74258c46aa8076c6dd": "2026-12-23T12:48:46.371000+00:00",
     "82941e1f08df444d1ce0": "2026-12-23T12:48:25.340000+00:00",
     "1890d89a9a7c5e7baad9": "2026-12-23T12:43:22+00:00",
@@ -15,7 +24,9 @@
     "c7abf5822eb91ad3582d": "2026-12-23T10:31:37+00:00",
     "b8dc06ab4b9e7187fa0c": "2026-12-23T10:30:00+00:00",
     "3a0f030148f9f7e7cb90": "2026-12-23T10:24:17+00:00",
+    "5155c290701944045547": "2026-12-23T10:20:25+00:00",
     "ea1ebcde070b97715e6c": "2026-12-23T10:16:00+00:00",
+    "d75f12912bf13058c48d": "2026-12-23T10:15:00+00:00",
     "3698b9bbdb7b56b06d3e": "2026-12-23T10:05:10+00:00",
     "16433c6db9afe616e335": "2026-12-23T09:57:51+00:00",
     "a8cc711e8a30c053b985": "2026-12-23T09:57:10+00:00",
@@ -4689,6 +4700,14 @@
       "sent_utc": "2026-12-23T12:31:32.590683+00:00",
       "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
       "tier": "RED"
+    },
+    {
+      "topic": "saber-ceo-kotor-remake-status-update",
+      "summary": "Saber CEO discusses KOTOR remake and Turok: Origins status",
+      "source": "Bluesky: Stephen Totilo",
+      "sent_utc": "2026-12-23T13:31:37.416891+00:00",
+      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n5doffcwl22l",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4700,97 +4719,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "babybay",
-        "signing",
-        "weibo"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-21T13:01:48+00:00"
-    },
-    {
-      "tokens": [
-        "actor",
-        "aliens",
-        "bishop",
-        "died",
-        "effect",
-        "famed",
-        "henriksen",
-        "in",
-        "lance",
-        "mass",
-        "starred",
-        "who"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-21T13:04:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "auto",
-        "grand",
-        "is",
-        "of",
-        "theft",
-        "vgc",
-        "why",
-        "year"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-21T13:15:23+00:00"
-    },
-    {
-      "tokens": [
-        "5070",
-        "940",
-        "at",
-        "doctor",
-        "doom",
-        "geforce",
-        "goes",
-        "in",
-        "msi",
-        "on",
-        "rtx",
-        "sale"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-21T13:18:12+00:00"
-    },
-    {
-      "tokens": [
-        "apologises",
-        "boss",
-        "comments",
-        "continue",
-        "controversial",
-        "grown",
-        "ll",
-        "make",
-        "men",
-        "resonate",
-        "to",
-        "we"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-21T13:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "6",
-        "charts",
-        "dominating",
-        "in",
-        "top",
-        "uk"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-21T13:30:00+00:00"
-    },
     {
       "tokens": [
         "63",
@@ -7364,24 +7292,6 @@
     },
     {
       "tokens": [
-        "as",
-        "buyers",
-        "dismissal",
-        "doesn",
-        "it",
-        "judge",
-        "lawsuit",
-        "of",
-        "refunds",
-        "rules",
-        "share",
-        "sony"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-21T13:07:05+00:00"
-    },
-    {
-      "tokens": [
         "city",
         "gta",
         "how",
@@ -7528,9 +7438,169 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-23T12:43:22+00:00"
+    },
+    {
+      "tokens": [
+        "date",
+        "delayed",
+        "eleven",
+        "inazuma",
+        "re",
+        "to",
+        "unannounced"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-23T10:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "cross",
+        "holy",
+        "horror",
+        "mansion",
+        "media",
+        "postponed",
+        "presentation",
+        "to"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-23T10:20:25+00:00"
+    },
+    {
+      "tokens": [
+        "20",
+        "best",
+        "christmas",
+        "different",
+        "ever",
+        "need",
+        "opinion",
+        "years",
+        "zelda"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-23T13:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "afterzero",
+        "drive",
+        "grizzly",
+        "last",
+        "old",
+        "screenshots"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-23T13:00:36+00:00"
+    },
+    {
+      "tokens": [
+        "ceo",
+        "company",
+        "he",
+        "his",
+        "in",
+        "karch",
+        "matt",
+        "mentioned",
+        "of",
+        "origins",
+        "piece",
+        "regarding"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-23T13:30:04.816000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "saber-ceo-kotor-remake-status-update",
+      "title": "Глава Saber Interactive о судьбе ремейка KOTOR и Turok: Origins",
+      "source": "Bluesky: Stephen Totilo",
+      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n5doffcwl22l",
+      "summary": "Мэтт Карч подтвердил, что работа над ремейком Star Wars: Knights of the Old Republic продолжается, несмотря на смену студии и изменение роли PlayStation. Относительно Turok: Origins CEO заявил, что не ждет от игры мирового успеха, но считает проект «действительно хорошим» и хотел бы выпустить его как можно скорее.",
+      "published_utc": "2026-12-23T13:31:37.416891+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "e8392c08abfdeab84387",
+      "title": "Holy Horror Mansion Cross-Media Presentation postponed to 2027 www.gematsu.com/2026/12/holy...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5do64o4722k",
+      "summary": "Holy Horror Mansion Cross-Media Presentation postponed to 2027 www.gematsu.com/2026/12/holy...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-23T13:26:00.868000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "12d2e4324d5efd916731",
+      "title": "Inazuma Eleven RE delayed to unannounced date www.gematsu.com/2026/12/inaz...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5do5ruxbk2k",
+      "summary": "Inazuma Eleven RE delayed to unannounced date www.gematsu.com/2026/12/inaz...\n[Bluesky engagement: 2 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-23T13:25:49.557000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "636e5a49bd0b939e4a58",
+      "title": "Afterzero - The Last Drive Gameplay Trailer | PS5 Games",
+      "source": "YouTube: PlayStation",
+      "url": "https://www.youtube.com/watch?v=YnWsbMe7byw",
+      "summary": "Drive and survive through a frozen post-industrial wasteland. Gear up your vehicle with different tools to tackle hostile threats, while scavenging for resources.\nBe careful who you talk to...\n#ps5 #ps5games",
+      "published_utc": "2026-12-23T13:15:07+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "3f394988994475e676a8",
+      "title": "AfterZero: The Last Drive 'Old Grizzly' gameplay trailer, screenshots www.gematsu.com/2026/12/afte...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5dndua6q22k",
+      "summary": "AfterZero: The Last Drive 'Old Grizzly' gameplay trailer, screenshots www.gematsu.com/2026/12/afte...\n[Bluesky engagement: 2 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-23T13:11:19.599000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "fcf30bf1033ad573ebd5",
+      "title": "AfterZero: The Last Drive ‘Old Grizzly’ gameplay trailer, screenshots",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/afterzero-the-last-drive-old-grizzly-gameplay-trailer-screenshots",
+      "summary": "3DClouds has released a new gameplay trailer and screenshots for story-driven single-player driving survival adventure …\nSource",
+      "published_utc": "2026-12-23T13:00:36+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "8e74258c46aa8076c6dd",
       "title": "Console Archives Raiden DX launches December 24 www.gematsu.com/2026/12/cons...",
@@ -7628,6 +7698,30 @@
       "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
       "summary": "A new GTA Online Weekly Update has gone live and it’s Christmas! Seasonal-themed content spreads across Los Santos and Blain County! Rockstar have rotated some content but there is a bunch of stuff the same from the previous week. Check out everything happening in this GTA Online during this Event Week which will run from December 23rd through 29th.\nSeasonal Changes And Modes\nSnow has covered Southern San Andreas plu",
       "published_utc": "2026-12-23T10:24:17+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "5155c290701944045547",
+      "title": "Holy Horror Mansion Cross-Media Presentation postponed to 2027",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/holy-horror-mansion-cross-media-presentation-postponed-to-2027",
+      "summary": "LEVEL-5 has postponed its Holy Horror Mansion Cross-Media Presentation, originally scheduled for 2026, to 2027.\nSource",
+      "published_utc": "2026-12-23T10:20:25+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "d75f12912bf13058c48d",
+      "title": "Inazuma Eleven RE delayed to unannounced date",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date",
+      "summary": "LEVEL-5 has delayed character collection and football simulation RPG remake Inazuma Eleven RE from its …\nSource",
+      "published_utc": "2026-12-23T10:15:00+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -8357,54 +8451,6 @@
       "engagement": {}
     },
     {
-      "id": "462c39a412ed317e8f24",
-      "title": "Dying Light: The Beast Was ‘300% Different’ From The Original DLC Plan",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/dying-light-the-beast-different-original-vision/",
-      "summary": "Techland has revealed the secrets behind Dying Light: The Beast's origin, including how it was something much different to start with.",
-      "published_utc": "2026-12-22T16:48:23+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "f9d28c1109f860dbb660",
-      "title": "ASRock launches two B760 motherboards with DDR4 and PCIe 5.0 support",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/asrock-launches-two-b760-motherboards-with-ddr4-and-pcie-5-0-support",
-      "summary": "ASRock continues to release LGA1700 motherboards in 2026 ASRock has started selling two Intel B760 motherboards that combine DDR4 memory support with PCI Express 5.0 graphics connectivity. The B760 Pro...\nKeep on reading: ASRock launches two B760 motherboards with DDR4 and PCIe 5.0 support",
-      "published_utc": "2026-12-22T16:12:26+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "1220e455b88e4ffb1c35",
-      "title": "10 PlayStation PS Plus Classics added in 2026 worth revisiting",
-      "source": "PlayStation Blog",
-      "url": "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/",
-      "summary": "The PlayStation Plus Classics Catalog is brimming with big names, hidden gems, and timeless classics – and 2026’s inclusions have only added to that growing number. As we shuffle towards the end of the year, it’s the perfect time to highlight some of the timeless games available to PlayStation Plus Premium members that you might have missed or should revisit. Read on to ensure there’s never a dull moment during your ",
-      "published_utc": "2026-12-22T16:00:12+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "ba8b7ae0648513e3f9d0",
-      "title": "Staehr to Depart Astralis After PGL Bucharest 2027",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/staehr-to-depart-astralis-after-pgl-bucharest-2027/",
-      "summary": "Astralis has announced the departure of Victor 'Staehr' Staehr from its Counter-Strike roster, but not before PGL Bucharest 2027.",
-      "published_utc": "2026-12-22T15:58:09+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "digital-foundry-best-game-graphics-2026",
       "title": "Digital Foundry назвала игры с лучшей графикой за 2026 год",
       "source": "YouTube: Digital Foundry",
@@ -8432,18 +8478,6 @@
         "reposts": 4,
         "replies": 4
       }
-    },
-    {
-      "id": "6d665c7541027bb6bfd7",
-      "title": "LG gram Pro 2027 features a 990g chassis, 16-inch OLED and Intel Panther Lake",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/lg-gram-pro-2027-features-a-990g-chassis-16-inch-oled-and-intel-panther-lake",
-      "summary": "LG's 16-inch OLED laptop now weighs less than 1 kg LG has announced its 2027 gram Pro laptop series ahead of CES 2027. The new 16-inch gram Pro AI (16Z99V)...\nKeep on reading: LG gram Pro 2027 features a 990g chassis, 16-inch OLED and Intel Panther Lake",
-      "published_utc": "2026-12-22T15:15:37+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     },
     {
       "id": "zelda-live-action-movie-first-trailer",
@@ -8542,43 +8576,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (The Verge, TrueAchievements, Kotaku, NDTV Profit)"
-    },
-    {
-      "id": "xbox-global-outage-login-failure",
-      "title": "Глобальный сбой Xbox: пользователи не могут войти в аккаунты и запустить игры",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/xbox-outage-prevents-users-signing-in-all-platform/",
-      "summary": "22 декабря 2026 года Microsoft официально подтвердила масштабный сбой, затрагивающий все платформы Xbox. Проблема блокирует вход в профили, доступ к облачным сервисам и запуск большинства игр и приложений.",
-      "published_utc": "2026-12-22T13:01:53.459897+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Insider Gaming, GAMINGbible, TrueAchievements, The Independent)"
-    },
-    {
-      "id": "methodical-games-hiring-next-halo",
-      "title": "Студия Methodical Games начала набор ведущих разработчиков для новой Halo",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/methodical-games-hiring-halo-game/",
-      "summary": "Студия ищет арт-директора, рендер-инженера и ведущих геймдизайнеров для работы над новой Halo. В вакансиях не упоминается Unreal Engine 5, что порождает слухи об использовании собственного движка.",
-      "published_utc": "2026-12-22T13:01:53.459897+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "gta-6-actress-mandy-secret-filming",
-      "title": "Актриса GTA 6 не знала, что снимается в новой части игры",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/mandy-actress-didnt-know-working-on-gta-6",
-      "summary": "Лекси Шоаиби, озвучившая Мэнди, призналась IGN, что Rockstar не называла название проекта в процессе работы. Она догадалась о контексте только по упоминанию персонажа по имени Джейсон и специфике съемок.",
-      "published_utc": "2026-12-22T13:01:53.459897+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8594,11 +8591,11 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 12:58:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 13:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"90756f095042650a00547490b11c0f11\"",
-      "last_modified": "Wed, 23 Dec 2026 12:48:37 GMT"
+      "etag": "\"e9d2958c8f76c5dba3cb3a5375012e52\"",
+      "last_modified": "Wed, 23 Dec 2026 13:26:51 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"0727710e01494790843e8e7e909ac806\"",
@@ -8608,14 +8605,14 @@
       "etag": "W/\"ca38010ab4d3a20376a323b485d638ed\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2bc5f0-acc\"",
-      "last_modified": "Wed, 23 Dec 2026 13:00:32 GMT"
+      "etag": "W/\"6b2bccf9-acb\"",
+      "last_modified": "Wed, 23 Dec 2026 13:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 12:21:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 12:57:18 GMT"
+      "last_modified": "Wed, 23 Dec 2026 13:31:01 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"15c2395df221c937a6d678e96e37ad3d\"",
@@ -8626,5 +8623,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T13:01:44.363713+00:00"
+  "updated_utc": "2026-12-23T13:31:37.812230+00:00"
 }
