@@ -4761,37 +4761,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "amazing",
-        "deals",
-        "digital",
-        "holiday",
-        "of",
-        "sale",
-        "tons"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-21T21:33:30+00:00"
-    },
-    {
-      "tokens": [
-        "date",
-        "explained",
-        "iron",
-        "iv",
-        "lol",
-        "ranked",
-        "reset",
-        "rush",
-        "skins",
-        "start",
-        "timeless",
-        "victorious"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-21T21:45:38+00:00"
-    },
-    {
-      "tokens": [
         "duval",
         "jason"
       ],
@@ -8516,7 +8485,7 @@
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"ec24d7ccec19bb77fa04de9d7dbf1d7b\""
+      "etag": "\"268a955ad69f0bbc65ec614771b47a34\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"e97993faaf197ca4b3e26a36c989ce2a\"",
@@ -8527,7 +8496,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 21:28:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 21:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"f5068bf9c019e78f7d442b32be004a75\"",
@@ -8541,14 +8510,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c3d78-ad0\"",
-      "last_modified": "Wed, 23 Dec 2026 21:30:32 GMT"
+      "etag": "W/\"6b2c4481-ad0\"",
+      "last_modified": "Wed, 23 Dec 2026 22:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 21:26:10 GMT"
+      "last_modified": "Wed, 23 Dec 2026 22:00:59 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8559,5 +8528,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-23T21:31:00.910438+00:00"
+  "updated_utc": "2026-12-23T22:01:03.323272+00:00"
 }
