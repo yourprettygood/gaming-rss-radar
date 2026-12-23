@@ -1,5 +1,8 @@
 {
   "seen": {
+    "433bbed50a394cb2143c": "2026-12-23T05:19:30.452000+00:00",
+    "13e63a162f24487e21e6": "2026-12-23T05:19:19+00:00",
+    "aae88632c73938c0ca3b": "2026-12-23T05:12:57.376000+00:00",
     "b683950e40342f5a7ed0": "2026-12-23T03:45:00+00:00",
     "92c1843a3223c07093e8": "2026-12-23T02:45:41+00:00",
     "1cab1271686ec710810a": "2026-12-23T02:08:51.605000+00:00",
@@ -4611,6 +4614,14 @@
       "sent_utc": "2026-12-23T01:31:31.808409+00:00",
       "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5cfdc3gpc2r",
       "tier": "HOT"
+    },
+    {
+      "topic": "hollow-knight-silksong-steelslayer-expansion",
+      "summary": "Team Cherry announced free Hollow Knight Silksong Steelslayer expansion for 2027",
+      "source": "Gematsu",
+      "sent_utc": "2026-12-23T05:31:11.209050+00:00",
+      "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -7508,9 +7519,99 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-23T02:45:41+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "22",
+        "direct",
+        "legend",
+        "movie",
+        "of",
+        "zelda"
+      ],
+      "source": "YouTube: Nintendo America",
+      "first_seen_utc": "2026-12-22T14:09:30+00:00"
+    },
+    {
+      "tokens": [
+        "2nd",
+        "arriving",
+        "cejm",
+        "com",
+        "hollow",
+        "knight",
+        "silksong",
+        "steelslayer",
+        "www",
+        "youtube"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-23T05:12:57.376000+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "com",
+        "free",
+        "gematsu",
+        "holl",
+        "hollow",
+        "knight",
+        "silksong",
+        "teelslayer",
+        "www"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-23T05:19:30.452000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "hollow-knight-silksong-steelslayer-expansion",
+      "title": "Анонсировано бесплатное дополнение Steelslayer для Hollow Knight: Silksong",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+      "summary": "Team Cherry официально анонсировала бесплатное расширение «Steelslayer» для Hollow Knight: Silksong. Релиз масштабного дополнения запланирован на 2027 год.",
+      "published_utc": "2026-12-23T05:31:11.209050+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Gematsu, Noisy Pixel, TheGamer, OpenCritic)"
+    },
+    {
+      "id": "433bbed50a394cb2143c",
+      "title": "Hollow Knight: Silksong free expansion 'Steelslayer' announced www.gematsu.com/2026/12/holl...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5csy6jcl22k",
+      "summary": "Hollow Knight: Silksong free expansion 'Steelslayer' announced www.gematsu.com/2026/12/holl...\n[Bluesky engagement: 16 likes, 8 reposts, 0 replies]",
+      "published_utc": "2026-12-23T05:19:30.452000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 16,
+        "reposts": 8,
+        "replies": 0
+      }
+    },
+    {
+      "id": "aae88632c73938c0ca3b",
+      "title": "Hollow Knight: Silksong - Steelslayer Teaser (2nd expansion arriving 2027) www.youtube.com/watch?v=CEJm...",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5csmhnlc22r",
+      "summary": "Hollow Knight: Silksong - Steelslayer Teaser (2nd expansion arriving 2027) www.youtube.com/watch?v=CEJm...\n\n\"Fight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\"\n[Bluesky engagement: 153 likes, 46 reposts, 5 replies]",
+      "published_utc": "2026-12-23T05:12:57.376000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 153,
+        "reposts": 46,
+        "replies": 5
+      }
+    },
     {
       "id": "92c1843a3223c07093e8",
       "title": "Stygian Onslaught 7.3 (December) Guide For Genshin Impact—Best Teams, Strategy, & More",
@@ -8468,18 +8569,6 @@
       "engagement": {}
     },
     {
-      "id": "ab68b3709380718f41f2",
-      "title": "How to Get Smiling Friends Skins in Fortnite—Release Date & Bundle Items",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/smiling-friends-skins-bundle-fortnite/",
-      "summary": "Here is the expected release time for the Smiling Friends bundle in Fortnite, along with rumors of what items the bundle will include.",
-      "published_utc": "2026-12-22T09:06:49+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "original-stalker-dx12-path-tracing-dlss",
       "title": "S.T.A.L.K.E.R. 2007 года получил полноценный Path Tracing и DLSS",
       "source": "VideoCardz",
@@ -8516,18 +8605,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (AUTOMATON, se7en.ws)"
-    },
-    {
-      "id": "77384f91b1f1bafc42b8",
-      "title": "How to Get the Holiday Kim K (Kim Kardashian) Skin in Fortnite—Bundle Items & Price",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/kim-kardashian-holiday-kim-k-skin-fortnite/",
-      "summary": "Kim Kardashian has returned to Fortnite with the Holiday Kim K skin bundle, which features 64 different style combinations and cosmetics.",
-      "published_utc": "2026-12-22T08:00:48+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8543,11 +8620,11 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 04:58:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 05:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"1f300b77a7f06863e624ca0a58fb62bd\"",
-      "last_modified": "Wed, 23 Dec 2026 02:08:29 GMT"
+      "etag": "\"1ed7f9ea1f52f79831633a15da8813c6\"",
+      "last_modified": "Wed, 23 Dec 2026 05:21:57 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"100afd2b7b1e61778bbca8688761083b\"",
@@ -8557,14 +8634,14 @@
       "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b5570-aee\"",
-      "last_modified": "Wed, 23 Dec 2026 05:00:32 GMT"
+      "etag": "W/\"6b2b5c78-aee\"",
+      "last_modified": "Wed, 23 Dec 2026 05:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 04:59:48 GMT"
+      "last_modified": "Wed, 23 Dec 2026 05:27:15 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8575,5 +8652,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T05:01:11.033732+00:00"
+  "updated_utc": "2026-12-23T05:31:11.731576+00:00"
 }
