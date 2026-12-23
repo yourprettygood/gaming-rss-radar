@@ -1,5 +1,7 @@
 {
   "seen": {
+    "7260d60673f89f962e59": "2026-12-23T11:05:24+00:00",
+    "6ad9ede326d6a1475851": "2026-12-23T11:00:00+00:00",
     "2244c81b5466a79bf001": "2026-12-23T10:38:45+00:00",
     "c7abf5822eb91ad3582d": "2026-12-23T10:31:37+00:00",
     "b8dc06ab4b9e7187fa0c": "2026-12-23T10:30:00+00:00",
@@ -4674,74 +4676,6 @@
     {
       "tokens": [
         "0",
-        "4",
-        "come",
-        "date",
-        "does",
-        "explained",
-        "times",
-        "waves",
-        "when",
-        "wuthering"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-21T11:03:35+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "106",
-        "21",
-        "792",
-        "bug",
-        "fixes",
-        "on",
-        "palworld",
-        "rolls",
-        "update"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-21T11:09:35+00:00"
-    },
-    {
-      "tokens": [
-        "1047",
-        "abandons",
-        "budget",
-        "costs",
-        "dev",
-        "don",
-        "focus",
-        "indies",
-        "live",
-        "millions",
-        "need",
-        "no"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-21T11:19:20+00:00"
-    },
-    {
-      "tokens": [
-        "admits",
-        "ai",
-        "bleszinski",
-        "but",
-        "cliff",
-        "devs",
-        "he",
-        "it",
-        "knows",
-        "letter",
-        "majority",
-        "nobody"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-21T11:26:23+00:00"
-    },
-    {
-      "tokens": [
-        "0",
         "6",
         "9",
         "frame",
@@ -7604,9 +7538,37 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-23T10:38:45+00:00"
+    },
+    {
+      "tokens": [
+        "effect",
+        "kotor",
+        "mass",
+        "open",
+        "publisher",
+        "revival",
+        "saber",
+        "star",
+        "to",
+        "wars"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-23T11:05:24+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "7260d60673f89f962e59",
+      "title": "Star Wars: KoTOR remake publisher Saber open to Mass Effect revival",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
+      "summary": "Saber says it has internally discussed the possibility of working on Mass Effect…\nSource",
+      "published_utc": "2026-12-23T11:05:24+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "2244c81b5466a79bf001",
       "title": "Nintendo explores AI-powered lossless compression to reduce game file sizes",
@@ -8643,19 +8605,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "riot-games-forces-dplus-kia-lck-slot-sale",
-      "title": "Riot Games принудительно продает слот Dplus KIA в LCK из-за долгов по зарплате",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/dplus-kia-lck-slot-sale-missed-wages/",
-      "summary": "Riot Games берет под контроль продажу слота Dplus KIA в LCK после того, как материнская компания AD-ESPORTS неоднократно нарушила условия Team Participation Agreement (TPA) из-за невыплаты зарплат игрокам и тренерам. Несмотря на попытки организации решить финансовые проблемы через продажу доли, сроки были сорваны, и теперь LCK лично займется поиском покупателя, чтобы погасить долги перед составом 2027 года и сохранит",
-      "published_utc": "2026-12-22T11:31:36.660473+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Sheep Esports, Inven Global, Insider Gaming)"
     }
   ],
   "feed_cache": {
@@ -8671,7 +8620,7 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 10:58:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 11:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"9e192d48f088fa7a724bd06cba2840c8\"",
@@ -8685,8 +8634,8 @@
       "etag": "W/\"ca38010ab4d3a20376a323b485d638ed\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ba9d0-b14\"",
-      "last_modified": "Wed, 23 Dec 2026 11:00:32 GMT"
+      "etag": "W/\"6b2bb0d9-acc\"",
+      "last_modified": "Wed, 23 Dec 2026 11:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 09:57:10 GMT"
@@ -8703,5 +8652,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T11:01:51.240889+00:00"
+  "updated_utc": "2026-12-23T11:31:56.265556+00:00"
 }
