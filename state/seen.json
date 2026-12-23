@@ -4651,21 +4651,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "7900",
-        "design",
-        "finally",
-        "inspired",
-        "radeon",
-        "rx",
-        "vii",
-        "xtx",
-        "zephyr"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-21T08:33:47+00:00"
-    },
-    {
-      "tokens": [
         "aren",
         "consumers",
         "dismissing",
@@ -8679,18 +8664,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (VideoCardz, GameGPU, KarloBag.eu)"
-    },
-    {
-      "id": "asus-rog-oled-ces-2027-750hz",
-      "title": "ASUS анонсировала пять мониторов ROG OLED для CES 2027 с частотой до 750 Гц",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/asus-confirms-five-rog-oled-gaming-monitors-for-ces-2027-up-to-750hz-and-1800-nits",
-      "summary": "Компания ASUS официально подтвердила линейку из пяти OLED-мониторов ROG для CES 2027 с пиковой яркостью до 1800 нит. Флагманский 31.5-дюймовый ROG Swift OLED PG32UCDN получил режим 4K 360 Гц, а 26.5-дюймовый ROG Strix OLED XG27AQDNG Gen2 поддерживает разрешение HD на рекордной частоте 750 Гц.",
-      "published_utc": "2026-12-22T08:31:02.503303+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8706,28 +8679,28 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 08:28:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 08:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"9e192d48f088fa7a724bd06cba2840c8\"",
       "last_modified": "Wed, 23 Dec 2026 06:09:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"100afd2b7b1e61778bbca8688761083b\"",
-      "last_modified": "Wed, 23 Dec 2026 02:58:57 GMT"
+      "etag": "W/\"1b12048a3e526ab226ba137b134cbae2\"",
+      "last_modified": "Wed, 23 Dec 2026 08:42:46 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"d5515accfc78c1d47eff8933b437d5e2\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b86a8-aee\"",
-      "last_modified": "Wed, 23 Dec 2026 08:30:32 GMT"
+      "etag": "W/\"6b2b8db1-aef\"",
+      "last_modified": "Wed, 23 Dec 2026 09:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 08:26:14 GMT"
+      "last_modified": "Wed, 23 Dec 2026 08:59:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8738,5 +8711,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T08:30:58.003287+00:00"
+  "updated_utc": "2026-12-23T09:01:10.823174+00:00"
 }
