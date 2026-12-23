@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7593bbc7095afa0aafca": "2026-12-24T00:00:00+00:00",
     "109ec8a9fb1bddc6056c": "2026-12-23T20:58:52.019000+00:00",
     "4c68f18be869a0d3ca54": "2026-12-23T20:58:00+00:00",
     "39b08f30d45de3e433c9": "2026-12-23T20:38:55+00:00",
@@ -7411,9 +7412,34 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-23T09:00:48+00:00"
+    },
+    {
+      "tokens": [
+        "delisted",
+        "incredibles",
+        "lego",
+        "on",
+        "suddenly",
+        "warning",
+        "without"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-24T00:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "7593bbc7095afa0aafca",
+      "title": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning",
+      "summary": "Not-so incredible.\nThere’s much to criticise about our impending digital future , but one thing that really grinds my gears is sudden delistings.\nSome publishers will give a heads-up that their games are about to be removed, giving you time to snap up said titles before they’re gone forever. The smart companies will even put their titles on sale, eking out some last-minute profits before their releases are removed.\nR",
+      "published_utc": "2026-12-24T00:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "travis-scott-gta-6-music-video-manni-perez",
       "title": "Трэвис Скотт выпустил клип с актрисой Люсии из GTA 6 в главной роли",
@@ -8370,70 +8396,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ae7f3cc16a366d38c7ad",
-      "title": "Shanks Re-Signs With Anyone’s Legend for the LPL 2027",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/shanks-stays-anyones-legend-lpl-2027/",
-      "summary": "Anyone's Legend have confirmed the contract extension of Chinese midlaner Shanks ahead of the 2027 LPL season",
-      "published_utc": "2026-12-22T23:18:20+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "85ba952a8d08ec0a60a5",
-      "title": "KOTOR 2 remake would be a \"logical next move\", says Saber CEO Matt Karch:",
-      "source": "Bluesky: Shinobi602",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n5c65tftc22o",
-      "summary": "KOTOR 2 remake would be a \"logical next move\", says Saber CEO Matt Karch:\n\n\"It would be a very, very logical next move for us, given the time, the energy, the effort, and the expense of doing the first one\"\n\n➡️ www.gamefile.news/p/sabers-ceo...\n[Bluesky engagement: 28 likes, 4 reposts, 0 replies]",
-      "published_utc": "2026-12-22T23:06:51.529000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 28,
-        "reposts": 4,
-        "replies": 0
-      }
-    },
-    {
-      "id": "ffdb677d639ad9e6e394",
-      "title": "Onimusha: Way of the Sword - Director's Commentary | Dairdara",
-      "source": "YouTube: Capcom USA",
-      "url": "https://www.youtube.com/watch?v=lHZlzpMYVAA",
-      "summary": "In Onimusha: Way of the Sword, Miyamoto Musashi's path will bring him into conflict with numerous formidable bosses. This time we'll be taking a look at the gluttonous Genma, Daidara. (Commentary: Director, Satoru Nihei)\nDemo available now!\nExperience the exhilarating swordplay action and earn yourself the save data bonus!\nCheck out the official site and social media account for the latest info.\nOfficial Site:\nOffici",
-      "published_utc": "2026-12-22T23:04:27+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "6d340a0e561f523d7a73",
-      "title": "Onimusha: Way of the Sword - Director's Commentary | Swordplay Fundamentals",
-      "source": "YouTube: Capcom USA",
-      "url": "https://www.youtube.com/watch?v=8-kMrpmxRQo",
-      "summary": "In Onimusha: Way of the Sword, Miyamoto Musashi's path will bring him into conflict with numerous formidable bosses. Let's go over some more core battle tips, with the Byakue fight as an example. (Commentary: Director, Satoru Nihei)\nDemo available now!\nExperience the exhilarating swordplay action and earn yourself the save data bonus!\nCheck out the official site and social media account for the latest info.\nOfficial ",
-      "published_utc": "2026-12-22T23:04:11+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "4bae14b1755defa45b32",
-      "title": "Onimusha: Way of the Sword - Director's Commentary | Beginner Action Tips",
-      "source": "YouTube: Capcom USA",
-      "url": "https://www.youtube.com/watch?v=Dk77l3EY_Ro",
-      "summary": "Play the demo to experience the exhilarating swordplay action and earn yourself the save data bonus!\nCheck out the official site and social media account for the latest info.\nOfficial Site:\nOfficial X Channel:\nSome footage was captured with enemy dismemberment death effects disabled.\nOnimusha: Way of the Sword, an all-new entry in the Onimusha series, plunges the Oni Gauntlet wielding protagonist, Miyamoto Musashi in",
-      "published_utc": "2026-12-22T23:04:09+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8449,7 +8411,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 23:00:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 23:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a14385e86b46690c617297709ffb8ed6\"",
@@ -8463,14 +8425,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c5290-ad0\"",
-      "last_modified": "Wed, 23 Dec 2026 23:00:32 GMT"
+      "etag": "W/\"6b2c5999-ad1\"",
+      "last_modified": "Wed, 23 Dec 2026 23:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 23:00:55 GMT"
+      "last_modified": "Wed, 23 Dec 2026 23:30:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8481,5 +8443,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-23T23:01:12.353324+00:00"
+  "updated_utc": "2026-12-23T23:31:02.362976+00:00"
 }
