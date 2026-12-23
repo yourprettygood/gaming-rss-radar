@@ -1,5 +1,6 @@
 {
   "seen": {
+    "bb19892548e75fad419f": "2026-12-23T09:15:44+00:00",
     "9ba0047407ca0567f5dc": "2026-12-23T08:30:42+00:00",
     "9e7a8cd0423ac9b6da3c": "2026-12-23T07:45:12+00:00",
     "900f10e487d754b02f98": "2026-12-23T07:10:45+00:00",
@@ -4651,40 +4652,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "aren",
-        "consumers",
-        "dismissing",
-        "favour",
-        "in",
-        "judge",
-        "lawsuit",
-        "owed",
-        "refunds",
-        "ruling",
-        "sony",
-        "tariff"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-21T09:29:10+00:00"
-    },
-    {
-      "tokens": [
-        "builder",
-        "costs",
-        "ddr4",
-        "expands",
-        "japanese",
-        "lineup",
-        "memory",
-        "reduce",
-        "refurbished",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-21T09:20:29+00:00"
-    },
-    {
-      "tokens": [
         "dev",
         "indie",
         "interactive",
@@ -7631,6 +7598,18 @@
   ],
   "brief_pool": [
     {
+      "id": "bb19892548e75fad419f",
+      "title": "Star Wars: KOTOR 2 Remake Is a “Very Logical Next Move” and “Much More Likely Than Not,” Says Saber Interactive CEO",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/star-wars-kotor-2-remake-is-a-very-logical-next-move-and-much-more-likely-than-not-says-saber-interactive-ceo",
+      "summary": "Star Wars: Knights of the Old Republic Remake was finally shown again at The Game Awards 2026, giving fans a new look at the project after years of uncertainty, rumors, and reports suggesting that the game had been cancelled .\nWhile we still don’t have a release date, its return has also raised questions about whether Saber Interactive could bring back the second game as well.\nNow, the studio’s CEO has shared his tho",
+      "published_utc": "2026-12-23T09:15:44+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
       "id": "9ba0047407ca0567f5dc",
       "title": "Intel Nova Lake-P Xe3P graphics gain native FP8 support in Linux drivers",
       "source": "VideoCardz",
@@ -8651,19 +8630,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Video Games Chronicle)"
-    },
-    {
-      "id": "original-stalker-dx12-path-tracing-dlss",
-      "title": "S.T.A.L.K.E.R. 2007 года получил полноценный Path Tracing и DLSS",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/original-2007-s-t-a-l-k-e-r-gets-native-dx12-path-tracing-and-dlss-ray-reconstruction",
-      "summary": "Энтузиасты выпустили проект X-Ray DXR, который внедряет в оригинальный S.T.A.L.K.E.R. нативный рендерер DX12 1.1 без использования RTX Remix. Мод добавляет глобальное освещение, мягкие тени и DLSS Ray Reconstruction: на RTX 3080 в 1080p (апскейл с 720p) игра выдает 65–85 FPS. Требуется версия игры 1.0006 и видеокарта серии RTX 20 или новее.",
-      "published_utc": "2026-12-22T09:01:24.083776+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (VideoCardz, GameGPU, KarloBag.eu)"
     }
   ],
   "feed_cache": {
@@ -8679,7 +8645,7 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 08:58:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 09:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"9e192d48f088fa7a724bd06cba2840c8\"",
@@ -8693,14 +8659,14 @@
       "etag": "W/\"d5515accfc78c1d47eff8933b437d5e2\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b8db1-aef\"",
-      "last_modified": "Wed, 23 Dec 2026 09:00:33 GMT"
+      "etag": "W/\"6b2b94b9-aef\"",
+      "last_modified": "Wed, 23 Dec 2026 09:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 08:59:04 GMT"
+      "last_modified": "Wed, 23 Dec 2026 09:29:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8711,5 +8677,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T09:01:10.823174+00:00"
+  "updated_utc": "2026-12-23T09:31:21.241719+00:00"
 }
