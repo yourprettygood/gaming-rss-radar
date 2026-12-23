@@ -1,5 +1,6 @@
 {
   "seen": {
+    "900f10e487d754b02f98": "2026-12-23T07:10:45+00:00",
     "b9aefd4d6f781aa04692": "2026-12-23T06:12:48.172000+00:00",
     "da01305c63ecf4fd1075": "2026-12-23T06:10:01.533000+00:00",
     "863069ca668b47281e01": "2026-12-23T06:09:53+00:00",
@@ -7585,9 +7586,39 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-23T06:09:53+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "1",
+        "6",
+        "9",
+        "already",
+        "but",
+        "down",
+        "gta",
+        "is",
+        "port",
+        "shuts",
+        "take"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-23T07:10:45+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "900f10e487d754b02f98",
+      "title": "Take-Two Shuts Down GTA 6 PC Port VODKA, But Version 0.9.1 Is Already Out",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/take-two-shuts-down-gta-6-pc-port-vodka-but-version-0-9-1-is-already-out/",
+      "summary": "A couple of days ago, we informed you about one of the best PC ports of Grand Theft Auto 6, codenamed VODKA. Well, apparently Take-Two decided to step in and shut it down. However, after its DMCA copyright strike, the PC port is back online with a brand new version. VODKA 0.9.1 appears to be … Continue reading Take-Two Shuts Down GTA 6 PC Port VODKA, But Version 0.9.1 Is Already Out →",
+      "published_utc": "2026-12-23T07:10:45+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "platinumgames-suspends-project-gg",
       "title": "PlatinumGames заморозила разработку Project G.G.",
@@ -8561,18 +8592,6 @@
       "engagement": {}
     },
     {
-      "id": "f7b7dba229d9253a2410",
-      "title": "When Does Escape from Tarkov Season 2 Come Out? UNTAR Control Update, Explained",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/when-tarkov-season-2-comes-out-untar-control-explained/",
-      "summary": "Escape from Tarkov's second season is called UNTAR Control and it's set to drop very soon. When will it be released? Find out here.",
-      "published_utc": "2026-12-22T11:33:23+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
       "id": "riot-games-forces-dplus-kia-lck-slot-sale",
       "title": "Riot Games принудительно продает слот Dplus KIA в LCK из-за долгов по зарплате",
       "source": "Insider Gaming",
@@ -8650,7 +8669,7 @@
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 06:58:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 07:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"9e192d48f088fa7a724bd06cba2840c8\"",
@@ -8661,17 +8680,17 @@
       "last_modified": "Wed, 23 Dec 2026 02:58:57 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"622b375eba3026e57f1afcf1d9730e1f\""
+      "etag": "W/\"d5515accfc78c1d47eff8933b437d5e2\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2b7190-aef\"",
-      "last_modified": "Wed, 23 Dec 2026 07:00:32 GMT"
+      "etag": "W/\"6b2b7899-aef\"",
+      "last_modified": "Wed, 23 Dec 2026 07:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 07:01:10 GMT"
+      "last_modified": "Wed, 23 Dec 2026 07:30:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"ffbdac8c9ec250044ab806fcfd746bee\"",
@@ -8682,5 +8701,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-22T19:30:51.694755+00:00",
-  "updated_utc": "2026-12-23T07:01:16.485354+00:00"
+  "updated_utc": "2026-12-23T07:31:26.886364+00:00"
 }
