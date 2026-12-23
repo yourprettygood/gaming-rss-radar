@@ -1,5 +1,7 @@
 {
   "seen": {
+    "df7c8768df1dc79a1b14": "2026-12-23T20:00:00+00:00",
+    "e9f41169b8750fce82de": "2026-12-23T20:00:00+00:00",
     "9716650c9a7e3c1b3200": "2026-12-23T18:55:31.257000+00:00",
     "369a270b7ba15d8c7bde": "2026-12-23T18:34:07+00:00",
     "bb7c695b71d0fc6a3710": "2026-12-23T18:25:30+00:00",
@@ -4746,24 +4748,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "but",
-        "dark",
-        "doom",
-        "down",
-        "fallout",
-        "fps",
-        "head",
-        "id",
-        "ideas",
-        "of",
-        "once",
-        "perfect"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-21T20:04:30+00:00"
-    },
-    {
-      "tokens": [
         "bliss",
         "classic",
         "microsoft",
@@ -7462,9 +7446,31 @@
       ],
       "source": "Bluesky: Stephen Totilo",
       "first_seen_utc": "2026-12-23T18:55:31.257000+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "adaptation",
+        "movie",
+        "need"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-23T20:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "e9f41169b8750fce82de",
+      "title": "10 Games That Need a Movie Adaptation",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/games-that-need-movie-adaptation/",
+      "summary": "In a world where games keep getting adapted into movies, these ten need to be next on the list. Call us, Hollywood.",
+      "published_utc": "2026-12-23T20:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "9716650c9a7e3c1b3200",
       "title": "NEW: Naughty Dogs and Naughty Cats living together?",
@@ -8514,28 +8520,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 19:58:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 20:08:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"f5068bf9c019e78f7d442b32be004a75\"",
       "last_modified": "Wed, 23 Dec 2026 17:51:45 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"761c7ec4408f61a62c393b370e28f395\"",
-      "last_modified": "Wed, 23 Dec 2026 18:00:00 GMT"
+      "etag": "W/\"aaa3da361565bfabb0a9bad1028922f4\"",
+      "last_modified": "Wed, 23 Dec 2026 20:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c2860-acc\"",
-      "last_modified": "Wed, 23 Dec 2026 20:00:32 GMT"
+      "etag": "W/\"6b2c298c-acc\"",
+      "last_modified": "Wed, 23 Dec 2026 20:05:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 18:53:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 20:00:59 GMT"
+      "last_modified": "Wed, 23 Dec 2026 20:08:45 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"15c2395df221c937a6d678e96e37ad3d\"",
@@ -8546,5 +8552,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-23T20:01:03.196659+00:00"
+  "updated_utc": "2026-12-23T20:10:40.842741+00:00"
 }
