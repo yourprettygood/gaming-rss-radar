@@ -1,5 +1,6 @@
 {
   "seen": {
+    "67733ce01c3c7655437b": "2026-12-24T02:55:00+00:00",
     "dd454e5eb41a553e6e86": "2026-12-24T02:04:34.939000+00:00",
     "8a245dafd5d2980c57e2": "2026-12-24T02:03:44+00:00",
     "658a8d685c94b83b27fd": "2026-12-24T01:55:00+00:00",
@@ -4747,24 +4748,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "6",
-        "bananza",
-        "biggest",
-        "debuts",
-        "delivers",
-        "dk",
-        "gta",
-        "history",
-        "in",
-        "returns",
-        "second",
-        "us"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-22T03:30:00+00:00"
-    },
-    {
-      "tokens": [
         "metacritic",
         "of",
         "worst"
@@ -7390,9 +7373,32 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-24T02:03:44+00:00"
+    },
+    {
+      "tokens": [
+        "icons",
+        "limited",
+        "online",
+        "return",
+        "time"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-24T02:55:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "67733ce01c3c7655437b",
+      "title": "Nintendo's Switch Online 2026 Icons Return For A Limited Time",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendos-switch-online-2026-icons-return-for-a-limited-time",
+      "summary": "Get 'em while you can.\nNintendo has released new icons for Switch Online subscribers throughout 2026, and to end the year, it's bringing back select designs you might have missed.\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-24T02:55:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "dd454e5eb41a553e6e86",
       "title": "WonderPaws 'Pawty Test' sign-ups now available www.gematsu.com/2026/12/wond...",
@@ -8318,11 +8324,11 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 02:58:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 03:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"7d30a1c7f054c42dcda2c4f9c9f8feff\"",
-      "last_modified": "Thu, 24 Dec 2026 02:03:44 GMT"
+      "etag": "\"87fc1df9bca2a11cb81d94d6caf40949\"",
+      "last_modified": "Thu, 24 Dec 2026 03:16:02 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"aaa3da361565bfabb0a9bad1028922f4\"",
@@ -8332,14 +8338,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c8ad0-ad0\"",
-      "last_modified": "Thu, 24 Dec 2026 03:00:32 GMT"
+      "etag": "W/\"6b2c91d8-ad1\"",
+      "last_modified": "Thu, 24 Dec 2026 03:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 03:01:04 GMT"
+      "last_modified": "Thu, 24 Dec 2026 03:31:08 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8350,5 +8356,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T03:01:08.169156+00:00"
+  "updated_utc": "2026-12-24T03:31:12.657104+00:00"
 }
