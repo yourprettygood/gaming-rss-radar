@@ -1,5 +1,8 @@
 {
   "seen": {
+    "95325afab23581d09367": "2026-12-24T12:00:00+00:00",
+    "4bff24ae41635c488b1a": "2026-12-24T12:00:00+00:00",
+    "add3ff5f6402a3cbbcfe": "2026-12-24T11:45:37+00:00",
     "8e2071678f2ec0c89e94": "2026-12-24T11:00:00+00:00",
     "e3ce57faa9a5296ada4c": "2026-12-24T10:57:06+00:00",
     "abeda1985bfc6a88406a": "2026-12-24T10:45:00+00:00",
@@ -4310,30 +4313,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "cliff-bleszinski-ai-dev-industry-secret",
-      "summary": "Cliff Bleszinski says most developers secretly use AI",
-      "source": "VGC",
-      "sent_utc": "2026-12-21T11:31:34.914528+00:00",
-      "url": "https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/",
-      "tier": "HOT"
-    },
-    {
-      "topic": "1047-games-abandons-live-service-model",
-      "summary": "Splitgate dev 1047 Games abandons live-service model",
-      "source": "GamesIndustry.biz",
-      "sent_utc": "2026-12-21T11:31:34.914528+00:00",
-      "url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
-      "tier": "HOT"
-    },
-    {
-      "topic": "gta-6-pc-port-vodka-090-update",
-      "summary": "Unofficial GTA 6 PC port Vodka gets 0.9.0 update",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-21T12:01:28.183045+00:00",
-      "url": "https://www.dsogaming.com/videotrailer-news/gta-6-pc-port-vodka-0-9-0-improves-frame-pacing-reduces-stutters/",
-      "tier": "RED"
-    },
-    {
       "topic": "star-wars-jedi-academy-ue5-fan-remaster",
       "summary": "First version of Jedi Academy Unreal Engine 5 fan remaster released",
       "source": "DSOGaming",
@@ -4764,6 +4743,14 @@
       "sent_utc": "2026-12-24T10:02:26.276861+00:00",
       "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
       "tier": "HOT"
+    },
+    {
+      "topic": "gta-6-sixm-multiplayer-beta-512-players",
+      "summary": "Modders announce SixM multiplayer project with 512-player servers for GTA VI",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-24T12:01:56.411087+00:00",
+      "url": "https://videocardz.com/newz/gta-vi-multiplayer-project-promises-512-player-servers-before-official-online-mode",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4775,59 +4762,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "come",
-        "control",
-        "does",
-        "escape",
-        "explained",
-        "season",
-        "tarkov",
-        "untar",
-        "update",
-        "when"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-22T11:33:23+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "4",
-        "available",
-        "frame",
-        "generation",
-        "hdr",
-        "is",
-        "linux",
-        "lossless",
-        "lsfg",
-        "on",
-        "scaling"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-22T11:35:34+00:00"
-    },
-    {
-      "tokens": [
-        "apparently",
-        "asking",
-        "at",
-        "christmas",
-        "discs",
-        "dunked",
-        "ending",
-        "forgetting",
-        "it",
-        "of",
-        "on",
-        "players"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-22T11:58:30+00:00"
-    },
     {
       "tokens": [
         "achieve",
@@ -7354,9 +7288,65 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-23T11:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "512",
+        "before",
+        "gta",
+        "mode",
+        "multiplayer",
+        "online",
+        "player",
+        "project",
+        "promises",
+        "servers",
+        "vi"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-24T11:45:37+00:00"
+    },
+    {
+      "tokens": [
+        "again",
+        "can",
+        "dear",
+        "never",
+        "please",
+        "santa",
+        "scrims",
+        "talk",
+        "we"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-24T12:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-sixm-multiplayer-beta-512-players",
+      "title": "Моддеры анонсировали бета-тест неофициального мультиплеера SixM для GTA VI на 512 игроков",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/gta-vi-multiplayer-project-promises-512-player-servers-before-official-online-mode",
+      "summary": "Команда разработчиков проекта SixM, вдохновленного FiveM, заявила о старте бета-доступа 24 декабря. Проект предлагает выделенные сервера на Windows/Linux (не требующие GPU и копии игры) с поддержкой скриптов на Lua 5.4 и до 512 игроков. Журналисты VideoCardz отметили, что работа лаунчера и заявленный лимит в 512 человек пока не верифицированы, а сам проект на базе неофициальных ПК-сборок рискует получить страйк от Ta",
+      "published_utc": "2026-12-24T12:01:56.411087+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "4bff24ae41635c488b1a",
+      "title": "Dear Santa, Can We Please Never Talk About Scrims Again?",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/dear-santa-league-of-legends-scrims/",
+      "summary": "An exasperated esports writer appeals to Western League of Legends teams to never talk about scrim results again.",
+      "published_utc": "2026-12-24T12:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "e3ce57faa9a5296ada4c",
       "title": "ASUS teases fanless Vivobook S14 for CES 2027",
@@ -8177,31 +8167,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Eurogamer, Reuters, Silicon Republic)"
-    },
-    {
-      "id": "ps5-jailbreak-firmware-14-23-14-42-support",
-      "title": "Взлом PS5 дошел до прошивки 14.23, а разработчики анонсируют патч CLANKER",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/ps5-jailbreak-reaches-firmware-14-23-developers-claim-full-14-42-support-ahead-of-christmas",
-      "summary": "Моддеры BreadJS, Ascend и GK1899 выпустили джейлбрейк ElNino на базе WebKit для прошивок 14.00, 14.10, 14.22 и 14.23. Разработчик MODDED WARFARE подтвердил стабильность метода, открывающего доступ к отладочным настройкам и homebrew через NexHEN, включая тесты на PS5 Pro. Тем временем разработчик Jordy пообещал рождественский релиз джейлбрейка CLANKER с полной поддержкой FPKG для всех текущих версий прошивок.",
-      "published_utc": "2026-12-23T12:01:23.269017+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (VideoCardz, TwistedVoxel)"
-    },
-    {
-      "id": "mortal-shell-2-1-million-copies-sold",
-      "title": "Тираж хардкорного соулслайка Mortal Shell 2 превысил 1 миллион копий",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
-      "summary": "Издатель Playstack объявил, что экшен-RPG Mortal Shell 2 от студии Cold Symmetry преодолел отметку в 1 миллион проданных копий всего за четыре месяца после августовского релиза на PC, PS5 и Xbox Series X/S. Игра достигла этого результата в шесть раз быстрее первой части. Разработчики также тизернули «существенное обновление» на начало 2027 года.",
-      "published_utc": "2026-12-23T12:01:23.269017+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8217,28 +8182,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 11:26:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 11:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ddd0dea2d9264e5b5e8dd7940c12175b\"",
       "last_modified": "Thu, 24 Dec 2026 07:11:04 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"b68cbb32b685a544f6053442a9f9b02f\"",
-      "last_modified": "Thu, 24 Dec 2026 09:58:42 GMT"
+      "etag": "W/\"9d1bc171a081aa36ebe4a3740fbd92f6\"",
+      "last_modified": "Thu, 24 Dec 2026 12:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"335c65d008b779a4b115b5d063cba5bd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2d0259-acf\"",
-      "last_modified": "Thu, 24 Dec 2026 11:30:33 GMT"
+      "etag": "W/\"6b2d0960-acf\"",
+      "last_modified": "Thu, 24 Dec 2026 12:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 10:00:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 11:31:03 GMT"
+      "last_modified": "Thu, 24 Dec 2026 12:01:13 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8249,5 +8214,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T11:31:05.595434+00:00"
+  "updated_utc": "2026-12-24T12:01:57.087090+00:00"
 }
