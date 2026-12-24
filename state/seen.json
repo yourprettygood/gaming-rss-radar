@@ -1,5 +1,6 @@
 {
   "seen": {
+    "9bec292e6a7393ee29a7": "2026-12-24T10:11:15+00:00",
     "509f7d8a93345b8fe2be": "2026-12-24T10:00:50+00:00",
     "becf088fa2d9bbe4714e": "2026-12-24T09:58:44+00:00",
     "1059a7d275c32fe066f6": "2026-12-24T09:58:40+00:00",
@@ -4796,53 +4797,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "any",
-        "got",
-        "life",
-        "missed",
-        "reviews",
-        "we",
-        "year",
-        "you"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-22T10:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "as",
-        "asking",
-        "big",
-        "content",
-        "fans",
-        "much",
-        "next",
-        "palworld",
-        "plans",
-        "pocketpair",
-        "re",
-        "so"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-22T10:16:59+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "available",
-        "extra",
-        "final",
-        "in",
-        "of",
-        "plus",
-        "ps",
-        "update"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-22T10:30:00+00:00"
-    },
-    {
-      "tokens": [
         "2700",
         "amd",
         "exynos",
@@ -7477,9 +7431,39 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-24T10:00:50+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "3d",
+        "7",
+        "duke",
+        "mod",
+        "nukem",
+        "path",
+        "released",
+        "remix",
+        "rtx",
+        "tracing",
+        "v0"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-24T10:11:15+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "9bec292e6a7393ee29a7",
+      "title": "Duke Nukem 3D Path Tracing RTX Remix Mod V0.7.0 Released",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/duke-nukem-3d-path-tracing-rtx-remix-mod-v0-7-0-released/",
+      "summary": "Modder ‘postmemetic’ has released a brand new version of the Path Tracing RTX Remix Mod for Duke Nukem 3D. So, let’s see what this new version brings to the table. Version 0.7.0 brings major lighting updates to Episodes 4 and 5. It also improves visual effects, fixes map issues, and makes saving less disruptive. Episode … Continue reading Duke Nukem 3D Path Tracing RTX Remix Mod V0.7.0 Released →",
+      "published_utc": "2026-12-24T10:11:15+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "crimson-desert-switch-2-pearl-abyss-mmo",
       "title": "Pearl Abyss анонсировала новую ММО во вселенной Desert и порт Crimson Desert на Switch 2",
@@ -8289,66 +8273,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "c7abf5822eb91ad3582d",
-      "title": "How To Get The Rare GTA Online Liberty City Plate This Week",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/how-to-get-the-rare-gta-online-liberty-city-plate-this-week-december-2026/",
-      "summary": "In GTA Online this week, there’s an extremely rare Liberty City license plate up for grabs and here’s how to get it. GTA Online’s current Event Week (running from December 23rd through December 29th) features a Salvage Yard Robbery complete with a good deal on a car and rare license plate.\nEach week, Rockstar Games rotate the Salvage Yard Robbery missions with three options plus the vehicles you need to grab. Sometim",
-      "published_utc": "2026-12-23T10:31:37+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "3a0f030148f9f7e7cb90",
-      "title": "GTA Online Event Week: Christmas Weekly Update (December 23rd-29th)",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
-      "summary": "A new GTA Online Weekly Update has gone live and it’s Christmas! Seasonal-themed content spreads across Los Santos and Blain County! Rockstar have rotated some content but there is a bunch of stuff the same from the previous week. Check out everything happening in this GTA Online during this Event Week which will run from December 23rd through 29th.\nSeasonal Changes And Modes\nSnow has covered Southern San Andreas plu",
-      "published_utc": "2026-12-23T10:24:17+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "5155c290701944045547",
-      "title": "Holy Horror Mansion Cross-Media Presentation postponed to 2027",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/holy-horror-mansion-cross-media-presentation-postponed-to-2027",
-      "summary": "LEVEL-5 has postponed its Holy Horror Mansion Cross-Media Presentation, originally scheduled for 2026, to 2027.\nSource",
-      "published_utc": "2026-12-23T10:20:25+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "d75f12912bf13058c48d",
-      "title": "Inazuma Eleven RE delayed to unannounced date",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date",
-      "summary": "LEVEL-5 has delayed character collection and football simulation RPG remake Inazuma Eleven RE from its …\nSource",
-      "published_utc": "2026-12-23T10:15:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "3698b9bbdb7b56b06d3e",
-      "title": "Console Archives Raiden DX launches December 24",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/console-archives-raiden-dx-launches-december-24",
-      "summary": "Console Archives Raiden DX will launch for PlayStation 5 and Switch 2 on December 24 for …\nSource",
-      "published_utc": "2026-12-23T10:05:10+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8364,7 +8288,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 10:00:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 10:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ddd0dea2d9264e5b5e8dd7940c12175b\"",
@@ -8375,17 +8299,17 @@
       "last_modified": "Thu, 24 Dec 2026 09:58:42 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"52bb5dd90b04bedf501d6c65dd03799f\""
+      "etag": "W/\"e7c51cf6e14a5adc62287c981e980d54\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ced40-ad0\"",
-      "last_modified": "Thu, 24 Dec 2026 10:00:32 GMT"
+      "etag": "W/\"6b2cf449-acf\"",
+      "last_modified": "Thu, 24 Dec 2026 10:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 10:00:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 10:01:05 GMT"
+      "last_modified": "Thu, 24 Dec 2026 10:30:57 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8396,5 +8320,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T10:02:26.887299+00:00"
+  "updated_utc": "2026-12-24T10:31:39.256599+00:00"
 }
