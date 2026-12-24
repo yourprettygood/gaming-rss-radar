@@ -1,5 +1,7 @@
 {
   "seen": {
+    "7a3d545b231c1fe891d8": "2026-12-24T03:44:12.075000+00:00",
+    "151ea1d15c9c413e1cf1": "2026-12-24T03:43:46+00:00",
     "67733ce01c3c7655437b": "2026-12-24T02:55:00+00:00",
     "dd454e5eb41a553e6e86": "2026-12-24T02:04:34.939000+00:00",
     "8a245dafd5d2980c57e2": "2026-12-24T02:03:44+00:00",
@@ -7384,9 +7386,52 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-24T02:55:00+00:00"
+    },
+    {
+      "tokens": [
+        "1995",
+        "bane",
+        "console",
+        "cosmic",
+        "forge",
+        "of",
+        "selection",
+        "vi",
+        "wizardry"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-24T03:43:46+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "7a3d545b231c1fe891d8",
+      "title": "Wizardry Selection - Wizardry VI: Bane of the Cosmic Forge (Console, 1995) details new features www.gematsu.com/2026/12/wiza...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5f64oizzs26",
+      "summary": "Wizardry Selection - Wizardry VI: Bane of the Cosmic Forge (Console, 1995) details new features www.gematsu.com/2026/12/wiza...\n[Bluesky engagement: 3 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-24T03:44:12.075000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 3,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
+    {
+      "id": "151ea1d15c9c413e1cf1",
+      "title": "Wizardry Selection – Wizardry VI: Bane of the Cosmic Forge (Console, 1995) details new features",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/wizardry-selection-wizardry-vi-bane-of-the-cosmic-forge-console-1995-details-new-features",
+      "summary": "Drecom has released new information about its September-announced port of Wizardry VI: Bane of the …\nSource",
+      "published_utc": "2026-12-24T03:43:46+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "67733ce01c3c7655437b",
       "title": "Nintendo's Switch Online 2026 Icons Return For A Limited Time",
@@ -8324,11 +8369,11 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 03:30:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 03:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"87fc1df9bca2a11cb81d94d6caf40949\"",
-      "last_modified": "Thu, 24 Dec 2026 03:16:02 GMT"
+      "etag": "\"ad272598ed96a788df81be7c5e15232b\"",
+      "last_modified": "Thu, 24 Dec 2026 03:43:46 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"aaa3da361565bfabb0a9bad1028922f4\"",
@@ -8338,14 +8383,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c91d8-ad1\"",
-      "last_modified": "Thu, 24 Dec 2026 03:30:32 GMT"
+      "etag": "W/\"6b2c98e0-ad0\"",
+      "last_modified": "Thu, 24 Dec 2026 04:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 03:31:08 GMT"
+      "last_modified": "Thu, 24 Dec 2026 04:01:14 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8356,5 +8401,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T03:31:12.657104+00:00"
+  "updated_utc": "2026-12-24T04:01:52.273572+00:00"
 }
