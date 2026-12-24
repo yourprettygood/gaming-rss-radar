@@ -4738,23 +4738,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "10",
-        "3",
-        "4060",
-        "additional",
-        "drivers",
-        "geforce",
-        "on",
-        "rtx",
-        "runs",
-        "steamos",
-        "without"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-22T20:26:42+00:00"
-    },
-    {
-      "tokens": [
         "be",
         "day",
         "kotor",
@@ -7922,18 +7905,6 @@
         "reposts": 0,
         "replies": 1
       }
-    },
-    {
-      "id": "c7ff0b30c1bca2d5605f",
-      "title": "Team Fortress 2 Update Released",
-      "source": "Steam News",
-      "url": "https://store.steampowered.com/news/300785/",
-      "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:\nFixed some map scripts not being able to read certain player information\nUpdated item_type_name and pickup/drop sounds for many items (community fix from Chickenman)\nUpdated Boreal Maelstrom Unusual effect to fix an issue with the materials\nUpdated the Company Gift Unus",
-      "published_utc": "2026-12-23T20:22:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7949,7 +7920,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 20:10:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 20:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
@@ -7970,7 +7941,7 @@
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 20:13:27 GMT"
+      "last_modified": "Thu, 24 Dec 2026 20:28:48 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7981,5 +7952,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-24T20:13:32.993556+00:00"
+  "updated_utc": "2026-12-24T20:31:03.703397+00:00"
 }
