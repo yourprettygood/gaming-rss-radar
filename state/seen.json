@@ -1,5 +1,6 @@
 {
   "seen": {
+    "692b24da1611b42604d7": "2026-12-24T17:51:04+00:00",
     "63c5b97edceaa8082faf": "2026-12-24T17:07:41+00:00",
     "02fae7ad5a0b1c203eec": "2026-12-24T17:05:42.969000+00:00",
     "59bf91aeef1c88e8a989": "2026-12-24T16:43:38+00:00",
@@ -4747,62 +4748,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "controller",
-        "feel",
-        "gameshare",
-        "host",
-        "vibration",
-        "viewers"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-22T17:32:50+00:00"
-    },
-    {
-      "tokens": [
-        "ai",
-        "controller",
-        "explores",
-        "input",
-        "latency",
-        "magnetic",
-        "negative",
-        "predict",
-        "sensors",
-        "sony",
-        "technology",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-22T17:47:09+00:00"
-    },
-    {
-      "tokens": [
-        "blg",
-        "coach",
-        "daeny",
-        "head",
-        "keep",
-        "lpl",
-        "two",
-        "years"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-22T17:49:30+00:00"
-    },
-    {
-      "tokens": [
-        "feature",
-        "life",
-        "of",
-        "picks",
-        "staff",
-        "year"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-22T18:00:00+00:00"
-    },
-    {
-      "tokens": [
         "3",
         "hal",
         "in",
@@ -7165,9 +7110,39 @@
       ],
       "source": "YouTube: The Game Awards",
       "first_seen_utc": "2026-12-24T17:07:41+00:00"
+    },
+    {
+      "tokens": [
+        "12v",
+        "2",
+        "6",
+        "current",
+        "imbalance",
+        "monitors",
+        "of",
+        "pccooler",
+        "pins",
+        "power",
+        "rp200",
+        "six"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-24T17:51:04+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "692b24da1611b42604d7",
+      "title": "PCCOOLER RP200 monitors all six 12V-2×6 power pins and warns of current imbalance",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/pccooler-rp200-monitors-all-six-12v-2x6-power-pins-and-warns-of-current-imbalance",
+      "summary": "Another GPU power connector monitoring device CPS PCCOOLER has announced the RP200 GPU OCP Box, a device designed to detect uneven current distribution across 16-pin graphics card power connectors. The...\nKeep on reading: PCCOOLER RP200 monitors all six 12V-2×6 power pins and warns of current imbalance",
+      "published_utc": "2026-12-24T17:51:04+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "63c5b97edceaa8082faf",
       "title": "ROG XG Station 3 First Look – The Ultimate Upgrade for Handhelds & Laptops?",
@@ -8052,18 +8027,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "4de79f0b884ecd71976d",
-      "title": "Best Gifts for Hardcore Gamers 2026: Ultimate Gift Ideas",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/best-gifts-for-hardcore-gamers-2026-ultimate-gift-ideas/",
-      "summary": "We picked 9 of the best gifts for hardcore gamers on all kinds of platforms from headphones and controllers to niche consoles.",
-      "published_utc": "2026-12-23T18:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8079,7 +8042,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 17:28:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 17:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
@@ -8093,14 +8056,14 @@
       "etag": "W/\"335c65d008b779a4b115b5d063cba5bd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2d56b9-a99\"",
-      "last_modified": "Thu, 24 Dec 2026 17:30:33 GMT"
+      "etag": "W/\"6b2d5dc1-a99\"",
+      "last_modified": "Thu, 24 Dec 2026 18:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 17:30:52 GMT"
+      "last_modified": "Thu, 24 Dec 2026 18:00:07 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -8111,5 +8074,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T17:31:12.431440+00:00"
+  "updated_utc": "2026-12-24T18:01:21.587851+00:00"
 }
