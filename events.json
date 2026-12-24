@@ -71,7 +71,16 @@
       "angle_ru": "Крупный эксклюзив Switch 2 от MercurySteam и Nintendo EPD — сиквел Metroid Dread. Отличный инфоповод: оценки, разбор производительности на Switch 2 и баттл релизов одного дня (Until Dawn 2 vs Metroid Ravenous).",
       "visual_ru": "Арт Metroid Ravenous / сравнение оценок двух главных релизов дня",
       "url": "https://www.nintendo.com/"
+    },
+    {
+      "id": "tomb-raider-legacy-of-atlantis-launch",
+      "title_ru": "Релиз приключенческого экшена Tomb Raider: Legacy of Atlantis",
+      "post_target_utc": "2027-02-12T15:00:00+00:00",
+      "remind_hours_before": 5,
+      "angle_ru": "Релиз новой крупной части Tomb Raider. Повод обсудить обновленную механику геймплея, возвращение Лары Крофт и первые отзывы критиков.",
+      "visual_ru": "Кадр из нового геймплейного трейлера с Ларой Крофт в Tomb Raider: Legacy of Atlantis",
+      "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool"
     }
   ],
-  "updated_utc": "2026-12-19T18:31:07.569799+00:00"
+  "updated_utc": "2026-12-24T20:01:00.718253+00:00"
 }

@@ -1,5 +1,6 @@
 {
   "seen": {
+    "aef101d2466671a61aab": "2026-12-24T19:45:39+00:00",
     "2790acb11ee4eec996a5": "2026-12-24T18:54:02.271000+00:00",
     "bd4eb750435bd6ab879a": "2026-12-24T18:48:37+00:00",
     "9ea7b175a45404c345c0": "2026-12-24T18:00:00+00:00",
@@ -4743,16 +4744,6 @@
     },
     {
       "tokens": [
-        "best",
-        "of",
-        "or",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-22T20:00:00+00:00"
-    },
-    {
-      "tokens": [
         "10",
         "3",
         "4060",
@@ -7006,9 +6997,40 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-23T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "indie",
+        "of",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-23T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "happy",
+        "holidays",
+        "ill"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-24T19:45:39+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "aef101d2466671a61aab",
+      "title": "ILL - Happy Holidays | PS5 Games",
+      "source": "YouTube: PlayStation",
+      "url": "https://www.youtube.com/watch?v=Yixqo-wkDd4",
+      "summary": "Happy holidays.\nWISHLIST NOW!\nILL is a realistic first-person action horror game that takes you into a dark fort overtaken by a mysterious entity. A grim story, unpredictable monsters, a visceral dismemberment system, and realistic physics create an atmosphere of relentless terror.\nThe game is the first title under the Mundfish Powerhouse label and a debut project from Team Clout studio, who are horror experts and ha",
+      "published_utc": "2026-12-24T19:45:39+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "2790acb11ee4eec996a5",
       "title": "Happy holidays and Merry Christmas to all who celebrate! Hope the rest of the year is easy breezy~",
@@ -7893,18 +7915,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "e9f41169b8750fce82de",
-      "title": "10 Games That Need a Movie Adaptation",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/games-that-need-movie-adaptation/",
-      "summary": "In a world where games keep getting adapted into movies, these ten need to be next on the list. Call us, Hollywood.",
-      "published_utc": "2026-12-23T20:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7920,28 +7930,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 19:26:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 20:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
       "last_modified": "Thu, 24 Dec 2026 14:04:01 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"5195bdd04f89136305335899d885f86b\"",
-      "last_modified": "Thu, 24 Dec 2026 19:16:34 GMT"
+      "etag": "W/\"5920fd21651c98fcfdfb6ae586a11113\"",
+      "last_modified": "Thu, 24 Dec 2026 19:35:16 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"335c65d008b779a4b115b5d063cba5bd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2d72d8-a9d\"",
-      "last_modified": "Thu, 24 Dec 2026 19:30:32 GMT"
+      "etag": "W/\"6b2d79e0-a9c\"",
+      "last_modified": "Thu, 24 Dec 2026 20:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 19:28:07 GMT"
+      "last_modified": "Thu, 24 Dec 2026 20:00:57 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7951,6 +7961,6 @@
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
-  "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T19:30:51.206051+00:00"
+  "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
+  "updated_utc": "2026-12-24T20:01:33.197017+00:00"
 }
