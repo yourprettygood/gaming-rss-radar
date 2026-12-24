@@ -1,5 +1,7 @@
 {
   "seen": {
+    "1e22eb2acf044b57a673": "2026-12-24T01:00:32+00:00",
+    "788fad5eb58e3b567e82": "2026-12-24T00:55:00+00:00",
     "d26df408f874918777c0": "2026-12-24T00:30:00+00:00",
     "f22eecb833593e5dd21e": "2026-12-24T00:14:49.694000+00:00",
     "577faf19a0454c6a48c3": "2026-12-24T00:14:33+00:00",
@@ -7195,24 +7197,6 @@
     },
     {
       "tokens": [
-        "0",
-        "2",
-        "5",
-        "avatar",
-        "character",
-        "crossplay",
-        "dlc",
-        "fighting",
-        "in",
-        "legends",
-        "much",
-        "patch"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-22T01:30:00+00:00"
-    },
-    {
-      "tokens": [
         "acquiring",
         "back",
         "bioware",
@@ -7372,9 +7356,35 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-24T00:14:33+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "is",
+        "nordic",
+        "on",
+        "spongebob",
+        "squarepants",
+        "thq",
+        "two"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-24T00:55:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "788fad5eb58e3b567e82",
+      "title": "THQ Nordic Is Releasing Two More SpongeBob SquarePants Games On Switch 2",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2",
+      "summary": "Cosmic Shake & Battle for Bikini Bottom resurface.\nTwo of SpongeBob's Switch games will be resurfacing on the Switch 2 in 2027 . This includes Battle for Bikini Bottom - Rehydrated (2020) and Cosmic Shake (2023).\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-24T00:55:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "d26df408f874918777c0",
       "title": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
@@ -8315,34 +8325,6 @@
         "reposts": 16,
         "replies": 5
       }
-    },
-    {
-      "id": "f5a5e8724164315a108c",
-      "title": "Story of Seasons: Grand Bazaar shipments and digital sales top one million www.gematsu.com/2026/12/stor...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5cf565d5k2k",
-      "summary": "Story of Seasons: Grand Bazaar shipments and digital sales top one million www.gematsu.com/2026/12/stor...\n[Bluesky engagement: 11 likes, 6 reposts, 0 replies]",
-      "published_utc": "2026-12-23T01:11:45.415000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 11,
-        "reposts": 6,
-        "replies": 0
-      }
-    },
-    {
-      "id": "cc33baef1c8fc8d95bfa",
-      "title": "Story of Seasons: Grand Bazaar shipments and digital sales top one million",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/story-of-seasons-grand-bazaar-shipments-and-digital-sales-top-one-million",
-      "summary": "Total shipments and digital sales for Story of Seasons: Grand Bazaar have surpassed one million …\nSource",
-      "published_utc": "2026-12-23T01:11:25+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8358,7 +8340,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 00:56:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 01:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"9cfb6e0b9214419c852994da0af5a60f\"",
@@ -8372,14 +8354,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c6eb0-ad0\"",
-      "last_modified": "Thu, 24 Dec 2026 01:00:32 GMT"
+      "etag": "W/\"6b2c75b8-ad0\"",
+      "last_modified": "Thu, 24 Dec 2026 01:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 00:58:20 GMT"
+      "last_modified": "Thu, 24 Dec 2026 01:28:25 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8390,5 +8372,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T01:01:04.575905+00:00"
+  "updated_utc": "2026-12-24T01:30:52.961773+00:00"
 }
