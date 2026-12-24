@@ -4763,32 +4763,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "cupnoodles",
-        "pack",
-        "pragmata"
-      ],
-      "source": "YouTube: Capcom USA",
-      "first_seen_utc": "2026-12-22T08:00:37+00:00"
-    },
-    {
-      "tokens": [
-        "bundle",
-        "fortnite",
-        "holiday",
-        "how",
-        "in",
-        "items",
-        "kardashian",
-        "kim",
-        "price",
-        "skin",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-22T08:00:48+00:00"
-    },
-    {
-      "tokens": [
         "1",
         "750hz",
         "800",
@@ -8309,18 +8283,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "9e7a8cd0423ac9b6da3c",
-      "title": "Samsung Display announces 5,200-nit QD-OLED TV panels and its first 83-inch model",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/samsung-display-announces-5200-nit-qd-oled-tv-panels-and-its-first-83-inch-model",
-      "summary": "Samsung Display expands its QD-OLED TV lineup for 2027 Samsung Display has announced a new generation of QD-OLED TV panels ahead of CES 2027. The company claims peak brightness of...\nKeep on reading: Samsung Display announces 5,200-nit QD-OLED TV panels and its first 83-inch model",
-      "published_utc": "2026-12-23T07:45:12+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8336,7 +8298,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 07:28:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 07:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ddd0dea2d9264e5b5e8dd7940c12175b\"",
@@ -8350,14 +8312,14 @@
       "etag": "W/\"52bb5dd90b04bedf501d6c65dd03799f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2cca19-ad1\"",
-      "last_modified": "Thu, 24 Dec 2026 07:30:33 GMT"
+      "etag": "W/\"6b2cd120-ad1\"",
+      "last_modified": "Thu, 24 Dec 2026 08:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 07:29:02 GMT"
+      "last_modified": "Thu, 24 Dec 2026 08:01:01 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8368,5 +8330,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T07:31:02.095705+00:00"
+  "updated_utc": "2026-12-24T08:01:04.647568+00:00"
 }
