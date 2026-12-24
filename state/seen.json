@@ -1,5 +1,6 @@
 {
   "seen": {
+    "59bf91aeef1c88e8a989": "2026-12-24T16:43:38+00:00",
     "cd8eabc942576a47f082": "2026-12-24T16:00:00+00:00",
     "2f6a78323c553938d2f4": "2026-12-24T16:00:00+00:00",
     "3e468c0123c84d39924f": "2026-12-24T16:00:00+00:00",
@@ -4784,74 +4785,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "25",
-        "feature",
-        "in",
-        "might",
-        "missed",
-        "movie",
-        "you",
-        "zelda"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-22T16:40:00+00:00"
-    },
-    {
-      "tokens": [
-        "300",
-        "beast",
-        "different",
-        "dlc",
-        "dying",
-        "light",
-        "original",
-        "plan"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-22T16:48:23+00:00"
-    },
-    {
-      "tokens": [
-        "creations",
-        "impossible",
-        "simple",
-        "tools"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-22T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "12",
-        "adreno",
-        "drivers",
-        "gpu",
-        "qualcomm",
-        "snapdragon",
-        "x2"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-22T17:00:47+00:00"
-    },
-    {
-      "tokens": [
-        "15",
-        "5060",
-        "65w",
-        "an",
-        "enough",
-        "is",
-        "lenovo",
-        "loq",
-        "rtx",
-        "test"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-22T17:01:20+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "art",
         "artist",
@@ -7276,9 +7209,34 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-24T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "googlebook",
+        "intel",
+        "lake",
+        "mini",
+        "os",
+        "panther",
+        "spotted"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-24T16:43:38+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "59bf91aeef1c88e8a989",
+      "title": "Googlebook OS mini-PC with Intel Panther Lake spotted",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/googlebook-os-mini-pc-with-intel-panther-lake-spotted",
+      "summary": "Googlebook OS could expand beyond laptops Googlebook OS may be coming to desktop PCs. Chrome Unboxed has discovered references to a new device codenamed Lime in the Chromium development repository....\nKeep on reading: Googlebook OS mini-PC with Intel Panther Lake spotted",
+      "published_utc": "2026-12-24T16:43:38+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "2f6a78323c553938d2f4",
       "title": "Game of the Year: #8 - Marathon Shows Bungie Still Has the Sauce",
@@ -8175,42 +8133,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "4a363b243318ef8abb14",
-      "title": "Warhounds | Official Release Trailer | XBOX",
-      "source": "YouTube: Xbox",
-      "url": "https://www.youtube.com/watch?v=ybcq06dNWsc",
-      "summary": "Warhounds is out now on XBOX Series X|S and PC with at least one month of console exclusivity!\nAssemble an elite mercenary squad, gear up for each mission, and outmaneuver your enemies in turn-based tactical combat.\nGet Warhounds:\nSUBSCRIBE TO XBOX:",
-      "published_utc": "2026-12-23T17:00:34+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "52c28dc9d3f454efc404",
-      "title": "Ninjas in Pyjamas and Oh My God Leave the LPL",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/ninjas-in-pyjamas-and-oh-my-god-leave-lpl/",
-      "summary": "Ninjas in Pyjamas have dropped out of LoL esports once again as have long-running LPL team OMG after a 14-year run in the League",
-      "published_utc": "2026-12-23T16:52:17+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "72947993ca728d09f015",
-      "title": "Intel Core Ultra 9 4950K at 5.4 GHz trades blows with Core Ultra 7 270K Plus in Geekbench leak",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/intel-core-ultra-9-4950k-at-5-4-ghz-trades-blows-with-core-ultra-7-270k-plus-in-geekbench-leak",
-      "summary": "Intel Core Ultra 9 4950K with 28 cores and 36MB cache surfaces in Geekbench 6 Following our coverage of the Intel Core Ultra 9 4950K performance in Geekbench 4 and...\nKeep on reading: Intel Core Ultra 9 4950K at 5.4 GHz trades blows with Core Ultra 7 270K Plus in Geekbench leak",
-      "published_utc": "2026-12-23T16:36:55+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8226,7 +8148,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 16:28:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 17:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
@@ -8240,14 +8162,14 @@
       "etag": "W/\"335c65d008b779a4b115b5d063cba5bd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2d48a8-a9a\"",
-      "last_modified": "Thu, 24 Dec 2026 16:30:32 GMT"
+      "etag": "W/\"6b2d4fb0-a99\"",
+      "last_modified": "Thu, 24 Dec 2026 17:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 16:30:52 GMT"
+      "last_modified": "Thu, 24 Dec 2026 17:01:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -8258,5 +8180,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T16:31:27.148690+00:00"
+  "updated_utc": "2026-12-24T17:01:33.134752+00:00"
 }
