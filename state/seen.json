@@ -1,8 +1,15 @@
 {
   "seen": {
+    "ed155205ca00349eecc9": "2026-12-24T14:15:58+00:00",
+    "adbf530949dcbb5642f8": "2026-12-24T14:15:00+00:00",
+    "44d1536ee09b8c1e5b20": "2026-12-24T14:04:19.806000+00:00",
+    "f6d6a2189f68e80e5259": "2026-12-24T14:00:44+00:00",
+    "46137ef3fa92480057c3": "2026-12-24T14:00:35+00:00",
+    "4388bb97df9f3bec3972": "2026-12-24T14:00:00+00:00",
     "53afce9db238905911d9": "2026-12-24T13:45:00+00:00",
     "f57fe2db22e6ddfd087c": "2026-12-24T13:41:09+00:00",
     "0e647a69e5bf64f3bec1": "2026-12-24T13:37:09.109000+00:00",
+    "e84fd66f31ab3e1ef4a3": "2026-12-24T13:35:56+00:00",
     "430fe9f3e398ea620ab2": "2026-12-24T13:30:00+00:00",
     "784155c1d9908c4d434b": "2026-12-24T13:24:29.878000+00:00",
     "b046acd0379c7a1bfc26": "2026-12-24T13:10:58+00:00",
@@ -4798,90 +4805,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "adds",
-        "cast",
-        "legend",
-        "of",
-        "zelda"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-22T14:05:58.036000+00:00"
-    },
-    {
-      "tokens": [
-        "com",
-        "legend",
-        "nij2",
-        "of",
-        "www",
-        "youtube",
-        "zelda"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-22T14:08:49.965000+00:00"
-    },
-    {
-      "tokens": [
-        "cast",
-        "in",
-        "movie",
-        "photos",
-        "released",
-        "sony",
-        "zelda"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-22T14:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "action",
-        "debut",
-        "legend",
-        "live",
-        "movie",
-        "of",
-        "zelda"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-22T14:19:26+00:00"
-    },
-    {
-      "tokens": [
-        "bones",
-        "broke",
-        "bungie",
-        "ever",
-        "highest",
-        "in",
-        "marathon",
-        "move",
-        "pve",
-        "reset",
-        "resulted",
-        "satisfaction"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-22T14:26:50+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "30",
-        "3d",
-        "at",
-        "doom",
-        "fps",
-        "modders",
-        "on",
-        "printer",
-        "running"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-22T14:27:06+00:00"
-    },
-    {
-      "tokens": [
         "dates",
         "guide",
         "in"
@@ -5653,19 +5576,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-23T02:45:41+00:00"
-    },
-    {
-      "tokens": [
-        "12",
-        "22",
-        "direct",
-        "legend",
-        "movie",
-        "of",
-        "zelda"
-      ],
-      "source": "YouTube: Nintendo America",
-      "first_seen_utc": "2026-12-22T14:09:30+00:00"
     },
     {
       "tokens": [
@@ -7295,9 +7205,110 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-24T13:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "17",
+        "access",
+        "early",
+        "in",
+        "on",
+        "zeverland"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-24T13:35:56+00:00"
+    },
+    {
+      "tokens": [
+        "die",
+        "dungeon",
+        "in"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-24T14:00:35+00:00"
+    },
+    {
+      "tokens": [
+        "back",
+        "but",
+        "finally",
+        "getting",
+        "hit",
+        "is",
+        "kind",
+        "of",
+        "run",
+        "simpsons",
+        "we",
+        "what"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-24T14:00:44+00:00"
+    },
+    {
+      "tokens": [
+        "available",
+        "guide",
+        "plus",
+        "ps"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-24T14:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "driver",
+        "microsoft",
+        "native",
+        "nvme",
+        "windows"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-24T14:15:58+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ed155205ca00349eecc9",
+      "title": "Microsoft confirms Native NVMe driver for Windows 11",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/microsoft-confirms-native-nvme-driver-for-windows-11",
+      "summary": "Windows 11 to receive the same NVMe storage stack as Windows Server Microsoft plans to bring its Native NVMe storage architecture to consumer versions of Windows 11. Greg Garbern, a...\nKeep on reading: Microsoft confirms Native NVMe driver for Windows 11",
+      "published_utc": "2026-12-24T14:15:58+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "adbf530949dcbb5642f8",
+      "title": "Guide: All PS Plus Games Available Now",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/guides/ps-plus-games",
+      "summary": "Every PS Plus game, updated in one place.\nOn this page, we're tracking every PS Plus game available now, including the Monthly Games in PS Plus Essential , Game Catalog games in PS Plus Extra , and Classic Games in PS Plus Premium .\nBelow you'll find all included PS5 and PS4 games, alongside upcoming additions and games leaving soon .\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-24T14:15:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "44d1536ee09b8c1e5b20",
+      "title": "Zeverland launches in Early Access on February 17, 2027 www.gematsu.com/2026/12/zeve...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5garkkvss26",
+      "summary": "Zeverland launches in Early Access on February 17, 2027 www.gematsu.com/2026/12/zeve...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-24T14:04:19.806000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
     {
       "id": "gta-6-vodka-pc-project-discontinued-take-two-takedown",
       "title": "Take-Two прикрыла один из главных неофициальных проектов GTA VI для ПК",
@@ -7312,6 +7323,30 @@
       "verification_ru": "✅ Подтверждено (VideoCardz, PC Guide, TalkEsport)"
     },
     {
+      "id": "f6d6a2189f68e80e5259",
+      "title": "The Simpsons Hit & Run is finally coming back, but what kind of remake are we getting?",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
+      "summary": "2027 Preview: A lot has changed in 20+ years, but will Activision and Beenox bear this in mind?\nSource",
+      "published_utc": "2026-12-24T14:00:44+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "46137ef3fa92480057c3",
+      "title": "Die in the Dungeon - XBOX Launch Trailer",
+      "source": "YouTube: Xbox",
+      "url": "https://www.youtube.com/watch?v=2HFFC5IuGYE",
+      "summary": "Play Die in the Dungeon Now on XBOX Series X|S & PC!\nFight your way through a mysterious dungeon in this deck-building, turn-based roguelike game where you don't use cards, but dice! Deal with enemies by combining powerful dice on your board, boost their effects with magical relics, and risk it all hoping for a good roll on unexpected encounters.\nSUBSCRIBE TO XBOX:",
+      "published_utc": "2026-12-24T14:00:35+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
       "id": "53afce9db238905911d9",
       "title": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool",
       "source": "Nintendo Life",
@@ -7319,6 +7354,18 @@
       "summary": "Like the old days?\nA new gameplay video for Tomb Raider: Legacy of Atlantis has been getting mixed reception from viewers ahead of the game's expected release on 12th February 2027 .\nHosted by Game Informer , the gameplay showcases the game's Greece location, starting off with some typical Tomb Raider exploration with a sprinkling of combat towards the end. Viewers have been quick to point out some iffy animation and",
       "published_utc": "2026-12-24T13:45:00+00:00",
       "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "e84fd66f31ab3e1ef4a3",
+      "title": "Zeverland launches in Early Access on February 17, 2027",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
+      "summary": "Zombie survival sandbox game Zeverland will launch in Early Access for PC via Steam on …\nSource",
+      "published_utc": "2026-12-24T13:35:56+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -8122,43 +8169,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "xqc-ai-cloning-indie-game-backlash",
-      "title": "xQc в центре скандала: стример клонировал инди-игру с помощью ИИ в прямом эфире",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
-      "summary": "Стример xQc на трансляции в Kick 21 декабря использовал генеративный ИИ для создания клона игры Basement to the Sky сразу после прохождения её демо. Разработчик Orange3000K заявил, что обеспокоен влиянием стримера, так как это может спровоцировать волну копий до официального релиза. Глава издателя Pretty Soon Якуб Радковский отметил, что подобные действия подрывают веру в авторское право и агентность разработчиков.",
-      "published_utc": "2026-12-23T14:28:39.778022+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: Eurogamer"
-    },
-    {
-      "id": "f727a9e858be98f3148d",
-      "title": "I Turned This 192GB Mini PC Into A SteamOS Gaming Machine!",
-      "source": "YouTube: The Game Awards",
-      "url": "https://www.youtube.com/watch?v=kBcIzTJcKPw",
-      "summary": "What happens when you install SteamOS on one of the most powerful AMD-powered mini PCs available? In this video, we find out!\nLearn More About the BOSGAME M5 Max Here:\nToday we're taking the BOSGAME M5 Max, powered by the AMD Ryzen AI Max+ PRO 495 with a massive 192GB of unified memory, and turning it into an incredibly powerful SteamOS gaming console!\nWith 16 cores, 32 threads, and up to 160GB of memory allocated to",
-      "published_utc": "2026-12-23T14:15:31+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "9ca197a2fe52aaa68110",
-      "title": "This Tiny 8K Camera Lets Me Pick The Angle AFTER Filming! Insta360 X6",
-      "source": "YouTube: The Game Awards",
-      "url": "https://www.youtube.com/watch?v=qmCFoKZMmd4",
-      "summary": "I took one walk with the Insta360 X6 and got both a widescreen YouTube video and a vertical Short out of the same recording. The part that surprised me? I didn’t even use 360 mode for that shot.\nSpecial offer on the Insta360 X6\nGet 10% off the X6 series and save up to $80 through December 28.\nShop the Insta360 Official Store\nIn this video, I test the Insta360 X6 outdoors and show you two ways to pick your shot after ",
-      "published_utc": "2026-12-23T14:12:29+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8174,28 +8184,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 13:58:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 14:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"f54f61850714ed57a470f11fbccd6455\"",
-      "last_modified": "Thu, 24 Dec 2026 13:36:55 GMT"
+      "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
+      "last_modified": "Thu, 24 Dec 2026 14:04:01 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"cf83a3aedd2934d165dd35a632554e12\"",
-      "last_modified": "Thu, 24 Dec 2026 12:23:17 GMT"
+      "etag": "W/\"b8d388fa1313626d77a7f2d7fcd96f55\"",
+      "last_modified": "Thu, 24 Dec 2026 14:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"335c65d008b779a4b115b5d063cba5bd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2d2580-a77\"",
-      "last_modified": "Thu, 24 Dec 2026 14:00:32 GMT"
+      "etag": "W/\"6b2d2b5d-a98\"",
+      "last_modified": "Thu, 24 Dec 2026 14:25:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 14:01:02 GMT"
+      "last_modified": "Thu, 24 Dec 2026 14:28:48 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -8206,5 +8216,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T14:02:12.726904+00:00"
+  "updated_utc": "2026-12-24T14:29:06.085884+00:00"
 }
