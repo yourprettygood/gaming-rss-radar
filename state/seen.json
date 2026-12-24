@@ -1,5 +1,6 @@
 {
   "seen": {
+    "41d0d26bbff462d11f74": "2026-12-24T21:00:00+00:00",
     "2f2bf5f12ee50b8b2ae1": "2026-12-24T20:00:00+00:00",
     "f41b424f7245e81492be": "2026-12-24T20:00:00+00:00",
     "aef101d2466671a61aab": "2026-12-24T19:45:39+00:00",
@@ -4738,30 +4739,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "be",
-        "day",
-        "kotor",
-        "one",
-        "pass",
-        "star",
-        "wars",
-        "won"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-22T21:00:43+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "flags",
-        "reanimal",
-        "red"
-      ],
-      "source": "YouTube: Nintendo America",
-      "first_seen_utc": "2026-12-22T21:00:34+00:00"
-    },
-    {
-      "tokens": [
         "ceo",
         "changed",
         "developers",
@@ -7006,9 +6983,36 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-24T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "begins",
+        "collaboration",
+        "exgv",
+        "join",
+        "mages",
+        "mysterious",
+        "nanoha",
+        "starward",
+        "today"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-24T21:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "41d0d26bbff462d11f74",
+      "title": "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today",
+      "source": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/24/mysterious-mages-join-starward/",
+      "summary": "Summary The collaboration kicks off today. The producer shares the story behind the collaboration.. Fan-favorite characters get brand-new outfits.\nWhat sparks will fly when mages from another world arrive in Starward ? Find out when the Starward × Magical Girl Lyrical Nanoha Exceeds collaboration begins now! Four collaboration characters will be joining the battle: Shiina Kuze, Towa Yorumi, Nanoha Takamachi, and Fate",
+      "published_utc": "2026-12-24T21:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "f41b424f7245e81492be",
       "title": "Why Nintendo Must Release a 3D Mario on Switch 2 in 2027",
@@ -7876,35 +7880,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "travis-scott-gta-6-music-video-manni-perez",
-      "title": "Трэвис Скотт выпустил клип с актрисой Люсии из GTA 6 в главной роли",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/travis-scott-releases-live-action-gta-vi-music-video-starring-lucia-actress-manni-l-perez/",
-      "summary": "Рэпер Трэвис Скотт выпустил клип на трек «Burn This Shit Down» в стиле GTA 6, снятый в Майами режиссёром Габриэлем Мозесом. В видео актриса Мэнни Л. Перес вживую исполнила роль Люсии, повторив свои образы из игры, включая побег из горящего дома и ограбление магазинов в паре со Скоттом.",
-      "published_utc": "2026-12-23T21:01:15.520584+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (IGN, BBC, NME)"
-    },
-    {
-      "id": "109ec8a9fb1bddc6056c",
-      "title": "not a day seems to go by at the moment without getting an “Important Update” email from a company that has been hacked 🫠",
-      "source": "Bluesky: Tom Warren",
-      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n5ehhv3tds2r",
-      "summary": "not a day seems to go by at the moment without getting an “Important Update” email from a company that has been hacked 🫠\n[Bluesky engagement: 5 likes, 0 reposts, 1 replies]",
-      "published_utc": "2026-12-23T20:58:52.019000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 5,
-        "reposts": 0,
-        "replies": 1
-      }
     }
   ],
   "feed_cache": {
@@ -7912,15 +7887,15 @@
       "etag": "\"268a955ad69f0bbc65ec614771b47a34\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"e97993faaf197ca4b3e26a36c989ce2a\"",
-      "last_modified": "Tue, 22 Dec 2026 18:30:00 GMT"
+      "etag": "W/\"61edf523d8c62b8317e2a525af061b09\"",
+      "last_modified": "Thu, 24 Dec 2026 21:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"b29238b7d8e99873144f2970153098ae\"",
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 20:30:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 20:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
@@ -7941,7 +7916,7 @@
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 20:28:48 GMT"
+      "last_modified": "Thu, 24 Dec 2026 21:01:21 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7952,5 +7927,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-24T20:31:03.703397+00:00"
+  "updated_utc": "2026-12-24T21:01:34.667667+00:00"
 }
