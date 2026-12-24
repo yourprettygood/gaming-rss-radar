@@ -1,5 +1,8 @@
 {
   "seen": {
+    "2eb5cfca8811d983d573": "2026-12-24T04:32:45.553000+00:00",
+    "7624c9914d470e8c742c": "2026-12-24T04:32:27+00:00",
+    "1f85f29cb0cbb4fea756": "2026-12-24T04:30:00+00:00",
     "7a3d545b231c1fe891d8": "2026-12-24T03:44:12.075000+00:00",
     "151ea1d15c9c413e1cf1": "2026-12-24T03:43:46+00:00",
     "67733ce01c3c7655437b": "2026-12-24T02:55:00+00:00",
@@ -7401,9 +7404,31 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-24T03:43:46+00:00"
+    },
+    {
+      "tokens": [
+        "disappears",
+        "eshop",
+        "incredibles",
+        "lego"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-24T04:30:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "1f85f29cb0cbb4fea756",
+      "title": "LEGO The Incredibles Disappears From The Switch eShop",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop",
+      "summary": "Uh oh.\nIn some not-so-incredible news today, the superhero game LEGO The Incredibles has disappeared from the Switch eShop and other digital storefronts.\nNormally developers provide a notice before delisting a title, but this one has gone missing with no warning . If the team at TT Games or another party provides an update, we'll let you know. In cases like this, it's often related to licensing.\nRead the full article",
+      "published_utc": "2026-12-24T04:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "7a3d545b231c1fe891d8",
       "title": "Wizardry Selection - Wizardry VI: Bane of the Cosmic Forge (Console, 1995) details new features www.gematsu.com/2026/12/wiza...",
@@ -8369,11 +8394,11 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 04:28:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 05:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"ad272598ed96a788df81be7c5e15232b\"",
-      "last_modified": "Thu, 24 Dec 2026 03:43:46 GMT"
+      "etag": "\"b77c6df5b0bb9f93b9a4f4431c7ff93b\"",
+      "last_modified": "Thu, 24 Dec 2026 04:33:32 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"aaa3da361565bfabb0a9bad1028922f4\"",
@@ -8383,14 +8408,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c9fe8-ad0\"",
-      "last_modified": "Thu, 24 Dec 2026 04:30:32 GMT"
+      "etag": "W/\"6b2ca6f0-ad0\"",
+      "last_modified": "Thu, 24 Dec 2026 05:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 04:30:57 GMT"
+      "last_modified": "Thu, 24 Dec 2026 05:00:33 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8401,5 +8426,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T04:30:59.995790+00:00"
+  "updated_utc": "2026-12-24T05:01:25.966102+00:00"
 }
