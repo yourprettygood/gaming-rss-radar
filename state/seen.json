@@ -1,5 +1,6 @@
 {
   "seen": {
+    "5ffa5abf36eea7f3b701": "2026-12-24T07:11:09+00:00",
     "36fe829447051d6a8ba2": "2026-12-24T05:23:55+00:00",
     "2eb5cfca8811d983d573": "2026-12-24T04:32:45.553000+00:00",
     "7624c9914d470e8c742c": "2026-12-24T04:32:27+00:00",
@@ -4741,6 +4742,14 @@
       "sent_utc": "2026-12-23T21:01:15.520584+00:00",
       "url": "https://rockstarintel.com/travis-scott-releases-live-action-gta-vi-music-video-starring-lucia-actress-manni-l-perez/",
       "tier": "RED"
+    },
+    {
+      "topic": "gta-6-pc-port-tequila-v060-release",
+      "summary": "GTA 6 PC Port Tequila V0.6.0 released with improvements",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-24T07:31:01.757585+00:00",
+      "url": "https://www.dsogaming.com/news/gta-6-pc-port-tequila-v0-6-0-released-with-improved-ray-tracing-fewer-stutters-and-better-performance/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -7406,9 +7415,40 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-24T04:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "6",
+        "better",
+        "fewer",
+        "gta",
+        "improved",
+        "performance",
+        "port",
+        "ray",
+        "released",
+        "stutters",
+        "tequila"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-24T07:11:09+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-pc-port-tequila-v060-release",
+      "title": "Вышла версия V0.6.0 неофициального порта GTA 6 на ПК «Tequila»",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/gta-6-pc-port-tequila-v0-6-0-released-with-improved-ray-tracing-fewer-stutters-and-better-performance/",
+      "summary": "Сайт DSOGaming сообщил о релизе версии V0.6.0 проекта GTA 6 PC Port Tequila. Обновление включает улучшенную трассировку лучей, уменьшенное количество подтормаживаний и общие улучшения производительности.",
+      "published_utc": "2026-12-24T07:31:01.757585+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "⚠️ Слух (1 источник)"
+    },
     {
       "id": "36fe829447051d6a8ba2",
       "title": "Path of Exile 2 Update 1.0.1 Released – Full Patch Notes",
@@ -8281,18 +8321,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "900f10e487d754b02f98",
-      "title": "Take-Two Shuts Down GTA 6 PC Port VODKA, But Version 0.9.1 Is Already Out",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/take-two-shuts-down-gta-6-pc-port-vodka-but-version-0-9-1-is-already-out/",
-      "summary": "A couple of days ago, we informed you about one of the best PC ports of Grand Theft Auto 6, codenamed VODKA. Well, apparently Take-Two decided to step in and shut it down. However, after its DMCA copyright strike, the PC port is back online with a brand new version. VODKA 0.9.1 appears to be … Continue reading Take-Two Shuts Down GTA 6 PC Port VODKA, But Version 0.9.1 Is Already Out →",
-      "published_utc": "2026-12-23T07:10:45+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8308,28 +8336,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 07:00:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 07:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"63709e656a581088da5f20ea0ee23adf\"",
-      "last_modified": "Thu, 24 Dec 2026 06:40:49 GMT"
+      "etag": "\"ddd0dea2d9264e5b5e8dd7940c12175b\"",
+      "last_modified": "Thu, 24 Dec 2026 07:11:04 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"aaa3da361565bfabb0a9bad1028922f4\"",
       "last_modified": "Wed, 23 Dec 2026 20:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"53de22006fe5d04b2b600b3faa8eb91e\""
+      "etag": "W/\"52bb5dd90b04bedf501d6c65dd03799f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2cc310-ad1\"",
-      "last_modified": "Thu, 24 Dec 2026 07:00:32 GMT"
+      "etag": "W/\"6b2cca19-ad1\"",
+      "last_modified": "Thu, 24 Dec 2026 07:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 07:00:01 GMT"
+      "last_modified": "Thu, 24 Dec 2026 07:29:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8340,5 +8368,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T07:01:18.795385+00:00"
+  "updated_utc": "2026-12-24T07:31:02.095705+00:00"
 }
