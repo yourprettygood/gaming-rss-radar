@@ -1,5 +1,7 @@
 {
   "seen": {
+    "63c5b97edceaa8082faf": "2026-12-24T17:07:41+00:00",
+    "02fae7ad5a0b1c203eec": "2026-12-24T17:05:42.969000+00:00",
     "59bf91aeef1c88e8a989": "2026-12-24T16:43:38+00:00",
     "cd8eabc942576a47f082": "2026-12-24T16:00:00+00:00",
     "2f6a78323c553938d2f4": "2026-12-24T16:00:00+00:00",
@@ -4350,46 +4352,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "modder-releases-noexcuse-fsr4-frame-gen-mod",
-      "summary": "Modder brings 6x FSR 4 ML-based Multi Frame Generation to three Radeon generations before ",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-21T17:01:53.786103+00:00",
-      "url": "https://videocardz.com/newz/modder-brings-6x-fsr-4-ml-based-multi-frame-generation-to-three-radeon-generations-before-amd-does-calls-it-noexcuse",
-      "tier": "RED"
-    },
-    {
-      "topic": "digital-foundry-ps3-disc-failure-warning",
-      "summary": "DF Direct Weekly #295: Hands-On With Clutch, Sony In No Rush For PS6, PS3 Discs Starting T",
-      "source": "YouTube: Digital Foundry",
-      "sent_utc": "2026-12-21T17:01:53.786103+00:00",
-      "url": "https://www.youtube.com/watch?v=lW3RD_4COw8",
-      "tier": "HOT"
-    },
-    {
-      "topic": "nvidia-relaunching-rtx-3070-ti",
-      "summary": "Nvidia Officially Relaunching a 5-Year-Old Graphics Card",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-21T17:01:53.786103+00:00",
-      "url": "https://insider-gaming.com/nvidia-officially-relaunching-a-5-year-old-graphics-card/",
-      "tier": "HOT"
-    },
-    {
-      "topic": "epic-games-ai-training-ban-defense",
-      "summary": "Epic’s AI-Friendly CEO Defends Fortnite ‘AI Training Ban’",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-21T17:01:53.786103+00:00",
-      "url": "https://insider-gaming.com/epics-ai-friendly-ceo-defends-fortnite-ai-training-ban/",
-      "tier": "HOT"
-    },
-    {
-      "topic": "wolverine-ps5-shirtless-logan-update",
-      "summary": "Marvel's Wolverine PS5 update adds shirtless Logan suit variant",
-      "source": "Push Square",
-      "sent_utc": "2026-12-21T17:31:09.788342+00:00",
-      "url": "https://www.pushsquare.com/news/2026/12/wolverine-ps5-adds-a-shirtless-logan-for-thirsty-players",
-      "tier": "HOT"
-    },
-    {
       "topic": "limited-run-games-cancels-hellblade-2-castlevania-publishing",
       "summary": "Limited Run Games cancels Hellblade 2 and Castlevania publishing",
       "source": "Bluesky: Wario64",
@@ -4783,56 +4745,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "art",
-        "artist",
-        "ayami",
-        "bloodstained",
-        "castlevania",
-        "com",
-        "engagement",
-        "exclusive",
-        "gameinformer",
-        "igarashi",
-        "is"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-22T17:05:41.888000+00:00"
-    },
-    {
-      "tokens": [
-        "admit",
-        "afraid",
-        "ai",
-        "but",
-        "claims",
-        "creator",
-        "developers",
-        "gears",
-        "it",
-        "most",
-        "of",
-        "secretly"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-22T17:11:47+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "5",
-        "alpha",
-        "arrives",
-        "citizen",
-        "host",
-        "of",
-        "star"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-22T17:13:33+00:00"
-    },
     {
       "tokens": [
         "controller",
@@ -7222,9 +7134,68 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-24T16:43:38+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "card",
+        "com",
+        "customer",
+        "egift",
+        "free",
+        "marshalls",
+        "membership",
+        "on",
+        "rewards",
+        "xfinity"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-24T17:05:42.969000+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "handhelds",
+        "laptops",
+        "rog",
+        "station",
+        "ultimate",
+        "upgrade",
+        "xg"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-24T17:07:41+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "63c5b97edceaa8082faf",
+      "title": "ROG XG Station 3 First Look – The Ultimate Upgrade for Handhelds & Laptops?",
+      "source": "YouTube: The Game Awards",
+      "url": "https://www.youtube.com/watch?v=SQmeVABzfrc",
+      "summary": "Can a single Thunderbolt 5 cable really keep a full 600W desktop RTX 5090 fed at 4K? Today we’re taking a hands-on first look at the all-new ASUS ROG XG Station 3 external GPU dock, pairing it with the cable-free ROG Astral GeForce RTX 5090 BTF Edition (32GB GDDR7) across a Thunderbolt 5 laptop, a Core Ultra 9 Mini PC, and the ROG Xbox Ally X over USB4.\nLearn More Here XG Station3:\nBuy an ASUS ROG GPU:\nBuy An SFX Pow",
+      "published_utc": "2026-12-24T17:07:41+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "02fae7ad5a0b1c203eec",
+      "title": "Free $10 Marshalls eGift Card on Xfinity Rewards customer.xfinity.com/membership",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5gkvvkook2o",
+      "summary": "Free $10 Marshalls eGift Card on Xfinity Rewards customer.xfinity.com/membership\n[Bluesky engagement: 5 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-24T17:05:42.969000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 5,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
     {
       "id": "59bf91aeef1c88e8a989",
       "title": "Googlebook OS mini-PC with Intel Panther Lake spotted",
@@ -8093,46 +8064,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "c3a350b503e5ce4fb0d0",
-      "title": "MINISFORUM adds Ryzen AI Max+ 392 with Radeon 8060S graphics to its AtomMan G1 Pro series",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/minisforum-adds-ryzen-ai-max-392-with-radeon-8060s-graphics-to-its-atomman-g1-pro-series",
-      "summary": "MINISFORUM AtomMan G1 Pro gets Strix Halo option MINISFORUM has confirmed another variant of its AtomMan G1 Pro gaming Mini-PC ahead of CES 2027. The company is expanding the series...\nKeep on reading: MINISFORUM adds Ryzen AI Max+ 392 with Radeon 8060S graphics to its AtomMan G1 Pro series",
-      "published_utc": "2026-12-23T17:27:31+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "b7c4ac401b1eed8f4d41",
-      "title": "maybe AI has already taken over everything. My car wished me Merry Christmas the other day 🙃",
-      "source": "Bluesky: Tom Warren",
-      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n5e367fzxc27",
-      "summary": "maybe AI has already taken over everything. My car wished me Merry Christmas the other day 🙃\n[Bluesky engagement: 18 likes, 2 reposts, 3 replies]",
-      "published_utc": "2026-12-23T17:18:42.391000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 18,
-        "reposts": 2,
-        "replies": 3
-      }
-    },
-    {
-      "id": "4977a1389a2245bb96bb",
-      "title": "How to Get the Fortnite Refund Claims From the FTC",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/fortnite-refund-claims-ftc/",
-      "summary": "The FTC has started Round 3 of the Fortnite refund claims, and here is everything you need to know about how to claim it.",
-      "published_utc": "2026-12-23T17:11:38+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8148,7 +8079,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 17:00:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 17:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
@@ -8162,14 +8093,14 @@
       "etag": "W/\"335c65d008b779a4b115b5d063cba5bd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2d4fb0-a99\"",
-      "last_modified": "Thu, 24 Dec 2026 17:00:32 GMT"
+      "etag": "W/\"6b2d56b9-a99\"",
+      "last_modified": "Thu, 24 Dec 2026 17:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 17:01:03 GMT"
+      "last_modified": "Thu, 24 Dec 2026 17:30:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -8180,5 +8111,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T17:01:33.134752+00:00"
+  "updated_utc": "2026-12-24T17:31:12.431440+00:00"
 }
