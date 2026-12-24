@@ -1,5 +1,10 @@
 {
   "seen": {
+    "509f7d8a93345b8fe2be": "2026-12-24T10:00:50+00:00",
+    "becf088fa2d9bbe4714e": "2026-12-24T09:58:44+00:00",
+    "1059a7d275c32fe066f6": "2026-12-24T09:58:40+00:00",
+    "be264f24c666239ad12b": "2026-12-24T09:55:40+00:00",
+    "e5f9fc38915cccc74828": "2026-12-24T09:30:00+00:00",
     "ea733ed2861d544893d5": "2026-12-24T09:00:20+00:00",
     "f5cd1077a80cfeff39ea": "2026-12-24T09:00:00+00:00",
     "7ffe733cb2cddc9add28": "2026-12-24T08:12:33+00:00",
@@ -8,6 +13,7 @@
     "2eb5cfca8811d983d573": "2026-12-24T04:32:45.553000+00:00",
     "7624c9914d470e8c742c": "2026-12-24T04:32:27+00:00",
     "1f85f29cb0cbb4fea756": "2026-12-24T04:30:00+00:00",
+    "b03b691feb26839f6d4a": "2026-12-24T04:00:00+00:00",
     "7a3d545b231c1fe891d8": "2026-12-24T03:44:12.075000+00:00",
     "151ea1d15c9c413e1cf1": "2026-12-24T03:43:46+00:00",
     "67733ce01c3c7655437b": "2026-12-24T02:55:00+00:00",
@@ -4753,6 +4759,30 @@
       "sent_utc": "2026-12-24T07:31:01.757585+00:00",
       "url": "https://www.dsogaming.com/news/gta-6-pc-port-tequila-v0-6-0-released-with-improved-ray-tracing-fewer-stutters-and-better-performance/",
       "tier": "RED"
+    },
+    {
+      "topic": "crimson-desert-switch-2-pearl-abyss-mmo",
+      "summary": "Pearl Abyss announces new Desert MMO, Crimson Desert Switch 2 port, and DLC",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-24T10:02:26.276861+00:00",
+      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+      "tier": "RED"
+    },
+    {
+      "topic": "nintendo-acquires-pux-corporation",
+      "summary": "Nintendo to acquire controlling 70% stake in image recognition firm PUX Corp",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-24T10:02:26.276861+00:00",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
+      "tier": "HOT"
+    },
+    {
+      "topic": "fortnite-ftc-settlement-vbucks-refunds",
+      "summary": "Fortnite players receive FTC settlement payouts following $520M Epic Games fine",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-24T10:02:26.276861+00:00",
+      "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4764,53 +4794,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "an",
-        "is",
-        "open",
-        "source",
-        "stutter",
-        "stuttometer",
-        "tells",
-        "tool",
-        "why",
-        "you"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-22T09:46:04+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "6",
-        "apparently",
-        "chapter",
-        "finish",
-        "fraction",
-        "gta",
-        "in",
-        "managed",
-        "most",
-        "of",
-        "only"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-22T09:55:40+00:00"
-    },
-    {
-      "tokens": [
-        "annual",
-        "begins",
-        "bonanza",
-        "of",
-        "push",
-        "square",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-22T10:00:00+00:00"
-    },
     {
       "tokens": [
         "any",
@@ -7404,9 +7387,160 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-24T09:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "do",
+        "got",
+        "guide",
+        "to",
+        "what",
+        "yourself"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-24T04:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "acquire",
+        "development",
+        "strengthen",
+        "subsidiary",
+        "to"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-24T09:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "battle",
+        "buck",
+        "consequences",
+        "epic",
+        "faces",
+        "fortnite",
+        "ftc",
+        "legal",
+        "of",
+        "old",
+        "players"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-24T09:55:40+00:00"
+    },
+    {
+      "tokens": [
+        "1292",
+        "24",
+        "answers",
+        "connections",
+        "hints",
+        "nyt",
+        "thursday",
+        "today"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-24T09:58:40+00:00"
+    },
+    {
+      "tokens": [
+        "custom",
+        "dark",
+        "develops",
+        "dimming",
+        "firmware",
+        "gamer",
+        "gigabyte",
+        "in",
+        "oled",
+        "prevent",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-24T09:58:44+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "abyss",
+        "brand",
+        "crimson",
+        "desert",
+        "is",
+        "making",
+        "mmo",
+        "pearl",
+        "studio",
+        "to"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-24T10:00:50+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "crimson-desert-switch-2-pearl-abyss-mmo",
+      "title": "Pearl Abyss анонсировала новую ММО во вселенной Desert и порт Crimson Desert на Switch 2",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+      "summary": "Генеральный директор Pearl Abyss Хо Джин Ён объявил о разработке новой MMO во вселенной Desert на движке Blackspace Engine. Продажи Crimson Desert превысили 6 млн копий за 3 месяца, подскочив годовую выручку на 419%, а релиз версии для Nintendo Switch 2 запланирован на первую половину 2027 года.",
+      "published_utc": "2026-12-24T10:02:26.276861+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Beebom, VGC, Wccftech)"
+    },
+    {
+      "id": "fortnite-ftc-settlement-vbucks-refunds",
+      "title": "Игроки Fortnite начали получать деньги по делу FTC против Epic Games",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+      "summary": "Игроки Fortnite начали получать денежные компенсации на банковские счета в рамках урегулирования иска Федеральной торговой комиссии США (FTC) к Epic Games на $520 млн из-за «теневых паттернов» и несанкционированных покупок. Заявки на выплаты принимались до июня 2025 года, однако некоторые пользователи сообщают о странных отказах.",
+      "published_utc": "2026-12-24T10:02:26.276861+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "nintendo-acquires-pux-corporation",
+      "title": "Nintendo выкупает контрольный пакет акций PUX Corporation за $1,3 млн",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
+      "summary": "Nintendo объявила о намерении увеличить свою долю в компании PUX Corporation с 49,22% до 70%, выкупив акции у Morpho Inc. за 210 млн иен (около $1,3 млн). Сделка завершится 1 апреля 2027 года, а компания PUX, специализирующаяся на технологиях распознавания изображений и тестировании софта, станет дочерним предприятием.",
+      "published_utc": "2026-12-24T10:02:26.276861+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "becf088fa2d9bbe4714e",
+      "title": "Gamer develops custom GIGABYTE OLED firmware to prevent dimming in dark games",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/gamer-develops-custom-gigabyte-oled-firmware-to-prevent-dimming-in-dark-games",
+      "summary": "Modder restores access to disabled OLED Care setting on GIGABYTE gaming monitor Custom GIGABYTE firmware restores access to Static Control. A GIGABYTE MO27Q28G owner has released a custom firmware that...\nKeep on reading: Gamer develops custom GIGABYTE OLED firmware to prevent dimming in dark games",
+      "published_utc": "2026-12-24T09:58:44+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "1059a7d275c32fe066f6",
+      "title": "NYT Connections Hints Today (#1292)—Answers for Thursday, December 24",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-24-1292/",
+      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
+      "published_utc": "2026-12-24T09:58:40+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ea733ed2861d544893d5",
       "title": "GIGABYTE teases Z990 AORUS STEALTH DUO X motherboard with two DDR5 slots and hidden connectors",
@@ -8215,71 +8349,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "gta-6-boobie-ike-actor-death-threats-lucia",
-      "title": "Актёр озвучки из GTA 6 получил угрозы убийством из-за сюжета",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/gta-6-boobie-ike-actor-received-death-threats",
-      "summary": "Майк Форбс, сыгравший Буби Айка в GTA 6, столкнулся с волной хейта и угрозами убийством от фанатов. Игроки приняли сюжетную ненависть персонажа к Люсии на свой счёт и стали заваливать актёра оскорблениями и гневными сообщениями.",
-      "published_utc": "2026-12-23T10:01:22.619045+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (GamesRadar+, Tech4Gamers)"
-    },
-    {
-      "id": "open-source-nvdriver-outperforms-nvidia-linux-driver",
-      "title": "Открытый драйвер NVDRIVER обошёл официальный драйвер NVIDIA",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/open-source-nvdriver-outperforms-nvidias-official-linux-driver-in-73-of-rtx-4080-compute-tests",
-      "summary": "Экспериментальный 오픈소스 драйвер NVDRIVER на Rust обошёл официальный драйвер NVIDIA (версии 620.73.04) в 73% тестов вычислений на RTX 4080 (46 побед из 63). Проект на базе ИИ обходит искусственные ограничения NVIDIA, но пока не даёт вывода изображения.",
-      "published_utc": "2026-12-23T10:01:22.619045+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "6561957d9332f6255657",
-      "title": "Capcom Has Removed Denuvo From Resident Evil Requiem",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/capcom-has-removed-denuvo-from-resident-evil-requiem/",
-      "summary": "Capcom has just removed the Denuvo anti-tamper tech from its latest Resident Evil game, Resident Evil Requiem. As such, those who have boycotted it can now purchase it. Well, that is if they are interested in it. Resident Evil Requiem was released in February 2026. This means that it took Capcom ten months to remove … Continue reading Capcom Has Removed Denuvo From Resident Evil Requiem →",
-      "published_utc": "2026-12-23T09:34:20+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "8e1b4969180b29bb6efe",
-      "title": "🚨 EXCLUSIVE 🚨",
-      "source": "Bluesky: billbil-kun",
-      "url": "https://bsky.app/profile/billbil-kun.bsky.social/post/3n5db3wlfcs2n",
-      "summary": "🚨 EXCLUSIVE 🚨\n\nSpongeBob SquarePants - Nintendo Switch 2\nBattle for Bikini Bottom Rehydrated and The Cosmic Shake are on their way 👀\n\nWe reveal:\n🗓️ Release dates for both games\n💰 Pricing in EUR & GBP\n💿 The physical format 🔑\n\n🔽\n🔗 www.dealabs.com/magazine/bob...\n[Link]: Bob l’éponge : Rehydrated et The Cosmic Shake seront portés sur Switch 2, voici les dates et prix — Bob l’éponge sur Switch 2 : format physique, dates ",
-      "published_utc": "2026-12-23T09:32:08.735000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "10eeb64d03b3b53b1475",
-      "title": "NYT Connections Hints Today (#1291)—Answers for Wednesday, December 23",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-23-1291/",
-      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
-      "published_utc": "2026-12-23T09:31:51+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8295,28 +8364,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 09:28:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 10:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ddd0dea2d9264e5b5e8dd7940c12175b\"",
       "last_modified": "Thu, 24 Dec 2026 07:11:04 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"5ea780430e45b313f1836ddd296856a9\"",
-      "last_modified": "Thu, 24 Dec 2026 09:00:00 GMT"
+      "etag": "W/\"b68cbb32b685a544f6053442a9f9b02f\"",
+      "last_modified": "Thu, 24 Dec 2026 09:58:42 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"52bb5dd90b04bedf501d6c65dd03799f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ce638-ad1\"",
-      "last_modified": "Thu, 24 Dec 2026 09:30:32 GMT"
+      "etag": "W/\"6b2ced40-ad0\"",
+      "last_modified": "Thu, 24 Dec 2026 10:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 10:00:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 09:26:27 GMT"
+      "last_modified": "Thu, 24 Dec 2026 10:01:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8327,5 +8396,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T09:31:12.212044+00:00"
+  "updated_utc": "2026-12-24T10:02:26.887299+00:00"
 }
