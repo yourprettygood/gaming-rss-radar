@@ -1,5 +1,7 @@
 {
   "seen": {
+    "fdce678b385ee6d3bf76": "2026-12-24T14:59:56+00:00",
+    "67911819e0a321b3b196": "2026-12-24T14:39:46+00:00",
     "ed155205ca00349eecc9": "2026-12-24T14:15:58+00:00",
     "adbf530949dcbb5642f8": "2026-12-24T14:15:00+00:00",
     "44d1536ee09b8c1e5b20": "2026-12-24T14:04:19.806000+00:00",
@@ -4805,27 +4807,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "dates",
-        "guide",
-        "in"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-22T15:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "best",
-        "digital",
-        "foundry",
-        "graphics",
-        "of"
-      ],
-      "source": "YouTube: Digital Foundry",
-      "first_seen_utc": "2026-12-22T15:00:27+00:00"
-    },
-    {
-      "tokens": [
         "16",
         "990g",
         "chassis",
@@ -7266,9 +7247,67 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-24T14:15:58+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "boosts",
+        "every",
+        "focus",
+        "gta",
+        "health",
+        "location",
+        "permanent",
+        "stamina",
+        "stat"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-24T14:39:46+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "3",
+        "499",
+        "64gb",
+        "8",
+        "display",
+        "inch",
+        "lake",
+        "mini",
+        "minix",
+        "panther",
+        "ram"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-24T14:59:56+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "fdce678b385ee6d3bf76",
+      "title": "MINIX launches $2,499 Panther Lake mini-PC with 64GB RAM and a 3.8-inch display",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/minix-launches-2499-panther-lake-mini-pc-with-64gb-ram-and-a-3-8-inch-display",
+      "summary": "MINIX EU738-AI Ultra features Intel Arc B390 graphics MINIX has launched its EU738-AI Ultra mini workstation based on Intel's Panther Lake platform. The system uses the same chassis design as...\nKeep on reading: MINIX launches $2,499 Panther Lake mini-PC with 64GB RAM and a 3.8-inch display",
+      "published_utc": "2026-12-24T14:59:56+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "67911819e0a321b3b196",
+      "title": "All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Location",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gta-6-permanent-stat-boost/",
+      "summary": "You can permanently boost the stats of Jason and Lucia in GTA 6 with some secret missions and methods, let's show you them.",
+      "published_utc": "2026-12-24T14:39:46+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ed155205ca00349eecc9",
       "title": "Microsoft confirms Native NVMe driver for Windows 11",
@@ -8113,62 +8152,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "e59200c55128f62e6f21",
-      "title": "NVIDIA App screenshot bug reportedly causes high CPU usage and excessive disk writes",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/nvidia-app-screenshot-bug-reportedly-causes-high-cpu-usage-and-excessive-disk-writes",
-      "summary": "Taking screenshots with NVIDIA Overlay may trigger unnecessary gallery rebuilds A Redditor has discovered a potential bug in the NVIDIA App that causes prolonged CPU usage and unnecessary disk writes...\nKeep on reading: NVIDIA App screenshot bug reportedly causes high CPU usage and excessive disk writes",
-      "published_utc": "2026-12-23T14:45:59+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "b6257c3b216e2dc58909",
-      "title": "Serial World delayed to 2027 www.gematsu.com/2026/12/seri...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5dsjijzes2k",
-      "summary": "Serial World delayed to 2027 www.gematsu.com/2026/12/seri...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-23T14:43:57.358000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 1,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "8c3e574fd0e72a8289bb",
-      "title": "HARUKA: Beyond the Stars delayed to 2027, crowdfunding campaign announced www.gematsu.com/2026/12/haru...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5drwtpizs2k",
-      "summary": "HARUKA: Beyond the Stars delayed to 2027, crowdfunding campaign announced www.gematsu.com/2026/12/haru...\n[Bluesky engagement: 3 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-23T14:33:31.563000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 3,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "b36f1b5c5fcd7359dbfd",
-      "title": "Black Myth: Wukong Multiplayer Mod Version 0.4.1 Released",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/black-myth-wukong-multiplayer-mod-version-0-4-1-released/",
-      "summary": "The modding team behind the multiplayer mod for Black Myth: Wukong has released a brand new version of it. This mod allows you to experience Black Myth: Wukong with your friends. So, let’s see what Version 0.4.1 brings to the table. WukongMP now has chat turned on by default. Server owners can still turn it … Continue reading Black Myth: Wukong Multiplayer Mod Version 0.4.1 Released →",
-      "published_utc": "2026-12-23T14:33:12+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8184,28 +8167,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 14:28:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 14:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
       "last_modified": "Thu, 24 Dec 2026 14:04:01 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"b8d388fa1313626d77a7f2d7fcd96f55\"",
-      "last_modified": "Thu, 24 Dec 2026 14:00:00 GMT"
+      "etag": "W/\"fbe5f80bcb8e9f030ed4eee2d7e9b004\"",
+      "last_modified": "Thu, 24 Dec 2026 14:57:24 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"335c65d008b779a4b115b5d063cba5bd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2d2c88-a98\"",
-      "last_modified": "Thu, 24 Dec 2026 14:30:32 GMT"
+      "etag": "W/\"6b2d3390-a99\"",
+      "last_modified": "Thu, 24 Dec 2026 15:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 14:31:14 GMT"
+      "last_modified": "Thu, 24 Dec 2026 15:01:01 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -8216,5 +8199,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T14:31:19.198367+00:00"
+  "updated_utc": "2026-12-24T15:01:13.674234+00:00"
 }
