@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d26df408f874918777c0": "2026-12-24T00:30:00+00:00",
     "7593bbc7095afa0aafca": "2026-12-24T00:00:00+00:00",
     "109ec8a9fb1bddc6056c": "2026-12-23T20:58:52.019000+00:00",
     "4c68f18be869a0d3ca54": "2026-12-23T20:58:00+00:00",
@@ -4280,22 +4281,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "sony-tariff-lawsuit-dismissed",
-      "summary": "Judge dismisses gamer lawsuit seeking tariff refunds from Sony",
-      "source": "Bluesky: Stephen Totilo",
-      "sent_utc": "2026-12-20T23:31:11.587953+00:00",
-      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n554wpzn322f",
-      "tier": "RED"
-    },
-    {
-      "topic": "killzone-2-unofficial-pc-port",
-      "summary": "Killzone 2 gets unofficial optimized PC port with 4K support",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-21T00:01:48.885448+00:00",
-      "url": "https://www.dsogaming.com/news/killzone-2-finally-gets-an-optimized-pc-port-with-4k-uncapped-fps-and-keyboard-mouse-support/",
-      "tier": "RED"
-    },
-    {
       "topic": "destiny-rising-shut-down-netease",
       "summary": "NetEase shuts down mobile shooter Destiny Rising",
       "source": "Insider Gaming",
@@ -4753,34 +4738,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "gacha",
-        "goes",
-        "good",
-        "holmes",
-        "in",
-        "palace",
-        "review",
-        "rpg",
-        "sherlock",
-        "silver",
-        "surprisingly"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-22T00:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "kotor",
-        "rewritten",
-        "scratch",
-        "star",
-        "wars"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-21T23:39:09+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -6427,14 +6384,6 @@
     },
     {
       "tokens": [
-        "cast",
-        "chill"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-22T00:00:18+00:00"
-    },
-    {
-      "tokens": [
         "200",
         "5",
         "83",
@@ -7429,6 +7378,18 @@
   ],
   "brief_pool": [
     {
+      "id": "d26df408f874918777c0",
+      "title": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video",
+      "summary": "Burn this shhh down.\nIt was pretty much expected after photos of Manni L. Perez on set with Travis Scott leaked earlier in the year, but here’s the Lucia actress starring alongside the American rapper in his new music video for ‘ Burn This Shit Down ’:\nThe video features numerous references to GTA 6 , as Scott refers to Perez as ‘Lu’ throughout, and a lot of the scenery resembles Leonida. The actress also wears a fam",
+      "published_utc": "2026-12-24T00:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
       "id": "7593bbc7095afa0aafca",
       "title": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning",
       "source": "Push Square",
@@ -8384,18 +8345,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "e9348c7354e8dc383a3d",
-      "title": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
-      "source": "PlayStation Blog",
-      "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
-      "summary": "Hi everyone! I’m Karim Chaoui, Senior Manager, Brand Marketing at Capcom. I recently sat down with Masato Kumazawa, producer of Resident Evil Requiem, to discuss the upcoming story DLC, spotlighting our new protagonist Canine, and what players can expect when they return to the ruins of Raccoon City.\nRead on for our conversation.\nWhy was Canine the right character to lead this story instead of a familiar series icon ",
-      "published_utc": "2026-12-23T00:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8411,7 +8360,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 23:30:00 GMT"
+      "last_modified": "Wed, 23 Dec 2026 23:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a14385e86b46690c617297709ffb8ed6\"",
@@ -8425,14 +8374,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c5999-ad1\"",
-      "last_modified": "Wed, 23 Dec 2026 23:30:33 GMT"
+      "etag": "W/\"6b2c60a2-ad0\"",
+      "last_modified": "Thu, 24 Dec 2026 00:00:34 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 23 Dec 2026 23:30:52 GMT"
+      "last_modified": "Thu, 24 Dec 2026 00:00:59 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8443,5 +8392,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-23T23:31:02.362976+00:00"
+  "updated_utc": "2026-12-24T00:01:59.376643+00:00"
 }
