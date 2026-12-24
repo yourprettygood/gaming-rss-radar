@@ -1,5 +1,9 @@
 {
   "seen": {
+    "991db6edf5da5d6b1f05": "2026-12-24T13:00:00+00:00",
+    "4116d8e7d12222b3e1a5": "2026-12-24T12:41:10+00:00",
+    "beed1171d890e97f9e8c": "2026-12-24T12:40:10+00:00",
+    "42c68f44400c6f7f21b3": "2026-12-24T12:31:56+00:00",
     "88c51d90eca6c0e3e112": "2026-12-24T12:24:52+00:00",
     "95325afab23581d09367": "2026-12-24T12:00:00+00:00",
     "4bff24ae41635c488b1a": "2026-12-24T12:00:00+00:00",
@@ -4745,6 +4749,14 @@
       "sent_utc": "2026-12-24T12:01:56.411087+00:00",
       "url": "https://videocardz.com/newz/gta-vi-multiplayer-project-promises-512-player-servers-before-official-online-mode",
       "tier": "HOT"
+    },
+    {
+      "topic": "gran-turismo-creator-ai-image-controversy",
+      "summary": "Gran Turismo creator Kaz Yamauchi under fire for AI image",
+      "source": "Push Square",
+      "sent_utc": "2026-12-24T13:01:35.512475+00:00",
+      "url": "https://www.pushsquare.com/news/2026/12/i-recreated-it-gran-turismo-creator-underfire-for-ai-slop-anniversary-post",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4756,122 +4768,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "content",
-        "control",
-        "escape",
-        "locked",
-        "pvp",
-        "season",
-        "tarkov",
-        "to",
-        "untar",
-        "until"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-22T12:31:57+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "6",
-        "adds",
-        "deformation",
-        "gta",
-        "inspired",
-        "mod",
-        "vehicle"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-22T12:42:42+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "actress",
-        "didn",
-        "during",
-        "even",
-        "filming",
-        "gta",
-        "know",
-        "mandy",
-        "on",
-        "plays",
-        "she"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-22T12:44:28+00:00"
-    },
-    {
-      "tokens": [
-        "devs",
-        "of",
-        "onimusha",
-        "regular",
-        "sword",
-        "want",
-        "way"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-22T12:44:52+00:00"
-    },
-    {
-      "tokens": [
-        "halo",
-        "hiring",
-        "lead",
-        "methodical",
-        "multiple",
-        "next",
-        "positions",
-        "started"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-22T12:53:27+00:00"
-    },
-    {
-      "tokens": [
-        "in",
-        "on",
-        "outage",
-        "platforms",
-        "prevents",
-        "signing",
-        "users"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-22T12:57:48+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "9",
-        "99",
-        "beta",
-        "fan",
-        "in",
-        "released",
-        "tournament",
-        "ue",
-        "unreal"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-22T13:01:06+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "building",
-        "dune",
-        "helldivers",
-        "otherworldly",
-        "weapons"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-22T13:00:15+00:00"
-    },
     {
       "tokens": [
         "building",
@@ -7250,9 +7146,125 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-24T12:24:52+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "adds",
+        "amd",
+        "intel",
+        "lake",
+        "memtest86",
+        "nova",
+        "support",
+        "v12",
+        "zen"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-24T12:31:56+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "as",
+        "attacks",
+        "claim",
+        "close",
+        "draws",
+        "gen",
+        "including",
+        "indie",
+        "malware",
+        "page",
+        "popular"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-24T12:40:10+00:00"
+    },
+    {
+      "tokens": [
+        "able",
+        "capcom",
+        "company",
+        "do",
+        "enabling",
+        "factor",
+        "good",
+        "huge",
+        "it",
+        "of",
+        "qa",
+        "recent"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-24T12:41:10+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "anniversary",
+        "creator",
+        "gran",
+        "it",
+        "post",
+        "recreated",
+        "slop",
+        "turismo",
+        "underfire"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-24T13:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gran-turismo-creator-ai-image-controversy",
+      "title": "Создателя Gran Turismo Кадзунори Ямаути разнесли за использование ИИ",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/i-recreated-it-gran-turismo-creator-underfire-for-ai-slop-anniversary-post",
+      "summary": "В честь 29-летия серии глава Polyphony Digital Кадзунори Ямаути опубликовал арт сгенерированный с помощью ИИ, изуродовавший оригинальную обложку. Фанаты раскритиковали пост, после чего разработчик удалил картинку и заменил её на файл с оригинальной иллюстрацией, объяснив это тем, что сначала не смог найти нужный файл.",
+      "published_utc": "2026-12-24T13:01:35.512475+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "4116d8e7d12222b3e1a5",
+      "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
+      "summary": "Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games.\nRead more",
+      "published_utc": "2026-12-24T12:41:10+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "beed1171d890e97f9e8c",
+      "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+      "summary": "As 2026 comes to a close, AI-powered malware attacks have taken two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair.\nRead more",
+      "published_utc": "2026-12-24T12:40:10+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "42c68f44400c6f7f21b3",
+      "title": "MemTest86 V12 adds Intel Nova Lake and AMD Zen 6 support",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/memtest86-v12-adds-intel-nova-lake-and-amd-zen-6-support",
+      "summary": "PassMark updates its memory testing software for next-gen CPUs PassMark Software has released version 12 of MemTest86, its standalone memory diagnostic tool. The update introduces a redesigned graphical interface, four...\nKeep on reading: MemTest86 V12 adds Intel Nova Lake and AMD Zen 6 support",
+      "published_utc": "2026-12-24T12:31:56+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "88c51d90eca6c0e3e112",
       "title": "Merry Christmas from VGC!",
@@ -8068,59 +8080,6 @@
         "reposts": 0,
         "replies": 0
       }
-    },
-    {
-      "id": "fcf30bf1033ad573ebd5",
-      "title": "AfterZero: The Last Drive ‘Old Grizzly’ gameplay trailer, screenshots",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/afterzero-the-last-drive-old-grizzly-gameplay-trailer-screenshots",
-      "summary": "3DClouds has released a new gameplay trailer and screenshots for story-driven single-player driving survival adventure …\nSource",
-      "published_utc": "2026-12-23T13:00:36+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "8e74258c46aa8076c6dd",
-      "title": "Console Archives Raiden DX launches December 24 www.gematsu.com/2026/12/cons...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5dm3joq6c2k",
-      "summary": "Console Archives Raiden DX launches December 24 www.gematsu.com/2026/12/cons...\n[Bluesky engagement: 4 likes, 2 reposts, 0 replies]",
-      "published_utc": "2026-12-23T12:48:46.371000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 4,
-        "reposts": 2,
-        "replies": 0
-      }
-    },
-    {
-      "id": "1890d89a9a7c5e7baad9",
-      "title": "Google open-sources VROOOM, a CPU-based Vulkan 1.4 driver written in Rust",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/google-open-sources-vrooom-a-cpu-based-vulkan-1-4-driver-written-in-rust",
-      "summary": "Google develops Rust-based alternative to Mesa's Lavapipe Vulkan driver Another Vulkan driver that does not require GPU acceleration. Google has published the source code for VROOOM (Vulkan Rust Out-of-Order Machine),...\nKeep on reading: Google open-sources VROOOM, a CPU-based Vulkan 1.4 driver written in Rust",
-      "published_utc": "2026-12-23T12:43:22+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "ftc-sues-roblox-child-safety-lawsuit",
-      "title": "ФТК США и два штата подали в суд на Roblox из-за хищников",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
-      "summary": "Федеральная торговая комиссия США вместе с властями штатов Юта и Пенсильвания подала в суд на Roblox Corporation и гендиректора Дэвида Башуки. В иск вошли обвинения в утаивании рисков для детей, обмане с родительским контролем ради прибыли и нарушении приватности несовершеннолетних.",
-      "published_utc": "2026-12-23T12:31:32.590683+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Eurogamer, Reuters, Silicon Republic)"
     }
   ],
   "feed_cache": {
@@ -8136,7 +8095,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 12:28:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 12:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ddd0dea2d9264e5b5e8dd7940c12175b\"",
@@ -8150,14 +8109,14 @@
       "etag": "W/\"335c65d008b779a4b115b5d063cba5bd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2d1068-a74\"",
-      "last_modified": "Thu, 24 Dec 2026 12:30:32 GMT"
+      "etag": "W/\"6b2d1770-a77\"",
+      "last_modified": "Thu, 24 Dec 2026 13:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Thu, 24 Dec 2026 10:00:50 GMT"
+      "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 12:31:13 GMT"
+      "last_modified": "Thu, 24 Dec 2026 13:01:01 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8168,5 +8127,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T12:31:31.650725+00:00"
+  "updated_utc": "2026-12-24T13:01:35.974666+00:00"
 }
