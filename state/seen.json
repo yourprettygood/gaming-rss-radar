@@ -1,5 +1,6 @@
 {
   "seen": {
+    "b87392f239c54fb17755": "2026-12-24T15:51:30+00:00",
     "7da6424dfd265cc60ced": "2026-12-24T15:17:08.050000+00:00",
     "c61edfda64592d3c7726": "2026-12-24T15:10:29+00:00",
     "da7ea83a7bd80e277810": "2026-12-24T15:00:19+00:00",
@@ -4804,50 +4805,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "astralis",
-        "bucharest",
-        "depart",
-        "pgl",
-        "staehr",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-22T15:58:09+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "classic",
-        "in",
-        "of",
-        "onimusha",
-        "revives",
-        "style",
-        "sublime",
-        "sword",
-        "utterly",
-        "way",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-22T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "added",
-        "classics",
-        "in",
-        "plus",
-        "ps",
-        "revisiting",
-        "worth"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-22T16:00:12+00:00"
-    },
-    {
-      "tokens": [
         "0",
         "5",
         "asrock",
@@ -7307,9 +7264,39 @@
       ],
       "source": "Bluesky: Wario64",
       "first_seen_utc": "2026-12-24T15:17:08.050000+00:00"
+    },
+    {
+      "tokens": [
+        "a380",
+        "arc",
+        "card",
+        "crowxis",
+        "graphics",
+        "in",
+        "intel",
+        "late",
+        "low",
+        "profile",
+        "single",
+        "slot"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-24T15:51:30+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "b87392f239c54fb17755",
+      "title": "Crowxis launches single-slot low-profile Intel Arc A380 graphics card in late 2026",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/crowxis-launches-single-slot-low-profile-intel-arc-a380-graphics-card-in-late-2026",
+      "summary": "Intel Alchemist gets another graphics card four years after launch Crowxis, formerly known as Kuroutoshikou, has announced a new graphics card based on Intel's Arc A380 GPU. The company is...\nKeep on reading: Crowxis launches single-slot low-profile Intel Arc A380 graphics card in late 2026",
+      "published_utc": "2026-12-24T15:51:30+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "7da6424dfd265cc60ced",
       "title": "Ace Combat Live Music Fest. 2026 www.youtube.com/watch?v=ULN3...",
@@ -8206,42 +8193,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "b314dddf1cbe041a718e",
-      "title": "Top 10 Highest-Rated Video Games of 2026",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/top-10-games-of-2026/",
-      "summary": "2026 was a great year for games, with many titles that deserve their flowers. These ten stood above the rest in terms of critical reviews.",
-      "published_utc": "2026-12-23T16:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "f852f301868df93b0d1f",
-      "title": "Did the Genshin Impact Story End? Teyvat Chapter & Future Speculations",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/genshin-impact-story-end/",
-      "summary": "Did the story of Genshin Impact end? Let's look at what HoYoverse has told us so far and what the game suggests will happen in the future.",
-      "published_utc": "2026-12-23T15:47:39+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "2c9ef4a903a0b2128cdd",
-      "title": "Philips Evnia launches 710Hz triple-mode gaming monitor for $238 in China",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/philips-evnia-launches-710hz-triple-mode-gaming-monitor-for-238-in-china",
-      "summary": "Philips upgrades its triple-mode gaming monitor Philips has listed its Evnia 27M4N5500VT gaming monitor on JD.com in China for 1,599 RMB (around $238). The company published the specifications last week,...\nKeep on reading: Philips Evnia launches 710Hz triple-mode gaming monitor for $238 in China",
-      "published_utc": "2026-12-23T15:43:11+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8257,7 +8208,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 15:30:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 16:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
@@ -8271,14 +8222,14 @@
       "etag": "W/\"335c65d008b779a4b115b5d063cba5bd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2d3a98-a99\"",
-      "last_modified": "Thu, 24 Dec 2026 15:30:32 GMT"
+      "etag": "W/\"6b2d41a0-a98\"",
+      "last_modified": "Thu, 24 Dec 2026 16:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 15:30:56 GMT"
+      "last_modified": "Thu, 24 Dec 2026 16:01:06 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -8289,5 +8240,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T15:31:32.171155+00:00"
+  "updated_utc": "2026-12-24T16:01:41.250339+00:00"
 }
