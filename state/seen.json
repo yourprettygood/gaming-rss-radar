@@ -1,5 +1,10 @@
 {
   "seen": {
+    "7da6424dfd265cc60ced": "2026-12-24T15:17:08.050000+00:00",
+    "c61edfda64592d3c7726": "2026-12-24T15:10:29+00:00",
+    "da7ea83a7bd80e277810": "2026-12-24T15:00:19+00:00",
+    "ca54a9d0de79941c4663": "2026-12-24T15:00:00+00:00",
+    "34487f26a6b1931ea017": "2026-12-24T15:00:00+00:00",
     "fdce678b385ee6d3bf76": "2026-12-24T14:59:56+00:00",
     "67911819e0a321b3b196": "2026-12-24T14:39:46+00:00",
     "ed155205ca00349eecc9": "2026-12-24T14:15:58+00:00",
@@ -4340,14 +4345,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "stalker-2-ps5-official-mods-launch",
-      "summary": "S.T.A.L.K.E.R. 2 official mod support launches on PS5 today",
-      "source": "PlayStation Blog",
-      "sent_utc": "2026-12-21T15:31:14.940309+00:00",
-      "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
-      "tier": "HOT"
-    },
-    {
       "topic": "43bbae30118d44f2cc1a",
       "summary": "ReStory now available for iOS, Android www.gematsu.com/2026/12/rest...",
       "source": "Bluesky: Gematsu",
@@ -4805,56 +4802,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "16",
-        "990g",
-        "chassis",
-        "gram",
-        "inch",
-        "intel",
-        "lake",
-        "lg",
-        "oled",
-        "panther",
-        "pro"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-22T15:15:37+00:00"
-    },
-    {
-      "tokens": [
-        "always",
-        "be",
-        "better",
-        "big",
-        "but",
-        "challenge",
-        "damn",
-        "expected",
-        "going",
-        "it",
-        "looks",
-        "screen"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-22T15:19:54.737000+00:00"
-    },
-    {
-      "tokens": [
-        "did",
-        "movie",
-        "of",
-        "point",
-        "talking",
-        "think",
-        "what",
-        "you",
-        "zelda"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-22T15:20:00+00:00"
-    },
     {
       "tokens": [
         "astralis",
@@ -7281,9 +7228,152 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-24T14:59:56+00:00"
+    },
+    {
+      "tokens": [
+        "ace",
+        "celebrated",
+        "combat",
+        "excellent",
+        "fest",
+        "in",
+        "live",
+        "music",
+        "soundtracks",
+        "special"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "approaches",
+        "as",
+        "charts",
+        "dominance",
+        "end",
+        "holds",
+        "japanese",
+        "year"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1440p",
+        "5k",
+        "alienware",
+        "analysis",
+        "big",
+        "ft",
+        "gpu",
+        "perf",
+        "sponsored",
+        "ultrawide"
+      ],
+      "source": "YouTube: Digital Foundry",
+      "first_seen_utc": "2026-12-24T15:00:19+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "advanced",
+        "cars",
+        "gta",
+        "how",
+        "in",
+        "keep",
+        "register",
+        "remove",
+        "stolen",
+        "to",
+        "tracker"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-24T15:10:29+00:00"
+    },
+    {
+      "tokens": [
+        "ace",
+        "com",
+        "combat",
+        "fest",
+        "live",
+        "music",
+        "uln3",
+        "www",
+        "youtube"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-24T15:17:08.050000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "7da6424dfd265cc60ced",
+      "title": "Ace Combat Live Music Fest. 2026 www.youtube.com/watch?v=ULN3...",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5getqh53s2o",
+      "summary": "Ace Combat Live Music Fest. 2026 www.youtube.com/watch?v=ULN3...\n\n'“LIVE MUSIC FEST. 2026” is the first-ever streamed band concert featuring music from the ACE COMBAT series.  Enjoy iconic tracks from across the ACE COMBAT series, reimagined through special band arrangements.'\n[Bluesky engagement: 38 likes, 19 reposts, 1 replies]",
+      "published_utc": "2026-12-24T15:17:08.050000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 38,
+        "reposts": 19,
+        "replies": 1
+      }
+    },
+    {
+      "id": "c61edfda64592d3c7726",
+      "title": "How To Register Advanced Tracker Cars in GTA 6—Keep Stolen Cars & Remove All Trackers",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/register-advanced-tracker-cars-gta-6/",
+      "summary": "If you want to keep and register the game's best cars, there are tips to do this and remove the Advanced Trackers.",
+      "published_utc": "2026-12-24T15:10:29+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "da7ea83a7bd80e277810",
+      "title": "The Big PC Ultrawide Analysis Ft. Alienware: 5K Gaming, GPU Perf, Ultrawide 1440p + More [Sponsored]",
+      "source": "YouTube: Digital Foundry",
+      "url": "https://www.youtube.com/watch?v=6WHWQhaV9u0",
+      "summary": "Note: As 5120x2160 is a significantly higher resolution than 4K, this video is mastered at 8K. 8K and 5K versions are available on the Digital Foundry Supporter Program.\nTo learn more about Alienware’s 39-inch 5K OLED Gaming Monitor, check it out here:\nExamine the DF Website:\n00:00 Intro: Ultrawide OLED Gaming\n02:02 Alienware AW3926QW & AW3426DW Specs\n03:59 Alienware AW3926QW: The GPU Cost of 5K Ultrawide\n05:25 Contr",
+      "published_utc": "2026-12-24T15:00:19+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "ca54a9d0de79941c4663",
+      "title": "Ace Combat's Excellent Soundtracks Celebrated in Special Live Music Fest Video",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/ace-combats-excellent-soundtracks-celebrated-in-special-live-music-fest-video",
+      "summary": "Song of wings.\nDie-hard fans of Ace Combat will tell you the series has some of the best original soundtracks in video games, and speaking as a die-hard fan, it's hard to argue.\nThe games have many great qualities, but a consistent high point across the fighter jet action series is the surprisingly diverse scores of each game.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-24T15:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "34487f26a6b1931ea017",
+      "title": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
+      "summary": "Rhythm Heaven Groove is back on top.\nFamitsu has published the latest boxed charts for Japan, and with Professor Layton and The New World of Steam sliding down the top ten, Rhythm Heaven Groove has returned to pole position.\nNot far behind, however, is Nintendo Switch Sports Resort which, much like the UK, will likely have long legs in the months ahead, gradually ticking up as more and more people adopt the Switch 2.",
+      "published_utc": "2026-12-24T15:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "fdce678b385ee6d3bf76",
       "title": "MINIX launches $2,499 Panther Lake mini-PC with 64GB RAM and a 3.8-inch display",
@@ -8167,28 +8257,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 14:58:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 15:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
       "last_modified": "Thu, 24 Dec 2026 14:04:01 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"fbe5f80bcb8e9f030ed4eee2d7e9b004\"",
-      "last_modified": "Thu, 24 Dec 2026 14:57:24 GMT"
+      "etag": "W/\"fa34f31fa03ac5426a0ecf28f06e13f4\"",
+      "last_modified": "Thu, 24 Dec 2026 15:10:31 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"335c65d008b779a4b115b5d063cba5bd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2d3390-a99\"",
-      "last_modified": "Thu, 24 Dec 2026 15:00:32 GMT"
+      "etag": "W/\"6b2d3a98-a99\"",
+      "last_modified": "Thu, 24 Dec 2026 15:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 15:01:01 GMT"
+      "last_modified": "Thu, 24 Dec 2026 15:30:56 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -8199,5 +8289,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T15:01:13.674234+00:00"
+  "updated_utc": "2026-12-24T15:31:32.171155+00:00"
 }
