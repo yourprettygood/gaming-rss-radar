@@ -1,7 +1,9 @@
 {
   "seen": {
+    "88c51d90eca6c0e3e112": "2026-12-24T12:24:52+00:00",
     "95325afab23581d09367": "2026-12-24T12:00:00+00:00",
     "4bff24ae41635c488b1a": "2026-12-24T12:00:00+00:00",
+    "4a8c2e1b334bba767c96": "2026-12-24T12:00:00+00:00",
     "add3ff5f6402a3cbbcfe": "2026-12-24T11:45:37+00:00",
     "8e2071678f2ec0c89e94": "2026-12-24T11:00:00+00:00",
     "e3ce57faa9a5296ada4c": "2026-12-24T10:57:06+00:00",
@@ -4313,14 +4315,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "star-wars-jedi-academy-ue5-fan-remaster",
-      "summary": "First version of Jedi Academy Unreal Engine 5 fan remaster released",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-21T12:31:24.206697+00:00",
-      "url": "https://www.dsogaming.com/news/first-version-of-star-wars-jedi-knight-jedi-academy-unreal-engine-5-fan-remaster-released/",
-      "tier": "HOT"
-    },
-    {
       "topic": "stalker-2-ps5-official-mods-launch",
       "summary": "S.T.A.L.K.E.R. 2 official mod support launches on PS5 today",
       "source": "PlayStation Blog",
@@ -4762,81 +4756,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "achieve",
-        "controller",
-        "how",
-        "latency",
-        "negative",
-        "patent",
-        "ps6",
-        "sony",
-        "suggests"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-22T12:04:00+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "appears",
-        "effect",
-        "footage",
-        "mass",
-        "online",
-        "planned"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-22T12:07:26+00:00"
-    },
-    {
-      "tokens": [
-        "always",
-        "bioshock",
-        "briefly",
-        "but",
-        "consulted",
-        "creator",
-        "going",
-        "is",
-        "it",
-        "ken",
-        "levine",
-        "of"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-22T12:25:40+00:00"
-    },
-    {
-      "tokens": [
-        "aero",
-        "aion",
-        "ces",
-        "gigabyte",
-        "laptop",
-        "of",
-        "pictured",
-        "rtx",
-        "spark"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-22T12:28:48+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "2",
-        "5",
-        "notes",
-        "patch",
-        "released",
-        "stalker",
-        "update"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-22T12:30:11+00:00"
-    },
     {
       "tokens": [
         "content",
@@ -6964,22 +6883,6 @@
     },
     {
       "tokens": [
-        "becomes",
-        "best",
-        "cup",
-        "diana",
-        "dlc",
-        "free",
-        "in",
-        "noodle",
-        "of",
-        "pragmata"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-22T12:30:00+00:00"
-    },
-    {
-      "tokens": [
         "at",
         "icymi",
         "legend",
@@ -7320,9 +7223,48 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "anymore",
+        "ceo",
+        "five",
+        "jurassic",
+        "not",
+        "off",
+        "on",
+        "park",
+        "re",
+        "saber",
+        "shares",
+        "survival"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "christmas",
+        "merry",
+        "vgc"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-24T12:24:52+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "88c51d90eca6c0e3e112",
+      "title": "Merry Christmas from VGC!",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/merry-christmas-from-vgc-4/",
+      "summary": "Look out for our 2027 features and regular Patreon videos…\nSource",
+      "published_utc": "2026-12-24T12:24:52+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "gta-6-sixm-multiplayer-beta-512-players",
       "title": "Моддеры анонсировали бета-тест неофициального мультиплеера SixM для GTA VI на 512 игроков",
@@ -7343,6 +7285,18 @@
       "summary": "An exasperated esports writer appeals to Western League of Legends teams to never talk about scrim results again.",
       "published_utc": "2026-12-24T12:00:00+00:00",
       "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "4a8c2e1b334bba767c96",
+      "title": "'We're Not Five Years Off Anymore': Saber CEO Shares Update on Jurassic Park: Survival",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/were-not-five-years-off-anymore-saber-ceo-shares-update-on-jurassic-park-survival",
+      "summary": "\"I feel really really good about it\".\nIt's now been over three years since the initial announcement of Jurassic Park: Survival , and in all that time, we've not seen hide nor hair of the game.\nDetails remain scarce; all we know is it's a first-person adventure in development at Saber Interactive, in collaboration with Amblin Entertainment, and that you play a scientist who's left behind on Isla Nublar in the aftermat",
+      "published_utc": "2026-12-24T12:00:00+00:00",
+      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -8182,28 +8136,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 11:58:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 12:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ddd0dea2d9264e5b5e8dd7940c12175b\"",
       "last_modified": "Thu, 24 Dec 2026 07:11:04 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"9d1bc171a081aa36ebe4a3740fbd92f6\"",
-      "last_modified": "Thu, 24 Dec 2026 12:00:00 GMT"
+      "etag": "W/\"cf83a3aedd2934d165dd35a632554e12\"",
+      "last_modified": "Thu, 24 Dec 2026 12:23:17 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"335c65d008b779a4b115b5d063cba5bd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2d0960-acf\"",
-      "last_modified": "Thu, 24 Dec 2026 12:00:32 GMT"
+      "etag": "W/\"6b2d1068-a74\"",
+      "last_modified": "Thu, 24 Dec 2026 12:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 10:00:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 12:01:13 GMT"
+      "last_modified": "Thu, 24 Dec 2026 12:31:13 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8214,5 +8168,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T12:01:57.087090+00:00"
+  "updated_utc": "2026-12-24T12:31:31.650725+00:00"
 }
