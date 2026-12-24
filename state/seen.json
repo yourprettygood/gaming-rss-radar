@@ -4744,18 +4744,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "capcom",
-        "cup",
-        "diana",
-        "noodle",
-        "outfit",
-        "pragmata"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-22T01:45:00+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "bananza",
         "biggest",
@@ -4771,18 +4759,6 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-22T03:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "16",
-        "access",
-        "early",
-        "in",
-        "monsterest",
-        "on"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-22T02:00:16+00:00"
     },
     {
       "tokens": [
@@ -7370,6 +7346,22 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-24T00:55:00+00:00"
+    },
+    {
+      "tokens": [
+        "becomes",
+        "best",
+        "cup",
+        "diana",
+        "dlc",
+        "free",
+        "in",
+        "noodle",
+        "of",
+        "pragmata"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-22T12:30:00+00:00"
     }
   ],
   "brief_pool": [
@@ -8283,48 +8275,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "star-wars-kotor-remake-nintendo-switch-2",
-      "title": "Слух: Star Wars: Knights of the Old Republic Remake выйдет на Nintendo Switch 2",
-      "source": "YouTube: Nintendo America",
-      "url": "https://www.youtube.com/watch?v=DQkzaW_jhP0",
-      "summary": "Анонсирован ремейк Star Wars: Knights of the Old Republic для Nintendo Switch 2 от студии Saber Interactive в сотрудничестве с Lucasfilm Games. Игра создана с нуля, включает полную озвучку главного героя, компаньонов Бастилу, дроида HK-47 и вуки Заалбара, а также боевку в реальном времени с тактической паузой.",
-      "published_utc": "2026-12-23T01:31:31.808409+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "⚠️ Слух (1 источник)"
-    },
-    {
-      "id": "sony-ps5-security-tips-social-engineering-scandal",
-      "title": "Sony массово рассылает советы по безопасности на фоне скандала с взломами PS5",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/sony-sends-security-tips-to-all-ps5-players-amid-ongoing-social-engineering-scandal",
-      "summary": "Sony разослала игрокам уведомления и email с призывом включить passkeys (привязанные к биометрии) и остерегаться фишинга. Однако ютубер SpawnPoiint сообщает о возможных утечках данных из базы Sony, а эксперты отмечают, что соц-инженерия обходит защиту независимо от наличия passkey.",
-      "published_utc": "2026-12-23T01:31:31.808409+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: Push Square"
-    },
-    {
-      "id": "evangelion-sonic-racing-crossworlds-crossover",
-      "title": "Анонсирован кроссовер Evangelion с аркадой Sonic Racing: CrossWorlds",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5cfdc3gpc2r",
-      "summary": "Опубликован трейлер кроссовера с франшизой Evangelion для игры Sonic Racing: CrossWorlds. Релиз саму игры запланирован на 12 января 2027 года.",
-      "published_utc": "2026-12-23T01:31:31.808409+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 81,
-        "reposts": 16,
-        "replies": 5
-      }
     }
   ],
   "feed_cache": {
@@ -8340,7 +8290,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 01:30:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 02:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"9cfb6e0b9214419c852994da0af5a60f\"",
@@ -8354,14 +8304,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c75b8-ad0\"",
-      "last_modified": "Thu, 24 Dec 2026 01:30:32 GMT"
+      "etag": "W/\"6b2c7cc0-ad0\"",
+      "last_modified": "Thu, 24 Dec 2026 02:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 01:28:25 GMT"
+      "last_modified": "Thu, 24 Dec 2026 02:00:00 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8372,5 +8322,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T01:30:52.961773+00:00"
+  "updated_utc": "2026-12-24T02:01:05.192758+00:00"
 }
