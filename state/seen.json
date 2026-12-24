@@ -1,5 +1,6 @@
 {
   "seen": {
+    "36fe829447051d6a8ba2": "2026-12-24T05:23:55+00:00",
     "2eb5cfca8811d983d573": "2026-12-24T04:32:45.553000+00:00",
     "7624c9914d470e8c742c": "2026-12-24T04:32:27+00:00",
     "1f85f29cb0cbb4fea756": "2026-12-24T04:30:00+00:00",
@@ -7418,6 +7419,18 @@
   ],
   "brief_pool": [
     {
+      "id": "36fe829447051d6a8ba2",
+      "title": "Path of Exile 2 Update 1.0.1 Released – Full Patch Notes",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/patches/path-of-exile-2-update-1-0-1-released-full-patch-notes/",
+      "summary": "Grinding Gear Games has just released Title Update 1.0.1 for Path of Exile 2 and shared its full patch notes. So, let’s see what this first major update brings to the table. Patch 1.0.1 for Path of Exile 2 brings new items, skill changes, and many fixes. It also adds more content to Conquerors of … Continue reading Path of Exile 2 Update 1.0.1 Released – Full Patch Notes →",
+      "published_utc": "2026-12-24T05:23:55+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
       "id": "1f85f29cb0cbb4fea756",
       "title": "LEGO The Incredibles Disappears From The Switch eShop",
       "source": "Nintendo Life",
@@ -8334,51 +8347,6 @@
         "reposts": 0,
         "replies": 1
       }
-    },
-    {
-      "id": "hollow-knight-silksong-steelslayer-expansion",
-      "title": "Анонсировано бесплатное дополнение Steelslayer для Hollow Knight: Silksong",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
-      "summary": "Team Cherry официально анонсировала бесплатное расширение «Steelslayer» для Hollow Knight: Silksong. Релиз масштабного дополнения запланирован на 2027 год.",
-      "published_utc": "2026-12-23T05:31:11.209050+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Gematsu, Noisy Pixel, TheGamer, OpenCritic)"
-    },
-    {
-      "id": "433bbed50a394cb2143c",
-      "title": "Hollow Knight: Silksong free expansion 'Steelslayer' announced www.gematsu.com/2026/12/holl...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5csy6jcl22k",
-      "summary": "Hollow Knight: Silksong free expansion 'Steelslayer' announced www.gematsu.com/2026/12/holl...\n[Bluesky engagement: 16 likes, 8 reposts, 0 replies]",
-      "published_utc": "2026-12-23T05:19:30.452000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 16,
-        "reposts": 8,
-        "replies": 0
-      }
-    },
-    {
-      "id": "aae88632c73938c0ca3b",
-      "title": "Hollow Knight: Silksong - Steelslayer Teaser (2nd expansion arriving 2027) www.youtube.com/watch?v=CEJm...",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5csmhnlc22r",
-      "summary": "Hollow Knight: Silksong - Steelslayer Teaser (2nd expansion arriving 2027) www.youtube.com/watch?v=CEJm...\n\n\"Fight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\"\n[Bluesky engagement: 153 likes, 46 reposts, 5 replies]",
-      "published_utc": "2026-12-23T05:12:57.376000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 153,
-        "reposts": 46,
-        "replies": 5
-      }
     }
   ],
   "feed_cache": {
@@ -8394,7 +8362,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 05:00:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 05:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"b77c6df5b0bb9f93b9a4f4431c7ff93b\"",
@@ -8405,17 +8373,17 @@
       "last_modified": "Wed, 23 Dec 2026 20:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
+      "etag": "W/\"53de22006fe5d04b2b600b3faa8eb91e\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ca6f0-ad0\"",
-      "last_modified": "Thu, 24 Dec 2026 05:00:32 GMT"
+      "etag": "W/\"6b2cadf9-ad0\"",
+      "last_modified": "Thu, 24 Dec 2026 05:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 05:00:33 GMT"
+      "last_modified": "Thu, 24 Dec 2026 05:30:56 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8426,5 +8394,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T05:01:25.966102+00:00"
+  "updated_utc": "2026-12-24T05:31:47.334171+00:00"
 }
