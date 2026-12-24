@@ -1,5 +1,8 @@
 {
   "seen": {
+    "dd454e5eb41a553e6e86": "2026-12-24T02:04:34.939000+00:00",
+    "8a245dafd5d2980c57e2": "2026-12-24T02:03:44+00:00",
+    "658a8d685c94b83b27fd": "2026-12-24T01:55:00+00:00",
     "1e22eb2acf044b57a673": "2026-12-24T01:00:32+00:00",
     "788fad5eb58e3b567e82": "2026-12-24T00:55:00+00:00",
     "d26df408f874918777c0": "2026-12-24T00:30:00+00:00",
@@ -7362,9 +7365,74 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-22T12:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "icymi",
+        "legend",
+        "movie",
+        "of",
+        "poster",
+        "zelda"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-24T01:55:00+00:00"
+    },
+    {
+      "tokens": [
+        "available",
+        "pawty",
+        "sign",
+        "test",
+        "ups",
+        "wonderpaws"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-24T02:03:44+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "dd454e5eb41a553e6e86",
+      "title": "WonderPaws 'Pawty Test' sign-ups now available www.gematsu.com/2026/12/wond...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5eykkc3l227",
+      "summary": "WonderPaws 'Pawty Test' sign-ups now available www.gematsu.com/2026/12/wond...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-24T02:04:34.939000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "8a245dafd5d2980c57e2",
+      "title": "WonderPaws ‘Pawty Test’ sign-ups now available",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/wonderpaws-pawty-test-sign-ups-now-available",
+      "summary": "Publisher Farlight Games and developer Cat Paw Latte have released a new trailer and opened …\nSource",
+      "published_utc": "2026-12-24T02:03:44+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "658a8d685c94b83b27fd",
+      "title": "ICYMI: Here's A Look At The Legend Of Zelda's Movie Poster",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster",
+      "summary": "Link's live-action debut.\nAlongside the first trailer for The Legend of Zelda movie this week, Nintendo and Sony have also shared the first promotional poster.\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-24T01:55:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "788fad5eb58e3b567e82",
       "title": "THQ Nordic Is Releasing Two More SpongeBob SquarePants Games On Switch 2",
@@ -8247,34 +8315,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "1cab1271686ec710810a",
-      "title": "Danganronpa 2x2 'Characters' trailer www.gematsu.com/2026/12/dang...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5cidblkgk2k",
-      "summary": "Danganronpa 2x2 'Characters' trailer www.gematsu.com/2026/12/dang...\n[Bluesky engagement: 7 likes, 1 reposts, 0 replies]",
-      "published_utc": "2026-12-23T02:08:51.605000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 7,
-        "reposts": 1,
-        "replies": 0
-      }
-    },
-    {
-      "id": "a405572001cef63bded7",
-      "title": "Danganronpa 2×2 ‘Characters’ trailer",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/danganronpa-2x2-characters-trailer",
-      "summary": "Publisher Spike Chunsoft and developer Gemdrops have released a new trailer for Danganronpa 2×2 introducing …\nSource",
-      "published_utc": "2026-12-23T02:08:29+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8290,11 +8330,11 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 02:00:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 02:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"9cfb6e0b9214419c852994da0af5a60f\"",
-      "last_modified": "Thu, 24 Dec 2026 00:21:51 GMT"
+      "etag": "\"7d30a1c7f054c42dcda2c4f9c9f8feff\"",
+      "last_modified": "Thu, 24 Dec 2026 02:03:44 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"aaa3da361565bfabb0a9bad1028922f4\"",
@@ -8304,14 +8344,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c7cc0-ad0\"",
-      "last_modified": "Thu, 24 Dec 2026 02:00:32 GMT"
+      "etag": "W/\"6b2c83c8-ad1\"",
+      "last_modified": "Thu, 24 Dec 2026 02:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 02:00:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 02:29:45 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8322,5 +8362,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T02:01:05.192758+00:00"
+  "updated_utc": "2026-12-24T02:30:54.985788+00:00"
 }
