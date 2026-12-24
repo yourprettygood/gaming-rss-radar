@@ -1,5 +1,6 @@
 {
   "seen": {
+    "9ea7b175a45404c345c0": "2026-12-24T18:00:00+00:00",
     "692b24da1611b42604d7": "2026-12-24T17:51:04+00:00",
     "63c5b97edceaa8082faf": "2026-12-24T17:07:41+00:00",
     "02fae7ad5a0b1c203eec": "2026-12-24T17:05:42.969000+00:00",
@@ -4748,34 +4749,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "3",
-        "hal",
-        "in",
-        "injustice",
-        "jordan",
-        "listing",
-        "skin"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-22T18:16:26+00:00"
-    },
-    {
-      "tokens": [
-        "biggest",
-        "ever",
-        "iron",
-        "is",
-        "man",
-        "on",
-        "update",
-        "waves",
-        "wuthering"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-22T18:30:00+00:00"
-    },
-    {
-      "tokens": [
         "22376",
         "github",
         "merge",
@@ -7128,9 +7101,31 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-24T17:51:04+00:00"
+    },
+    {
+      "tokens": [
+        "added",
+        "in",
+        "plus",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-24T18:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "9ea7b175a45404c345c0",
+      "title": "All Games Added To PlayStation Plus In 2026",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/all-games-playstation-plus-2026/",
+      "summary": "Here's every game that was added to PlayStation Plus throughout the year of 2026, including both catalog additions and monthly free games.",
+      "published_utc": "2026-12-24T18:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "692b24da1611b42604d7",
       "title": "PCCOOLER RP200 monitors all six 12V-2×6 power pins and warns of current imbalance",
@@ -8015,18 +8010,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "bb7c695b71d0fc6a3710",
-      "title": "NVIDIA is back to giving away GeForce RTX 5090 graphics cards",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/nvidia-is-back-to-giving-away-geforce-rtx-5090-graphics-cards",
-      "summary": "NVIDIA has a custom NBA 2K27 RTX 5090 for Christmas NVIDIA is giving away a custom GeForce RTX 5090 Founders Edition as part of its Seasons of RTX holiday campaign....\nKeep on reading: NVIDIA is back to giving away GeForce RTX 5090 graphics cards",
-      "published_utc": "2026-12-23T18:25:30+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8042,28 +8025,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 17:58:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 18:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
       "last_modified": "Thu, 24 Dec 2026 14:04:01 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"46f1aeb0f77f60049c247efc1bb1a9d6\"",
-      "last_modified": "Thu, 24 Dec 2026 16:00:00 GMT"
+      "etag": "W/\"2ffe5dd018a2119959c16a200654b1e5\"",
+      "last_modified": "Thu, 24 Dec 2026 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"335c65d008b779a4b115b5d063cba5bd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2d5dc1-a99\"",
-      "last_modified": "Thu, 24 Dec 2026 18:00:33 GMT"
+      "etag": "W/\"6b2d64c7-a99\"",
+      "last_modified": "Thu, 24 Dec 2026 18:30:31 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 18:00:07 GMT"
+      "last_modified": "Thu, 24 Dec 2026 18:29:16 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -8074,5 +8057,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T18:01:21.587851+00:00"
+  "updated_utc": "2026-12-24T18:31:06.244250+00:00"
 }
