@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6da0175e547bf62454c8": "2026-12-24T23:13:53+00:00",
     "15087e4cd411725ab150": "2026-12-24T22:28:16+00:00",
     "862c451f569626cd96d4": "2026-12-24T22:15:23+00:00",
     "41d0d26bbff462d11f74": "2026-12-24T21:00:00+00:00",
@@ -4728,6 +4729,14 @@
       "sent_utc": "2026-12-24T14:02:12.278755+00:00",
       "url": "https://videocardz.com/newz/vodka-one-of-the-largest-unofficial-gta-vi-pc-projects-discontinued-following-take-two-takedown",
       "tier": "RED"
+    },
+    {
+      "topic": "zelda-a-link-to-the-past-pc-hd-fan-remaster",
+      "summary": "Zelda A Link to the Past PC HD Fan Remaster Released",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-24T23:31:14.070524+00:00",
+      "url": "https://www.dsogaming.com/news/the-legend-of-zelda-a-link-to-the-past-pc-hd-fan-remaster-released/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4739,49 +4748,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "action",
-        "beginner",
-        "commentary",
-        "director",
-        "of",
-        "onimusha",
-        "sword",
-        "tips",
-        "way"
-      ],
-      "source": "YouTube: Capcom USA",
-      "first_seen_utc": "2026-12-22T23:04:09+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "be",
-        "ceo",
-        "karch",
-        "kotor",
-        "logical",
-        "matt",
-        "move",
-        "next",
-        "saber"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-22T23:06:51.529000+00:00"
-    },
-    {
-      "tokens": [
-        "anyone",
-        "legend",
-        "lpl",
-        "re",
-        "shanks",
-        "signs"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-22T23:18:20+00:00"
-    },
     {
       "tokens": [
         "echoes",
@@ -7000,9 +6966,84 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-24T22:28:16+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "ceo",
+        "interactive",
+        "is",
+        "kotor",
+        "likely",
+        "logical",
+        "move",
+        "much",
+        "next",
+        "not",
+        "saber"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-23T09:15:44+00:00"
+    },
+    {
+      "tokens": [
+        "commentary",
+        "director",
+        "gan",
+        "of",
+        "onimusha",
+        "rasho",
+        "sword",
+        "way"
+      ],
+      "source": "YouTube: Capcom USA",
+      "first_seen_utc": "2026-12-24T01:00:32+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "1",
+        "2",
+        "exile",
+        "notes",
+        "of",
+        "patch",
+        "path",
+        "released",
+        "update"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-24T05:23:55+00:00"
+    },
+    {
+      "tokens": [
+        "fan",
+        "hd",
+        "legend",
+        "link",
+        "of",
+        "past",
+        "released",
+        "to",
+        "zelda"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-24T23:13:53+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "zelda-a-link-to-the-past-pc-hd-fan-remaster",
+      "title": "Релиз фанатского HD-ремастера The Legend of Zelda: A Link to the Past на ПК",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/the-legend-of-zelda-a-link-to-the-past-pc-hd-fan-remaster-released/",
+      "summary": "Сайт DSOGaming сообщил о релизе неофициального HD-ремастера классической игры The Legend of Zelda: A Link to the Past для персональных компьютеров. Детали проекта на данный момент ограничены из-за защитного экрана Cloudflare на странице источника.",
+      "published_utc": "2026-12-24T23:31:14.070524+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "15087e4cd411725ab150",
       "title": "Escape from Tarkov: Arena is Getting Its Own Expansion Hub",
@@ -7921,7 +7962,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 22:58:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 23:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
@@ -7932,17 +7973,17 @@
       "last_modified": "Thu, 24 Dec 2026 22:28:18 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"335c65d008b779a4b115b5d063cba5bd\""
+      "etag": "W/\"37cc8cac7a0a835ff26e9913e536f76f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2da410-a9c\"",
-      "last_modified": "Thu, 24 Dec 2026 23:00:32 GMT"
+      "etag": "W/\"6b2dab19-a9c\"",
+      "last_modified": "Thu, 24 Dec 2026 23:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 23:01:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 23:30:49 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7953,5 +7994,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-24T23:01:08.391892+00:00"
+  "updated_utc": "2026-12-24T23:31:14.502533+00:00"
 }
