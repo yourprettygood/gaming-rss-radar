@@ -1,5 +1,7 @@
 {
   "seen": {
+    "2790acb11ee4eec996a5": "2026-12-24T18:54:02.271000+00:00",
+    "bd4eb750435bd6ab879a": "2026-12-24T18:48:37+00:00",
     "9ea7b175a45404c345c0": "2026-12-24T18:00:00+00:00",
     "692b24da1611b42604d7": "2026-12-24T17:51:04+00:00",
     "63c5b97edceaa8082faf": "2026-12-24T17:07:41+00:00",
@@ -4354,22 +4356,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "limited-run-games-cancels-hellblade-2-castlevania-publishing",
-      "summary": "Limited Run Games cancels Hellblade 2 and Castlevania publishing",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-21T18:31:38.825667+00:00",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n575nkp2fshc",
-      "tier": "RED"
-    },
-    {
-      "topic": "mass-effect-universe-gameplay-leaks-after-bioware-shutdown",
-      "summary": "Mass Effect Universe gameplay prototypes leak after BioWare shutdown",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-21T18:31:38.825667+00:00",
-      "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
-      "tier": "HOT"
-    },
-    {
       "topic": "star-wars-kotor-remake-rewritten-from-scratch",
       "summary": "KOTOR Remake script rewritten entirely for voiced protagonist",
       "source": "Insider Gaming",
@@ -4747,109 +4733,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "22376",
-        "github",
-        "merge",
-        "pull",
-        "request",
-        "updates"
-      ],
-      "source": "GitHub DMCA",
-      "first_seen_utc": "2026-12-22T18:32:29+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "atlantis",
-        "legacy",
-        "minutes",
-        "of",
-        "raider",
-        "tomb"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-22T18:32:52+00:00"
-    },
-    {
-      "tokens": [
-        "17",
-        "aion",
-        "america",
-        "down",
-        "in",
-        "north",
-        "shutting",
-        "years"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-22T18:38:19+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "6",
-        "as",
-        "at",
-        "avengers",
-        "billion",
-        "box",
-        "brand",
-        "crosses",
-        "day",
-        "doomsday",
-        "fastest"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-22T18:41:44.637000+00:00"
-    },
-    {
-      "tokens": [
-        "an",
-        "finally",
-        "kairosoft",
-        "kochikame",
-        "on",
-        "update"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-22T18:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "as",
-        "favourite",
-        "figures",
-        "industry",
-        "japan",
-        "ocarina",
-        "of",
-        "time",
-        "top",
-        "vote",
-        "year",
-        "zelda"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-22T18:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "12",
-        "core",
-        "dgpu",
-        "graphics",
-        "lake",
-        "laptop",
-        "msi",
-        "no",
-        "panther",
-        "xe3"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-22T18:31:37+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -7111,9 +6994,72 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-24T18:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2cm",
+        "32gb",
+        "599",
+        "at",
+        "fevm",
+        "lake",
+        "memory",
+        "mini",
+        "panther",
+        "thick"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-24T18:48:37+00:00"
+    },
+    {
+      "tokens": [
+        "breezy",
+        "celebrate",
+        "christmas",
+        "easy",
+        "happy",
+        "holidays",
+        "hope",
+        "is",
+        "merry",
+        "of",
+        "rest",
+        "to"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-24T18:54:02.271000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "2790acb11ee4eec996a5",
+      "title": "Happy holidays and Merry Christmas to all who celebrate! Hope the rest of the year is easy breezy~",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5gqxlrmcs2d",
+      "summary": "Happy holidays and Merry Christmas to all who celebrate! Hope the rest of the year is easy breezy~\n[Bluesky engagement: 9 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-24T18:54:02.271000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 9,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "bd4eb750435bd6ab879a",
+      "title": "FEVM’s 2cm-thick Panther Lake mini-PC launches at $1,599 with 32GB memory",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/fevms-2cm-thick-panther-lake-mini-pc-launches-at-1599-with-32gb-memory",
+      "summary": "FEVM FNPH1 is a thinner alternative to Khadas Mind Pro FEVM's FNPH1 mini-PC has reached retail channels, with international reseller MinixPC listing the system from $1,599. We first covered this...\nKeep on reading: FEVM’s 2cm-thick Panther Lake mini-PC launches at $1,599 with 32GB memory",
+      "published_utc": "2026-12-24T18:48:37+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "9ea7b175a45404c345c0",
       "title": "All Games Added To PlayStation Plus In 2026",
@@ -7982,34 +7928,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "9716650c9a7e3c1b3200",
-      "title": "NEW: Naughty Dogs and Naughty Cats living together?",
-      "source": "Bluesky: Stephen Totilo",
-      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n5eald6ipc2y",
-      "summary": "NEW: Naughty Dogs and Naughty Cats living together?\n\nNot quite. But a trademark dispute between Sony PlayStation and a casino-game app maker over those two studio names appears to be over\n\nI first covered the clash last year. Now they've reached an agreement...\n\nwww.gamefile.news/p/naughty-do...\n[Link]: Peace on Earth: Naughty Dog vs. Naughty Cat dispute heads toward resolution — This *might* be the final Game File u",
-      "published_utc": "2026-12-23T18:55:31.257000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 4,
-        "reposts": 0,
-        "replies": 1
-      }
-    },
-    {
-      "id": "369a270b7ba15d8c7bde",
-      "title": "Saber Interactive CEO Says “We’d Love to Consider” Acquiring Mass Effect and Bringing Back Former BioWare Developers",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/saber-interactive-love-to-consider-acquiring-mass-effect",
-      "summary": "It’s a real shame that a series as important to RPGs and to gaming as Mass Effect could disappear for good. Unfortunately, that’s where things stand after EA shut down BioWare and cancelled its new game . The series’ future now depends on a company buying the rights and taking the IP away from EA.\nBig companies like PlayStation and Xbox could potentially make that happen, but there may be another studio interested in",
-      "published_utc": "2026-12-23T18:34:07+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8025,7 +7943,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 18:28:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 18:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
@@ -8039,14 +7957,14 @@
       "etag": "W/\"335c65d008b779a4b115b5d063cba5bd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2d64c7-a99\"",
-      "last_modified": "Thu, 24 Dec 2026 18:30:31 GMT"
+      "etag": "W/\"6b2d6bd0-a99\"",
+      "last_modified": "Thu, 24 Dec 2026 19:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 18:29:16 GMT"
+      "last_modified": "Thu, 24 Dec 2026 19:00:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -8057,5 +7975,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T18:31:06.244250+00:00"
+  "updated_utc": "2026-12-24T19:01:10.741086+00:00"
 }
