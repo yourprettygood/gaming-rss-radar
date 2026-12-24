@@ -1,5 +1,6 @@
 {
   "seen": {
+    "8e2071678f2ec0c89e94": "2026-12-24T11:00:00+00:00",
     "e3ce57faa9a5296ada4c": "2026-12-24T10:57:06+00:00",
     "abeda1985bfc6a88406a": "2026-12-24T10:45:00+00:00",
     "734d9a082b97f6fe8c97": "2026-12-24T10:32:26+00:00",
@@ -4776,60 +4777,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "ai",
-        "despite",
-        "epic",
-        "fortnite",
-        "gen",
-        "in",
-        "is",
-        "itself",
-        "on",
-        "prohibits",
-        "re",
-        "reading"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-22T11:07:10+00:00"
-    },
-    {
-      "tokens": [
-        "amid",
-        "dplus",
-        "kia",
-        "lck",
-        "lead",
-        "of",
-        "riot",
-        "sale",
-        "slot",
-        "to",
-        "unpaid",
-        "wages"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-22T11:09:21+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "2",
-        "arknights",
-        "devs",
-        "endfield",
-        "expanding",
-        "how",
-        "on",
-        "re",
-        "rethinking",
-        "they",
-        "version"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-22T11:31:04+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "come",
         "control",
@@ -7355,17 +7302,6 @@
     },
     {
       "tokens": [
-        "5",
-        "aaron",
-        "of",
-        "top",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-22T11:15:00+00:00"
-    },
-    {
-      "tokens": [
         "based",
         "classic",
         "fallout",
@@ -7407,6 +7343,17 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-24T10:57:06+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "john",
+        "of",
+        "top",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-23T11:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -8270,7 +8217,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 11:00:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 11:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ddd0dea2d9264e5b5e8dd7940c12175b\"",
@@ -8284,14 +8231,14 @@
       "etag": "W/\"335c65d008b779a4b115b5d063cba5bd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2cfb50-acf\"",
-      "last_modified": "Thu, 24 Dec 2026 11:00:32 GMT"
+      "etag": "W/\"6b2d0259-acf\"",
+      "last_modified": "Thu, 24 Dec 2026 11:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 10:00:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 11:00:54 GMT"
+      "last_modified": "Thu, 24 Dec 2026 11:31:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8302,5 +8249,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T11:01:17.129727+00:00"
+  "updated_utc": "2026-12-24T11:31:05.595434+00:00"
 }
