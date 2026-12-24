@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ea733ed2861d544893d5": "2026-12-24T09:00:20+00:00",
     "7ffe733cb2cddc9add28": "2026-12-24T08:12:33+00:00",
     "5ffa5abf36eea7f3b701": "2026-12-24T07:11:09+00:00",
     "36fe829447051d6a8ba2": "2026-12-24T05:23:55+00:00",
@@ -4764,37 +4765,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "based",
-        "bungie",
-        "comedy",
-        "development",
-        "halo",
-        "in",
-        "of",
-        "on",
-        "satirical",
-        "works"
-      ],
-      "source": "GamesIndustry.biz",
-      "first_seen_utc": "2026-12-22T09:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2007",
-        "dlss",
-        "dx12",
-        "native",
-        "original",
-        "path",
-        "ray",
-        "reconstruction",
-        "tracing"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-22T09:00:36+00:00"
-    },
-    {
-      "tokens": [
         "bundle",
         "date",
         "fortnite",
@@ -7408,9 +7378,39 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-24T08:12:33+00:00"
+    },
+    {
+      "tokens": [
+        "aorus",
+        "connectors",
+        "ddr5",
+        "duo",
+        "gigabyte",
+        "hidden",
+        "motherboard",
+        "slots",
+        "stealth",
+        "teases",
+        "two",
+        "z990"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-24T09:00:20+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ea733ed2861d544893d5",
+      "title": "GIGABYTE teases Z990 AORUS STEALTH DUO X motherboard with two DDR5 slots and hidden connectors",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/gigabyte-teases-z990-aorus-stealth-duo-x-motherboard-with-two-ddr5-slots-and-hidden-connectors",
+      "summary": "GIGABYTE combines STEALTH and DUO X designs for Intel Nova Lake GIGABYTE has teased another Z990 motherboard ahead of CES 2027. This time, the company is showing a STEALTH model...\nKeep on reading: GIGABYTE teases Z990 AORUS STEALTH DUO X motherboard with two DDR5 slots and hidden connectors",
+      "published_utc": "2026-12-24T09:00:20+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "7ffe733cb2cddc9add28",
       "title": "ASUS Zenbook S 16 with AMD Ryzen 9 “Medusa Point” 10-core CPU appears in retail leak",
@@ -8299,7 +8299,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 08:28:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 08:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ddd0dea2d9264e5b5e8dd7940c12175b\"",
@@ -8313,14 +8313,14 @@
       "etag": "W/\"52bb5dd90b04bedf501d6c65dd03799f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2cd828-ad1\"",
-      "last_modified": "Thu, 24 Dec 2026 08:30:32 GMT"
+      "etag": "W/\"6b2cdf30-ad1\"",
+      "last_modified": "Thu, 24 Dec 2026 09:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 08:28:41 GMT"
+      "last_modified": "Thu, 24 Dec 2026 08:56:32 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8331,5 +8331,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T08:31:24.870229+00:00"
+  "updated_utc": "2026-12-24T09:01:12.809392+00:00"
 }
