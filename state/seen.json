@@ -1,5 +1,7 @@
 {
   "seen": {
+    "15087e4cd411725ab150": "2026-12-24T22:28:16+00:00",
+    "862c451f569626cd96d4": "2026-12-24T22:15:23+00:00",
     "41d0d26bbff462d11f74": "2026-12-24T21:00:00+00:00",
     "2f2bf5f12ee50b8b2ae1": "2026-12-24T20:00:00+00:00",
     "f41b424f7245e81492be": "2026-12-24T20:00:00+00:00",
@@ -6983,9 +6985,60 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-24T21:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1293",
+        "25",
+        "answers",
+        "connections",
+        "friday",
+        "hints",
+        "nyt",
+        "today"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-24T22:15:23+00:00"
+    },
+    {
+      "tokens": [
+        "arena",
+        "escape",
+        "getting",
+        "hub",
+        "is",
+        "own",
+        "tarkov"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-24T22:28:16+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "15087e4cd411725ab150",
+      "title": "Escape from Tarkov: Arena is Getting Its Own Expansion Hub",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/tarkov-arena-expansion-hub-coming/",
+      "summary": "In a few days, Escape from Tarkov: Arena is getting an expansion hub, allowing you to spend TarCoins in exchange for various items.",
+      "published_utc": "2026-12-24T22:28:16+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "862c451f569626cd96d4",
+      "title": "NYT Connections Hints Today (#1293)—Answers for Friday, December 25",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-25-1293/",
+      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
+      "published_utc": "2026-12-24T22:15:23+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "41d0d26bbff462d11f74",
       "title": "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today",
@@ -7880,28 +7933,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 21:58:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 22:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
       "last_modified": "Thu, 24 Dec 2026 14:04:01 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"628cbcb1abe53c0b93ca6a3550167b67\"",
-      "last_modified": "Thu, 24 Dec 2026 20:00:00 GMT"
+      "etag": "W/\"78ee218554ceb655aa20ff28f8f6796d\"",
+      "last_modified": "Thu, 24 Dec 2026 22:28:18 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"335c65d008b779a4b115b5d063cba5bd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2d9600-a9c\"",
-      "last_modified": "Thu, 24 Dec 2026 22:00:32 GMT"
+      "etag": "W/\"6b2d9d08-a9d\"",
+      "last_modified": "Thu, 24 Dec 2026 22:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 21:59:10 GMT"
+      "last_modified": "Thu, 24 Dec 2026 22:30:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7912,5 +7965,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-24T22:01:03.210639+00:00"
+  "updated_utc": "2026-12-24T22:31:17.722187+00:00"
 }
