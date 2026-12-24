@@ -1,6 +1,8 @@
 {
   "seen": {
     "d26df408f874918777c0": "2026-12-24T00:30:00+00:00",
+    "f22eecb833593e5dd21e": "2026-12-24T00:14:49.694000+00:00",
+    "577faf19a0454c6a48c3": "2026-12-24T00:14:33+00:00",
     "7593bbc7095afa0aafca": "2026-12-24T00:00:00+00:00",
     "109ec8a9fb1bddc6056c": "2026-12-23T20:58:52.019000+00:00",
     "4c68f18be869a0d3ca54": "2026-12-23T20:58:00+00:00",
@@ -7374,6 +7376,19 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-24T00:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "4",
+        "change",
+        "costume",
+        "persona",
+        "revival",
+        "vol"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-24T00:14:33+00:00"
     }
   ],
   "brief_pool": [
@@ -7385,6 +7400,34 @@
       "summary": "Burn this shhh down.\nIt was pretty much expected after photos of Manni L. Perez on set with Travis Scott leaked earlier in the year, but here’s the Lucia actress starring alongside the American rapper in his new music video for ‘ Burn This Shit Down ’:\nThe video features numerous references to GTA 6 , as Scott refers to Perez as ‘Lu’ throughout, and a lot of the scenery resembles Leonida. The actress also wears a fam",
       "published_utc": "2026-12-24T00:30:00+00:00",
       "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "f22eecb833593e5dd21e",
+      "title": "Persona 4 Revival 'Costume Change Vol. 2' trailer www.gematsu.com/2026/12/pers...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5esgc3qps26",
+      "summary": "Persona 4 Revival 'Costume Change Vol. 2' trailer www.gematsu.com/2026/12/pers...\n[Bluesky engagement: 2 likes, 2 reposts, 0 replies]",
+      "published_utc": "2026-12-24T00:14:49.694000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 2,
+        "reposts": 2,
+        "replies": 0
+      }
+    },
+    {
+      "id": "577faf19a0454c6a48c3",
+      "title": "Persona 4 Revival ‘Costume Change Vol. 2’ trailer",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/persona-4-revival-costume-change-vol-2-trailer",
+      "summary": "ATLUS has released a new trailer for Persona 4 Revival introducing the second set of …\nSource",
+      "published_utc": "2026-12-24T00:14:33+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -8317,34 +8360,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "24b8b46081fb245efeb8",
-      "title": "Sonic Racing: CrossWorlds DLC 'EVANGELION Pack' launches January 13, 2027 www.gematsu.com/2026/12/soni...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5ccsvdz622k",
-      "summary": "Sonic Racing: CrossWorlds DLC 'EVANGELION Pack' launches January 13, 2027 www.gematsu.com/2026/12/soni...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-23T00:30:13.198000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "5dccd9d26bdae0f0f966",
-      "title": "Sonic Racing: CrossWorlds DLC ‘EVANGELION Pack’ launches January 13, 2027",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027",
-      "summary": "Sonic Racing: CrossWorlds downloadable content “EVANGELION Pack” will launch on January 13, 2027, SEGA announced. It …\nSource",
-      "published_utc": "2026-12-23T00:29:55+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8360,11 +8375,11 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 23 Dec 2026 23:56:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 00:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"a14385e86b46690c617297709ffb8ed6\"",
-      "last_modified": "Wed, 23 Dec 2026 22:20:27 GMT"
+      "etag": "\"c52bb0b8f61d380944939bfebe334a32\"",
+      "last_modified": "Thu, 24 Dec 2026 00:14:33 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"aaa3da361565bfabb0a9bad1028922f4\"",
@@ -8374,14 +8389,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c60a2-ad0\"",
-      "last_modified": "Thu, 24 Dec 2026 00:00:34 GMT"
+      "etag": "W/\"6b2c67a8-ad0\"",
+      "last_modified": "Thu, 24 Dec 2026 00:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 00:00:59 GMT"
+      "last_modified": "Thu, 24 Dec 2026 00:27:25 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8392,5 +8407,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T00:01:59.376643+00:00"
+  "updated_utc": "2026-12-24T00:30:54.495715+00:00"
 }
