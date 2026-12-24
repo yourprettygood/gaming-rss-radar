@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7ffe733cb2cddc9add28": "2026-12-24T08:12:33+00:00",
     "5ffa5abf36eea7f3b701": "2026-12-24T07:11:09+00:00",
     "36fe829447051d6a8ba2": "2026-12-24T05:23:55+00:00",
     "2eb5cfca8811d983d573": "2026-12-24T04:32:45.553000+00:00",
@@ -4763,24 +4764,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "1",
-        "750hz",
-        "800",
-        "asus",
-        "ces",
-        "five",
-        "monitors",
-        "nits",
-        "oled",
-        "rog",
-        "to",
-        "up"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-22T08:11:40+00:00"
-    },
-    {
-      "tokens": [
         "based",
         "bungie",
         "comedy",
@@ -7407,9 +7390,39 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-24T07:11:09+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "16",
+        "9",
+        "amd",
+        "appears",
+        "asus",
+        "core",
+        "cpu",
+        "in",
+        "leak",
+        "medusa",
+        "point"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-24T08:12:33+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "7ffe733cb2cddc9add28",
+      "title": "ASUS Zenbook S 16 with AMD Ryzen 9 “Medusa Point” 10-core CPU appears in retail leak",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/asus-zenbook-s-16-with-amd-ryzen-9-medusa-point-10-core-cpu-appears-in-retail-leak",
+      "summary": "ASUS Zenbook S 16 to receive a Zen 6 upgrade A retailer in Azerbaijan has listed an unreleased ASUS Zenbook S 16 laptop based on AMD's next-generation Medusa Point platform....\nKeep on reading: ASUS Zenbook S 16 with AMD Ryzen 9 “Medusa Point” 10-core CPU appears in retail leak",
+      "published_utc": "2026-12-24T08:12:33+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "gta-6-pc-port-tequila-v060-release",
       "title": "Вышла версия V0.6.0 неофициального порта GTA 6 на ПК «Tequila»",
@@ -8271,18 +8284,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "9ba0047407ca0567f5dc",
-      "title": "Intel Nova Lake-P Xe3P graphics gain native FP8 support in Linux drivers",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/intel-nova-lake-p-xe3p-graphics-gain-native-fp8-support-in-linux-drivers",
-      "summary": "Intel prepares Xe3P graphics for 8-bit floating-point operations Intel has merged native FP8 support for its upcoming Xe3P graphics architecture into Mesa 27.0. The changes target Xe35 (Gfx35) hardware, which...\nKeep on reading: Intel Nova Lake-P Xe3P graphics gain native FP8 support in Linux drivers",
-      "published_utc": "2026-12-23T08:30:42+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -8298,7 +8299,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 07:58:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 08:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"ddd0dea2d9264e5b5e8dd7940c12175b\"",
@@ -8312,14 +8313,14 @@
       "etag": "W/\"52bb5dd90b04bedf501d6c65dd03799f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2cd120-ad1\"",
-      "last_modified": "Thu, 24 Dec 2026 08:00:32 GMT"
+      "etag": "W/\"6b2cd828-ad1\"",
+      "last_modified": "Thu, 24 Dec 2026 08:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 08:01:01 GMT"
+      "last_modified": "Thu, 24 Dec 2026 08:28:41 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8330,5 +8331,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T08:01:04.647568+00:00"
+  "updated_utc": "2026-12-24T08:31:24.870229+00:00"
 }
