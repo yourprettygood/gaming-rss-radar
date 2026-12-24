@@ -4742,23 +4742,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2",
-        "adds",
-        "cross",
-        "divinity",
-        "gen",
-        "in",
-        "multiplayer",
-        "original",
-        "sin",
-        "surprise",
-        "update"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-22T00:55:00+00:00"
-    },
-    {
-      "tokens": [
         "capcom",
         "cup",
         "diana",
@@ -8375,11 +8358,11 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 00:28:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 00:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"c52bb0b8f61d380944939bfebe334a32\"",
-      "last_modified": "Thu, 24 Dec 2026 00:14:33 GMT"
+      "etag": "\"9cfb6e0b9214419c852994da0af5a60f\"",
+      "last_modified": "Thu, 24 Dec 2026 00:21:51 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"aaa3da361565bfabb0a9bad1028922f4\"",
@@ -8389,14 +8372,14 @@
       "etag": "W/\"785a9941ac13d28024bca5b8b9cb42de\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2c67a8-ad0\"",
-      "last_modified": "Thu, 24 Dec 2026 00:30:32 GMT"
+      "etag": "W/\"6b2c6eb0-ad0\"",
+      "last_modified": "Thu, 24 Dec 2026 01:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 23 Dec 2026 20:58:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 00:32:03 GMT"
+      "last_modified": "Thu, 24 Dec 2026 00:58:20 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
@@ -8407,5 +8390,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-23T19:30:54.698908+00:00",
-  "updated_utc": "2026-12-24T00:32:07.187130+00:00"
+  "updated_utc": "2026-12-24T01:01:04.575905+00:00"
 }
