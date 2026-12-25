@@ -4742,73 +4742,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "bazaar",
-        "digital",
-        "grand",
-        "million",
-        "of",
-        "one",
-        "sales",
-        "seasons",
-        "shipments",
-        "top"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-23T01:11:25+00:00"
-    },
-    {
-      "tokens": [
-        "12",
-        "com",
-        "crossover",
-        "crossworlds",
-        "evangelion",
-        "jan",
-        "racing",
-        "sonic",
-        "www",
-        "ylgt",
-        "youtube"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-23T01:15:10.888000+00:00"
-    },
-    {
-      "tokens": [
-        "amid",
-        "engineering",
-        "ongoing",
-        "players",
-        "scandal",
-        "security",
-        "sends",
-        "social",
-        "sony",
-        "tips",
-        "to"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-23T01:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "1",
-        "3",
-        "mon",
-        "notes",
-        "patch",
-        "pok",
-        "pokopia",
-        "to",
-        "updated",
-        "version"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-23T01:25:00+00:00"
-    },
-    {
-      "tokens": [
         "1",
         "2",
         "resort",
@@ -6992,6 +6925,20 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-23T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "bazaar",
+        "grand",
+        "million",
+        "of",
+        "sales",
+        "seasons",
+        "surpass"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-23T09:30:00+00:00"
     }
   ],
   "brief_pool": [
@@ -7861,7 +7808,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 00:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 01:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
@@ -7875,14 +7822,14 @@
       "etag": "W/\"37cc8cac7a0a835ff26e9913e536f76f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2dc030-a9d\"",
-      "last_modified": "Fri, 25 Dec 2026 01:00:32 GMT"
+      "etag": "W/\"6b2dc738-a9d\"",
+      "last_modified": "Fri, 25 Dec 2026 01:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 00:56:50 GMT"
+      "last_modified": "Fri, 25 Dec 2026 01:30:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7893,5 +7840,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T01:01:00.632402+00:00"
+  "updated_utc": "2026-12-25T01:30:58.526688+00:00"
 }
