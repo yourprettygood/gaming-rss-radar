@@ -1,5 +1,6 @@
 {
   "seen": {
+    "3edd44f89d4e4379c5c1": "2026-12-25T22:38:45+00:00",
     "31d03881e1ff735c388c": "2026-12-25T21:26:36+00:00",
     "4a488d2f2f6e71247fd2": "2026-12-25T20:00:00+00:00",
     "fea719d4b7765a3257c1": "2026-12-25T20:00:00+00:00",
@@ -4605,6 +4606,14 @@
       "sent_utc": "2026-12-25T16:01:23.613253+00:00",
       "url": "https://videocardz.com/newz/playstation-portal-gets-open-source-jailbreak",
       "tier": "RED"
+    },
+    {
+      "topic": "gta-6-pc-path-tracing-mod-vipt",
+      "summary": "GTA 6 unofficial PC path tracing reports emerge",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-25T23:01:06.645397+00:00",
+      "url": "https://www.dsogaming.com/mods/grand-theft-auto-6-just-got-a-real-time-path-tracing-on-pc/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -6153,9 +6162,39 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-25T21:26:36+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "auto",
+        "got",
+        "grand",
+        "just",
+        "on",
+        "path",
+        "real",
+        "theft",
+        "time",
+        "tracing"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-25T22:38:45+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-pc-path-tracing-mod-vipt",
+      "title": "В сети заговорили о патч-трейсинге для GTA 6 на PC",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/grand-theft-auto-6-just-got-a-real-time-path-tracing-on-pc/",
+      "summary": "У официальной GTA 6 до сих пор нет даты релиза на PC. Все текущие материалы и отчеты, связанные с ПК-версией, касаются неофициальных портов или эмуляторных сборок, заблокированных защитой Cloudflare.",
+      "published_utc": "2026-12-25T23:01:06.645397+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: DSOGaming"
+    },
     {
       "id": "31d03881e1ff735c388c",
       "title": "Every Escape from Tarkov Season 2 Modifier—UNTAR Control, Explained",
@@ -6560,7 +6599,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 22:26:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 22:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
@@ -6571,17 +6610,17 @@
       "last_modified": "Fri, 25 Dec 2026 21:26:39 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"c46408eae4f2fc9f7191989f9ffa40c1\""
+      "etag": "W/\"534a484420be1fc841c7251e4bf64de5\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2eee88-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 22:30:32 GMT"
+      "etag": "W/\"6b2ef590-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 23:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 22:25:50 GMT"
+      "last_modified": "Fri, 25 Dec 2026 23:00:57 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6592,5 +6631,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-25T22:30:53.859796+00:00"
+  "updated_utc": "2026-12-25T23:01:06.983086+00:00"
 }
