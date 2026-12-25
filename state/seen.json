@@ -1,6 +1,7 @@
 {
   "seen": {
     "4a488d2f2f6e71247fd2": "2026-12-25T20:00:00+00:00",
+    "fea719d4b7765a3257c1": "2026-12-25T20:00:00+00:00",
     "e6117395d9b94add445d": "2026-12-25T19:03:31+00:00",
     "644b256e1217091520c5": "2026-12-25T18:53:22+00:00",
     "a8a4cf7538c86fc2762d": "2026-12-25T18:25:43+00:00",
@@ -6199,6 +6200,17 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-25T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "art",
+        "best",
+        "direction",
+        "of",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-25T20:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -6210,6 +6222,18 @@
       "summary": "GTA 6 has five full, meaty chapters of incredible content, but in our ranking, only one can be the best of the best.",
       "published_utc": "2026-12-25T20:00:00+00:00",
       "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "fea719d4b7765a3257c1",
+      "title": "Game of the Year: Best PS5 Art Direction of 2026",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-art-direction-of-2026",
+      "summary": "Artfully done.\nAlongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 art direction of 2026 .\nBronze Trophy: Denshattack\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-25T20:00:00+00:00",
+      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -6618,7 +6642,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 19:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 20:14:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
@@ -6632,14 +6656,14 @@
       "etag": "W/\"c46408eae4f2fc9f7191989f9ffa40c1\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ecb60-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 20:00:32 GMT"
+      "etag": "W/\"6b2ecee4-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 20:15:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 19:59:59 GMT"
+      "last_modified": "Fri, 25 Dec 2026 20:17:15 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6649,6 +6673,6 @@
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
-  "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T20:01:35.536664+00:00"
+  "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
+  "updated_utc": "2026-12-25T20:17:29.185365+00:00"
 }
