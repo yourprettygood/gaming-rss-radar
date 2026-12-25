@@ -1,6 +1,7 @@
 {
   "seen": {
     "56981a3160d4b96e1b67": "2026-12-25T12:00:00+00:00",
+    "adb42b2e2991f6fa7d4e": "2026-12-25T12:00:00+00:00",
     "080555837f1db08be0cb": "2026-12-25T11:23:44+00:00",
     "8e77b39ee2bf8ce25c0a": "2026-12-25T11:00:00+00:00",
     "aae454ee61d8d1e12bf1": "2026-12-25T10:44:21+00:00",
@@ -4375,14 +4376,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "playstation-germany-christmas-disc-controversy",
-      "summary": "PlayStation Germany deletes awkward Christmas disc nostalgia post",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-22T12:01:45.471615+00:00",
-      "url": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
-      "tier": "HOT"
-    },
-    {
       "topic": "sony-ps6-controller-negative-latency-patent",
       "summary": "Sony patent outlines PS6 controller negative latency tech",
       "source": "Insider Gaming",
@@ -4720,35 +4713,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "at",
-        "children",
-        "commission",
-        "federal",
-        "of",
-        "online",
-        "predation",
-        "putting",
-        "risk",
-        "roblox",
-        "sexual",
-        "sues"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-23T12:21:00+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "delayed",
-        "eleven",
-        "inazuma",
-        "level"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-23T12:30:00+00:00"
-    },
     {
       "tokens": [
         "1",
@@ -6685,6 +6649,19 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-25T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "christmas",
+        "feature",
+        "merry",
+        "very",
+        "we",
+        "wish",
+        "you"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-25T12:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -6696,6 +6673,18 @@
       "summary": "If your thoughts have wandered down a bad road and you've got certain naked questions about Mandy in GTA 6, we have the answers.",
       "published_utc": "2026-12-25T12:00:00+00:00",
       "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "adb42b2e2991f6fa7d4e",
+      "title": "Feature: We Wish You a Very Merry Christmas",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
+      "summary": "Compliments of the season to you.\nMerry Christmas !\nWhether you celebrate it or not, I hope I find you in good spirits today – preferably with a mouth full of Brussel sprouts.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-25T12:00:00+00:00",
+      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7378,30 +7367,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "88c51d90eca6c0e3e112",
-      "title": "Merry Christmas from VGC!",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/news/merry-christmas-from-vgc-4/",
-      "summary": "Look out for our 2027 features and regular Patreon videos…\nSource",
-      "published_utc": "2026-12-24T12:24:52+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "gta-6-sixm-multiplayer-beta-512-players",
-      "title": "Моддеры анонсировали бета-тест неофициального мультиплеера SixM для GTA VI на 512 игроков",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gta-vi-multiplayer-project-promises-512-player-servers-before-official-online-mode",
-      "summary": "Команда разработчиков проекта SixM, вдохновленного FiveM, заявила о старте бета-доступа 24 декабря. Проект предлагает выделенные сервера на Windows/Linux (не требующие GPU и копии игры) с поддержкой скриптов на Lua 5.4 и до 512 игроков. Журналисты VideoCardz отметили, что работа лаунчера и заявленный лимит в 512 человек пока не верифицированы, а сам проект на базе неофициальных ПК-сборок рискует получить страйк от Ta",
-      "published_utc": "2026-12-24T12:01:56.411087+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7417,7 +7382,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 11:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 12:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"613316dc0528866978f5787c0fdb1102\"",
@@ -7431,14 +7396,14 @@
       "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e5ae0-a9c\"",
-      "last_modified": "Fri, 25 Dec 2026 12:00:32 GMT"
+      "etag": "W/\"6b2e61e9-a9d\"",
+      "last_modified": "Fri, 25 Dec 2026 12:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 12:01:01 GMT"
+      "last_modified": "Fri, 25 Dec 2026 12:30:57 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7449,5 +7414,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T12:01:25.588909+00:00"
+  "updated_utc": "2026-12-25T12:31:32.100104+00:00"
 }
