@@ -1,5 +1,6 @@
 {
   "seen": {
+    "aae454ee61d8d1e12bf1": "2026-12-25T10:44:21+00:00",
     "40a69b0470c7d55c394c": "2026-12-25T10:28:10+00:00",
     "1ec8b1172c825ce974a9": "2026-12-25T10:21:52+00:00",
     "605bcdf45d43f5640f7a": "2026-12-25T10:00:00+00:00",
@@ -4734,36 +4735,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "city",
-        "gta",
-        "how",
-        "liberty",
-        "online",
-        "plate",
-        "rare",
-        "to",
-        "week"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-23T10:31:37+00:00"
-    },
-    {
-      "tokens": [
-        "ai",
-        "compression",
-        "explores",
-        "file",
-        "lossless",
-        "powered",
-        "reduce",
-        "sizes",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-23T10:38:45+00:00"
-    },
-    {
-      "tokens": [
         "effect",
         "kotor",
         "mass",
@@ -5038,19 +5009,6 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-23T13:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "beyond",
-        "campaign",
-        "crowdfunding",
-        "delayed",
-        "haruka",
-        "stars",
-        "to"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-23T11:00:14+00:00"
     },
     {
       "tokens": [
@@ -5816,17 +5774,6 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-24T10:57:06+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "john",
-        "of",
-        "top",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-23T11:00:00+00:00"
     },
     {
       "tokens": [
@@ -6728,9 +6675,46 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-25T10:28:10+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "liam",
+        "of",
+        "top",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-24T11:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1989",
+        "boy",
+        "cartridge",
+        "handheld",
+        "mp3",
+        "music",
+        "player",
+        "turns"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-25T10:44:21+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "aae454ee61d8d1e12bf1",
+      "title": "New Game Boy cartridge turns Nintendo’s 1989 handheld into a MP3 music player",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/new-game-boy-cartridge-turns-nintendos-1989-handheld-into-a-mp3-music-player",
+      "summary": "Nintendo Game Boy gets a dedicated music cartridge starting at around $91 Japanese developer nanu has contacted us about its new Game Boy cartridge called \"anyway\". The cartridge turns the...\nKeep on reading: New Game Boy cartridge turns Nintendo’s 1989 handheld into a MP3 music player",
+      "published_utc": "2026-12-25T10:44:21+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "dark-souls-3-path-tracing-mod-release",
       "title": "Для Dark Souls 3 вышел масштабный мод с патч-трейсингом",
@@ -7421,42 +7405,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "e3ce57faa9a5296ada4c",
-      "title": "ASUS teases fanless Vivobook S14 for CES 2027",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/asus-teases-fanless-vivobook-s14-for-ces-2027-model-naming-points-to-intel-nova-lake",
-      "summary": "ASUS may be preparing a passively cooled Vivobook S14 ASUS has released a new teaser for its upcoming Vivobook S14 laptop ahead of CES 2027. The video asks what is...\nKeep on reading: ASUS teases fanless Vivobook S14 for CES 2027",
-      "published_utc": "2026-12-24T10:57:06+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "abeda1985bfc6a88406a",
-      "title": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
-      "summary": "I COD believe it.\nRecent figures from analytics company Circana reveal that Call of Duty: Modern Warfare 4 is currently the fifth best-selling game of 2026, trailing GTA 6 , NBA 2K27 , Resident Evil Requiem , and The Legend of Zelda: Ocarina of Time .\nA few years back, this would have been unheard of. As reported by IGN , Call of Duty has been either the number one or number two best-selling game from 2009 to 2024. H",
-      "published_utc": "2026-12-24T10:45:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "734d9a082b97f6fe8c97",
-      "title": "This Mod Turns Fallout: New Vegas Into a Classic Isometric Turn-Based RPG",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/this-mod-turns-fallout-new-vegas-into-a-classic-isometric-turn-based-rpg/",
-      "summary": "A few days ago, we informed you about a mod that turned Fallout 3 into a classic isometric turn-based RPG. And now, we have a similar mod for Fallout: New Vegas. Created by Arzachiel, this mod lets you experience Fallout: New Vegas in a completely different way, similar to that of the classic Fallout games. … Continue reading This Mod Turns Fallout: New Vegas Into a Classic Isometric Turn-Based RPG →",
-      "published_utc": "2026-12-24T10:32:26+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7472,7 +7420,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 10:28:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 11:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"613316dc0528866978f5787c0fdb1102\"",
@@ -7486,14 +7434,14 @@
       "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e45c8-a9d\"",
-      "last_modified": "Fri, 25 Dec 2026 10:30:32 GMT"
+      "etag": "W/\"6b2e4cd0-a9c\"",
+      "last_modified": "Fri, 25 Dec 2026 11:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 10:30:54 GMT"
+      "last_modified": "Fri, 25 Dec 2026 10:58:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7504,5 +7452,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T10:31:09.758123+00:00"
+  "updated_utc": "2026-12-25T11:01:10.106832+00:00"
 }
