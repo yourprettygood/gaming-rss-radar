@@ -1,5 +1,8 @@
 {
   "seen": {
+    "a336a82eace2bb72ce64": "2026-12-25T16:29:04+00:00",
+    "7a6506c9fc2b3babb6f6": "2026-12-25T16:00:00+00:00",
+    "8eb71c38590628ae0c5a": "2026-12-25T16:00:00+00:00",
     "abb03b7dd41a8182081d": "2026-12-25T15:43:45.998000+00:00",
     "5da76b000e1c66c33db5": "2026-12-25T15:24:34+00:00",
     "6e979e678dda510f44c1": "2026-12-25T15:15:50+00:00",
@@ -90,6 +93,7 @@
     "f5cd1077a80cfeff39ea": "2026-12-24T09:00:00+00:00",
     "49af6bc494f6edc11eac": "2026-12-24T08:15:24+00:00",
     "7ffe733cb2cddc9add28": "2026-12-24T08:12:33+00:00",
+    "20838b8ee65dd5525698": "2026-12-24T08:00:40+00:00",
     "5ffa5abf36eea7f3b701": "2026-12-24T07:11:09+00:00",
     "36fe829447051d6a8ba2": "2026-12-24T05:23:55+00:00",
     "2eb5cfca8811d983d573": "2026-12-24T04:32:45.553000+00:00",
@@ -6280,9 +6284,79 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-25T15:24:34+00:00"
+    },
+    {
+      "tokens": [
+        "acquires",
+        "corporation",
+        "pux"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-24T08:00:40+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "can",
+        "cheat",
+        "each",
+        "gta",
+        "in",
+        "jason",
+        "lucia",
+        "on",
+        "other"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-25T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "call",
+        "dinger",
+        "heavy",
+        "narrative",
+        "review",
+        "schro",
+        "thrillingly",
+        "told",
+        "weird",
+        "well"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-25T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "anbernic",
+        "chips",
+        "handhelds",
+        "in",
+        "mangmi",
+        "of",
+        "recycled",
+        "storage",
+        "suspected",
+        "using"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-25T16:29:04+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "a336a82eace2bb72ce64",
+      "title": "ANBERNIC and MANGMI suspected of using recycled storage chips in gaming handhelds",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/anbernic-and-mangmi-suspected-of-using-recycled-storage-chips-in-gaming-handhelds",
+      "summary": "New ANBERNIC and MANGMI handhelds reportedly show up to 60% NAND storage wear Handheld owners question whether manufacturers are using recycled storage chips. Owners of recently purchased ANBERNIC and MANGMI...\nKeep on reading: ANBERNIC and MANGMI suspected of using recycled storage chips in gaming handhelds",
+      "published_utc": "2026-12-25T16:29:04+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "playstation-portal-open-source-jailbreak",
       "title": "PlayStation Portal взломали: энтузиаст получил временный рут-доступ",
@@ -6295,6 +6369,30 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: VideoCardz"
+    },
+    {
+      "id": "7a6506c9fc2b3babb6f6",
+      "title": "Can Jason & Lucia Cheat On Each Other in GTA 6?",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/jason-lucia-cheat-gta-6/",
+      "summary": "This guide explains all about whether Jason or Lucia can cheat on each other, commit adultery, or harm their relationship in GTA 6.",
+      "published_utc": "2026-12-25T16:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "8eb71c38590628ae0c5a",
+      "title": "Review: Schrödinger's Call (Switch 2) - A Thrillingly Well-Told Narrative, Weird & Heavy",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
+      "summary": "\"Oh, you can't help that,\" said the Cat: \"We're all mad here.\".\nSchrödinger's Call launched on the Switch 1 eShop in May 2026 and October on Switch 2 . We weren't able to review it at the time, but as part of our new festive-catch-up tradition , let's open this book and take a look...\nHappy holidays from all of us here at Nintendo Life! What better way is there to help celebrate this time of connection, merriment, t",
+      "published_utc": "2026-12-25T16:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "digital-foundry-goty-2026-john-linneman",
@@ -6719,28 +6817,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 15:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 16:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"84ff3e370912734adb0cca9229242b24\"",
-      "last_modified": "Fri, 25 Dec 2026 15:43:15 GMT"
+      "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
+      "last_modified": "Fri, 25 Dec 2026 16:11:40 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"61c2c2de103a6f66e3670005ce48309b\"",
-      "last_modified": "Fri, 25 Dec 2026 14:00:00 GMT"
+      "etag": "W/\"07427b3272a4c95cd2dd8b195e4c7a63\"",
+      "last_modified": "Fri, 25 Dec 2026 16:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e9321-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 16:00:33 GMT"
+      "etag": "W/\"6b2e9a28-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 16:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 16:00:06 GMT"
+      "last_modified": "Fri, 25 Dec 2026 16:27:21 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6751,5 +6849,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T16:01:23.967620+00:00"
+  "updated_utc": "2026-12-25T16:31:08.557227+00:00"
 }
