@@ -4366,14 +4366,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "asus-rog-oled-ces-2027-750hz",
-      "summary": "ASUS confirms five ROG OLED monitors for CES 2027",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-22T08:31:02.503303+00:00",
-      "url": "https://videocardz.com/newz/asus-confirms-five-rog-oled-gaming-monitors-for-ces-2027-up-to-750hz-and-1800-nits",
-      "tier": "HOT"
-    },
-    {
       "topic": "original-stalker-dx12-path-tracing-dlss",
       "summary": "Original S.T.A.L.K.E.R. gets native DX12 path tracing",
       "source": "VideoCardz",
@@ -5628,20 +5620,6 @@
       ],
       "source": "Bluesky: Tom Warren",
       "first_seen_utc": "2026-12-23T20:58:52.019000+00:00"
-    },
-    {
-      "tokens": [
-        "25",
-        "aria",
-        "blue",
-        "delayed",
-        "in",
-        "japan",
-        "natsuoto",
-        "to"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-23T09:00:48+00:00"
     },
     {
       "tokens": [
@@ -7549,30 +7527,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ea733ed2861d544893d5",
-      "title": "GIGABYTE teases Z990 AORUS STEALTH DUO X motherboard with two DDR5 slots and hidden connectors",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gigabyte-teases-z990-aorus-stealth-duo-x-motherboard-with-two-ddr5-slots-and-hidden-connectors",
-      "summary": "GIGABYTE combines STEALTH and DUO X designs for Intel Nova Lake GIGABYTE has teased another Z990 motherboard ahead of CES 2027. This time, the company is showing a STEALTH model...\nKeep on reading: GIGABYTE teases Z990 AORUS STEALTH DUO X motherboard with two DDR5 slots and hidden connectors",
-      "published_utc": "2026-12-24T09:00:20+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "f5cd1077a80cfeff39ea",
-      "title": "Fun Off-Meta Builds to Try Before League Classic is Gone",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/league-classic-fun-off-meta-builds/",
-      "summary": "League Classic will end as a permanent game mode in January, so here are some fun off-meta builds to try for its final few weeks",
-      "published_utc": "2026-12-24T09:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7588,7 +7542,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 08:28:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 08:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"613316dc0528866978f5787c0fdb1102\"",
@@ -7602,14 +7556,14 @@
       "etag": "W/\"4289cb9db8ea037002388183fc798698\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e29a8-a9d\"",
-      "last_modified": "Fri, 25 Dec 2026 08:30:32 GMT"
+      "etag": "W/\"6b2e30b0-a9d\"",
+      "last_modified": "Fri, 25 Dec 2026 09:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 08:30:51 GMT"
+      "last_modified": "Fri, 25 Dec 2026 08:59:10 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7620,5 +7574,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T08:30:55.658561+00:00"
+  "updated_utc": "2026-12-25T09:01:06.263949+00:00"
 }
