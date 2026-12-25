@@ -4366,14 +4366,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "pragmata-cupnoodles-pack-nintendo-switch-2",
-      "summary": "PRAGMATA - CUPNOODLES PACK",
-      "source": "YouTube: Capcom USA",
-      "sent_utc": "2026-12-22T08:01:20.342910+00:00",
-      "url": "https://www.youtube.com/watch?v=vjX9xCTXrVE",
-      "tier": "RED"
-    },
-    {
       "topic": "asus-rog-oled-ces-2027-750hz",
       "summary": "ASUS confirms five ROG OLED monitors for CES 2027",
       "source": "VideoCardz",
@@ -4735,24 +4727,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "drivers",
-        "fp8",
-        "gain",
-        "graphics",
-        "in",
-        "intel",
-        "lake",
-        "linux",
-        "native",
-        "nova",
-        "support",
-        "xe3p"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-23T08:30:42+00:00"
-    },
     {
       "tokens": [
         "4080",
@@ -7599,18 +7573,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "7ffe733cb2cddc9add28",
-      "title": "ASUS Zenbook S 16 with AMD Ryzen 9 “Medusa Point” 10-core CPU appears in retail leak",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/asus-zenbook-s-16-with-amd-ryzen-9-medusa-point-10-core-cpu-appears-in-retail-leak",
-      "summary": "ASUS Zenbook S 16 to receive a Zen 6 upgrade A retailer in Azerbaijan has listed an unreleased ASUS Zenbook S 16 laptop based on AMD's next-generation Medusa Point platform....\nKeep on reading: ASUS Zenbook S 16 with AMD Ryzen 9 “Medusa Point” 10-core CPU appears in retail leak",
-      "published_utc": "2026-12-24T08:12:33+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7626,7 +7588,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 07:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 08:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"613316dc0528866978f5787c0fdb1102\"",
@@ -7640,14 +7602,14 @@
       "etag": "W/\"4289cb9db8ea037002388183fc798698\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e22a0-a9d\"",
-      "last_modified": "Fri, 25 Dec 2026 08:00:32 GMT"
+      "etag": "W/\"6b2e29a8-a9d\"",
+      "last_modified": "Fri, 25 Dec 2026 08:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 08:01:02 GMT"
+      "last_modified": "Fri, 25 Dec 2026 08:30:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7658,5 +7620,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T08:01:08.182376+00:00"
+  "updated_utc": "2026-12-25T08:30:55.658561+00:00"
 }
