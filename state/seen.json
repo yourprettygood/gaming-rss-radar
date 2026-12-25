@@ -1,5 +1,7 @@
 {
   "seen": {
+    "080555837f1db08be0cb": "2026-12-25T11:23:44+00:00",
+    "8e77b39ee2bf8ce25c0a": "2026-12-25T11:00:00+00:00",
     "aae454ee61d8d1e12bf1": "2026-12-25T10:44:21+00:00",
     "40a69b0470c7d55c394c": "2026-12-25T10:28:10+00:00",
     "1ec8b1172c825ce974a9": "2026-12-25T10:21:52+00:00",
@@ -4372,14 +4374,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-spoiler-interview-rockstar-boss-ending",
-      "summary": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and",
-      "source": "VGC",
-      "sent_utc": "2026-12-22T11:01:47.906278+00:00",
-      "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
-      "tier": "RED"
-    },
-    {
       "topic": "riot-games-forces-dplus-kia-lck-slot-sale",
       "summary": "Riot Games forces sale of Dplus KIA LCK slot",
       "source": "Insider Gaming",
@@ -4733,22 +4727,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "effect",
-        "kotor",
-        "mass",
-        "open",
-        "publisher",
-        "revival",
-        "saber",
-        "star",
-        "to",
-        "wars"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-23T11:05:24+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -6700,9 +6678,66 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-25T10:44:21+00:00"
+    },
+    {
+      "tokens": [
+        "card",
+        "chaotix",
+        "christmas",
+        "clamour",
+        "holiday",
+        "key",
+        "knuckles",
+        "letters",
+        "life",
+        "mailbox",
+        "oomph"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-25T11:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "01",
+        "3",
+        "arc",
+        "eva",
+        "evangelion",
+        "extreme",
+        "g3",
+        "intel",
+        "limited",
+        "onexplayer"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-25T11:23:44+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "080555837f1db08be0cb",
+      "title": "ONEXPLAYER 3 gets Evangelion EVA-01 limited edition with Intel Arc G3 Extreme",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/onexplayer-3-gets-evangelion-eva-01-limited-edition-with-intel-arc-g3-extreme",
+      "summary": "One-Netbook prepares another Evangelion gaming handheld One-Netbook has unveiled a limited-edition ONEXPLAYER 3 gaming handheld based on the Neon Genesis Evangelion anime. The new model features a design inspired by...\nKeep on reading: ONEXPLAYER 3 gets Evangelion EVA-01 limited edition with Intel Arc G3 Extreme",
+      "published_utc": "2026-12-25T11:23:44+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "8e77b39ee2bf8ce25c0a",
+      "title": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
+      "summary": "Issue #43 - December 2026.\nHo ho ho, welcome, one and all! Everyone here at Nintendo Life hopes you're having a wonderful day and spending the holiday with friends, family, and great video games.\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-25T11:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "aae454ee61d8d1e12bf1",
       "title": "New Game Boy cartridge turns Nintendo’s 1989 handheld into a MP3 music player",
@@ -7420,7 +7455,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 11:00:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 11:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"613316dc0528866978f5787c0fdb1102\"",
@@ -7434,14 +7469,14 @@
       "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e4cd0-a9c\"",
-      "last_modified": "Fri, 25 Dec 2026 11:00:32 GMT"
+      "etag": "W/\"6b2e53d8-a9c\"",
+      "last_modified": "Fri, 25 Dec 2026 11:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 10:58:51 GMT"
+      "last_modified": "Fri, 25 Dec 2026 11:28:31 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7452,5 +7487,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T11:01:10.106832+00:00"
+  "updated_utc": "2026-12-25T11:31:01.391597+00:00"
 }
