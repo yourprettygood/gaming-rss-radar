@@ -1,5 +1,6 @@
 {
   "seen": {
+    "91fe065b9b04ddbbfed9": "2026-12-25T06:55:29+00:00",
     "9283a28824ce6d9d039e": "2026-12-25T04:01:30.311000+00:00",
     "6da0175e547bf62454c8": "2026-12-24T23:13:53+00:00",
     "15087e4cd411725ab150": "2026-12-24T22:28:16+00:00",
@@ -6840,9 +6841,34 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-23T14:43:57.358000+00:00"
+    },
+    {
+      "tokens": [
+        "available",
+        "demo",
+        "download",
+        "fallout",
+        "hd",
+        "playable",
+        "projekt"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-25T06:55:29+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "91fe065b9b04ddbbfed9",
+      "title": "Fallout HD Projekt Playable Demo Available for Download",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/fallout-hd-projekt-playable-demo-available-for-download/",
+      "summary": "Modder ‘gameace’ has just released a playable demo for his Fallout HD Projekt. This is a must-have for all old-school Fallout fans. So, if you are one of them, you should give it a go. For those who did not know, Fallout HD Projekt aims to give the 1997 Fallout a fresh look while keeping … Continue reading Fallout HD Projekt Playable Demo Available for Download →",
+      "published_utc": "2026-12-25T06:55:29+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "9283a28824ce6d9d039e",
       "title": "Nintendo Land OST added to Nintendo Music music.nintendo.com/en-US/playli...",
@@ -7621,7 +7647,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 06:30:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 06:54:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b2dc67e-11e3\"",
@@ -7632,17 +7658,17 @@
       "last_modified": "Thu, 24 Dec 2026 22:28:18 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"37cc8cac7a0a835ff26e9913e536f76f\""
+      "etag": "W/\"b842da91c74d9753a5c954126f053713\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e0d88-a9d\"",
-      "last_modified": "Fri, 25 Dec 2026 06:30:32 GMT"
+      "etag": "W/\"6b2e1364-a9d\"",
+      "last_modified": "Fri, 25 Dec 2026 06:55:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 06:31:13 GMT"
+      "last_modified": "Fri, 25 Dec 2026 06:55:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7653,5 +7679,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T06:31:17.593052+00:00"
+  "updated_utc": "2026-12-25T06:56:28.224167+00:00"
 }
