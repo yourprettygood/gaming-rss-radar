@@ -1,5 +1,7 @@
 {
   "seen": {
+    "a8a4cf7538c86fc2762d": "2026-12-25T18:25:43+00:00",
+    "7f9144192e19962843c4": "2026-12-25T18:00:00+00:00",
     "e404b5b523c6c4b0f196": "2026-12-25T17:15:54+00:00",
     "a336a82eace2bb72ce64": "2026-12-25T16:29:04+00:00",
     "7a6506c9fc2b3babb6f6": "2026-12-25T16:00:00+00:00",
@@ -4659,23 +4661,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "5090",
-        "away",
-        "back",
-        "cards",
-        "geforce",
-        "giving",
-        "graphics",
-        "is",
-        "nvidia",
-        "rtx",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-23T18:25:30+00:00"
-    },
-    {
-      "tokens": [
         "acquiring",
         "back",
         "bioware",
@@ -6226,9 +6211,38 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-25T17:15:54+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "58",
+        "59",
+        "90",
+        "bracket",
+        "costs",
+        "gpu",
+        "inch",
+        "lcd",
+        "support",
+        "thermalright"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-25T18:25:43+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "a8a4cf7538c86fc2762d",
+      "title": "Thermalright GPU support bracket features a 4.58-inch LCD and costs $59.90",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/thermalright-gpu-support-bracket-features-a-4-58-inch-lcd-and-costs-59-90",
+      "summary": "GPU anti-sag brackets are getting larger displays Thermalright has listed black and white versions of its GPU Bracket LCD 4.58. The accessory combines an adjustable graphics card support with a...\nKeep on reading: Thermalright GPU support bracket features a 4.58-inch LCD and costs $59.90",
+      "published_utc": "2026-12-25T18:25:43+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "e404b5b523c6c4b0f196",
       "title": "Modder turns Xbox Series S into gaming handheld with 7-inch AMOLED screen and dual NVMe SSDs",
@@ -6649,28 +6663,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 17:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 18:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
       "last_modified": "Fri, 25 Dec 2026 16:11:40 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"07427b3272a4c95cd2dd8b195e4c7a63\"",
-      "last_modified": "Fri, 25 Dec 2026 16:00:00 GMT"
+      "etag": "W/\"66bdec91c0cb503522883aa4a61f6eab\"",
+      "last_modified": "Fri, 25 Dec 2026 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2eaf41-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 18:00:33 GMT"
+      "etag": "W/\"6b2eb648-a98\"",
+      "last_modified": "Fri, 25 Dec 2026 18:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 17:59:03 GMT"
+      "last_modified": "Fri, 25 Dec 2026 18:26:17 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6681,5 +6695,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T18:01:21.092656+00:00"
+  "updated_utc": "2026-12-25T18:31:22.487888+00:00"
 }
