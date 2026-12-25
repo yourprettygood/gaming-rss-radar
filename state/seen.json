@@ -1,5 +1,7 @@
 {
   "seen": {
+    "acfd688f8bda5f7ea2a4": "2026-12-25T14:00:07+00:00",
+    "50e43c6016bda6030d88": "2026-12-25T14:00:00+00:00",
     "9e1327d6b5c97f867ae6": "2026-12-25T13:30:28+00:00",
     "3fa00f222d4bdd333991": "2026-12-25T13:30:00+00:00",
     "66749d35b64dcc5297ec": "2026-12-25T13:00:00+00:00",
@@ -4380,14 +4382,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "xbox-live-global-outage-devember-2026",
-      "summary": "Xbox Live global outage prevents players from signing in",
-      "source": "MP1st",
-      "sent_utc": "2026-12-22T14:02:19.470488+00:00",
-      "url": "https://mp1st.com/news/xbox-live-down-december-22-players-unable-sign-in",
-      "tier": "RED"
-    },
-    {
       "topic": "zelda-live-action-movie-first-trailer",
       "summary": "Nintendo releases first live-action Zelda movie trailer",
       "source": "Gematsu",
@@ -4677,82 +4671,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "ai",
-        "as",
-        "backlash",
-        "camera",
-        "clones",
-        "erupts",
-        "indie",
-        "live",
-        "on",
-        "popular",
-        "streamer",
-        "xqc"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-23T14:10:20+00:00"
-    },
-    {
-      "tokens": [
-        "8k",
-        "angle",
-        "camera",
-        "filming",
-        "insta360",
-        "lets",
-        "me",
-        "pick",
-        "tiny",
-        "x6"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-23T14:12:29+00:00"
-    },
-    {
-      "tokens": [
-        "192gb",
-        "machine",
-        "mini",
-        "steamos",
-        "turned"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-23T14:15:31+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "answers",
-        "crossword",
-        "guide",
-        "persona",
-        "puzzles",
-        "royal",
-        "solved"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-23T14:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "find",
-        "girlfriends",
-        "guide",
-        "options",
-        "persona",
-        "romance",
-        "royal",
-        "them",
-        "to",
-        "where"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-23T14:30:00+00:00"
-    },
     {
       "tokens": [
         "0",
@@ -6483,9 +6401,39 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-25T13:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "be",
+        "dlcs",
+        "impressive",
+        "in",
+        "looks",
+        "memory",
+        "most",
+        "of",
+        "one",
+        "past",
+        "recent"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-25T14:00:07+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "acfd688f8bda5f7ea2a4",
+      "title": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
+      "summary": "2027 Preview: CD Projekt Red is going all-in on its expansion, which bodes well for fans…\nSource",
+      "published_utc": "2026-12-25T14:00:07+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "9e1327d6b5c97f867ae6",
       "title": "MINISFORUM teases single-slot AI 6000 accelerator with 96GB memory",
@@ -6982,59 +6930,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ed155205ca00349eecc9",
-      "title": "Microsoft confirms Native NVMe driver for Windows 11",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/microsoft-confirms-native-nvme-driver-for-windows-11",
-      "summary": "Windows 11 to receive the same NVMe storage stack as Windows Server Microsoft plans to bring its Native NVMe storage architecture to consumer versions of Windows 11. Greg Garbern, a...\nKeep on reading: Microsoft confirms Native NVMe driver for Windows 11",
-      "published_utc": "2026-12-24T14:15:58+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "adbf530949dcbb5642f8",
-      "title": "Guide: All PS Plus Games Available Now",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/guides/ps-plus-games",
-      "summary": "Every PS Plus game, updated in one place.\nOn this page, we're tracking every PS Plus game available now, including the Monthly Games in PS Plus Essential , Game Catalog games in PS Plus Extra , and Classic Games in PS Plus Premium .\nBelow you'll find all included PS5 and PS4 games, alongside upcoming additions and games leaving soon .\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-24T14:15:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "44d1536ee09b8c1e5b20",
-      "title": "Zeverland launches in Early Access on February 17, 2027 www.gematsu.com/2026/12/zeve...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5garkkvss26",
-      "summary": "Zeverland launches in Early Access on February 17, 2027 www.gematsu.com/2026/12/zeve...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-24T14:04:19.806000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 1,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "gta-6-vodka-pc-project-discontinued-take-two-takedown",
-      "title": "Take-Two прикрыла один из главных неофициальных проектов GTA VI для ПК",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/vodka-one-of-the-largest-unofficial-gta-vi-pc-projects-discontinued-following-take-two-takedown",
-      "summary": "Разработчик SKUZA закрыл проект VODKA, позволявший запускать бэилды GTA VI с Xbox Series на Windows через слой совместимости LARP. Сайт, дистрибутивы и Discord-сервер ушли в оффлайн после удаления 2441 репозитория на GitHub по жалобе Take-Two Interactive. Версия 0.9.1 стала последней, несмотря на добавление DLSS, Frame Generation и улучшений памяти.",
-      "published_utc": "2026-12-24T14:02:12.278755+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (VideoCardz, PC Guide, TalkEsport)"
     }
   ],
   "feed_cache": {
@@ -7050,28 +6945,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 13:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 14:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"613316dc0528866978f5787c0fdb1102\"",
       "last_modified": "Fri, 25 Dec 2026 07:28:29 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"31e2cbd383c42d9f7e2181f11f7267bb\"",
-      "last_modified": "Fri, 25 Dec 2026 12:00:00 GMT"
+      "etag": "W/\"61c2c2de103a6f66e3670005ce48309b\"",
+      "last_modified": "Fri, 25 Dec 2026 14:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e7700-a9b\"",
-      "last_modified": "Fri, 25 Dec 2026 14:00:32 GMT"
+      "etag": "W/\"6b2e7e08-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 14:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 14:00:58 GMT"
+      "last_modified": "Fri, 25 Dec 2026 14:30:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7082,5 +6977,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T14:01:40.744466+00:00"
+  "updated_utc": "2026-12-25T14:30:56.979716+00:00"
 }
