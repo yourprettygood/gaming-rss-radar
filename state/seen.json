@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e404b5b523c6c4b0f196": "2026-12-25T17:15:54+00:00",
     "a336a82eace2bb72ce64": "2026-12-25T16:29:04+00:00",
     "7a6506c9fc2b3babb6f6": "2026-12-25T16:00:00+00:00",
     "8eb71c38590628ae0c5a": "2026-12-25T16:00:00+00:00",
@@ -4391,14 +4392,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "castlevania-artist-ayami-kojima-koji-igarashi-bloodstained",
-      "summary": "Ayami Kojima reunites with Koji Igarashi for Bloodstained art",
-      "source": "Bluesky: Wario64",
-      "sent_utc": "2026-12-22T17:31:47.486987+00:00",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5bjxzmyfs2b",
-      "tier": "RED"
-    },
-    {
       "topic": "injustice-3-pre-orders-hal-jordan-skin-leak",
       "summary": "Injustice 3 Hal Jordan skin leaked via UK retailer",
       "source": "Insider Gaming",
@@ -4664,19 +4657,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "best",
-        "gamers",
-        "gift",
-        "gifts",
-        "hardcore",
-        "ideas",
-        "ultimate"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-23T18:00:00+00:00"
-    },
     {
       "tokens": [
         "5090",
@@ -6230,9 +6210,37 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-25T16:29:04+00:00"
+    },
+    {
+      "tokens": [
+        "7",
+        "amoled",
+        "dual",
+        "handheld",
+        "inch",
+        "modder",
+        "nvme",
+        "screen",
+        "ssds",
+        "turns"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-25T17:15:54+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "e404b5b523c6c4b0f196",
+      "title": "Modder turns Xbox Series S into gaming handheld with 7-inch AMOLED screen and dual NVMe SSDs",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/modder-turns-xbox-series-s-into-gaming-handheld-with-7-inch-amoled-screen-and-dual-nvme-ssds",
+      "summary": "Custom Xbox Series S handheld runs games natively Earlier this year, we covered two custom PlayStation 4 Slim handhelds built by Redditor wewillmakeitnow. The same modder has now taken on...\nKeep on reading: Modder turns Xbox Series S into gaming handheld with 7-inch AMOLED screen and dual NVMe SSDs",
+      "published_utc": "2026-12-25T17:15:54+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "a336a82eace2bb72ce64",
       "title": "ANBERNIC and MANGMI suspected of using recycled storage chips in gaming handhelds",
@@ -6626,30 +6634,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "9ea7b175a45404c345c0",
-      "title": "All Games Added To PlayStation Plus In 2026",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/all-games-playstation-plus-2026/",
-      "summary": "Here's every game that was added to PlayStation Plus throughout the year of 2026, including both catalog additions and monthly free games.",
-      "published_utc": "2026-12-24T18:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "692b24da1611b42604d7",
-      "title": "PCCOOLER RP200 monitors all six 12V-2×6 power pins and warns of current imbalance",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/pccooler-rp200-monitors-all-six-12v-2x6-power-pins-and-warns-of-current-imbalance",
-      "summary": "Another GPU power connector monitoring device CPS PCCOOLER has announced the RP200 GPU OCP Box, a device designed to detect uneven current distribution across 16-pin graphics card power connectors. The...\nKeep on reading: PCCOOLER RP200 monitors all six 12V-2×6 power pins and warns of current imbalance",
-      "published_utc": "2026-12-24T17:51:04+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6665,7 +6649,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 17:28:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 17:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
@@ -6679,14 +6663,14 @@
       "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ea838-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 17:30:32 GMT"
+      "etag": "W/\"6b2eaf41-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 18:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 17:26:07 GMT"
+      "last_modified": "Fri, 25 Dec 2026 17:59:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6697,5 +6681,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T17:31:15.191624+00:00"
+  "updated_utc": "2026-12-25T18:01:21.092656+00:00"
 }
