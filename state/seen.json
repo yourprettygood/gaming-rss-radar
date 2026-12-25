@@ -1,5 +1,7 @@
 {
   "seen": {
+    "abb03b7dd41a8182081d": "2026-12-25T15:43:45.998000+00:00",
+    "5da76b000e1c66c33db5": "2026-12-25T15:24:34+00:00",
     "6e979e678dda510f44c1": "2026-12-25T15:15:50+00:00",
     "79e77e96e192cc628c6a": "2026-12-25T14:32:17+00:00",
     "acfd688f8bda5f7ea2a4": "2026-12-25T14:00:07+00:00",
@@ -17,6 +19,7 @@
     "1ec8b1172c825ce974a9": "2026-12-25T10:21:52+00:00",
     "605bcdf45d43f5640f7a": "2026-12-25T10:00:00+00:00",
     "682c26f61b83bbcbe59f": "2026-12-25T09:38:50+00:00",
+    "067aae598eb4de0e0f09": "2026-12-25T09:00:39+00:00",
     "5611198249cbce75c7b3": "2026-12-25T09:00:00+00:00",
     "083129d01ae4b83c6457": "2026-12-25T07:30:40+00:00",
     "91fe065b9b04ddbbfed9": "2026-12-25T06:55:29+00:00",
@@ -4384,14 +4387,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "digital-foundry-best-game-graphics-2026",
-      "summary": "Digital Foundry reveals best game graphics of 2026",
-      "source": "YouTube: Digital Foundry",
-      "sent_utc": "2026-12-22T15:31:47.541997+00:00",
-      "url": "https://www.youtube.com/watch?v=kXroXrxKtLY",
-      "tier": "RED"
-    },
-    {
       "topic": "castlevania-artist-ayami-kojima-koji-igarashi-bloodstained",
       "summary": "Ayami Kojima reunites with Koji Igarashi for Bloodstained art",
       "source": "Bluesky: Wario64",
@@ -4646,6 +4641,14 @@
       "sent_utc": "2026-12-25T15:31:42.226176+00:00",
       "url": "https://www.youtube.com/watch?v=-BWY0nOplMU",
       "tier": "HOT"
+    },
+    {
+      "topic": "playstation-portal-open-source-jailbreak",
+      "summary": "PlayStation Portal receives open-source temporary root jailbreak",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-25T16:01:23.613253+00:00",
+      "url": "https://videocardz.com/newz/playstation-portal-gets-open-source-jailbreak",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4657,74 +4660,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "238",
-        "710hz",
-        "china",
-        "evnia",
-        "in",
-        "mode",
-        "monitor",
-        "philips",
-        "triple"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-23T15:43:11+00:00"
-    },
-    {
-      "tokens": [
-        "chapter",
-        "did",
-        "end",
-        "future",
-        "genshin",
-        "impact",
-        "speculations",
-        "teyvat"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-23T15:47:39+00:00"
-    },
-    {
-      "tokens": [
-        "controls",
-        "guide",
-        "keyboard",
-        "mouse"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-23T15:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "highest",
-        "of",
-        "rated",
-        "top"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-23T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "9",
-        "capcom",
-        "classics",
-        "come",
-        "doesn",
-        "just",
-        "of",
-        "pragmata",
-        "proves",
-        "streak",
-        "winning",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-23T16:00:00+00:00"
-    },
     {
       "tokens": [
         "270k",
@@ -5900,17 +5835,6 @@
     },
     {
       "tokens": [
-        "1",
-        "2",
-        "best",
-        "guide",
-        "of"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-23T16:00:00+00:00"
-    },
-    {
-      "tokens": [
         "best",
         "indie",
         "of",
@@ -6337,9 +6261,41 @@
       ],
       "source": "YouTube: Digital Foundry",
       "first_seen_utc": "2026-12-25T15:15:50+00:00"
+    },
+    {
+      "tokens": [
+        "28",
+        "lies",
+        "sugar"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-25T09:00:39+00:00"
+    },
+    {
+      "tokens": [
+        "jailbreak",
+        "open",
+        "portal",
+        "source"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-25T15:24:34+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "playstation-portal-open-source-jailbreak",
+      "title": "PlayStation Portal взломали: энтузиаст получил временный рут-доступ",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/playstation-portal-gets-open-source-jailbreak",
+      "summary": "Разработчик Sy1ens выпустил проект qLiteOut с использованием платы ESP32-C3, который дает временный рут-доступ и беспроводной ADB на PlayStation Portal. Модификация работает в оперативной памяти и слетает при перезагрузке. Поддерживается прошивка 5.1.0, а для версий 7.3.0 и 8.0.0 работы продолжаются.",
+      "published_utc": "2026-12-25T16:01:23.613253+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: VideoCardz"
+    },
     {
       "id": "digital-foundry-goty-2026-john-linneman",
       "title": "Джон Линнеман из Digital Foundry назвал лучшие игры 2026 года: GTA 6 заняла лишь второе место",
@@ -6748,42 +6704,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "2f6a78323c553938d2f4",
-      "title": "Game of the Year: #8 - Marathon Shows Bungie Still Has the Sauce",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
-      "summary": "Escape will make me God.\nBungie has a way of subverting expectations. Nobody could have guessed that the iconic Halo series would be followed by Destiny , and as a massive Destiny fan, Marathon certainly wasn’t what I expected either.\nHowever, we’re lucky to have a developer that is always pushing the boundaries of its development team and the respective genres that it tackles. Taking inspiration from Escape from Tar",
-      "published_utc": "2026-12-24T16:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "3e468c0123c84d39924f",
-      "title": "Feature: The Dark Horse Of 2026 - How A Horror Farm Sim Became My GOTY",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/the-dark-horse-of-2026-how-a-horror-farm-sim-became-my-goty",
-      "summary": "Sure as eggs is eggs.\n*knock knock knock knock*\nIt’s midnight once again in Village in the Shade , and I wake from my light slumber. What awaits me on this moonlit night, I wonder?\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-24T16:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "b87392f239c54fb17755",
-      "title": "Crowxis launches single-slot low-profile Intel Arc A380 graphics card in late 2026",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/crowxis-launches-single-slot-low-profile-intel-arc-a380-graphics-card-in-late-2026",
-      "summary": "Intel Alchemist gets another graphics card four years after launch Crowxis, formerly known as Kuroutoshikou, has announced a new graphics card based on Intel's Arc A380 GPU. The company is...\nKeep on reading: Crowxis launches single-slot low-profile Intel Arc A380 graphics card in late 2026",
-      "published_utc": "2026-12-24T15:51:30+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6799,11 +6719,11 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 15:26:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 15:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"613316dc0528866978f5787c0fdb1102\"",
-      "last_modified": "Fri, 25 Dec 2026 07:28:29 GMT"
+      "etag": "\"84ff3e370912734adb0cca9229242b24\"",
+      "last_modified": "Fri, 25 Dec 2026 15:43:15 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"61c2c2de103a6f66e3670005ce48309b\"",
@@ -6813,14 +6733,14 @@
       "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e8c18-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 15:30:32 GMT"
+      "etag": "W/\"6b2e9321-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 16:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 15:30:58 GMT"
+      "last_modified": "Fri, 25 Dec 2026 16:00:06 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6831,5 +6751,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T15:31:42.786575+00:00"
+  "updated_utc": "2026-12-25T16:01:23.967620+00:00"
 }
