@@ -1,6 +1,7 @@
 {
   "seen": {
     "9e1327d6b5c97f867ae6": "2026-12-25T13:30:28+00:00",
+    "3fa00f222d4bdd333991": "2026-12-25T13:30:00+00:00",
     "66749d35b64dcc5297ec": "2026-12-25T13:00:00+00:00",
     "708dca1eb97187da652f": "2026-12-25T12:46:24+00:00",
     "56981a3160d4b96e1b67": "2026-12-25T12:00:00+00:00",
@@ -4678,69 +4679,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "aonuma",
-        "breed",
-        "creativity",
-        "eiji",
-        "his",
-        "influenced",
-        "later",
-        "limitations",
-        "majora",
-        "mask",
-        "on",
-        "positively"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-23T13:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "bungie",
-        "destiny",
-        "does",
-        "go",
-        "in",
-        "marathon",
-        "review",
-        "where",
-        "year"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-23T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "4uzj",
-        "anything",
-        "barker",
-        "but",
-        "com",
-        "curry",
-        "ghosts",
-        "www",
-        "youtube"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-23T14:00:33.942000+00:00"
-    },
-    {
-      "tokens": [
-        "charging",
-        "community",
-        "designed",
-        "faceplate",
-        "jsaux",
-        "machine",
-        "product",
-        "retail",
-        "turns"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-23T13:53:09+00:00"
-    },
-    {
-      "tokens": [
         "ai",
         "as",
         "backlash",
@@ -6250,20 +6188,6 @@
     },
     {
       "tokens": [
-        "crossworlds",
-        "dlc",
-        "evangelion",
-        "kicks",
-        "off",
-        "pack",
-        "racing",
-        "sonic"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-23T14:00:00+00:00"
-    },
-    {
-      "tokens": [
         "added",
         "com",
         "en",
@@ -6544,6 +6468,21 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-25T13:30:28+00:00"
+    },
+    {
+      "tokens": [
+        "disturbing",
+        "feel",
+        "holidays",
+        "horror",
+        "ill",
+        "make",
+        "to",
+        "wants",
+        "you"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-25T13:30:00+00:00"
     }
   ],
   "brief_pool": [
@@ -6555,6 +6494,18 @@
       "summary": "MINISFORUM prepares its own AI accelerator card Earlier this week, we reported on MINISFORUM's upcoming Mini-PCs based on AMD Medusa and Intel Nova Lake-H processors. The company is also preparing...\nKeep on reading: MINISFORUM teases single-slot AI 6000 accelerator with 96GB memory",
       "published_utc": "2026-12-25T13:30:28+00:00",
       "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "3fa00f222d4bdd333991",
+      "title": "This Disturbing PS5 Horror Wants to Make You Feel ILL for the Holidays",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-the-holidays",
+      "summary": "Worse than the winter flu.\nI’m not fully convinced unsettling first-person horror ILL is ever coming out, but Team Clout sure knows how to make a compelling pseudo-gameplay trailer.\nThis new video – filled with unsettling imagery of tentacle-type substances and various viscera – is the latest in a long line of concept trailers, which doesn’t end with a date.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-25T13:30:00+00:00",
+      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7084,54 +7035,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (VideoCardz, PC Guide, TalkEsport)"
-    },
-    {
-      "id": "f6d6a2189f68e80e5259",
-      "title": "The Simpsons Hit & Run is finally coming back, but what kind of remake are we getting?",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
-      "summary": "2027 Preview: A lot has changed in 20+ years, but will Activision and Beenox bear this in mind?\nSource",
-      "published_utc": "2026-12-24T14:00:44+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "46137ef3fa92480057c3",
-      "title": "Die in the Dungeon - XBOX Launch Trailer",
-      "source": "YouTube: Xbox",
-      "url": "https://www.youtube.com/watch?v=2HFFC5IuGYE",
-      "summary": "Play Die in the Dungeon Now on XBOX Series X|S & PC!\nFight your way through a mysterious dungeon in this deck-building, turn-based roguelike game where you don't use cards, but dice! Deal with enemies by combining powerful dice on your board, boost their effects with magical relics, and risk it all hoping for a good roll on unexpected encounters.\nSUBSCRIBE TO XBOX:",
-      "published_utc": "2026-12-24T14:00:35+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "53afce9db238905911d9",
-      "title": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
-      "summary": "Like the old days?\nA new gameplay video for Tomb Raider: Legacy of Atlantis has been getting mixed reception from viewers ahead of the game's expected release on 12th February 2027 .\nHosted by Game Informer , the gameplay showcases the game's Greece location, starting off with some typical Tomb Raider exploration with a sprinkling of combat towards the end. Viewers have been quick to point out some iffy animation and",
-      "published_utc": "2026-12-24T13:45:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "e84fd66f31ab3e1ef4a3",
-      "title": "Zeverland launches in Early Access on February 17, 2027",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
-      "summary": "Zombie survival sandbox game Zeverland will launch in Early Access for PC via Steam on …\nSource",
-      "published_utc": "2026-12-24T13:35:56+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7147,7 +7050,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 13:28:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 13:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"613316dc0528866978f5787c0fdb1102\"",
@@ -7161,14 +7064,14 @@
       "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e6ff8-a9c\"",
-      "last_modified": "Fri, 25 Dec 2026 13:30:32 GMT"
+      "etag": "W/\"6b2e7700-a9b\"",
+      "last_modified": "Fri, 25 Dec 2026 14:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 13:29:04 GMT"
+      "last_modified": "Fri, 25 Dec 2026 14:00:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7179,5 +7082,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T13:31:14.784843+00:00"
+  "updated_utc": "2026-12-25T14:01:40.744466+00:00"
 }
