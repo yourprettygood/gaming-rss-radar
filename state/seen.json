@@ -4650,40 +4650,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "app",
-        "bug",
-        "causes",
-        "cpu",
-        "disk",
-        "excessive",
-        "high",
-        "nvidia",
-        "screenshot",
-        "usage",
-        "writes"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-23T14:45:59+00:00"
-    },
-    {
-      "tokens": [
-        "babymetal",
-        "becomes",
-        "dlc",
-        "evil",
-        "fourth",
-        "grace",
-        "in",
-        "member",
-        "of",
-        "requiem",
-        "resident"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-23T15:00:00+00:00"
-    },
-    {
-      "tokens": [
         "greece",
         "in",
         "jury",
@@ -6082,21 +6048,6 @@
     },
     {
       "tokens": [
-        "12",
-        "com",
-        "delayed",
-        "gematsu",
-        "seri",
-        "serial",
-        "to",
-        "world",
-        "www"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-23T14:43:57.358000+00:00"
-    },
-    {
-      "tokens": [
         "available",
         "demo",
         "download",
@@ -6122,15 +6073,6 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-25T07:30:40+00:00"
-    },
-    {
-      "tokens": [
-        "arcade",
-        "archives",
-        "gaiapolis"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-23T15:00:03+00:00"
     },
     {
       "tokens": [
@@ -6290,16 +6232,6 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-25T12:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "archives",
-        "console",
-        "dx",
-        "raiden"
-      ],
-      "source": "YouTube: PlayStation",
-      "first_seen_utc": "2026-12-23T15:00:23+00:00"
     },
     {
       "tokens": [
@@ -6858,54 +6790,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "da7ea83a7bd80e277810",
-      "title": "The Big PC Ultrawide Analysis Ft. Alienware: 5K Gaming, GPU Perf, Ultrawide 1440p + More [Sponsored]",
-      "source": "YouTube: Digital Foundry",
-      "url": "https://www.youtube.com/watch?v=6WHWQhaV9u0",
-      "summary": "Note: As 5120x2160 is a significantly higher resolution than 4K, this video is mastered at 8K. 8K and 5K versions are available on the Digital Foundry Supporter Program.\nTo learn more about Alienware’s 39-inch 5K OLED Gaming Monitor, check it out here:\nExamine the DF Website:\n00:00 Intro: Ultrawide OLED Gaming\n02:02 Alienware AW3926QW & AW3426DW Specs\n03:59 Alienware AW3926QW: The GPU Cost of 5K Ultrawide\n05:25 Contr",
-      "published_utc": "2026-12-24T15:00:19+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "ca54a9d0de79941c4663",
-      "title": "Ace Combat's Excellent Soundtracks Celebrated in Special Live Music Fest Video",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/ace-combats-excellent-soundtracks-celebrated-in-special-live-music-fest-video",
-      "summary": "Song of wings.\nDie-hard fans of Ace Combat will tell you the series has some of the best original soundtracks in video games, and speaking as a die-hard fan, it's hard to argue.\nThe games have many great qualities, but a consistent high point across the fighter jet action series is the surprisingly diverse scores of each game.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-24T15:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "34487f26a6b1931ea017",
-      "title": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
-      "summary": "Rhythm Heaven Groove is back on top.\nFamitsu has published the latest boxed charts for Japan, and with Professor Layton and The New World of Steam sliding down the top ten, Rhythm Heaven Groove has returned to pole position.\nNot far behind, however, is Nintendo Switch Sports Resort which, much like the UK, will likely have long legs in the months ahead, gradually ticking up as more and more people adopt the Switch 2.",
-      "published_utc": "2026-12-24T15:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "fdce678b385ee6d3bf76",
-      "title": "MINIX launches $2,499 Panther Lake mini-PC with 64GB RAM and a 3.8-inch display",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/minix-launches-2499-panther-lake-mini-pc-with-64gb-ram-and-a-3-8-inch-display",
-      "summary": "MINIX EU738-AI Ultra features Intel Arc B390 graphics MINIX has launched its EU738-AI Ultra mini workstation based on Intel's Panther Lake platform. The system uses the same chassis design as...\nKeep on reading: MINIX launches $2,499 Panther Lake mini-PC with 64GB RAM and a 3.8-inch display",
-      "published_utc": "2026-12-24T14:59:56+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6921,7 +6805,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 14:40:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 14:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"613316dc0528866978f5787c0fdb1102\"",
@@ -6935,14 +6819,14 @@
       "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e8060-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 14:40:32 GMT"
+      "etag": "W/\"6b2e8510-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 15:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 14:40:50 GMT"
+      "last_modified": "Fri, 25 Dec 2026 15:01:00 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6953,5 +6837,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T14:43:40.906514+00:00"
+  "updated_utc": "2026-12-25T15:01:10.543303+00:00"
 }
