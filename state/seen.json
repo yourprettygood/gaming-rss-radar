@@ -4666,70 +4666,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "270k",
-        "4",
-        "4950k",
-        "5",
-        "7",
-        "9",
-        "at",
-        "blows",
-        "core",
-        "geekbench",
-        "ghz",
-        "in"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-23T16:36:55+00:00"
-    },
-    {
-      "tokens": [
-        "hollow",
-        "is",
-        "knight",
-        "latest",
-        "live",
-        "notes",
-        "patch",
-        "silksong",
-        "update"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-23T16:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "god",
-        "in",
-        "leave",
-        "lpl",
-        "my",
-        "ninjas",
-        "oh",
-        "pyjamas"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-23T16:52:17+00:00"
-    },
-    {
-      "tokens": [
-        "admirable",
-        "devs",
-        "give",
-        "on",
-        "patience",
-        "ports",
-        "simulator",
-        "thank",
-        "truck",
-        "update",
-        "you"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-23T17:00:00+00:00"
-    },
-    {
-      "tokens": [
         "claims",
         "fortnite",
         "ftc",
@@ -6790,18 +6726,6 @@
         "reposts": 0,
         "replies": 0
       }
-    },
-    {
-      "id": "59bf91aeef1c88e8a989",
-      "title": "Googlebook OS mini-PC with Intel Panther Lake spotted",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/googlebook-os-mini-pc-with-intel-panther-lake-spotted",
-      "summary": "Googlebook OS could expand beyond laptops Googlebook OS may be coming to desktop PCs. Chrome Unboxed has discovered references to a new device codenamed Lime in the Chromium development repository....\nKeep on reading: Googlebook OS mini-PC with Intel Panther Lake spotted",
-      "published_utc": "2026-12-24T16:43:38+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6817,7 +6741,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 16:28:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 16:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
@@ -6831,14 +6755,14 @@
       "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e9a28-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 16:30:32 GMT"
+      "etag": "W/\"6b2ea130-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 17:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 16:27:21 GMT"
+      "last_modified": "Fri, 25 Dec 2026 17:01:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6849,5 +6773,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T16:31:08.557227+00:00"
+  "updated_utc": "2026-12-25T17:01:05.672909+00:00"
 }
