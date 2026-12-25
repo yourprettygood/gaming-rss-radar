@@ -1,5 +1,6 @@
 {
   "seen": {
+    "79e77e96e192cc628c6a": "2026-12-25T14:32:17+00:00",
     "acfd688f8bda5f7ea2a4": "2026-12-25T14:00:07+00:00",
     "50e43c6016bda6030d88": "2026-12-25T14:00:00+00:00",
     "9e1327d6b5c97f867ae6": "2026-12-25T13:30:28+00:00",
@@ -4382,30 +4383,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "zelda-live-action-movie-first-trailer",
-      "summary": "Nintendo releases first live-action Zelda movie trailer",
-      "source": "Gematsu",
-      "sent_utc": "2026-12-22T14:31:39.700492+00:00",
-      "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer",
-      "tier": "RED"
-    },
-    {
-      "topic": "bungie-marathon-symbiosis-update-pve",
-      "summary": "Marathon Symbiosis update brings record high player satisfaction",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-22T14:31:39.700492+00:00",
-      "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
-      "tier": "HOT"
-    },
-    {
-      "topic": "doom-3-running-on-3d-printer",
-      "summary": "Modders run DOOM 3 at 30 FPS on 3D printer",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-22T14:31:39.700492+00:00",
-      "url": "https://videocardz.com/newz/modders-get-doom-3-running-at-30-fps-on-a-3d-printer",
-      "tier": "HOT"
-    },
-    {
       "topic": "digital-foundry-best-game-graphics-2026",
       "summary": "Digital Foundry reveals best game graphics of 2026",
       "source": "YouTube: Digital Foundry",
@@ -4671,22 +4648,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "0",
-        "1",
-        "4",
-        "black",
-        "mod",
-        "multiplayer",
-        "myth",
-        "released",
-        "version",
-        "wukong"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-23T14:33:12+00:00"
-    },
     {
       "tokens": [
         "app",
@@ -6419,9 +6380,36 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-25T14:00:07+00:00"
+    },
+    {
+      "tokens": [
+        "14",
+        "999",
+        "asus",
+        "europe",
+        "fans",
+        "holographic",
+        "in",
+        "lists",
+        "rog"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-25T14:32:17+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "79e77e96e192cc628c6a",
+      "title": "ASUS lists its ROG gaming PC with holographic fans for €14,999 in Europe",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/asus-lists-its-rog-gaming-pc-with-holographic-fans-for-e14999-in-europe",
+      "summary": "ASUS ROG G1000 Edition 20 gaming PC costs €14,999 in Germany and £9,999 in the UK ASUS puts a price on its 40kg anniversary gaming PC. ASUS has listed its...\nKeep on reading: ASUS lists its ROG gaming PC with holographic fans for €14,999 in Europe",
+      "published_utc": "2026-12-25T14:32:17+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "acfd688f8bda5f7ea2a4",
       "title": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
@@ -6918,18 +6906,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "67911819e0a321b3b196",
-      "title": "All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Location",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/gta-6-permanent-stat-boost/",
-      "summary": "You can permanently boost the stats of Jason and Lucia in GTA 6 with some secret missions and methods, let's show you them.",
-      "published_utc": "2026-12-24T14:39:46+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6945,7 +6921,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 14:30:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 14:40:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"613316dc0528866978f5787c0fdb1102\"",
@@ -6959,14 +6935,14 @@
       "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e7e08-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 14:30:32 GMT"
+      "etag": "W/\"6b2e8060-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 14:40:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 14:30:51 GMT"
+      "last_modified": "Fri, 25 Dec 2026 14:40:50 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6977,5 +6953,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T14:30:56.979716+00:00"
+  "updated_utc": "2026-12-25T14:43:40.906514+00:00"
 }
