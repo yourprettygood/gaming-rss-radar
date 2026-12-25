@@ -4714,66 +4714,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "1291",
-        "23",
-        "answers",
-        "connections",
-        "hints",
-        "nyt",
-        "today",
-        "wednesday"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-23T09:31:51+00:00"
-    },
-    {
-      "tokens": [
-        "capcom",
-        "denuvo",
-        "evil",
-        "removed",
-        "requiem",
-        "resident"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-23T09:34:20+00:00"
-    },
-    {
-      "tokens": [
-        "fundamental",
-        "how",
-        "makes",
-        "mia",
-        "platinumgames",
-        "project",
-        "rethink",
-        "studio",
-        "superhero",
-        "suspends"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-23T09:57:10+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "actor",
-        "boobie",
-        "character",
-        "death",
-        "gta",
-        "he",
-        "his",
-        "how",
-        "ike",
-        "in",
-        "lucia"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-23T09:57:51+00:00"
-    },
-    {
-      "tokens": [
         "boss",
         "departures",
         "gg",
@@ -7472,30 +7412,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "becf088fa2d9bbe4714e",
-      "title": "Gamer develops custom GIGABYTE OLED firmware to prevent dimming in dark games",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gamer-develops-custom-gigabyte-oled-firmware-to-prevent-dimming-in-dark-games",
-      "summary": "Modder restores access to disabled OLED Care setting on GIGABYTE gaming monitor Custom GIGABYTE firmware restores access to Static Control. A GIGABYTE MO27Q28G owner has released a custom firmware that...\nKeep on reading: Gamer develops custom GIGABYTE OLED firmware to prevent dimming in dark games",
-      "published_utc": "2026-12-24T09:58:44+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "1059a7d275c32fe066f6",
-      "title": "NYT Connections Hints Today (#1292)—Answers for Thursday, December 24",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-24-1292/",
-      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
-      "published_utc": "2026-12-24T09:58:40+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7511,7 +7427,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 09:26:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 09:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"613316dc0528866978f5787c0fdb1102\"",
@@ -7525,14 +7441,14 @@
       "etag": "W/\"4289cb9db8ea037002388183fc798698\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e37b8-a9e\"",
-      "last_modified": "Fri, 25 Dec 2026 09:30:32 GMT"
+      "etag": "W/\"6b2e3ec0-a9c\"",
+      "last_modified": "Fri, 25 Dec 2026 10:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 09:30:53 GMT"
+      "last_modified": "Fri, 25 Dec 2026 09:59:43 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7543,5 +7459,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T09:31:24.770908+00:00"
+  "updated_utc": "2026-12-25T10:01:25.123459+00:00"
 }
