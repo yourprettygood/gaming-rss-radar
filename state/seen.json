@@ -1,5 +1,6 @@
 {
   "seen": {
+    "083129d01ae4b83c6457": "2026-12-25T07:30:40+00:00",
     "91fe065b9b04ddbbfed9": "2026-12-25T06:55:29+00:00",
     "9283a28824ce6d9d039e": "2026-12-25T04:01:30.311000+00:00",
     "6da0175e547bf62454c8": "2026-12-24T23:13:53+00:00",
@@ -4736,24 +4737,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "0",
-        "1",
-        "6",
-        "9",
-        "already",
-        "but",
-        "down",
-        "gta",
-        "is",
-        "port",
-        "shuts",
-        "take"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-23T07:10:45+00:00"
-    },
-    {
-      "tokens": [
         "200",
         "5",
         "83",
@@ -6854,9 +6837,36 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-25T06:55:29+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "3",
+        "7",
+        "fantasy",
+        "final",
+        "injector",
+        "preview",
+        "rebirth",
+        "shader"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-25T07:30:40+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "083129d01ae4b83c6457",
+      "title": "Final Fantasy 7: Rebirth – Shader Injector 3.0 Gets Preview Trailer",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/videotrailer-news/final-fantasy-7-rebirth-shader-injector-3-0-gets-preview-trailer/",
+      "summary": "Modder ‘dddd5’ has released a preview trailer for the next version of the Shader Injector Mod, Version 3.0, for Final Fantasy 7 Rebirth. This trailer showcases all the graphical features of this must-have mod. So, let’s take a look at it. Shader Injector 3.0 aims to give Final Fantasy VII Rebirth a major visual upgrade. … Continue reading Final Fantasy 7: Rebirth – Shader Injector 3.0 Gets Preview Trailer →",
+      "published_utc": "2026-12-25T07:30:40+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "91fe065b9b04ddbbfed9",
       "title": "Fallout HD Projekt Playable Demo Available for Download",
@@ -7619,19 +7629,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "gta-6-pc-port-tequila-v060-release",
-      "title": "Вышла версия V0.6.0 неофициального порта GTA 6 на ПК «Tequila»",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/gta-6-pc-port-tequila-v0-6-0-released-with-improved-ray-tracing-fewer-stutters-and-better-performance/",
-      "summary": "Сайт DSOGaming сообщил о релизе версии V0.6.0 проекта GTA 6 PC Port Tequila. Обновление включает улучшенную трассировку лучей, уменьшенное количество подтормаживаний и общие улучшения производительности.",
-      "published_utc": "2026-12-24T07:31:01.757585+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "⚠️ Слух (1 источник)"
     }
   ],
   "feed_cache": {
@@ -7647,28 +7644,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 06:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 07:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"6b2dc67e-11e3\"",
-      "last_modified": "Fri, 25 Dec 2026 01:27:26 GMT"
+      "etag": "\"613316dc0528866978f5787c0fdb1102\"",
+      "last_modified": "Fri, 25 Dec 2026 07:28:29 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"78ee218554ceb655aa20ff28f8f6796d\"",
       "last_modified": "Thu, 24 Dec 2026 22:28:18 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"b842da91c74d9753a5c954126f053713\""
+      "etag": "W/\"ac0f3a488b375af516241ec808e016e6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e1490-a9d\"",
-      "last_modified": "Fri, 25 Dec 2026 07:00:32 GMT"
+      "etag": "W/\"6b2e1b98-a9d\"",
+      "last_modified": "Fri, 25 Dec 2026 07:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 07:01:13 GMT"
+      "last_modified": "Fri, 25 Dec 2026 07:30:56 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7679,5 +7676,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T07:01:15.490543+00:00"
+  "updated_utc": "2026-12-25T07:31:23.313238+00:00"
 }
