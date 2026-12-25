@@ -1,5 +1,6 @@
 {
   "seen": {
+    "708dca1eb97187da652f": "2026-12-25T12:46:24+00:00",
     "56981a3160d4b96e1b67": "2026-12-25T12:00:00+00:00",
     "adb42b2e2991f6fa7d4e": "2026-12-25T12:00:00+00:00",
     "080555837f1db08be0cb": "2026-12-25T11:23:44+00:00",
@@ -4376,22 +4377,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "sony-ps6-controller-negative-latency-patent",
-      "summary": "Sony patent outlines PS6 controller negative latency tech",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-22T12:31:36.756086+00:00",
-      "url": "https://insider-gaming.com/sony-patent-ps6-negative-latency/",
-      "tier": "RED"
-    },
-    {
-      "topic": "mass-effect-5-cancelled-combat-footage-leak",
-      "summary": "Cancelled Mass Effect project combat footage leaks online",
-      "source": "VGC",
-      "sent_utc": "2026-12-22T12:31:36.756086+00:00",
-      "url": "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
-      "tier": "RED"
-    },
-    {
       "topic": "xbox-global-outage-login-failure",
       "summary": "Global Xbox outage prevents user logins and game access",
       "source": "Insider Gaming",
@@ -4713,51 +4698,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1",
-        "4",
-        "based",
-        "cpu",
-        "driver",
-        "google",
-        "in",
-        "open",
-        "rust",
-        "sources",
-        "vrooom",
-        "vulkan"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-23T12:43:22+00:00"
-    },
-    {
-      "tokens": [
-        "20",
-        "best",
-        "christmas",
-        "different",
-        "ever",
-        "need",
-        "opinion",
-        "years",
-        "zelda"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-23T13:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "afterzero",
-        "drive",
-        "grizzly",
-        "last",
-        "old",
-        "screenshots"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-23T13:00:36+00:00"
-    },
     {
       "tokens": [
         "ceo",
@@ -6473,22 +6413,6 @@
     {
       "tokens": [
         "12",
-        "24",
-        "archives",
-        "com",
-        "cons",
-        "console",
-        "dx",
-        "gematsu",
-        "raiden",
-        "www"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-23T12:48:46.371000+00:00"
-    },
-    {
-      "tokens": [
-        "12",
         "com",
         "cross",
         "gematsu",
@@ -6662,9 +6586,65 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-25T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "afte",
+        "afterzero",
+        "com",
+        "drive",
+        "gematsu",
+        "grizzly",
+        "last",
+        "old",
+        "screenshots",
+        "www"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-23T13:11:19.599000+00:00"
+    },
+    {
+      "tokens": [
+        "archives",
+        "console",
+        "dx",
+        "raiden"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-23T15:00:23+00:00"
+    },
+    {
+      "tokens": [
+        "amd",
+        "ces",
+        "flagship",
+        "gen",
+        "gmktec",
+        "mini",
+        "neo",
+        "next",
+        "pcs",
+        "teases",
+        "x6"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-25T12:46:24+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "708dca1eb97187da652f",
+      "title": "GMKtec teases next-gen AMD Mini-PCs and NEO-X6 flagship gaming Mini-PC for CES 2027",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/gmktec-confirms-ryzen-ai-max-388-powered-neo-x3-teases-next-gen-amd-mini-pcs-and-neo-x6-gaming-flagship",
+      "summary": "GMKtec to preview its next-generation gaming flagship at CES GMKtec has updated its CES 2027 website with more details on its upcoming Mini-PC lineup. The company is now teasing the...\nKeep on reading: GMKtec teases next-gen AMD Mini-PCs and NEO-X6 flagship gaming Mini-PC for CES 2027",
+      "published_utc": "2026-12-25T12:46:24+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "56981a3160d4b96e1b67",
       "title": "Can You Make Mandy Naked in GTA 6? Romance & Relationship Details",
@@ -7295,78 +7275,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "gran-turismo-creator-ai-image-controversy",
-      "title": "Создателя Gran Turismo Кадзунори Ямаути разнесли за использование ИИ",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/i-recreated-it-gran-turismo-creator-underfire-for-ai-slop-anniversary-post",
-      "summary": "В честь 29-летия серии глава Polyphony Digital Кадзунори Ямаути опубликовал арт сгенерированный с помощью ИИ, изуродовавший оригинальную обложку. Фанаты раскритиковали пост, после чего разработчик удалил картинку и заменил её на файл с оригинальной иллюстрацией, объяснив это тем, что сначала не смог найти нужный файл.",
-      "published_utc": "2026-12-24T13:01:35.512475+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "87bea1df2cc65452e05c",
-      "title": "'I Recreated It': Gran Turismo Creator Under Fire for AI Slop Anniversary Post",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/i-recreated-it-gran-turismo-creator-under-fire-for-ai-slop-anniversary-post",
-      "summary": "Whoops.\nT’is the season of goodwill, but Gran Turismo creator Kaz Yamauchi is getting nothing but bah humbugs after posting an AI generated anniversary image.\nTo be fair to the veteran, he replaced the picture promptly , explaining he “couldn’t find the illustrator’s original file, but I found it, so I recreated it and reposted it”.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-24T13:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "120f500aa9f4f56958da",
-      "title": "Feature: Making Music In Ocarina Of Time Using The Game, The Zelda App & An Actual Instrument",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/making-music-in-ocarina-of-time-using-the-game-the-zelda-app-and-an-actual-instrument",
-      "summary": "Etude of Jam.\nEver since Ocarina of Time returned, we've been tinkering with the titular instrument one way or another. The 1998 original was many people's introduction to the little clay instrument — gamers who hadn't played Link's Awakening , at least — and I've often wondered if I'd even recognise one had I not played Zelda.\nThe in-game ocarina — a word of Italian origin meaning dumpy flute * — is a more versatile",
-      "published_utc": "2026-12-24T13:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "4116d8e7d12222b3e1a5",
-      "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
-      "summary": "Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games.\nRead more",
-      "published_utc": "2026-12-24T12:41:10+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "beed1171d890e97f9e8c",
-      "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-      "summary": "As 2026 comes to a close, AI-powered malware attacks have taken two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair.\nRead more",
-      "published_utc": "2026-12-24T12:40:10+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "42c68f44400c6f7f21b3",
-      "title": "MemTest86 V12 adds Intel Nova Lake and AMD Zen 6 support",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/memtest86-v12-adds-intel-nova-lake-and-amd-zen-6-support",
-      "summary": "PassMark updates its memory testing software for next-gen CPUs PassMark Software has released version 12 of MemTest86, its standalone memory diagnostic tool. The update introduces a redesigned graphical interface, four...\nKeep on reading: MemTest86 V12 adds Intel Nova Lake and AMD Zen 6 support",
-      "published_utc": "2026-12-24T12:31:56+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7382,7 +7290,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 12:28:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 12:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"613316dc0528866978f5787c0fdb1102\"",
@@ -7396,14 +7304,14 @@
       "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e61e9-a9d\"",
-      "last_modified": "Fri, 25 Dec 2026 12:30:33 GMT"
+      "etag": "W/\"6b2e68f0-a9c\"",
+      "last_modified": "Fri, 25 Dec 2026 13:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 12:30:57 GMT"
+      "last_modified": "Fri, 25 Dec 2026 13:01:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7414,5 +7322,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T12:31:32.100104+00:00"
+  "updated_utc": "2026-12-25T13:01:36.288177+00:00"
 }
