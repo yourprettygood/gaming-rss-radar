@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6e979e678dda510f44c1": "2026-12-25T15:15:50+00:00",
     "79e77e96e192cc628c6a": "2026-12-25T14:32:17+00:00",
     "acfd688f8bda5f7ea2a4": "2026-12-25T14:00:07+00:00",
     "50e43c6016bda6030d88": "2026-12-25T14:00:00+00:00",
@@ -4637,6 +4638,14 @@
       "sent_utc": "2026-12-25T10:31:09.179640+00:00",
       "url": "https://videocardz.com/newz/tcl-confirms-worlds-first-sqd-mini-led-monitor-for-ces-2027",
       "tier": "HOT"
+    },
+    {
+      "topic": "digital-foundry-goty-2026-john-linneman",
+      "summary": "John Linneman from Digital Foundry picks personal Games of the Year 2026",
+      "source": "YouTube: Digital Foundry",
+      "sent_utc": "2026-12-25T15:31:42.226176+00:00",
+      "url": "https://www.youtube.com/watch?v=-BWY0nOplMU",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4648,18 +4657,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "greece",
-        "in",
-        "jury",
-        "raider",
-        "still",
-        "tomb"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-23T15:30:00+00:00"
-    },
     {
       "tokens": [
         "238",
@@ -6327,9 +6324,34 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-25T14:32:17+00:00"
+    },
+    {
+      "tokens": [
+        "collection",
+        "digital",
+        "foundry",
+        "john",
+        "linneman",
+        "of",
+        "year"
+      ],
+      "source": "YouTube: Digital Foundry",
+      "first_seen_utc": "2026-12-25T15:15:50+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "digital-foundry-goty-2026-john-linneman",
+      "title": "Джон Линнеман из Digital Foundry назвал лучшие игры 2026 года: GTA 6 заняла лишь второе место",
+      "source": "YouTube: Digital Foundry",
+      "url": "https://www.youtube.com/watch?v=-BWY0nOplMU",
+      "summary": "Джон Линнеман из Digital Foundry подвёл личные итоги 2026 года и опубликовал список из 11 любимых игр, где Grand Theft Auto 6 расположилась на 2-й строчке. В его топ также вошли Queen's Domain (#3), The Legend Of Zelda: Ocarina Of Time для Switch 2 (#4), Pragmata (#6) и Gears Of War: E-Day (#10). Ретро-игрой года по версии Линнемана стала Grandia.",
+      "published_utc": "2026-12-25T15:31:42.226176+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "79e77e96e192cc628c6a",
       "title": "ASUS lists its ROG gaming PC with holographic fans for €14,999 in Europe",
@@ -6762,34 +6784,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "7da6424dfd265cc60ced",
-      "title": "Ace Combat Live Music Fest. 2026 www.youtube.com/watch?v=ULN3...",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5getqh53s2o",
-      "summary": "Ace Combat Live Music Fest. 2026 www.youtube.com/watch?v=ULN3...\n\n'“LIVE MUSIC FEST. 2026” is the first-ever streamed band concert featuring music from the ACE COMBAT series.  Enjoy iconic tracks from across the ACE COMBAT series, reimagined through special band arrangements.'\n[Bluesky engagement: 38 likes, 19 reposts, 1 replies]",
-      "published_utc": "2026-12-24T15:17:08.050000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 38,
-        "reposts": 19,
-        "replies": 1
-      }
-    },
-    {
-      "id": "c61edfda64592d3c7726",
-      "title": "How To Register Advanced Tracker Cars in GTA 6—Keep Stolen Cars & Remove All Trackers",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/register-advanced-tracker-cars-gta-6/",
-      "summary": "If you want to keep and register the game's best cars, there are tips to do this and remove the Advanced Trackers.",
-      "published_utc": "2026-12-24T15:10:29+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6805,7 +6799,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 14:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 15:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"613316dc0528866978f5787c0fdb1102\"",
@@ -6819,14 +6813,14 @@
       "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e8510-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 15:00:32 GMT"
+      "etag": "W/\"6b2e8c18-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 15:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 15:01:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 15:30:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6837,5 +6831,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T15:01:10.543303+00:00"
+  "updated_utc": "2026-12-25T15:31:42.786575+00:00"
 }
