@@ -4737,24 +4737,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "200",
-        "5",
-        "83",
-        "display",
-        "inch",
-        "model",
-        "nit",
-        "oled",
-        "panels",
-        "qd",
-        "samsung",
-        "tv"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-23T07:45:12+00:00"
-    },
-    {
-      "tokens": [
         "drivers",
         "fp8",
         "gain",
@@ -7644,7 +7626,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 07:28:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 07:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"613316dc0528866978f5787c0fdb1102\"",
@@ -7655,17 +7637,17 @@
       "last_modified": "Thu, 24 Dec 2026 22:28:18 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"ac0f3a488b375af516241ec808e016e6\""
+      "etag": "W/\"4289cb9db8ea037002388183fc798698\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e1b98-a9d\"",
-      "last_modified": "Fri, 25 Dec 2026 07:30:32 GMT"
+      "etag": "W/\"6b2e22a0-a9d\"",
+      "last_modified": "Fri, 25 Dec 2026 08:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 07:30:56 GMT"
+      "last_modified": "Fri, 25 Dec 2026 08:01:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7676,5 +7658,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T07:31:23.313238+00:00"
+  "updated_utc": "2026-12-25T08:01:08.182376+00:00"
 }
