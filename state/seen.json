@@ -4742,33 +4742,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "163",
-        "copies",
-        "globally",
-        "legend",
-        "million",
-        "of",
-        "sold",
-        "zelda"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-23T00:55:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "knights",
-        "of",
-        "old",
-        "republic",
-        "star",
-        "wars"
-      ],
-      "source": "YouTube: Nintendo America",
-      "first_seen_utc": "2026-12-23T01:00:01+00:00"
-    },
-    {
-      "tokens": [
         "bazaar",
         "digital",
         "grand",
@@ -7873,18 +7846,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "788fad5eb58e3b567e82",
-      "title": "THQ Nordic Is Releasing Two More SpongeBob SquarePants Games On Switch 2",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2",
-      "summary": "Cosmic Shake & Battle for Bikini Bottom resurface.\nTwo of SpongeBob's Switch games will be resurfacing on the Switch 2 in 2027 . This includes Battle for Bikini Bottom - Rehydrated (2020) and Cosmic Shake (2023).\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-24T00:55:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7900,7 +7861,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 00:26:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 00:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
@@ -7914,14 +7875,14 @@
       "etag": "W/\"37cc8cac7a0a835ff26e9913e536f76f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2db928-a9d\"",
-      "last_modified": "Fri, 25 Dec 2026 00:30:32 GMT"
+      "etag": "W/\"6b2dc030-a9d\"",
+      "last_modified": "Fri, 25 Dec 2026 01:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 00:30:53 GMT"
+      "last_modified": "Fri, 25 Dec 2026 00:56:50 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7932,5 +7893,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T00:30:57.518204+00:00"
+  "updated_utc": "2026-12-25T01:01:00.632402+00:00"
 }
