@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e6117395d9b94add445d": "2026-12-25T19:03:31+00:00",
     "644b256e1217091520c5": "2026-12-25T18:53:22+00:00",
     "a8a4cf7538c86fc2762d": "2026-12-25T18:25:43+00:00",
     "7f9144192e19962843c4": "2026-12-25T18:00:00+00:00",
@@ -4395,22 +4396,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "take-two-github-dmca-takedown",
-      "summary": "Take-Two Interactive files new DMCA notice on GitHub",
-      "source": "GitHub DMCA",
-      "sent_utc": "2026-12-22T19:01:39.874689+00:00",
-      "url": "https://github.com/github/dmca/commit/6c5742d2b272d44480b6deeee1a35fc8b954fae0",
-      "tier": "RED"
-    },
-    {
-      "topic": "aion-shutting-down-north-america",
-      "summary": "Aion servers closing in North America after 17 years",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-22T19:01:39.874689+00:00",
-      "url": "https://insider-gaming.com/aion-shutting-down-in-north-america-after-17-years/",
-      "tier": "HOT"
-    },
-    {
       "topic": "saber-ceo-kotor-remake-interview-gamefile",
       "summary": "Saber CEO discusses KOTOR remake status and development",
       "source": "Bluesky: Stephen Totilo",
@@ -6187,9 +6172,32 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-25T18:53:22+00:00"
+    },
+    {
+      "tokens": [
+        "blade",
+        "dsogaming",
+        "phantom",
+        "review",
+        "zero"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-25T19:03:31+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "e6117395d9b94add445d",
+      "title": "Phantom Blade Zero – DSOGaming PC Review",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/special/reviews/phantom-blade-zero-dsogaming-pc-review/",
+      "summary": "Intro Phantom Blade Zero immediately caught my attention when it was announced because of its fluid combat and fantastic animations. I grew up watching kung fu movies, and as someone who has practiced martial arts for 25 years, I can say that it’s not very common to see a game that moves and flows so … Continue reading Phantom Blade Zero – DSOGaming PC Review →",
+      "published_utc": "2026-12-25T19:03:31+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "644b256e1217091520c5",
       "title": "Where Winds Meet Ray Tracing Delayed Till January 2027",
@@ -6606,7 +6614,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 18:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 19:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
@@ -6617,17 +6625,17 @@
       "last_modified": "Fri, 25 Dec 2026 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"a6e3547219890c10b1b03c88570982f9\""
+      "etag": "W/\"c46408eae4f2fc9f7191989f9ffa40c1\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ebd50-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 19:00:32 GMT"
+      "etag": "W/\"6b2ec458-a98\"",
+      "last_modified": "Fri, 25 Dec 2026 19:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 18:57:03 GMT"
+      "last_modified": "Fri, 25 Dec 2026 19:28:08 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6638,5 +6646,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T19:01:19.657041+00:00"
+  "updated_utc": "2026-12-25T19:31:46.558183+00:00"
 }
