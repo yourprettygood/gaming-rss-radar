@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4a488d2f2f6e71247fd2": "2026-12-25T20:00:00+00:00",
     "e6117395d9b94add445d": "2026-12-25T19:03:31+00:00",
     "644b256e1217091520c5": "2026-12-25T18:53:22+00:00",
     "a8a4cf7538c86fc2762d": "2026-12-25T18:25:43+00:00",
@@ -4639,16 +4640,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "10",
-        "adaptation",
-        "movie",
-        "need"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-23T20:00:00+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "fortress",
         "released",
@@ -5623,16 +5614,6 @@
     },
     {
       "tokens": [
-        "best",
-        "indie",
-        "of",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-23T20:00:00+00:00"
-    },
-    {
-      "tokens": [
         "happy",
         "holidays",
         "ill"
@@ -6183,9 +6164,56 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-25T19:03:31+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "of",
+        "open",
+        "world",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-24T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "indie",
+        "insider",
+        "of",
+        "year"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-25T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "best",
+        "chapters",
+        "gta",
+        "ranked",
+        "to",
+        "worst"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-25T20:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "4a488d2f2f6e71247fd2",
+      "title": "All GTA 6 Chapters Ranked From Worst To Best",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gta-6-chapters-ranked/",
+      "summary": "GTA 6 has five full, meaty chapters of incredible content, but in our ranking, only one can be the best of the best.",
+      "published_utc": "2026-12-25T20:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "e6117395d9b94add445d",
       "title": "Phantom Blade Zero – DSOGaming PC Review",
@@ -6575,30 +6603,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "f41b424f7245e81492be",
-      "title": "Why Nintendo Must Release a 3D Mario on Switch 2 in 2027",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/why-nintendo-must-release-3d-mario-switch-2-2027/",
-      "summary": "With the Nintendo Switch 2 in its second year and a decade since Odyssey, 2027 is the crucial year for Nintendo’s next 3D Mario.",
-      "published_utc": "2026-12-24T20:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "aef101d2466671a61aab",
-      "title": "ILL - Happy Holidays | PS5 Games",
-      "source": "YouTube: PlayStation",
-      "url": "https://www.youtube.com/watch?v=Yixqo-wkDd4",
-      "summary": "Happy holidays.\nWISHLIST NOW!\nILL is a realistic first-person action horror game that takes you into a dark fort overtaken by a mysterious entity. A grim story, unpredictable monsters, a visceral dismemberment system, and realistic physics create an atmosphere of relentless terror.\nThe game is the first title under the Mundfish Powerhouse label and a debut project from Team Clout studio, who are horror experts and ha",
-      "published_utc": "2026-12-24T19:45:39+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6614,28 +6618,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 19:30:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 19:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
       "last_modified": "Fri, 25 Dec 2026 16:11:40 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"66bdec91c0cb503522883aa4a61f6eab\"",
-      "last_modified": "Fri, 25 Dec 2026 18:00:00 GMT"
+      "etag": "W/\"dd6295c8a589f5e73b5cac76e70fd13e\"",
+      "last_modified": "Fri, 25 Dec 2026 20:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"c46408eae4f2fc9f7191989f9ffa40c1\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ec458-a98\"",
-      "last_modified": "Fri, 25 Dec 2026 19:30:32 GMT"
+      "etag": "W/\"6b2ecb60-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 20:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 19:28:08 GMT"
+      "last_modified": "Fri, 25 Dec 2026 19:59:59 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6646,5 +6650,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T19:31:46.558183+00:00"
+  "updated_utc": "2026-12-25T20:01:35.536664+00:00"
 }
