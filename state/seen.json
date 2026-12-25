@@ -1,5 +1,6 @@
 {
   "seen": {
+    "31d03881e1ff735c388c": "2026-12-25T21:26:36+00:00",
     "4a488d2f2f6e71247fd2": "2026-12-25T20:00:00+00:00",
     "fea719d4b7765a3257c1": "2026-12-25T20:00:00+00:00",
     "e6117395d9b94add445d": "2026-12-25T19:03:31+00:00",
@@ -6137,9 +6138,36 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-24T00:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "control",
+        "escape",
+        "every",
+        "explained",
+        "modifier",
+        "season",
+        "tarkov",
+        "untar"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-25T21:26:36+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "31d03881e1ff735c388c",
+      "title": "Every Escape from Tarkov Season 2 Modifier—UNTAR Control, Explained",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/all-escape-from-tarkov-season-2-modifiers-explained/",
+      "summary": "Escape from Tarkov's second season is here, and UNTAR Control has a fresh batch of modifiers for you to choose from. But which are the best?",
+      "published_utc": "2026-12-25T21:26:36+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "4a488d2f2f6e71247fd2",
       "title": "All GTA 6 Chapters Ranked From Worst To Best",
@@ -6563,21 +6591,21 @@
       "last_modified": "Fri, 25 Dec 2026 16:11:40 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"dd6295c8a589f5e73b5cac76e70fd13e\"",
-      "last_modified": "Fri, 25 Dec 2026 20:00:00 GMT"
+      "etag": "W/\"1d5a9391026a4a6d6c1303244ef75f2a\"",
+      "last_modified": "Fri, 25 Dec 2026 21:26:39 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"c46408eae4f2fc9f7191989f9ffa40c1\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ee078-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 21:30:32 GMT"
+      "etag": "W/\"6b2ee780-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 22:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 21:26:19 GMT"
+      "last_modified": "Fri, 25 Dec 2026 22:01:07 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6588,5 +6616,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-25T21:30:59.591794+00:00"
+  "updated_utc": "2026-12-25T22:01:41.095868+00:00"
 }
