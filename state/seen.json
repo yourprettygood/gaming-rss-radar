@@ -4398,14 +4398,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "star-wars-kotor-remake-xbox-game-pass-denied",
-      "summary": "Star Wars KOTOR Remake won't launch on Xbox Game Pass",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-22T21:01:17.250699+00:00",
-      "url": "https://insider-gaming.com/kotor-remake-not-coming-to-game-pass-at-launch/",
-      "tier": "HOT"
-    },
-    {
       "topic": "star-wars-kotor-remake-nintendo-switch-2",
       "summary": "Star Wars KOTOR Remake announced for Nintendo Switch 2",
       "source": "YouTube: Nintendo America",
@@ -6564,7 +6556,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 20:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 21:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
@@ -6578,14 +6570,14 @@
       "etag": "W/\"c46408eae4f2fc9f7191989f9ffa40c1\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ed970-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 21:00:32 GMT"
+      "etag": "W/\"6b2ee078-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 21:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 20:56:33 GMT"
+      "last_modified": "Fri, 25 Dec 2026 21:26:19 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6596,5 +6588,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-25T21:01:16.214314+00:00"
+  "updated_utc": "2026-12-25T21:30:59.591794+00:00"
 }
