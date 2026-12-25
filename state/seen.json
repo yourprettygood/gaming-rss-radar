@@ -4735,53 +4735,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2nd",
-        "arriving",
-        "cejm",
-        "com",
-        "hollow",
-        "knight",
-        "silksong",
-        "steelslayer",
-        "www",
-        "youtube"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-23T05:12:57.376000+00:00"
-    },
-    {
-      "tokens": [
-        "12",
-        "com",
-        "free",
-        "gematsu",
-        "holl",
-        "hollow",
-        "knight",
-        "silksong",
-        "teelslayer",
-        "www"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-23T05:19:30.452000+00:00"
-    },
-    {
-      "tokens": [
-        "arriving",
-        "dlc",
-        "free",
-        "hollow",
-        "in",
-        "knight",
-        "silksong",
-        "steelslayer",
-        "teased"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-23T05:30:00+00:00"
-    },
-    {
-      "tokens": [
         "development",
         "on",
         "platinumgames",
@@ -7647,18 +7600,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "⚠️ Слух (1 источник)"
-    },
-    {
-      "id": "36fe829447051d6a8ba2",
-      "title": "Path of Exile 2 Update 1.0.1 Released – Full Patch Notes",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/patches/path-of-exile-2-update-1-0-1-released-full-patch-notes/",
-      "summary": "Grinding Gear Games has just released Title Update 1.0.1 for Path of Exile 2 and shared its full patch notes. So, let’s see what this first major update brings to the table. Patch 1.0.1 for Path of Exile 2 brings new items, skill changes, and many fixes. It also adds more content to Conquerors of … Continue reading Path of Exile 2 Update 1.0.1 Released – Full Patch Notes →",
-      "published_utc": "2026-12-24T05:23:55+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7674,7 +7615,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 04:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 05:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b2dc67e-11e3\"",
@@ -7688,14 +7629,14 @@
       "etag": "W/\"37cc8cac7a0a835ff26e9913e536f76f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2df871-a9d\"",
-      "last_modified": "Fri, 25 Dec 2026 05:00:33 GMT"
+      "etag": "W/\"6b2dff78-a9d\"",
+      "last_modified": "Fri, 25 Dec 2026 05:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 05:00:11 GMT"
+      "last_modified": "Fri, 25 Dec 2026 05:31:09 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7706,5 +7647,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T05:01:06.498749+00:00"
+  "updated_utc": "2026-12-25T05:31:11.235239+00:00"
 }
