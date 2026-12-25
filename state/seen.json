@@ -4363,14 +4363,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "star-wars-kotor-remake-rewritten-from-scratch",
-      "summary": "KOTOR Remake script rewritten entirely for voiced protagonist",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-22T00:01:18.192188+00:00",
-      "url": "https://insider-gaming.com/star-wars-kotor-remake-rewritten/",
-      "tier": "HOT"
-    },
-    {
       "topic": "gta-6-biggest-video-game-launch-us-history-circana",
       "summary": "GTA 6 sets record for biggest US game launch",
       "source": "Nintendo Life",
@@ -7889,34 +7881,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "f22eecb833593e5dd21e",
-      "title": "Persona 4 Revival 'Costume Change Vol. 2' trailer www.gematsu.com/2026/12/pers...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5esgc3qps26",
-      "summary": "Persona 4 Revival 'Costume Change Vol. 2' trailer www.gematsu.com/2026/12/pers...\n[Bluesky engagement: 2 likes, 2 reposts, 0 replies]",
-      "published_utc": "2026-12-24T00:14:49.694000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 2,
-        "reposts": 2,
-        "replies": 0
-      }
-    },
-    {
-      "id": "577faf19a0454c6a48c3",
-      "title": "Persona 4 Revival ‘Costume Change Vol. 2’ trailer",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/persona-4-revival-costume-change-vol-2-trailer",
-      "summary": "ATLUS has released a new trailer for Persona 4 Revival introducing the second set of …\nSource",
-      "published_utc": "2026-12-24T00:14:33+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7932,7 +7896,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 23:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 00:24:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
@@ -7946,14 +7910,14 @@
       "etag": "W/\"37cc8cac7a0a835ff26e9913e536f76f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2db221-a9d\"",
-      "last_modified": "Fri, 25 Dec 2026 00:00:33 GMT"
+      "etag": "W/\"6b2db6d0-a9d\"",
+      "last_modified": "Fri, 25 Dec 2026 00:20:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 23:57:44 GMT"
+      "last_modified": "Fri, 25 Dec 2026 00:24:47 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7964,5 +7928,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T00:01:10.839007+00:00"
+  "updated_utc": "2026-12-25T00:24:50.131530+00:00"
 }
