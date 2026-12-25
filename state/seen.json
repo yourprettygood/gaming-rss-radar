@@ -1,5 +1,6 @@
 {
   "seen": {
+    "97cbda8e222edc1118f4": "2026-12-25T23:23:32+00:00",
     "3edd44f89d4e4379c5c1": "2026-12-25T22:38:45+00:00",
     "31d03881e1ff735c388c": "2026-12-25T21:26:36+00:00",
     "4a488d2f2f6e71247fd2": "2026-12-25T20:00:00+00:00",
@@ -4614,6 +4615,14 @@
       "sent_utc": "2026-12-25T23:01:06.645397+00:00",
       "url": "https://www.dsogaming.com/mods/grand-theft-auto-6-just-got-a-real-time-path-tracing-on-pc/",
       "tier": "RED"
+    },
+    {
+      "topic": "rockstar-trademarks-gta-vi-online-launcher-sixm",
+      "summary": "Take-Two trademarks SixM amid GTA VI roleplay speculation",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-25T23:31:13.841825+00:00",
+      "url": "https://rockstarintel.com/rockstar-trademarks-gta-vi-online-launcher-sixm/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -6179,9 +6188,35 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-25T22:38:45+00:00"
+    },
+    {
+      "tokens": [
+        "gta",
+        "launcher",
+        "online",
+        "rockstar",
+        "sixm",
+        "trademarks",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-25T23:23:32+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "rockstar-trademarks-gta-vi-online-launcher-sixm",
+      "title": "Take-Two зарегистрировала торговую марку SixM: ждем официальный RP-лаунчер для GTA 6?",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/rockstar-trademarks-gta-vi-online-launcher-sixm/",
+      "summary": "Take-Two Interactive подала заявки на товарный знак «SixM» в Великобритании (21 декабря 2026 года) и США (23 декабря). Американская заявка описывает софт для модификации мультиплеера, хостинга серверов и обмена контентом вроде карт и транспорта. Название отсылает к FiveM от команды Cfx.re, купленной Rockstar в 2023 году, однако регистрация также совпала с DMCA-страйками против неофициальных мультиплеерных модов на ПК",
+      "published_utc": "2026-12-25T23:31:13.841825+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: RockstarINTEL"
+    },
     {
       "id": "gta-6-pc-path-tracing-mod-vipt",
       "title": "В сети заговорили о патч-трейсинге для GTA 6 на PC",
@@ -6572,18 +6607,6 @@
         "reposts": 10,
         "replies": 3
       }
-    },
-    {
-      "id": "zelda-a-link-to-the-past-pc-hd-fan-remaster",
-      "title": "Релиз фанатского HD-ремастера The Legend of Zelda: A Link to the Past на ПК",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/the-legend-of-zelda-a-link-to-the-past-pc-hd-fan-remaster-released/",
-      "summary": "Сайт DSOGaming сообщил о релизе неофициального HD-ремастера классической игры The Legend of Zelda: A Link to the Past для персональных компьютеров. Детали проекта на данный момент ограничены из-за защитного экрана Cloudflare на странице источника.",
-      "published_utc": "2026-12-24T23:31:14.070524+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6599,7 +6622,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 22:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 23:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
@@ -6610,26 +6633,26 @@
       "last_modified": "Fri, 25 Dec 2026 21:26:39 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"534a484420be1fc841c7251e4bf64de5\""
+      "etag": "W/\"e6ae17ae2f2e10c767576d5b318e8f03\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ef590-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 23:00:32 GMT"
+      "etag": "W/\"6b2efc98-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 23:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 23:00:57 GMT"
+      "last_modified": "Fri, 25 Dec 2026 23:29:12 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
-      "last_modified": "Thu, 24 Dec 2026 13:11:00 GMT"
+      "etag": "\"1d3e377643e87506d47a2bc78730d6d7\"",
+      "last_modified": "Fri, 25 Dec 2026 23:23:35 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-25T23:01:06.983086+00:00"
+  "updated_utc": "2026-12-25T23:31:14.379198+00:00"
 }
