@@ -6851,21 +6851,6 @@
         "crossworlds",
         "dlc",
         "evangelion",
-        "month",
-        "next",
-        "racing",
-        "sonic",
-        "two",
-        "year"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-23T03:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "crossworlds",
-        "dlc",
-        "evangelion",
         "kicks",
         "off",
         "pack",
@@ -7662,34 +7647,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "7a3d545b231c1fe891d8",
-      "title": "Wizardry Selection - Wizardry VI: Bane of the Cosmic Forge (Console, 1995) details new features www.gematsu.com/2026/12/wiza...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5f64oizzs26",
-      "summary": "Wizardry Selection - Wizardry VI: Bane of the Cosmic Forge (Console, 1995) details new features www.gematsu.com/2026/12/wiza...\n[Bluesky engagement: 3 likes, 1 reposts, 0 replies]",
-      "published_utc": "2026-12-24T03:44:12.075000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 3,
-        "reposts": 1,
-        "replies": 0
-      }
-    },
-    {
-      "id": "151ea1d15c9c413e1cf1",
-      "title": "Wizardry Selection – Wizardry VI: Bane of the Cosmic Forge (Console, 1995) details new features",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/wizardry-selection-wizardry-vi-bane-of-the-cosmic-forge-console-1995-details-new-features",
-      "summary": "Drecom has released new information about its September-announced port of Wizardry VI: Bane of the …\nSource",
-      "published_utc": "2026-12-24T03:43:46+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7705,7 +7662,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 03:26:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 03:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b2dc67e-11e3\"",
@@ -7719,14 +7676,14 @@
       "etag": "W/\"37cc8cac7a0a835ff26e9913e536f76f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2de358-a9d\"",
-      "last_modified": "Fri, 25 Dec 2026 03:30:32 GMT"
+      "etag": "W/\"6b2dea60-a9c\"",
+      "last_modified": "Fri, 25 Dec 2026 04:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 03:30:55 GMT"
+      "last_modified": "Fri, 25 Dec 2026 04:00:43 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7737,5 +7694,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T03:31:05.466722+00:00"
+  "updated_utc": "2026-12-25T04:01:03.472492+00:00"
 }
