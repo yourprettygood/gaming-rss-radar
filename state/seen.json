@@ -1,5 +1,6 @@
 {
   "seen": {
+    "644b256e1217091520c5": "2026-12-25T18:53:22+00:00",
     "a8a4cf7538c86fc2762d": "2026-12-25T18:25:43+00:00",
     "7f9144192e19962843c4": "2026-12-25T18:00:00+00:00",
     "e404b5b523c6c4b0f196": "2026-12-25T17:15:54+00:00",
@@ -4394,14 +4395,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "injustice-3-pre-orders-hal-jordan-skin-leak",
-      "summary": "Injustice 3 Hal Jordan skin leaked via UK retailer",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-22T18:31:27.956598+00:00",
-      "url": "https://insider-gaming.com/injustice-3-hal-jordan-skin-revealed-in-new-listing/",
-      "tier": "RED"
-    },
-    {
       "topic": "take-two-github-dmca-takedown",
       "summary": "Take-Two Interactive files new DMCA notice on GitHub",
       "source": "GitHub DMCA",
@@ -4659,53 +4652,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "acquiring",
-        "back",
-        "bioware",
-        "bringing",
-        "ceo",
-        "consider",
-        "developers",
-        "effect",
-        "former",
-        "interactive",
-        "love",
-        "mass"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-23T18:34:07+00:00"
-    },
-    {
-      "tokens": [
-        "boss",
-        "fights",
-        "free",
-        "hollow",
-        "is",
-        "knight",
-        "lethal",
-        "much",
-        "next",
-        "second",
-        "silksong",
-        "steelslayer"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-23T18:53:00+00:00"
-    },
-    {
-      "tokens": [
-        "cats",
-        "dogs",
-        "living",
-        "naughty",
-        "together"
-      ],
-      "source": "Bluesky: Stephen Totilo",
-      "first_seen_utc": "2026-12-23T18:55:31.257000+00:00"
-    },
     {
       "tokens": [
         "10",
@@ -6228,9 +6174,34 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-25T18:25:43+00:00"
+    },
+    {
+      "tokens": [
+        "delayed",
+        "meet",
+        "ray",
+        "till",
+        "tracing",
+        "where",
+        "winds"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-25T18:53:22+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "644b256e1217091520c5",
+      "title": "Where Winds Meet Ray Tracing Delayed Till January 2027",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/where-winds-meet-ray-tracing-delayed-till-january-2027/",
+      "summary": "Everstone Studio released the December 25 Update for Where Winds Meet, which was meant to add some new Ray Tracing effects. However, upon launching the game, you’ll see that there aren’t any RT effects. Well, apparently the Ray Tracing update has been delayed until January 2027. From what we know, the devs will use Ray … Continue reading Where Winds Meet Ray Tracing Delayed Till January 2027 →",
+      "published_utc": "2026-12-25T18:53:22+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "a8a4cf7538c86fc2762d",
       "title": "Thermalright GPU support bracket features a 4.58-inch LCD and costs $59.90",
@@ -6620,34 +6591,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "2790acb11ee4eec996a5",
-      "title": "Happy holidays and Merry Christmas to all who celebrate! Hope the rest of the year is easy breezy~",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5gqxlrmcs2d",
-      "summary": "Happy holidays and Merry Christmas to all who celebrate! Hope the rest of the year is easy breezy~\n[Bluesky engagement: 9 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-24T18:54:02.271000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 9,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "bd4eb750435bd6ab879a",
-      "title": "FEVM’s 2cm-thick Panther Lake mini-PC launches at $1,599 with 32GB memory",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/fevms-2cm-thick-panther-lake-mini-pc-launches-at-1599-with-32gb-memory",
-      "summary": "FEVM FNPH1 is a thinner alternative to Khadas Mind Pro FEVM's FNPH1 mini-PC has reached retail channels, with international reseller MinixPC listing the system from $1,599. We first covered this...\nKeep on reading: FEVM’s 2cm-thick Panther Lake mini-PC launches at $1,599 with 32GB memory",
-      "published_utc": "2026-12-24T18:48:37+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6663,7 +6606,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 18:30:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 18:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
@@ -6674,17 +6617,17 @@
       "last_modified": "Fri, 25 Dec 2026 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
+      "etag": "W/\"a6e3547219890c10b1b03c88570982f9\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2eb648-a98\"",
-      "last_modified": "Fri, 25 Dec 2026 18:30:32 GMT"
+      "etag": "W/\"6b2ebd50-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 19:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 18:26:17 GMT"
+      "last_modified": "Fri, 25 Dec 2026 18:57:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6695,5 +6638,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T18:31:22.487888+00:00"
+  "updated_utc": "2026-12-25T19:01:19.657041+00:00"
 }
