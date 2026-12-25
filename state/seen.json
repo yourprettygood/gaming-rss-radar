@@ -1,5 +1,6 @@
 {
   "seen": {
+    "56981a3160d4b96e1b67": "2026-12-25T12:00:00+00:00",
     "080555837f1db08be0cb": "2026-12-25T11:23:44+00:00",
     "8e77b39ee2bf8ce25c0a": "2026-12-25T11:00:00+00:00",
     "aae454ee61d8d1e12bf1": "2026-12-25T10:44:21+00:00",
@@ -4374,14 +4375,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "riot-games-forces-dplus-kia-lck-slot-sale",
-      "summary": "Riot Games forces sale of Dplus KIA LCK slot",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-22T11:31:36.660473+00:00",
-      "url": "https://insider-gaming.com/dplus-kia-lck-slot-sale-missed-wages/",
-      "tier": "RED"
-    },
-    {
       "topic": "playstation-germany-christmas-disc-controversy",
       "summary": "PlayStation Germany deletes awkward Christmas disc nostalgia post",
       "source": "Eurogamer",
@@ -4727,41 +4720,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "an",
-        "brutal",
-        "incredibly",
-        "milestone",
-        "mortal",
-        "most",
-        "of",
-        "one",
-        "reaches",
-        "rewarding",
-        "sales"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-23T11:36:40+00:00"
-    },
-    {
-      "tokens": [
-        "14",
-        "23",
-        "42",
-        "christmas",
-        "claim",
-        "developers",
-        "firmware",
-        "jailbreak",
-        "of",
-        "reaches",
-        "support"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-23T11:40:32+00:00"
-    },
     {
       "tokens": [
         "at",
@@ -6711,9 +6669,37 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-25T11:23:44+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "can",
+        "gta",
+        "in",
+        "make",
+        "mandy",
+        "naked",
+        "relationship",
+        "romance",
+        "you"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-25T12:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "56981a3160d4b96e1b67",
+      "title": "Can You Make Mandy Naked in GTA 6? Romance & Relationship Details",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/mandy-naked-gta-6/",
+      "summary": "If your thoughts have wandered down a bad road and you've got certain naked questions about Mandy in GTA 6, we have the answers.",
+      "published_utc": "2026-12-25T12:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "080555837f1db08be0cb",
       "title": "ONEXPLAYER 3 gets Evangelion EVA-01 limited edition with Intel Arc G3 Extreme",
@@ -7416,30 +7402,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "4bff24ae41635c488b1a",
-      "title": "Dear Santa, Can We Please Never Talk About Scrims Again?",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/dear-santa-league-of-legends-scrims/",
-      "summary": "An exasperated esports writer appeals to Western League of Legends teams to never talk about scrim results again.",
-      "published_utc": "2026-12-24T12:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "4a8c2e1b334bba767c96",
-      "title": "'We're Not Five Years Off Anymore': Saber CEO Shares Update on Jurassic Park: Survival",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/were-not-five-years-off-anymore-saber-ceo-shares-update-on-jurassic-park-survival",
-      "summary": "\"I feel really really good about it\".\nIt's now been over three years since the initial announcement of Jurassic Park: Survival , and in all that time, we've not seen hide nor hair of the game.\nDetails remain scarce; all we know is it's a first-person adventure in development at Saber Interactive, in collaboration with Amblin Entertainment, and that you play a scientist who's left behind on Isla Nublar in the aftermat",
-      "published_utc": "2026-12-24T12:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7455,28 +7417,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 11:28:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 11:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"613316dc0528866978f5787c0fdb1102\"",
       "last_modified": "Fri, 25 Dec 2026 07:28:29 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"5cbd9b84dd0b972af24eed5d2e2589f3\"",
-      "last_modified": "Fri, 25 Dec 2026 10:00:00 GMT"
+      "etag": "W/\"31e2cbd383c42d9f7e2181f11f7267bb\"",
+      "last_modified": "Fri, 25 Dec 2026 12:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e53d8-a9c\"",
-      "last_modified": "Fri, 25 Dec 2026 11:30:32 GMT"
+      "etag": "W/\"6b2e5ae0-a9c\"",
+      "last_modified": "Fri, 25 Dec 2026 12:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 11:28:31 GMT"
+      "last_modified": "Fri, 25 Dec 2026 12:01:01 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7487,5 +7449,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T11:31:01.391597+00:00"
+  "updated_utc": "2026-12-25T12:01:25.588909+00:00"
 }
