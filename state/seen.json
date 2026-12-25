@@ -4742,19 +4742,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "13",
-        "crossworlds",
-        "dlc",
-        "evangelion",
-        "pack",
-        "racing",
-        "sonic"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-23T00:29:55+00:00"
-    },
-    {
-      "tokens": [
         "163",
         "copies",
         "globally",
@@ -7003,6 +6990,35 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-24T23:13:53+00:00"
+    },
+    {
+      "tokens": [
+        "crossworlds",
+        "dlc",
+        "evangelion",
+        "month",
+        "next",
+        "racing",
+        "sonic",
+        "two",
+        "year"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-23T03:45:00+00:00"
+    },
+    {
+      "tokens": [
+        "crossworlds",
+        "dlc",
+        "evangelion",
+        "kicks",
+        "off",
+        "pack",
+        "racing",
+        "sonic"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-23T14:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -7869,18 +7885,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "d26df408f874918777c0",
-      "title": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video",
-      "summary": "Burn this shhh down.\nIt was pretty much expected after photos of Manni L. Perez on set with Travis Scott leaked earlier in the year, but here’s the Lucia actress starring alongside the American rapper in his new music video for ‘ Burn This Shit Down ’:\nThe video features numerous references to GTA 6 , as Scott refers to Perez as ‘Lu’ throughout, and a lot of the scenery resembles Leonida. The actress also wears a fam",
-      "published_utc": "2026-12-24T00:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7896,7 +7900,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 00:24:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 00:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
@@ -7910,14 +7914,14 @@
       "etag": "W/\"37cc8cac7a0a835ff26e9913e536f76f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2db6d0-a9d\"",
-      "last_modified": "Fri, 25 Dec 2026 00:20:32 GMT"
+      "etag": "W/\"6b2db928-a9d\"",
+      "last_modified": "Fri, 25 Dec 2026 00:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 00:24:47 GMT"
+      "last_modified": "Fri, 25 Dec 2026 00:30:53 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7928,5 +7932,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T00:24:50.131530+00:00"
+  "updated_utc": "2026-12-25T00:30:57.518204+00:00"
 }
