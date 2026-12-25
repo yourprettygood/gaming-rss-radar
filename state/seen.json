@@ -4398,22 +4398,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "saber-ceo-kotor-remake-interview-gamefile",
-      "summary": "Saber CEO discusses KOTOR remake status and development",
-      "source": "Bluesky: Stephen Totilo",
-      "sent_utc": "2026-12-22T20:31:21.365023+00:00",
-      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n5btttoqyk2k",
-      "tier": "RED"
-    },
-    {
-      "topic": "steamos-310-geforce-rtx-4060-support",
-      "summary": "SteamOS 3.10 runs games on RTX 4060 without extra drivers",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-22T20:37:11.317352+00:00",
-      "url": "https://videocardz.com/newz/steamos-3-10-now-runs-games-on-geforce-rtx-4060-without-additional-drivers",
-      "tier": "RED"
-    },
-    {
       "topic": "star-wars-kotor-remake-xbox-game-pass-denied",
       "summary": "Star Wars KOTOR Remake won't launch on Xbox Game Pass",
       "source": "Insider Gaming",
@@ -4639,60 +4623,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "action",
-        "actress",
-        "gta",
-        "live",
-        "lucia",
-        "manni",
-        "music",
-        "perez",
-        "scott",
-        "starring",
-        "travis",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-23T20:38:55+00:00"
-    },
-    {
-      "tokens": [
-        "7",
-        "chadley",
-        "choose",
-        "fantasy",
-        "final",
-        "finally",
-        "frequently",
-        "guidance",
-        "how",
-        "is",
-        "letting",
-        "of"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-23T20:58:00+00:00"
-    },
-    {
-      "tokens": [
-        "an",
-        "at",
-        "by",
-        "company",
-        "day",
-        "email",
-        "getting",
-        "go",
-        "hacked",
-        "important",
-        "moment",
-        "not"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-23T20:58:52.019000+00:00"
-    },
     {
       "tokens": [
         "delisted",
@@ -6200,6 +6130,21 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-25T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "actress",
+        "gta",
+        "in",
+        "lucia",
+        "music",
+        "scott",
+        "stars",
+        "travis"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-24T00:30:00+00:00"
     }
   ],
   "brief_pool": [
@@ -6604,18 +6549,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "41d0d26bbff462d11f74",
-      "title": "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/24/mysterious-mages-join-starward/",
-      "summary": "Summary The collaboration kicks off today. The producer shares the story behind the collaboration.. Fan-favorite characters get brand-new outfits.\nWhat sparks will fly when mages from another world arrive in Starward ? Find out when the Starward × Magical Girl Lyrical Nanoha Exceeds collaboration begins now! Four collaboration characters will be joining the battle: Shiina Kuze, Towa Yorumi, Nanoha Takamachi, and Fate",
-      "published_utc": "2026-12-24T21:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6631,7 +6564,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 20:28:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 20:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
@@ -6645,14 +6578,14 @@
       "etag": "W/\"c46408eae4f2fc9f7191989f9ffa40c1\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ed268-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 20:30:32 GMT"
+      "etag": "W/\"6b2ed970-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 21:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 20:30:41 GMT"
+      "last_modified": "Fri, 25 Dec 2026 20:56:33 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6663,5 +6596,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-25T20:30:58.229976+00:00"
+  "updated_utc": "2026-12-25T21:01:16.214314+00:00"
 }
