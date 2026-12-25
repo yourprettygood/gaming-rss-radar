@@ -1,5 +1,6 @@
 {
   "seen": {
+    "5611198249cbce75c7b3": "2026-12-25T09:00:00+00:00",
     "083129d01ae4b83c6457": "2026-12-25T07:30:40+00:00",
     "91fe065b9b04ddbbfed9": "2026-12-25T06:55:29+00:00",
     "9283a28824ce6d9d039e": "2026-12-25T04:01:30.311000+00:00",
@@ -4366,14 +4367,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "original-stalker-dx12-path-tracing-dlss",
-      "summary": "Original S.T.A.L.K.E.R. gets native DX12 path tracing",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-22T09:01:24.083776+00:00",
-      "url": "https://videocardz.com/newz/original-2007-s-t-a-l-k-e-r-gets-native-dx12-path-tracing-and-dlss-ray-reconstruction",
-      "tier": "RED"
-    },
-    {
       "topic": "gta-6-spoiler-interview-rockstar-boss-ending",
       "summary": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and",
       "source": "VGC",
@@ -4721,24 +4714,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "4080",
-        "73",
-        "compute",
-        "driver",
-        "in",
-        "linux",
-        "nvdriver",
-        "nvidia",
-        "of",
-        "open",
-        "outperforms",
-        "rtx"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-23T09:30:19+00:00"
-    },
-    {
-      "tokens": [
         "1291",
         "23",
         "answers",
@@ -4926,16 +4901,6 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-23T12:21:00+00:00"
-    },
-    {
-      "tokens": [
-        "24",
-        "arcade",
-        "archives",
-        "gaiapolis"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-23T09:05:13+00:00"
     },
     {
       "tokens": [
@@ -6628,24 +6593,6 @@
     },
     {
       "tokens": [
-        "2",
-        "ceo",
-        "interactive",
-        "is",
-        "kotor",
-        "likely",
-        "logical",
-        "move",
-        "much",
-        "next",
-        "not",
-        "saber"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-23T09:15:44+00:00"
-    },
-    {
-      "tokens": [
         "commentary",
         "director",
         "gan",
@@ -6702,20 +6649,6 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-23T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "bazaar",
-        "grand",
-        "million",
-        "of",
-        "sales",
-        "seasons",
-        "surpass"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-23T09:30:00+00:00"
     },
     {
       "tokens": [
@@ -6786,9 +6719,45 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-25T07:30:40+00:00"
+    },
+    {
+      "tokens": [
+        "arcade",
+        "archives",
+        "gaiapolis"
+      ],
+      "source": "YouTube: PlayStation",
+      "first_seen_utc": "2026-12-23T15:00:03+00:00"
+    },
+    {
+      "tokens": [
+        "christmas",
+        "editorial",
+        "happy",
+        "holidays",
+        "lifers",
+        "lovely",
+        "merry",
+        "to",
+        "you"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-25T09:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "5611198249cbce75c7b3",
+      "title": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers",
+      "summary": "And otherwise, natch.\nFeliz Navidad do-do-do-do-do-doo, Feliz Navidad do-do-do-do-do-doo...\nHappy Christmas and Merry Holidays to one and all - but especially you right there reading this.\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-25T09:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "083129d01ae4b83c6457",
       "title": "Final Fantasy 7: Rebirth – Shader Injector 3.0 Gets Preview Trailer",
@@ -7542,7 +7511,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 08:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 09:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"613316dc0528866978f5787c0fdb1102\"",
@@ -7556,14 +7525,14 @@
       "etag": "W/\"4289cb9db8ea037002388183fc798698\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e30b0-a9d\"",
-      "last_modified": "Fri, 25 Dec 2026 09:00:32 GMT"
+      "etag": "W/\"6b2e37b8-a9e\"",
+      "last_modified": "Fri, 25 Dec 2026 09:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 08:59:10 GMT"
+      "last_modified": "Fri, 25 Dec 2026 09:30:53 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7574,5 +7543,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T09:01:06.263949+00:00"
+  "updated_utc": "2026-12-25T09:31:24.770908+00:00"
 }
