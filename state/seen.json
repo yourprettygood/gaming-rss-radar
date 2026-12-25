@@ -4666,54 +4666,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "claims",
-        "fortnite",
-        "ftc",
-        "how",
-        "refund",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-23T17:11:38+00:00"
-    },
-    {
-      "tokens": [
-        "ai",
-        "already",
-        "car",
-        "christmas",
-        "day",
-        "everything",
-        "maybe",
-        "me",
-        "merry",
-        "my",
-        "other",
-        "taken"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-23T17:18:42.391000+00:00"
-    },
-    {
-      "tokens": [
-        "392",
-        "8060s",
-        "adds",
-        "ai",
-        "atomman",
-        "g1",
-        "graphics",
-        "max",
-        "minisforum",
-        "pro",
-        "radeon",
-        "ryzen"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-23T17:27:31+00:00"
-    },
-    {
-      "tokens": [
         "best",
         "gamers",
         "gift",
@@ -6698,34 +6650,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "63c5b97edceaa8082faf",
-      "title": "ROG XG Station 3 First Look – The Ultimate Upgrade for Handhelds & Laptops?",
-      "source": "YouTube: The Game Awards",
-      "url": "https://www.youtube.com/watch?v=SQmeVABzfrc",
-      "summary": "Can a single Thunderbolt 5 cable really keep a full 600W desktop RTX 5090 fed at 4K? Today we’re taking a hands-on first look at the all-new ASUS ROG XG Station 3 external GPU dock, pairing it with the cable-free ROG Astral GeForce RTX 5090 BTF Edition (32GB GDDR7) across a Thunderbolt 5 laptop, a Core Ultra 9 Mini PC, and the ROG Xbox Ally X over USB4.\nLearn More Here XG Station3:\nBuy an ASUS ROG GPU:\nBuy An SFX Pow",
-      "published_utc": "2026-12-24T17:07:41+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "02fae7ad5a0b1c203eec",
-      "title": "Free $10 Marshalls eGift Card on Xfinity Rewards customer.xfinity.com/membership",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5gkvvkook2o",
-      "summary": "Free $10 Marshalls eGift Card on Xfinity Rewards customer.xfinity.com/membership\n[Bluesky engagement: 5 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-24T17:05:42.969000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 5,
-        "reposts": 0,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -6741,7 +6665,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 16:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 17:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
@@ -6755,14 +6679,14 @@
       "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ea130-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 17:00:32 GMT"
+      "etag": "W/\"6b2ea838-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 17:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 17:01:02 GMT"
+      "last_modified": "Fri, 25 Dec 2026 17:26:07 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6773,5 +6697,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T17:01:05.672909+00:00"
+  "updated_utc": "2026-12-25T17:31:15.191624+00:00"
 }
