@@ -1,5 +1,9 @@
 {
   "seen": {
+    "40a69b0470c7d55c394c": "2026-12-25T10:28:10+00:00",
+    "1ec8b1172c825ce974a9": "2026-12-25T10:21:52+00:00",
+    "605bcdf45d43f5640f7a": "2026-12-25T10:00:00+00:00",
+    "682c26f61b83bbcbe59f": "2026-12-25T09:38:50+00:00",
     "5611198249cbce75c7b3": "2026-12-25T09:00:00+00:00",
     "083129d01ae4b83c6457": "2026-12-25T07:30:40+00:00",
     "91fe065b9b04ddbbfed9": "2026-12-25T06:55:29+00:00",
@@ -4701,6 +4705,22 @@
       "sent_utc": "2026-12-24T23:31:14.070524+00:00",
       "url": "https://www.dsogaming.com/news/the-legend-of-zelda-a-link-to-the-past-pc-hd-fan-remaster-released/",
       "tier": "HOT"
+    },
+    {
+      "topic": "dark-souls-3-path-tracing-mod-release",
+      "summary": "Dark Souls 3 Path Tracing Mod Released",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-25T10:31:09.179640+00:00",
+      "url": "https://www.dsogaming.com/mods/dark-souls-3-path-tracing-mod-is-available-for-download/",
+      "tier": "RED"
+    },
+    {
+      "topic": "tcl-sqd-mini-led-monitor-ces-2027",
+      "summary": "TCL announces first SQD-Mini LED monitor for CES 2027",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-25T10:31:09.179640+00:00",
+      "url": "https://videocardz.com/newz/tcl-confirms-worlds-first-sqd-mini-led-monitor-for-ces-2027",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4712,37 +4732,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "boss",
-        "departures",
-        "gg",
-        "hold",
-        "major",
-        "no",
-        "on",
-        "platinum",
-        "project",
-        "regrets"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-23T10:16:00+00:00"
-    },
-    {
-      "tokens": [
-        "23rd",
-        "29th",
-        "christmas",
-        "event",
-        "gta",
-        "online",
-        "update",
-        "week",
-        "weekly"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-23T10:24:17+00:00"
-    },
     {
       "tokens": [
         "city",
@@ -4844,17 +4833,6 @@
     },
     {
       "tokens": [
-        "24",
-        "archives",
-        "console",
-        "dx",
-        "raiden"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-23T10:05:10+00:00"
-    },
-    {
-      "tokens": [
         "5",
         "delayed",
         "eleven",
@@ -4881,33 +4859,6 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-23T12:43:22+00:00"
-    },
-    {
-      "tokens": [
-        "date",
-        "delayed",
-        "eleven",
-        "inazuma",
-        "re",
-        "to",
-        "unannounced"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-23T10:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "cross",
-        "holy",
-        "horror",
-        "mansion",
-        "media",
-        "postponed",
-        "presentation",
-        "to"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-23T10:20:25+00:00"
     },
     {
       "tokens": [
@@ -6607,18 +6558,6 @@
     },
     {
       "tokens": [
-        "development",
-        "halts",
-        "on",
-        "platinumgames",
-        "project",
-        "unsurprisingly"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-23T10:30:00+00:00"
-    },
-    {
-      "tokens": [
         "12",
         "com",
         "delayed",
@@ -6683,9 +6622,164 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-25T09:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "24",
+        "archives",
+        "com",
+        "cons",
+        "console",
+        "dx",
+        "gematsu",
+        "raiden",
+        "www"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-23T12:48:46.371000+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "com",
+        "cross",
+        "gematsu",
+        "holy",
+        "horror",
+        "mansion",
+        "media",
+        "postponed",
+        "presentation",
+        "to",
+        "www"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-23T13:26:00.868000+00:00"
+    },
+    {
+      "tokens": [
+        "2020",
+        "development",
+        "in",
+        "it",
+        "on",
+        "platinumgames",
+        "project",
+        "stopped",
+        "superhero"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-23T13:28:44+00:00"
+    },
+    {
+      "tokens": [
+        "ces",
+        "led",
+        "mini",
+        "monitor",
+        "sqd",
+        "tcl",
+        "world"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-25T09:38:50+00:00"
+    },
+    {
+      "tokens": [
+        "dawn",
+        "five",
+        "hoping",
+        "league",
+        "legends",
+        "of",
+        "updates"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "available",
+        "dark",
+        "download",
+        "is",
+        "mod",
+        "path",
+        "souls",
+        "tracing"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-25T10:21:52+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "14",
+        "an",
+        "christmas",
+        "deals",
+        "easy",
+        "pro",
+        "score",
+        "upgrade",
+        "windows"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-25T10:28:10+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "dark-souls-3-path-tracing-mod-release",
+      "title": "Для Dark Souls 3 вышел масштабный мод с патч-трейсингом",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/dark-souls-3-path-tracing-mod-is-available-for-download/",
+      "summary": "Моддер Ganaboy выпустил рендерер DS3LightingEngine с полноценным патч-трейсингом для Dark Souls 3. Модификация включает в себя поддержку апскейлеров DLSS и FSR, а также объемное освещение.",
+      "published_utc": "2026-12-25T10:31:09.179640+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (DSOGaming, Wccftech)"
+    },
+    {
+      "id": "tcl-sqd-mini-led-monitor-ces-2027",
+      "title": "TCL покажет первый в мире SQD-Mini LED монитор на CES 2027",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/tcl-confirms-worlds-first-sqd-mini-led-monitor-for-ces-2027",
+      "summary": "Компания TCL анонсировала показ первого в мире монитора с технологией Super Quantum Dot (SQD-Mini LED) на выставке CES 2027, которая пройдет с 6 по 9 января. В технологии используется синяя Mini LED подсветка с обновленным слоем квантовых точек и выделенным цветовым фильтром. Точные характеристики монитора пока не раскрываются.",
+      "published_utc": "2026-12-25T10:31:09.179640+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "40a69b0470c7d55c394c",
+      "title": "Christmas PC Deals: Score an Easy PC Upgrade with Windows 11 Pro for $14",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/articles/christmas-pc-deals-score-an-easy-pc-upgrade-with-windows-11-pro-for-14/",
+      "summary": "Full Disclosure: This is a sponsored article Written by VipKeysfan Christmas is a good opportunity to give your gaming PC a software refresh—especially if you’re still running an outdated operating system or paying monthly for Office. VipKeysfan.com holiday sale offers Windows 11 Pro for just $14.09 and Microsoft Office 2024 Standard for $24.14, both as … Continue reading Christmas PC Deals: Score an Easy PC Upgrade ",
+      "published_utc": "2026-12-25T10:28:10+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "605bcdf45d43f5640f7a",
+      "title": "League of Legends New Dawn: Five Updates I’m Hoping For",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/league-of-legends-new-dawn-five-hopes/",
+      "summary": "In 2027, Riot Games will release League New Dawn, the biggest update to League of Legends in over 10 years. Here's what I'm hoping it brings",
+      "published_utc": "2026-12-25T10:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "5611198249cbce75c7b3",
       "title": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
@@ -7363,55 +7457,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "9bec292e6a7393ee29a7",
-      "title": "Duke Nukem 3D Path Tracing RTX Remix Mod V0.7.0 Released",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/duke-nukem-3d-path-tracing-rtx-remix-mod-v0-7-0-released/",
-      "summary": "Modder ‘postmemetic’ has released a brand new version of the Path Tracing RTX Remix Mod for Duke Nukem 3D. So, let’s see what this new version brings to the table. Version 0.7.0 brings major lighting updates to Episodes 4 and 5. It also improves visual effects, fixes map issues, and makes saving less disruptive. Episode … Continue reading Duke Nukem 3D Path Tracing RTX Remix Mod V0.7.0 Released →",
-      "published_utc": "2026-12-24T10:11:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "crimson-desert-switch-2-pearl-abyss-mmo",
-      "title": "Pearl Abyss анонсировала новую ММО во вселенной Desert и порт Crimson Desert на Switch 2",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-      "summary": "Генеральный директор Pearl Abyss Хо Джин Ён объявил о разработке новой MMO во вселенной Desert на движке Blackspace Engine. Продажи Crimson Desert превысили 6 млн копий за 3 месяца, подскочив годовую выручку на 419%, а релиз версии для Nintendo Switch 2 запланирован на первую половину 2027 года.",
-      "published_utc": "2026-12-24T10:02:26.276861+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Beebom, VGC, Wccftech)"
-    },
-    {
-      "id": "fortnite-ftc-settlement-vbucks-refunds",
-      "title": "Игроки Fortnite начали получать деньги по делу FTC против Epic Games",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
-      "summary": "Игроки Fortnite начали получать денежные компенсации на банковские счета в рамках урегулирования иска Федеральной торговой комиссии США (FTC) к Epic Games на $520 млн из-за «теневых паттернов» и несанкционированных покупок. Заявки на выплаты принимались до июня 2025 года, однако некоторые пользователи сообщают о странных отказах.",
-      "published_utc": "2026-12-24T10:02:26.276861+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "nintendo-acquires-pux-corporation",
-      "title": "Nintendo выкупает контрольный пакет акций PUX Corporation за $1,3 млн",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
-      "summary": "Nintendo объявила о намерении увеличить свою долю в компании PUX Corporation с 49,22% до 70%, выкупив акции у Morpho Inc. за 210 млн иен (около $1,3 млн). Сделка завершится 1 апреля 2027 года, а компания PUX, специализирующаяся на технологиях распознавания изображений и тестировании софта, станет дочерним предприятием.",
-      "published_utc": "2026-12-24T10:02:26.276861+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7427,28 +7472,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 09:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 10:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"613316dc0528866978f5787c0fdb1102\"",
       "last_modified": "Fri, 25 Dec 2026 07:28:29 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"78ee218554ceb655aa20ff28f8f6796d\"",
-      "last_modified": "Thu, 24 Dec 2026 22:28:18 GMT"
+      "etag": "W/\"5cbd9b84dd0b972af24eed5d2e2589f3\"",
+      "last_modified": "Fri, 25 Dec 2026 10:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"4289cb9db8ea037002388183fc798698\""
+      "etag": "W/\"d60f8dfad2098f3d01a28bb3403340ae\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2e3ec0-a9c\"",
-      "last_modified": "Fri, 25 Dec 2026 10:00:32 GMT"
+      "etag": "W/\"6b2e45c8-a9d\"",
+      "last_modified": "Fri, 25 Dec 2026 10:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 09:59:43 GMT"
+      "last_modified": "Fri, 25 Dec 2026 10:30:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7459,5 +7504,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T10:01:25.123459+00:00"
+  "updated_utc": "2026-12-25T10:31:09.758123+00:00"
 }
