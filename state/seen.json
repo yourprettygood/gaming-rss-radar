@@ -4742,41 +4742,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "1",
-        "2",
-        "resort",
-        "sports",
-        "update",
-        "version"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-23T02:05:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "characters",
-        "danganronpa"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-23T02:08:29+00:00"
-    },
-    {
-      "tokens": [
-        "12",
-        "2x2",
-        "characters",
-        "com",
-        "dang",
-        "danganronpa",
-        "gematsu",
-        "www"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-23T02:08:51.605000+00:00"
-    },
-    {
-      "tokens": [
         "3",
         "7",
         "best",
@@ -7753,34 +7718,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "dd454e5eb41a553e6e86",
-      "title": "WonderPaws 'Pawty Test' sign-ups now available www.gematsu.com/2026/12/wond...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5eykkc3l227",
-      "summary": "WonderPaws 'Pawty Test' sign-ups now available www.gematsu.com/2026/12/wond...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-24T02:04:34.939000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 1,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "8a245dafd5d2980c57e2",
-      "title": "WonderPaws ‘Pawty Test’ sign-ups now available",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/wonderpaws-pawty-test-sign-ups-now-available",
-      "summary": "Publisher Farlight Games and developer Cat Paw Latte have released a new trailer and opened …\nSource",
-      "published_utc": "2026-12-24T02:03:44+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7796,11 +7733,11 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 01:58:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 02:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
-      "last_modified": "Thu, 24 Dec 2026 14:04:01 GMT"
+      "etag": "W/\"6b2dc67e-11e3\"",
+      "last_modified": "Fri, 25 Dec 2026 01:27:26 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"78ee218554ceb655aa20ff28f8f6796d\"",
@@ -7810,14 +7747,14 @@
       "etag": "W/\"37cc8cac7a0a835ff26e9913e536f76f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2dce40-a9d\"",
-      "last_modified": "Fri, 25 Dec 2026 02:00:32 GMT"
+      "etag": "W/\"6b2dd548-a9e\"",
+      "last_modified": "Fri, 25 Dec 2026 02:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 01:58:28 GMT"
+      "last_modified": "Fri, 25 Dec 2026 02:30:20 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7828,5 +7765,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-25T02:01:03.215250+00:00"
+  "updated_utc": "2026-12-25T02:30:58.743120+00:00"
 }
