@@ -6545,30 +6545,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "15087e4cd411725ab150",
-      "title": "Escape from Tarkov: Arena is Getting Its Own Expansion Hub",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/tarkov-arena-expansion-hub-coming/",
-      "summary": "In a few days, Escape from Tarkov: Arena is getting an expansion hub, allowing you to spend TarCoins in exchange for various items.",
-      "published_utc": "2026-12-24T22:28:16+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "862c451f569626cd96d4",
-      "title": "NYT Connections Hints Today (#1293)—Answers for Friday, December 25",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-25-1293/",
-      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
-      "published_utc": "2026-12-24T22:15:23+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6584,7 +6560,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 21:28:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 22:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
@@ -6598,14 +6574,14 @@
       "etag": "W/\"c46408eae4f2fc9f7191989f9ffa40c1\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ee780-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 22:00:32 GMT"
+      "etag": "W/\"6b2eee88-a97\"",
+      "last_modified": "Fri, 25 Dec 2026 22:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 22:01:07 GMT"
+      "last_modified": "Fri, 25 Dec 2026 22:25:50 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -6616,5 +6592,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-25T22:01:41.095868+00:00"
+  "updated_utc": "2026-12-25T22:30:53.859796+00:00"
 }
