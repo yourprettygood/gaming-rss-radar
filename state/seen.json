@@ -4750,24 +4750,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "echoes",
-        "evil",
-        "inside",
-        "live",
-        "of",
-        "orders",
-        "pre",
-        "producer",
-        "requiem",
-        "resident",
-        "spencer",
-        "today"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-23T00:00:00+00:00"
-    },
-    {
-      "tokens": [
         "13",
         "crossworlds",
         "dlc",
@@ -7935,18 +7917,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "7593bbc7095afa0aafca",
-      "title": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning",
-      "summary": "Not-so incredible.\nThere’s much to criticise about our impending digital future , but one thing that really grinds my gears is sudden delistings.\nSome publishers will give a heads-up that their games are about to be removed, giving you time to snap up said titles before they’re gone forever. The smart companies will even put their titles on sale, eking out some last-minute profits before their releases are removed.\nR",
-      "published_utc": "2026-12-24T00:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7962,7 +7932,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 24 Dec 2026 23:28:00 GMT"
+      "last_modified": "Thu, 24 Dec 2026 23:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"0813d3c08ab0647aa98218569d7c19ab\"",
@@ -7976,14 +7946,14 @@
       "etag": "W/\"37cc8cac7a0a835ff26e9913e536f76f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2dab19-a9c\"",
-      "last_modified": "Thu, 24 Dec 2026 23:30:33 GMT"
+      "etag": "W/\"6b2db221-a9d\"",
+      "last_modified": "Fri, 25 Dec 2026 00:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 24 Dec 2026 23:30:49 GMT"
+      "last_modified": "Thu, 24 Dec 2026 23:57:44 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"832eb49e59530c7c6af17983f92a9fdc\"",
@@ -7994,5 +7964,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-24T20:01:00.718253+00:00",
-  "updated_utc": "2026-12-24T23:31:14.502533+00:00"
+  "updated_utc": "2026-12-25T00:01:10.839007+00:00"
 }
