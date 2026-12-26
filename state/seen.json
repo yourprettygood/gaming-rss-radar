@@ -1,5 +1,7 @@
 {
   "seen": {
+    "ccccfefde487b194d6e7": "2026-12-26T01:28:02.843000+00:00",
+    "6c3650a2d2b028dfb17d": "2026-12-26T01:27:49+00:00",
     "d89e3b96ab343c829f87": "2026-12-26T00:00:00+00:00",
     "97cbda8e222edc1118f4": "2026-12-25T23:23:32+00:00",
     "3edd44f89d4e4379c5c1": "2026-12-25T22:38:45+00:00",
@@ -6147,9 +6149,47 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-26T00:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "ambitions",
+        "creators",
+        "discuss",
+        "japanese"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-26T01:27:49+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ccccfefde487b194d6e7",
+      "title": "Japanese game creators discuss 2027 ambitions www.gematsu.com/2026/12/japa...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5jxh2nff226",
+      "summary": "Japanese game creators discuss 2027 ambitions www.gematsu.com/2026/12/japa...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-26T01:28:02.843000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "6c3650a2d2b028dfb17d",
+      "title": "Japanese game creators discuss 2027 ambitions",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions",
+      "summary": "Famitsu has published the 2027 edition of its annual end-of-year interviews with Japanese game creators.\nSource",
+      "published_utc": "2026-12-26T01:27:49+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "d89e3b96ab343c829f87",
       "title": "Talking Point: What Are You Playing This Weekend? - Issue 664",
@@ -6580,11 +6620,11 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 00:58:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 01:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
-      "last_modified": "Fri, 25 Dec 2026 16:11:40 GMT"
+      "etag": "\"8bd6c32ce7591c55dfb5b2ad07c9beb0\"",
+      "last_modified": "Sat, 26 Dec 2026 01:27:49 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"1d5a9391026a4a6d6c1303244ef75f2a\"",
@@ -6594,14 +6634,14 @@
       "etag": "W/\"e6ae17ae2f2e10c767576d5b318e8f03\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2f11b0-a97\"",
-      "last_modified": "Sat, 26 Dec 2026 01:00:32 GMT"
+      "etag": "W/\"6b2f18b8-a97\"",
+      "last_modified": "Sat, 26 Dec 2026 01:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 01:00:03 GMT"
+      "last_modified": "Sat, 26 Dec 2026 01:30:49 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"1d3e377643e87506d47a2bc78730d6d7\"",
@@ -6612,5 +6652,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T01:01:00.177062+00:00"
+  "updated_utc": "2026-12-26T01:30:55.376150+00:00"
 }
