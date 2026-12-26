@@ -1,5 +1,6 @@
 {
   "seen": {
+    "2418d8becdb898b13514": "2026-12-26T16:20:06+00:00",
     "7ec13c15ea252b505197": "2026-12-26T16:07:06+00:00",
     "8b4615fc6c541a4c6512": "2026-12-26T16:00:54+00:00",
     "cc664d345629e6aba92d": "2026-12-26T16:00:00+00:00",
@@ -4609,19 +4610,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "googlebook",
-        "intel",
-        "lake",
-        "mini",
-        "os",
-        "panther",
-        "spotted"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-24T16:43:38+00:00"
-    },
-    {
-      "tokens": [
         "10",
         "card",
         "com",
@@ -5789,9 +5777,37 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-26T16:07:06+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "can",
+        "core",
+        "hand",
+        "hold",
+        "in",
+        "laptop",
+        "one",
+        "tested",
+        "you"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-26T16:20:06+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "2418d8becdb898b13514",
+      "title": "I Tested a 10-Core Laptop You Can Hold in One Hand!",
+      "source": "YouTube: The Game Awards",
+      "url": "https://www.youtube.com/watch?v=zkKopPA3Ulk",
+      "summary": "10-Core Mini Laptop! Vip-URCDKey 25% Christmas Sale code for software: ETA\nWindows 11 Pro Key($27):\nOffice 2024 Pro Key($22):\nWindows 11 Home Key($25):\nWindows 10 Pro OEM Key($21):\nOffice 2019 pro key($64):\nOffice2016 pro key($35):\nAI Gemini Pro 6 Months($19):\nBuy Windows 11 Pro Key at:\nI can hold this mini laptop in one hand, so of course I had to try GTA 5 on it. I also fired up Skyrim and tested PS2, GameCube and ",
+      "published_utc": "2026-12-26T16:20:06+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "7ec13c15ea252b505197",
       "title": "AMD Radeon VII owner finds protective film still on VRM thermal pads after seven years",
@@ -6338,7 +6354,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 16:28:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 16:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
@@ -6352,14 +6368,14 @@
       "etag": "W/\"c5e4d97eb48ccf93541494716c79516c\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2feba9-a84\"",
-      "last_modified": "Sat, 26 Dec 2026 16:30:33 GMT"
+      "etag": "W/\"6b2ff2b0-a82\"",
+      "last_modified": "Sat, 26 Dec 2026 17:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 16:30:55 GMT"
+      "last_modified": "Sat, 26 Dec 2026 17:00:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6370,5 +6386,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T16:31:15.263657+00:00"
+  "updated_utc": "2026-12-26T17:01:12.313706+00:00"
 }
