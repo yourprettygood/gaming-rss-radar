@@ -1,5 +1,6 @@
 {
   "seen": {
+    "570aedc6e41fb7dc30ad": "2026-12-26T09:55:51+00:00",
     "621c33ac555ecd43cf8d": "2026-12-26T08:58:11+00:00",
     "582d2953a2f2242eb913": "2026-12-26T07:30:00+00:00",
     "8b22c6c9399331057452": "2026-12-26T07:15:00+00:00",
@@ -4606,72 +4607,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "as",
-        "battle",
-        "buck",
-        "consequences",
-        "epic",
-        "faces",
-        "fortnite",
-        "ftc",
-        "legal",
-        "of",
-        "old",
-        "players"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-24T09:55:40+00:00"
-    },
-    {
-      "tokens": [
-        "1292",
-        "24",
-        "answers",
-        "connections",
-        "hints",
-        "nyt",
-        "thursday",
-        "today"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-24T09:58:40+00:00"
-    },
-    {
-      "tokens": [
-        "custom",
-        "dark",
-        "develops",
-        "dimming",
-        "firmware",
-        "gamer",
-        "gigabyte",
-        "in",
-        "oled",
-        "prevent",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-24T09:58:44+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "abyss",
-        "brand",
-        "crimson",
-        "desert",
-        "is",
-        "making",
-        "mmo",
-        "pearl",
-        "studio",
-        "to"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-24T10:00:50+00:00"
-    },
-    {
-      "tokens": [
         "0",
         "3d",
         "7",
@@ -6030,9 +5965,37 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-26T08:58:11+00:00"
+    },
+    {
+      "tokens": [
+        "biostar",
+        "comes",
+        "desktops",
+        "intel",
+        "itx",
+        "lake",
+        "mini",
+        "motherboard",
+        "to",
+        "wildcat"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-26T09:55:51+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "570aedc6e41fb7dc30ad",
+      "title": "Intel Wildcat Lake comes to Mini-ITX desktops with new BIOSTAR motherboard",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/intel-wildcat-lake-comes-to-mini-itx-desktops-with-new-biostar-motherboard",
+      "summary": "BIOSTAR introduces Thin Mini-ITX motherboard with Intel Core Series 3 processors BIOSTAR has introduced the BIWCL-IHT, an industrial motherboard based on Intel Wildcat Lake processors. The board uses the Thin...\nKeep on reading: Intel Wildcat Lake comes to Mini-ITX desktops with new BIOSTAR motherboard",
+      "published_utc": "2026-12-26T09:55:51+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "621c33ac555ecd43cf8d",
       "title": "Multiple AMD Ryzen generations get faster memory operations by removing 67 lines of Linux code",
@@ -6504,18 +6467,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "605bcdf45d43f5640f7a",
-      "title": "League of Legends New Dawn: Five Updates I’m Hoping For",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/league-of-legends-new-dawn-five-hopes/",
-      "summary": "In 2027, Riot Games will release League New Dawn, the biggest update to League of Legends in over 10 years. Here's what I'm hoping it brings",
-      "published_utc": "2026-12-25T10:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6531,7 +6482,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 09:30:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 10:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
@@ -6545,14 +6496,14 @@
       "etag": "W/\"e6ae17ae2f2e10c767576d5b318e8f03\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2f8938-a98\"",
-      "last_modified": "Sat, 26 Dec 2026 09:30:32 GMT"
+      "etag": "W/\"6b2f9040-a95\"",
+      "last_modified": "Sat, 26 Dec 2026 10:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 09:27:17 GMT"
+      "last_modified": "Sat, 26 Dec 2026 10:00:09 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"1d3e377643e87506d47a2bc78730d6d7\"",
@@ -6563,5 +6514,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T09:30:55.717686+00:00"
+  "updated_utc": "2026-12-26T10:01:07.068201+00:00"
 }
