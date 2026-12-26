@@ -1,5 +1,6 @@
 {
   "seen": {
+    "8eb51abfd6e3334c177b": "2026-12-26T13:00:00+00:00",
     "ad59e23c886b7ffae436": "2026-12-26T12:42:04+00:00",
     "4650d834ba8bdf1bb950": "2026-12-26T12:32:41+00:00",
     "f168be0aef2a3e711d2a": "2026-12-26T12:00:00+00:00",
@@ -4586,57 +4587,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "12",
-        "14",
-        "20",
-        "26",
-        "famitsu",
-        "sales"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-24T13:06:00+00:00"
-    },
-    {
-      "tokens": [
-        "collection",
-        "dx",
-        "ii",
-        "raiden"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-24T13:10:19+00:00"
-    },
-    {
-      "tokens": [
-        "gta",
-        "list",
-        "unreleased",
-        "vehicles",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-24T13:10:58+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "activision",
-        "call",
-        "coy",
-        "declining",
-        "duty",
-        "is",
-        "modern",
-        "of",
-        "on",
-        "sales",
-        "warfare"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-24T13:30:00+00:00"
-    },
-    {
-      "tokens": [
         "discontinued",
         "following",
         "gta",
@@ -5865,6 +5815,19 @@
       ],
       "source": "RockstarINTEL",
       "first_seen_utc": "2026-12-26T12:42:04+00:00"
+    },
+    {
+      "tokens": [
+        "bittersweet",
+        "business",
+        "feature",
+        "mania",
+        "of",
+        "pok",
+        "recalling"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-26T13:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -5880,6 +5843,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Подтверждено датамайнером Tex2, найдена строка «Reduce Vignetting» в файлах игры."
+    },
+    {
+      "id": "8eb51abfd6e3334c177b",
+      "title": "Feature: The Bittersweet Business Of Recalling Pokémania",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
+      "summary": "Trying to find Pallet Town.\n2026 marked three decades of Pocket Monsters. To cap off our Pokémon 30th anniversary coverage for the year, Nile takes us back to the very beginning...\nWhen I think back to growing up with Pokémon, what always gets me is the Game Boy itself: punching in the cartridge, flicking on the power and hearing that familiar little ‘ba-ding!’ as the Nintendo logo drops into place. It’s a sound so c",
+      "published_utc": "2026-12-26T13:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "4650d834ba8bdf1bb950",
@@ -6315,30 +6290,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "9e1327d6b5c97f867ae6",
-      "title": "MINISFORUM teases single-slot AI 6000 accelerator with 96GB memory",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/minisforum-teases-single-slot-ai-6000-accelerator-with-96gb-memory",
-      "summary": "MINISFORUM prepares its own AI accelerator card Earlier this week, we reported on MINISFORUM's upcoming Mini-PCs based on AMD Medusa and Intel Nova Lake-H processors. The company is also preparing...\nKeep on reading: MINISFORUM teases single-slot AI 6000 accelerator with 96GB memory",
-      "published_utc": "2026-12-25T13:30:28+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "3fa00f222d4bdd333991",
-      "title": "This Disturbing PS5 Horror Wants to Make You Feel ILL for the Holidays",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-the-holidays",
-      "summary": "Worse than the winter flu.\nI’m not fully convinced unsettling first-person horror ILL is ever coming out, but Team Clout sure knows how to make a compelling pseudo-gameplay trailer.\nThis new video – filled with unsettling imagery of tentacle-type substances and various viscera – is the latest in a long line of concept trailers, which doesn’t end with a date.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-25T13:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6354,7 +6305,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 12:58:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 13:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
@@ -6368,14 +6319,14 @@
       "etag": "W/\"c5e4d97eb48ccf93541494716c79516c\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2fba70-a97\"",
-      "last_modified": "Sat, 26 Dec 2026 13:00:32 GMT"
+      "etag": "W/\"6b2fc178-a97\"",
+      "last_modified": "Sat, 26 Dec 2026 13:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 13:00:05 GMT"
+      "last_modified": "Sat, 26 Dec 2026 13:28:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6386,5 +6337,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T13:02:01.274322+00:00"
+  "updated_utc": "2026-12-26T13:31:19.656624+00:00"
 }
