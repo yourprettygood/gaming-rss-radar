@@ -1,5 +1,9 @@
 {
   "seen": {
+    "7ec13c15ea252b505197": "2026-12-26T16:07:06+00:00",
+    "8b4615fc6c541a4c6512": "2026-12-26T16:00:54+00:00",
+    "cc664d345629e6aba92d": "2026-12-26T16:00:00+00:00",
+    "3167f11130a9c9d4d6ba": "2026-12-26T16:00:00+00:00",
     "9c0dc6179b0b54f265ae": "2026-12-26T15:18:11+00:00",
     "99d03134eedc0fece322": "2026-12-26T15:00:00+00:00",
     "1b6d19445daa3319374c": "2026-12-26T14:57:39+00:00",
@@ -5726,9 +5730,116 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-26T15:18:11+00:00"
+    },
+    {
+      "tokens": [
+        "in",
+        "licensed",
+        "review",
+        "ruled",
+        "year"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-26T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "7",
+        "blade",
+        "flashy",
+        "incredible",
+        "intense",
+        "is",
+        "of",
+        "phantom",
+        "year",
+        "zero"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-26T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "crossroads",
+        "fighter",
+        "fighting",
+        "in",
+        "like",
+        "looks",
+        "to",
+        "virtua"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-26T16:00:54+00:00"
+    },
+    {
+      "tokens": [
+        "amd",
+        "film",
+        "finds",
+        "on",
+        "owner",
+        "pads",
+        "protective",
+        "radeon",
+        "seven",
+        "still",
+        "thermal",
+        "vii"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-26T16:07:06+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "7ec13c15ea252b505197",
+      "title": "AMD Radeon VII owner finds protective film still on VRM thermal pads after seven years",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/amd-radeon-vii-owner-finds-protective-film-still-on-vrm-thermal-pads-after-seven-years",
+      "summary": "Radeon VII teardown reveals apparent factory assembly error A Redditor who recently purchased a second-hand AMD Radeon VII on eBay discovered that its VRM thermal pads still had their protective...\nKeep on reading: AMD Radeon VII owner finds protective film still on VRM thermal pads after seven years",
+      "published_utc": "2026-12-26T16:07:06+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "8b4615fc6c541a4c6512",
+      "title": "Virtua Fighter Crossroads looks like the fighting game to watch in 2027",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
+      "summary": "2027 Preview: Virtua Fighter Crossroads is set to be the freshest fighting game in years…\nSource",
+      "published_utc": "2026-12-26T16:00:54+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "cc664d345629e6aba92d",
+      "title": "Year In Review: Licensed Video Games Ruled This Year",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/year-in-review-licensed-video-games-ruled-this-year/",
+      "summary": "Licensed video games were some of the most popular titles 2026 and the numbers prove it. Check out Insider Gaming's top 5 picks too.",
+      "published_utc": "2026-12-26T16:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "3167f11130a9c9d4d6ba",
+      "title": "Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible",
+      "summary": "S-Game debuts with an S rank.\nPhantom Blade Zero is the first game S-Game released in the West, so to go from unknown newcomer to Game of the Year contender within just one release is a highly commendable feat in itself.\nWhat makes the achievement even more impressive is it's blatantly obvious the team knew it had something special on its hands all this time.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-26T16:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "final-fantasy-7-rebirth-pc-path-tracing-mod-digital-foundry",
       "title": "Digital Foundry оценила мод с пут-трейсингом для Final Fantasy 7 Rebirth",
@@ -6212,31 +6323,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "a336a82eace2bb72ce64",
-      "title": "ANBERNIC and MANGMI suspected of using recycled storage chips in gaming handhelds",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/anbernic-and-mangmi-suspected-of-using-recycled-storage-chips-in-gaming-handhelds",
-      "summary": "New ANBERNIC and MANGMI handhelds reportedly show up to 60% NAND storage wear Handheld owners question whether manufacturers are using recycled storage chips. Owners of recently purchased ANBERNIC and MANGMI...\nKeep on reading: ANBERNIC and MANGMI suspected of using recycled storage chips in gaming handhelds",
-      "published_utc": "2026-12-25T16:29:04+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "playstation-portal-open-source-jailbreak",
-      "title": "PlayStation Portal взломали: энтузиаст получил временный рут-доступ",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/playstation-portal-gets-open-source-jailbreak",
-      "summary": "Разработчик Sy1ens выпустил проект qLiteOut с использованием платы ESP32-C3, который дает временный рут-доступ и беспроводной ADB на PlayStation Portal. Модификация работает в оперативной памяти и слетает при перезагрузке. Поддерживается прошивка 5.1.0, а для версий 7.3.0 и 8.0.0 работы продолжаются.",
-      "published_utc": "2026-12-25T16:01:23.613253+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: VideoCardz"
     }
   ],
   "feed_cache": {
@@ -6252,28 +6338,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 15:58:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 16:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
       "last_modified": "Sat, 26 Dec 2026 05:01:25 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"69e6cca0813cc19a3ecc27e451e5c3b4\"",
-      "last_modified": "Sat, 26 Dec 2026 14:06:14 GMT"
+      "etag": "W/\"a76c764f0abc38f9e52b88430a9b2840\"",
+      "last_modified": "Sat, 26 Dec 2026 16:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"c5e4d97eb48ccf93541494716c79516c\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2fe4a0-ac0\"",
-      "last_modified": "Sat, 26 Dec 2026 16:00:32 GMT"
+      "etag": "W/\"6b2feba9-a84\"",
+      "last_modified": "Sat, 26 Dec 2026 16:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 15:59:35 GMT"
+      "last_modified": "Sat, 26 Dec 2026 16:30:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6284,5 +6370,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T16:01:14.896352+00:00"
+  "updated_utc": "2026-12-26T16:31:15.263657+00:00"
 }
