@@ -1,5 +1,7 @@
 {
   "seen": {
+    "4f4596f6663acf93d7f5": "2026-12-26T13:45:45+00:00",
+    "e2136f77ac07e7c4cdfd": "2026-12-26T13:44:06+00:00",
     "8eb51abfd6e3334c177b": "2026-12-26T13:00:00+00:00",
     "ad59e23c886b7ffae436": "2026-12-26T12:42:04+00:00",
     "4650d834ba8bdf1bb950": "2026-12-26T12:32:41+00:00",
@@ -4566,6 +4568,14 @@
       "sent_utc": "2026-12-26T13:02:00.848627+00:00",
       "url": "https://rockstarintel.com/hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-complaint/",
       "tier": "HOT"
+    },
+    {
+      "topic": "ps5-windows-11-rtx-4060-geekbench-7",
+      "summary": "PS5 running Windows 11 matches RTX 4060 in Geekbench 7",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-26T14:01:13.244868+00:00",
+      "url": "https://videocardz.com/newz/playstation-5-hardware-running-windows-11-matches-geforce-rtx-4060-in-geekbench-7-vulkan-test",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4577,77 +4587,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "discontinued",
-        "following",
-        "gta",
-        "largest",
-        "of",
-        "one",
-        "projects",
-        "take",
-        "takedown",
-        "two",
-        "unofficial",
-        "vi"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-24T13:41:09+00:00"
-    },
-    {
-      "tokens": [
-        "but",
-        "cool",
-        "it",
-        "looks",
-        "mixed",
-        "raider",
-        "response",
-        "tomb"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-24T13:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "17",
-        "access",
-        "early",
-        "in",
-        "on",
-        "zeverland"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-24T13:35:56+00:00"
-    },
-    {
-      "tokens": [
-        "die",
-        "dungeon",
-        "in"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-24T14:00:35+00:00"
-    },
-    {
-      "tokens": [
-        "back",
-        "but",
-        "finally",
-        "getting",
-        "hit",
-        "is",
-        "kind",
-        "of",
-        "run",
-        "simpsons",
-        "we",
-        "what"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-24T14:00:44+00:00"
-    },
     {
       "tokens": [
         "available",
@@ -5636,23 +5575,6 @@
     },
     {
       "tokens": [
-        "12",
-        "com",
-        "gematsu",
-        "marionette",
-        "of",
-        "piyorita",
-        "screenshots",
-        "second",
-        "shad",
-        "shade",
-        "www"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-24T13:37:09.109000+00:00"
-    },
-    {
-      "tokens": [
         "67",
         "amd",
         "by",
@@ -5820,9 +5742,82 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-26T13:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "17",
+        "access",
+        "com",
+        "early",
+        "gematsu",
+        "in",
+        "on",
+        "www",
+        "zeve",
+        "zeverland"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-24T14:04:19.806000+00:00"
+    },
+    {
+      "tokens": [
+        "active",
+        "codes",
+        "escape",
+        "free",
+        "items",
+        "reward",
+        "tarkov"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-26T13:44:06+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "4060",
+        "5",
+        "7",
+        "geekbench",
+        "geforce",
+        "hardware",
+        "in",
+        "matches",
+        "rtx",
+        "running",
+        "test"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-26T13:45:45+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ps5-windows-11-rtx-4060-geekbench-7",
+      "title": "Взломанная PS5 с Windows 11 догнала RTX 4060 в Geekbench 7",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/playstation-5-hardware-running-windows-11-matches-geforce-rtx-4060-in-geekbench-7-vulkan-test",
+      "summary": "Проект PSWloader версии 1.4 позволил запустить Windows 11 на взломанных PS5 и PS5 Pro. В тесте Geekbench 7 Vulkan стандартное железо PS5 набрало 101 048 баллов, показав производительность на уровне десктопной видеокарты GeForce RTX 4060.",
+      "published_utc": "2026-12-26T14:01:13.244868+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (VideoCardz)"
+    },
+    {
+      "id": "e2136f77ac07e7c4cdfd",
+      "title": "All Escape from Tarkov Codes—Active Reward Codes and Free Items",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/all-escape-from-tarkov-codes-rewards/",
+      "summary": "If you're hunting for more Escape from Tarkov codes for free items, you'll want to check out this guide, it has all the codes you need.",
+      "published_utc": "2026-12-26T13:44:06+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "gta-6-vignette-setting-datamine-fix",
       "title": "В файлах GTA VI нашли скрытую настройку для отключения виньетки",
@@ -6270,18 +6265,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "acfd688f8bda5f7ea2a4",
-      "title": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
-      "summary": "2027 Preview: CD Projekt Red is going all-in on its expansion, which bodes well for fans…\nSource",
-      "published_utc": "2026-12-25T14:00:07+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6297,28 +6280,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 13:34:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 13:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
       "last_modified": "Sat, 26 Dec 2026 05:01:25 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"63c0149d7e6d3677400d654f4021f1fd\"",
-      "last_modified": "Sat, 26 Dec 2026 12:00:00 GMT"
+      "etag": "W/\"1c15b9ee2e7f794099c62e8dc553705d\"",
+      "last_modified": "Sat, 26 Dec 2026 13:44:07 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"c5e4d97eb48ccf93541494716c79516c\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2fc178-a97\"",
-      "last_modified": "Sat, 26 Dec 2026 13:30:32 GMT"
+      "etag": "W/\"6b2fc880-a95\"",
+      "last_modified": "Sat, 26 Dec 2026 14:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 13:31:33 GMT"
+      "last_modified": "Sat, 26 Dec 2026 13:59:42 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6329,5 +6312,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T13:34:52.408210+00:00"
+  "updated_utc": "2026-12-26T14:01:13.710967+00:00"
 }
