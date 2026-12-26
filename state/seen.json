@@ -1,5 +1,7 @@
 {
   "seen": {
+    "ad59e23c886b7ffae436": "2026-12-26T12:42:04+00:00",
+    "4650d834ba8bdf1bb950": "2026-12-26T12:32:41+00:00",
     "f168be0aef2a3e711d2a": "2026-12-26T12:00:00+00:00",
     "3f3ac25aa94d31a5456d": "2026-12-26T12:00:00+00:00",
     "751396452373aed81920": "2026-12-26T11:45:42+00:00",
@@ -4421,14 +4423,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "ftc-sues-roblox-child-safety-lawsuit",
-      "summary": "FTC and US states sue Roblox over child safety",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-23T12:31:32.590683+00:00",
-      "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
-      "tier": "RED"
-    },
-    {
       "topic": "saber-ceo-kotor-remake-status-update",
       "summary": "Saber CEO discusses KOTOR remake and Turok: Origins status",
       "source": "Bluesky: Stephen Totilo",
@@ -4571,6 +4565,14 @@
       "sent_utc": "2026-12-25T23:31:13.841825+00:00",
       "url": "https://rockstarintel.com/rockstar-trademarks-gta-vi-online-launcher-sixm/",
       "tier": "RED"
+    },
+    {
+      "topic": "gta-6-vignette-setting-datamine-fix",
+      "summary": "Dataminer finds hidden vignette setting in GTA 6 files",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-26T13:02:00.848627+00:00",
+      "url": "https://rockstarintel.com/hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-complaint/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4582,92 +4584,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "6",
-        "adds",
-        "amd",
-        "intel",
-        "lake",
-        "memtest86",
-        "nova",
-        "support",
-        "v12",
-        "zen"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-24T12:31:56+00:00"
-    },
-    {
-      "tokens": [
-        "ai",
-        "as",
-        "attacks",
-        "claim",
-        "close",
-        "draws",
-        "gen",
-        "including",
-        "indie",
-        "malware",
-        "page",
-        "popular"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-24T12:40:10+00:00"
-    },
-    {
-      "tokens": [
-        "able",
-        "capcom",
-        "company",
-        "do",
-        "enabling",
-        "factor",
-        "good",
-        "huge",
-        "it",
-        "of",
-        "qa",
-        "recent"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-24T12:41:10+00:00"
-    },
-    {
-      "tokens": [
-        "ai",
-        "anniversary",
-        "creator",
-        "gran",
-        "it",
-        "post",
-        "recreated",
-        "slop",
-        "turismo",
-        "underfire"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-24T13:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "actual",
-        "an",
-        "app",
-        "feature",
-        "in",
-        "instrument",
-        "making",
-        "music",
-        "ocarina",
-        "of",
-        "time",
-        "using"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-24T13:00:00+00:00"
-    },
     {
       "tokens": [
         "12",
@@ -5919,9 +5835,64 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-26T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "christmas",
+        "gamer",
+        "his",
+        "psu",
+        "pulls",
+        "surprise",
+        "thermalright",
+        "unexpected"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-26T12:32:41+00:00"
+    },
+    {
+      "tokens": [
+        "complaint",
+        "fix",
+        "gta",
+        "hidden",
+        "major",
+        "rockstar",
+        "setting",
+        "to",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-26T12:42:04+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-vignette-setting-datamine-fix",
+      "title": "В файлах GTA VI нашли скрытую настройку для отключения виньетки",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-complaint/",
+      "summary": "Датамайнер Tex2 обнаружил в файлах игры скрытую настройку «Reduce Vignetting», с описанием «Softens camera vignetting effects applied to the screen». Функция была добавлена в одном из патчей после релиза, но пока скрыта от игроков, хотя Rockstar может включить её на стороне сервера без скачивания обновлений.",
+      "published_utc": "2026-12-26T13:02:00.848627+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Подтверждено датамайнером Tex2, найдена строка «Reduce Vignetting» в файлах игры."
+    },
+    {
+      "id": "4650d834ba8bdf1bb950",
+      "title": "Gamer pulls an unexpected Christmas surprise from his Thermalright PSU",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/gamer-pulls-an-unexpected-christmas-surprise-from-his-thermalright-psu",
+      "summary": "Gamer discovers a new level of modularity with Thermalright power supply We have covered plenty of incidents involving damaged 16-pin power connectors, but this one is a little different. A...\nKeep on reading: Gamer pulls an unexpected Christmas surprise from his Thermalright PSU",
+      "published_utc": "2026-12-26T12:32:41+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "3f3ac25aa94d31a5456d",
       "title": "Esports Stars Who Won Titles After Announcing Their Retirement",
@@ -6368,30 +6339,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "66749d35b64dcc5297ec",
-      "title": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
-      "summary": "A Christmas Miiracle.\nWe've all seen that video of the excited child on Christmas morning opening a present and screaming, \"It's a Nintendo 64!!!\" For Christmas 2007, I had dreams of being the very same. The Nintendo Wii was the hot new toy on the block, and I wanted nothing more than to hit those screaming highs of Nice List ecstasy.\nThe only issue was that, after a bumper launch year, every other child in the world",
-      "published_utc": "2026-12-25T13:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "708dca1eb97187da652f",
-      "title": "GMKtec teases next-gen AMD Mini-PCs and NEO-X6 flagship gaming Mini-PC for CES 2027",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gmktec-confirms-ryzen-ai-max-388-powered-neo-x3-teases-next-gen-amd-mini-pcs-and-neo-x6-gaming-flagship",
-      "summary": "GMKtec to preview its next-generation gaming flagship at CES GMKtec has updated its CES 2027 website with more details on its upcoming Mini-PC lineup. The company is now teasing the...\nKeep on reading: GMKtec teases next-gen AMD Mini-PCs and NEO-X6 flagship gaming Mini-PC for CES 2027",
-      "published_utc": "2026-12-25T12:46:24+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6407,7 +6354,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 12:28:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 12:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
@@ -6421,23 +6368,23 @@
       "etag": "W/\"c5e4d97eb48ccf93541494716c79516c\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2fb368-a96\"",
-      "last_modified": "Sat, 26 Dec 2026 12:30:32 GMT"
+      "etag": "W/\"6b2fba70-a97\"",
+      "last_modified": "Sat, 26 Dec 2026 13:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 12:26:15 GMT"
+      "last_modified": "Sat, 26 Dec 2026 13:00:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"1d3e377643e87506d47a2bc78730d6d7\"",
-      "last_modified": "Fri, 25 Dec 2026 23:23:35 GMT"
+      "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
+      "last_modified": "Sat, 26 Dec 2026 12:43:36 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T12:30:54.649656+00:00"
+  "updated_utc": "2026-12-26T13:02:01.274322+00:00"
 }
