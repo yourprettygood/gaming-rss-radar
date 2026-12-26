@@ -4424,14 +4424,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "saber-ceo-kotor-remake-status-update",
-      "summary": "Saber CEO discusses KOTOR remake and Turok: Origins status",
-      "source": "Bluesky: Stephen Totilo",
-      "sent_utc": "2026-12-23T13:31:37.416891+00:00",
-      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n5doffcwl22l",
-      "tier": "HOT"
-    },
-    {
       "topic": "xqc-ai-cloning-indie-game-backlash",
       "summary": "xQc faces backlash for AI-cloning indie game live",
       "source": "Eurogamer",
@@ -6305,7 +6297,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 13:30:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 13:34:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
@@ -6326,7 +6318,7 @@
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 13:28:02 GMT"
+      "last_modified": "Sat, 26 Dec 2026 13:31:33 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6337,5 +6329,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T13:31:19.656624+00:00"
+  "updated_utc": "2026-12-26T13:34:52.408210+00:00"
 }
