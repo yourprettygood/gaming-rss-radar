@@ -4458,14 +4458,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "travis-scott-gta-6-music-video-manni-perez",
-      "summary": "Travis Scott releases live-action GTA 6 music video",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-23T21:01:15.520584+00:00",
-      "url": "https://rockstarintel.com/travis-scott-releases-live-action-gta-vi-music-video-starring-lucia-actress-manni-l-perez/",
-      "tier": "RED"
-    },
-    {
       "topic": "gta-6-pc-port-tequila-v060-release",
       "summary": "GTA 6 PC Port Tequila V0.6.0 released with improvements",
       "source": "DSOGaming",
@@ -6621,18 +6613,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: DSOGaming"
-    },
-    {
-      "id": "31d03881e1ff735c388c",
-      "title": "Every Escape from Tarkov Season 2 Modifier—UNTAR Control, Explained",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/all-escape-from-tarkov-season-2-modifiers-explained/",
-      "summary": "Escape from Tarkov's second season is here, and UNTAR Control has a fresh batch of modifiers for you to choose from. But which are the best?",
-      "published_utc": "2026-12-25T21:26:36+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6648,7 +6628,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 20:58:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 21:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"f9fc4dfa6ba8712500a100debacfb1f3\"",
@@ -6662,14 +6642,14 @@
       "etag": "W/\"ff2c72b50ed39a74d397cfa9d99e9503\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b302af0-a83\"",
-      "last_modified": "Sat, 26 Dec 2026 21:00:32 GMT"
+      "etag": "W/\"6b3031f9-a85\"",
+      "last_modified": "Sat, 26 Dec 2026 21:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 21:01:07 GMT"
+      "last_modified": "Sat, 26 Dec 2026 21:26:21 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6680,5 +6660,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-26T21:01:12.120041+00:00"
+  "updated_utc": "2026-12-26T21:31:06.247316+00:00"
 }
