@@ -1,6 +1,8 @@
 {
   "seen": {
+    "8dc3de1930a3db794e1c": "2026-12-26T11:00:00+00:00",
     "0dedf619463991914f42": "2026-12-26T10:55:35+00:00",
+    "f7fc51d5fa37cf8da277": "2026-12-26T10:52:39+00:00",
     "b99834927cdd72ee42d8": "2026-12-26T10:45:15+00:00",
     "956aa54fdbbba887a9b3": "2026-12-26T10:29:40+00:00",
     "c452b252f3eb3efa4916": "2026-12-26T10:00:00+00:00",
@@ -5937,9 +5939,44 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-26T10:55:35+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "already",
+        "firmware",
+        "jailbroken",
+        "latest",
+        "sony"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-26T10:52:39+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "jenny",
+        "of",
+        "top",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-26T11:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "8dc3de1930a3db794e1c",
+      "title": "Game of the Year: Jenny's Top 5 PS5 Games of 2026",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-jennys-top-5-ps5-games-of-2026",
+      "summary": "Resonating.\nOur individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of reviewer Jenny Jones .\n5. Final Fantasy Resonance\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-26T11:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "0dedf619463991914f42",
       "title": "Unofficial PC Port of Pikmin 4 Available Now for Download",
@@ -5947,6 +5984,18 @@
       "url": "https://www.dsogaming.com/pc-ports/unofficial-pc-port-of-pikmin-4-available-now-for-download/",
       "summary": "Pikmin 4 came out on the Nintendo Switch in 2023. And now, PC gamers can enjoy it without the need to use an emulator, as an unofficial PC port has been released. The PC port uses Vulkan to handle the game’s graphics and saves its shader cache between runs and updates. This should help reduce … Continue reading Unofficial PC Port of Pikmin 4 Available Now for Download →",
       "published_utc": "2026-12-26T10:55:35+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "f7fc51d5fa37cf8da277",
+      "title": "Sony’s latest PlayStation 5 firmware has already been jailbroken",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/sonys-latest-playstation-5-firmware-has-already-been-jailbroken",
+      "summary": "PS5 jailbreak now supports all 14.xx firmware versions, including Sony's latest 14.42 update PS5 modders catch up with Sony's firmware updates PlayStation 5 modders have added public jailbreak support for...\nKeep on reading: Sony’s latest PlayStation 5 firmware has already been jailbroken",
+      "published_utc": "2026-12-26T10:52:39+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -6386,18 +6435,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "080555837f1db08be0cb",
-      "title": "ONEXPLAYER 3 gets Evangelion EVA-01 limited edition with Intel Arc G3 Extreme",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/onexplayer-3-gets-evangelion-eva-01-limited-edition-with-intel-arc-g3-extreme",
-      "summary": "One-Netbook prepares another Evangelion gaming handheld One-Netbook has unveiled a limited-edition ONEXPLAYER 3 gaming handheld based on the Neon Genesis Evangelion anime. The new model features a design inspired by...\nKeep on reading: ONEXPLAYER 3 gets Evangelion EVA-01 limited edition with Intel Arc G3 Extreme",
-      "published_utc": "2026-12-25T11:23:44+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6413,7 +6450,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 11:00:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 11:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
@@ -6424,17 +6461,17 @@
       "last_modified": "Sat, 26 Dec 2026 07:30:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"c6f138f3b6c4f9c6b448743bc7e392f8\""
+      "etag": "W/\"c5e4d97eb48ccf93541494716c79516c\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2f9e50-a96\"",
-      "last_modified": "Sat, 26 Dec 2026 11:00:32 GMT"
+      "etag": "W/\"6b2fa558-a95\"",
+      "last_modified": "Sat, 26 Dec 2026 11:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 11:00:54 GMT"
+      "last_modified": "Sat, 26 Dec 2026 11:30:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"1d3e377643e87506d47a2bc78730d6d7\"",
@@ -6445,5 +6482,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T11:01:22.364114+00:00"
+  "updated_utc": "2026-12-26T11:31:16.362101+00:00"
 }
