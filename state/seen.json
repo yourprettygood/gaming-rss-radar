@@ -1,5 +1,7 @@
 {
   "seen": {
+    "93ebe173dd0f52c2ddf3": "2026-12-26T18:00:00+00:00",
+    "0faedb8e1822fc8f7091": "2026-12-26T18:00:00+00:00",
     "c609e68ee3cb484081a2": "2026-12-26T17:15:31+00:00",
     "1e7e56612d864bf14325": "2026-12-26T17:07:07+00:00",
     "2418d8becdb898b13514": "2026-12-26T16:20:06+00:00",
@@ -5769,9 +5771,61 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-26T17:15:31+00:00"
+    },
+    {
+      "tokens": [
+        "added",
+        "in",
+        "online",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-26T18:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "adventure",
+        "as",
+        "feature",
+        "finally",
+        "four",
+        "glory",
+        "intended",
+        "nights",
+        "swords",
+        "tackling",
+        "wildest",
+        "zelda"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-26T18:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "93ebe173dd0f52c2ddf3",
+      "title": "All Games Added to Nintendo Switch Online in 2026",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/all-games-added-to-nintendo-switch-online-in-2026/",
+      "summary": "A comprehensive list of all the games added to the Nintendo Switch Online game library in 2026 for subscription members.",
+      "published_utc": "2026-12-26T18:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "0faedb8e1822fc8f7091",
+      "title": "Feature: Four Swords, Four Nights, For Glory - Finally Tackling Nintendo's Wildest Zelda Adventure As Intended",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
+      "summary": "The Adventure of Link cables.\nAbout this time last year, the Nintendo Life team unleashed their 2026 predictions into the world, and under ‘Switch Online Additions’ Gavin offered up the following:\n“I can see Zelda: Four Swords Adventure coming to a Switch 2 near you…”\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-26T18:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "c609e68ee3cb484081a2",
       "title": "Moore Threads to unveil new gaming GPU next week with claimed 50x ray tracing performance",
@@ -6342,28 +6396,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 18:00:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 18:20:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b2feafb-1238\"",
       "last_modified": "Sat, 26 Dec 2026 16:27:39 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"a76c764f0abc38f9e52b88430a9b2840\"",
-      "last_modified": "Sat, 26 Dec 2026 16:00:00 GMT"
+      "etag": "W/\"7c453a5c1557ffae3ebba6b1b7a86310\"",
+      "last_modified": "Sat, 26 Dec 2026 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"ff2c72b50ed39a74d397cfa9d99e9503\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3000c0-a82\"",
-      "last_modified": "Sat, 26 Dec 2026 18:00:32 GMT"
+      "etag": "W/\"6b300570-a84\"",
+      "last_modified": "Sat, 26 Dec 2026 18:20:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 17:59:29 GMT"
+      "last_modified": "Sat, 26 Dec 2026 18:22:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6374,5 +6428,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T18:01:05.285678+00:00"
+  "updated_utc": "2026-12-26T18:23:18.832579+00:00"
 }
