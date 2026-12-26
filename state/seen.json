@@ -4616,21 +4616,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "1995",
-        "bane",
-        "console",
-        "cosmic",
-        "forge",
-        "of",
-        "selection",
-        "vi",
-        "wizardry"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-24T03:43:46+00:00"
-    },
-    {
-      "tokens": [
         "disappears",
         "eshop",
         "incredibles",
@@ -4725,19 +4710,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-24T09:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "do",
-        "got",
-        "guide",
-        "to",
-        "what",
-        "yourself"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-24T04:00:00+00:00"
     },
     {
       "tokens": [
@@ -6595,7 +6567,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 03:28:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 03:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"5d3a27a76f57c046d1ce7d8340106461\"",
@@ -6609,14 +6581,14 @@
       "etag": "W/\"e6ae17ae2f2e10c767576d5b318e8f03\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2f34d8-a98\"",
-      "last_modified": "Sat, 26 Dec 2026 03:30:32 GMT"
+      "etag": "W/\"6b2f3be0-a96\"",
+      "last_modified": "Sat, 26 Dec 2026 04:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 03:27:22 GMT"
+      "last_modified": "Sat, 26 Dec 2026 03:58:57 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"1d3e377643e87506d47a2bc78730d6d7\"",
@@ -6627,5 +6599,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T03:31:07.610916+00:00"
+  "updated_utc": "2026-12-26T04:01:21.488057+00:00"
 }
