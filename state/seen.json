@@ -1,5 +1,8 @@
 {
   "seen": {
+    "9c0dc6179b0b54f265ae": "2026-12-26T15:18:11+00:00",
+    "99d03134eedc0fece322": "2026-12-26T15:00:00+00:00",
+    "1b6d19445daa3319374c": "2026-12-26T14:57:39+00:00",
     "0bb8ce96279af5f0fb92": "2026-12-26T14:32:51+00:00",
     "c5889583fd07c55f6f32": "2026-12-26T14:06:12+00:00",
     "24dcfd3ea3fa56db0f55": "2026-12-26T14:00:32+00:00",
@@ -4573,6 +4576,22 @@
       "sent_utc": "2026-12-26T14:01:13.244868+00:00",
       "url": "https://videocardz.com/newz/playstation-5-hardware-running-windows-11-matches-geforce-rtx-4060-in-geekbench-7-vulkan-test",
       "tier": "RED"
+    },
+    {
+      "topic": "final-fantasy-7-rebirth-pc-path-tracing-mod-digital-foundry",
+      "summary": "Digital Foundry tests phenomenal path tracing mod for FF7 Rebirth PC",
+      "source": "YouTube: Digital Foundry",
+      "sent_utc": "2026-12-26T15:31:15.436289+00:00",
+      "url": "https://www.youtube.com/watch?v=0b4s10uKLcw",
+      "tier": "RED"
+    },
+    {
+      "topic": "playstation-portal-steam-link-jailbreak-update",
+      "summary": "PlayStation Portal reportedly runs Steam Link on firmware 8.0.0",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-26T15:31:15.436289+00:00",
+      "url": "https://videocardz.com/newz/playstation-portal-reportedly-runs-steam-link-on-latest-jailbroken-firmware",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4584,39 +4603,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "6",
-        "advanced",
-        "cars",
-        "gta",
-        "how",
-        "in",
-        "keep",
-        "register",
-        "remove",
-        "stolen",
-        "to",
-        "tracker"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-24T15:10:29+00:00"
-    },
-    {
-      "tokens": [
-        "ace",
-        "com",
-        "combat",
-        "fest",
-        "live",
-        "music",
-        "uln3",
-        "www",
-        "youtube"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-24T15:17:08.050000+00:00"
-    },
     {
       "tokens": [
         "a380",
@@ -5751,9 +5737,82 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-26T14:35:00+00:00"
+    },
+    {
+      "tokens": [
+        "7",
+        "fantasy",
+        "final",
+        "is",
+        "mod",
+        "path",
+        "phenomenal",
+        "rebirth",
+        "tracing"
+      ],
+      "source": "YouTube: Digital Foundry",
+      "first_seen_utc": "2026-12-26T14:57:39+00:00"
+    },
+    {
+      "tokens": [
+        "alternative",
+        "feature",
+        "life"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-26T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "firmware",
+        "jailbroken",
+        "latest",
+        "link",
+        "on",
+        "portal",
+        "runs"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-26T15:18:11+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "final-fantasy-7-rebirth-pc-path-tracing-mod-digital-foundry",
+      "title": "Digital Foundry оценила мод с пут-трейсингом для Final Fantasy 7 Rebirth",
+      "source": "YouTube: Digital Foundry",
+      "url": "https://www.youtube.com/watch?v=0b4s10uKLcw",
+      "summary": "Команда Digital Foundry протестировала находящийся в разработке мод с полноценным пут-трейсингом для Final Fantasy 7 Rebirth. Модификация полностью перерабатывает систему освещения оригинальной игры, улучшая рассеянное и зеркальное глобальное освещение, тени и прорисовку персонажей.",
+      "published_utc": "2026-12-26T15:31:15.436289+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "playstation-portal-steam-link-jailbreak-update",
+      "title": "Утечка: PlayStation Portal взломали на прошивке 8.0.0 ради Steam Link",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/playstation-portal-reportedly-runs-steam-link-on-latest-jailbroken-firmware",
+      "summary": "Разработчик под ником scanf заявил о получении рут-доступа на PlayStation Portal с последней системной прошивкой 8.0.0 через эксплойт. Были опубликованы фото с установленными Chrome, Steam Link и Moonlight, однако модификации пока не сохраняются после перезагрузки, а сам код эксплойта не находится в публичном доступе. Отдельно разработчик milh0usec выпустил публичный джейлбрейк qLiteOut с поддержкой прошивки 6.0.0 дл",
+      "published_utc": "2026-12-26T15:31:15.436289+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "99d03134eedc0fece322",
+      "title": "Feature: Nintendo Life's Alternative Game Awards 2026",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
+      "summary": "Odds and nods.\nIt's time for Nintendo Life's round-up of scrappy, underdog awards for Switch video games of 2026.\nWe've slimmed things down this year, so if you're stuffed to the brim with mince pies and assorted festive sweetmeats, allow this gentle stream of tongue-in-cheek acknowledgements to flow over your person on this crisp Boxing Day. Enjoy!\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-26T15:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "0bb8ce96279af5f0fb92",
       "title": "JAPANNEXT launches a 49-inch monitor so wide that even this unnecessarily long title fits on it",
@@ -6277,7 +6336,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 14:58:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 15:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
@@ -6291,14 +6350,14 @@
       "etag": "W/\"c5e4d97eb48ccf93541494716c79516c\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2fd691-ac1\"",
-      "last_modified": "Sat, 26 Dec 2026 15:00:33 GMT"
+      "etag": "W/\"6b2fdd99-ac2\"",
+      "last_modified": "Sat, 26 Dec 2026 15:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 15:01:03 GMT"
+      "last_modified": "Sat, 26 Dec 2026 15:30:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6309,5 +6368,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T15:01:33.143999+00:00"
+  "updated_utc": "2026-12-26T15:31:15.890552+00:00"
 }
