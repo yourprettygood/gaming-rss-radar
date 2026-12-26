@@ -4636,19 +4636,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "delisted",
-        "incredibles",
-        "lego",
-        "on",
-        "suddenly",
-        "warning",
-        "without"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-24T00:00:00+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "4",
         "change",
@@ -6622,7 +6609,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 23:28:00 GMT"
+      "last_modified": "Fri, 25 Dec 2026 23:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
@@ -6636,14 +6623,14 @@
       "etag": "W/\"e6ae17ae2f2e10c767576d5b318e8f03\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2efc98-a97\"",
-      "last_modified": "Fri, 25 Dec 2026 23:30:32 GMT"
+      "etag": "W/\"6b2f03a1-a97\"",
+      "last_modified": "Sat, 26 Dec 2026 00:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 25 Dec 2026 23:29:12 GMT"
+      "last_modified": "Sat, 26 Dec 2026 00:01:07 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"1d3e377643e87506d47a2bc78730d6d7\"",
@@ -6654,5 +6641,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-25T23:31:14.379198+00:00"
+  "updated_utc": "2026-12-26T00:01:14.651656+00:00"
 }
