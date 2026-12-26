@@ -1,5 +1,6 @@
 {
   "seen": {
+    "621c33ac555ecd43cf8d": "2026-12-26T08:58:11+00:00",
     "582d2953a2f2242eb913": "2026-12-26T07:30:00+00:00",
     "8b22c6c9399331057452": "2026-12-26T07:15:00+00:00",
     "95aeb550f2a8b46b9b19": "2026-12-26T07:01:00+00:00",
@@ -4605,41 +4606,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "aorus",
-        "connectors",
-        "ddr5",
-        "duo",
-        "gigabyte",
-        "hidden",
-        "motherboard",
-        "slots",
-        "stealth",
-        "teases",
-        "two",
-        "z990"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-24T09:00:20+00:00"
-    },
-    {
-      "tokens": [
-        "before",
-        "builds",
-        "classic",
-        "fun",
-        "gone",
-        "is",
-        "league",
-        "meta",
-        "off",
-        "to",
-        "try"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-24T09:00:00+00:00"
-    },
-    {
-      "tokens": [
         "acquire",
         "development",
         "strengthen",
@@ -6057,9 +6023,39 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-24T13:37:09.109000+00:00"
+    },
+    {
+      "tokens": [
+        "67",
+        "amd",
+        "by",
+        "code",
+        "faster",
+        "generations",
+        "lines",
+        "linux",
+        "memory",
+        "multiple",
+        "of",
+        "operations"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-26T08:58:11+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "621c33ac555ecd43cf8d",
+      "title": "Multiple AMD Ryzen generations get faster memory operations by removing 67 lines of Linux code",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/multiple-amd-ryzen-generations-get-faster-memory-operations-by-removing-67-lines-of-linux-code",
+      "summary": "AMD Zen 1 to Zen 4 CPUs get faster memory operations with Linux 7.5 removing 67 lines of code Linux 7.5 reduces Safe RET performance overhead on older AMD CPUs...\nKeep on reading: Multiple AMD Ryzen generations get faster memory operations by removing 67 lines of Linux code",
+      "published_utc": "2026-12-26T08:58:11+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "582d2953a2f2242eb913",
       "title": "Get a Head Start on Tarkov’s UNTAR Control Update With Our Promo Code",
@@ -6531,18 +6527,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "5611198249cbce75c7b3",
-      "title": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers",
-      "summary": "And otherwise, natch.\nFeliz Navidad do-do-do-do-do-doo, Feliz Navidad do-do-do-do-do-doo...\nHappy Christmas and Merry Holidays to one and all - but especially you right there reading this.\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-25T09:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6558,7 +6542,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 08:28:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 08:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
@@ -6572,14 +6556,14 @@
       "etag": "W/\"e6ae17ae2f2e10c767576d5b318e8f03\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2f7b28-a97\"",
-      "last_modified": "Sat, 26 Dec 2026 08:30:32 GMT"
+      "etag": "W/\"6b2f8230-a97\"",
+      "last_modified": "Sat, 26 Dec 2026 09:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 08:29:44 GMT"
+      "last_modified": "Sat, 26 Dec 2026 09:01:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"1d3e377643e87506d47a2bc78730d6d7\"",
@@ -6590,5 +6574,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T08:30:56.365918+00:00"
+  "updated_utc": "2026-12-26T09:01:07.088280+00:00"
 }
