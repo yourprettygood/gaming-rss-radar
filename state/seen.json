@@ -4637,19 +4637,6 @@
     {
       "tokens": [
         "2",
-        "4",
-        "change",
-        "costume",
-        "persona",
-        "revival",
-        "vol"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-24T00:14:33+00:00"
-    },
-    {
-      "tokens": [
-        "2",
         "is",
         "nordic",
         "on",
@@ -6609,7 +6596,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 25 Dec 2026 23:58:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 00:14:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
@@ -6630,7 +6617,7 @@
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 00:01:07 GMT"
+      "last_modified": "Sat, 26 Dec 2026 00:14:20 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"1d3e377643e87506d47a2bc78730d6d7\"",
@@ -6641,5 +6628,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T00:01:14.651656+00:00"
+  "updated_utc": "2026-12-26T00:18:44.666785+00:00"
 }
