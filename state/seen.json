@@ -4612,34 +4612,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "12v",
-        "2",
-        "6",
-        "current",
-        "imbalance",
-        "monitors",
-        "of",
-        "pccooler",
-        "pins",
-        "power",
-        "rp200",
-        "six"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-24T17:51:04+00:00"
-    },
-    {
-      "tokens": [
-        "added",
-        "in",
-        "plus",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-24T18:00:00+00:00"
-    },
-    {
-      "tokens": [
         "1",
         "2cm",
         "32gb",
@@ -6370,7 +6342,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 17:28:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 18:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b2feafb-1238\"",
@@ -6384,14 +6356,14 @@
       "etag": "W/\"ff2c72b50ed39a74d397cfa9d99e9503\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ff9b8-a84\"",
-      "last_modified": "Sat, 26 Dec 2026 17:30:32 GMT"
+      "etag": "W/\"6b3000c0-a82\"",
+      "last_modified": "Sat, 26 Dec 2026 18:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 17:26:40 GMT"
+      "last_modified": "Sat, 26 Dec 2026 17:59:29 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6402,5 +6374,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T17:31:07.859077+00:00"
+  "updated_utc": "2026-12-26T18:01:05.285678+00:00"
 }
