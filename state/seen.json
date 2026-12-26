@@ -1,5 +1,7 @@
 {
   "seen": {
+    "7c356dd498b89c365d82": "2026-12-26T18:49:31.376000+00:00",
+    "0f24afcd89346e05b5a9": "2026-12-26T18:49:00+00:00",
     "93ebe173dd0f52c2ddf3": "2026-12-26T18:00:00+00:00",
     "0faedb8e1822fc8f7091": "2026-12-26T18:00:00+00:00",
     "c609e68ee3cb484081a2": "2026-12-26T17:15:31+00:00",
@@ -7,6 +9,7 @@
     "2418d8becdb898b13514": "2026-12-26T16:20:06+00:00",
     "7ec13c15ea252b505197": "2026-12-26T16:07:06+00:00",
     "8b4615fc6c541a4c6512": "2026-12-26T16:00:54+00:00",
+    "d9eb71eccb1066ada971": "2026-12-26T16:00:21+00:00",
     "cc664d345629e6aba92d": "2026-12-26T16:00:00+00:00",
     "3167f11130a9c9d4d6ba": "2026-12-26T16:00:00+00:00",
     "9c0dc6179b0b54f265ae": "2026-12-26T15:18:11+00:00",
@@ -4614,41 +4617,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "1",
-        "2cm",
-        "32gb",
-        "599",
-        "at",
-        "fevm",
-        "lake",
-        "memory",
-        "mini",
-        "panther",
-        "thick"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-24T18:48:37+00:00"
-    },
-    {
-      "tokens": [
-        "breezy",
-        "celebrate",
-        "christmas",
-        "easy",
-        "happy",
-        "holidays",
-        "hope",
-        "is",
-        "merry",
-        "of",
-        "rest",
-        "to"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-24T18:54:02.271000+00:00"
-    },
-    {
-      "tokens": [
         "happy",
         "holidays",
         "ill"
@@ -5799,9 +5767,63 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-26T18:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "consoles",
+        "council",
+        "entergram",
+        "even",
+        "holes",
+        "student"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-26T16:00:21+00:00"
+    },
+    {
+      "tokens": [
+        "ces",
+        "gen",
+        "laptop",
+        "mechrevo",
+        "next",
+        "rgb",
+        "taillights",
+        "teases"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-26T18:49:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "7c356dd498b89c365d82",
+      "title": "Entergram announces Even the Student Council Has Its Holes! game for consoles www.gematsu.com/2026/12/ente...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5lrnee4ek27",
+      "summary": "Entergram announces Even the Student Council Has Its Holes! game for consoles www.gematsu.com/2026/12/ente...\n[Bluesky engagement: 7 likes, 3 reposts, 0 replies]",
+      "published_utc": "2026-12-26T18:49:31.376000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 7,
+        "reposts": 3,
+        "replies": 0
+      }
+    },
+    {
+      "id": "0f24afcd89346e05b5a9",
+      "title": "MECHREVO teases next-gen gaming laptop with RGB taillights for CES 2027",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/mechrevo-teases-next-gen-gaming-laptop-with-rgb-taillights-for-ces-2027",
+      "summary": "MECHREVO gives its gaming laptop RGB taillights MECHREVO has shared a teaser for its upcoming gaming laptop ahead of CES 2027. The image shows a redesigned rear section with an...\nKeep on reading: MECHREVO teases next-gen gaming laptop with RGB taillights for CES 2027",
+      "published_utc": "2026-12-26T18:49:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "93ebe173dd0f52c2ddf3",
       "title": "All Games Added to Nintendo Switch Online in 2026",
@@ -5882,6 +5904,18 @@
       "summary": "2027 Preview: Virtua Fighter Crossroads is set to be the freshest fighting game in years…\nSource",
       "published_utc": "2026-12-26T16:00:54+00:00",
       "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "d9eb71eccb1066ada971",
+      "title": "Entergram announces Even the Student Council Has Its Holes! game for consoles",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/entergram-announces-even-the-student-council-has-its-holes-game-for-consoles",
+      "summary": "Entergram has announced a console game based on the anime series Even the Student Council …\nSource",
+      "published_utc": "2026-12-26T16:00:21+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -6357,18 +6391,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "644b256e1217091520c5",
-      "title": "Where Winds Meet Ray Tracing Delayed Till January 2027",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/where-winds-meet-ray-tracing-delayed-till-january-2027/",
-      "summary": "Everstone Studio released the December 25 Update for Where Winds Meet, which was meant to add some new Ray Tracing effects. However, upon launching the game, you’ll see that there aren’t any RT effects. Well, apparently the Ray Tracing update has been delayed until January 2027. From what we know, the devs will use Ray … Continue reading Where Winds Meet Ray Tracing Delayed Till January 2027 →",
-      "published_utc": "2026-12-25T18:53:22+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6384,11 +6406,11 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 18:30:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 18:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"6b2feafb-1238\"",
-      "last_modified": "Sat, 26 Dec 2026 16:27:39 GMT"
+      "etag": "W/\"6ab3639fe77679d9ea11b21767640d6e\"",
+      "last_modified": "Sat, 26 Dec 2026 18:56:47 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"7c453a5c1557ffae3ebba6b1b7a86310\"",
@@ -6398,14 +6420,14 @@
       "etag": "W/\"ff2c72b50ed39a74d397cfa9d99e9503\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3007c8-a84\"",
-      "last_modified": "Sat, 26 Dec 2026 18:30:32 GMT"
+      "etag": "W/\"6b300ed0-a82\"",
+      "last_modified": "Sat, 26 Dec 2026 19:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 18:30:55 GMT"
+      "last_modified": "Sat, 26 Dec 2026 19:00:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6416,5 +6438,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T18:30:59.962767+00:00"
+  "updated_utc": "2026-12-26T19:01:17.820867+00:00"
 }
