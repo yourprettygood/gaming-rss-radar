@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d89e3b96ab343c829f87": "2026-12-26T00:00:00+00:00",
     "97cbda8e222edc1118f4": "2026-12-25T23:23:32+00:00",
     "3edd44f89d4e4379c5c1": "2026-12-25T22:38:45+00:00",
     "31d03881e1ff735c388c": "2026-12-25T21:26:36+00:00",
@@ -6118,21 +6119,6 @@
     },
     {
       "tokens": [
-        "6",
-        "actress",
-        "gta",
-        "in",
-        "lucia",
-        "music",
-        "scott",
-        "stars",
-        "travis"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-24T00:30:00+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "control",
         "escape",
@@ -6175,9 +6161,35 @@
       ],
       "source": "RockstarINTEL",
       "first_seen_utc": "2026-12-25T23:23:32+00:00"
+    },
+    {
+      "tokens": [
+        "664",
+        "issue",
+        "playing",
+        "point",
+        "talking",
+        "weekend",
+        "what",
+        "you"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-26T00:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "d89e3b96ab343c829f87",
+      "title": "Talking Point: What Are You Playing This Weekend? - Issue 664",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-664",
+      "summary": "Box clever.\nThat’s Christmas done and dusted now! It’s time to sit back and enjoy some good ol’ fashioned video games. Did you get anything new for the holidays?\nGraham Banas With great progress on Control Resonant , I have a huge backlog to dig into now. Maybe it's time to finally dust off 007 First Light ? My copy's been taunting me from my entertainment center for months.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-26T00:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "rockstar-trademarks-gta-vi-online-launcher-sixm",
       "title": "Take-Two зарегистрировала торговую марку SixM: ждем официальный RP-лаунчер для GTA 6?",
@@ -6596,7 +6608,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 00:14:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 00:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1dd9c77fe606b4875c5e6f56e9de1ff1\"",
@@ -6610,14 +6622,14 @@
       "etag": "W/\"e6ae17ae2f2e10c767576d5b318e8f03\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2f03a1-a97\"",
-      "last_modified": "Sat, 26 Dec 2026 00:00:33 GMT"
+      "etag": "W/\"6b2f0aa8-a97\"",
+      "last_modified": "Sat, 26 Dec 2026 00:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 00:14:20 GMT"
+      "last_modified": "Sat, 26 Dec 2026 00:30:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"1d3e377643e87506d47a2bc78730d6d7\"",
@@ -6628,5 +6640,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T00:18:44.666785+00:00"
+  "updated_utc": "2026-12-26T00:31:28.299060+00:00"
 }
