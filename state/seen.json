@@ -1,5 +1,7 @@
 {
   "seen": {
+    "0dedf619463991914f42": "2026-12-26T10:55:35+00:00",
+    "b99834927cdd72ee42d8": "2026-12-26T10:45:15+00:00",
     "956aa54fdbbba887a9b3": "2026-12-26T10:29:40+00:00",
     "c452b252f3eb3efa4916": "2026-12-26T10:00:00+00:00",
     "570aedc6e41fb7dc30ad": "2026-12-26T09:55:51+00:00",
@@ -4593,50 +4595,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "based",
-        "classic",
-        "fallout",
-        "isometric",
-        "mod",
-        "rpg",
-        "turn",
-        "turns",
-        "vegas"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-24T10:32:26+00:00"
-    },
-    {
-      "tokens": [
-        "activision",
-        "against",
-        "as",
-        "call",
-        "competition",
-        "duty",
-        "of",
-        "shares",
-        "statement",
-        "struggles",
-        "tough"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-24T10:45:00+00:00"
-    },
-    {
-      "tokens": [
-        "asus",
-        "ces",
-        "fanless",
-        "s14",
-        "teases",
-        "vivobook"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-24T10:57:06+00:00"
-    },
-    {
-      "tokens": [
         "512",
         "before",
         "gta",
@@ -5388,17 +5346,6 @@
     },
     {
       "tokens": [
-        "5",
-        "liam",
-        "of",
-        "top",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-24T11:00:00+00:00"
-    },
-    {
-      "tokens": [
         "1989",
         "boy",
         "cartridge",
@@ -5963,9 +5910,60 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-26T10:29:40+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "52",
+        "elder",
+        "iii",
+        "morrowind",
+        "openmw",
+        "released",
+        "scrolls"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-26T10:45:15+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "available",
+        "download",
+        "of",
+        "pikmin",
+        "port",
+        "unofficial"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-26T10:55:35+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "0dedf619463991914f42",
+      "title": "Unofficial PC Port of Pikmin 4 Available Now for Download",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/pc-ports/unofficial-pc-port-of-pikmin-4-available-now-for-download/",
+      "summary": "Pikmin 4 came out on the Nintendo Switch in 2023. And now, PC gamers can enjoy it without the need to use an emulator, as an unofficial PC port has been released. The PC port uses Vulkan to handle the game’s graphics and saves its shader cache between runs and updates. This should help reduce … Continue reading Unofficial PC Port of Pikmin 4 Available Now for Download →",
+      "published_utc": "2026-12-26T10:55:35+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "b99834927cdd72ee42d8",
+      "title": "The Elder Scrolls III: Morrowind – OpenMW 0.52.0 Released",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/the-elder-scrolls-iii-morrowind-openmw-0-52-0-released/",
+      "summary": "The modding team behind OpenMW has released a new version of it. For those who may not know, OpenMW is a free and open-source game engine that can run the classic RPG Morrowind. So, let’s take a closer look at it. OpenMW 0.52.0 brings a range of welcome changes to The Elder Scrolls III: Morrowind. … Continue reading The Elder Scrolls III: Morrowind – OpenMW 0.52.0 Released →",
+      "published_utc": "2026-12-26T10:45:15+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "956aa54fdbbba887a9b3",
       "title": "Fallout: Yesterday Version 0.7 Is Now Available for Download",
@@ -6400,30 +6398,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "8e77b39ee2bf8ce25c0a",
-      "title": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
-      "summary": "Issue #43 - December 2026.\nHo ho ho, welcome, one and all! Everyone here at Nintendo Life hopes you're having a wonderful day and spending the holiday with friends, family, and great video games.\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-25T11:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "aae454ee61d8d1e12bf1",
-      "title": "New Game Boy cartridge turns Nintendo’s 1989 handheld into a MP3 music player",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/new-game-boy-cartridge-turns-nintendos-1989-handheld-into-a-mp3-music-player",
-      "summary": "Nintendo Game Boy gets a dedicated music cartridge starting at around $91 Japanese developer nanu has contacted us about its new Game Boy cartridge called \"anyway\". The cartridge turns the...\nKeep on reading: New Game Boy cartridge turns Nintendo’s 1989 handheld into a MP3 music player",
-      "published_utc": "2026-12-25T10:44:21+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6439,7 +6413,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 10:28:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 11:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
@@ -6450,17 +6424,17 @@
       "last_modified": "Sat, 26 Dec 2026 07:30:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"5e03092bd38374b37f7ac210301caf15\""
+      "etag": "W/\"c6f138f3b6c4f9c6b448743bc7e392f8\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2f9749-a96\"",
-      "last_modified": "Sat, 26 Dec 2026 10:30:33 GMT"
+      "etag": "W/\"6b2f9e50-a96\"",
+      "last_modified": "Sat, 26 Dec 2026 11:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 10:27:06 GMT"
+      "last_modified": "Sat, 26 Dec 2026 11:00:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"1d3e377643e87506d47a2bc78730d6d7\"",
@@ -6471,5 +6445,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T10:31:25.524755+00:00"
+  "updated_utc": "2026-12-26T11:01:22.364114+00:00"
 }
