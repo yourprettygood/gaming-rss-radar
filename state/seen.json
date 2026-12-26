@@ -1,5 +1,7 @@
 {
   "seen": {
+    "c609e68ee3cb484081a2": "2026-12-26T17:15:31+00:00",
+    "1e7e56612d864bf14325": "2026-12-26T17:07:07+00:00",
     "2418d8becdb898b13514": "2026-12-26T16:20:06+00:00",
     "7ec13c15ea252b505197": "2026-12-26T16:07:06+00:00",
     "8b4615fc6c541a4c6512": "2026-12-26T16:00:54+00:00",
@@ -4610,37 +4612,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "10",
-        "card",
-        "com",
-        "customer",
-        "egift",
-        "free",
-        "marshalls",
-        "membership",
-        "on",
-        "rewards",
-        "xfinity"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-24T17:05:42.969000+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "handhelds",
-        "laptops",
-        "rog",
-        "station",
-        "ultimate",
-        "upgrade",
-        "xg"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-24T17:07:41+00:00"
-    },
-    {
-      "tokens": [
         "12v",
         "2",
         "6",
@@ -5793,9 +5764,66 @@
       ],
       "source": "YouTube: The Game Awards",
       "first_seen_utc": "2026-12-26T16:20:06+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "5",
+        "demo",
+        "engine",
+        "fan",
+        "nfs",
+        "released",
+        "underground",
+        "unreal"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-26T17:07:07+00:00"
+    },
+    {
+      "tokens": [
+        "50x",
+        "claimed",
+        "gpu",
+        "moore",
+        "next",
+        "performance",
+        "ray",
+        "threads",
+        "to",
+        "tracing",
+        "unveil",
+        "week"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-26T17:15:31+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "c609e68ee3cb484081a2",
+      "title": "Moore Threads to unveil new gaming GPU next week with claimed 50x ray tracing performance",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/moore-threads-to-unveil-new-gaming-gpu-next-week-with-claimed-50x-ray-tracing-performance",
+      "summary": "Moore Threads prepares Lushan gaming GPU reveal with hardware ray tracing and increased VRAM Moore Threads has confirmed plans to present its next-generation desktop GPU at the MUSA Developer Conference...\nKeep on reading: Moore Threads to unveil new gaming GPU next week with claimed 50x ray tracing performance",
+      "published_utc": "2026-12-26T17:15:31+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "1e7e56612d864bf14325",
+      "title": "NFS Underground 2 Unreal Engine 5 Fan Remake Demo 2 Released",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/nfs-underground-2-unreal-engine-5-fan-remake-demo-2-released/",
+      "summary": "It’s been a while since our last look at the Unreal Engine 5 fan remake of Need for Speed: Underground 2. And, from the looks of it, its latest demo has been leaked online. As such, you can download and play it right now. The reason I’m saying that the demo was leaked is that … Continue reading NFS Underground 2 Unreal Engine 5 Fan Remake Demo 2 Released →",
+      "published_utc": "2026-12-26T17:07:07+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "2418d8becdb898b13514",
       "title": "I Tested a 10-Core Laptop You Can Hold in One Hand!",
@@ -6327,18 +6355,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "e404b5b523c6c4b0f196",
-      "title": "Modder turns Xbox Series S into gaming handheld with 7-inch AMOLED screen and dual NVMe SSDs",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/modder-turns-xbox-series-s-into-gaming-handheld-with-7-inch-amoled-screen-and-dual-nvme-ssds",
-      "summary": "Custom Xbox Series S handheld runs games natively Earlier this year, we covered two custom PlayStation 4 Slim handhelds built by Redditor wewillmakeitnow. The same modder has now taken on...\nKeep on reading: Modder turns Xbox Series S into gaming handheld with 7-inch AMOLED screen and dual NVMe SSDs",
-      "published_utc": "2026-12-25T17:15:54+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6354,28 +6370,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 16:58:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 17:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
-      "last_modified": "Sat, 26 Dec 2026 05:01:25 GMT"
+      "etag": "W/\"6b2feafb-1238\"",
+      "last_modified": "Sat, 26 Dec 2026 16:27:39 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"a76c764f0abc38f9e52b88430a9b2840\"",
       "last_modified": "Sat, 26 Dec 2026 16:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"c5e4d97eb48ccf93541494716c79516c\""
+      "etag": "W/\"ff2c72b50ed39a74d397cfa9d99e9503\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2ff2b0-a82\"",
-      "last_modified": "Sat, 26 Dec 2026 17:00:32 GMT"
+      "etag": "W/\"6b2ff9b8-a84\"",
+      "last_modified": "Sat, 26 Dec 2026 17:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 17:00:51 GMT"
+      "last_modified": "Sat, 26 Dec 2026 17:26:40 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6386,5 +6402,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T17:01:12.313706+00:00"
+  "updated_utc": "2026-12-26T17:31:07.859077+00:00"
 }
