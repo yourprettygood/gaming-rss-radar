@@ -1,5 +1,6 @@
 {
   "seen": {
+    "0bb8ce96279af5f0fb92": "2026-12-26T14:32:51+00:00",
     "c5889583fd07c55f6f32": "2026-12-26T14:06:12+00:00",
     "24dcfd3ea3fa56db0f55": "2026-12-26T14:00:32+00:00",
     "0c4383f53e37cfdadf69": "2026-12-26T14:00:00+00:00",
@@ -4586,86 +4587,6 @@
     {
       "tokens": [
         "6",
-        "boosts",
-        "every",
-        "focus",
-        "gta",
-        "health",
-        "location",
-        "permanent",
-        "stamina",
-        "stat"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-24T14:39:46+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "3",
-        "499",
-        "64gb",
-        "8",
-        "display",
-        "inch",
-        "lake",
-        "mini",
-        "minix",
-        "panther",
-        "ram"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-24T14:59:56+00:00"
-    },
-    {
-      "tokens": [
-        "ace",
-        "celebrated",
-        "combat",
-        "excellent",
-        "fest",
-        "in",
-        "live",
-        "music",
-        "soundtracks",
-        "special"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-24T15:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "approaches",
-        "as",
-        "charts",
-        "dominance",
-        "end",
-        "holds",
-        "japanese",
-        "year"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-24T15:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "1440p",
-        "5k",
-        "alienware",
-        "analysis",
-        "big",
-        "ft",
-        "gpu",
-        "perf",
-        "sponsored",
-        "ultrawide"
-      ],
-      "source": "YouTube: Digital Foundry",
-      "first_seen_utc": "2026-12-24T15:00:19+00:00"
-    },
-    {
-      "tokens": [
-        "6",
         "advanced",
         "cars",
         "gta",
@@ -5794,9 +5715,57 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-26T14:06:12+00:00"
+    },
+    {
+      "tokens": [
+        "49",
+        "even",
+        "fits",
+        "inch",
+        "it",
+        "japannext",
+        "long",
+        "monitor",
+        "on",
+        "so",
+        "title",
+        "unnecessarily"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-26T14:32:51+00:00"
+    },
+    {
+      "tokens": [
+        "boxes",
+        "delibird",
+        "event",
+        "gift",
+        "guide",
+        "mon",
+        "party",
+        "pok",
+        "pokopia",
+        "red",
+        "swap",
+        "to"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-26T14:35:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "0bb8ce96279af5f0fb92",
+      "title": "JAPANNEXT launches a 49-inch monitor so wide that even this unnecessarily long title fits on it",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/japannext-launches-a-49-inch-monitor-so-wide-that-even-this-unnecessarily-long-title-fits-on-it",
+      "summary": "JAPANNEXT launches 49-inch 32:9 $678 super ultrawide monitor with 5120×1440 resolution JAPANNEXT has released the JN-49V120DQ-HSC9, a 49-inch ultrawide monitor based on a curved VA panel. The display features a...\nKeep on reading: JAPANNEXT launches a 49-inch monitor so wide that even this unnecessarily long title fits on it",
+      "published_utc": "2026-12-26T14:32:51+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "c5889583fd07c55f6f32",
       "title": "How Many Primogems Can You Get in Version 7.4 of Genshin Impact—Primogem Count Breakdown",
@@ -6293,18 +6262,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "79e77e96e192cc628c6a",
-      "title": "ASUS lists its ROG gaming PC with holographic fans for €14,999 in Europe",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/asus-lists-its-rog-gaming-pc-with-holographic-fans-for-e14999-in-europe",
-      "summary": "ASUS ROG G1000 Edition 20 gaming PC costs €14,999 in Germany and £9,999 in the UK ASUS puts a price on its 40kg anniversary gaming PC. ASUS has listed its...\nKeep on reading: ASUS lists its ROG gaming PC with holographic fans for €14,999 in Europe",
-      "published_utc": "2026-12-25T14:32:17+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6320,7 +6277,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 14:28:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 14:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
@@ -6334,14 +6291,14 @@
       "etag": "W/\"c5e4d97eb48ccf93541494716c79516c\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2fcf89-ac1\"",
-      "last_modified": "Sat, 26 Dec 2026 14:30:33 GMT"
+      "etag": "W/\"6b2fd691-ac1\"",
+      "last_modified": "Sat, 26 Dec 2026 15:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 14:30:54 GMT"
+      "last_modified": "Sat, 26 Dec 2026 15:01:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6352,5 +6309,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T14:31:27.841840+00:00"
+  "updated_utc": "2026-12-26T15:01:33.143999+00:00"
 }
