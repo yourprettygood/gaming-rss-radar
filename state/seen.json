@@ -4605,54 +4605,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "a380",
-        "arc",
-        "card",
-        "crowxis",
-        "graphics",
-        "in",
-        "intel",
-        "late",
-        "low",
-        "profile",
-        "single",
-        "slot"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-24T15:51:30+00:00"
-    },
-    {
-      "tokens": [
-        "8",
-        "bungie",
-        "marathon",
-        "of",
-        "sauce",
-        "still",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-24T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "became",
-        "dark",
-        "farm",
-        "feature",
-        "goty",
-        "horror",
-        "horse",
-        "how",
-        "my",
-        "of",
-        "sim"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-24T16:00:00+00:00"
-    },
-    {
-      "tokens": [
         "googlebook",
         "intel",
         "lake",
@@ -6285,42 +6237,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: VideoCardz"
-    },
-    {
-      "id": "7a6506c9fc2b3babb6f6",
-      "title": "Can Jason & Lucia Cheat On Each Other in GTA 6?",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/jason-lucia-cheat-gta-6/",
-      "summary": "This guide explains all about whether Jason or Lucia can cheat on each other, commit adultery, or harm their relationship in GTA 6.",
-      "published_utc": "2026-12-25T16:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "8eb71c38590628ae0c5a",
-      "title": "Review: Schrödinger's Call (Switch 2) - A Thrillingly Well-Told Narrative, Weird & Heavy",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
-      "summary": "\"Oh, you can't help that,\" said the Cat: \"We're all mad here.\".\nSchrödinger's Call launched on the Switch 1 eShop in May 2026 and October on Switch 2 . We weren't able to review it at the time, but as part of our new festive-catch-up tradition , let's open this book and take a look...\nHappy holidays from all of us here at Nintendo Life! What better way is there to help celebrate this time of connection, merriment, t",
-      "published_utc": "2026-12-25T16:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "digital-foundry-goty-2026-john-linneman",
-      "title": "Джон Линнеман из Digital Foundry назвал лучшие игры 2026 года: GTA 6 заняла лишь второе место",
-      "source": "YouTube: Digital Foundry",
-      "url": "https://www.youtube.com/watch?v=-BWY0nOplMU",
-      "summary": "Джон Линнеман из Digital Foundry подвёл личные итоги 2026 года и опубликовал список из 11 любимых игр, где Grand Theft Auto 6 расположилась на 2-й строчке. В его топ также вошли Queen's Domain (#3), The Legend Of Zelda: Ocarina Of Time для Switch 2 (#4), Pragmata (#6) и Gears Of War: E-Day (#10). Ретро-игрой года по версии Линнемана стала Grandia.",
-      "published_utc": "2026-12-25T15:31:42.226176+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6336,7 +6252,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 15:28:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 15:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
@@ -6350,14 +6266,14 @@
       "etag": "W/\"c5e4d97eb48ccf93541494716c79516c\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2fdd99-ac2\"",
-      "last_modified": "Sat, 26 Dec 2026 15:30:33 GMT"
+      "etag": "W/\"6b2fe4a0-ac0\"",
+      "last_modified": "Sat, 26 Dec 2026 16:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 15:30:52 GMT"
+      "last_modified": "Sat, 26 Dec 2026 15:59:35 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6368,5 +6284,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T15:31:15.890552+00:00"
+  "updated_utc": "2026-12-26T16:01:14.896352+00:00"
 }
