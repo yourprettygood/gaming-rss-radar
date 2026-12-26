@@ -4407,14 +4407,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "hollow-knight-silksong-steelslayer-expansion",
-      "summary": "Team Cherry announced free Hollow Knight Silksong Steelslayer expansion for 2027",
-      "source": "Gematsu",
-      "sent_utc": "2026-12-23T05:31:11.209050+00:00",
-      "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
-      "tier": "RED"
-    },
-    {
       "topic": "platinumgames-suspends-project-gg",
       "summary": "PlatinumGames officially suspends development on Project G.G.",
       "source": "Gematsu",
@@ -6555,7 +6547,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 05:30:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 05:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
@@ -6569,14 +6561,14 @@
       "etag": "W/\"e6ae17ae2f2e10c767576d5b318e8f03\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2f50f8-a98\"",
-      "last_modified": "Sat, 26 Dec 2026 05:30:32 GMT"
+      "etag": "W/\"6b2f5800-a97\"",
+      "last_modified": "Sat, 26 Dec 2026 06:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 05:30:52 GMT"
+      "last_modified": "Sat, 26 Dec 2026 05:59:13 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"1d3e377643e87506d47a2bc78730d6d7\"",
@@ -6587,5 +6579,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T05:30:54.146599+00:00"
+  "updated_utc": "2026-12-26T06:01:05.246677+00:00"
 }
