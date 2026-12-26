@@ -4621,21 +4621,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "fan",
-        "hd",
-        "legend",
-        "link",
-        "of",
-        "past",
-        "released",
-        "to",
-        "zelda"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-24T23:13:53+00:00"
-    },
-    {
-      "tokens": [
         "added",
         "com",
         "en",
@@ -6573,19 +6558,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: RockstarINTEL"
-    },
-    {
-      "id": "gta-6-pc-path-tracing-mod-vipt",
-      "title": "В сети заговорили о патч-трейсинге для GTA 6 на PC",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/grand-theft-auto-6-just-got-a-real-time-path-tracing-on-pc/",
-      "summary": "У официальной GTA 6 до сих пор нет даты релиза на PC. Все текущие материалы и отчеты, связанные с ПК-версией, касаются неофициальных портов или эмуляторных сборок, заблокированных защитой Cloudflare.",
-      "published_utc": "2026-12-25T23:01:06.645397+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: DSOGaming"
     }
   ],
   "feed_cache": {
@@ -6601,7 +6573,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 22:58:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 23:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"f9fc4dfa6ba8712500a100debacfb1f3\"",
@@ -6615,14 +6587,14 @@
       "etag": "W/\"ff2c72b50ed39a74d397cfa9d99e9503\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b304710-a83\"",
-      "last_modified": "Sat, 26 Dec 2026 23:00:32 GMT"
+      "etag": "W/\"6b304e18-a84\"",
+      "last_modified": "Sat, 26 Dec 2026 23:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 22:56:35 GMT"
+      "last_modified": "Sat, 26 Dec 2026 23:25:50 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6633,5 +6605,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-26T23:01:01.867989+00:00"
+  "updated_utc": "2026-12-26T23:30:52.887809+00:00"
 }
