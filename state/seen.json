@@ -1,5 +1,9 @@
 {
   "seen": {
+    "c5889583fd07c55f6f32": "2026-12-26T14:06:12+00:00",
+    "24dcfd3ea3fa56db0f55": "2026-12-26T14:00:32+00:00",
+    "0c4383f53e37cfdadf69": "2026-12-26T14:00:00+00:00",
+    "912dfd800edaba7f8ffd": "2026-12-26T14:00:00+00:00",
     "4f4596f6663acf93d7f5": "2026-12-26T13:45:45+00:00",
     "e2136f77ac07e7c4cdfd": "2026-12-26T13:44:06+00:00",
     "8eb51abfd6e3334c177b": "2026-12-26T13:00:00+00:00",
@@ -4426,14 +4430,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "xqc-ai-cloning-indie-game-backlash",
-      "summary": "xQc faces backlash for AI-cloning indie game live",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-23T14:28:39.778022+00:00",
-      "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
-      "tier": "RED"
-    },
-    {
       "topic": "travis-scott-gta-6-music-video-manni-perez",
       "summary": "Travis Scott releases live-action GTA 6 music video",
       "source": "RockstarINTEL",
@@ -4587,28 +4583,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "available",
-        "guide",
-        "plus",
-        "ps"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-24T14:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "11",
-        "driver",
-        "microsoft",
-        "native",
-        "nvme",
-        "windows"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-24T14:15:58+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -5745,23 +5719,6 @@
     },
     {
       "tokens": [
-        "12",
-        "17",
-        "access",
-        "com",
-        "early",
-        "gematsu",
-        "in",
-        "on",
-        "www",
-        "zeve",
-        "zeverland"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-24T14:04:19.806000+00:00"
-    },
-    {
-      "tokens": [
         "active",
         "codes",
         "escape",
@@ -5790,9 +5747,68 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-26T13:45:45+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "be",
+        "delisted",
+        "disabled",
+        "in",
+        "or"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-26T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "classics",
+        "delays",
+        "deliver",
+        "fable",
+        "lionhead",
+        "magic",
+        "of",
+        "playground",
+        "same",
+        "years"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-26T14:00:32+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "7",
+        "breakdown",
+        "can",
+        "count",
+        "genshin",
+        "how",
+        "impact",
+        "in",
+        "many",
+        "of",
+        "primogem"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-26T14:06:12+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "c5889583fd07c55f6f32",
+      "title": "How Many Primogems Can You Get in Version 7.4 of Genshin Impact—Primogem Count Breakdown",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/primogem-count-genshin-impact-7-4/",
+      "summary": "Want to know how many wishes you can do in Version 7.4? Here's a detailed breakdown of the Primogem count for Genshin Impact 7.4.",
+      "published_utc": "2026-12-26T14:06:12+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ps5-windows-11-rtx-4060-geekbench-7",
       "title": "Взломанная PS5 с Windows 11 догнала RTX 4060 в Geekbench 7",
@@ -5805,6 +5821,30 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (VideoCardz)"
+    },
+    {
+      "id": "24dcfd3ea3fa56db0f55",
+      "title": "After years of delays, will Playground’s Fable deliver the same magic as Lionhead’s classics?",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/fable-2027/",
+      "summary": "2027 Preview: After numerous delays Fable is finally, definitely, probably coming in February…\nSource",
+      "published_utc": "2026-12-26T14:00:32+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "912dfd800edaba7f8ffd",
+      "title": "These 3+ PS5 Games Will Be Delisted or Disabled in January & February 2027",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027",
+      "summary": "We hardly knew ye.\nAs Sony’s deadline for physical games gets agonisingly close, these articles about delisted games are only going to grow in importance.\nI’ve made it my mission to collate every upcoming PS5 game removal, server delisting, and more for some time now.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-26T14:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "e2136f77ac07e7c4cdfd",
@@ -6280,28 +6320,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 13:58:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 14:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
       "last_modified": "Sat, 26 Dec 2026 05:01:25 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"1c15b9ee2e7f794099c62e8dc553705d\"",
-      "last_modified": "Sat, 26 Dec 2026 13:44:07 GMT"
+      "etag": "W/\"69e6cca0813cc19a3ecc27e451e5c3b4\"",
+      "last_modified": "Sat, 26 Dec 2026 14:06:14 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"c5e4d97eb48ccf93541494716c79516c\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2fc880-a95\"",
-      "last_modified": "Sat, 26 Dec 2026 14:00:32 GMT"
+      "etag": "W/\"6b2fcf89-ac1\"",
+      "last_modified": "Sat, 26 Dec 2026 14:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 13:59:42 GMT"
+      "last_modified": "Sat, 26 Dec 2026 14:30:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6312,5 +6352,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T14:01:13.710967+00:00"
+  "updated_utc": "2026-12-26T14:31:27.841840+00:00"
 }
