@@ -4629,21 +4629,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "begins",
-        "collaboration",
-        "exgv",
-        "join",
-        "mages",
-        "mysterious",
-        "nanoha",
-        "starward",
-        "today"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-24T21:00:00+00:00"
-    },
-    {
-      "tokens": [
         "1293",
         "25",
         "answers",
@@ -6663,28 +6648,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 20:28:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 20:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"6ab3639fe77679d9ea11b21767640d6e\"",
-      "last_modified": "Sat, 26 Dec 2026 18:56:47 GMT"
+      "etag": "W/\"f9fc4dfa6ba8712500a100debacfb1f3\"",
+      "last_modified": "Sat, 26 Dec 2026 20:40:42 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"6c00f5c9a7239c9095beeff5748333dc\"",
-      "last_modified": "Sat, 26 Dec 2026 20:31:19 GMT"
+      "etag": "W/\"5f8bb9ee9cba2a6392229416ad191c9c\"",
+      "last_modified": "Sat, 26 Dec 2026 20:32:44 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"ff2c72b50ed39a74d397cfa9d99e9503\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3023e8-a83\"",
-      "last_modified": "Sat, 26 Dec 2026 20:30:32 GMT"
+      "etag": "W/\"6b302af0-a83\"",
+      "last_modified": "Sat, 26 Dec 2026 21:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 20:27:45 GMT"
+      "last_modified": "Sat, 26 Dec 2026 21:01:07 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6695,5 +6680,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-26T20:31:49.533965+00:00"
+  "updated_utc": "2026-12-26T21:01:12.120041+00:00"
 }
