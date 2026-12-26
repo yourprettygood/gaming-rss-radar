@@ -1,5 +1,7 @@
 {
   "seen": {
+    "f168be0aef2a3e711d2a": "2026-12-26T12:00:00+00:00",
+    "3f3ac25aa94d31a5456d": "2026-12-26T12:00:00+00:00",
     "751396452373aed81920": "2026-12-26T11:45:42+00:00",
     "8dc3de1930a3db794e1c": "2026-12-26T11:00:00+00:00",
     "0dedf619463991914f42": "2026-12-26T10:55:35+00:00",
@@ -4419,22 +4421,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "ps5-jailbreak-firmware-14-23-14-42-support",
-      "summary": "PS5 ElNino jailbreak released with firmware 14.23 support",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-23T12:01:23.269017+00:00",
-      "url": "https://videocardz.com/newz/ps5-jailbreak-reaches-firmware-14-23-developers-claim-full-14-42-support-ahead-of-christmas",
-      "tier": "RED"
-    },
-    {
-      "topic": "mortal-shell-2-1-million-copies-sold",
-      "summary": "Mortal Shell 2 surpasses one million copies sold",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-23T12:01:23.269017+00:00",
-      "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
-      "tier": "HOT"
-    },
-    {
       "topic": "ftc-sues-roblox-child-safety-lawsuit",
       "summary": "FTC and US states sue Roblox over child safety",
       "source": "Eurogamer",
@@ -4596,15 +4582,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "christmas",
-        "merry",
-        "vgc"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-24T12:24:52+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -5929,9 +5906,34 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-26T11:45:42+00:00"
+    },
+    {
+      "tokens": [
+        "announcing",
+        "esports",
+        "retirement",
+        "stars",
+        "titles",
+        "who",
+        "won"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-26T12:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "3f3ac25aa94d31a5456d",
+      "title": "Esports Stars Who Won Titles After Announcing Their Retirement",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/esports-stars-who-won-titles-after-announcing-their-retirement/",
+      "summary": "Insider Gaming has a look at some of the esports stars who have announced their retirement only to go on to win titles.",
+      "published_utc": "2026-12-26T12:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "751396452373aed81920",
       "title": "GIGABYTE AORUS gaming laptop reportedly melts its own keyboard while in sleep mode",
@@ -6405,28 +6407,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 11:58:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 12:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
       "last_modified": "Sat, 26 Dec 2026 05:01:25 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"0c3da59038be692cbd6ac2bca66de414\"",
-      "last_modified": "Sat, 26 Dec 2026 07:30:00 GMT"
+      "etag": "W/\"63c0149d7e6d3677400d654f4021f1fd\"",
+      "last_modified": "Sat, 26 Dec 2026 12:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"c5e4d97eb48ccf93541494716c79516c\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2fac60-a95\"",
-      "last_modified": "Sat, 26 Dec 2026 12:00:32 GMT"
+      "etag": "W/\"6b2fb368-a96\"",
+      "last_modified": "Sat, 26 Dec 2026 12:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 11:59:16 GMT"
+      "last_modified": "Sat, 26 Dec 2026 12:26:15 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"1d3e377643e87506d47a2bc78730d6d7\"",
@@ -6437,5 +6439,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T12:01:19.495329+00:00"
+  "updated_utc": "2026-12-26T12:30:54.649656+00:00"
 }
