@@ -1,5 +1,7 @@
 {
   "seen": {
+    "8e76065a0b9be947c793": "2026-12-26T04:29:18.783000+00:00",
+    "9bd78f4a652778b9ea50": "2026-12-26T04:29:04+00:00",
     "765266d783e5adc716a5": "2026-12-26T01:59:26.908000+00:00",
     "ccccfefde487b194d6e7": "2026-12-26T01:28:02.843000+00:00",
     "6c3650a2d2b028dfb17d": "2026-12-26T01:27:49+00:00",
@@ -4616,16 +4618,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "disappears",
-        "eshop",
-        "incredibles",
-        "lego"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-24T04:30:00+00:00"
-    },
-    {
-      "tokens": [
         "0",
         "6",
         "better",
@@ -6090,9 +6082,53 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-26T01:59:26.908000+00:00"
+    },
+    {
+      "tokens": [
+        "000",
+        "800",
+        "blood",
+        "digital",
+        "lumina",
+        "melty",
+        "sales",
+        "shipments",
+        "top",
+        "type"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-26T04:29:04+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "8e76065a0b9be947c793",
+      "title": "Melty Blood: Type Lumina shipments and digital sales top 800,000 www.gematsu.com/2026/12/melt...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5kbl6qqk22q",
+      "summary": "Melty Blood: Type Lumina shipments and digital sales top 800,000 www.gematsu.com/2026/12/melt...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-26T04:29:18.783000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "9bd78f4a652778b9ea50",
+      "title": "Melty Blood: Type Lumina shipments and digital sales top 800,000",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000",
+      "summary": "Total shipments and digital sales for Melty Blood: Type Lumina have surpassed 800,000 units worldwide…\nSource",
+      "published_utc": "2026-12-26T04:29:04+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "765266d783e5adc716a5",
       "title": "Granblue Fantasy Fes 2026 Day 1 is underway. Full schedule and live stream here: www.gematsu.com/event/granbl...",
@@ -6536,22 +6572,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "9283a28824ce6d9d039e",
-      "title": "Nintendo Land OST added to Nintendo Music music.nintendo.com/en-US/playli...",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5hpkk4cdc2o",
-      "summary": "Nintendo Land OST added to Nintendo Music music.nintendo.com/en-US/playli...\n[Bluesky engagement: 94 likes, 10 reposts, 3 replies]",
-      "published_utc": "2026-12-25T04:01:30.311000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 94,
-        "reposts": 10,
-        "replies": 3
-      }
     }
   ],
   "feed_cache": {
@@ -6567,11 +6587,11 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 03:58:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 04:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"5d3a27a76f57c046d1ce7d8340106461\"",
-      "last_modified": "Sat, 26 Dec 2026 02:07:49 GMT"
+      "etag": "\"0254ce14af8de18e6708e9e13e096d23\"",
+      "last_modified": "Sat, 26 Dec 2026 04:29:04 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"1d5a9391026a4a6d6c1303244ef75f2a\"",
@@ -6581,14 +6601,14 @@
       "etag": "W/\"e6ae17ae2f2e10c767576d5b318e8f03\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2f3be0-a96\"",
-      "last_modified": "Sat, 26 Dec 2026 04:00:32 GMT"
+      "etag": "W/\"6b2f42e8-a98\"",
+      "last_modified": "Sat, 26 Dec 2026 04:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 03:58:57 GMT"
+      "last_modified": "Sat, 26 Dec 2026 04:28:13 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"1d3e377643e87506d47a2bc78730d6d7\"",
@@ -6599,5 +6619,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T04:01:21.488057+00:00"
+  "updated_utc": "2026-12-26T04:30:59.976124+00:00"
 }
