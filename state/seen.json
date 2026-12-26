@@ -1,5 +1,6 @@
 {
   "seen": {
+    "582d2953a2f2242eb913": "2026-12-26T07:30:00+00:00",
     "8b22c6c9399331057452": "2026-12-26T07:15:00+00:00",
     "95aeb550f2a8b46b9b19": "2026-12-26T07:01:00+00:00",
     "8e76065a0b9be947c793": "2026-12-26T04:29:18.783000+00:00",
@@ -5773,15 +5774,6 @@
     },
     {
       "tokens": [
-        "acquires",
-        "corporation",
-        "pux"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-24T08:00:40+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "can",
         "cheat",
@@ -6063,9 +6055,36 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-26T07:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "code",
+        "control",
+        "head",
+        "on",
+        "promo",
+        "start",
+        "tarkov",
+        "untar",
+        "update"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-26T07:30:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "582d2953a2f2242eb913",
+      "title": "Get a Head Start on Tarkov’s UNTAR Control Update With Our Promo Code",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/head-start-tarkov-season-2-our-promo-code/",
+      "summary": "We've got an exclusive promo code you can use in Escape from Tarkov to get a boost on the game's second season!",
+      "published_utc": "2026-12-26T07:30:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "8b22c6c9399331057452",
       "title": "Escape from Tarkov: Arena’s Huge 0.7 Update Adds Two New Locations",
@@ -6552,28 +6571,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 07:28:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 08:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1fcb07883049df3ef302ddba12df192c\"",
       "last_modified": "Sat, 26 Dec 2026 05:01:25 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"af53e2de5e226f32a9f70b66e7729a17\"",
-      "last_modified": "Sat, 26 Dec 2026 07:15:00 GMT"
+      "etag": "W/\"0c3da59038be692cbd6ac2bca66de414\"",
+      "last_modified": "Sat, 26 Dec 2026 07:30:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"e6ae17ae2f2e10c767576d5b318e8f03\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b2f6d18-a98\"",
-      "last_modified": "Sat, 26 Dec 2026 07:30:32 GMT"
+      "etag": "W/\"6b2f7420-a97\"",
+      "last_modified": "Sat, 26 Dec 2026 08:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 07:30:42 GMT"
+      "last_modified": "Sat, 26 Dec 2026 07:58:31 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"1d3e377643e87506d47a2bc78730d6d7\"",
@@ -6584,5 +6603,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-25T20:17:07.550016+00:00",
-  "updated_utc": "2026-12-26T07:31:00.109476+00:00"
+  "updated_utc": "2026-12-26T08:01:17.793892+00:00"
 }
