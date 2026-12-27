@@ -1,5 +1,6 @@
 {
   "seen": {
+    "95715feb4c676b16ee44": "2026-12-27T10:30:40+00:00",
     "9e1663c2cbbb50867697": "2026-12-27T10:00:00+00:00",
     "9c43a614853d1fb1b1cd": "2026-12-27T09:30:01+00:00",
     "155a0fc9cf46a4adb032": "2026-12-27T08:25:54+00:00",
@@ -4616,37 +4617,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "1989",
-        "boy",
-        "cartridge",
-        "handheld",
-        "mp3",
-        "music",
-        "player",
-        "turns"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-25T10:44:21+00:00"
-    },
-    {
-      "tokens": [
-        "card",
-        "chaotix",
-        "christmas",
-        "clamour",
-        "holiday",
-        "key",
-        "knuckles",
-        "letters",
-        "life",
-        "mailbox",
-        "oomph"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-25T11:00:00+00:00"
-    },
-    {
-      "tokens": [
         "01",
         "3",
         "arc",
@@ -5938,9 +5908,37 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-27T10:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "31",
+        "5",
+        "5k",
+        "h2",
+        "in",
+        "inch",
+        "oled",
+        "panel",
+        "qd",
+        "samsung"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-27T10:30:40+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "95715feb4c676b16ee44",
+      "title": "Samsung announces 31.5-inch 5K QD-OLED panel, launching in H2 2027",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/samsung-announces-31-5-inch-5k-qd-oled-panel-launching-in-h2-2027",
+      "summary": "Samsung Display announces 31.5-inch 5K QD-OLED panel, launching in H2 2027 Samsung Display brings 5K resolution to 32-inch OLED monitors. Samsung Display has confirmed that it will showcase a 31.5-inch...\nKeep on reading: Samsung announces 31.5-inch 5K QD-OLED panel, launching in H2 2027",
+      "published_utc": "2026-12-27T10:30:40+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "9e1663c2cbbb50867697",
       "title": "Poll: Which Nintendo 2026 Box Art Is The Best?",
@@ -6536,54 +6534,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "8dc3de1930a3db794e1c",
-      "title": "Game of the Year: Jenny's Top 5 PS5 Games of 2026",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-jennys-top-5-ps5-games-of-2026",
-      "summary": "Resonating.\nOur individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of reviewer Jenny Jones .\n5. Final Fantasy Resonance\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-26T11:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "0dedf619463991914f42",
-      "title": "Unofficial PC Port of Pikmin 4 Available Now for Download",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/pc-ports/unofficial-pc-port-of-pikmin-4-available-now-for-download/",
-      "summary": "Pikmin 4 came out on the Nintendo Switch in 2023. And now, PC gamers can enjoy it without the need to use an emulator, as an unofficial PC port has been released. The PC port uses Vulkan to handle the game’s graphics and saves its shader cache between runs and updates. This should help reduce … Continue reading Unofficial PC Port of Pikmin 4 Available Now for Download →",
-      "published_utc": "2026-12-26T10:55:35+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "f7fc51d5fa37cf8da277",
-      "title": "Sony’s latest PlayStation 5 firmware has already been jailbroken",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/sonys-latest-playstation-5-firmware-has-already-been-jailbroken",
-      "summary": "PS5 jailbreak now supports all 14.xx firmware versions, including Sony's latest 14.42 update PS5 modders catch up with Sony's firmware updates PlayStation 5 modders have added public jailbreak support for...\nKeep on reading: Sony’s latest PlayStation 5 firmware has already been jailbroken",
-      "published_utc": "2026-12-26T10:52:39+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "b99834927cdd72ee42d8",
-      "title": "The Elder Scrolls III: Morrowind – OpenMW 0.52.0 Released",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/the-elder-scrolls-iii-morrowind-openmw-0-52-0-released/",
-      "summary": "The modding team behind OpenMW has released a new version of it. For those who may not know, OpenMW is a free and open-source game engine that can run the classic RPG Morrowind. So, let’s take a closer look at it. OpenMW 0.52.0 brings a range of welcome changes to The Elder Scrolls III: Morrowind. … Continue reading The Elder Scrolls III: Morrowind – OpenMW 0.52.0 Released →",
-      "published_utc": "2026-12-26T10:45:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6599,7 +6549,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 10:28:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 11:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
@@ -6613,14 +6563,14 @@
       "etag": "W/\"46569f1fe4facd8bf4bfac72e0871c65\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b30e8c8-a84\"",
-      "last_modified": "Sun, 27 Dec 2026 10:30:32 GMT"
+      "etag": "W/\"6b30efd0-a83\"",
+      "last_modified": "Sun, 27 Dec 2026 11:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 10:30:57 GMT"
+      "last_modified": "Sun, 27 Dec 2026 10:58:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6631,5 +6581,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T10:31:03.685514+00:00"
+  "updated_utc": "2026-12-27T11:01:12.116935+00:00"
 }
