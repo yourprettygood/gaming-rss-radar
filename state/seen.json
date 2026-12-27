@@ -6533,31 +6533,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "d89e3b96ab343c829f87",
-      "title": "Talking Point: What Are You Playing This Weekend? - Issue 664",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-664",
-      "summary": "Box clever.\nThat’s Christmas done and dusted now! It’s time to sit back and enjoy some good ol’ fashioned video games. Did you get anything new for the holidays?\nGraham Banas With great progress on Control Resonant , I have a huge backlog to dig into now. Maybe it's time to finally dust off 007 First Light ? My copy's been taunting me from my entertainment center for months.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-26T00:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "rockstar-trademarks-gta-vi-online-launcher-sixm",
-      "title": "Take-Two зарегистрировала торговую марку SixM: ждем официальный RP-лаунчер для GTA 6?",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/rockstar-trademarks-gta-vi-online-launcher-sixm/",
-      "summary": "Take-Two Interactive подала заявки на товарный знак «SixM» в Великобритании (21 декабря 2026 года) и США (23 декабря). Американская заявка описывает софт для модификации мультиплеера, хостинга серверов и обмена контентом вроде карт и транспорта. Название отсылает к FiveM от команды Cfx.re, купленной Rockstar в 2023 году, однако регистрация также совпала с DMCA-страйками против неофициальных мультиплеерных модов на ПК",
-      "published_utc": "2026-12-25T23:31:13.841825+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: RockstarINTEL"
     }
   ],
   "feed_cache": {
@@ -6573,7 +6548,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 23:30:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 23:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"f9fc4dfa6ba8712500a100debacfb1f3\"",
@@ -6587,14 +6562,14 @@
       "etag": "W/\"ff2c72b50ed39a74d397cfa9d99e9503\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b304e18-a84\"",
-      "last_modified": "Sat, 26 Dec 2026 23:30:32 GMT"
+      "etag": "W/\"6b305522-a84\"",
+      "last_modified": "Sun, 27 Dec 2026 00:00:34 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 23:25:50 GMT"
+      "last_modified": "Sat, 26 Dec 2026 23:58:57 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6605,5 +6580,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-26T23:30:52.887809+00:00"
+  "updated_utc": "2026-12-27T00:01:19.214804+00:00"
 }
