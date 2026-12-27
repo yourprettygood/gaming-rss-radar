@@ -1,5 +1,7 @@
 {
   "seen": {
+    "6c89bb6e7ccd7bfabcbe": "2026-12-27T18:00:00+00:00",
+    "9d0aea24c27677ec93d1": "2026-12-27T17:40:13+00:00",
     "8484467c16f80523cb39": "2026-12-27T16:50:27+00:00",
     "2e700a962dbc3986bb6a": "2026-12-27T16:46:23+00:00",
     "bbb9b4a96e613b4f9f51": "2026-12-27T16:38:56.698000+00:00",
@@ -4497,9 +4499,7 @@
     "90bbd5a26bcc8a632400": "2023-08-24T13:58:07+00:00",
     "aa120759e6485e482f50": "2023-08-22T14:01:09+00:00",
     "a097d29100a101b0c2c1": "2023-08-19T01:49:37+00:00",
-    "1ce585fe15938e390a8a": "2023-08-03T14:59:38+00:00",
-    "52abf32bef3fc027663b": "2023-07-27T16:00:03+00:00",
-    "db9a5e4f1ee0374186a9": "2023-07-20T14:00:38+00:00"
+    "1ce585fe15938e390a8a": "2023-08-03T14:59:38+00:00"
   },
   "recent_alerts": [
     {
@@ -4653,6 +4653,14 @@
       "sent_utc": "2026-12-27T17:01:19.492860+00:00",
       "url": "https://videocardz.com/newz/geforce-gtx-1080-ti-runs-doom-the-dark-ages-at-64-fps-despite-not-meeting-minimum-requirements",
       "tier": "RED"
+    },
+    {
+      "topic": "droiddeck-090-apple-silicon-steam-android",
+      "summary": "DroidDeck 0.9.0 brings Apple Silicon Steam games to Android",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-27T18:01:42.966021+00:00",
+      "url": "https://videocardz.com/newz/droiddeck-0-9-0-brings-apple-silicon-steam-games-to-android-without-x86-emulation",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -6099,9 +6107,60 @@
       ],
       "source": "YouTube: The Game Awards",
       "first_seen_utc": "2026-12-27T16:50:27+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "9",
+        "android",
+        "apple",
+        "brings",
+        "droiddeck",
+        "emulation",
+        "silicon",
+        "to",
+        "without",
+        "x86"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-27T17:40:13+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "best",
+        "forgotten",
+        "of"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-27T18:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "droiddeck-090-apple-silicon-steam-android",
+      "title": "Эмулятор DroidDeck запустил Mac-версии игр из Steam на Android без эмуляции x86",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/droiddeck-0-9-0-brings-apple-silicon-steam-games-to-android-without-x86-emulation",
+      "summary": "Вышло обновление DroidDeck 0.9.0, добавившее поддержку Apple Silicon версий игр из Steam благодаря инструменту Machlator, который транслирует Metal в Vulkan. В тестах на Retroid Pocket Duo при разрешении 720p версия Hollow Knight для macOS показала 59.4 FPS против 46 FPS у Windows-версии (прирост 29%, а 1% low вырос с 18.4 до 47.4). Также обновление улучшило энергопотребление и добавило поддержку двухэкранных компань",
+      "published_utc": "2026-12-27T18:01:42.966021+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "6c89bb6e7ccd7bfabcbe",
+      "title": "10 Best Forgotten Games of 2026",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/forgotten-games-2026/",
+      "summary": "It's impossible to keep up with everything that comes out in a year. Here are ten video games from 2026 that got lost in the shuffle.",
+      "published_utc": "2026-12-27T18:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "gtx-1080-ti-doom-the-dark-ages-mod",
       "title": "GTX 1080 Ti «оживила» DOOM: The Dark Ages: 64 FPS без поддержки RTX",
@@ -6850,30 +6909,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "93ebe173dd0f52c2ddf3",
-      "title": "All Games Added to Nintendo Switch Online in 2026",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/all-games-added-to-nintendo-switch-online-in-2026/",
-      "summary": "A comprehensive list of all the games added to the Nintendo Switch Online game library in 2026 for subscription members.",
-      "published_utc": "2026-12-26T18:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "0faedb8e1822fc8f7091",
-      "title": "Feature: Four Swords, Four Nights, For Glory - Finally Tackling Nintendo's Wildest Zelda Adventure As Intended",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
-      "summary": "The Adventure of Link cables.\nAbout this time last year, the Nintendo Life team unleashed their 2026 predictions into the world, and under ‘Switch Online Additions’ Gavin offered up the following:\n“I can see Zelda: Four Swords Adventure coming to a Switch 2 near you…”\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-26T18:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6889,28 +6924,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 17:28:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 17:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"a6ebe923d3df74e0751afbc29819c23e\"",
       "last_modified": "Sun, 27 Dec 2026 16:39:47 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"6acf7e51048f85f38abe972b377360ff\"",
-      "last_modified": "Sun, 27 Dec 2026 16:00:00 GMT"
+      "etag": "W/\"5b7907caa845079e95bc82d77e7071ac\"",
+      "last_modified": "Sun, 27 Dec 2026 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b314b38-ab0\"",
-      "last_modified": "Sun, 27 Dec 2026 17:30:32 GMT"
+      "etag": "W/\"6b315240-aae\"",
+      "last_modified": "Sun, 27 Dec 2026 18:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 17:30:52 GMT"
+      "last_modified": "Sun, 27 Dec 2026 18:00:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6921,5 +6956,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T17:30:55.499060+00:00"
+  "updated_utc": "2026-12-27T18:01:43.583470+00:00"
 }
