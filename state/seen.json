@@ -1,5 +1,6 @@
 {
   "seen": {
+    "813ee67c0c16c5ddd0b8": "2026-12-27T07:00:00+00:00",
     "f3499aa54e9d1680f409": "2026-12-27T06:00:00+00:00",
     "b634ffada794a71866f6": "2026-12-27T03:00:00+00:00",
     "b70192b703ad68048dda": "2026-12-27T02:00:06+00:00",
@@ -4465,14 +4466,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-pc-port-tequila-v060-release",
-      "summary": "GTA 6 PC Port Tequila V0.6.0 released with improvements",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-24T07:31:01.757585+00:00",
-      "url": "https://www.dsogaming.com/news/gta-6-pc-port-tequila-v0-6-0-released-with-improved-ray-tracing-fewer-stutters-and-better-performance/",
-      "tier": "RED"
-    },
-    {
       "topic": "crimson-desert-switch-2-pearl-abyss-mmo",
       "summary": "Pearl Abyss announces new Desert MMO, Crimson Desert Switch 2 port, and DLC",
       "source": "Eurogamer",
@@ -4634,21 +4627,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "0",
-        "3",
-        "7",
-        "fantasy",
-        "final",
-        "injector",
-        "preview",
-        "rebirth",
-        "shader"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-25T07:30:40+00:00"
-    },
     {
       "tokens": [
         "christmas",
@@ -5965,9 +5943,36 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-27T06:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "accessory",
+        "in",
+        "marvel",
+        "pack",
+        "rivals",
+        "spotted",
+        "stores",
+        "supposedly"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-27T07:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "813ee67c0c16c5ddd0b8",
+      "title": "Marvel Rivals Switch 2 Accessory Pack Supposedly Spotted In Stores",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
+      "summary": "We're ready for the game now.\nThe free-to-play multiplayer title Marvel Rivals has apparently been in the works for the Switch 2 for some time now, but there's been no official updates since earlier this year.\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-27T07:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "zelda-producer-switch-2-untapped-potential",
       "title": "Эйдзи Аонума заявил об огромном нераскрытом потенциале Switch 2",
@@ -6598,30 +6603,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "582d2953a2f2242eb913",
-      "title": "Get a Head Start on Tarkov’s UNTAR Control Update With Our Promo Code",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/head-start-tarkov-season-2-our-promo-code/",
-      "summary": "We've got an exclusive promo code you can use in Escape from Tarkov to get a boost on the game's second season!",
-      "published_utc": "2026-12-26T07:30:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "8b22c6c9399331057452",
-      "title": "Escape from Tarkov: Arena’s Huge 0.7 Update Adds Two New Locations",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/escape-from-tarkov-arenas-huge-0-7-update-adds-two-new-locations/",
-      "summary": "Battlestate Games has introduced the 0.7 patch to Escape from Tarkov: Arena, the session-based multiplayer spin-off of the core extraction product that continues to evolve. This supersized update ushers in a new year for the shooter, introducing two new locations, a lighting overhaul, and a bunch of new tasks and unlocks to secure. This update […]",
-      "published_utc": "2026-12-26T07:15:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6637,7 +6618,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 07:00:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 07:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
@@ -6651,14 +6632,14 @@
       "etag": "W/\"46569f1fe4facd8bf4bfac72e0871c65\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b30b790-a83\"",
-      "last_modified": "Sun, 27 Dec 2026 07:00:32 GMT"
+      "etag": "W/\"6b30be98-a84\"",
+      "last_modified": "Sun, 27 Dec 2026 07:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 06:56:14 GMT"
+      "last_modified": "Sun, 27 Dec 2026 07:29:59 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6669,5 +6650,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T07:01:00.674307+00:00"
+  "updated_utc": "2026-12-27T07:31:06.115327+00:00"
 }
