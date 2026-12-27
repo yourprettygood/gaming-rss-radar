@@ -1,5 +1,7 @@
 {
   "seen": {
+    "42c993518390e4ddacbb": "2026-12-27T20:00:00+00:00",
+    "6ea3ebf9a1622b02b426": "2026-12-27T20:00:00+00:00",
     "e3e97c9442fe0ccd90ca": "2026-12-27T18:44:18+00:00",
     "6c89bb6e7ccd7bfabcbe": "2026-12-27T18:00:00+00:00",
     "9d0aea24c27677ec93d1": "2026-12-27T17:40:13+00:00",
@@ -4497,9 +4499,7 @@
     "25fa8a5116e9c398e094": "2023-09-12T17:12:23+00:00",
     "ea425ea6b765318e4acd": "2023-09-02T16:00:09+00:00",
     "7a8b62146c42900f9077": "2023-08-31T23:23:52+00:00",
-    "90bbd5a26bcc8a632400": "2023-08-24T13:58:07+00:00",
-    "aa120759e6485e482f50": "2023-08-22T14:01:09+00:00",
-    "a097d29100a101b0c2c1": "2023-08-19T01:49:37+00:00"
+    "90bbd5a26bcc8a632400": "2023-08-24T13:58:07+00:00"
   },
   "recent_alerts": [
     {
@@ -6091,9 +6091,36 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-27T18:44:18+00:00"
+    },
+    {
+      "tokens": [
+        "do",
+        "helix",
+        "in",
+        "need",
+        "or",
+        "project",
+        "ps6",
+        "really",
+        "we"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-27T20:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "6ea3ebf9a1622b02b426",
+      "title": "Do We Really Need PS6 or XBOX Project Helix in 2027?",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/do-we-really-need-ps6-or-xbox-project-helix-in-2027/",
+      "summary": "Sony and Microsoft are planning next-gen hardware, but between rising component costs and long dev cycles, 2027 is too early",
+      "published_utc": "2026-12-27T20:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "nintendo-switch-2-unofficial-steam-client-windows-games",
       "title": "Для взломанной Nintendo Switch 2 выпустили неофициальный клиент Steam",
@@ -6818,28 +6845,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 19:58:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 20:10:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"a6ebe923d3df74e0751afbc29819c23e\"",
       "last_modified": "Sun, 27 Dec 2026 16:39:47 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"5b7907caa845079e95bc82d77e7071ac\"",
-      "last_modified": "Sun, 27 Dec 2026 18:00:00 GMT"
+      "etag": "W/\"0c6e8df30b0ae691f11dfb99e02c48e6\"",
+      "last_modified": "Sun, 27 Dec 2026 20:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b316e60-aad\"",
-      "last_modified": "Sun, 27 Dec 2026 20:00:32 GMT"
+      "etag": "W/\"6b3170b8-aaf\"",
+      "last_modified": "Sun, 27 Dec 2026 20:10:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 20:00:34 GMT"
+      "last_modified": "Sun, 27 Dec 2026 20:14:01 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6850,5 +6877,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T20:01:04.037184+00:00"
+  "updated_utc": "2026-12-27T20:14:43.132196+00:00"
 }
