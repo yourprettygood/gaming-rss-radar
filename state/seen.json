@@ -1,5 +1,6 @@
 {
   "seen": {
+    "b70192b703ad68048dda": "2026-12-27T02:00:06+00:00",
     "e3bed94bbc32597d8880": "2026-12-27T01:42:09+00:00",
     "acf644a092fc3d878e54": "2026-12-27T01:00:00+00:00",
     "75a9be578335d94029f7": "2026-12-27T00:00:00+00:00",
@@ -5917,9 +5918,35 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-27T01:42:09+00:00"
+    },
+    {
+      "tokens": [
+        "3d",
+        "mod",
+        "path",
+        "rain",
+        "ray",
+        "stalker",
+        "traced",
+        "tracing"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-27T02:00:06+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "b70192b703ad68048dda",
+      "title": "STALKER Will Get a New Path Tracing Mod With 3D Ray-Traced Rain",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/videotrailer-news/stalker-will-get-a-new-path-tracing-mod-with-ray-traced-3d-rain/",
+      "summary": "Earlier this month, we informed you about a Path Tracing Mod for the first STALKER. And, from the looks of it, a new competitor has risen. This new Path Tracing Mod will also bring 3D ray-traced rain to the game, and here is a video showcase for it. This fan remaster of the first STALKER … Continue reading STALKER Will Get a New Path Tracing Mod With 3D Ray-Traced Rain →",
+      "published_utc": "2026-12-27T02:00:06+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "e3bed94bbc32597d8880",
       "title": "Final Fantasy X Has Been Remastered on PC With HD Assets",
@@ -6565,22 +6592,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "765266d783e5adc716a5",
-      "title": "Granblue Fantasy Fes 2026 Day 1 is underway. Full schedule and live stream here: www.gematsu.com/event/granbl...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5jz77grfk2p",
-      "summary": "Granblue Fantasy Fes 2026 Day 1 is underway. Full schedule and live stream here: www.gematsu.com/event/granbl...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-26T01:59:26.908000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 1,
-        "reposts": 0,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -6596,7 +6607,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 01:50:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 01:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"f9fc4dfa6ba8712500a100debacfb1f3\"",
@@ -6607,17 +6618,17 @@
       "last_modified": "Sat, 26 Dec 2026 20:32:44 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"d37cb1fdc72253360c9f97ca14bc8662\""
+      "etag": "W/\"aeae6718987f26aa2242fcccbf4bdd90\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b306ee8-a84\"",
-      "last_modified": "Sun, 27 Dec 2026 01:50:32 GMT"
+      "etag": "W/\"6b307141-a83\"",
+      "last_modified": "Sun, 27 Dec 2026 02:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 01:54:09 GMT"
+      "last_modified": "Sun, 27 Dec 2026 01:56:56 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6628,5 +6639,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T01:54:44.743766+00:00"
+  "updated_utc": "2026-12-27T02:01:11.591625+00:00"
 }
