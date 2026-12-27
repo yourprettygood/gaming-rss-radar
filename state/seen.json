@@ -1,5 +1,6 @@
 {
   "seen": {
+    "acf644a092fc3d878e54": "2026-12-27T01:00:00+00:00",
     "75a9be578335d94029f7": "2026-12-27T00:00:00+00:00",
     "c390aaaab0080b09a161": "2026-12-26T20:31:18+00:00",
     "a3494fba6c79d43501cc": "2026-12-26T20:29:48+00:00",
@@ -5890,9 +5891,34 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-27T00:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "fortnite",
+        "journeys",
+        "lord",
+        "next",
+        "of",
+        "rings",
+        "update"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-27T01:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "acf644a092fc3d878e54",
+      "title": "The Lord Of The Rings Journeys Into Fortnite's Next Update",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+      "summary": "One crossover to rule them all.\nFollowing the release of the first trailer for The Lord of The Rings: The Hunt for Gollum recently, Epic's popular free-to-play battle royale Fortnite has now announced a new crossover.\nIt will see Gandalf and other heroes from Middle-earth join the Fortnite Shop. Gollum also features, and players are tasked with taking down Sauron. You can get the first-look at this new crossover in t",
+      "published_utc": "2026-12-27T01:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "75a9be578335d94029f7",
       "title": "Nintendo Music Celebrates The Holiday Season With A Wii U Soundtrack",
@@ -6530,34 +6556,6 @@
         "reposts": 0,
         "replies": 0
       }
-    },
-    {
-      "id": "ccccfefde487b194d6e7",
-      "title": "Japanese game creators discuss 2027 ambitions www.gematsu.com/2026/12/japa...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5jxh2nff226",
-      "summary": "Japanese game creators discuss 2027 ambitions www.gematsu.com/2026/12/japa...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-26T01:28:02.843000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "6c3650a2d2b028dfb17d",
-      "title": "Japanese game creators discuss 2027 ambitions",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions",
-      "summary": "Famitsu has published the 2027 edition of its annual end-of-year interviews with Japanese game creators.\nSource",
-      "published_utc": "2026-12-26T01:27:49+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6573,7 +6571,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 01:00:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 01:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"f9fc4dfa6ba8712500a100debacfb1f3\"",
@@ -6587,14 +6585,14 @@
       "etag": "W/\"ff2c72b50ed39a74d397cfa9d99e9503\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b306330-a83\"",
-      "last_modified": "Sun, 27 Dec 2026 01:00:32 GMT"
+      "etag": "W/\"6b306a38-a84\"",
+      "last_modified": "Sun, 27 Dec 2026 01:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 00:56:35 GMT"
+      "last_modified": "Sun, 27 Dec 2026 01:26:41 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6605,5 +6603,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T01:01:29.424679+00:00"
+  "updated_utc": "2026-12-27T01:30:57.355453+00:00"
 }
