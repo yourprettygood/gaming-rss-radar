@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e3e97c9442fe0ccd90ca": "2026-12-27T18:44:18+00:00",
     "6c89bb6e7ccd7bfabcbe": "2026-12-27T18:00:00+00:00",
     "9d0aea24c27677ec93d1": "2026-12-27T17:40:13+00:00",
     "8484467c16f80523cb39": "2026-12-27T16:50:27+00:00",
@@ -4498,8 +4499,7 @@
     "7a8b62146c42900f9077": "2023-08-31T23:23:52+00:00",
     "90bbd5a26bcc8a632400": "2023-08-24T13:58:07+00:00",
     "aa120759e6485e482f50": "2023-08-22T14:01:09+00:00",
-    "a097d29100a101b0c2c1": "2023-08-19T01:49:37+00:00",
-    "1ce585fe15938e390a8a": "2023-08-03T14:59:38+00:00"
+    "a097d29100a101b0c2c1": "2023-08-19T01:49:37+00:00"
   },
   "recent_alerts": [
     {
@@ -4661,6 +4661,14 @@
       "sent_utc": "2026-12-27T18:01:42.966021+00:00",
       "url": "https://videocardz.com/newz/droiddeck-0-9-0-brings-apple-silicon-steam-games-to-android-without-x86-emulation",
       "tier": "HOT"
+    },
+    {
+      "topic": "nintendo-switch-2-unofficial-steam-client-windows-games",
+      "summary": "Unofficial Steam client brings Windows games to Nintendo Switch 2",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-27T19:31:03.051270+00:00",
+      "url": "https://videocardz.com/newz/nintendo-switch-2-gets-unofficial-steam-client-capable-of-running-windows-games-locally",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4672,17 +4680,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "blade",
-        "dsogaming",
-        "phantom",
-        "review",
-        "zero"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-25T19:03:31+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -6104,9 +6101,36 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-27T18:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "capable",
+        "client",
+        "locally",
+        "of",
+        "running",
+        "unofficial",
+        "windows"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-27T18:44:18+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "nintendo-switch-2-unofficial-steam-client-windows-games",
+      "title": "Для взломанной Nintendo Switch 2 выпустили неофициальный клиент Steam",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/nintendo-switch-2-gets-unofficial-steam-client-capable-of-running-windows-games-locally",
+      "summary": "Разработчик Маркус Андре представил Steamgrator — неофициальный клиент Steam для взломанных консолей Nintendo Switch 2. Утилита использует модифицированную версию Wine для локального запуска Windows-игр. Dark Souls III выдает 30 FPS, однако проекты с высокими требованиями к CPU столкнутся с ограничениями.",
+      "published_utc": "2026-12-27T19:31:03.051270+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (VideoCardz, Korben)"
+    },
     {
       "id": "droiddeck-090-apple-silicon-steam-android",
       "title": "Эмулятор DroidDeck запустил Mac-версии игр из Steam на Android без эмуляции x86",
@@ -6866,7 +6890,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 18:58:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 19:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"a6ebe923d3df74e0751afbc29819c23e\"",
@@ -6880,14 +6904,14 @@
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b316050-aaf\"",
-      "last_modified": "Sun, 27 Dec 2026 19:00:32 GMT"
+      "etag": "W/\"6b316758-ab0\"",
+      "last_modified": "Sun, 27 Dec 2026 19:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 19:01:16 GMT"
+      "last_modified": "Sun, 27 Dec 2026 19:30:50 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6898,5 +6922,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T19:01:20.075945+00:00"
+  "updated_utc": "2026-12-27T19:31:10.815089+00:00"
 }
