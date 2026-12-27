@@ -1,5 +1,6 @@
 {
   "seen": {
+    "3bf9dc76f50fa19619a8": "2026-12-27T13:39:28+00:00",
     "0fd6dafcd9e9ede3c041": "2026-12-27T13:22:51+00:00",
     "8238ad52bf50a316a9c2": "2026-12-27T13:00:00+00:00",
     "eaa5c814df315dca0eff": "2026-12-27T12:35:22+00:00",
@@ -4645,24 +4646,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "3",
-        "be",
-        "dlcs",
-        "impressive",
-        "in",
-        "looks",
-        "memory",
-        "most",
-        "of",
-        "one",
-        "past",
-        "recent"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-25T14:00:07+00:00"
-    },
-    {
-      "tokens": [
         "14",
         "999",
         "asus",
@@ -4804,17 +4787,6 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-25T19:03:31+00:00"
-    },
-    {
-      "tokens": [
-        "best",
-        "indie",
-        "insider",
-        "of",
-        "year"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-25T14:00:00+00:00"
     },
     {
       "tokens": [
@@ -5978,9 +5950,36 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-27T13:22:51+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "claims",
+        "dataminer",
+        "effect",
+        "fixed",
+        "gta",
+        "secretly",
+        "update",
+        "vignette"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-27T13:39:28+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "3bf9dc76f50fa19619a8",
+      "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/",
+      "summary": "Grand Theft Auto 6's next update might enable a hidden setting that players will be very grateful for, according to a dataminer.",
+      "published_utc": "2026-12-27T13:39:28+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "asus-removes-next-gen-gpus-ces-2027-announcement",
       "title": "ASUS скорректировала анонс к CES 2027 и убрала упоминание видеокарт нового поколения",
@@ -6695,55 +6694,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ps5-windows-11-rtx-4060-geekbench-7",
-      "title": "Взломанная PS5 с Windows 11 догнала RTX 4060 в Geekbench 7",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/playstation-5-hardware-running-windows-11-matches-geforce-rtx-4060-in-geekbench-7-vulkan-test",
-      "summary": "Проект PSWloader версии 1.4 позволил запустить Windows 11 на взломанных PS5 и PS5 Pro. В тесте Geekbench 7 Vulkan стандартное железо PS5 набрало 101 048 баллов, показав производительность на уровне десктопной видеокарты GeForce RTX 4060.",
-      "published_utc": "2026-12-26T14:01:13.244868+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (VideoCardz)"
-    },
-    {
-      "id": "24dcfd3ea3fa56db0f55",
-      "title": "After years of delays, will Playground’s Fable deliver the same magic as Lionhead’s classics?",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/fable-2027/",
-      "summary": "2027 Preview: After numerous delays Fable is finally, definitely, probably coming in February…\nSource",
-      "published_utc": "2026-12-26T14:00:32+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "912dfd800edaba7f8ffd",
-      "title": "These 3+ PS5 Games Will Be Delisted or Disabled in January & February 2027",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027",
-      "summary": "We hardly knew ye.\nAs Sony’s deadline for physical games gets agonisingly close, these articles about delisted games are only going to grow in importance.\nI’ve made it my mission to collate every upcoming PS5 game removal, server delisting, and more for some time now.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-26T14:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "e2136f77ac07e7c4cdfd",
-      "title": "All Escape from Tarkov Codes—Active Reward Codes and Free Items",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/all-escape-from-tarkov-codes-rewards/",
-      "summary": "If you're hunting for more Escape from Tarkov codes for free items, you'll want to check out this guide, it has all the codes you need.",
-      "published_utc": "2026-12-26T13:44:06+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6759,28 +6709,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 13:30:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 14:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
       "last_modified": "Sat, 26 Dec 2026 20:40:42 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"10e4f4d73f8ea00337a5c39addd493a1\"",
-      "last_modified": "Sun, 27 Dec 2026 12:10:07 GMT"
+      "etag": "W/\"49e10b691f14e746329541e35c2d7a5b\"",
+      "last_modified": "Sun, 27 Dec 2026 13:53:38 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3112f8-a84\"",
-      "last_modified": "Sun, 27 Dec 2026 13:30:32 GMT"
+      "etag": "W/\"6b311a00-a81\"",
+      "last_modified": "Sun, 27 Dec 2026 14:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 13:28:56 GMT"
+      "last_modified": "Sun, 27 Dec 2026 13:59:10 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6791,5 +6741,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T13:31:43.123109+00:00"
+  "updated_utc": "2026-12-27T14:01:18.634854+00:00"
 }
