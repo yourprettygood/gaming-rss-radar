@@ -1,5 +1,6 @@
 {
   "seen": {
+    "f3499aa54e9d1680f409": "2026-12-27T06:00:00+00:00",
     "b634ffada794a71866f6": "2026-12-27T03:00:00+00:00",
     "b70192b703ad68048dda": "2026-12-27T02:00:06+00:00",
     "61f9b9854a8b451492a6": "2026-12-27T02:00:00+00:00",
@@ -4614,6 +4615,14 @@
       "sent_utc": "2026-12-26T15:31:15.436289+00:00",
       "url": "https://videocardz.com/newz/playstation-portal-reportedly-runs-steam-link-on-latest-jailbroken-firmware",
       "tier": "HOT"
+    },
+    {
+      "topic": "zelda-producer-switch-2-untapped-potential",
+      "summary": "Zelda producer says Switch 2 has untapped potential",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-27T06:31:11.044551+00:00",
+      "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -5953,9 +5962,38 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-27T03:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "aonuma",
+        "eiji",
+        "lot",
+        "of",
+        "potential",
+        "producer",
+        "still",
+        "untapped",
+        "zelda"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-27T06:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "zelda-producer-switch-2-untapped-potential",
+      "title": "Эйдзи Аонума заявил об огромном нераскрытом потенциале Switch 2",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
+      "summary": "Продюсер серии Zelda Эйдзи Аонума в интервью газете Le Figaro заявил, что гибридная система Switch 2 «до сих пор имеет большой нераскрытый потенциал». Это прозвучало даже после разработки ремейка The Legend of Zelda: Ocarina of Time. Команда уже думает над тем, как сильнее задействовать возможности консоли в будущих играх.",
+      "published_utc": "2026-12-27T06:31:11.044551+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Verified via Nintendo Life and Le Figaro interview translation"
+    },
     {
       "id": "b634ffada794a71866f6",
       "title": "PSA: Sonic's First Live-Action Movie Is Apparently Leaving Paramount+ (US)",
@@ -6624,7 +6662,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 05:58:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 06:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
@@ -6638,14 +6676,14 @@
       "etag": "W/\"46569f1fe4facd8bf4bfac72e0871c65\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b30a981-a84\"",
-      "last_modified": "Sun, 27 Dec 2026 06:00:33 GMT"
+      "etag": "W/\"6b30b088-a84\"",
+      "last_modified": "Sun, 27 Dec 2026 06:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 05:58:38 GMT"
+      "last_modified": "Sun, 27 Dec 2026 06:30:28 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6656,5 +6694,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T06:01:07.657000+00:00"
+  "updated_utc": "2026-12-27T06:31:11.575100+00:00"
 }
