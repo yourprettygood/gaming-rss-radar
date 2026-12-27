@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e3bed94bbc32597d8880": "2026-12-27T01:42:09+00:00",
     "acf644a092fc3d878e54": "2026-12-27T01:00:00+00:00",
     "75a9be578335d94029f7": "2026-12-27T00:00:00+00:00",
     "c390aaaab0080b09a161": "2026-12-26T20:31:18+00:00",
@@ -5904,9 +5905,33 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-27T01:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "assets",
+        "fantasy",
+        "final",
+        "hd",
+        "on",
+        "remastered"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-27T01:42:09+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "e3bed94bbc32597d8880",
+      "title": "Final Fantasy X Has Been Remastered on PC With HD Assets",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/pc-ports/final-fantasy-x-has-been-remastered-on-pc-with-hd-assets/",
+      "summary": "Final Fantasy fans, here is something special for you today. An unofficial PC port of Final Fantasy X has just been released, featuring HD textures for the characters and the environments. So, if you are a big FF fan, you should definitely check it out. One of the key features of this PC port is … Continue reading Final Fantasy X Has Been Remastered on PC With HD Assets →",
+      "published_utc": "2026-12-27T01:42:09+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "acf644a092fc3d878e54",
       "title": "The Lord Of The Rings Journeys Into Fortnite's Next Update",
@@ -6571,7 +6596,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 01:30:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 01:50:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"f9fc4dfa6ba8712500a100debacfb1f3\"",
@@ -6582,17 +6607,17 @@
       "last_modified": "Sat, 26 Dec 2026 20:32:44 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"ff2c72b50ed39a74d397cfa9d99e9503\""
+      "etag": "W/\"d37cb1fdc72253360c9f97ca14bc8662\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b306a38-a84\"",
-      "last_modified": "Sun, 27 Dec 2026 01:30:32 GMT"
+      "etag": "W/\"6b306ee8-a84\"",
+      "last_modified": "Sun, 27 Dec 2026 01:50:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 01:26:41 GMT"
+      "last_modified": "Sun, 27 Dec 2026 01:54:09 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6603,5 +6628,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T01:30:57.355453+00:00"
+  "updated_utc": "2026-12-27T01:54:44.743766+00:00"
 }
