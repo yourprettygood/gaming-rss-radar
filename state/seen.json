@@ -4674,19 +4674,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "delayed",
-        "meet",
-        "ray",
-        "till",
-        "tracing",
-        "where",
-        "winds"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-25T18:53:22+00:00"
-    },
-    {
-      "tokens": [
         "blade",
         "dsogaming",
         "phantom",
@@ -6864,34 +6851,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "7c356dd498b89c365d82",
-      "title": "Entergram announces Even the Student Council Has Its Holes! game for consoles www.gematsu.com/2026/12/ente...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5lrnee4ek27",
-      "summary": "Entergram announces Even the Student Council Has Its Holes! game for consoles www.gematsu.com/2026/12/ente...\n[Bluesky engagement: 7 likes, 3 reposts, 0 replies]",
-      "published_utc": "2026-12-26T18:49:31.376000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 7,
-        "reposts": 3,
-        "replies": 0
-      }
-    },
-    {
-      "id": "0f24afcd89346e05b5a9",
-      "title": "MECHREVO teases next-gen gaming laptop with RGB taillights for CES 2027",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/mechrevo-teases-next-gen-gaming-laptop-with-rgb-taillights-for-ces-2027",
-      "summary": "MECHREVO gives its gaming laptop RGB taillights MECHREVO has shared a teaser for its upcoming gaming laptop ahead of CES 2027. The image shows a redesigned rear section with an...\nKeep on reading: MECHREVO teases next-gen gaming laptop with RGB taillights for CES 2027",
-      "published_utc": "2026-12-26T18:49:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6907,7 +6866,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 18:28:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 18:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"a6ebe923d3df74e0751afbc29819c23e\"",
@@ -6921,14 +6880,14 @@
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b315948-ab0\"",
-      "last_modified": "Sun, 27 Dec 2026 18:30:32 GMT"
+      "etag": "W/\"6b316050-aaf\"",
+      "last_modified": "Sun, 27 Dec 2026 19:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 18:30:52 GMT"
+      "last_modified": "Sun, 27 Dec 2026 19:01:16 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6939,5 +6898,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T18:30:57.060540+00:00"
+  "updated_utc": "2026-12-27T19:01:20.075945+00:00"
 }
