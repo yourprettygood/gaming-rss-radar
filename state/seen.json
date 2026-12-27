@@ -1,5 +1,6 @@
 {
   "seen": {
+    "9e1663c2cbbb50867697": "2026-12-27T10:00:00+00:00",
     "9c43a614853d1fb1b1cd": "2026-12-27T09:30:01+00:00",
     "155a0fc9cf46a4adb032": "2026-12-27T08:25:54+00:00",
     "813ee67c0c16c5ddd0b8": "2026-12-27T07:00:00+00:00",
@@ -4468,30 +4469,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "crimson-desert-switch-2-pearl-abyss-mmo",
-      "summary": "Pearl Abyss announces new Desert MMO, Crimson Desert Switch 2 port, and DLC",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-24T10:02:26.276861+00:00",
-      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-      "tier": "RED"
-    },
-    {
-      "topic": "nintendo-acquires-pux-corporation",
-      "summary": "Nintendo to acquire controlling 70% stake in image recognition firm PUX Corp",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-24T10:02:26.276861+00:00",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
-      "tier": "HOT"
-    },
-    {
-      "topic": "fortnite-ftc-settlement-vbucks-refunds",
-      "summary": "Fortnite players receive FTC settlement payouts following $520M Epic Games fine",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-24T10:02:26.276861+00:00",
-      "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
-      "tier": "HOT"
-    },
-    {
       "topic": "gta-6-sixm-multiplayer-beta-512-players",
       "summary": "Modders announce SixM multiplayer project with 512-player servers for GTA VI",
       "source": "VideoCardz",
@@ -4637,37 +4614,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "3",
-        "available",
-        "dark",
-        "download",
-        "is",
-        "mod",
-        "path",
-        "souls",
-        "tracing"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-25T10:21:52+00:00"
-    },
-    {
-      "tokens": [
-        "11",
-        "14",
-        "an",
-        "christmas",
-        "deals",
-        "easy",
-        "pro",
-        "score",
-        "upgrade",
-        "windows"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-25T10:28:10+00:00"
-    },
     {
       "tokens": [
         "1989",
@@ -5980,9 +5926,33 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-27T09:30:01+00:00"
+    },
+    {
+      "tokens": [
+        "art",
+        "best",
+        "box",
+        "is",
+        "poll",
+        "which"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-27T10:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "9e1663c2cbbb50867697",
+      "title": "Poll: Which Nintendo 2026 Box Art Is The Best?",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/poll-which-nintendo-2026-box-art-is-the-best",
+      "summary": "Year in review.\nWe have reached the final Box Art Brawl of 2026, and we have a special edition to finish.\nBefore we get to that, however, let's recap what happened last time . It was Mega Man 5 that went under the microscope, as we matched up three covers from the 1992 classic. The Japanese variant walked away with a clear win, snapping up 65% and leaving the European and North American covers with the remaining 19% ",
+      "published_utc": "2026-12-27T10:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ps4-homebrew-120hz-frame-generation-discord",
       "title": "Энтузиасты добавили на PS4 вывод 120 Гц, генерацию кадров и Discord",
@@ -6614,18 +6584,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "956aa54fdbbba887a9b3",
-      "title": "Fallout: Yesterday Version 0.7 Is Now Available for Download",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/fallout-yesterday-version-0-7-is-now-available-for-download/",
-      "summary": "Modder ‘hexer!’ has just released Version 0.7.0 for Fallout: Yesterday. For those who did not know, Fallout: Yesterday is a recreation of the canceled Fallout Van Buren game in the Fallout 2 engine. So, if you are a big Fallout fan, you should definitely check it out. Fallout: Yesterday Version 0.7.0 brings a huge range … Continue reading Fallout: Yesterday Version 0.7 Is Now Available for Download →",
-      "published_utc": "2026-12-26T10:29:40+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6641,7 +6599,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 09:58:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 10:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
@@ -6655,14 +6613,14 @@
       "etag": "W/\"46569f1fe4facd8bf4bfac72e0871c65\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b30e1c0-a83\"",
-      "last_modified": "Sun, 27 Dec 2026 10:00:32 GMT"
+      "etag": "W/\"6b30e8c8-a84\"",
+      "last_modified": "Sun, 27 Dec 2026 10:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 10:00:05 GMT"
+      "last_modified": "Sun, 27 Dec 2026 10:30:57 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6673,5 +6631,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T10:01:03.332570+00:00"
+  "updated_utc": "2026-12-27T10:31:03.685514+00:00"
 }
