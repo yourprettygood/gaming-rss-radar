@@ -4652,39 +4652,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "6",
-        "can",
-        "cheat",
-        "each",
-        "gta",
-        "in",
-        "jason",
-        "lucia",
-        "on",
-        "other"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-25T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "call",
-        "dinger",
-        "heavy",
-        "narrative",
-        "review",
-        "schro",
-        "thrillingly",
-        "told",
-        "weird",
-        "well"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-25T16:00:00+00:00"
-    },
-    {
-      "tokens": [
         "anbernic",
         "chips",
         "handhelds",
@@ -6690,54 +6657,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "8b4615fc6c541a4c6512",
-      "title": "Virtua Fighter Crossroads looks like the fighting game to watch in 2027",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
-      "summary": "2027 Preview: Virtua Fighter Crossroads is set to be the freshest fighting game in years…\nSource",
-      "published_utc": "2026-12-26T16:00:54+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "d9eb71eccb1066ada971",
-      "title": "Entergram announces Even the Student Council Has Its Holes! game for consoles",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/entergram-announces-even-the-student-council-has-its-holes-game-for-consoles",
-      "summary": "Entergram has announced a console game based on the anime series Even the Student Council …\nSource",
-      "published_utc": "2026-12-26T16:00:21+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "cc664d345629e6aba92d",
-      "title": "Year In Review: Licensed Video Games Ruled This Year",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/year-in-review-licensed-video-games-ruled-this-year/",
-      "summary": "Licensed video games were some of the most popular titles 2026 and the numbers prove it. Check out Insider Gaming's top 5 picks too.",
-      "published_utc": "2026-12-26T16:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "3167f11130a9c9d4d6ba",
-      "title": "Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible",
-      "summary": "S-Game debuts with an S rank.\nPhantom Blade Zero is the first game S-Game released in the West, so to go from unknown newcomer to Game of the Year contender within just one release is a highly commendable feat in itself.\nWhat makes the achievement even more impressive is it's blatantly obvious the team knew it had something special on its hands all this time.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-26T16:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6753,7 +6672,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 15:42:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 15:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
@@ -6767,14 +6686,14 @@
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b313170-a85\"",
-      "last_modified": "Sun, 27 Dec 2026 15:40:32 GMT"
+      "etag": "W/\"6b313620-a82\"",
+      "last_modified": "Sun, 27 Dec 2026 16:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 15:40:50 GMT"
+      "last_modified": "Sun, 27 Dec 2026 15:58:24 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6785,5 +6704,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T15:45:17.293365+00:00"
+  "updated_utc": "2026-12-27T16:01:08.875886+00:00"
 }
