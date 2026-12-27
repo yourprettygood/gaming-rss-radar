@@ -4636,19 +4636,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "available",
-        "demo",
-        "download",
-        "fallout",
-        "hd",
-        "playable",
-        "projekt"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-25T06:55:29+00:00"
-    },
-    {
-      "tokens": [
         "0",
         "3",
         "7",
@@ -6635,18 +6622,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "95aeb550f2a8b46b9b19",
-      "title": "Escape from Tarkov 1.4 Update—Full Patch Notes and New Features",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes/",
-      "summary": "Escape from Tarkov's UNTAR Control update is here and it looks superb. Get the full patch notes and all the information here.",
-      "published_utc": "2026-12-26T07:01:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6662,7 +6637,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 06:30:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 07:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
@@ -6676,14 +6651,14 @@
       "etag": "W/\"46569f1fe4facd8bf4bfac72e0871c65\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b30b088-a84\"",
-      "last_modified": "Sun, 27 Dec 2026 06:30:32 GMT"
+      "etag": "W/\"6b30b790-a83\"",
+      "last_modified": "Sun, 27 Dec 2026 07:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 06:30:28 GMT"
+      "last_modified": "Sun, 27 Dec 2026 06:56:14 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6694,5 +6669,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T06:31:11.575100+00:00"
+  "updated_utc": "2026-12-27T07:01:00.674307+00:00"
 }
