@@ -1,5 +1,6 @@
 {
   "seen": {
+    "9c43a614853d1fb1b1cd": "2026-12-27T09:30:01+00:00",
     "155a0fc9cf46a4adb032": "2026-12-27T08:25:54+00:00",
     "813ee67c0c16c5ddd0b8": "2026-12-27T07:00:00+00:00",
     "f3499aa54e9d1680f409": "2026-12-27T06:00:00+00:00",
@@ -4617,6 +4618,14 @@
       "sent_utc": "2026-12-27T06:31:11.044551+00:00",
       "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
       "tier": "HOT"
+    },
+    {
+      "topic": "ps4-homebrew-120hz-frame-generation-discord",
+      "summary": "PS4 homebrew adds 120Hz, frame generation, and Discord",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-27T09:31:06.310806+00:00",
+      "url": "https://videocardz.com/newz/playstation-4-gets-unofficial-120hz-output-4x-frame-generation-and-discord-voice-chat",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -5981,9 +5990,38 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-25T15:43:45.998000+00:00"
+    },
+    {
+      "tokens": [
+        "120hz",
+        "4",
+        "4x",
+        "chat",
+        "discord",
+        "frame",
+        "generation",
+        "output",
+        "unofficial",
+        "voice"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-27T09:30:01+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ps4-homebrew-120hz-frame-generation-discord",
+      "title": "Энтузиасты добавили на PS4 вывод 120 Гц, генерацию кадров и Discord",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/playstation-4-gets-unofficial-120hz-output-4x-frame-generation-and-discord-voice-chat",
+      "summary": "На взломанных консолях PS4 с прошивкой GoldHEN вышли два неофициальных проекта. Плагин VCFG 2.38-beta2 добавляет вывод 1080p при 120 Гц и генерацию кадров до 4X: например, Red Dead Redemption 2 выдает до 110 FPS при 3X-генерации с базы в 36 FPS, а Rocket League разгоняется с 60 до 120 FPS. Второй проект, Dcord PS4 1.0, приносит на консоль неофициальный клиент Discord с поддержкой чата, но создатели предупреждают о ри",
+      "published_utc": "2026-12-27T09:31:06.310806+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Все данные подтверждены публикацией VideoCardz и реддит-разработчиками u/Melnikovvv и u/TheGamerSReal"
+    },
     {
       "id": "155a0fc9cf46a4adb032",
       "title": "NYT Connections Hints Today (#1295)—Answers for Sunday, December 27",
@@ -6641,7 +6679,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 08:58:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 09:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
@@ -6655,14 +6693,14 @@
       "etag": "W/\"46569f1fe4facd8bf4bfac72e0871c65\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b30d3b0-a83\"",
-      "last_modified": "Sun, 27 Dec 2026 09:00:32 GMT"
+      "etag": "W/\"6b30dab8-a85\"",
+      "last_modified": "Sun, 27 Dec 2026 09:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 09:00:58 GMT"
+      "last_modified": "Sun, 27 Dec 2026 09:29:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6673,5 +6711,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T09:01:01.254100+00:00"
+  "updated_utc": "2026-12-27T09:31:06.667150+00:00"
 }
