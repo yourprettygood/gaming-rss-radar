@@ -1,5 +1,6 @@
 {
   "seen": {
+    "eaa5c814df315dca0eff": "2026-12-27T12:35:22+00:00",
     "ba49f1a9c00ea2d32a7f": "2026-12-27T12:07:43+00:00",
     "0a98125926a20bb40d37": "2026-12-27T12:07:41+00:00",
     "f80a1e2150effc3917e3": "2026-12-27T12:04:16+00:00",
@@ -4487,14 +4488,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gran-turismo-creator-ai-image-controversy",
-      "summary": "Gran Turismo creator Kaz Yamauchi under fire for AI image",
-      "source": "Push Square",
-      "sent_utc": "2026-12-24T13:01:35.512475+00:00",
-      "url": "https://www.pushsquare.com/news/2026/12/i-recreated-it-gran-turismo-creator-underfire-for-ai-slop-anniversary-post",
-      "tier": "HOT"
-    },
-    {
       "topic": "gta-6-unreleased-cut-vehicles-datamine",
       "summary": "Dataminers reveal massive list of unreleased GTA 6 vehicles",
       "source": "RockstarINTEL",
@@ -4621,6 +4614,14 @@
       "sent_utc": "2026-12-27T12:01:13.071975+00:00",
       "url": "https://www.dsogaming.com/videotrailer-news/someone-is-remaking-bungies-marathon-in-unreal-engine-5/",
       "tier": "HOT"
+    },
+    {
+      "topic": "geforce-rtx-5060-catches-fire-restarts",
+      "summary": "GeForce RTX 5060 reportedly catches fire twice during PC restart",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-27T13:01:57.296241+00:00",
+      "url": "https://videocardz.com/newz/geforce-rtx-5060-reportedly-catches-fire-twice-in-six-seconds-as-pc-restarts",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4632,38 +4633,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "amd",
-        "ces",
-        "flagship",
-        "gen",
-        "gmktec",
-        "mini",
-        "neo",
-        "next",
-        "pcs",
-        "teases",
-        "x6"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-25T12:46:24+00:00"
-    },
-    {
-      "tokens": [
-        "feature",
-        "impossible",
-        "jingle",
-        "off",
-        "pulled",
-        "remembering",
-        "santa",
-        "wii",
-        "year"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-25T13:00:00+00:00"
-    },
     {
       "tokens": [
         "6000",
@@ -5986,9 +5955,39 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-27T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "5060",
+        "as",
+        "catches",
+        "fire",
+        "geforce",
+        "in",
+        "restarts",
+        "rtx",
+        "seconds",
+        "six",
+        "twice"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-27T12:35:22+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "geforce-rtx-5060-catches-fire-restarts",
+      "title": "Видеокарта GeForce RTX 5060 загорелась дважды за шесть секунд прямо в ПК",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/geforce-rtx-5060-reportedly-catches-fire-twice-in-six-seconds-as-pc-restarts",
+      "summary": "В сети распространился 6-секундный ролик, где видеокарта GeForce RTX 5060 ($299, TDP 145 Вт) вспыхивает пламенем прямо в работающем ПК. После первой вспышки вентиляторы замедлились, подсветка перезапустилась, и карта загорелась повторно. Эксперты UNIKO’s Hardware подозревают сбой в цепях питания на правой стороне PCB (линии FBVDDQ или 5V), но точная модель карты и официальная причина возгорания пока не подтверждены.",
+      "published_utc": "2026-12-27T13:01:57.296241+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: VideoCardz"
+    },
     {
       "id": "ba49f1a9c00ea2d32a7f",
       "title": "How to Build Chongyun After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
@@ -6728,30 +6727,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Подтверждено датамайнером Tex2, найдена строка «Reduce Vignetting» в файлах игры."
-    },
-    {
-      "id": "8eb51abfd6e3334c177b",
-      "title": "Feature: The Bittersweet Business Of Recalling Pokémania",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
-      "summary": "Trying to find Pallet Town.\n2026 marked three decades of Pocket Monsters. To cap off our Pokémon 30th anniversary coverage for the year, Nile takes us back to the very beginning...\nWhen I think back to growing up with Pokémon, what always gets me is the Game Boy itself: punching in the cartridge, flicking on the power and hearing that familiar little ‘ba-ding!’ as the Nintendo logo drops into place. It’s a sound so c",
-      "published_utc": "2026-12-26T13:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "4650d834ba8bdf1bb950",
-      "title": "Gamer pulls an unexpected Christmas surprise from his Thermalright PSU",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gamer-pulls-an-unexpected-christmas-surprise-from-his-thermalright-psu",
-      "summary": "Gamer discovers a new level of modularity with Thermalright power supply We have covered plenty of incidents involving damaged 16-pin power connectors, but this one is a little different. A...\nKeep on reading: Gamer pulls an unexpected Christmas surprise from his Thermalright PSU",
-      "published_utc": "2026-12-26T12:32:41+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6767,7 +6742,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 12:28:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 12:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
@@ -6781,14 +6756,14 @@
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3104e8-a83\"",
-      "last_modified": "Sun, 27 Dec 2026 12:30:32 GMT"
+      "etag": "W/\"6b310bf0-a83\"",
+      "last_modified": "Sun, 27 Dec 2026 13:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 12:30:51 GMT"
+      "last_modified": "Sun, 27 Dec 2026 13:01:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6799,5 +6774,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T12:31:00.697124+00:00"
+  "updated_utc": "2026-12-27T13:01:57.800925+00:00"
 }
