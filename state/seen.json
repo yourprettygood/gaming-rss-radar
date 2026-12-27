@@ -1,5 +1,7 @@
 {
   "seen": {
+    "0fd6dafcd9e9ede3c041": "2026-12-27T13:22:51+00:00",
+    "8238ad52bf50a316a9c2": "2026-12-27T13:00:00+00:00",
     "eaa5c814df315dca0eff": "2026-12-27T12:35:22+00:00",
     "ba49f1a9c00ea2d32a7f": "2026-12-27T12:07:43+00:00",
     "0a98125926a20bb40d37": "2026-12-27T12:07:41+00:00",
@@ -4488,14 +4490,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-unreleased-cut-vehicles-datamine",
-      "summary": "Dataminers reveal massive list of unreleased GTA 6 vehicles",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-24T13:31:11.385307+00:00",
-      "url": "https://rockstarintel.com/all-unreleased-gta-vi-vehicles-list-revealed/",
-      "tier": "RED"
-    },
-    {
       "topic": "gta-6-vodka-pc-project-discontinued-take-two-takedown",
       "summary": "Unofficial GTA VI PC project VODKA discontinued after Take-Two takedown",
       "source": "VideoCardz",
@@ -4622,6 +4616,22 @@
       "sent_utc": "2026-12-27T13:01:57.296241+00:00",
       "url": "https://videocardz.com/newz/geforce-rtx-5060-reportedly-catches-fire-twice-in-six-seconds-as-pc-restarts",
       "tier": "RED"
+    },
+    {
+      "topic": "asus-removes-next-gen-gpus-ces-2027-announcement",
+      "summary": "ASUS edits CES 2027 press release removing next-gen GPU mention",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-27T13:31:42.629745+00:00",
+      "url": "https://videocardz.com/newz/asus-drops-next-generation-graphics-cards-from-ces-2027-announcement",
+      "tier": "HOT"
+    },
+    {
+      "topic": "naughty-dog-intergalactic-ps5-release-window-rumor",
+      "summary": "Rumor sets Naughty Dog's Intergalactic release window to Fall 2027",
+      "source": "Push Square",
+      "sent_utc": "2026-12-27T13:31:42.629745+00:00",
+      "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4633,36 +4643,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "6000",
-        "96gb",
-        "accelerator",
-        "ai",
-        "memory",
-        "minisforum",
-        "single",
-        "slot",
-        "teases"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-25T13:30:28+00:00"
-    },
-    {
-      "tokens": [
-        "disturbing",
-        "feel",
-        "holidays",
-        "horror",
-        "ill",
-        "make",
-        "to",
-        "wants",
-        "you"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-25T13:30:00+00:00"
-    },
     {
       "tokens": [
         "3",
@@ -5972,9 +5952,59 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-27T12:35:22+00:00"
+    },
+    {
+      "tokens": [
+        "date",
+        "dog",
+        "down",
+        "intergalactic",
+        "narrowed",
+        "naughty",
+        "rumour"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-27T13:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "asus",
+        "cards",
+        "ces",
+        "drops",
+        "generation",
+        "graphics",
+        "next"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-27T13:22:51+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "asus-removes-next-gen-gpus-ces-2027-announcement",
+      "title": "ASUS скорректировала анонс к CES 2027 и убрала упоминание видеокарт нового поколения",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/asus-drops-next-generation-graphics-cards-from-ces-2027-announcement",
+      "summary": "ASUS отредактировала пресс-релиз от 14 декабря к мероприятию ROG на CES 2027, на что первым обратил внимание ресурс UNIKO’s Hardware. Фразу «next-generation graphics cards and power solutions» заменили на «innovative graphics card and power solutions». Это изменение указывает на то, что анонсов серий GeForce RTX 60 или Radeon 10000 на предстоящей выставке ждать не стоит.",
+      "published_utc": "2026-12-27T13:31:42.629745+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "naughty-dog-intergalactic-ps5-release-window-rumor",
+      "title": "Слух: Новая игра Intergalactic от Naughty Dog выйдет осенью 2027 года",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
+      "summary": "Слух: По данным источников издания Bonus XP, экшен Intergalactic: The Heretic Prophet от Naughty Dog планируют выпустить осенью 2027 года — в окно с начала сентября до конца ноября. Руководитель студии Нил Дракманн ранее подтвердил отсутствие новостей по проекту до конца 2026 года и пообещал полноценную презентацию в начале следующего года.",
+      "published_utc": "2026-12-27T13:31:42.629745+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "geforce-rtx-5060-catches-fire-restarts",
       "title": "Видеокарта GeForce RTX 5060 загорелась дважды за шесть секунд прямо в ПК",
@@ -6714,19 +6744,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "gta-6-vignette-setting-datamine-fix",
-      "title": "В файлах GTA VI нашли скрытую настройку для отключения виньетки",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-complaint/",
-      "summary": "Датамайнер Tex2 обнаружил в файлах игры скрытую настройку «Reduce Vignetting», с описанием «Softens camera vignetting effects applied to the screen». Функция была добавлена в одном из патчей после релиза, но пока скрыта от игроков, хотя Rockstar может включить её на стороне сервера без скачивания обновлений.",
-      "published_utc": "2026-12-26T13:02:00.848627+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Подтверждено датамайнером Tex2, найдена строка «Reduce Vignetting» в файлах игры."
     }
   ],
   "feed_cache": {
@@ -6742,7 +6759,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 12:58:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 13:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
@@ -6756,14 +6773,14 @@
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b310bf0-a83\"",
-      "last_modified": "Sun, 27 Dec 2026 13:00:32 GMT"
+      "etag": "W/\"6b3112f8-a84\"",
+      "last_modified": "Sun, 27 Dec 2026 13:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 13:01:05 GMT"
+      "last_modified": "Sun, 27 Dec 2026 13:28:56 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6774,5 +6791,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T13:01:57.800925+00:00"
+  "updated_utc": "2026-12-27T13:31:43.123109+00:00"
 }
