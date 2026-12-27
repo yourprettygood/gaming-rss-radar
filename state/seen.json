@@ -1,5 +1,6 @@
 {
   "seen": {
+    "155a0fc9cf46a4adb032": "2026-12-27T08:25:54+00:00",
     "813ee67c0c16c5ddd0b8": "2026-12-27T07:00:00+00:00",
     "f3499aa54e9d1680f409": "2026-12-27T06:00:00+00:00",
     "b634ffada794a71866f6": "2026-12-27T03:00:00+00:00",
@@ -5958,9 +5959,35 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-27T07:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1295",
+        "27",
+        "answers",
+        "connections",
+        "hints",
+        "nyt",
+        "sunday",
+        "today"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-27T08:25:54+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "155a0fc9cf46a4adb032",
+      "title": "NYT Connections Hints Today (#1295)—Answers for Sunday, December 27",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-25-1293-2/",
+      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
+      "published_utc": "2026-12-27T08:25:54+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "813ee67c0c16c5ddd0b8",
       "title": "Marvel Rivals Switch 2 Accessory Pack Supposedly Spotted In Stores",
@@ -6618,28 +6645,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 07:58:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 08:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
       "last_modified": "Sat, 26 Dec 2026 20:40:42 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"5f8bb9ee9cba2a6392229416ad191c9c\"",
-      "last_modified": "Sat, 26 Dec 2026 20:32:44 GMT"
+      "etag": "W/\"7a4366a47801897f02402bf52884ccc3\"",
+      "last_modified": "Sun, 27 Dec 2026 08:25:56 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"46569f1fe4facd8bf4bfac72e0871c65\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b30c5a1-a84\"",
-      "last_modified": "Sun, 27 Dec 2026 08:00:33 GMT"
+      "etag": "W/\"6b30cca9-a85\"",
+      "last_modified": "Sun, 27 Dec 2026 08:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 07:59:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 08:31:00 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6650,5 +6677,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T08:01:09.843134+00:00"
+  "updated_utc": "2026-12-27T08:31:32.470207+00:00"
 }
