@@ -1,5 +1,6 @@
 {
   "seen": {
+    "75a9be578335d94029f7": "2026-12-27T00:00:00+00:00",
     "c390aaaab0080b09a161": "2026-12-26T20:31:18+00:00",
     "a3494fba6c79d43501cc": "2026-12-26T20:29:48+00:00",
     "9541ac90db6a389fa86a": "2026-12-26T20:28:39+00:00",
@@ -5877,9 +5878,33 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-26T20:31:18+00:00"
+    },
+    {
+      "tokens": [
+        "celebrates",
+        "holiday",
+        "music",
+        "season",
+        "soundtrack",
+        "wii"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-27T00:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "75a9be578335d94029f7",
+      "title": "Nintendo Music Celebrates The Holiday Season With A Wii U Soundtrack",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
+      "summary": "Happy Holidays from Nintendo Land.\nThe Nintendo Music app has received regular updates in 2026, and this week to celebrate the festive period, the Nintendo Land soundtrack has been added.\nIf you’re not familiar with this party game, it was released as a launch title for the Wii U in 2012 and is the fifth top-selling game in the system’s history, shifting 5.21 million copies . Sales came from not only the title being ",
+      "published_utc": "2026-12-27T00:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "c390aaaab0080b09a161",
       "title": "Every Snapmatic Animal Location In GTA 6—Hunting Legendary Animals",
@@ -6548,7 +6573,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 26 Dec 2026 23:58:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 00:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"f9fc4dfa6ba8712500a100debacfb1f3\"",
@@ -6562,14 +6587,14 @@
       "etag": "W/\"ff2c72b50ed39a74d397cfa9d99e9503\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b305522-a84\"",
-      "last_modified": "Sun, 27 Dec 2026 00:00:34 GMT"
+      "etag": "W/\"6b305c28-a84\"",
+      "last_modified": "Sun, 27 Dec 2026 00:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 26 Dec 2026 23:58:57 GMT"
+      "last_modified": "Sun, 27 Dec 2026 00:26:27 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6580,5 +6605,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T00:01:19.214804+00:00"
+  "updated_utc": "2026-12-27T00:30:55.825208+00:00"
 }
