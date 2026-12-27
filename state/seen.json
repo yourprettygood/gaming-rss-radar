@@ -1,5 +1,9 @@
 {
   "seen": {
+    "54ea0451b8ca33b791dd": "2026-12-27T14:28:00+00:00",
+    "17e278c2639f7c9c5e73": "2026-12-27T14:00:18+00:00",
+    "7b1d97cdf3596226947a": "2026-12-27T14:00:00+00:00",
+    "d97fb6f86b5db0b8c30a": "2026-12-27T14:00:00+00:00",
     "3bf9dc76f50fa19619a8": "2026-12-27T13:39:28+00:00",
     "0fd6dafcd9e9ede3c041": "2026-12-27T13:22:51+00:00",
     "8238ad52bf50a316a9c2": "2026-12-27T13:00:00+00:00",
@@ -4491,14 +4495,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-vodka-pc-project-discontinued-take-two-takedown",
-      "summary": "Unofficial GTA VI PC project VODKA discontinued after Take-Two takedown",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-24T14:02:12.278755+00:00",
-      "url": "https://videocardz.com/newz/vodka-one-of-the-largest-unofficial-gta-vi-pc-projects-discontinued-following-take-two-takedown",
-      "tier": "RED"
-    },
-    {
       "topic": "zelda-a-link-to-the-past-pc-hd-fan-remaster",
       "summary": "Zelda A Link to the Past PC HD Fan Remaster Released",
       "source": "DSOGaming",
@@ -5965,9 +5961,113 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-27T13:39:28+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "horror",
+        "insider",
+        "of",
+        "year"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-27T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "even",
+        "isn",
+        "opinion",
+        "zelda"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-27T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "3d",
+        "beyond",
+        "forgotten",
+        "fulfil",
+        "kirby",
+        "land",
+        "looks",
+        "promise",
+        "started",
+        "to",
+        "world"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-27T14:00:18+00:00"
+    },
+    {
+      "tokens": [
+        "browser",
+        "cards",
+        "custom",
+        "design",
+        "directly",
+        "gamers",
+        "graphics",
+        "in",
+        "lets",
+        "paint",
+        "palit"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-27T14:28:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "54ea0451b8ca33b791dd",
+      "title": "Palit now lets gamers paint and design custom graphics cards directly in their browser",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/palit-now-lets-gamers-paint-and-design-custom-graphics-cards-directly-in-their-browser",
+      "summary": "Palit offers GeForce RTX 5060 to winner of GPU design competition, AI-generated entries accepted Palit wants gamers to design their own graphics cards Palit has launched a graphics card design...\nKeep on reading: Palit now lets gamers paint and design custom graphics cards directly in their browser",
+      "published_utc": "2026-12-27T14:28:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "17e278c2639f7c9c5e73",
+      "title": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/",
+      "summary": "2027 Preview: Kirby's next 3D game promises to finally be a fully open-world adventure…\nSource",
+      "published_utc": "2026-12-27T14:00:18+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "7b1d97cdf3596226947a",
+      "title": "Insider Gaming’s Best Horror Game of the Year 2026",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/insider-gaming-best-horror-game-of-the-year-2026/",
+      "summary": "If you love your jump scares, limited resources, and nasty-looking enemies, then check out Insider Gaming's Horror GOTY for 2026.",
+      "published_utc": "2026-12-27T14:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "d97fb6f86b5db0b8c30a",
+      "title": "Opinion: 2026's Best Zelda Game Isn't Even A Zelda Game",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game",
+      "summary": "Midna the Hollower.\nIn 2026, we celebrated Zelda 's 40th anniversary, and honestly, I expected Nintendo to make a bigger deal of it. Sure, we got a stand-alone Direct , the Ocarina of Time remake, the odd movie update and some neat merch, but let's not pretend that some virtual Nintendo Today cards are a worthy celebration of four decades of Nintendo's finest.\nAnd yet, we Zelda fans have been eating good this year. N",
+      "published_utc": "2026-12-27T14:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "3bf9dc76f50fa19619a8",
       "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
@@ -6682,18 +6782,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "c5889583fd07c55f6f32",
-      "title": "How Many Primogems Can You Get in Version 7.4 of Genshin Impact—Primogem Count Breakdown",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/primogem-count-genshin-impact-7-4/",
-      "summary": "Want to know how many wishes you can do in Version 7.4? Here's a detailed breakdown of the Primogem count for Genshin Impact 7.4.",
-      "published_utc": "2026-12-26T14:06:12+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6709,28 +6797,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 14:00:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 14:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
       "last_modified": "Sat, 26 Dec 2026 20:40:42 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"49e10b691f14e746329541e35c2d7a5b\"",
-      "last_modified": "Sun, 27 Dec 2026 13:53:38 GMT"
+      "etag": "W/\"fdbb614d85f8ea4d55f21fe90cf1bb9e\"",
+      "last_modified": "Sun, 27 Dec 2026 14:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b311a00-a81\"",
-      "last_modified": "Sun, 27 Dec 2026 14:00:32 GMT"
+      "etag": "W/\"6b312108-a83\"",
+      "last_modified": "Sun, 27 Dec 2026 14:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 13:59:10 GMT"
+      "last_modified": "Sun, 27 Dec 2026 14:28:09 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6741,5 +6829,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T14:01:18.634854+00:00"
+  "updated_utc": "2026-12-27T14:30:55.478687+00:00"
 }
