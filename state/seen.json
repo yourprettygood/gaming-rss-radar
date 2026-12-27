@@ -1,5 +1,6 @@
 {
   "seen": {
+    "b634ffada794a71866f6": "2026-12-27T03:00:00+00:00",
     "b70192b703ad68048dda": "2026-12-27T02:00:06+00:00",
     "61f9b9854a8b451492a6": "2026-12-27T02:00:00+00:00",
     "e3bed94bbc32597d8880": "2026-12-27T01:42:09+00:00",
@@ -5951,9 +5952,37 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-27T02:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "action",
+        "apparently",
+        "is",
+        "leaving",
+        "live",
+        "movie",
+        "paramount",
+        "psa",
+        "sonic",
+        "us"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-27T03:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "b634ffada794a71866f6",
+      "title": "PSA: Sonic's First Live-Action Movie Is Apparently Leaving Paramount+ (US)",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/psa-sonics-first-live-action-movie-is-apparently-leaving-paramountplus-us",
+      "summary": "Speeding away.\nSonic the Hedgehog 4 arrives in cinemas next March, and if you're planning on catching up on the previous movies before this, you might want to read on.\nAccording to a story on Polygon , the first live-action film ' Sonic the Hedgehog ' (2020) will be leaving the streaming service Paramount+ in the United States on 31st December 2026 . Yep, the Paramount movie is leaving its own subscription service.\nR",
+      "published_utc": "2026-12-27T03:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "b70192b703ad68048dda",
       "title": "STALKER Will Get a New Path Tracing Mod With 3D Ray-Traced Rain",
@@ -6638,7 +6667,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 03:00:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 03:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"f9fc4dfa6ba8712500a100debacfb1f3\"",
@@ -6652,14 +6681,14 @@
       "etag": "W/\"46569f1fe4facd8bf4bfac72e0871c65\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b307f50-a83\"",
-      "last_modified": "Sun, 27 Dec 2026 03:00:32 GMT"
+      "etag": "W/\"6b308659-a85\"",
+      "last_modified": "Sun, 27 Dec 2026 03:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 02:59:15 GMT"
+      "last_modified": "Sun, 27 Dec 2026 03:30:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6670,5 +6699,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T03:01:04.157319+00:00"
+  "updated_utc": "2026-12-27T03:31:08.586587+00:00"
 }
