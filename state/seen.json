@@ -1,5 +1,15 @@
 {
   "seen": {
+    "c818418bfa34bc2248cc": "2026-12-27T12:00:45+00:00",
+    "3b4aa47a291f975dbfd7": "2026-12-27T12:00:42+00:00",
+    "e5e028877a7e049cda90": "2026-12-27T12:00:00+00:00",
+    "eac31241c771547ea91a": "2026-12-27T12:00:00+00:00",
+    "0659ea69be0f3e066c54": "2026-12-27T11:58:18+00:00",
+    "dd3353e83f9c2cf6e71f": "2026-12-27T11:58:15+00:00",
+    "02a5f2b603a1eb4ec9d1": "2026-12-27T11:55:54+00:00",
+    "8626faa9eb2804ea5470": "2026-12-27T11:55:50+00:00",
+    "50031ad25475980eeef5": "2026-12-27T11:42:30+00:00",
+    "78c678bd25af7e815bfa": "2026-12-27T11:33:40+00:00",
     "0b4702c0d18b22627366": "2026-12-27T11:23:34+00:00",
     "4fa21a1491c973093a83": "2026-12-27T11:00:00+00:00",
     "95715feb4c676b16ee44": "2026-12-27T10:30:40+00:00",
@@ -4606,6 +4616,14 @@
       "sent_utc": "2026-12-27T09:31:06.310806+00:00",
       "url": "https://videocardz.com/newz/playstation-4-gets-unofficial-120hz-output-4x-frame-generation-and-discord-voice-chat",
       "tier": "HOT"
+    },
+    {
+      "topic": "bungie-marathon-unreal-engine-5-remake",
+      "summary": "Fan is remaking Bungie's Marathon in Unreal Engine 5",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-27T12:01:13.071975+00:00",
+      "url": "https://www.dsogaming.com/videotrailer-news/someone-is-remaking-bungies-marathon-in-unreal-engine-5/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4617,35 +4635,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "6",
-        "can",
-        "gta",
-        "in",
-        "make",
-        "mandy",
-        "naked",
-        "relationship",
-        "romance",
-        "you"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-25T12:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "christmas",
-        "feature",
-        "merry",
-        "very",
-        "we",
-        "wish",
-        "you"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-25T12:00:00+00:00"
-    },
     {
       "tokens": [
         "amd",
@@ -5910,9 +5899,208 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-27T10:30:40+00:00"
+    },
+    {
+      "tokens": [
+        "7g100",
+        "bar",
+        "encoding",
+        "fan",
+        "gpu",
+        "hardware",
+        "lisuan",
+        "lx",
+        "mode",
+        "quiet"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-27T11:33:40+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "bungie",
+        "engine",
+        "in",
+        "is",
+        "marathon",
+        "remaking",
+        "someone",
+        "unreal"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-27T11:42:30+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "7",
+        "buffs",
+        "build",
+        "changes",
+        "character",
+        "genshin",
+        "guide",
+        "how",
+        "impact",
+        "liyue",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-27T11:55:50+00:00"
+    },
+    {
+      "tokens": [
+        "esports",
+        "memorable",
+        "moments",
+        "most",
+        "of",
+        "valorant"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-27T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "6",
+        "back",
+        "chapter",
+        "go",
+        "gta",
+        "happens",
+        "if",
+        "in",
+        "motel",
+        "starlet",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-27T12:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "bungie-marathon-unreal-engine-5-remake",
+      "title": "Энтузиаст воссоздает классическую Marathon от Bungie на движке Unreal Engine 5",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/videotrailer-news/someone-is-remaking-bungies-marathon-in-unreal-engine-5/",
+      "summary": "Один из разработчиков-одиночек создал фанатский ремейк классического шутера Marathon от студии Bungie на современном движке Unreal Engine 5. Подробности геймплея и масштаб проекта пока не раскрываются.",
+      "published_utc": "2026-12-27T12:01:13.071975+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "c818418bfa34bc2248cc",
+      "title": "How to Build Ganyu After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/ganyu-build-guide-genshin-impact/",
+      "summary": "Here's a complete guide on how you should build Ganyu after the Liyue character buffs in Genshin Impact version 7.4.",
+      "published_utc": "2026-12-27T12:00:45+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "3b4aa47a291f975dbfd7",
+      "title": "How to Build Shenhe After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/shenhe-build-guide-genshin-impact/",
+      "summary": "Shenhe is now a great support for Cryo and Hydro characters, and here's how you should build her after the Genshin Impact version 7.4 buffs.",
+      "published_utc": "2026-12-27T12:00:42+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "e5e028877a7e049cda90",
+      "title": "Most Memorable Valorant Esports Moments of 2026",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/most-memorable-valorant-esports-moments-of-2026/",
+      "summary": "Insider Gaming has a look back at some of the best and most memorable moments of Valorant esports of the year to reflect on 2026.",
+      "published_utc": "2026-12-27T12:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "eac31241c771547ea91a",
+      "title": "What Happens If You Go Back To Starlet Motel After Chapter 2 in GTA 6?",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/starlet-motel-gta-6/",
+      "summary": "Ever wondered what happens to the Starlet Hotel in GTA 6 Chapter 2, and what you find if you go back? Read on for answers.",
+      "published_utc": "2026-12-27T12:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "0659ea69be0f3e066c54",
+      "title": "How to Build Yelan After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/yelan-build-guide-genshin-impact/",
+      "summary": "Wondering how to build Yelan after the Liyue character buffs? Here's a complete Yelan guide and best build for Genshin Impact version 7.4.",
+      "published_utc": "2026-12-27T11:58:18+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "dd3353e83f9c2cf6e71f",
+      "title": "How to Build Hu Tao After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/hu-tao-build-guide-genshin-impact/",
+      "summary": "Hu Tao has become one of the best characters in the game, and here's how to build her after the Genshin Impact 7.4 buffs.",
+      "published_utc": "2026-12-27T11:58:15+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "02a5f2b603a1eb4ec9d1",
+      "title": "How to Build Xianyun After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/xianyun-build-guide-genshin-impact/",
+      "summary": "Here's how you can build Xianyun as the best plunge support after the Genshin Impact Version 7.4 Liyue character buffs.",
+      "published_utc": "2026-12-27T11:55:54+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "8626faa9eb2804ea5470",
+      "title": "How to Build Xiao After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/xiao-build-guide-genshin-impact/",
+      "summary": "Here's how you can build Xiao to be the best plunge DPS in Genshin Impact after the Version 7.4 Liyue character buffs.",
+      "published_utc": "2026-12-27T11:55:50+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "78c678bd25af7e815bfa",
+      "title": "Lisuan LX 7G100 GPU gets quiet fan mode and Xbox Game Bar hardware encoding",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/lisuan-lx-7g100-gpu-gets-quiet-fan-mode-and-xbox-game-bar-hardware-encoding",
+      "summary": "Lisuan LX 7G100 driver brings quieter cooling and hardware-accelerated recording Lisuan has released a new Windows driver for its LX 7G100 graphics card. The Pilot Release 30.0.2260.1155, published on December...\nKeep on reading: Lisuan LX 7G100 GPU gets quiet fan mode and Xbox Game Bar hardware encoding",
+      "published_utc": "2026-12-27T11:33:40+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "95715feb4c676b16ee44",
       "title": "Samsung announces 31.5-inch 5K QD-OLED panel, launching in H2 2027",
@@ -6496,30 +6684,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "3f3ac25aa94d31a5456d",
-      "title": "Esports Stars Who Won Titles After Announcing Their Retirement",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/esports-stars-who-won-titles-after-announcing-their-retirement/",
-      "summary": "Insider Gaming has a look at some of the esports stars who have announced their retirement only to go on to win titles.",
-      "published_utc": "2026-12-26T12:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "751396452373aed81920",
-      "title": "GIGABYTE AORUS gaming laptop reportedly melts its own keyboard while in sleep mode",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gigabyte-aorus-gaming-laptop-reportedly-melts-its-own-keyboard-while-in-sleep-mode",
-      "summary": "AORUS laptop suffers extensive thermal damage overnight An owner of a GIGABYTE AORUS 15 XE4 gaming laptop has reported an unusual case of overheating. The Italian Redditor left the laptop...\nKeep on reading: GIGABYTE AORUS gaming laptop reportedly melts its own keyboard while in sleep mode",
-      "published_utc": "2026-12-26T11:45:42+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6535,28 +6699,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 11:28:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 12:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
       "last_modified": "Sat, 26 Dec 2026 20:40:42 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"5b2f99d48fa5b3f17c276660ae6d8bca\"",
-      "last_modified": "Sun, 27 Dec 2026 08:32:26 GMT"
+      "etag": "W/\"6da6c019b084b93005ec8cc282d701b5\"",
+      "last_modified": "Sun, 27 Dec 2026 12:00:47 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"09df8b46d6071ebbe11a72ac557278fd\""
+      "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b30f6d8-a84\"",
-      "last_modified": "Sun, 27 Dec 2026 11:30:32 GMT"
+      "etag": "W/\"6b30fde0-a82\"",
+      "last_modified": "Sun, 27 Dec 2026 12:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 11:29:07 GMT"
+      "last_modified": "Sun, 27 Dec 2026 11:58:15 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6567,5 +6731,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T11:31:21.164746+00:00"
+  "updated_utc": "2026-12-27T12:01:13.530209+00:00"
 }
