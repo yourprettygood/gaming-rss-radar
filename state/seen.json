@@ -4639,32 +4639,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "ces",
-        "led",
-        "mini",
-        "monitor",
-        "sqd",
-        "tcl",
-        "world"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-25T09:38:50+00:00"
-    },
-    {
-      "tokens": [
-        "dawn",
-        "five",
-        "hoping",
-        "league",
-        "legends",
-        "of",
-        "updates"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-25T10:00:00+00:00"
-    },
-    {
-      "tokens": [
         "3",
         "available",
         "dark",
@@ -6652,18 +6626,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "570aedc6e41fb7dc30ad",
-      "title": "Intel Wildcat Lake comes to Mini-ITX desktops with new BIOSTAR motherboard",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/intel-wildcat-lake-comes-to-mini-itx-desktops-with-new-biostar-motherboard",
-      "summary": "BIOSTAR introduces Thin Mini-ITX motherboard with Intel Core Series 3 processors BIOSTAR has introduced the BIWCL-IHT, an industrial motherboard based on Intel Wildcat Lake processors. The board uses the Thin...\nKeep on reading: Intel Wildcat Lake comes to Mini-ITX desktops with new BIOSTAR motherboard",
-      "published_utc": "2026-12-26T09:55:51+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6679,7 +6641,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 09:30:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 09:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
@@ -6693,14 +6655,14 @@
       "etag": "W/\"46569f1fe4facd8bf4bfac72e0871c65\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b30dab8-a85\"",
-      "last_modified": "Sun, 27 Dec 2026 09:30:32 GMT"
+      "etag": "W/\"6b30e1c0-a83\"",
+      "last_modified": "Sun, 27 Dec 2026 10:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 09:29:55 GMT"
+      "last_modified": "Sun, 27 Dec 2026 10:00:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6711,5 +6673,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T09:31:06.667150+00:00"
+  "updated_utc": "2026-12-27T10:01:03.332570+00:00"
 }
