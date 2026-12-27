@@ -1,9 +1,14 @@
 {
   "seen": {
+    "ba49f1a9c00ea2d32a7f": "2026-12-27T12:07:43+00:00",
+    "0a98125926a20bb40d37": "2026-12-27T12:07:41+00:00",
+    "f80a1e2150effc3917e3": "2026-12-27T12:04:16+00:00",
+    "e559335a939c8be9b3b4": "2026-12-27T12:04:13+00:00",
     "c818418bfa34bc2248cc": "2026-12-27T12:00:45+00:00",
     "3b4aa47a291f975dbfd7": "2026-12-27T12:00:42+00:00",
     "e5e028877a7e049cda90": "2026-12-27T12:00:00+00:00",
     "eac31241c771547ea91a": "2026-12-27T12:00:00+00:00",
+    "54ec8e30ae0d70ce2676": "2026-12-27T12:00:00+00:00",
     "0659ea69be0f3e066c54": "2026-12-27T11:58:18+00:00",
     "dd3353e83f9c2cf6e71f": "2026-12-27T11:58:15+00:00",
     "02a5f2b603a1eb4ec9d1": "2026-12-27T11:55:54+00:00",
@@ -4482,14 +4487,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-sixm-multiplayer-beta-512-players",
-      "summary": "Modders announce SixM multiplayer project with 512-player servers for GTA VI",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-24T12:01:56.411087+00:00",
-      "url": "https://videocardz.com/newz/gta-vi-multiplayer-project-promises-512-player-servers-before-official-online-mode",
-      "tier": "HOT"
-    },
-    {
       "topic": "gran-turismo-creator-ai-image-controversy",
       "summary": "Gran Turismo creator Kaz Yamauchi under fire for AI image",
       "source": "Push Square",
@@ -5978,9 +5975,68 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-27T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "community",
+        "which",
+        "wishlisting",
+        "you"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-27T12:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ba49f1a9c00ea2d32a7f",
+      "title": "How to Build Chongyun After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/chongyun-build-guide-genshin-impact/",
+      "summary": "Here is how you should build Chongyun with the best Artifact sets and team comps after the Genshin Impact 7.4 Liyue character buffs.",
+      "published_utc": "2026-12-27T12:07:43+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "0a98125926a20bb40d37",
+      "title": "How to Build Yanfei After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/yanfei-build-guide-genshin-impact/",
+      "summary": "Here are the best Artifacts and team compositions for the best Yanfei build after the Genshin Impact Version 7.4 Liyue character buffs.",
+      "published_utc": "2026-12-27T12:07:41+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "f80a1e2150effc3917e3",
+      "title": "How to Build Keqing After Genshin Impact 7.4 Liyue Character Buffs—Best Artifacts, Teams, & More",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/keqing-build-guide-genshin-impact/",
+      "summary": "Here is how you should build Keqing with the best Artifacts and teams after the Genshin Impact Version 7.4 Liyue character buffs.",
+      "published_utc": "2026-12-27T12:04:16+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "e559335a939c8be9b3b4",
+      "title": "How to Build Zhongli After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/zhongli-build-guide-genshin-impact/",
+      "summary": "Here's how you should build Zhongli with his best Artifacts and weapon after the Genshin Impact Version 7.4 Liyue character buffs.",
+      "published_utc": "2026-12-27T12:04:13+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "bungie-marathon-unreal-engine-5-remake",
       "title": "Энтузиаст воссоздает классическую Marathon от Bungie на движке Unreal Engine 5",
@@ -6037,6 +6093,18 @@
       "summary": "Ever wondered what happens to the Starlet Hotel in GTA 6 Chapter 2, and what you find if you go back? Read on for answers.",
       "published_utc": "2026-12-27T12:00:00+00:00",
       "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "54ec8e30ae0d70ce2676",
+      "title": "Community: Which Switch 2 Games Are You Wishlisting For 2027?",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
+      "summary": "Twenty-twenty-heaven.\nAs 2026 draws to a close, it's time to look ahead to the coming year.\nWe've got months' worth of last year's games still to enjoy, but 2027 isn't giving us much of a breather, with January including Danganronpa 2x2 , Terranigma , Witchbrook , and the return of Samus in Metroid Ravenous .\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-27T12:00:00+00:00",
+      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -6699,28 +6767,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 12:00:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 12:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
       "last_modified": "Sat, 26 Dec 2026 20:40:42 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"6da6c019b084b93005ec8cc282d701b5\"",
-      "last_modified": "Sun, 27 Dec 2026 12:00:47 GMT"
+      "etag": "W/\"10e4f4d73f8ea00337a5c39addd493a1\"",
+      "last_modified": "Sun, 27 Dec 2026 12:10:07 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b30fde0-a82\"",
-      "last_modified": "Sun, 27 Dec 2026 12:00:32 GMT"
+      "etag": "W/\"6b3104e8-a83\"",
+      "last_modified": "Sun, 27 Dec 2026 12:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 11:58:15 GMT"
+      "last_modified": "Sun, 27 Dec 2026 12:30:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6731,5 +6799,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T12:01:13.530209+00:00"
+  "updated_utc": "2026-12-27T12:31:00.697124+00:00"
 }
