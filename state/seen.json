@@ -4642,21 +4642,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "14",
-        "999",
-        "asus",
-        "europe",
-        "fans",
-        "holographic",
-        "in",
-        "lists",
-        "rog"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-25T14:32:17+00:00"
-    },
-    {
-      "tokens": [
         "collection",
         "digital",
         "foundry",
@@ -6758,30 +6743,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "99d03134eedc0fece322",
-      "title": "Feature: Nintendo Life's Alternative Game Awards 2026",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
-      "summary": "Odds and nods.\nIt's time for Nintendo Life's round-up of scrappy, underdog awards for Switch video games of 2026.\nWe've slimmed things down this year, so if you're stuffed to the brim with mince pies and assorted festive sweetmeats, allow this gentle stream of tongue-in-cheek acknowledgements to flow over your person on this crisp Boxing Day. Enjoy!\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-26T15:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "0bb8ce96279af5f0fb92",
-      "title": "JAPANNEXT launches a 49-inch monitor so wide that even this unnecessarily long title fits on it",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/japannext-launches-a-49-inch-monitor-so-wide-that-even-this-unnecessarily-long-title-fits-on-it",
-      "summary": "JAPANNEXT launches 49-inch 32:9 $678 super ultrawide monitor with 5120×1440 resolution JAPANNEXT has released the JN-49V120DQ-HSC9, a 49-inch ultrawide monitor based on a curved VA panel. The display features a...\nKeep on reading: JAPANNEXT launches a 49-inch monitor so wide that even this unnecessarily long title fits on it",
-      "published_utc": "2026-12-26T14:32:51+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6797,7 +6758,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 14:28:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 15:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
@@ -6811,14 +6772,14 @@
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b312108-a83\"",
-      "last_modified": "Sun, 27 Dec 2026 14:30:32 GMT"
+      "etag": "W/\"6b312810-a83\"",
+      "last_modified": "Sun, 27 Dec 2026 15:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 14:28:09 GMT"
+      "last_modified": "Sun, 27 Dec 2026 15:00:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6829,5 +6790,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T14:30:55.478687+00:00"
+  "updated_utc": "2026-12-27T15:01:06.898484+00:00"
 }
