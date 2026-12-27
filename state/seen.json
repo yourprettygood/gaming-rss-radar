@@ -1,5 +1,7 @@
 {
   "seen": {
+    "0b4702c0d18b22627366": "2026-12-27T11:23:34+00:00",
+    "4fa21a1491c973093a83": "2026-12-27T11:00:00+00:00",
     "95715feb4c676b16ee44": "2026-12-27T10:30:40+00:00",
     "9e1663c2cbbb50867697": "2026-12-27T10:00:00+00:00",
     "9c43a614853d1fb1b1cd": "2026-12-27T09:30:01+00:00",
@@ -4617,22 +4619,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "01",
-        "3",
-        "arc",
-        "eva",
-        "evangelion",
-        "extreme",
-        "g3",
-        "intel",
-        "limited",
-        "onexplayer"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-25T11:23:44+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "can",
         "gta",
@@ -6549,7 +6535,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 11:00:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 11:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
@@ -6560,17 +6546,17 @@
       "last_modified": "Sun, 27 Dec 2026 08:32:26 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"46569f1fe4facd8bf4bfac72e0871c65\""
+      "etag": "W/\"09df8b46d6071ebbe11a72ac557278fd\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b30efd0-a83\"",
-      "last_modified": "Sun, 27 Dec 2026 11:00:32 GMT"
+      "etag": "W/\"6b30f6d8-a84\"",
+      "last_modified": "Sun, 27 Dec 2026 11:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 10:58:11 GMT"
+      "last_modified": "Sun, 27 Dec 2026 11:29:07 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6581,5 +6567,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T11:01:12.116935+00:00"
+  "updated_utc": "2026-12-27T11:31:21.164746+00:00"
 }
