@@ -4682,30 +4682,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "6",
-        "best",
-        "chapters",
-        "gta",
-        "ranked",
-        "to",
-        "worst"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-25T20:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "art",
-        "best",
-        "direction",
-        "of",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-25T20:00:00+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "control",
         "escape",
@@ -6827,54 +6803,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "9a0da46a59ee249be8b4",
-      "title": "Jason Really Isn’t As Boring As You Think in GTA 6",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/jason-really-isnt-as-boring-as-you-think-in-gta-6/",
-      "summary": "Jason Duval is one of the two main characters in GTA 6, and for some reason, people seem to think he's very boring.",
-      "published_utc": "2026-12-26T20:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "33835eb3741e0afa4664",
-      "title": "Feature: Going Platinum: I Don't Really Know Why I Bothered with Sonic Frontiers",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers",
-      "summary": "But I did.\nPlatinum Trophy #42: Sonic Frontiers\nDate Earned: 25th November 2022\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-26T20:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "b03ab8e6f8e4e5637c27",
-      "title": "Feature: Thank You, Mum, For The Last Ocarina Of Time",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/thank-you-mum-for-the-last-ocarina-of-time",
-      "summary": "And other legendary adventures.\nOver the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in March. Enjoy!\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-26T20:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "c53d970df587bd381a15",
-      "title": "Radeon RX 570 gets Resizable BAR enabled on 15-year-old Intel platform without BIOS flashing",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/radeon-rx-570-gets-resizable-bar-enabled-on-15-year-old-intel-platform-without-bios-flashing",
-      "summary": "ReBarLab enables Resizable BAR directly from a USB drive A developer has released ReBarLab 1.3, an open-source UEFI application that enables Resizable BAR on older hardware without modifying the motherboard...\nKeep on reading: Radeon RX 570 gets Resizable BAR enabled on 15-year-old Intel platform without BIOS flashing",
-      "published_utc": "2026-12-26T19:55:08+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6890,7 +6818,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 19:28:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 19:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"a6ebe923d3df74e0751afbc29819c23e\"",
@@ -6904,14 +6832,14 @@
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b316758-ab0\"",
-      "last_modified": "Sun, 27 Dec 2026 19:30:32 GMT"
+      "etag": "W/\"6b316e60-aad\"",
+      "last_modified": "Sun, 27 Dec 2026 20:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 19:30:50 GMT"
+      "last_modified": "Sun, 27 Dec 2026 20:00:34 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6922,5 +6850,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T19:31:10.815089+00:00"
+  "updated_utc": "2026-12-27T20:01:04.037184+00:00"
 }
