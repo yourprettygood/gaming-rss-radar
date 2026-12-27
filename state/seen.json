@@ -1,5 +1,10 @@
 {
   "seen": {
+    "8fb435f04266f5838f68": "2026-12-27T16:15:07+00:00",
+    "bfaa4255d7d76b28d68d": "2026-12-27T16:00:51+00:00",
+    "d709d6f62bbd7a6de03a": "2026-12-27T16:00:00+00:00",
+    "a6cad97390e5b6abc691": "2026-12-27T16:00:00+00:00",
+    "ca4ab005ad8e271c885a": "2026-12-27T16:00:00+00:00",
     "688fd231eafc7b9d2897": "2026-12-27T15:24:07+00:00",
     "54ea0451b8ca33b791dd": "2026-12-27T14:28:00+00:00",
     "17e278c2639f7c9c5e73": "2026-12-27T14:00:18+00:00",
@@ -4652,22 +4657,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "anbernic",
-        "chips",
-        "handhelds",
-        "in",
-        "mangmi",
-        "of",
-        "recycled",
-        "storage",
-        "suspected",
-        "using"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-25T16:29:04+00:00"
-    },
-    {
-      "tokens": [
         "7",
         "amoled",
         "dual",
@@ -5975,9 +5964,152 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-27T15:24:07+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "in",
+        "pass",
+        "play",
+        "to",
+        "top"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-27T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "act",
+        "dazzling",
+        "duology",
+        "generational",
+        "housemarque",
+        "in",
+        "is",
+        "of",
+        "saros",
+        "second",
+        "shooter"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-27T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "bought",
+        "feature",
+        "me",
+        "my",
+        "n64",
+        "newborn",
+        "nightmare",
+        "parents",
+        "sane",
+        "stay",
+        "to"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-27T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "classic",
+        "deserves",
+        "dreamcast",
+        "evil",
+        "finally",
+        "give",
+        "it",
+        "mainstream",
+        "recognition",
+        "resident",
+        "veronica"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-27T16:00:51+00:00"
+    },
+    {
+      "tokens": [
+        "away",
+        "boxes",
+        "but",
+        "it",
+        "owners",
+        "requires",
+        "returns",
+        "sony",
+        "still",
+        "tells",
+        "throw",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-27T16:15:07+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "8fb435f04266f5838f68",
+      "title": "Sony tells PS5 owners to throw away their boxes, but Sony still requires it for returns",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/sony-tells-ps5-owners-to-throw-away-their-boxes-but-sony-still-requires-it-for-returns",
+      "summary": "PlayStation tells gamers to throw away PS5 boxes, despite its own return policy Sony's own support page tells customers to keep the original packaging. One day after Christmas, the official...\nKeep on reading: Sony tells PS5 owners to throw away their boxes, but Sony still requires it for returns",
+      "published_utc": "2026-12-27T16:15:07+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "bfaa4255d7d76b28d68d",
+      "title": "Will Resident Evil Veronica finally give the Dreamcast classic the mainstream recognition it deserves?",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves/",
+      "summary": "2027 Preview: Capcom is keen to introduce Claire's adventure to a new generation of players…\nSource",
+      "published_utc": "2026-12-27T16:00:51+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "d709d6f62bbd7a6de03a",
+      "title": "Top 10 XBOX Game Pass Games To Play In 2027",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/top-10-xbox-game-pass-games-to-play-in-2027/",
+      "summary": "Here are ten of the best games that you should find the time to play in 2027, all of which are available on XBOX Game Pass.",
+      "published_utc": "2026-12-27T16:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a6cad97390e5b6abc691",
+      "title": "Game of the Year: #6 - Saros Is a Dazzling Second Act in Housemarque's Generational Shooter Duology",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-6-saros-is-a-dazzling-second-act-in-housemarques-generational-shooter-duology",
+      "summary": "Total eclipse.\nHousemarque is one of my favourite game studios working today, and that's in no small part because of its output during the PS5 generation.\nI absolutely love Saros , an arcadey third-person shooter that's only really matched by its older sibling, Returnal . What a pair.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-27T16:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "ca4ab005ad8e271c885a",
+      "title": "Feature: My Parents Bought An N64 To Stay Sane With A Nightmare Newborn (Me)",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/my-parents-bought-an-n64-to-stay-sane-with-a-nightmare-newborn-me",
+      "summary": "\"We didn't play it for recreation, we played it as therapy\".\nOver the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in June. Enjoy!\nThe N64 is 30 years old! We're running a series of articles celebrating the 64-bit machine, its industry-shaping software, and its effect on a generation of gamers.\nRead the full ",
+      "published_utc": "2026-12-27T16:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "steam-deck-sales-drop-76-percent-2026",
       "title": "Продажи Steam Deck рухнули на 76% в 2026 году из-за роста цен",
@@ -6633,30 +6765,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "2418d8becdb898b13514",
-      "title": "I Tested a 10-Core Laptop You Can Hold in One Hand!",
-      "source": "YouTube: The Game Awards",
-      "url": "https://www.youtube.com/watch?v=zkKopPA3Ulk",
-      "summary": "10-Core Mini Laptop! Vip-URCDKey 25% Christmas Sale code for software: ETA\nWindows 11 Pro Key($27):\nOffice 2024 Pro Key($22):\nWindows 11 Home Key($25):\nWindows 10 Pro OEM Key($21):\nOffice 2019 pro key($64):\nOffice2016 pro key($35):\nAI Gemini Pro 6 Months($19):\nBuy Windows 11 Pro Key at:\nI can hold this mini laptop in one hand, so of course I had to try GTA 5 on it. I also fired up Skyrim and tested PS2, GameCube and ",
-      "published_utc": "2026-12-26T16:20:06+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "7ec13c15ea252b505197",
-      "title": "AMD Radeon VII owner finds protective film still on VRM thermal pads after seven years",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/amd-radeon-vii-owner-finds-protective-film-still-on-vrm-thermal-pads-after-seven-years",
-      "summary": "Radeon VII teardown reveals apparent factory assembly error A Redditor who recently purchased a second-hand AMD Radeon VII on eBay discovered that its VRM thermal pads still had their protective...\nKeep on reading: AMD Radeon VII owner finds protective film still on VRM thermal pads after seven years",
-      "published_utc": "2026-12-26T16:07:06+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6672,28 +6780,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 15:58:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 16:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"6b30264a-1248\"",
-      "last_modified": "Sat, 26 Dec 2026 20:40:42 GMT"
+      "etag": "W/\"6b30cc18-1254\"",
+      "last_modified": "Sun, 27 Dec 2026 08:28:08 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"fdbb614d85f8ea4d55f21fe90cf1bb9e\"",
-      "last_modified": "Sun, 27 Dec 2026 14:00:00 GMT"
+      "etag": "W/\"6acf7e51048f85f38abe972b377360ff\"",
+      "last_modified": "Sun, 27 Dec 2026 16:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b313620-a82\"",
-      "last_modified": "Sun, 27 Dec 2026 16:00:32 GMT"
+      "etag": "W/\"6b313d27-ab0\"",
+      "last_modified": "Sun, 27 Dec 2026 16:30:31 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 15:58:24 GMT"
+      "last_modified": "Sun, 27 Dec 2026 16:30:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6704,5 +6812,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T16:01:08.875886+00:00"
+  "updated_utc": "2026-12-27T16:31:31.079504+00:00"
 }
