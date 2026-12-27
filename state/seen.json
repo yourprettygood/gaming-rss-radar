@@ -1,11 +1,17 @@
 {
   "seen": {
+    "8484467c16f80523cb39": "2026-12-27T16:50:27+00:00",
+    "2e700a962dbc3986bb6a": "2026-12-27T16:46:23+00:00",
+    "bbb9b4a96e613b4f9f51": "2026-12-27T16:38:56.698000+00:00",
+    "5eeef2bea39e53df8aff": "2026-12-27T16:38:43+00:00",
+    "00323bdd298706ae166f": "2026-12-27T16:32:27.527000+00:00",
     "8fb435f04266f5838f68": "2026-12-27T16:15:07+00:00",
     "bfaa4255d7d76b28d68d": "2026-12-27T16:00:51+00:00",
     "d709d6f62bbd7a6de03a": "2026-12-27T16:00:00+00:00",
     "a6cad97390e5b6abc691": "2026-12-27T16:00:00+00:00",
     "ca4ab005ad8e271c885a": "2026-12-27T16:00:00+00:00",
     "688fd231eafc7b9d2897": "2026-12-27T15:24:07+00:00",
+    "5f43adc200dc9285f825": "2026-12-27T14:30:58+00:00",
     "54ea0451b8ca33b791dd": "2026-12-27T14:28:00+00:00",
     "17e278c2639f7c9c5e73": "2026-12-27T14:00:18+00:00",
     "7b1d97cdf3596226947a": "2026-12-27T14:00:00+00:00",
@@ -4493,12 +4499,7 @@
     "a097d29100a101b0c2c1": "2023-08-19T01:49:37+00:00",
     "1ce585fe15938e390a8a": "2023-08-03T14:59:38+00:00",
     "52abf32bef3fc027663b": "2023-07-27T16:00:03+00:00",
-    "db9a5e4f1ee0374186a9": "2023-07-20T14:00:38+00:00",
-    "2f66b440ad3ab72144f9": "2023-07-07T18:44:41+00:00",
-    "d8c2735c927f30fbc408": "2023-07-07T18:18:02+00:00",
-    "b26975bbace65239fecc": "2023-07-07T15:43:30+00:00",
-    "bff5c27b7d0fd53d827d": "2023-06-11T21:41:34+00:00",
-    "704e3dc57a6544429178": "2023-06-11T21:41:20+00:00"
+    "db9a5e4f1ee0374186a9": "2023-07-20T14:00:38+00:00"
   },
   "recent_alerts": [
     {
@@ -4644,6 +4645,14 @@
       "sent_utc": "2026-12-27T15:31:36.112894+00:00",
       "url": "https://videocardz.com/newz/steam-deck-sales-reportedly-fell-by-76-in-2026-amid-price-hikes",
       "tier": "HOT"
+    },
+    {
+      "topic": "gtx-1080-ti-doom-the-dark-ages-mod",
+      "summary": "GTX 1080 Ti runs DOOM: The Dark Ages via mod",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-27T17:01:19.492860+00:00",
+      "url": "https://videocardz.com/newz/geforce-gtx-1080-ti-runs-doom-the-dark-ages-at-64-fps-despite-not-meeting-minimum-requirements",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -6047,9 +6056,137 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-27T16:15:07+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "adventure",
+        "dark",
+        "ever",
+        "fables",
+        "fairy",
+        "tale"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-27T14:30:58+00:00"
+    },
+    {
+      "tokens": [
+        "alpha",
+        "android",
+        "bringer",
+        "mobile",
+        "tech"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-27T16:38:43+00:00"
+    },
+    {
+      "tokens": [
+        "1080",
+        "64",
+        "ages",
+        "at",
+        "dark",
+        "despite",
+        "doom",
+        "fps",
+        "geforce",
+        "gtx",
+        "meeting",
+        "minimum"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-27T16:46:23+00:00"
+    },
+    {
+      "tokens": [
+        "answer",
+        "cheap",
+        "gpu",
+        "gpus",
+        "high",
+        "lossless",
+        "prices",
+        "scaling",
+        "tested",
+        "to",
+        "two"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-27T16:50:27+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gtx-1080-ti-doom-the-dark-ages-mod",
+      "title": "GTX 1080 Ti «оживила» DOOM: The Dark Ages: 64 FPS без поддержки RTX",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/geforce-gtx-1080-ti-runs-doom-the-dark-ages-at-64-fps-despite-not-meeting-minimum-requirements",
+      "summary": "Разработчик MrKrut0y выпустил мод DoomPascal 0.2.0, который обходит обязательные требования к аппаратному рейтрейсингу. На системе с Ryzen 5 5600 и GTX 1080 Ti игра выдает около 64 FPS в 1080p на пресете Handheld PC. Мод использует кастомный Vulkan-прокси и транслятор шейдеров, но возможны баги с тенями и мерцанием.",
+      "published_utc": "2026-12-27T17:01:19.492860+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (VideoCardz, Wccftech, Hardware Busters)"
+    },
+    {
+      "id": "8484467c16f80523cb39",
+      "title": "Are Two Cheap GPUs the Answer to High GPU Prices? Lossless Scaling Tested",
+      "source": "YouTube: The Game Awards",
+      "url": "https://www.youtube.com/watch?v=AUmTxRGqXaQ",
+      "summary": "Can a $90 second GPU make 1440p gaming smoother? I tested Lossless Scaling’s new LSFG 4 frame generation with two used AMD Radeon cards worth about $200 combined.\nThe RX 5500 XT 8GB renders the game. I added an RX 6500 XT 4GB to handle frame generation and connected my monitor to that card. The $90 estimate is for the used RX 6500 XT alone.\nI may earn a commission if you buy through either eBay link.\nRadeon RX 5500 X",
+      "published_utc": "2026-12-27T16:50:27+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "bbb9b4a96e613b4f9f51",
+      "title": "Bringer 'Mobile Tech Alpha' for Android set for January 2027 www.gematsu.com/2026/12/brin...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5o2ss3fok2q",
+      "summary": "Bringer 'Mobile Tech Alpha' for Android set for January 2027 www.gematsu.com/2026/12/brin...\n[Bluesky engagement: 2 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-27T16:38:56.698000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "5eeef2bea39e53df8aff",
+      "title": "Bringer ‘Mobile Tech Alpha’ for Android set for January 2027",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027",
+      "summary": "YHKT ENTERTAINMENT has opened sign-ups for the narrative-driven fantasy action RPG Bringer mobile tech alpha…\nSource",
+      "published_utc": "2026-12-27T16:38:43+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "00323bdd298706ae166f",
+      "title": "Dark fairy-tale adventure game Ever Fables announced for PS5, Xbox Series, Switch 2, and PC www.gematsu.com/2026/12/dark...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5o2h6wyr22q",
+      "summary": "Dark fairy-tale adventure game Ever Fables announced for PS5, Xbox Series, Switch 2, and PC www.gematsu.com/2026/12/dark...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-27T16:32:27.527000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
     {
       "id": "8fb435f04266f5838f68",
       "title": "Sony tells PS5 owners to throw away their boxes, but Sony still requires it for returns",
@@ -6122,6 +6259,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Данные основаны на неофициальном анализе Boiling Steam, так как Valve не раскрывает точные цифры продаж."
+    },
+    {
+      "id": "5f43adc200dc9285f825",
+      "title": "Dark fairy-tale adventure game Ever Fables announced for PS5, Xbox Series, Switch 2, and PC",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc",
+      "summary": "NorthStar Games, an independent studio based in Ho Chi Minh City, Vietnam, has announced dark …\nSource",
+      "published_utc": "2026-12-27T14:30:58+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "54ea0451b8ca33b791dd",
@@ -6780,11 +6929,11 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 16:26:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 16:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"6b30cc18-1254\"",
-      "last_modified": "Sun, 27 Dec 2026 08:28:08 GMT"
+      "etag": "W/\"a6ebe923d3df74e0751afbc29819c23e\"",
+      "last_modified": "Sun, 27 Dec 2026 16:39:47 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"6acf7e51048f85f38abe972b377360ff\"",
@@ -6794,14 +6943,14 @@
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b313d27-ab0\"",
-      "last_modified": "Sun, 27 Dec 2026 16:30:31 GMT"
+      "etag": "W/\"6b314430-aaf\"",
+      "last_modified": "Sun, 27 Dec 2026 17:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 16:30:54 GMT"
+      "last_modified": "Sun, 27 Dec 2026 17:00:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6812,5 +6961,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T16:31:31.079504+00:00"
+  "updated_utc": "2026-12-27T17:01:19.962783+00:00"
 }
