@@ -4630,21 +4630,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "christmas",
-        "editorial",
-        "happy",
-        "holidays",
-        "lifers",
-        "lovely",
-        "merry",
-        "to",
-        "you"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-25T09:00:00+00:00"
-    },
-    {
-      "tokens": [
         "ces",
         "led",
         "mini",
@@ -4883,15 +4868,6 @@
       ],
       "source": "YouTube: Digital Foundry",
       "first_seen_utc": "2026-12-25T15:15:50+00:00"
-    },
-    {
-      "tokens": [
-        "28",
-        "lies",
-        "sugar"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-25T09:00:39+00:00"
     },
     {
       "tokens": [
@@ -5991,6 +5967,20 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-27T08:32:25+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "28",
+        "com",
+        "gematsu",
+        "lies",
+        "suga",
+        "sugar",
+        "www"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-25T15:43:45.998000+00:00"
     }
   ],
   "brief_pool": [
@@ -6636,18 +6626,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "621c33ac555ecd43cf8d",
-      "title": "Multiple AMD Ryzen generations get faster memory operations by removing 67 lines of Linux code",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/multiple-amd-ryzen-generations-get-faster-memory-operations-by-removing-67-lines-of-linux-code",
-      "summary": "AMD Zen 1 to Zen 4 CPUs get faster memory operations with Linux 7.5 removing 67 lines of code Linux 7.5 reduces Safe RET performance overhead on older AMD CPUs...\nKeep on reading: Multiple AMD Ryzen generations get faster memory operations by removing 67 lines of Linux code",
-      "published_utc": "2026-12-26T08:58:11+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6663,7 +6641,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 08:40:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 08:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
@@ -6677,14 +6655,14 @@
       "etag": "W/\"46569f1fe4facd8bf4bfac72e0871c65\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b30cf00-a85\"",
-      "last_modified": "Sun, 27 Dec 2026 08:40:32 GMT"
+      "etag": "W/\"6b30d3b0-a83\"",
+      "last_modified": "Sun, 27 Dec 2026 09:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 08:40:58 GMT"
+      "last_modified": "Sun, 27 Dec 2026 09:00:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6695,5 +6673,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T08:43:21.957159+00:00"
+  "updated_utc": "2026-12-27T09:01:01.254100+00:00"
 }
