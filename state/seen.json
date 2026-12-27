@@ -4666,22 +4666,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "7",
-        "amoled",
-        "dual",
-        "handheld",
-        "inch",
-        "modder",
-        "nvme",
-        "screen",
-        "ssds",
-        "turns"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-25T17:15:54+00:00"
-    },
-    {
-      "tokens": [
         "4",
         "58",
         "59",
@@ -6890,30 +6874,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "c609e68ee3cb484081a2",
-      "title": "Moore Threads to unveil new gaming GPU next week with claimed 50x ray tracing performance",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/moore-threads-to-unveil-new-gaming-gpu-next-week-with-claimed-50x-ray-tracing-performance",
-      "summary": "Moore Threads prepares Lushan gaming GPU reveal with hardware ray tracing and increased VRAM Moore Threads has confirmed plans to present its next-generation desktop GPU at the MUSA Developer Conference...\nKeep on reading: Moore Threads to unveil new gaming GPU next week with claimed 50x ray tracing performance",
-      "published_utc": "2026-12-26T17:15:31+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "1e7e56612d864bf14325",
-      "title": "NFS Underground 2 Unreal Engine 5 Fan Remake Demo 2 Released",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/nfs-underground-2-unreal-engine-5-fan-remake-demo-2-released/",
-      "summary": "It’s been a while since our last look at the Unreal Engine 5 fan remake of Need for Speed: Underground 2. And, from the looks of it, its latest demo has been leaked online. As such, you can download and play it right now. The reason I’m saying that the demo was leaked is that … Continue reading NFS Underground 2 Unreal Engine 5 Fan Remake Demo 2 Released →",
-      "published_utc": "2026-12-26T17:07:07+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6929,7 +6889,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 16:56:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 17:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"a6ebe923d3df74e0751afbc29819c23e\"",
@@ -6943,14 +6903,14 @@
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b314430-aaf\"",
-      "last_modified": "Sun, 27 Dec 2026 17:00:32 GMT"
+      "etag": "W/\"6b314b38-ab0\"",
+      "last_modified": "Sun, 27 Dec 2026 17:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 17:00:54 GMT"
+      "last_modified": "Sun, 27 Dec 2026 17:30:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6961,5 +6921,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T17:01:19.962783+00:00"
+  "updated_utc": "2026-12-27T17:30:55.499060+00:00"
 }
