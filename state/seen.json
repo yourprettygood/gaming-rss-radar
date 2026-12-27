@@ -1,5 +1,6 @@
 {
   "seen": {
+    "688fd231eafc7b9d2897": "2026-12-27T15:24:07+00:00",
     "54ea0451b8ca33b791dd": "2026-12-27T14:28:00+00:00",
     "17e278c2639f7c9c5e73": "2026-12-27T14:00:18+00:00",
     "7b1d97cdf3596226947a": "2026-12-27T14:00:00+00:00",
@@ -64,6 +65,7 @@
     "9c0dc6179b0b54f265ae": "2026-12-26T15:18:11+00:00",
     "99d03134eedc0fece322": "2026-12-26T15:00:00+00:00",
     "1b6d19445daa3319374c": "2026-12-26T14:57:39+00:00",
+    "260d9ae0a01fb401f121": "2026-12-26T14:56:13+00:00",
     "0bb8ce96279af5f0fb92": "2026-12-26T14:32:51+00:00",
     "c5889583fd07c55f6f32": "2026-12-26T14:06:12+00:00",
     "24dcfd3ea3fa56db0f55": "2026-12-26T14:00:32+00:00",
@@ -4629,6 +4631,14 @@
       "sent_utc": "2026-12-27T13:31:42.629745+00:00",
       "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
       "tier": "HOT"
+    },
+    {
+      "topic": "steam-deck-sales-drop-76-percent-2026",
+      "summary": "Steam Deck sales dropped 76 percent in 2026",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-27T15:31:36.112894+00:00",
+      "url": "https://videocardz.com/newz/steam-deck-sales-reportedly-fell-by-76-in-2026-amid-price-hikes",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4640,29 +4650,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "collection",
-        "digital",
-        "foundry",
-        "john",
-        "linneman",
-        "of",
-        "year"
-      ],
-      "source": "YouTube: Digital Foundry",
-      "first_seen_utc": "2026-12-25T15:15:50+00:00"
-    },
-    {
-      "tokens": [
-        "jailbreak",
-        "open",
-        "portal",
-        "source"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-25T15:24:34+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -6002,9 +5989,55 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-27T14:28:00+00:00"
+    },
+    {
+      "tokens": [
+        "030",
+        "df",
+        "empire",
+        "ft",
+        "harper",
+        "making",
+        "of",
+        "retro",
+        "shadows",
+        "star",
+        "super",
+        "wars"
+      ],
+      "source": "YouTube: Digital Foundry",
+      "first_seen_utc": "2026-12-26T14:56:13+00:00"
+    },
+    {
+      "tokens": [
+        "76",
+        "amid",
+        "by",
+        "deck",
+        "fell",
+        "hikes",
+        "in",
+        "price",
+        "sales"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-27T15:24:07+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "steam-deck-sales-drop-76-percent-2026",
+      "title": "Продажи Steam Deck рухнули на 76% в 2026 году из-за роста цен",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/steam-deck-sales-reportedly-fell-by-76-in-2026-amid-price-hikes",
+      "summary": "Анализ Boiling Steam показал, что Valve продала около 270 тысяч Steam Deck в 2026 году по сравнению с 1,13 млн единиц в 2025 году. Падение продаж связано с дефицитом памяти и повышением цен в мае: модель на 512GB подорожала с $549 до $789, а на 1TB — с $649 до $949. Valve официально не публикует данные, а расчеты строятся на недельных чартах Steam.",
+      "published_utc": "2026-12-27T15:31:36.112894+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Данные основаны на неофициальном анализе Boiling Steam, так как Valve не раскрывает точные цифры продаж."
+    },
     {
       "id": "54ea0451b8ca33b791dd",
       "title": "Palit now lets gamers paint and design custom graphics cards directly in their browser",
@@ -6719,30 +6752,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "final-fantasy-7-rebirth-pc-path-tracing-mod-digital-foundry",
-      "title": "Digital Foundry оценила мод с пут-трейсингом для Final Fantasy 7 Rebirth",
-      "source": "YouTube: Digital Foundry",
-      "url": "https://www.youtube.com/watch?v=0b4s10uKLcw",
-      "summary": "Команда Digital Foundry протестировала находящийся в разработке мод с полноценным пут-трейсингом для Final Fantasy 7 Rebirth. Модификация полностью перерабатывает систему освещения оригинальной игры, улучшая рассеянное и зеркальное глобальное освещение, тени и прорисовку персонажей.",
-      "published_utc": "2026-12-26T15:31:15.436289+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "playstation-portal-steam-link-jailbreak-update",
-      "title": "Утечка: PlayStation Portal взломали на прошивке 8.0.0 ради Steam Link",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/playstation-portal-reportedly-runs-steam-link-on-latest-jailbroken-firmware",
-      "summary": "Разработчик под ником scanf заявил о получении рут-доступа на PlayStation Portal с последней системной прошивкой 8.0.0 через эксплойт. Были опубликованы фото с установленными Chrome, Steam Link и Moonlight, однако модификации пока не сохраняются после перезагрузки, а сам код эксплойта не находится в публичном доступе. Отдельно разработчик milh0usec выпустил публичный джейлбрейк qLiteOut с поддержкой прошивки 6.0.0 дл",
-      "published_utc": "2026-12-26T15:31:15.436289+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6758,7 +6767,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 15:00:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 15:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b30264a-1248\"",
@@ -6772,14 +6781,14 @@
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b312810-a83\"",
-      "last_modified": "Sun, 27 Dec 2026 15:00:32 GMT"
+      "etag": "W/\"6b312f18-a85\"",
+      "last_modified": "Sun, 27 Dec 2026 15:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 15:00:58 GMT"
+      "last_modified": "Sun, 27 Dec 2026 15:30:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6790,5 +6799,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-26T20:31:03.309182+00:00",
-  "updated_utc": "2026-12-27T15:01:06.898484+00:00"
+  "updated_utc": "2026-12-27T15:31:36.481970+00:00"
 }
