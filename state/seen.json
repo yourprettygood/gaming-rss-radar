@@ -1,5 +1,6 @@
 {
   "seen": {
+    "66b5350d1186576473fd": "2026-12-28T08:55:22+00:00",
     "5bdd7ebf471454ab0437": "2026-12-28T07:55:25+00:00",
     "ac7bac5aa35f6a8a797c": "2026-12-28T06:35:49+00:00",
     "74bffdb413776a09fe1f": "2026-12-28T06:16:01+00:00",
@@ -4498,8 +4499,7 @@
     "864cd296f66d59d061c6": "2024-05-21T15:04:44+00:00",
     "606fdb98552088882d2f": "2024-03-20T00:19:24+00:00",
     "3cf5e17b1b54be2801ae": "2024-03-20T00:18:36+00:00",
-    "a89e4a5ad8e11c97e2af": "2024-02-21T15:03:42+00:00",
-    "639b529d2cdd71c7c0c1": "2023-12-22T12:00:43+00:00"
+    "a89e4a5ad8e11c97e2af": "2024-02-21T15:03:42+00:00"
   },
   "recent_alerts": [
     {
@@ -4676,6 +4676,14 @@
       "source": "Nintendo Life",
       "sent_utc": "2026-12-28T06:31:09.615414+00:00",
       "url": "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
+      "tier": "HOT"
+    },
+    {
+      "topic": "seagate-apologizes-cyberpunk-2077-ssd-destruction",
+      "summary": "Seagate apologizes and replaces destroyed rare Cyberpunk 2077 SSD",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-28T09:31:36.865688+00:00",
+      "url": "https://videocardz.com/newz/seagate-apologizes-and-offers-replacement-after-destroying-1000-cyberpunk-2077-ssd",
       "tier": "HOT"
     }
   ],
@@ -6107,9 +6115,37 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-28T07:55:25+00:00"
+    },
+    {
+      "tokens": [
+        "000",
+        "1",
+        "2077",
+        "apologizes",
+        "cyberpunk",
+        "destroying",
+        "offers",
+        "replacement",
+        "seagate",
+        "ssd"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-28T08:55:22+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "seagate-apologizes-cyberpunk-2077-ssd-destruction",
+      "title": "Seagate извинилась за утилизацию редкого SSD Cyberpunk 2077 стоимостью $1000",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/seagate-apologizes-and-offers-replacement-after-destroying-1000-cyberpunk-2077-ssd",
+      "summary": "Ютубер Avrona отправил Seagate на восстановление данных лимитированный 1ТБ SSD FireCuda 520 в стиле Cyberpunk 2077 (тираж всего 2077 штук, текущая цена около $1000). Компания обещала вернуть уникальный жёлтый радиатор с RGB, но утилизировала и SSD, и радиатор, изначально отказав в компенсации. Лишь после того как огласка на Reddit превысила 21 000 апвоутов, Seagate извинилась и согласилась выслать замену.",
+      "published_utc": "2026-12-28T09:31:36.865688+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "5bdd7ebf471454ab0437",
       "title": "Intel Core Ultra 4970K and 4870K BFC CPUs receive first retail listings, 144MB cache starting below Ryzen 9 9950X3D pricing",
@@ -6722,19 +6758,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ps4-homebrew-120hz-frame-generation-discord",
-      "title": "Энтузиасты добавили на PS4 вывод 120 Гц, генерацию кадров и Discord",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/playstation-4-gets-unofficial-120hz-output-4x-frame-generation-and-discord-voice-chat",
-      "summary": "На взломанных консолях PS4 с прошивкой GoldHEN вышли два неофициальных проекта. Плагин VCFG 2.38-beta2 добавляет вывод 1080p при 120 Гц и генерацию кадров до 4X: например, Red Dead Redemption 2 выдает до 110 FPS при 3X-генерации с базы в 36 FPS, а Rocket League разгоняется с 60 до 120 FPS. Второй проект, Dcord PS4 1.0, приносит на консоль неофициальный клиент Discord с поддержкой чата, но создатели предупреждают о ри",
-      "published_utc": "2026-12-27T09:31:06.310806+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Все данные подтверждены публикацией VideoCardz и реддит-разработчиками u/Melnikovvv и u/TheGamerSReal"
     }
   ],
   "feed_cache": {
@@ -6750,7 +6773,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 08:58:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 09:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b31e523-12e8\"",
@@ -6764,14 +6787,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b322530-aaf\"",
-      "last_modified": "Mon, 28 Dec 2026 09:00:32 GMT"
+      "etag": "W/\"6b322c38-ab0\"",
+      "last_modified": "Mon, 28 Dec 2026 09:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 09:00:03 GMT"
+      "last_modified": "Mon, 28 Dec 2026 09:30:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6782,5 +6805,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T09:01:14.727966+00:00"
+  "updated_utc": "2026-12-28T09:31:37.305247+00:00"
 }
