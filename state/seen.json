@@ -1,6 +1,8 @@
 {
   "seen": {
+    "0f0b4a15fd9bc508635f": "2026-12-28T17:28:13+00:00",
     "fe32d63e017106a4d958": "2026-12-28T17:00:00+00:00",
+    "25bbf0bb0eacb6725133": "2026-12-28T16:20:27+00:00",
     "5f473e773b55acaa76dc": "2026-12-28T16:11:35+00:00",
     "0f1c21c201c84f88bb6c": "2026-12-28T16:00:30+00:00",
     "174c8323f20d5bc2be0a": "2026-12-28T16:00:00+00:00",
@@ -4497,9 +4499,7 @@
     "4b533f88eb1c83ffc7f8": "2026-08-14T09:21:00+00:00",
     "d22282184d4f2753c672": "2026-08-12T14:19:00+00:00",
     "ec1527e35b4d46b15ce9": "2026-08-12T12:46:00+00:00",
-    "7d2bb8023b6528ae0aae": "2026-08-10T13:16:00+00:00",
-    "a1da958babb89c3474d4": "2026-08-07T09:39:00+00:00",
-    "5dd1e0e9a9322c7cc732": "2026-08-06T14:10:34+00:00"
+    "7d2bb8023b6528ae0aae": "2026-08-10T13:16:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4709,6 +4709,14 @@
       "sent_utc": "2026-12-28T15:02:34.429314+00:00",
       "url": "https://videocardz.com/newz/modders-successfully-unlock-disabled-cuda-cores-on-nvidia-geforce-rtx-40-gpus",
       "tier": "RED"
+    },
+    {
+      "topic": "asrock-steamos-pc-ces-2027",
+      "summary": "ASRock to showcase SteamOS gaming PC at CES 2027",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-28T17:31:37.211401+00:00",
+      "url": "https://videocardz.com/newz/asrock-to-showcase-8l-steamos-gaming-pc-with-radeon-rx-9060-xt-16gb-at-ces-2027",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4720,39 +4728,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "5",
-        "demo",
-        "engine",
-        "fan",
-        "nfs",
-        "released",
-        "underground",
-        "unreal"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-26T17:07:07+00:00"
-    },
-    {
-      "tokens": [
-        "50x",
-        "claimed",
-        "gpu",
-        "moore",
-        "next",
-        "performance",
-        "ray",
-        "threads",
-        "to",
-        "tracing",
-        "unveil",
-        "week"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-26T17:15:31+00:00"
-    },
     {
       "tokens": [
         "added",
@@ -6224,9 +6199,63 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-28T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "16gb",
+        "8l",
+        "9060",
+        "asrock",
+        "at",
+        "ces",
+        "radeon",
+        "rx",
+        "steamos",
+        "to",
+        "xt"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-28T16:20:27+00:00"
+    },
+    {
+      "tokens": [
+        "710hz",
+        "aoc",
+        "introduces",
+        "ips",
+        "mode",
+        "monitor",
+        "triple"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-28T17:28:13+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "asrock-steamos-pc-ces-2027",
+      "title": "ASRock везет на CES 2027 компактный SteamOS-ПК с Radeon RX 9060 XT",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/asrock-to-showcase-8l-steamos-gaming-pc-with-radeon-rx-9060-xt-16gb-at-ces-2027",
+      "summary": "Система на базе DeskMeet X600 объемом 8 литров оснащена сокетом AM5 для процессоров Ryzen 7000/8000/9000 и видеокартой Radeon RX 9060 XT Pro 16GB. Карта имеет 2048 потоковых процессоров, частоту до 3230 МГц и 16GB памяти GDDR6. ПК поддерживает до 4 модулей DDR5, два слота M.2 и оснащен блоком питания на 500W.",
+      "published_utc": "2026-12-28T17:31:37.211401+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "0f0b4a15fd9bc508635f",
+      "title": "AOC introduces 710Hz triple-mode IPS gaming monitor",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/aoc-introduces-710hz-triple-mode-ips-gaming-monitor",
+      "summary": "AOC joins Philips with a 710Hz gaming monitor AOC has added the Q27G41SE6 gaming monitor to its Chinese product catalog. The new model features a 27-inch Fast IPS panel with...\nKeep on reading: AOC introduces 710Hz triple-mode IPS gaming monitor",
+      "published_utc": "2026-12-28T17:28:13+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "fe32d63e017106a4d958",
       "title": "The Elder Scrolls: A Legacy of Innovation",
@@ -6757,19 +6786,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "gtx-1080-ti-doom-the-dark-ages-mod",
-      "title": "GTX 1080 Ti «оживила» DOOM: The Dark Ages: 64 FPS без поддержки RTX",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/geforce-gtx-1080-ti-runs-doom-the-dark-ages-at-64-fps-despite-not-meeting-minimum-requirements",
-      "summary": "Разработчик MrKrut0y выпустил мод DoomPascal 0.2.0, который обходит обязательные требования к аппаратному рейтрейсингу. На системе с Ryzen 5 5600 и GTX 1080 Ti игра выдает около 64 FPS в 1080p на пресете Handheld PC. Мод использует кастомный Vulkan-прокси и транслятор шейдеров, но возможны баги с тенями и мерцанием.",
-      "published_utc": "2026-12-27T17:01:19.492860+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (VideoCardz, Wccftech, Hardware Busters)"
     }
   ],
   "feed_cache": {
@@ -6785,7 +6801,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 16:58:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 17:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a56dce534c4c68fcac56a609d2c7b989\"",
@@ -6799,14 +6815,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b329484-a9d\"",
-      "last_modified": "Mon, 28 Dec 2026 16:55:32 GMT"
+      "etag": "W/\"6b329cb8-a9d\"",
+      "last_modified": "Mon, 28 Dec 2026 17:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 16:59:23 GMT"
+      "last_modified": "Mon, 28 Dec 2026 17:29:46 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6817,5 +6833,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T17:00:54.559930+00:00"
+  "updated_utc": "2026-12-28T17:31:37.692982+00:00"
 }
