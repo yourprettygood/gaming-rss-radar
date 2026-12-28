@@ -1,5 +1,7 @@
 {
   "seen": {
+    "acde237eb57f471fd2c0": "2026-12-28T10:59:30+00:00",
+    "76141549f829a8e24fbe": "2026-12-28T10:32:34+00:00",
     "e39a014b50c6fe2669d0": "2026-12-28T09:40:31+00:00",
     "66b5350d1186576473fd": "2026-12-28T08:55:22+00:00",
     "5bdd7ebf471454ab0437": "2026-12-28T07:55:25+00:00",
@@ -4497,9 +4499,7 @@
     "08318cc725e965da2442": "2024-11-15T22:13:33+00:00",
     "c4a8432169fb3711c63e": "2024-10-01T16:12:51+00:00",
     "3d755b9478afe300255b": "2024-06-20T07:01:34+00:00",
-    "864cd296f66d59d061c6": "2024-05-21T15:04:44+00:00",
-    "606fdb98552088882d2f": "2024-03-20T00:19:24+00:00",
-    "3cf5e17b1b54be2801ae": "2024-03-20T00:18:36+00:00"
+    "864cd296f66d59d061c6": "2024-05-21T15:04:44+00:00"
   },
   "recent_alerts": [
     {
@@ -4669,6 +4669,14 @@
       "sent_utc": "2026-12-28T09:31:36.865688+00:00",
       "url": "https://videocardz.com/newz/seagate-apologizes-and-offers-replacement-after-destroying-1000-cyberpunk-2077-ssd",
       "tier": "HOT"
+    },
+    {
+      "topic": "kingdom-hearts-4-launch-2027-confirmed",
+      "summary": "Kingdom Hearts 4 confirmed for 2027 release",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-28T11:02:39.722145+00:00",
+      "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4680,56 +4688,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "0",
-        "52",
-        "elder",
-        "iii",
-        "morrowind",
-        "openmw",
-        "released",
-        "scrolls"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-26T10:45:15+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "available",
-        "download",
-        "of",
-        "pikmin",
-        "port",
-        "unofficial"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-26T10:55:35+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "already",
-        "firmware",
-        "jailbroken",
-        "latest",
-        "sony"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-26T10:52:39+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "jenny",
-        "of",
-        "top",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-26T11:00:00+00:00"
-    },
     {
       "tokens": [
         "aorus",
@@ -6090,9 +6048,77 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-28T09:40:31+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "of",
+        "robert",
+        "top",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-27T11:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "70",
+        "90",
+        "accounted",
+        "akihabara",
+        "amd",
+        "at",
+        "cpu",
+        "japan",
+        "of",
+        "reaching",
+        "ryzen",
+        "sales"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-28T10:32:34+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "co",
+        "development",
+        "director",
+        "finish",
+        "hearts",
+        "in",
+        "kingdom"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-28T10:59:30+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "kingdom-hearts-4-launch-2027-confirmed",
+      "title": "Kingdom Hearts 4 официально выйдет в 2027 году",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+      "summary": "Содиректор игры Тай Ясуэ подтвердил в интервью Famitsu, что разработка завершится и релиз состоится в 2027 году. Проект выйдет на PS5, Xbox Series X/S, Switch 2 и PC, а за его создание отвечает Creative Studio 1 под руководством Наоки Хамагути.",
+      "published_utc": "2026-12-28T11:02:39.722145+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Eurogamer, Gematsu, The Escapist, VideoGamer)"
+    },
+    {
+      "id": "76141549f829a8e24fbe",
+      "title": "AMD Ryzen accounted for 70% of Japan’s Akihabara CPU sales, reaching 90% at some store",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/amd-ryzen-accounted-for-70-of-japans-akihabara-cpu-sales-reaching-90-at-some-store",
+      "summary": "AMD Ryzen accounted for up to 90% of CPU sales at some Tokyo retailers Japanese hardware retailers have shared their CPU sales estimates for 2026. According to ITmedia's survey of...\nKeep on reading: AMD Ryzen accounted for 70% of Japan’s Akihabara CPU sales, reaching 90% at some store",
+      "published_utc": "2026-12-28T10:32:34+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "e39a014b50c6fe2669d0",
       "title": "Thermaltake launches CAPO X Space Sand case that lets Intel and AMD coexist in one chassis",
@@ -6720,28 +6746,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 10:28:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 10:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b31e523-12e8\"",
       "last_modified": "Mon, 28 Dec 2026 04:27:15 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"5e4b9893bbc0c63dc5298b3f961164ab\"",
-      "last_modified": "Mon, 28 Dec 2026 10:21:23 GMT"
+      "etag": "W/\"e87e9092cacd1d9c3a6a53a40f6a2291\"",
+      "last_modified": "Mon, 28 Dec 2026 10:53:42 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b323a48-aaf\"",
-      "last_modified": "Mon, 28 Dec 2026 10:30:32 GMT"
+      "etag": "W/\"6b324151-aaf\"",
+      "last_modified": "Mon, 28 Dec 2026 11:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
+      "last_modified": "Mon, 28 Dec 2026 10:59:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 10:30:56 GMT"
+      "last_modified": "Mon, 28 Dec 2026 11:01:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6752,5 +6778,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T10:31:12.466321+00:00"
+  "updated_utc": "2026-12-28T11:02:40.171826+00:00"
 }
