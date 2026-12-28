@@ -4503,14 +4503,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "zelda-a-link-to-the-past-pc-hd-fan-remaster",
-      "summary": "Zelda A Link to the Past PC HD Fan Remaster Released",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-24T23:31:14.070524+00:00",
-      "url": "https://www.dsogaming.com/news/the-legend-of-zelda-a-link-to-the-past-pc-hd-fan-remaster-released/",
-      "tier": "HOT"
-    },
-    {
       "topic": "dark-souls-3-path-tracing-mod-release",
       "summary": "Dark Souls 3 Path Tracing Mod Released",
       "source": "DSOGaming",
@@ -4680,20 +4672,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "664",
-        "issue",
-        "playing",
-        "point",
-        "talking",
-        "weekend",
-        "what",
-        "you"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-26T00:00:00+00:00"
-    },
     {
       "tokens": [
         "ambitions",
@@ -6061,6 +6039,19 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-27T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "26th",
+        "playing",
+        "point",
+        "talking",
+        "weekend",
+        "what",
+        "you"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-26T10:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -6677,18 +6668,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "75a9be578335d94029f7",
-      "title": "Nintendo Music Celebrates The Holiday Season With A Wii U Soundtrack",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
-      "summary": "Happy Holidays from Nintendo Land.\nThe Nintendo Music app has received regular updates in 2026, and this week to celebrate the festive period, the Nintendo Land soundtrack has been added.\nIf you’re not familiar with this party game, it was released as a launch title for the Wii U in 2012 and is the fifth top-selling game in the system’s history, shifting 5.21 million copies . Sales came from not only the title being ",
-      "published_utc": "2026-12-27T00:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6704,7 +6683,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sun, 27 Dec 2026 23:30:00 GMT"
+      "last_modified": "Sun, 27 Dec 2026 23:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"a6ebe923d3df74e0751afbc29819c23e\"",
@@ -6718,14 +6697,14 @@
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b319f98-ab0\"",
-      "last_modified": "Sun, 27 Dec 2026 23:30:32 GMT"
+      "etag": "W/\"6b31a6a0-aaf\"",
+      "last_modified": "Mon, 28 Dec 2026 00:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sun, 27 Dec 2026 23:26:46 GMT"
+      "last_modified": "Mon, 28 Dec 2026 00:01:06 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6736,5 +6715,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-27T23:30:52.446772+00:00"
+  "updated_utc": "2026-12-28T00:01:09.894306+00:00"
 }
