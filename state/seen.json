@@ -4503,14 +4503,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "digital-foundry-goty-2026-john-linneman",
-      "summary": "John Linneman from Digital Foundry picks personal Games of the Year 2026",
-      "source": "YouTube: Digital Foundry",
-      "sent_utc": "2026-12-25T15:31:42.226176+00:00",
-      "url": "https://www.youtube.com/watch?v=-BWY0nOplMU",
-      "tier": "HOT"
-    },
-    {
       "topic": "playstation-portal-open-source-jailbreak",
       "summary": "PlayStation Portal receives open-source temporary root jailbreak",
       "source": "VideoCardz",
@@ -4738,47 +4730,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "in",
-        "licensed",
-        "review",
-        "ruled",
-        "year"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-26T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "7",
-        "blade",
-        "flashy",
-        "incredible",
-        "intense",
-        "is",
-        "of",
-        "phantom",
-        "year",
-        "zero"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-26T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "crossroads",
-        "fighter",
-        "fighting",
-        "in",
-        "like",
-        "looks",
-        "to",
-        "virtua"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-26T16:00:54+00:00"
-    },
-    {
-      "tokens": [
         "amd",
         "film",
         "finds",
@@ -4871,18 +4822,6 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-26T18:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "consoles",
-        "council",
-        "entergram",
-        "even",
-        "holes",
-        "student"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-26T16:00:21+00:00"
     },
     {
       "tokens": [
@@ -6240,6 +6179,23 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-28T15:22:07+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "com",
+        "consoles",
+        "council",
+        "ente",
+        "entergram",
+        "even",
+        "gematsu",
+        "holes",
+        "student",
+        "www"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-26T18:49:31.376000+00:00"
     }
   ],
   "brief_pool": [
@@ -6794,67 +6750,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "bfaa4255d7d76b28d68d",
-      "title": "Will Resident Evil Veronica finally give the Dreamcast classic the mainstream recognition it deserves?",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves/",
-      "summary": "2027 Preview: Capcom is keen to introduce Claire's adventure to a new generation of players…\nSource",
-      "published_utc": "2026-12-27T16:00:51+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "d709d6f62bbd7a6de03a",
-      "title": "Top 10 XBOX Game Pass Games To Play In 2027",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/top-10-xbox-game-pass-games-to-play-in-2027/",
-      "summary": "Here are ten of the best games that you should find the time to play in 2027, all of which are available on XBOX Game Pass.",
-      "published_utc": "2026-12-27T16:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "a6cad97390e5b6abc691",
-      "title": "Game of the Year: #6 - Saros Is a Dazzling Second Act in Housemarque's Generational Shooter Duology",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-6-saros-is-a-dazzling-second-act-in-housemarques-generational-shooter-duology",
-      "summary": "Total eclipse.\nHousemarque is one of my favourite game studios working today, and that's in no small part because of its output during the PS5 generation.\nI absolutely love Saros , an arcadey third-person shooter that's only really matched by its older sibling, Returnal . What a pair.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-27T16:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "ca4ab005ad8e271c885a",
-      "title": "Feature: My Parents Bought An N64 To Stay Sane With A Nightmare Newborn (Me)",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/my-parents-bought-an-n64-to-stay-sane-with-a-nightmare-newborn-me",
-      "summary": "\"We didn't play it for recreation, we played it as therapy\".\nOver the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in June. Enjoy!\nThe N64 is 30 years old! We're running a series of articles celebrating the 64-bit machine, its industry-shaping software, and its effect on a generation of gamers.\nRead the full ",
-      "published_utc": "2026-12-27T16:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "steam-deck-sales-drop-76-percent-2026",
-      "title": "Продажи Steam Deck рухнули на 76% в 2026 году из-за роста цен",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/steam-deck-sales-reportedly-fell-by-76-in-2026-amid-price-hikes",
-      "summary": "Анализ Boiling Steam показал, что Valve продала около 270 тысяч Steam Deck в 2026 году по сравнению с 1,13 млн единиц в 2025 году. Падение продаж связано с дефицитом памяти и повышением цен в мае: модель на 512GB подорожала с $549 до $789, а на 1TB — с $649 до $949. Valve официально не публикует данные, а расчеты строятся на недельных чартах Steam.",
-      "published_utc": "2026-12-27T15:31:36.112894+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Данные основаны на неофициальном анализе Boiling Steam, так как Valve не раскрывает точные цифры продаж."
     }
   ],
   "feed_cache": {
@@ -6870,11 +6765,11 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 15:26:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 15:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"d2db65e4276244728eed54b8bbdc275b\"",
-      "last_modified": "Mon, 28 Dec 2026 14:59:10 GMT"
+      "etag": "\"a56dce534c4c68fcac56a609d2c7b989\"",
+      "last_modified": "Mon, 28 Dec 2026 15:51:34 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"bbc4709d8db410ac8e547c31867fe3ca\"",
@@ -6884,14 +6779,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b328098-ace\"",
-      "last_modified": "Mon, 28 Dec 2026 15:30:32 GMT"
+      "etag": "W/\"6b3287a0-acb\"",
+      "last_modified": "Mon, 28 Dec 2026 16:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 15:30:55 GMT"
+      "last_modified": "Mon, 28 Dec 2026 15:58:16 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6902,5 +6797,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T15:31:20.150012+00:00"
+  "updated_utc": "2026-12-28T16:01:09.644436+00:00"
 }
