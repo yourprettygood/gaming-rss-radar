@@ -4730,70 +4730,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "15",
-        "570",
-        "bar",
-        "bios",
-        "enabled",
-        "flashing",
-        "intel",
-        "old",
-        "on",
-        "platform",
-        "radeon",
-        "resizable"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-26T19:55:08+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "as",
-        "boring",
-        "gta",
-        "in",
-        "isn",
-        "jason",
-        "really",
-        "think",
-        "you"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-26T20:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "bothered",
-        "don",
-        "feature",
-        "frontiers",
-        "going",
-        "know",
-        "platinum",
-        "really",
-        "sonic",
-        "why"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-26T20:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "feature",
-        "last",
-        "mum",
-        "ocarina",
-        "of",
-        "thank",
-        "time",
-        "you"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-26T20:00:00+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "gta",
         "how",
@@ -6682,23 +6618,11 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "6ea3ebf9a1622b02b426",
-      "title": "Do We Really Need PS6 or XBOX Project Helix in 2027?",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/do-we-really-need-ps6-or-xbox-project-helix-in-2027/",
-      "summary": "Sony and Microsoft are planning next-gen hardware, but between rising component costs and long dev cycles, 2027 is too early",
-      "published_utc": "2026-12-27T20:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"0d7c6c591ce1aa88140a52a88b95f6bd\""
+      "etag": "\"20d9f62b3109d3955dcceaaeb1ae99dd\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"5d1124716ed06974165161ca57038a65\"",
@@ -6709,7 +6633,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 19:28:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 19:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a56dce534c4c68fcac56a609d2c7b989\"",
@@ -6723,14 +6647,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b32b8d8-a9d\"",
-      "last_modified": "Mon, 28 Dec 2026 19:30:32 GMT"
+      "etag": "W/\"6b32bfe0-a9a\"",
+      "last_modified": "Mon, 28 Dec 2026 20:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 19:30:44 GMT"
+      "last_modified": "Mon, 28 Dec 2026 19:59:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6741,5 +6665,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T19:31:17.400638+00:00"
+  "updated_utc": "2026-12-28T20:01:04.725237+00:00"
 }
