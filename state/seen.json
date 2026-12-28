@@ -1,7 +1,9 @@
 {
   "seen": {
+    "304bc5a25002dc8f7462": "2026-12-28T12:20:10+00:00",
     "f5aefa79d142333e3577": "2026-12-28T12:00:00+00:00",
     "c67e1638689cb05b6fb0": "2026-12-28T12:00:00+00:00",
+    "a6e71146b816aadd9083": "2026-12-28T12:00:00+00:00",
     "980648f492573ef151d6": "2026-12-28T11:49:03+00:00",
     "d1646ac55db53e2ea0d5": "2026-12-28T11:03:28+00:00",
     "0a944ac14da3115bf2ad": "2026-12-28T11:00:00+00:00",
@@ -4497,9 +4499,7 @@
     "1d1907bb62101b5302c9": "2025-04-15T13:08:50+00:00",
     "7f41e2463e9b4f49a9b2": "2025-04-02T14:30:19+00:00",
     "8746d1fbca963acb397a": "2025-04-02T14:30:10+00:00",
-    "5311f21eb94a6f1418d4": "2024-12-13T01:20:41+00:00",
-    "f12c67df58732ad0a286": "2024-11-15T22:13:50+00:00",
-    "62225e876794c079724d": "2024-11-15T22:13:45+00:00"
+    "5311f21eb94a6f1418d4": "2024-12-13T01:20:41+00:00"
   },
   "recent_alerts": [
     {
@@ -4677,6 +4677,14 @@
       "sent_utc": "2026-12-28T11:02:39.722145+00:00",
       "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
       "tier": "RED"
+    },
+    {
+      "topic": "pokemon-winds-and-waves-development-leaks",
+      "summary": "Game Freak updates Pokémon Winds and Waves development amid leaks",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-28T12:31:31.368090+00:00",
+      "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -6124,9 +6132,50 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-28T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "point",
+        "predictions",
+        "talking"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-28T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "christmas",
+        "development",
+        "freak",
+        "going",
+        "is",
+        "leaks",
+        "mon",
+        "pok",
+        "strong",
+        "waves",
+        "winds"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-28T12:20:10+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "pokemon-winds-and-waves-development-leaks",
+      "title": "Разработка Pokémon Winds and Waves кипит на фоне утечки геймплея",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+      "summary": "Директор Game Freak Сигэру Омори заявил в интервью Famitsu, что разработка Pokémon Winds and Waves и Pokopia Expansion Pass идет полным ходом, сохранив окно релиза на 2027 год для Switch 2. Тем временем инсайдер Centro Leaks слил ролики ранней сборки от июля 2024 года, где показаны битва Чаризарда с несколькими врагами, бросок покебола в стиле Legends: Arceus и новая погодная механика «Маджинизация».",
+      "published_utc": "2026-12-28T12:31:31.368090+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Подтверждено данными из интервью Famitsu и утечкой от Centro Leaks."
+    },
     {
       "id": "f5aefa79d142333e3577",
       "title": "The Best Counter-Strike Moments of 2026",
@@ -6147,6 +6196,18 @@
       "summary": "It's hard to know what to do with a Mutated Strawberry, and you're posed with this very dilemma in GTA 6, thanks to Kyle McKittrick.",
       "published_utc": "2026-12-28T12:00:00+00:00",
       "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a6e71146b816aadd9083",
+      "title": "Talking Point: Our 2027 Nintendo And Switch 2 Predictions",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/talking-point-our-2027-nintendo-and-switch-2-predictions",
+      "summary": "Our hopes for 2027 and the games we're most excited to play.\nRemember when we were gearing up for our first full year with the Switch 2? That was a whole 12 months ago. A lot has happened in 2026, and it was a jam-packed year for video games, but 2027 looks even more stacked.\nWe already know a bit more about Nintendo's 2027 than we did this time last year about its 2026, but there's still plenty of open space for the",
+      "published_utc": "2026-12-28T12:00:00+00:00",
+      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -6632,66 +6693,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: VideoCardz"
-    },
-    {
-      "id": "ba49f1a9c00ea2d32a7f",
-      "title": "How to Build Chongyun After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/chongyun-build-guide-genshin-impact/",
-      "summary": "Here is how you should build Chongyun with the best Artifact sets and team comps after the Genshin Impact 7.4 Liyue character buffs.",
-      "published_utc": "2026-12-27T12:07:43+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "0a98125926a20bb40d37",
-      "title": "How to Build Yanfei After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/yanfei-build-guide-genshin-impact/",
-      "summary": "Here are the best Artifacts and team compositions for the best Yanfei build after the Genshin Impact Version 7.4 Liyue character buffs.",
-      "published_utc": "2026-12-27T12:07:41+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "f80a1e2150effc3917e3",
-      "title": "How to Build Keqing After Genshin Impact 7.4 Liyue Character Buffs—Best Artifacts, Teams, & More",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/keqing-build-guide-genshin-impact/",
-      "summary": "Here is how you should build Keqing with the best Artifacts and teams after the Genshin Impact Version 7.4 Liyue character buffs.",
-      "published_utc": "2026-12-27T12:04:16+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "e559335a939c8be9b3b4",
-      "title": "How to Build Zhongli After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/zhongli-build-guide-genshin-impact/",
-      "summary": "Here's how you should build Zhongli with his best Artifacts and weapon after the Genshin Impact Version 7.4 Liyue character buffs.",
-      "published_utc": "2026-12-27T12:04:13+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "bungie-marathon-unreal-engine-5-remake",
-      "title": "Энтузиаст воссоздает классическую Marathon от Bungie на движке Unreal Engine 5",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/videotrailer-news/someone-is-remaking-bungies-marathon-in-unreal-engine-5/",
-      "summary": "Один из разработчиков-одиночек создал фанатский ремейк классического шутера Marathon от студии Bungie на современном движке Unreal Engine 5. Подробности геймплея и масштаб проекта пока не раскрываются.",
-      "published_utc": "2026-12-27T12:01:13.071975+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6707,28 +6708,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 11:58:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 12:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b31e523-12e8\"",
       "last_modified": "Mon, 28 Dec 2026 04:27:15 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"90316e80471e62a3f306b1cd0503b983\"",
-      "last_modified": "Mon, 28 Dec 2026 12:00:00 GMT"
+      "etag": "W/\"0eaed9e268ff2869931a8feb2c540261\"",
+      "last_modified": "Mon, 28 Dec 2026 12:06:31 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b324f61-aaf\"",
-      "last_modified": "Mon, 28 Dec 2026 12:00:33 GMT"
+      "etag": "W/\"6b325669-ab0\"",
+      "last_modified": "Mon, 28 Dec 2026 12:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Mon, 28 Dec 2026 10:59:30 GMT"
+      "last_modified": "Mon, 28 Dec 2026 12:20:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 12:01:04 GMT"
+      "last_modified": "Mon, 28 Dec 2026 12:31:15 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6739,5 +6740,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T12:01:12.034002+00:00"
+  "updated_utc": "2026-12-28T12:31:31.904027+00:00"
 }
