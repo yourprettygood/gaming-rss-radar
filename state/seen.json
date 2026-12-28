@@ -4690,37 +4690,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "0",
-        "7",
-        "adds",
-        "arena",
-        "escape",
-        "huge",
-        "locations",
-        "tarkov",
-        "two",
-        "update"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-26T07:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "code",
-        "control",
-        "head",
-        "on",
-        "promo",
-        "start",
-        "tarkov",
-        "untar",
-        "update"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-26T07:30:00+00:00"
-    },
-    {
-      "tokens": [
         "67",
         "amd",
         "by",
@@ -6781,7 +6750,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 06:56:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 07:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b31e523-12e8\"",
@@ -6795,14 +6764,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b320910-aae\"",
-      "last_modified": "Mon, 28 Dec 2026 07:00:32 GMT"
+      "etag": "W/\"6b321018-ab0\"",
+      "last_modified": "Mon, 28 Dec 2026 07:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 07:00:09 GMT"
+      "last_modified": "Mon, 28 Dec 2026 07:31:09 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6813,5 +6782,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T07:01:30.478295+00:00"
+  "updated_utc": "2026-12-28T07:31:11.045940+00:00"
 }
