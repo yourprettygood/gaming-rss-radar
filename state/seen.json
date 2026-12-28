@@ -1,5 +1,10 @@
 {
   "seen": {
+    "5f473e773b55acaa76dc": "2026-12-28T16:11:35+00:00",
+    "0f1c21c201c84f88bb6c": "2026-12-28T16:00:30+00:00",
+    "174c8323f20d5bc2be0a": "2026-12-28T16:00:00+00:00",
+    "07c93176c448719c3cca": "2026-12-28T16:00:00+00:00",
+    "dc0ae2651f47f261c3d1": "2026-12-28T16:00:00+00:00",
     "083b9fe47ac1342a1ad9": "2026-12-28T15:22:07+00:00",
     "920b011b85e962f9a7b5": "2026-12-28T15:00:00+00:00",
     "31f78f298da66d0062c9": "2026-12-28T14:57:46+00:00",
@@ -4494,22 +4499,9 @@
     "7d2bb8023b6528ae0aae": "2026-08-10T13:16:00+00:00",
     "a1da958babb89c3474d4": "2026-08-07T09:39:00+00:00",
     "5dd1e0e9a9322c7cc732": "2026-08-06T14:10:34+00:00",
-    "fb284a8245fc9caa9234": "2026-08-06T12:09:13+00:00",
-    "cd0eeda0f1cbb04498ad": "2026-08-06T09:36:00+00:00",
-    "f47f6a5e4007922e2a3b": "2026-08-05T15:22:00+00:00",
-    "62a203ec45383661ea25": "2026-07-30T12:53:43+00:00",
-    "5b7f540186efc474dd48": "2026-07-16T20:22:00+00:00",
-    "c1368ffef6fcc438b4b9": "2026-07-14T20:25:00+00:00"
+    "fb284a8245fc9caa9234": "2026-08-06T12:09:13+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "playstation-portal-open-source-jailbreak",
-      "summary": "PlayStation Portal receives open-source temporary root jailbreak",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-25T16:01:23.613253+00:00",
-      "url": "https://videocardz.com/newz/playstation-portal-gets-open-source-jailbreak",
-      "tier": "RED"
-    },
     {
       "topic": "gta-6-pc-path-tracing-mod-vipt",
       "summary": "GTA 6 unofficial PC path tracing reports emerge",
@@ -4728,40 +4720,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "amd",
-        "film",
-        "finds",
-        "on",
-        "owner",
-        "pads",
-        "protective",
-        "radeon",
-        "seven",
-        "still",
-        "thermal",
-        "vii"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-26T16:07:06+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "can",
-        "core",
-        "hand",
-        "hold",
-        "in",
-        "laptop",
-        "one",
-        "tested",
-        "you"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-26T16:20:06+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -6196,9 +6154,116 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-26T18:49:31.376000+00:00"
+    },
+    {
+      "tokens": [
+        "channeling",
+        "era",
+        "how",
+        "indie",
+        "modern",
+        "original"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "brilliant",
+        "control",
+        "is",
+        "of",
+        "quirkiness",
+        "remedy",
+        "resonant",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "avoid",
+        "biggest",
+        "mistakes",
+        "mon",
+        "needs",
+        "on",
+        "pok",
+        "scarlet",
+        "to",
+        "violet",
+        "waves"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-28T16:00:30+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "blitz",
+        "hands",
+        "light",
+        "on",
+        "tablet",
+        "thin",
+        "windows"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-28T16:11:35+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "5f473e773b55acaa76dc",
+      "title": "Blitz x+ Hands On First Look, A Thin & Light Windows 11 Tablet!",
+      "source": "YouTube: The Game Awards",
+      "url": "https://www.youtube.com/watch?v=oR9PJamQY7U",
+      "summary": "In this video, we take a first look at the X-Plus Blitz, a 13.2-inch Windows 11 2-in-1 tablet powered by a 12th Gen Intel Core i3-1215U with a detachable docking keyboard included right in the box. We unbox it, go over the build and specs, test 4K60 AV1 video playback, and put it through PC gaming (Hollow Knight: Silksong) plus 1080p GameCube and PS2 emulation to see if it's worth the $539.99 price tag.\nLearn More He",
+      "published_utc": "2026-12-28T16:11:35+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "0f1c21c201c84f88bb6c",
+      "title": "Pokémon Winds and Waves needs to avoid Scarlet and Violet’s biggest mistakes on Switch 2",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/pokemon-winds-and-waves/",
+      "summary": "2027 preview: Can Pokémon kick off the next generation with a bang?\nSource",
+      "published_utc": "2026-12-28T16:00:30+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "07c93176c448719c3cca",
+      "title": "How modern indie games are channeling the original PlayStation era",
+      "source": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/28/how-modern-indie-games-are-channeling-the-original-playstation-era/",
+      "summary": "When PlayStation first emerged on the entertainment landscape, video game visuals were changed forever. And sure, we’ve come a long way since the 1990s, but since then we’ve seen a resurgence of that era’s chunky aesthetic to craft some unique, compelling, and sometimes wonderfully disturbing experiences.\nWe spoke with several developers on how the PlayStation era influenced their own modern-day homages.\nQueen’s Doma",
+      "published_utc": "2026-12-28T16:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "dc0ae2651f47f261c3d1",
+      "title": "Game of the Year: #5 - Control Resonant Is Brilliant Remedy Quirkiness",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-5-control-resonant-is-brilliant-remedy-quirkiness",
+      "summary": "Weird and wonderful.\nRemedy is quite possibly the most inventive developer working today.\nAcross everything from Quantum Break to Alan Wake 2 , each game has that undeniable Remedy flare. That intangible quirkiness that permeates every gameplay system, every story moment, and every music choice.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-28T16:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "083b9fe47ac1342a1ad9",
       "title": "MSI MPG 322URX QD-OLED gets unofficial firmware with anti-flicker and expanded brightness controls",
@@ -6738,18 +6803,6 @@
         "reposts": 0,
         "replies": 0
       }
-    },
-    {
-      "id": "8fb435f04266f5838f68",
-      "title": "Sony tells PS5 owners to throw away their boxes, but Sony still requires it for returns",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/sony-tells-ps5-owners-to-throw-away-their-boxes-but-sony-still-requires-it-for-returns",
-      "summary": "PlayStation tells gamers to throw away PS5 boxes, despite its own return policy Sony's own support page tells customers to keep the original packaging. One day after Christmas, the official...\nKeep on reading: Sony tells PS5 owners to throw away their boxes, but Sony still requires it for returns",
-      "published_utc": "2026-12-27T16:15:07+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6761,32 +6814,32 @@
       "last_modified": "Thu, 24 Dec 2026 21:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"b29238b7d8e99873144f2970153098ae\"",
-      "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
+      "etag": "\"aedd284b3a65d222f29cc657278a34f0\"",
+      "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 15:56:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 16:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a56dce534c4c68fcac56a609d2c7b989\"",
       "last_modified": "Mon, 28 Dec 2026 15:51:34 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"bbc4709d8db410ac8e547c31867fe3ca\"",
-      "last_modified": "Mon, 28 Dec 2026 14:35:00 GMT"
+      "etag": "W/\"aedd284b3a65d222f29cc657278a34f0\"",
+      "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3287a0-acb\"",
-      "last_modified": "Mon, 28 Dec 2026 16:00:32 GMT"
+      "etag": "W/\"6b328ea8-a9c\"",
+      "last_modified": "Mon, 28 Dec 2026 16:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 15:58:16 GMT"
+      "last_modified": "Mon, 28 Dec 2026 16:26:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6797,5 +6850,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T16:01:09.644436+00:00"
+  "updated_utc": "2026-12-28T16:31:22.972833+00:00"
 }
