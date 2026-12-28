@@ -1,5 +1,7 @@
 {
   "seen": {
+    "29bdb5bfe9a2ac08f270": "2026-12-28T12:51:00+00:00",
+    "5ab0113dc2ce319b65da": "2026-12-28T12:32:24+00:00",
     "304bc5a25002dc8f7462": "2026-12-28T12:20:10+00:00",
     "f5aefa79d142333e3577": "2026-12-28T12:00:00+00:00",
     "c67e1638689cb05b6fb0": "2026-12-28T12:00:00+00:00",
@@ -4497,9 +4499,7 @@
     "68683367492a7d5d33bb": "2025-05-27T14:00:35+00:00",
     "68eba01405bb8eb36575": "2025-05-02T13:55:11+00:00",
     "1d1907bb62101b5302c9": "2025-04-15T13:08:50+00:00",
-    "7f41e2463e9b4f49a9b2": "2025-04-02T14:30:19+00:00",
-    "8746d1fbca963acb397a": "2025-04-02T14:30:10+00:00",
-    "5311f21eb94a6f1418d4": "2024-12-13T01:20:41+00:00"
+    "7f41e2463e9b4f49a9b2": "2025-04-02T14:30:19+00:00"
   },
   "recent_alerts": [
     {
@@ -4685,6 +4685,22 @@
       "sent_utc": "2026-12-28T12:31:31.368090+00:00",
       "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
       "tier": "HOT"
+    },
+    {
+      "topic": "playstation-uk-ps5-box-policy-fail",
+      "summary": "PlayStation UK contradicts its own PS5 return policy",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-28T13:01:49.056641+00:00",
+      "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
+      "tier": "HOT"
+    },
+    {
+      "topic": "sk-hynix-hbm4e-mass-production",
+      "summary": "SK hynix starts mass production of 32GB HBM4E memory",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-28T13:01:49.056641+00:00",
+      "url": "https://videocardz.com/newz/sk-hynix-begins-mass-production-of-32gb-hbm4e-memory-with-over-16-gbps-speeds",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4696,49 +4712,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "an",
-        "christmas",
-        "gamer",
-        "his",
-        "psu",
-        "pulls",
-        "surprise",
-        "thermalright",
-        "unexpected"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-26T12:32:41+00:00"
-    },
-    {
-      "tokens": [
-        "complaint",
-        "fix",
-        "gta",
-        "hidden",
-        "major",
-        "rockstar",
-        "setting",
-        "to",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-26T12:42:04+00:00"
-    },
-    {
-      "tokens": [
-        "bittersweet",
-        "business",
-        "feature",
-        "mania",
-        "of",
-        "pok",
-        "recalling"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-26T13:00:00+00:00"
-    },
     {
       "tokens": [
         "active",
@@ -6160,9 +6133,70 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-28T12:20:10+00:00"
+    },
+    {
+      "tokens": [
+        "16",
+        "32gb",
+        "begins",
+        "gbps",
+        "hbm4e",
+        "hynix",
+        "mass",
+        "memory",
+        "of",
+        "production",
+        "sk",
+        "speeds"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-28T12:32:24+00:00"
+    },
+    {
+      "tokens": [
+        "away",
+        "boxes",
+        "by",
+        "corrected",
+        "fans",
+        "own",
+        "policy",
+        "returns",
+        "tells",
+        "throw",
+        "to",
+        "uk"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-28T12:51:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "sk-hynix-hbm4e-mass-production",
+      "title": "SK hynix начала массовое производство памяти HBM4E со скоростью выше 16 Гбит/с",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/sk-hynix-begins-mass-production-of-32gb-hbm4e-memory-with-over-16-gbps-speeds",
+      "summary": "Компания SK hynix досрочно запустила производство 32 ГБ стеков HBM4E, состоящих из восьми 32-гигабитных чипов DRAM на базе 1c-техпроцесса. Новая память обеспечивает скорость передачи данных более 16 Гбит/с на контакт и на 20% выше энергоэффективность по сравнению с HBM4.",
+      "published_utc": "2026-12-28T13:01:49.056641+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "playstation-uk-ps5-box-policy-fail",
+      "title": "PlayStation UK советует выкинуть коробку от PS5, но их же правила требуют обратного",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
+      "summary": "SMM-команда PlayStation UK опубликовала пост с советом выбросить коробку от PS5, однако официальная страница возврата товаров Sony гласит: любое оборудование должно возвращаться строго в оригинальной упаковке со всеми аксессуарами. Пользователи X уже приложили скриншоты правил к посту, но компания пока не удалила и не исправила свою рекомендацию.",
+      "published_utc": "2026-12-28T13:01:49.056641+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Факт подтвержден: официальная страница возврата Sony требует оригинальную упаковку."
+    },
     {
       "id": "pokemon-winds-and-waves-development-leaks",
       "title": "Разработка Pokémon Winds and Waves кипит на фоне утечки геймплея",
@@ -6708,7 +6742,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 12:30:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 12:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b31e523-12e8\"",
@@ -6722,14 +6756,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b325669-ab0\"",
-      "last_modified": "Mon, 28 Dec 2026 12:30:33 GMT"
+      "etag": "W/\"6b325d70-aae\"",
+      "last_modified": "Mon, 28 Dec 2026 13:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Mon, 28 Dec 2026 12:20:10 GMT"
+      "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 12:31:15 GMT"
+      "last_modified": "Mon, 28 Dec 2026 13:01:06 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6740,5 +6774,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T12:31:31.904027+00:00"
+  "updated_utc": "2026-12-28T13:01:49.597983+00:00"
 }
