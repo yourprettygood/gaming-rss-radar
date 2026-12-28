@@ -1,5 +1,6 @@
 {
   "seen": {
+    "5bdd7ebf471454ab0437": "2026-12-28T07:55:25+00:00",
     "ac7bac5aa35f6a8a797c": "2026-12-28T06:35:49+00:00",
     "74bffdb413776a09fe1f": "2026-12-28T06:16:01+00:00",
     "15ec2c94e688ee5a9421": "2026-12-28T06:03:02+00:00",
@@ -4498,8 +4499,7 @@
     "606fdb98552088882d2f": "2024-03-20T00:19:24+00:00",
     "3cf5e17b1b54be2801ae": "2024-03-20T00:18:36+00:00",
     "a89e4a5ad8e11c97e2af": "2024-02-21T15:03:42+00:00",
-    "639b529d2cdd71c7c0c1": "2023-12-22T12:00:43+00:00",
-    "f4cfd23bfaabfa5d71e2": "2023-12-08T03:54:39+00:00"
+    "639b529d2cdd71c7c0c1": "2023-12-22T12:00:43+00:00"
   },
   "recent_alerts": [
     {
@@ -6107,9 +6107,39 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-28T06:35:49+00:00"
+    },
+    {
+      "tokens": [
+        "144mb",
+        "4870k",
+        "4970k",
+        "9",
+        "9950x3d",
+        "below",
+        "bfc",
+        "cache",
+        "core",
+        "cpus",
+        "intel",
+        "listings"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-28T07:55:25+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "5bdd7ebf471454ab0437",
+      "title": "Intel Core Ultra 4970K and 4870K BFC CPUs receive first retail listings, 144MB cache starting below Ryzen 9 9950X3D pricing",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/intel-core-ultra-4970k-and-4870k-bfc-cpus-receive-first-retail-listings-144mb-cache-starting-below-ryzen-9-9950x3d-pricing",
+      "summary": "Intel Core Ultra 4970K and 4870K BFC CPUs receive first retail listings, 144MB cache starting below Ryzen 9 9950X3D pricing Intel Nova Lake-S BFC pricing emerges. UK retailer LambdaTek has...\nKeep on reading: Intel Core Ultra 4970K and 4870K BFC CPUs receive first retail listings, 144MB cache starting below Ryzen 9 9950X3D pricing",
+      "published_utc": "2026-12-28T07:55:25+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ac7bac5aa35f6a8a797c",
       "title": "Fans Are Remastering Medal of Honor: Allied Assault on PC",
@@ -6750,7 +6780,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 07:28:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 07:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b31e523-12e8\"",
@@ -6764,14 +6794,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b321018-ab0\"",
-      "last_modified": "Mon, 28 Dec 2026 07:30:32 GMT"
+      "etag": "W/\"6b321720-aaf\"",
+      "last_modified": "Mon, 28 Dec 2026 08:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 07:31:09 GMT"
+      "last_modified": "Mon, 28 Dec 2026 08:01:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6782,5 +6812,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T07:31:11.045940+00:00"
+  "updated_utc": "2026-12-28T08:01:08.767794+00:00"
 }
