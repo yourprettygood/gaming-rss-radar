@@ -1,7 +1,9 @@
 {
   "seen": {
+    "47717f7a0bdaed2352dd": "2026-12-28T20:45:59.856000+00:00",
     "281926bb8e10879fb62f": "2026-12-28T20:00:00+00:00",
     "4b054961606408629dd8": "2026-12-28T20:00:00+00:00",
+    "66b1c477d016f0fa8a5f": "2026-12-28T18:56:35+00:00",
     "4b2d26d86bd10c4a7762": "2026-12-28T18:00:00+00:00",
     "0f0b4a15fd9bc508635f": "2026-12-28T17:28:13+00:00",
     "fe32d63e017106a4d958": "2026-12-28T17:00:00+00:00",
@@ -4497,9 +4499,7 @@
     "93c15f236a39b162eba1": "2026-08-25T14:53:00+00:00",
     "fa610e78c5d2d9ec373e": "2026-08-24T12:40:27+00:00",
     "2febd252649be5ec63e0": "2026-08-21T09:17:00+00:00",
-    "c6f422ad6cc864a6112e": "2026-08-19T14:33:00+00:00",
-    "d94c3d6a2522e862c12f": "2026-08-17T13:28:00+00:00",
-    "4b533f88eb1c83ffc7f8": "2026-08-14T09:21:00+00:00"
+    "c6f422ad6cc864a6112e": "2026-08-19T14:33:00+00:00"
   },
   "recent_alerts": [
     {
@@ -6023,9 +6023,54 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-28T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "3070",
+        "card",
+        "comeback",
+        "fire",
+        "galax",
+        "geforce",
+        "graphics",
+        "joins",
+        "rtx",
+        "ti"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-28T18:56:35+00:00"
+    },
+    {
+      "tokens": [
+        "average",
+        "city",
+        "day",
+        "gta6",
+        "in",
+        "just",
+        "vice"
+      ],
+      "source": "Bluesky: Shinobi602",
+      "first_seen_utc": "2026-12-28T20:45:59.856000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "47717f7a0bdaed2352dd",
+      "title": "Just your average day in Vice City #GTA6",
+      "source": "Bluesky: Shinobi602",
+      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n5qz3hyzw22z",
+      "summary": "Just your average day in Vice City #GTA6\n[Bluesky engagement: 38 likes, 4 reposts, 3 replies]",
+      "published_utc": "2026-12-28T20:45:59.856000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 38,
+        "reposts": 4,
+        "replies": 3
+      }
+    },
     {
       "id": "4b054961606408629dd8",
       "title": "All Safehouses & Places To Sleep in GTA 6",
@@ -6033,6 +6078,18 @@
       "url": "https://insider-gaming.com/safehouses-gta-6/",
       "summary": "There's a lot to do in GTA 6, and Jason and Lucia need rest. So find out where they can sleep in safehouses throughout the game.",
       "published_utc": "2026-12-28T20:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "66b1c477d016f0fa8a5f",
+      "title": "GALAX joins GeForce RTX 3070 Ti comeback with new FIRE graphics card",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/galax-joins-geforce-rtx-3070-ti-comeback-with-new-fire-graphics-card",
+      "summary": "GALAX brings back another Ampere graphics card GALAX is the latest graphics card manufacturer to bring back the GeForce RTX 3070 Ti. The company has introduced a new FIRE model...\nKeep on reading: GALAX joins GeForce RTX 3070 Ti comeback with new FIRE graphics card",
+      "published_utc": "2026-12-28T18:56:35+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -6559,7 +6616,7 @@
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"ed749749ea6b5483aea1fd26d11698c0\""
+      "etag": "\"a5ccf29850d1521ea3162664bc5599f2\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"5d1124716ed06974165161ca57038a65\"",
@@ -6570,7 +6627,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 20:28:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 20:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a56dce534c4c68fcac56a609d2c7b989\"",
@@ -6584,14 +6641,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b32c6e8-a9c\"",
-      "last_modified": "Mon, 28 Dec 2026 20:30:32 GMT"
+      "etag": "W/\"6b32cdf0-a9b\"",
+      "last_modified": "Mon, 28 Dec 2026 21:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 20:30:02 GMT"
+      "last_modified": "Mon, 28 Dec 2026 21:01:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6602,5 +6659,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T20:31:35.824339+00:00"
+  "updated_utc": "2026-12-28T21:01:07.450153+00:00"
 }
