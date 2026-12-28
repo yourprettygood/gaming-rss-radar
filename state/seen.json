@@ -1,5 +1,7 @@
 {
   "seen": {
+    "083b9fe47ac1342a1ad9": "2026-12-28T15:22:07+00:00",
+    "920b011b85e962f9a7b5": "2026-12-28T15:00:00+00:00",
     "31f78f298da66d0062c9": "2026-12-28T14:57:46+00:00",
     "19ad666d8bb1c4e0f58d": "2026-12-28T14:46:50+00:00",
     "36e945f5b6ac39299963": "2026-12-28T14:34:59+00:00",
@@ -4497,9 +4499,7 @@
     "f47f6a5e4007922e2a3b": "2026-08-05T15:22:00+00:00",
     "62a203ec45383661ea25": "2026-07-30T12:53:43+00:00",
     "5b7f540186efc474dd48": "2026-07-16T20:22:00+00:00",
-    "c1368ffef6fcc438b4b9": "2026-07-14T20:25:00+00:00",
-    "1c9bac4f2571a33c466b": "2026-07-11T21:59:51+00:00",
-    "a1eb2e93d6b8c576ec38": "2026-07-10T19:00:00+00:00"
+    "c1368ffef6fcc438b4b9": "2026-07-14T20:25:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4736,19 +4736,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "firmware",
-        "jailbroken",
-        "latest",
-        "link",
-        "on",
-        "portal",
-        "runs"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-26T15:18:11+00:00"
-    },
     {
       "tokens": [
         "in",
@@ -6221,9 +6208,53 @@
       ],
       "source": "YouTube: Digital Foundry",
       "first_seen_utc": "2026-12-28T14:57:46+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "best",
+        "feature",
+        "gems",
+        "hidden",
+        "of",
+        "underrated"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-28T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "322urx",
+        "anti",
+        "brightness",
+        "controls",
+        "expanded",
+        "firmware",
+        "flicker",
+        "mpg",
+        "msi",
+        "oled",
+        "qd",
+        "unofficial"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-28T15:22:07+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "083b9fe47ac1342a1ad9",
+      "title": "MSI MPG 322URX QD-OLED gets unofficial firmware with anti-flicker and expanded brightness controls",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/msi-mpg-322urx-qd-oled-gets-unofficial-firmware-with-anti-flicker-and-expanded-brightness-controls",
+      "summary": "Another modder brings new features to OLED monitor Just a few days after we covered custom firmware for the GIGABYTE MO27Q28G OLED gaming monitor, another developer has released an unofficial...\nKeep on reading: MSI MPG 322URX QD-OLED gets unofficial firmware with anti-flicker and expanded brightness controls",
+      "published_utc": "2026-12-28T15:22:07+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "nvidia-rtx-40-cuda-cores-unlocked-mod",
       "title": "Энтузиасты научились программно разблокировать ядра CUDA в картах NVIDIA RTX 40",
@@ -6236,6 +6267,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (VideoCardz)"
+    },
+    {
+      "id": "920b011b85e962f9a7b5",
+      "title": "Feature: The Best Hidden Gems & Underrated Switch 1 & 2 Games Of 2026",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/the-best-hidden-gems-and-underrated-switch-1-and-2-games-of-2026",
+      "summary": "Just below the surface.\nThe sheer number of games releasing in 2026 made it harder than ever to keep up with the good stuff, even if you only play a specific type of game.\nWith so much quality, even games that might have been tentpoles in years past struggled to get the attention they deserve, and the swathe of layoffs and closures across the industry continued this year, so it's more important than ever to champion ",
+      "published_utc": "2026-12-28T15:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "31f78f298da66d0062c9",
@@ -6827,7 +6870,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 14:58:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 15:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"d2db65e4276244728eed54b8bbdc275b\"",
@@ -6841,14 +6884,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b327991-acc\"",
-      "last_modified": "Mon, 28 Dec 2026 15:00:33 GMT"
+      "etag": "W/\"6b328098-ace\"",
+      "last_modified": "Mon, 28 Dec 2026 15:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 15:00:04 GMT"
+      "last_modified": "Mon, 28 Dec 2026 15:30:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6859,5 +6902,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T15:02:34.755316+00:00"
+  "updated_utc": "2026-12-28T15:31:20.150012+00:00"
 }
