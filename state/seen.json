@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e39a014b50c6fe2669d0": "2026-12-28T09:40:31+00:00",
     "66b5350d1186576473fd": "2026-12-28T08:55:22+00:00",
     "5bdd7ebf471454ab0437": "2026-12-28T07:55:25+00:00",
     "ac7bac5aa35f6a8a797c": "2026-12-28T06:35:49+00:00",
@@ -4498,8 +4499,7 @@
     "3d755b9478afe300255b": "2024-06-20T07:01:34+00:00",
     "864cd296f66d59d061c6": "2024-05-21T15:04:44+00:00",
     "606fdb98552088882d2f": "2024-03-20T00:19:24+00:00",
-    "3cf5e17b1b54be2801ae": "2024-03-20T00:18:36+00:00",
-    "a89e4a5ad8e11c97e2af": "2024-02-21T15:03:42+00:00"
+    "3cf5e17b1b54be2801ae": "2024-03-20T00:18:36+00:00"
   },
   "recent_alerts": [
     {
@@ -4696,22 +4696,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "biostar",
-        "comes",
-        "desktops",
-        "intel",
-        "itx",
-        "lake",
-        "mini",
-        "motherboard",
-        "to",
-        "wildcat"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-26T09:55:51+00:00"
-    },
     {
       "tokens": [
         "0",
@@ -5960,19 +5944,6 @@
     },
     {
       "tokens": [
-        "26th",
-        "playing",
-        "point",
-        "talking",
-        "weekend",
-        "what",
-        "you"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-26T10:00:00+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "dev",
         "factory",
@@ -6131,9 +6102,39 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-28T08:55:22+00:00"
+    },
+    {
+      "tokens": [
+        "amd",
+        "capo",
+        "case",
+        "chassis",
+        "coexist",
+        "in",
+        "intel",
+        "lets",
+        "one",
+        "sand",
+        "space",
+        "thermaltake"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-28T09:40:31+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "e39a014b50c6fe2669d0",
+      "title": "Thermaltake launches CAPO X Space Sand case that lets Intel and AMD coexist in one chassis",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/thermaltake-launches-capo-x-space-sand-case-that-lets-intel-and-amd-coexist-in-one-chassis",
+      "summary": "Two gaming PCs in one case Thermaltake has introduced a third color option for its CAPO X dual-system PC case. The new Space Sand model joins the existing black and...\nKeep on reading: Thermaltake launches CAPO X Space Sand case that lets Intel and AMD coexist in one chassis",
+      "published_utc": "2026-12-28T09:40:31+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "seagate-apologizes-cyberpunk-2077-ssd-destruction",
       "title": "Seagate извинилась за утилизацию редкого SSD Cyberpunk 2077 стоимостью $1000",
@@ -6746,18 +6747,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "9e1663c2cbbb50867697",
-      "title": "Poll: Which Nintendo 2026 Box Art Is The Best?",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/poll-which-nintendo-2026-box-art-is-the-best",
-      "summary": "Year in review.\nWe have reached the final Box Art Brawl of 2026, and we have a special edition to finish.\nBefore we get to that, however, let's recap what happened last time . It was Mega Man 5 that went under the microscope, as we matched up three covers from the 1992 classic. The Japanese variant walked away with a clear win, snapping up 65% and leaving the European and North American covers with the remaining 19% ",
-      "published_utc": "2026-12-27T10:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6773,7 +6762,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 09:28:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 10:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b31e523-12e8\"",
@@ -6787,14 +6776,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b322c38-ab0\"",
-      "last_modified": "Mon, 28 Dec 2026 09:30:32 GMT"
+      "etag": "W/\"6b323340-aae\"",
+      "last_modified": "Mon, 28 Dec 2026 10:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 09:30:54 GMT"
+      "last_modified": "Mon, 28 Dec 2026 10:00:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6805,5 +6794,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T09:31:37.305247+00:00"
+  "updated_utc": "2026-12-28T10:01:40.219308+00:00"
 }
