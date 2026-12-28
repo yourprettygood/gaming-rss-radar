@@ -1,7 +1,13 @@
 {
   "seen": {
+    "ec4c02dc4835b923717e": "2026-12-28T14:28:01.636000+00:00",
+    "7fe143dcb574164f263e": "2026-12-28T14:27:52+00:00",
+    "45321cbddc7a72546d36": "2026-12-28T14:22:59.280000+00:00",
+    "88e9678083a31ec11139": "2026-12-28T14:03:42+00:00",
     "281674c3e145eccb05db": "2026-12-28T14:01:01.921000+00:00",
+    "83af79c47b1025293ea5": "2026-12-28T14:00:30+00:00",
     "ef254f14738c220277ae": "2026-12-28T14:00:00+00:00",
+    "455b97af86c8720a90d3": "2026-12-28T14:00:00+00:00",
     "360f05398b8b3b80bd74": "2026-12-28T13:57:48.122000+00:00",
     "e2877255d7c4991d0aac": "2026-12-28T13:18:39+00:00",
     "29bdb5bfe9a2ac08f270": "2026-12-28T12:51:00+00:00",
@@ -16,6 +22,7 @@
     "acde237eb57f471fd2c0": "2026-12-28T10:59:30+00:00",
     "76141549f829a8e24fbe": "2026-12-28T10:32:34+00:00",
     "e39a014b50c6fe2669d0": "2026-12-28T09:40:31+00:00",
+    "d7d7e586a79a0d12a25d": "2026-12-28T09:05:16+00:00",
     "9076c6ec7286b2c79c43": "2026-12-28T09:00:47+00:00",
     "66b5350d1186576473fd": "2026-12-28T08:55:22+00:00",
     "5bdd7ebf471454ab0437": "2026-12-28T07:55:25+00:00",
@@ -4492,14 +4499,7 @@
     "1dd03081f3e588e7de08": "2026-07-08T23:13:00+00:00",
     "d27f54783753157a8b72": "2026-07-07T17:18:00+00:00",
     "09700a2c4057cc5dcf8d": "2026-06-24T20:41:35+00:00",
-    "66adf89a5b1ccbf50634": "2026-06-09T14:48:17+00:00",
-    "b19bbc54be52befcd81e": "2026-05-25T16:09:00+00:00",
-    "eeb2cbc18acc97783aa3": "2026-05-22T22:29:00+00:00",
-    "0029dfc1f46ca1de6bc6": "2026-05-06T18:02:00+00:00",
-    "346411c91ec7ebf32db5": "2026-04-27T17:43:19+00:00",
-    "b1bc6185d39a65f5e22e": "2025-12-15T15:21:54+00:00",
-    "4a861aa0cb44c965c78c": "2025-12-12T01:37:59+00:00",
-    "baaf984bbc04c9a75c8b": "2025-11-12T18:00:43+00:00"
+    "66adf89a5b1ccbf50634": "2026-06-09T14:48:17+00:00"
   },
   "recent_alerts": [
     {
@@ -4709,6 +4709,14 @@
       "sent_utc": "2026-12-28T14:01:19.971414+00:00",
       "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
       "tier": "RED"
+    },
+    {
+      "topic": "ps5-linux-multi-boot-m2-support",
+      "summary": "PS5 gets Linux multi-boot support and direct M.2 drive booting",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-28T14:31:30.015292+00:00",
+      "url": "https://videocardz.com/newz/playstation-5-gains-linux-multi-boot-support-and-m-2-booting-without-usb",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4720,24 +4728,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "4",
-        "7",
-        "breakdown",
-        "can",
-        "count",
-        "genshin",
-        "how",
-        "impact",
-        "in",
-        "many",
-        "of",
-        "primogem"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-26T14:06:12+00:00"
-    },
     {
       "tokens": [
         "49",
@@ -6178,9 +6168,115 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-28T14:01:01.921000+00:00"
+    },
+    {
+      "tokens": [
+        "active",
+        "codes",
+        "escape",
+        "free",
+        "items",
+        "reward",
+        "tarkov"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-27T13:53:24+00:00"
+    },
+    {
+      "tokens": [
+        "arenas",
+        "extra",
+        "fate",
+        "record"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-28T09:05:16+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "7",
+        "ago",
+        "ends",
+        "everyone",
+        "fantasy",
+        "final",
+        "finally",
+        "invited",
+        "revelation",
+        "years"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-28T14:00:30+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "5",
+        "boot",
+        "booting",
+        "gains",
+        "linux",
+        "multi",
+        "support",
+        "usb",
+        "without"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-28T14:03:42+00:00"
+    },
+    {
+      "tokens": [
+        "available",
+        "awakener",
+        "battle",
+        "tendency"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-28T14:27:52+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ps5-linux-multi-boot-m2-support",
+      "title": "На PS5 запустили мультибут Linux и прямую загрузку с M.2 SSD без использования флешки",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/playstation-5-gains-linux-multi-boot-support-and-m-2-booting-without-usb",
+      "summary": "Разработчик abrocoma выпустил утилиту PS5 Add Linux для установки нескольких ОС (протестированы CachyOS и Bazzite) с быстрым переключением между ними через горячую перезагрузку. Новый неофициальный образ CachyOS на ядре Linux 7.3.11 добавил прямую загрузку с M.2 SSD без подключённого USB-накопителя и спящий режим для прошивок 3.00–13.60. Для работы нужен джейлбрейк консоли, а полная установка Linux на M.2 полностью у",
+      "published_utc": "2026-12-28T14:31:30.015292+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "ec4c02dc4835b923717e",
+      "title": "The Awakener: Battle Tendency now available for PS5 www.gematsu.com/2026/12/the-...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5qdxmeqnk2a",
+      "summary": "The Awakener: Battle Tendency now available for PS5 www.gematsu.com/2026/12/the-...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-28T14:28:01.636000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "7fe143dcb574164f263e",
+      "title": "The Awakener: Battle Tendency now available for PS5",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/the-awakener-battle-tendency-now-available-for-ps5",
+      "summary": "Hack-and-slash action RPG The Awakener: Battle Tendency is now available for PlayStation 5 via PlayStation …\nSource",
+      "published_utc": "2026-12-28T14:27:52+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "playstation-privacy-policy-ai-training-backlash",
       "title": "Новая политика конфиденциальности PS5 разрешила обучать ИИ на данных игроков",
@@ -6209,6 +6305,18 @@
         "reposts": 0,
         "replies": 0
       }
+    },
+    {
+      "id": "83af79c47b1025293ea5",
+      "title": "Final Fantasy 7 Revelation finally ends a story announced 11 years ago, and everyone’s invited",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/final-fantasy-7-revelation-2027/",
+      "summary": "2027 Preview: Square Enix's epic remake trilogy will roll credits on all formats at once…\nSource",
+      "published_utc": "2026-12-28T14:00:30+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "e2877255d7c4991d0aac",
@@ -6668,30 +6776,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Данные основаны на неофициальном анализе Boiling Steam, так как Valve не раскрывает точные цифры продаж."
-    },
-    {
-      "id": "5f43adc200dc9285f825",
-      "title": "Dark fairy-tale adventure game Ever Fables announced for PS5, Xbox Series, Switch 2, and PC",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc",
-      "summary": "NorthStar Games, an independent studio based in Ho Chi Minh City, Vietnam, has announced dark …\nSource",
-      "published_utc": "2026-12-27T14:30:58+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "54ea0451b8ca33b791dd",
-      "title": "Palit now lets gamers paint and design custom graphics cards directly in their browser",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/palit-now-lets-gamers-paint-and-design-custom-graphics-cards-directly-in-their-browser",
-      "summary": "Palit offers GeForce RTX 5060 to winner of GPU design competition, AI-generated entries accepted Palit wants gamers to design their own graphics cards Palit has launched a graphics card design...\nKeep on reading: Palit now lets gamers paint and design custom graphics cards directly in their browser",
-      "published_utc": "2026-12-27T14:28:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6707,28 +6791,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 13:58:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 14:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"aab62a027b65b6a1df9b12de7aacde88\"",
-      "last_modified": "Mon, 28 Dec 2026 13:58:43 GMT"
+      "etag": "\"613c0393037ae6d10a24c664ba38d775\"",
+      "last_modified": "Mon, 28 Dec 2026 14:27:52 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"0eaed9e268ff2869931a8feb2c540261\"",
-      "last_modified": "Mon, 28 Dec 2026 12:06:31 GMT"
+      "etag": "W/\"d8cc7e5a1a9a2f88bbd0e0a94b2e43a3\"",
+      "last_modified": "Mon, 28 Dec 2026 14:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b326b80-aac\"",
-      "last_modified": "Mon, 28 Dec 2026 14:00:32 GMT"
+      "etag": "W/\"6b327288-acc\"",
+      "last_modified": "Mon, 28 Dec 2026 14:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 14:00:08 GMT"
+      "last_modified": "Mon, 28 Dec 2026 14:30:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6739,5 +6823,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T14:01:20.530496+00:00"
+  "updated_utc": "2026-12-28T14:31:30.460670+00:00"
 }
