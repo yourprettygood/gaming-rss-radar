@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4b2d26d86bd10c4a7762": "2026-12-28T18:00:00+00:00",
     "0f0b4a15fd9bc508635f": "2026-12-28T17:28:13+00:00",
     "fe32d63e017106a4d958": "2026-12-28T17:00:00+00:00",
     "25bbf0bb0eacb6725133": "2026-12-28T16:20:27+00:00",
@@ -4498,8 +4499,7 @@
     "d94c3d6a2522e862c12f": "2026-08-17T13:28:00+00:00",
     "4b533f88eb1c83ffc7f8": "2026-08-14T09:21:00+00:00",
     "d22282184d4f2753c672": "2026-08-12T14:19:00+00:00",
-    "ec1527e35b4d46b15ce9": "2026-08-12T12:46:00+00:00",
-    "7d2bb8023b6528ae0aae": "2026-08-10T13:16:00+00:00"
+    "ec1527e35b4d46b15ce9": "2026-08-12T12:46:00+00:00"
   },
   "recent_alerts": [
     {
@@ -6201,9 +6201,31 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-28T17:28:13+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "biggest",
+        "controversies",
+        "of"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-28T18:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "4b2d26d86bd10c4a7762",
+      "title": "Biggest AI Gaming Controversies of 2026",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/biggest-ai-gaming-controversies-of-2026/",
+      "summary": "In 2026 we saw quite a few big controversies around AI use in games. These are the most notable of the year.",
+      "published_utc": "2026-12-28T18:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "asrock-steamos-pc-ces-2027",
       "title": "ASRock везет на CES 2027 компактный SteamOS-ПК с Radeon RX 9060 XT",
@@ -6734,23 +6756,11 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (VideoCardz, Korben)"
-    },
-    {
-      "id": "droiddeck-090-apple-silicon-steam-android",
-      "title": "Эмулятор DroidDeck запустил Mac-версии игр из Steam на Android без эмуляции x86",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/droiddeck-0-9-0-brings-apple-silicon-steam-games-to-android-without-x86-emulation",
-      "summary": "Вышло обновление DroidDeck 0.9.0, добавившее поддержку Apple Silicon версий игр из Steam благодаря инструменту Machlator, который транслирует Metal в Vulkan. В тестах на Retroid Pocket Duo при разрешении 720p версия Hollow Knight для macOS показала 59.4 FPS против 46 FPS у Windows-версии (прирост 29%, а 1% low вырос с 18.4 до 47.4). Также обновление улучшило энергопотребление и добавило поддержку двухэкранных компань",
-      "published_utc": "2026-12-27T18:01:42.966021+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"268a955ad69f0bbc65ec614771b47a34\""
+      "etag": "\"9d35f342916ca7ddd1fab46beb4cd09e\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"5d1124716ed06974165161ca57038a65\"",
@@ -6761,28 +6771,28 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 17:58:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 18:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a56dce534c4c68fcac56a609d2c7b989\"",
       "last_modified": "Mon, 28 Dec 2026 15:51:34 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"aedd284b3a65d222f29cc657278a34f0\"",
-      "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
+      "etag": "W/\"e1a19a5304985aee6fa2e037e56793cd\"",
+      "last_modified": "Mon, 28 Dec 2026 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b329cb8-a9d\"",
-      "last_modified": "Mon, 28 Dec 2026 17:30:32 GMT"
+      "etag": "W/\"6b32aac8-a9d\"",
+      "last_modified": "Mon, 28 Dec 2026 18:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 18:01:30 GMT"
+      "last_modified": "Mon, 28 Dec 2026 18:26:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6793,5 +6803,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T18:01:40.253595+00:00"
+  "updated_utc": "2026-12-28T18:31:47.209966+00:00"
 }
