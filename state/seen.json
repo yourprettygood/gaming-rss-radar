@@ -4730,34 +4730,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "added",
-        "in",
-        "online",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-26T18:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "adventure",
-        "as",
-        "feature",
-        "finally",
-        "four",
-        "glory",
-        "intended",
-        "nights",
-        "swords",
-        "tackling",
-        "wildest",
-        "zelda"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-26T18:00:00+00:00"
-    },
-    {
-      "tokens": [
         "ces",
         "gen",
         "laptop",
@@ -6774,18 +6746,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "6c89bb6e7ccd7bfabcbe",
-      "title": "10 Best Forgotten Games of 2026",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/forgotten-games-2026/",
-      "summary": "It's impossible to keep up with everything that comes out in a year. Here are ten video games from 2026 that got lost in the shuffle.",
-      "published_utc": "2026-12-27T18:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6801,7 +6761,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 17:30:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 17:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a56dce534c4c68fcac56a609d2c7b989\"",
@@ -6822,7 +6782,7 @@
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 17:29:46 GMT"
+      "last_modified": "Mon, 28 Dec 2026 18:01:30 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6833,5 +6793,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T17:31:37.692982+00:00"
+  "updated_utc": "2026-12-28T18:01:40.253595+00:00"
 }
