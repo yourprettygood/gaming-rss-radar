@@ -4730,24 +4730,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "6",
-        "car",
-        "find",
-        "gta",
-        "in",
-        "locations",
-        "of",
-        "randy",
-        "supercars",
-        "tips",
-        "to",
-        "where"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-26T19:04:00+00:00"
-    },
-    {
-      "tokens": [
         "15",
         "570",
         "bar",
@@ -6712,19 +6694,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "nintendo-switch-2-unofficial-steam-client-windows-games",
-      "title": "Для взломанной Nintendo Switch 2 выпустили неофициальный клиент Steam",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/nintendo-switch-2-gets-unofficial-steam-client-capable-of-running-windows-games-locally",
-      "summary": "Разработчик Маркус Андре представил Steamgrator — неофициальный клиент Steam для взломанных консолей Nintendo Switch 2. Утилита использует модифицированную версию Wine для локального запуска Windows-игр. Dark Souls III выдает 30 FPS, однако проекты с высокими требованиями к CPU столкнутся с ограничениями.",
-      "published_utc": "2026-12-27T19:31:03.051270+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (VideoCardz, Korben)"
     }
   ],
   "feed_cache": {
@@ -6740,7 +6709,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 18:58:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 19:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a56dce534c4c68fcac56a609d2c7b989\"",
@@ -6754,14 +6723,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b32b1d1-a9c\"",
-      "last_modified": "Mon, 28 Dec 2026 19:00:33 GMT"
+      "etag": "W/\"6b32b8d8-a9d\"",
+      "last_modified": "Mon, 28 Dec 2026 19:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 19:01:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 19:30:44 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6772,5 +6741,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T19:01:14.885433+00:00"
+  "updated_utc": "2026-12-28T19:31:17.400638+00:00"
 }
