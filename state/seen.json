@@ -1,5 +1,8 @@
 {
   "seen": {
+    "281674c3e145eccb05db": "2026-12-28T14:01:01.921000+00:00",
+    "ef254f14738c220277ae": "2026-12-28T14:00:00+00:00",
+    "360f05398b8b3b80bd74": "2026-12-28T13:57:48.122000+00:00",
     "e2877255d7c4991d0aac": "2026-12-28T13:18:39+00:00",
     "29bdb5bfe9a2ac08f270": "2026-12-28T12:51:00+00:00",
     "5ab0113dc2ce319b65da": "2026-12-28T12:32:24+00:00",
@@ -13,6 +16,7 @@
     "acde237eb57f471fd2c0": "2026-12-28T10:59:30+00:00",
     "76141549f829a8e24fbe": "2026-12-28T10:32:34+00:00",
     "e39a014b50c6fe2669d0": "2026-12-28T09:40:31+00:00",
+    "9076c6ec7286b2c79c43": "2026-12-28T09:00:47+00:00",
     "66b5350d1186576473fd": "2026-12-28T08:55:22+00:00",
     "5bdd7ebf471454ab0437": "2026-12-28T07:55:25+00:00",
     "ac7bac5aa35f6a8a797c": "2026-12-28T06:35:49+00:00",
@@ -4495,11 +4499,7 @@
     "346411c91ec7ebf32db5": "2026-04-27T17:43:19+00:00",
     "b1bc6185d39a65f5e22e": "2025-12-15T15:21:54+00:00",
     "4a861aa0cb44c965c78c": "2025-12-12T01:37:59+00:00",
-    "baaf984bbc04c9a75c8b": "2025-11-12T18:00:43+00:00",
-    "d9b84ae49990bdc7c26e": "2025-11-11T22:38:31+00:00",
-    "68683367492a7d5d33bb": "2025-05-27T14:00:35+00:00",
-    "68eba01405bb8eb36575": "2025-05-02T13:55:11+00:00",
-    "1d1907bb62101b5302c9": "2025-04-15T13:08:50+00:00"
+    "baaf984bbc04c9a75c8b": "2025-11-12T18:00:43+00:00"
   },
   "recent_alerts": [
     {
@@ -4701,6 +4701,14 @@
       "sent_utc": "2026-12-28T13:01:49.056641+00:00",
       "url": "https://videocardz.com/newz/sk-hynix-begins-mass-production-of-32gb-hbm4e-memory-with-over-16-gbps-speeds",
       "tier": "HOT"
+    },
+    {
+      "topic": "playstation-privacy-policy-ai-training-backlash",
+      "summary": "Updated PS5 privacy policy allows AI training data use",
+      "source": "Push Square",
+      "sent_utc": "2026-12-28T14:01:19.971414+00:00",
+      "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4712,66 +4720,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "active",
-        "codes",
-        "escape",
-        "free",
-        "items",
-        "reward",
-        "tarkov"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-26T13:44:06+00:00"
-    },
-    {
-      "tokens": [
-        "11",
-        "4060",
-        "5",
-        "7",
-        "geekbench",
-        "geforce",
-        "hardware",
-        "in",
-        "matches",
-        "rtx",
-        "running",
-        "test"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-26T13:45:45+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "be",
-        "delisted",
-        "disabled",
-        "in",
-        "or"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-26T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "as",
-        "classics",
-        "delays",
-        "deliver",
-        "fable",
-        "lionhead",
-        "magic",
-        "of",
-        "playground",
-        "same",
-        "years"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-26T14:00:32+00:00"
-    },
     {
       "tokens": [
         "4",
@@ -6185,9 +6133,83 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-28T13:18:39+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "end",
+        "history",
+        "of"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-28T09:00:47+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "allows",
+        "be",
+        "data",
+        "personal",
+        "policy",
+        "privacy",
+        "to",
+        "training",
+        "updated",
+        "used"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-28T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "4161",
+        "by",
+        "compile",
+        "developed",
+        "em",
+        "esrb",
+        "heart",
+        "m2",
+        "org",
+        "rated",
+        "ratings",
+        "shoot"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-28T14:01:01.921000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "playstation-privacy-policy-ai-training-backlash",
+      "title": "Новая политика конфиденциальности PS5 разрешила обучать ИИ на данных игроков",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
+      "summary": "Sony обновила документ, разрешающий использовать личные данные игроков для обучения моделей машинного обучения и ИИ. Под сбор подпадают игровая активность, голосовой чат, история покупок и привычки серфинга. Босс PlayStation Хидеаки Нисино ранее заявлял об использовании ИИ для анализа привычек ради рекомендаций в PS Store.",
+      "published_utc": "2026-12-28T14:01:19.971414+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Push Square, Inven Global, BetaNews, TechPowerUp)"
+    },
+    {
+      "id": "281674c3e145eccb05db",
+      "title": "Zaleste, the new shoot 'em up developed by M2 under Compile Heart, has been rated by the ESRB: www.esrb.org/ratings/4161...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5qchdpid22a",
+      "summary": "Zaleste, the new shoot 'em up developed by M2 under Compile Heart, has been rated by the ESRB: www.esrb.org/ratings/4161...\n\nIt launches in Japan in 2027, and hasn't been officially announced for release in the west yet. \n\nGematsu page: www.gematsu.com/games/zaleste\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-28T14:01:01.921000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
     {
       "id": "e2877255d7c4991d0aac",
       "title": "AMD RDNA 5 gains support in Mesa’s ACO shader compiler",
@@ -6670,78 +6692,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "17e278c2639f7c9c5e73",
-      "title": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/",
-      "summary": "2027 Preview: Kirby's next 3D game promises to finally be a fully open-world adventure…\nSource",
-      "published_utc": "2026-12-27T14:00:18+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "7b1d97cdf3596226947a",
-      "title": "Insider Gaming’s Best Horror Game of the Year 2026",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/insider-gaming-best-horror-game-of-the-year-2026/",
-      "summary": "If you love your jump scares, limited resources, and nasty-looking enemies, then check out Insider Gaming's Horror GOTY for 2026.",
-      "published_utc": "2026-12-27T14:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "d97fb6f86b5db0b8c30a",
-      "title": "Opinion: 2026's Best Zelda Game Isn't Even A Zelda Game",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game",
-      "summary": "Midna the Hollower.\nIn 2026, we celebrated Zelda 's 40th anniversary, and honestly, I expected Nintendo to make a bigger deal of it. Sure, we got a stand-alone Direct , the Ocarina of Time remake, the odd movie update and some neat merch, but let's not pretend that some virtual Nintendo Today cards are a worthy celebration of four decades of Nintendo's finest.\nAnd yet, we Zelda fans have been eating good this year. N",
-      "published_utc": "2026-12-27T14:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "3bf9dc76f50fa19619a8",
-      "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/",
-      "summary": "Grand Theft Auto 6's next update might enable a hidden setting that players will be very grateful for, according to a dataminer.",
-      "published_utc": "2026-12-27T13:39:28+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "asus-removes-next-gen-gpus-ces-2027-announcement",
-      "title": "ASUS скорректировала анонс к CES 2027 и убрала упоминание видеокарт нового поколения",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/asus-drops-next-generation-graphics-cards-from-ces-2027-announcement",
-      "summary": "ASUS отредактировала пресс-релиз от 14 декабря к мероприятию ROG на CES 2027, на что первым обратил внимание ресурс UNIKO’s Hardware. Фразу «next-generation graphics cards and power solutions» заменили на «innovative graphics card and power solutions». Это изменение указывает на то, что анонсов серий GeForce RTX 60 или Radeon 10000 на предстоящей выставке ждать не стоит.",
-      "published_utc": "2026-12-27T13:31:42.629745+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "naughty-dog-intergalactic-ps5-release-window-rumor",
-      "title": "Слух: Новая игра Intergalactic от Naughty Dog выйдет осенью 2027 года",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
-      "summary": "Слух: По данным источников издания Bonus XP, экшен Intergalactic: The Heretic Prophet от Naughty Dog планируют выпустить осенью 2027 года — в окно с начала сентября до конца ноября. Руководитель студии Нил Дракманн ранее подтвердил отсутствие новостей по проекту до конца 2026 года и пообещал полноценную презентацию в начале следующего года.",
-      "published_utc": "2026-12-27T13:31:42.629745+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6757,11 +6707,11 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 13:26:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 13:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"6b31e523-12e8\"",
-      "last_modified": "Mon, 28 Dec 2026 04:27:15 GMT"
+      "etag": "W/\"aab62a027b65b6a1df9b12de7aacde88\"",
+      "last_modified": "Mon, 28 Dec 2026 13:58:43 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"0eaed9e268ff2869931a8feb2c540261\"",
@@ -6771,14 +6721,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b326479-ab1\"",
-      "last_modified": "Mon, 28 Dec 2026 13:30:33 GMT"
+      "etag": "W/\"6b326b80-aac\"",
+      "last_modified": "Mon, 28 Dec 2026 14:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 13:29:13 GMT"
+      "last_modified": "Mon, 28 Dec 2026 14:00:08 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6789,5 +6739,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T13:31:28.721554+00:00"
+  "updated_utc": "2026-12-28T14:01:20.530496+00:00"
 }
