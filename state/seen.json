@@ -4503,22 +4503,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "dark-souls-3-path-tracing-mod-release",
-      "summary": "Dark Souls 3 Path Tracing Mod Released",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-25T10:31:09.179640+00:00",
-      "url": "https://www.dsogaming.com/mods/dark-souls-3-path-tracing-mod-is-available-for-download/",
-      "tier": "RED"
-    },
-    {
-      "topic": "tcl-sqd-mini-led-monitor-ces-2027",
-      "summary": "TCL announces first SQD-Mini LED monitor for CES 2027",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-25T10:31:09.179640+00:00",
-      "url": "https://videocardz.com/newz/tcl-confirms-worlds-first-sqd-mini-led-monitor-for-ces-2027",
-      "tier": "HOT"
-    },
-    {
       "topic": "digital-foundry-goty-2026-john-linneman",
       "summary": "John Linneman from Digital Foundry picks personal Games of the Year 2026",
       "source": "YouTube: Digital Foundry",
@@ -4696,20 +4680,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "0",
-        "7",
-        "available",
-        "download",
-        "fallout",
-        "is",
-        "version",
-        "yesterday"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-26T10:29:40+00:00"
-    },
     {
       "tokens": [
         "0",
@@ -6735,18 +6705,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "95715feb4c676b16ee44",
-      "title": "Samsung announces 31.5-inch 5K QD-OLED panel, launching in H2 2027",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/samsung-announces-31-5-inch-5k-qd-oled-panel-launching-in-h2-2027",
-      "summary": "Samsung Display announces 31.5-inch 5K QD-OLED panel, launching in H2 2027 Samsung Display brings 5K resolution to 32-inch OLED monitors. Samsung Display has confirmed that it will showcase a 31.5-inch...\nKeep on reading: Samsung announces 31.5-inch 5K QD-OLED panel, launching in H2 2027",
-      "published_utc": "2026-12-27T10:30:40+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6762,28 +6720,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 10:00:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 10:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b31e523-12e8\"",
       "last_modified": "Mon, 28 Dec 2026 04:27:15 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"0c6e8df30b0ae691f11dfb99e02c48e6\"",
-      "last_modified": "Sun, 27 Dec 2026 20:00:00 GMT"
+      "etag": "W/\"5e4b9893bbc0c63dc5298b3f961164ab\"",
+      "last_modified": "Mon, 28 Dec 2026 10:21:23 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b323340-aae\"",
-      "last_modified": "Mon, 28 Dec 2026 10:00:32 GMT"
+      "etag": "W/\"6b323a48-aaf\"",
+      "last_modified": "Mon, 28 Dec 2026 10:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 10:00:05 GMT"
+      "last_modified": "Mon, 28 Dec 2026 10:30:56 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6794,5 +6752,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T10:01:40.219308+00:00"
+  "updated_utc": "2026-12-28T10:31:12.466321+00:00"
 }
