@@ -6666,18 +6666,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Verified via Nintendo Life and Le Figaro interview translation"
-    },
-    {
-      "id": "b634ffada794a71866f6",
-      "title": "PSA: Sonic's First Live-Action Movie Is Apparently Leaving Paramount+ (US)",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/psa-sonics-first-live-action-movie-is-apparently-leaving-paramountplus-us",
-      "summary": "Speeding away.\nSonic the Hedgehog 4 arrives in cinemas next March, and if you're planning on catching up on the previous movies before this, you might want to read on.\nAccording to a story on Polygon , the first live-action film ' Sonic the Hedgehog ' (2020) will be leaving the streaming service Paramount+ in the United States on 31st December 2026 . Yep, the Paramount movie is leaving its own subscription service.\nR",
-      "published_utc": "2026-12-27T03:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6693,7 +6681,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 02:30:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 02:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"a6ebe923d3df74e0751afbc29819c23e\"",
@@ -6707,14 +6695,14 @@
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b31c9c8-ab0\"",
-      "last_modified": "Mon, 28 Dec 2026 02:30:32 GMT"
+      "etag": "W/\"6b31d0d0-aae\"",
+      "last_modified": "Mon, 28 Dec 2026 03:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 02:30:03 GMT"
+      "last_modified": "Mon, 28 Dec 2026 03:01:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6725,5 +6713,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T02:31:02.714427+00:00"
+  "updated_utc": "2026-12-28T03:01:05.158011+00:00"
 }
