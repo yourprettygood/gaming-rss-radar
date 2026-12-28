@@ -1,5 +1,9 @@
 {
   "seen": {
+    "31f78f298da66d0062c9": "2026-12-28T14:57:46+00:00",
+    "19ad666d8bb1c4e0f58d": "2026-12-28T14:46:50+00:00",
+    "36e945f5b6ac39299963": "2026-12-28T14:34:59+00:00",
+    "02bc468d905b37ed541a": "2026-12-28T14:30:00+00:00",
     "ec4c02dc4835b923717e": "2026-12-28T14:28:01.636000+00:00",
     "7fe143dcb574164f263e": "2026-12-28T14:27:52+00:00",
     "45321cbddc7a72546d36": "2026-12-28T14:22:59.280000+00:00",
@@ -4495,11 +4499,7 @@
     "5b7f540186efc474dd48": "2026-07-16T20:22:00+00:00",
     "c1368ffef6fcc438b4b9": "2026-07-14T20:25:00+00:00",
     "1c9bac4f2571a33c466b": "2026-07-11T21:59:51+00:00",
-    "a1eb2e93d6b8c576ec38": "2026-07-10T19:00:00+00:00",
-    "1dd03081f3e588e7de08": "2026-07-08T23:13:00+00:00",
-    "d27f54783753157a8b72": "2026-07-07T17:18:00+00:00",
-    "09700a2c4057cc5dcf8d": "2026-06-24T20:41:35+00:00",
-    "66adf89a5b1ccbf50634": "2026-06-09T14:48:17+00:00"
+    "a1eb2e93d6b8c576ec38": "2026-07-10T19:00:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4717,6 +4717,14 @@
       "sent_utc": "2026-12-28T14:31:30.015292+00:00",
       "url": "https://videocardz.com/newz/playstation-5-gains-linux-multi-boot-support-and-m-2-booting-without-usb",
       "tier": "HOT"
+    },
+    {
+      "topic": "nvidia-rtx-40-cuda-cores-unlocked-mod",
+      "summary": "Modders unlock disabled CUDA cores on RTX 40 series",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-28T15:02:34.429314+00:00",
+      "url": "https://videocardz.com/newz/modders-successfully-unlock-disabled-cuda-cores-on-nvidia-geforce-rtx-40-gpus",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4728,66 +4736,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "49",
-        "even",
-        "fits",
-        "inch",
-        "it",
-        "japannext",
-        "long",
-        "monitor",
-        "on",
-        "so",
-        "title",
-        "unnecessarily"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-26T14:32:51+00:00"
-    },
-    {
-      "tokens": [
-        "boxes",
-        "delibird",
-        "event",
-        "gift",
-        "guide",
-        "mon",
-        "party",
-        "pok",
-        "pokopia",
-        "red",
-        "swap",
-        "to"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-26T14:35:00+00:00"
-    },
-    {
-      "tokens": [
-        "7",
-        "fantasy",
-        "final",
-        "is",
-        "mod",
-        "path",
-        "phenomenal",
-        "rebirth",
-        "tracing"
-      ],
-      "source": "YouTube: Digital Foundry",
-      "first_seen_utc": "2026-12-26T14:57:39+00:00"
-    },
-    {
-      "tokens": [
-        "alternative",
-        "feature",
-        "life"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-26T15:00:00+00:00"
-    },
     {
       "tokens": [
         "firmware",
@@ -5531,24 +5479,6 @@
     },
     {
       "tokens": [
-        "030",
-        "df",
-        "empire",
-        "ft",
-        "harper",
-        "making",
-        "of",
-        "retro",
-        "shadows",
-        "star",
-        "super",
-        "wars"
-      ],
-      "source": "YouTube: Digital Foundry",
-      "first_seen_utc": "2026-12-26T14:56:13+00:00"
-    },
-    {
-      "tokens": [
         "76",
         "amid",
         "by",
@@ -6234,9 +6164,103 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-28T14:27:52+00:00"
+    },
+    {
+      "tokens": [
+        "ananta",
+        "dogs",
+        "in",
+        "inspired",
+        "promo"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-28T14:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "1296",
+        "28",
+        "answers",
+        "connections",
+        "hints",
+        "monday",
+        "nyt",
+        "today"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-28T14:34:59+00:00"
+    },
+    {
+      "tokens": [
+        "40",
+        "cores",
+        "cuda",
+        "disabled",
+        "geforce",
+        "gpus",
+        "modders",
+        "nvidia",
+        "on",
+        "rtx",
+        "successfully",
+        "unlock"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-28T14:46:50+00:00"
+    },
+    {
+      "tokens": [
+        "bad",
+        "df",
+        "direct",
+        "good",
+        "looking",
+        "of",
+        "to",
+        "year"
+      ],
+      "source": "YouTube: Digital Foundry",
+      "first_seen_utc": "2026-12-28T14:57:46+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "nvidia-rtx-40-cuda-cores-unlocked-mod",
+      "title": "Энтузиасты научились программно разблокировать ядра CUDA в картах NVIDIA RTX 40",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/modders-successfully-unlock-disabled-cuda-cores-on-nvidia-geforce-rtx-40-gpus",
+      "summary": "Моддеры с помощью инструмента nv-uefi-unlocker активировали дополнительные ядра на RTX 4080 (с 9728 до 9984) и RTX 4070 Ti SUPER (с 8448 до 8704). Прирост производительности в тестах составил около 2.63%. Метод меняет регистры при загрузке UEFI и не требует прошивки VBIOS, однако стабильность не гарантирована, а RTX 50 пока не поддерживаются.",
+      "published_utc": "2026-12-28T15:02:34.429314+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (VideoCardz)"
+    },
+    {
+      "id": "31f78f298da66d0062c9",
+      "title": "DF Direct Q+A: The Good + Bad of 2026 And Looking Ahead To The New Year",
+      "source": "YouTube: Digital Foundry",
+      "url": "https://www.youtube.com/watch?v=YvFZtlolCg0",
+      "summary": "The final DF podcast of the year, with Rich, Oliver and Will discussing how great 2026 was for games and how utterly dismal it was for hardware, so will things improve in 2027? Then it's on to Supporter questions. Did Rockstar miscalculate in holding back the PC version of GTA 6? What do we want to see from the 007 First Light sequel? Will we test Switch 2 overclocking? All this and more!\nExamine the DF Website:\n00:0",
+      "published_utc": "2026-12-28T14:57:46+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "36e945f5b6ac39299963",
+      "title": "NYT Connections Hints Today (#1296)—Answers for Monday, December 28",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-28-1296/",
+      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
+      "published_utc": "2026-12-28T14:34:59+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ps5-linux-multi-boot-m2-support",
       "title": "На PS5 запустили мультибут Linux и прямую загрузку с M.2 SSD без использования флешки",
@@ -6246,6 +6270,18 @@
       "published_utc": "2026-12-28T14:31:30.015292+00:00",
       "tier": "HOT",
       "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "02bc468d905b37ed541a",
+      "title": "Ananta's Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video",
+      "summary": "But is it shameless?\nAnanta has showcased a series of short promo videos which will presumably run on YouTube and television in the weeks leading up to its 15th January launch.\nThese give us our first look at the game’s Watch Dogs -inspired hacking gameplay, which allows you to move cars, commandeer security cameras, and even eject items from vending machines.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-28T14:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -6791,28 +6827,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 14:30:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 14:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"613c0393037ae6d10a24c664ba38d775\"",
-      "last_modified": "Mon, 28 Dec 2026 14:27:52 GMT"
+      "etag": "\"d2db65e4276244728eed54b8bbdc275b\"",
+      "last_modified": "Mon, 28 Dec 2026 14:59:10 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"d8cc7e5a1a9a2f88bbd0e0a94b2e43a3\"",
-      "last_modified": "Mon, 28 Dec 2026 14:00:00 GMT"
+      "etag": "W/\"bbc4709d8db410ac8e547c31867fe3ca\"",
+      "last_modified": "Mon, 28 Dec 2026 14:35:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b327288-acc\"",
-      "last_modified": "Mon, 28 Dec 2026 14:30:32 GMT"
+      "etag": "W/\"6b327991-acc\"",
+      "last_modified": "Mon, 28 Dec 2026 15:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 14:30:58 GMT"
+      "last_modified": "Mon, 28 Dec 2026 15:00:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6823,5 +6859,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T14:31:30.460670+00:00"
+  "updated_utc": "2026-12-28T15:02:34.755316+00:00"
 }
