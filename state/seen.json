@@ -4730,20 +4730,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "ces",
-        "gen",
-        "laptop",
-        "mechrevo",
-        "next",
-        "rgb",
-        "taillights",
-        "teases"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-26T18:49:00+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "car",
         "find",
@@ -6087,23 +6073,6 @@
     },
     {
       "tokens": [
-        "12",
-        "com",
-        "consoles",
-        "council",
-        "ente",
-        "entergram",
-        "even",
-        "gematsu",
-        "holes",
-        "student",
-        "www"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-26T18:49:31.376000+00:00"
-    },
-    {
-      "tokens": [
         "channeling",
         "era",
         "how",
@@ -6760,7 +6729,7 @@
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"9d35f342916ca7ddd1fab46beb4cd09e\""
+      "etag": "\"0d7c6c591ce1aa88140a52a88b95f6bd\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"5d1124716ed06974165161ca57038a65\"",
@@ -6771,7 +6740,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 18:28:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 18:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a56dce534c4c68fcac56a609d2c7b989\"",
@@ -6785,14 +6754,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b32aac8-a9d\"",
-      "last_modified": "Mon, 28 Dec 2026 18:30:32 GMT"
+      "etag": "W/\"6b32b1d1-a9c\"",
+      "last_modified": "Mon, 28 Dec 2026 19:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 18:26:11 GMT"
+      "last_modified": "Mon, 28 Dec 2026 19:01:00 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6803,5 +6772,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T18:31:47.209966+00:00"
+  "updated_utc": "2026-12-28T19:01:14.885433+00:00"
 }
