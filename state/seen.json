@@ -1,5 +1,6 @@
 {
   "seen": {
+    "3bd560c113f3f42f3597": "2026-12-28T01:00:00+00:00",
     "d331dc9d9f371e373892": "2026-12-28T00:00:00+00:00",
     "42c993518390e4ddacbb": "2026-12-27T20:00:00+00:00",
     "6ea3ebf9a1622b02b426": "2026-12-27T20:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "385dedffdbe96152f90d": "2023-11-09T17:55:47+00:00",
     "d65012f4a9a4655ffa73": "2023-09-27T20:43:52+00:00",
     "25fa8a5116e9c398e094": "2023-09-12T17:12:23+00:00",
-    "ea425ea6b765318e4acd": "2023-09-02T16:00:09+00:00",
-    "7a8b62146c42900f9077": "2023-08-31T23:23:52+00:00"
+    "ea425ea6b765318e4acd": "2023-09-02T16:00:09+00:00"
   },
   "recent_alerts": [
     {
@@ -4672,16 +4672,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "ambitions",
-        "creators",
-        "discuss",
-        "japanese"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-26T01:27:49+00:00"
-    },
     {
       "tokens": [
         "1",
@@ -6068,9 +6058,37 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "35",
+        "atlus",
+        "celebrate",
+        "in",
+        "megami",
+        "of",
+        "shin",
+        "tensei",
+        "to",
+        "years"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-28T01:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "3bd560c113f3f42f3597",
+      "title": "Atlus To Celebrate 35 Years Of Shin Megami Tensei In 2027",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027",
+      "summary": "\"We hope to make 2027 a year of celebration\".\nMore anniversary celebrations are on the way in 2027, and next year in October, the developer Atlus will celebrate the 35th anniversary of its JRPG series, Shin Megami Tensei .\nAhead of the new year, Atlus producer Shinjiro Takata has shared a message about this anniversary and also thanked fans for supporting the series over the years.\nRead the full article on nintendoli",
+      "published_utc": "2026-12-28T01:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "d331dc9d9f371e373892",
       "title": "Rune Factory Dev Says Fans Will Have To Wait \"Just A Little Longer\" For Rune Factory 6",
@@ -6699,7 +6717,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 01:00:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 01:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"a6ebe923d3df74e0751afbc29819c23e\"",
@@ -6713,14 +6731,14 @@
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b31b4b1-aaf\"",
-      "last_modified": "Mon, 28 Dec 2026 01:00:33 GMT"
+      "etag": "W/\"6b31bbb7-ab1\"",
+      "last_modified": "Mon, 28 Dec 2026 01:30:31 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 00:57:50 GMT"
+      "last_modified": "Mon, 28 Dec 2026 01:28:12 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6731,5 +6749,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T01:01:03.787663+00:00"
+  "updated_utc": "2026-12-28T01:31:13.804484+00:00"
 }
