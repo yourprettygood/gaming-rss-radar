@@ -6753,18 +6753,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Все данные подтверждены публикацией VideoCardz и реддит-разработчиками u/Melnikovvv и u/TheGamerSReal"
-    },
-    {
-      "id": "155a0fc9cf46a4adb032",
-      "title": "NYT Connections Hints Today (#1295)—Answers for Sunday, December 27",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-25-1293-2/",
-      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
-      "published_utc": "2026-12-27T08:25:54+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6780,7 +6768,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 07:58:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 08:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b31e523-12e8\"",
@@ -6794,14 +6782,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b321720-aaf\"",
-      "last_modified": "Mon, 28 Dec 2026 08:00:32 GMT"
+      "etag": "W/\"6b321e28-ab0\"",
+      "last_modified": "Mon, 28 Dec 2026 08:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 08:01:02 GMT"
+      "last_modified": "Mon, 28 Dec 2026 08:29:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6812,5 +6800,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T08:01:08.767794+00:00"
+  "updated_utc": "2026-12-28T08:30:58.542945+00:00"
 }
