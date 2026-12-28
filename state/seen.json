@@ -1,5 +1,6 @@
 {
   "seen": {
+    "faee748fe29356241035": "2026-12-28T03:00:00+00:00",
     "ba5ae577f337862a0607": "2026-12-28T02:00:00+00:00",
     "3bd560c113f3f42f3597": "2026-12-28T01:00:00+00:00",
     "d331dc9d9f371e373892": "2026-12-28T00:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "fce55d62dfa4c350d8a8": "2023-12-05T03:00:43+00:00",
     "a259969584a346042da6": "2023-11-17T18:29:06+00:00",
     "385dedffdbe96152f90d": "2023-11-09T17:55:47+00:00",
-    "d65012f4a9a4655ffa73": "2023-09-27T20:43:52+00:00",
-    "25fa8a5116e9c398e094": "2023-09-12T17:12:23+00:00"
+    "d65012f4a9a4655ffa73": "2023-09-27T20:43:52+00:00"
   },
   "recent_alerts": [
     {
@@ -6074,9 +6074,39 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-28T02:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "be",
+        "dev",
+        "effect",
+        "in",
+        "interested",
+        "it",
+        "knights",
+        "mass",
+        "of",
+        "old",
+        "republic",
+        "reviving"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-28T03:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "faee748fe29356241035",
+      "title": "Star Wars: Knights Of The Old Republic Remake Dev Says It Would Be Interested In Reviving Mass Effect",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
+      "summary": "It's already been discussed \"internally\".\nAlthough BioWare recently closed its doors, its legendary RPG STAR WARS: Knights of the Old Republic will be returning in the future as a remake.\nSaber Interactive is developing this version of the title in partnership with Lucasfilm Games, and it's already raised questions if the same studio would be interested in working on the Mass Effect IP, if it was ever given the oppor",
+      "published_utc": "2026-12-28T03:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ba5ae577f337862a0607",
       "title": "Sonic Racing: CrossWorlds 'Year Two' Might Be Getting More Free Characters Than Expected",
@@ -6681,7 +6711,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 02:58:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 03:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"a6ebe923d3df74e0751afbc29819c23e\"",
@@ -6695,14 +6725,14 @@
       "etag": "W/\"beea2faaff5032c237b5a8ffb0c71941\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b31d0d0-aae\"",
-      "last_modified": "Mon, 28 Dec 2026 03:00:32 GMT"
+      "etag": "W/\"6b31d7d8-ab0\"",
+      "last_modified": "Mon, 28 Dec 2026 03:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 03:01:03 GMT"
+      "last_modified": "Mon, 28 Dec 2026 03:30:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6713,5 +6743,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T03:01:05.158011+00:00"
+  "updated_utc": "2026-12-28T03:30:54.735375+00:00"
 }
