@@ -1,5 +1,8 @@
 {
   "seen": {
+    "f5aefa79d142333e3577": "2026-12-28T12:00:00+00:00",
+    "c67e1638689cb05b6fb0": "2026-12-28T12:00:00+00:00",
+    "980648f492573ef151d6": "2026-12-28T11:49:03+00:00",
     "d1646ac55db53e2ea0d5": "2026-12-28T11:03:28+00:00",
     "0a944ac14da3115bf2ad": "2026-12-28T11:00:00+00:00",
     "acde237eb57f471fd2c0": "2026-12-28T10:59:30+00:00",
@@ -4496,10 +4499,7 @@
     "8746d1fbca963acb397a": "2025-04-02T14:30:10+00:00",
     "5311f21eb94a6f1418d4": "2024-12-13T01:20:41+00:00",
     "f12c67df58732ad0a286": "2024-11-15T22:13:50+00:00",
-    "62225e876794c079724d": "2024-11-15T22:13:45+00:00",
-    "1fc8903d22d6ea0a743e": "2024-11-15T22:13:42+00:00",
-    "08318cc725e965da2442": "2024-11-15T22:13:33+00:00",
-    "c4a8432169fb3711c63e": "2024-10-01T16:12:51+00:00"
+    "62225e876794c079724d": "2024-11-15T22:13:45+00:00"
   },
   "recent_alerts": [
     {
@@ -4688,35 +4688,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "aorus",
-        "gigabyte",
-        "in",
-        "keyboard",
-        "laptop",
-        "melts",
-        "mode",
-        "own",
-        "sleep",
-        "while"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-26T11:45:42+00:00"
-    },
-    {
-      "tokens": [
-        "announcing",
-        "esports",
-        "retirement",
-        "stars",
-        "titles",
-        "who",
-        "won"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-26T12:00:00+00:00"
-    },
     {
       "tokens": [
         "an",
@@ -6107,9 +6078,91 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-28T11:03:28+00:00"
+    },
+    {
+      "tokens": [
+        "240hz",
+        "32",
+        "4k",
+        "520hz",
+        "asrock",
+        "inch",
+        "ips",
+        "mode",
+        "monitors",
+        "tandem",
+        "triple",
+        "unveils"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-28T11:49:03+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "counter",
+        "moments",
+        "of",
+        "strike"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-28T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "answers",
+        "both",
+        "eat",
+        "explained",
+        "gta",
+        "in",
+        "mutated",
+        "solution",
+        "strawberry",
+        "you"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-28T12:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "f5aefa79d142333e3577",
+      "title": "The Best Counter-Strike Moments of 2026",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/the-best-moments-in-counter-strike-of-2026/",
+      "summary": "2026 in Counter-Strike has been quite the treat, so let's take a look back at some of CS's best moments in 2026.",
+      "published_utc": "2026-12-28T12:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "c67e1638689cb05b6fb0",
+      "title": "Should You Eat Mutated Strawberry in GTA 6? Both Answers & Solution, Explained",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/mutated-strawberry-gta-6/",
+      "summary": "It's hard to know what to do with a Mutated Strawberry, and you're posed with this very dilemma in GTA 6, thanks to Kyle McKittrick.",
+      "published_utc": "2026-12-28T12:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "980648f492573ef151d6",
+      "title": "ASRock unveils 32-inch 4K 240Hz Tandem WOLED and 520Hz Triple Mode IPS gaming monitors",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/asrock-unveils-32-inch-4k-240hz-tandem-woled-and-520hz-triple-mode-ips-gaming-monitors",
+      "summary": "ASRock expands Taichi and Phantom Gaming monitor series ASRock has announced two new gaming monitors ahead of CES 2027. The company is expanding its flagship Taichi OLED series with its...\nKeep on reading: ASRock unveils 32-inch 4K 240Hz Tandem WOLED and 520Hz Triple Mode IPS gaming monitors",
+      "published_utc": "2026-12-28T11:49:03+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "d1646ac55db53e2ea0d5",
       "title": "ASRock unveils five Z990 Taichi motherboards for Intel Nova Lake CPUs",
@@ -6639,126 +6692,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "c818418bfa34bc2248cc",
-      "title": "How to Build Ganyu After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/ganyu-build-guide-genshin-impact/",
-      "summary": "Here's a complete guide on how you should build Ganyu after the Liyue character buffs in Genshin Impact version 7.4.",
-      "published_utc": "2026-12-27T12:00:45+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "3b4aa47a291f975dbfd7",
-      "title": "How to Build Shenhe After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/shenhe-build-guide-genshin-impact/",
-      "summary": "Shenhe is now a great support for Cryo and Hydro characters, and here's how you should build her after the Genshin Impact version 7.4 buffs.",
-      "published_utc": "2026-12-27T12:00:42+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "e5e028877a7e049cda90",
-      "title": "Most Memorable Valorant Esports Moments of 2026",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/most-memorable-valorant-esports-moments-of-2026/",
-      "summary": "Insider Gaming has a look back at some of the best and most memorable moments of Valorant esports of the year to reflect on 2026.",
-      "published_utc": "2026-12-27T12:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "eac31241c771547ea91a",
-      "title": "What Happens If You Go Back To Starlet Motel After Chapter 2 in GTA 6?",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/starlet-motel-gta-6/",
-      "summary": "Ever wondered what happens to the Starlet Hotel in GTA 6 Chapter 2, and what you find if you go back? Read on for answers.",
-      "published_utc": "2026-12-27T12:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "54ec8e30ae0d70ce2676",
-      "title": "Community: Which Switch 2 Games Are You Wishlisting For 2027?",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
-      "summary": "Twenty-twenty-heaven.\nAs 2026 draws to a close, it's time to look ahead to the coming year.\nWe've got months' worth of last year's games still to enjoy, but 2027 isn't giving us much of a breather, with January including Danganronpa 2x2 , Terranigma , Witchbrook , and the return of Samus in Metroid Ravenous .\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-27T12:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "0659ea69be0f3e066c54",
-      "title": "How to Build Yelan After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/yelan-build-guide-genshin-impact/",
-      "summary": "Wondering how to build Yelan after the Liyue character buffs? Here's a complete Yelan guide and best build for Genshin Impact version 7.4.",
-      "published_utc": "2026-12-27T11:58:18+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "dd3353e83f9c2cf6e71f",
-      "title": "How to Build Hu Tao After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/hu-tao-build-guide-genshin-impact/",
-      "summary": "Hu Tao has become one of the best characters in the game, and here's how to build her after the Genshin Impact 7.4 buffs.",
-      "published_utc": "2026-12-27T11:58:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "02a5f2b603a1eb4ec9d1",
-      "title": "How to Build Xianyun After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/xianyun-build-guide-genshin-impact/",
-      "summary": "Here's how you can build Xianyun as the best plunge support after the Genshin Impact Version 7.4 Liyue character buffs.",
-      "published_utc": "2026-12-27T11:55:54+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "8626faa9eb2804ea5470",
-      "title": "How to Build Xiao After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/xiao-build-guide-genshin-impact/",
-      "summary": "Here's how you can build Xiao to be the best plunge DPS in Genshin Impact after the Version 7.4 Liyue character buffs.",
-      "published_utc": "2026-12-27T11:55:50+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "78c678bd25af7e815bfa",
-      "title": "Lisuan LX 7G100 GPU gets quiet fan mode and Xbox Game Bar hardware encoding",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/lisuan-lx-7g100-gpu-gets-quiet-fan-mode-and-xbox-game-bar-hardware-encoding",
-      "summary": "Lisuan LX 7G100 driver brings quieter cooling and hardware-accelerated recording Lisuan has released a new Windows driver for its LX 7G100 graphics card. The Pilot Release 30.0.2260.1155, published on December...\nKeep on reading: Lisuan LX 7G100 GPU gets quiet fan mode and Xbox Game Bar hardware encoding",
-      "published_utc": "2026-12-27T11:33:40+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6774,28 +6707,28 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 11:28:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 11:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b31e523-12e8\"",
       "last_modified": "Mon, 28 Dec 2026 04:27:15 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"e70fd5ab002cbe3d1a908eb7893e7adb\"",
-      "last_modified": "Mon, 28 Dec 2026 11:23:45 GMT"
+      "etag": "W/\"90316e80471e62a3f306b1cd0503b983\"",
+      "last_modified": "Mon, 28 Dec 2026 12:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b324858-aaf\"",
-      "last_modified": "Mon, 28 Dec 2026 11:30:32 GMT"
+      "etag": "W/\"6b324f61-aaf\"",
+      "last_modified": "Mon, 28 Dec 2026 12:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 10:59:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 11:30:39 GMT"
+      "last_modified": "Mon, 28 Dec 2026 12:01:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6806,5 +6739,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T11:31:24.144551+00:00"
+  "updated_utc": "2026-12-28T12:01:12.034002+00:00"
 }
