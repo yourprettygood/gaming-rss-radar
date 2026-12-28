@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ac7bac5aa35f6a8a797c": "2026-12-28T06:35:49+00:00",
     "74bffdb413776a09fe1f": "2026-12-28T06:16:01+00:00",
     "15ec2c94e688ee5a9421": "2026-12-28T06:03:02+00:00",
     "f191d8fd1fdaa9cc856f": "2026-12-28T06:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "3cf5e17b1b54be2801ae": "2024-03-20T00:18:36+00:00",
     "a89e4a5ad8e11c97e2af": "2024-02-21T15:03:42+00:00",
     "639b529d2cdd71c7c0c1": "2023-12-22T12:00:43+00:00",
-    "f4cfd23bfaabfa5d71e2": "2023-12-08T03:54:39+00:00",
-    "fce55d62dfa4c350d8a8": "2023-12-05T03:00:43+00:00"
+    "f4cfd23bfaabfa5d71e2": "2023-12-08T03:54:39+00:00"
   },
   "recent_alerts": [
     {
@@ -4688,19 +4688,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1",
-        "4",
-        "escape",
-        "notes",
-        "patch",
-        "tarkov",
-        "update"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-26T07:01:00+00:00"
-    },
     {
       "tokens": [
         "0",
@@ -6137,9 +6124,35 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-28T06:16:01+00:00"
+    },
+    {
+      "tokens": [
+        "allied",
+        "assault",
+        "fans",
+        "honor",
+        "medal",
+        "of",
+        "on",
+        "remastering"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-28T06:35:49+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ac7bac5aa35f6a8a797c",
+      "title": "Fans Are Remastering Medal of Honor: Allied Assault on PC",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/videotrailer-news/fans-are-remastering-medal-of-honor-allied-assault-on-pc/",
+      "summary": "Medal of Honor: Allied Assault was the first Medal of Honor game that came out on PC. And, if memory serves well, it is the most-played and most popular Medal of Honor game to date. And sometime in 2027, PC gamers will be able to re-experience it with brand-new graphics as a team of modders … Continue reading Fans Are Remastering Medal of Honor: Allied Assault on PC →",
+      "published_utc": "2026-12-28T06:35:49+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "fallout-4-rtx-path-tracing-mod-free",
       "title": "Мод с трассировкой путей для Fallout 4 вышел в бесплатный доступ",
@@ -6753,31 +6766,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "813ee67c0c16c5ddd0b8",
-      "title": "Marvel Rivals Switch 2 Accessory Pack Supposedly Spotted In Stores",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
-      "summary": "We're ready for the game now.\nThe free-to-play multiplayer title Marvel Rivals has apparently been in the works for the Switch 2 for some time now, but there's been no official updates since earlier this year.\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-27T07:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "zelda-producer-switch-2-untapped-potential",
-      "title": "Эйдзи Аонума заявил об огромном нераскрытом потенциале Switch 2",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
-      "summary": "Продюсер серии Zelda Эйдзи Аонума в интервью газете Le Figaro заявил, что гибридная система Switch 2 «до сих пор имеет большой нераскрытый потенциал». Это прозвучало даже после разработки ремейка The Legend of Zelda: Ocarina of Time. Команда уже думает над тем, как сильнее задействовать возможности консоли в будущих играх.",
-      "published_utc": "2026-12-27T06:31:11.044551+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Verified via Nintendo Life and Le Figaro interview translation"
     }
   ],
   "feed_cache": {
@@ -6793,7 +6781,7 @@
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 06:28:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 06:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b31e523-12e8\"",
@@ -6804,17 +6792,17 @@
       "last_modified": "Sun, 27 Dec 2026 20:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"2b01a82f97d3e5ed7191abb455f70467\""
+      "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b320208-ab0\"",
-      "last_modified": "Mon, 28 Dec 2026 06:30:32 GMT"
+      "etag": "W/\"6b320910-aae\"",
+      "last_modified": "Mon, 28 Dec 2026 07:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 24 Dec 2026 12:41:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 06:30:52 GMT"
+      "last_modified": "Mon, 28 Dec 2026 07:00:09 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6825,5 +6813,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T06:31:10.304248+00:00"
+  "updated_utc": "2026-12-28T07:01:30.478295+00:00"
 }
