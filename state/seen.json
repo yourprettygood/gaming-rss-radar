@@ -1,5 +1,6 @@
 {
   "seen": {
+    "fe32d63e017106a4d958": "2026-12-28T17:00:00+00:00",
     "5f473e773b55acaa76dc": "2026-12-28T16:11:35+00:00",
     "0f1c21c201c84f88bb6c": "2026-12-28T16:00:30+00:00",
     "174c8323f20d5bc2be0a": "2026-12-28T16:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "ec1527e35b4d46b15ce9": "2026-08-12T12:46:00+00:00",
     "7d2bb8023b6528ae0aae": "2026-08-10T13:16:00+00:00",
     "a1da958babb89c3474d4": "2026-08-07T09:39:00+00:00",
-    "5dd1e0e9a9322c7cc732": "2026-08-06T14:10:34+00:00",
-    "fb284a8245fc9caa9234": "2026-08-06T12:09:13+00:00"
+    "5dd1e0e9a9322c7cc732": "2026-08-06T14:10:34+00:00"
   },
   "recent_alerts": [
     {
@@ -6213,9 +6213,32 @@
       ],
       "source": "YouTube: The Game Awards",
       "first_seen_utc": "2026-12-28T16:11:35+00:00"
+    },
+    {
+      "tokens": [
+        "elder",
+        "innovation",
+        "legacy",
+        "of",
+        "scrolls"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-28T17:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "fe32d63e017106a4d958",
+      "title": "The Elder Scrolls: A Legacy of Innovation",
+      "source": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/28/the-elder-scrolls-a-legacy-of-innovation/",
+      "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine . You can see the original article, and so much more, right here .\nA ship arriving at the docks at Seyda Neen. A cell in the Imperial Prison. “You’re finally awake.”\nIf you’ve spent any time in Tamriel, you don’t just remember these opening moments. You remember what you did next, as soon as the world opened up. The direction you walked. The hil",
+      "published_utc": "2026-12-28T17:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "5f473e773b55acaa76dc",
       "title": "Blitz x+ Hands On First Look, A Thin & Light Windows 11 Tablet!",
@@ -6747,62 +6770,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (VideoCardz, Wccftech, Hardware Busters)"
-    },
-    {
-      "id": "8484467c16f80523cb39",
-      "title": "Are Two Cheap GPUs the Answer to High GPU Prices? Lossless Scaling Tested",
-      "source": "YouTube: The Game Awards",
-      "url": "https://www.youtube.com/watch?v=AUmTxRGqXaQ",
-      "summary": "Can a $90 second GPU make 1440p gaming smoother? I tested Lossless Scaling’s new LSFG 4 frame generation with two used AMD Radeon cards worth about $200 combined.\nThe RX 5500 XT 8GB renders the game. I added an RX 6500 XT 4GB to handle frame generation and connected my monitor to that card. The $90 estimate is for the used RX 6500 XT alone.\nI may earn a commission if you buy through either eBay link.\nRadeon RX 5500 X",
-      "published_utc": "2026-12-27T16:50:27+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "bbb9b4a96e613b4f9f51",
-      "title": "Bringer 'Mobile Tech Alpha' for Android set for January 2027 www.gematsu.com/2026/12/brin...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5o2ss3fok2q",
-      "summary": "Bringer 'Mobile Tech Alpha' for Android set for January 2027 www.gematsu.com/2026/12/brin...\n[Bluesky engagement: 2 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-27T16:38:56.698000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 2,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "5eeef2bea39e53df8aff",
-      "title": "Bringer ‘Mobile Tech Alpha’ for Android set for January 2027",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027",
-      "summary": "YHKT ENTERTAINMENT has opened sign-ups for the narrative-driven fantasy action RPG Bringer mobile tech alpha…\nSource",
-      "published_utc": "2026-12-27T16:38:43+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "00323bdd298706ae166f",
-      "title": "Dark fairy-tale adventure game Ever Fables announced for PS5, Xbox Series, Switch 2, and PC www.gematsu.com/2026/12/dark...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5o2h6wyr22q",
-      "summary": "Dark fairy-tale adventure game Ever Fables announced for PS5, Xbox Series, Switch 2, and PC www.gematsu.com/2026/12/dark...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-27T16:32:27.527000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -6810,15 +6777,15 @@
       "etag": "\"268a955ad69f0bbc65ec614771b47a34\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"61edf523d8c62b8317e2a525af061b09\"",
-      "last_modified": "Thu, 24 Dec 2026 21:00:00 GMT"
+      "etag": "W/\"5d1124716ed06974165161ca57038a65\"",
+      "last_modified": "Mon, 28 Dec 2026 17:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"aedd284b3a65d222f29cc657278a34f0\"",
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 16:28:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 16:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a56dce534c4c68fcac56a609d2c7b989\"",
@@ -6832,14 +6799,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b328ea8-a9c\"",
-      "last_modified": "Mon, 28 Dec 2026 16:30:32 GMT"
+      "etag": "W/\"6b329484-a9d\"",
+      "last_modified": "Mon, 28 Dec 2026 16:55:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 16:26:55 GMT"
+      "last_modified": "Mon, 28 Dec 2026 16:59:23 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6850,5 +6817,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-27T21:01:00.601729+00:00",
-  "updated_utc": "2026-12-28T16:31:22.972833+00:00"
+  "updated_utc": "2026-12-28T17:00:54.559930+00:00"
 }
