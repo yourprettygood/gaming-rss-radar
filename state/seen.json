@@ -1,5 +1,6 @@
 {
   "seen": {
+    "8bd84f011f783a7791be": "2026-12-29T09:35:37+00:00",
     "ee64186cc094c3d64297": "2026-12-29T09:00:00+00:00",
     "06f14c1f92452a5fb0ae": "2026-12-29T07:28:31+00:00",
     "2f664602bad2b5725921": "2026-12-29T05:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "0eb5b4bf7c64ecd75b48": "2026-08-28T01:01:28+00:00",
     "f4249cbb90522bc5570f": "2026-08-28T01:01:24+00:00",
     "15c575d2748765f080bd": "2026-08-28T01:01:21+00:00",
-    "7207910fe39dd7ea0289": "2026-08-28T01:01:18+00:00",
-    "c3f1bb3e863366669f5c": "2026-08-28T01:01:15+00:00"
+    "7207910fe39dd7ea0289": "2026-08-28T01:01:18+00:00"
   },
   "recent_alerts": [
     {
@@ -4701,6 +4701,14 @@
       "sent_utc": "2026-12-28T17:31:37.211401+00:00",
       "url": "https://videocardz.com/newz/asrock-to-showcase-8l-steamos-gaming-pc-with-radeon-rx-9060-xt-16gb-at-ces-2027",
       "tier": "HOT"
+    },
+    {
+      "topic": "killzone-3-unofficial-pc-port",
+      "summary": "Killzone 3 unofficial PC port rumors surface",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-29T10:01:19.557484+00:00",
+      "url": "https://www.dsogaming.com/pc-ports/ps3-exclusive-killzone-3-gets-unofficial-pc-port/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4712,18 +4720,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "art",
-        "best",
-        "box",
-        "is",
-        "poll",
-        "which"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-27T10:00:00+00:00"
-    },
     {
       "tokens": [
         "31",
@@ -5971,9 +5967,50 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-29T09:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2d",
+        "6",
+        "an",
+        "classic",
+        "fan",
+        "fantasy",
+        "final",
+        "got",
+        "hd",
+        "on"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-27T11:23:34+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "exclusive",
+        "killzone",
+        "port",
+        "ps3",
+        "unofficial"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-29T09:35:37+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "killzone-3-unofficial-pc-port",
+      "title": "Killzone 3 на ПК? Пока только слухи",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/pc-ports/ps3-exclusive-killzone-3-gets-unofficial-pc-port/",
+      "summary": "В сети появились сообщения о неофициальном порте Killzone 3 для ПК. Однако, в отличие от Killzone 2, получившей подтвержденный нативный порт в конце 2026 года, независимых доказательств существования версии Killzone 3 на данный момент нет.",
+      "published_utc": "2026-12-29T10:01:19.557484+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: DSOGaming"
+    },
     {
       "id": "ee64186cc094c3d64297",
       "title": "What Were The Most-Watched Esports Tournaments in 2026?",
@@ -6482,30 +6519,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "e39a014b50c6fe2669d0",
-      "title": "Thermaltake launches CAPO X Space Sand case that lets Intel and AMD coexist in one chassis",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/thermaltake-launches-capo-x-space-sand-case-that-lets-intel-and-amd-coexist-in-one-chassis",
-      "summary": "Two gaming PCs in one case Thermaltake has introduced a third color option for its CAPO X dual-system PC case. The new Space Sand model joins the existing black and...\nKeep on reading: Thermaltake launches CAPO X Space Sand case that lets Intel and AMD coexist in one chassis",
-      "published_utc": "2026-12-28T09:40:31+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "seagate-apologizes-cyberpunk-2077-ssd-destruction",
-      "title": "Seagate извинилась за утилизацию редкого SSD Cyberpunk 2077 стоимостью $1000",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/seagate-apologizes-and-offers-replacement-after-destroying-1000-cyberpunk-2077-ssd",
-      "summary": "Ютубер Avrona отправил Seagate на восстановление данных лимитированный 1ТБ SSD FireCuda 520 в стиле Cyberpunk 2077 (тираж всего 2077 штук, текущая цена около $1000). Компания обещала вернуть уникальный жёлтый радиатор с RGB, но утилизировала и SSD, и радиатор, изначально отказав в компенсации. Лишь после того как огласка на Reddit превысила 21 000 апвоутов, Seagate извинилась и согласилась выслать замену.",
-      "published_utc": "2026-12-28T09:31:36.865688+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6521,7 +6534,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 09:28:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 09:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Tue, 29 Dec 2026 03:54:30 GMT"
@@ -6531,17 +6544,17 @@
       "last_modified": "Tue, 29 Dec 2026 09:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"5e6f27f14186174754928da8626feba6\""
+      "etag": "W/\"04ae9ecb52a74ea8735ff3daffd1851a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b337db8-a9d\"",
-      "last_modified": "Tue, 29 Dec 2026 09:30:32 GMT"
+      "etag": "W/\"6b3384c0-a9c\"",
+      "last_modified": "Tue, 29 Dec 2026 10:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 09:30:02 GMT"
+      "last_modified": "Tue, 29 Dec 2026 09:56:07 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6552,5 +6565,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T09:31:16.032007+00:00"
+  "updated_utc": "2026-12-29T10:01:19.895877+00:00"
 }
