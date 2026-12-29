@@ -1,11 +1,13 @@
 {
   "seen": {
+    "2aaa42c70a4f4e2d892f": "2026-12-29T11:00:00+00:00",
     "739993cdd216ebcdab82": "2026-12-29T10:30:00+00:00",
     "78afbdf29c1e52aac713": "2026-12-29T10:18:53+00:00",
     "64d889e26d97bc2e912b": "2026-12-29T10:06:52+00:00",
     "72bad2d1d826bd7d94f6": "2026-12-29T10:03:51+00:00",
     "988e48f95907536dabb1": "2026-12-29T10:01:25+00:00",
     "8bd84f011f783a7791be": "2026-12-29T09:35:37+00:00",
+    "0e326153090f71c83e09": "2026-12-29T09:25:51+00:00",
     "ee64186cc094c3d64297": "2026-12-29T09:00:00+00:00",
     "0f28a7cd86b35b1d83dc": "2026-12-29T08:10:55+00:00",
     "06f14c1f92452a5fb0ae": "2026-12-29T07:28:31+00:00",
@@ -4497,9 +4499,7 @@
     "13b68066d8b5248ba624": "2026-09-17T00:22:09+00:00",
     "e446775eb58152495b13": "2026-09-14T17:00:13+00:00",
     "a67a8eae1b54a1182155": "2026-09-14T17:00:08+00:00",
-    "b7034812677725a31314": "2026-09-14T07:33:00+00:00",
-    "f82db552f5f2ca979cb4": "2026-09-11T09:45:00+00:00",
-    "a4f3f29f435c3941b624": "2026-09-10T14:08:07+00:00"
+    "b7034812677725a31314": "2026-09-14T07:33:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4717,6 +4717,14 @@
       "sent_utc": "2026-12-29T10:31:44.514274+00:00",
       "url": "https://rockstarintel.com/doctors-send-letter-to-sam-houser-over-gta-vi-hospital-violence/",
       "tier": "RED"
+    },
+    {
+      "topic": "moore-threads-dlss-competitor-mtagr",
+      "summary": "China Moore Threads launches MTAGR AI upscaling",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-29T11:31:09.544061+00:00",
+      "url": "https://videocardz.com/newz/chinas-moore-threads-launches-dlss-competitor-with-ai-upscaling-and-frame-generation",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -5951,22 +5959,6 @@
     },
     {
       "tokens": [
-        "2d",
-        "6",
-        "an",
-        "classic",
-        "fan",
-        "fantasy",
-        "final",
-        "got",
-        "hd",
-        "on"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-27T11:23:34+00:00"
-    },
-    {
-      "tokens": [
         "3",
         "exclusive",
         "killzone",
@@ -6085,9 +6077,36 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-28T11:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "china",
+        "competitor",
+        "dlss",
+        "frame",
+        "generation",
+        "moore",
+        "threads",
+        "upscaling"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-29T09:25:51+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "moore-threads-dlss-competitor-mtagr",
+      "title": "Китайский ответ DLSS: Moore Threads представила технологию MTAGR с генерацией кадров",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/chinas-moore-threads-launches-dlss-competitor-with-ai-upscaling-and-frame-generation",
+      "summary": "Компания Moore Threads раскрыла детали технологии MTAGR для видеокарты MTT S180 на архитектуре Huagang. На презентации завили о превосходстве над NVIDIA DLSS (сравнили с Preset K): в тестовой сцене PSNR составил 38.33 против 35.89 у конкурента. SDK поддерживает MUSA, Direct3D 12 и Vulkan, но список игр и реальное влияние на FPS пока не названы.",
+      "published_utc": "2026-12-29T11:31:09.544061+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "gta-6-hospital-violence-controversy",
       "title": "Врачи требуют от Rockstar убрать насилие в больницах GTA VI",
@@ -6645,31 +6664,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "d1646ac55db53e2ea0d5",
-      "title": "ASRock unveils five Z990 Taichi motherboards for Intel Nova Lake CPUs",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/asrock-unveils-five-z990-taichi-motherboards-for-intel-nova-lake-cpus",
-      "summary": "ASRock reveals its flagship LGA-1954 motherboards ASRock has officially unveiled its next-generation Taichi motherboard series based on the Intel Z990 chipset. The company has confirmed five models for the upcoming...\nKeep on reading: ASRock unveils five Z990 Taichi motherboards for Intel Nova Lake CPUs",
-      "published_utc": "2026-12-28T11:03:28+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "kingdom-hearts-4-launch-2027-confirmed",
-      "title": "Kingdom Hearts 4 официально выйдет в 2027 году",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
-      "summary": "Содиректор игры Тай Ясуэ подтвердил в интервью Famitsu, что разработка завершится и релиз состоится в 2027 году. Проект выйдет на PS5, Xbox Series X/S, Switch 2 и PC, а за его создание отвечает Creative Studio 1 под руководством Наоки Хамагути.",
-      "published_utc": "2026-12-28T11:02:39.722145+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Eurogamer, Gematsu, The Escapist, VideoGamer)"
     }
   ],
   "feed_cache": {
@@ -6685,7 +6679,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 10:58:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 11:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Tue, 29 Dec 2026 03:54:30 GMT"
@@ -6698,14 +6692,14 @@
       "etag": "W/\"0d07a92fd10c2dfcb87850fcd08e5814\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3392d0-a9b\"",
-      "last_modified": "Tue, 29 Dec 2026 11:00:32 GMT"
+      "etag": "W/\"6b3399d8-a9b\"",
+      "last_modified": "Tue, 29 Dec 2026 11:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 11:01:05 GMT"
+      "last_modified": "Tue, 29 Dec 2026 11:26:39 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"b045b9a7b864e6bcbcd64aa306bfeebe\"",
@@ -6716,5 +6710,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T11:01:34.094747+00:00"
+  "updated_utc": "2026-12-29T11:31:12.494519+00:00"
 }
