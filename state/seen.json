@@ -1,5 +1,11 @@
 {
   "seen": {
+    "85789a8c49fb453d52e0": "2026-12-29T15:14:20+00:00",
+    "942a128c65047823aff1": "2026-12-29T15:14:12+00:00",
+    "f75fa3e5bb8cf6b72b23": "2026-12-29T15:11:12.581000+00:00",
+    "4a4cdfc99b859accb575": "2026-12-29T15:10:46+00:00",
+    "b3e02a6378e9593d155c": "2026-12-29T15:08:59+00:00",
+    "32553d95a972e374843d": "2026-12-29T15:06:17+00:00",
     "2e69821a34849d49db40": "2026-12-29T14:58:29.354000+00:00",
     "9de252d5da0e2633ad9f": "2026-12-29T14:30:30+00:00",
     "455cc42dc90b3ede7263": "2026-12-29T14:30:00+00:00",
@@ -4493,31 +4499,9 @@
     "7f87e27bbe224cff1edb": "2026-10-22T15:37:00+00:00",
     "099b33488d1159ebd45f": "2026-10-21T14:57:22+00:00",
     "8e9a6a95038a8f083931": "2026-10-20T11:14:11+00:00",
-    "3c50f796a05d3b2e91f5": "2026-10-20T00:01:20+00:00",
-    "90d4e9627baf4d08af42": "2026-10-16T19:38:00+00:00",
-    "9444e9a69c43fa9b3727": "2026-10-16T17:00:27+00:00",
-    "a7da83e8d8abb0cd1f37": "2026-10-15T14:10:49+00:00",
-    "38f61bf9d5c085ec4e74": "2026-10-15T13:00:26+00:00",
-    "b5d772f2085b9d180798": "2026-10-15T13:00:04+00:00",
-    "b7be564aa88e5ecb09f8": "2026-10-12T18:34:00+00:00"
+    "3c50f796a05d3b2e91f5": "2026-10-20T00:01:20+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "final-fantasy-7-rebirth-pc-path-tracing-mod-digital-foundry",
-      "summary": "Digital Foundry tests phenomenal path tracing mod for FF7 Rebirth PC",
-      "source": "YouTube: Digital Foundry",
-      "sent_utc": "2026-12-26T15:31:15.436289+00:00",
-      "url": "https://www.youtube.com/watch?v=0b4s10uKLcw",
-      "tier": "RED"
-    },
-    {
-      "topic": "playstation-portal-steam-link-jailbreak-update",
-      "summary": "PlayStation Portal reportedly runs Steam Link on firmware 8.0.0",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-26T15:31:15.436289+00:00",
-      "url": "https://videocardz.com/newz/playstation-portal-reportedly-runs-steam-link-on-latest-jailbroken-firmware",
-      "tier": "HOT"
-    },
     {
       "topic": "zelda-producer-switch-2-untapped-potential",
       "summary": "Zelda producer says Switch 2 has untapped potential",
@@ -4733,6 +4717,30 @@
       "sent_utc": "2026-12-29T14:32:12.171796+00:00",
       "url": "https://rockstarintel.com/cut-gta-vi-radio-songs-list-revealed/",
       "tier": "RED"
+    },
+    {
+      "topic": "gta-6-actor-suing-rockstar-likeness-boobie-ike",
+      "summary": "Actor George Anthony Richardson sues Rockstar over GTA 6 character likeness",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-29T15:32:53.530383+00:00",
+      "url": "https://rockstarintel.com/gta-vi-actor-suing-rockstar-over-main-character-appearance/",
+      "tier": "RED"
+    },
+    {
+      "topic": "digital-foundry-ps5-qssr-updates-tested",
+      "summary": "Digital Foundry tests new QSSR updates on base PS5 games",
+      "source": "YouTube: Digital Foundry",
+      "sent_utc": "2026-12-29T15:32:53.530383+00:00",
+      "url": "https://www.youtube.com/watch?v=bJOCy5eqIOo",
+      "tier": "RED"
+    },
+    {
+      "topic": "warhammer-40000-dark-heresy-delayed-february-2027",
+      "summary": "Owlcat Games delays Warhammer 40000 Dark Heresy to February 2027",
+      "source": "Gematsu",
+      "sent_utc": "2026-12-29T15:32:53.530383+00:00",
+      "url": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4744,21 +4752,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "76",
-        "amid",
-        "by",
-        "deck",
-        "fell",
-        "hikes",
-        "in",
-        "price",
-        "sales"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-27T15:24:07+00:00"
-    },
     {
       "tokens": [
         "10",
@@ -6177,9 +6170,164 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-29T14:30:30+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "control",
+        "man",
+        "marvel",
+        "no",
+        "qssr",
+        "resonant",
+        "sky",
+        "spider",
+        "tested",
+        "updates"
+      ],
+      "source": "YouTube: Digital Foundry",
+      "first_seen_utc": "2026-12-29T15:06:17+00:00"
+    },
+    {
+      "tokens": [
+        "agency",
+        "appears",
+        "gta",
+        "in",
+        "real",
+        "transit",
+        "vi",
+        "world"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-29T15:08:59+00:00"
+    },
+    {
+      "tokens": [
+        "000",
+        "25",
+        "40",
+        "dark",
+        "delayed",
+        "heresy",
+        "to",
+        "warhammer"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-29T15:10:46+00:00"
+    },
+    {
+      "tokens": [
+        "actor",
+        "appearance",
+        "character",
+        "gta",
+        "main",
+        "rockstar",
+        "suing",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-29T15:14:12+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "at",
+        "back",
+        "based",
+        "boobie",
+        "character",
+        "claiming",
+        "credited",
+        "else",
+        "gta",
+        "hits",
+        "ike"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-29T15:14:20+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "digital-foundry-ps5-qssr-updates-tested",
+      "title": "Digital Foundry протестировала обновление QSSR на базовой PS5",
+      "source": "YouTube: Digital Foundry",
+      "url": "https://www.youtube.com/watch?v=bJOCy5eqIOo",
+      "summary": "Специалисты Digital Foundry проверили вторую волну игр с поддержкой QSSR на базовой PS5. Обновление улучшило качество изображения в Marvel's Spider-Man 2, Control Resonant (заменив AMD FSR) и No Man's Sky, хотя технология всё же уступает выделенному числу кремния PSSR на PS5 Pro.",
+      "published_utc": "2026-12-29T15:32:53.530383+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (PlayStation.Blog, IGN, Gematsu)"
+    },
+    {
+      "id": "gta-6-actor-suing-rockstar-likeness-boobie-ike",
+      "title": "Актёр подал в суд на Rockstar из-за сходства с персонажем GTA 6",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/gta-vi-actor-suing-rockstar-over-main-character-appearance/",
+      "summary": "Актёр Джордж Энтони Ричардсон подал иск против Rockstar Games и Take-Two 22 декабря 2026 года в Нью-Йорке. Он утверждает, что компания без разрешения использовала его внешность и черты лица для создания второстепенного персонажа Буби Айка (Boobie Ike), хотя в титрах указан Майк Форбс, а работа самого Ричардсона оформлена как «Local Population» в рамках дополнительного мокапа.",
+      "published_utc": "2026-12-29T15:32:53.530383+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (TMZ, GAMINGbible, PlayStation LifeStyle)"
+    },
+    {
+      "id": "warhammer-40000-dark-heresy-delayed-february-2027",
+      "title": "Owlcat Games перенесла Warhammer 40,000: Dark Heresy на 2027 год",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
+      "summary": "Студия Owlcat Games официально перенесла релиз своей партийной сюжетной cRPG Warhammer 40,000: Dark Heresy. Новая дата выхода игры назначена на 25 февраля 2027 года.",
+      "published_utc": "2026-12-29T15:32:53.530383+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "85789a8c49fb453d52e0",
+      "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+      "summary": "An actor who worked on GTA 6 is suing Rockstar Games , claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor.\nRead more",
+      "published_utc": "2026-12-29T15:14:20+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "f75fa3e5bb8cf6b72b23",
+      "title": "Warhammer 40,000: Dark Heresy delayed to February 25, 2027 www.gematsu.com/2026/12/warh...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5swtqqxck2q",
+      "summary": "Warhammer 40,000: Dark Heresy delayed to February 25, 2027 www.gematsu.com/2026/12/warh...\n[Bluesky engagement: 4 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-29T15:11:12.581000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 4,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
+    {
+      "id": "b3e02a6378e9593d155c",
+      "title": "A Real-World Transit Agency Appears in GTA VI",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/a-real-world-transit-agency-appears-in-gta-vi/",
+      "summary": "Rockstar Games is known for including plenty of real-world references in its games. However, one detail in GTA VI appears to have brought an actual public transportation agency into the conversation.\nAs spotted by dataminer Tex2 on X , the Whiffler Bus in GTA VI features a real decal from TriMet, the public transportation agency serving the Portland metropolitan area in Oregon.\nThe discovery was made in the game’s bu",
+      "published_utc": "2026-12-29T15:08:59+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "2e69821a34849d49db40",
       "title": "DragonSword: Awakening sales top 500,000 www.gematsu.com/2026/12/drag...",
@@ -6755,31 +6903,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "083b9fe47ac1342a1ad9",
-      "title": "MSI MPG 322URX QD-OLED gets unofficial firmware with anti-flicker and expanded brightness controls",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/msi-mpg-322urx-qd-oled-gets-unofficial-firmware-with-anti-flicker-and-expanded-brightness-controls",
-      "summary": "Another modder brings new features to OLED monitor Just a few days after we covered custom firmware for the GIGABYTE MO27Q28G OLED gaming monitor, another developer has released an unofficial...\nKeep on reading: MSI MPG 322URX QD-OLED gets unofficial firmware with anti-flicker and expanded brightness controls",
-      "published_utc": "2026-12-28T15:22:07+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "nvidia-rtx-40-cuda-cores-unlocked-mod",
-      "title": "Энтузиасты научились программно разблокировать ядра CUDA в картах NVIDIA RTX 40",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/modders-successfully-unlock-disabled-cuda-cores-on-nvidia-geforce-rtx-40-gpus",
-      "summary": "Моддеры с помощью инструмента nv-uefi-unlocker активировали дополнительные ядра на RTX 4080 (с 9728 до 9984) и RTX 4070 Ti SUPER (с 8448 до 8704). Прирост производительности в тестах составил около 2.63%. Метод меняет регистры при загрузке UEFI и не требует прошивки VBIOS, однако стабильность не гарантирована, а RTX 50 пока не поддерживаются.",
-      "published_utc": "2026-12-28T15:02:34.429314+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (VideoCardz)"
     }
   ],
   "feed_cache": {
@@ -6795,11 +6918,11 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 14:58:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 15:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"22d6974af0a9765d2be5017829160f26\"",
-      "last_modified": "Tue, 29 Dec 2026 14:58:10 GMT"
+      "etag": "\"00c76bc9cec4e12597baad2c150ec266\"",
+      "last_modified": "Tue, 29 Dec 2026 15:10:46 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"1cc2f74d9e6646b8f50bda3a1deaf430\"",
@@ -6809,23 +6932,23 @@
       "etag": "W/\"944a75e243b01b7d25462c01c543e965\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b33cb11-ab0\"",
-      "last_modified": "Tue, 29 Dec 2026 15:00:33 GMT"
+      "etag": "W/\"6b33d219-ab2\"",
+      "last_modified": "Tue, 29 Dec 2026 15:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Tue, 29 Dec 2026 14:30:30 GMT"
+      "last_modified": "Tue, 29 Dec 2026 15:14:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 15:00:31 GMT"
+      "last_modified": "Tue, 29 Dec 2026 15:31:13 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"4c7df1db4d4462f16b5ce657102d3534\"",
-      "last_modified": "Tue, 29 Dec 2026 14:29:01 GMT"
+      "etag": "\"84741206c4bbf0eda6fc4d10ca190a49\"",
+      "last_modified": "Tue, 29 Dec 2026 15:14:15 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T15:01:14.821532+00:00"
+  "updated_utc": "2026-12-29T15:32:54.174956+00:00"
 }
