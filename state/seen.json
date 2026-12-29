@@ -7277,22 +7277,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "47717f7a0bdaed2352dd",
-      "title": "Just your average day in Vice City #GTA6",
-      "source": "Bluesky: Shinobi602",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n5qz3hyzw22z",
-      "summary": "Just your average day in Vice City #GTA6\n[Bluesky engagement: 38 likes, 4 reposts, 3 replies]",
-      "published_utc": "2026-12-28T20:45:59.856000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 38,
-        "reposts": 4,
-        "replies": 3
-      }
     }
   ],
   "feed_cache": {
@@ -7308,7 +7292,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 20:28:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 21:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"7e19b25370f11426cfe660a076da39db\"",
@@ -7322,14 +7306,14 @@
       "etag": "W/\"ddf4a3c65cfdc420f1fc8c2c396b23ef\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b341868-abb\"",
-      "last_modified": "Tue, 29 Dec 2026 20:30:32 GMT"
+      "etag": "W/\"6b341f70-abc\"",
+      "last_modified": "Tue, 29 Dec 2026 21:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 20:26:07 GMT"
+      "last_modified": "Tue, 29 Dec 2026 21:00:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9f06347fb86bd7471a53a91135f29fae\"",
@@ -7340,5 +7324,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T20:31:22.267068+00:00"
+  "updated_utc": "2026-12-29T21:01:11.233476+00:00"
 }
