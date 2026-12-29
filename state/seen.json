@@ -1,5 +1,9 @@
 {
   "seen": {
+    "df3314e16c366cfa00fe": "2026-12-29T17:20:24.077000+00:00",
+    "6df3cce8a3558152bba4": "2026-12-29T17:05:00+00:00",
+    "a33527971f162c3d0ab0": "2026-12-29T17:02:37.487000+00:00",
+    "551fdde6a05ec1e5eaf9": "2026-12-29T17:00:19+00:00",
     "0e8415777e6f9a51a11e": "2026-12-29T16:57:50+00:00",
     "6e8e0256e887f318726a": "2026-12-29T16:00:22+00:00",
     "28c8bbea917d6fce419f": "2026-12-29T16:00:00+00:00",
@@ -4495,11 +4499,7 @@
     "805a6761d13ef4ea35f6": "2026-11-09T20:59:12+00:00",
     "8e58801b6b4e91a2feaf": "2026-11-09T15:33:00+00:00",
     "23186605600a8665a754": "2026-11-08T19:36:00+00:00",
-    "5f39f0c472fc8a0050c2": "2026-11-06T17:05:00+00:00",
-    "c886da0aee6814916279": "2026-11-04T17:39:19+00:00",
-    "2dbc083ba34663a5d78c": "2026-11-04T16:48:00+00:00",
-    "76a542fbae3bc10b04d6": "2026-11-04T00:29:45+00:00",
-    "3cff782f7a33b1728a1f": "2026-11-03T20:46:00+00:00"
+    "5f39f0c472fc8a0050c2": "2026-11-06T17:05:00+00:00"
   },
   "recent_alerts": [
     {
@@ -6305,9 +6305,65 @@
       ],
       "source": "RockstarINTEL",
       "first_seen_utc": "2026-12-29T16:57:50+00:00"
+    },
+    {
+      "tokens": [
+        "controller",
+        "introducing",
+        "lunar",
+        "special",
+        "wireless",
+        "year"
+      ],
+      "source": "YouTube: Xbox",
+      "first_seen_utc": "2026-12-29T17:00:19+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "df3314e16c366cfa00fe",
+      "title": "Xbox closing out the year with another special edition controller. This time it’s marking the Lunar New Year with red and gold flecks and a",
+      "source": "Bluesky: Tom Warren",
+      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n5t62r5ppk2m",
+      "summary": "Xbox closing out the year with another special edition controller. This time it’s marking the Lunar New Year with red and gold flecks and a metallic gold D-pad www.youtube.com/watch?v=rQSt...\n[Bluesky engagement: 5 likes, 0 reposts, 1 replies]",
+      "published_utc": "2026-12-29T17:20:24.077000+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 5,
+        "reposts": 0,
+        "replies": 1
+      }
+    },
+    {
+      "id": "6df3cce8a3558152bba4",
+      "title": "Introducing the Lunar New Year Special Edition Controller",
+      "source": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+      "summary": "The Breaker Series started with three. Now it’s time to meet the fourth and final member of the lineup: the XBOX Wireless Controller – Lunar New Year Special Edition.\nTo celebrate Lunar New Year in red and gold, this controller pairs vibrant reds with flecks of radiant, metallic gold to heat up your game. Whether you’re chasing a new high score solo or gaming with friends and family, this one’s ready when you are.\nTh",
+      "published_utc": "2026-12-29T17:05:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a33527971f162c3d0ab0",
+      "title": "XBOX Wireless Controller - Lunar New Year Special Edition announced www.youtube.com/watch?v=rQSt...",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5t52xxxw22g",
+      "summary": "XBOX Wireless Controller - Lunar New Year Special Edition announced www.youtube.com/watch?v=rQSt...\n[Bluesky engagement: 14 likes, 0 reposts, 1 replies]",
+      "published_utc": "2026-12-29T17:02:37.487000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 14,
+        "reposts": 0,
+        "replies": 1
+      }
+    },
     {
       "id": "gta-6-lucia-jason-relationship-nerf-update",
       "title": "Rockstar тайком понерфила механику отношений Люсии и Джейсона в GTA VI",
@@ -6330,6 +6386,18 @@
       "published_utc": "2026-12-29T17:02:14.707340+00:00",
       "tier": "HOT",
       "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "551fdde6a05ec1e5eaf9",
+      "title": "Introducing the XBOX Wireless Controller - Lunar New Year Special Edition",
+      "source": "YouTube: Xbox",
+      "url": "https://www.youtube.com/watch?v=rQSttYjVq0U",
+      "summary": "Celebrate Lunar New Year in red and gold with the XBOX Wireless Controller Lunar New Year Special Edition:\nSUBSCRIBE TO XBOX:",
+      "published_utc": "2026-12-29T17:00:19+00:00",
+      "tier": "T1",
+      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -7023,34 +7091,22 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "0f0b4a15fd9bc508635f",
-      "title": "AOC introduces 710Hz triple-mode IPS gaming monitor",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/aoc-introduces-710hz-triple-mode-ips-gaming-monitor",
-      "summary": "AOC joins Philips with a 710Hz gaming monitor AOC has added the Q27G41SE6 gaming monitor to its Chinese product catalog. The new model features a 27-inch Fast IPS panel with...\nKeep on reading: AOC introduces 710Hz triple-mode IPS gaming monitor",
-      "published_utc": "2026-12-28T17:28:13+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"65694a09658056f3b235b69358b4b92d\""
+      "etag": "\"3805693e51be1a20625d7520601c3ced\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"b57c2b8015417eb88a657310253f5a92\"",
-      "last_modified": "Tue, 29 Dec 2026 16:00:00 GMT"
+      "etag": "W/\"58d755d8b5ce0a9225565afa9ab94bfa\"",
+      "last_modified": "Tue, 29 Dec 2026 17:05:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"aedd284b3a65d222f29cc657278a34f0\"",
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 16:58:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 17:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cbfe9305e6530c82b31b2c97b83da8c3\"",
@@ -7064,14 +7120,14 @@
       "etag": "W/\"944a75e243b01b7d25462c01c543e965\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b33e730-abb\"",
-      "last_modified": "Tue, 29 Dec 2026 17:00:32 GMT"
+      "etag": "W/\"6b33ee39-abd\"",
+      "last_modified": "Tue, 29 Dec 2026 17:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 16:57:39 GMT"
+      "last_modified": "Tue, 29 Dec 2026 17:31:01 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"0d201718099511ccf635870a2dc2f513\"",
@@ -7082,5 +7138,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T17:02:15.070867+00:00"
+  "updated_utc": "2026-12-29T17:31:15.150622+00:00"
 }
