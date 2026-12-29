@@ -4762,17 +4762,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "alpha",
-        "android",
-        "bringer",
-        "mobile",
-        "tech"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-27T16:38:43+00:00"
-    },
-    {
-      "tokens": [
         "1080",
         "64",
         "ages",
@@ -6051,23 +6040,6 @@
     },
     {
       "tokens": [
-        "12",
-        "2",
-        "adventure",
-        "com",
-        "dark",
-        "ever",
-        "fables",
-        "fairy",
-        "gematsu",
-        "tale",
-        "www"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-27T16:32:27.527000+00:00"
-    },
-    {
-      "tokens": [
         "000",
         "500",
         "awakening",
@@ -7053,7 +7025,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 16:30:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 16:36:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cbfe9305e6530c82b31b2c97b83da8c3\"",
@@ -7067,14 +7039,14 @@
       "etag": "W/\"944a75e243b01b7d25462c01c543e965\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b33e029-abd\"",
-      "last_modified": "Tue, 29 Dec 2026 16:30:33 GMT"
+      "etag": "W/\"6b33e154-abc\"",
+      "last_modified": "Tue, 29 Dec 2026 16:35:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 16:30:54 GMT"
+      "last_modified": "Tue, 29 Dec 2026 16:39:23 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"84741206c4bbf0eda6fc4d10ca190a49\"",
@@ -7085,5 +7057,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T16:31:08.047459+00:00"
+  "updated_utc": "2026-12-29T16:39:28.401827+00:00"
 }
