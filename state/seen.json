@@ -1,5 +1,6 @@
 {
   "seen": {
+    "0e8415777e6f9a51a11e": "2026-12-29T16:57:50+00:00",
     "6e8e0256e887f318726a": "2026-12-29T16:00:22+00:00",
     "28c8bbea917d6fce419f": "2026-12-29T16:00:00+00:00",
     "ece77838116cf342e8f1": "2026-12-29T16:00:00+00:00",
@@ -15,6 +16,7 @@
     "b3e02a6378e9593d155c": "2026-12-29T15:08:59+00:00",
     "32553d95a972e374843d": "2026-12-29T15:06:17+00:00",
     "2e69821a34849d49db40": "2026-12-29T14:58:29.354000+00:00",
+    "f878806a00660693819e": "2026-12-29T14:48:08+00:00",
     "9de252d5da0e2633ad9f": "2026-12-29T14:30:30+00:00",
     "455cc42dc90b3ede7263": "2026-12-29T14:30:00+00:00",
     "7b6d0bdb72a6cdc8146a": "2026-12-29T14:28:57+00:00",
@@ -4497,9 +4499,7 @@
     "c886da0aee6814916279": "2026-11-04T17:39:19+00:00",
     "2dbc083ba34663a5d78c": "2026-11-04T16:48:00+00:00",
     "76a542fbae3bc10b04d6": "2026-11-04T00:29:45+00:00",
-    "3cff782f7a33b1728a1f": "2026-11-03T20:46:00+00:00",
-    "f7a8e6c9aaf3b622f944": "2026-11-03T15:53:00+00:00",
-    "f54cc118dd595e96d54c": "2026-11-02T16:12:00+00:00"
+    "3cff782f7a33b1728a1f": "2026-11-03T20:46:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4749,6 +4749,22 @@
       "sent_utc": "2026-12-29T16:02:07.040257+00:00",
       "url": "https://videocardz.com/newz/intel-reportedly-has-no-plans-for-arc-xe4-druid-gaming-gpus",
       "tier": "RED"
+    },
+    {
+      "topic": "gta-6-lucia-jason-relationship-nerf-update",
+      "summary": "Rockstar silently nerfed Lucia and Jason relationship mechanics in GTA VI",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-29T17:02:14.707340+00:00",
+      "url": "https://rockstarintel.com/rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechanic/",
+      "tier": "RED"
+    },
+    {
+      "topic": "rog-xbox-ally-x-free-4x-frame-generation-amd-npu",
+      "summary": "Free NPU-powered Ally FrameGen tool released for ROG Xbox Ally X",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-29T17:02:14.707340+00:00",
+      "url": "https://videocardz.com/newz/rog-xbox-ally-x-gets-free-4x-frame-generation-tool-powered-by-amd-npu",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4760,41 +4776,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1080",
-        "64",
-        "ages",
-        "at",
-        "dark",
-        "despite",
-        "doom",
-        "fps",
-        "geforce",
-        "gtx",
-        "meeting",
-        "minimum"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-27T16:46:23+00:00"
-    },
-    {
-      "tokens": [
-        "answer",
-        "cheap",
-        "gpu",
-        "gpus",
-        "high",
-        "lossless",
-        "prices",
-        "scaling",
-        "tested",
-        "to",
-        "two"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-27T16:50:27+00:00"
-    },
     {
       "tokens": [
         "0",
@@ -6293,9 +6274,65 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-29T16:00:22+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "ally",
+        "amd",
+        "by",
+        "frame",
+        "free",
+        "generation",
+        "npu",
+        "powered",
+        "rog",
+        "tool"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-29T14:48:08+00:00"
+    },
+    {
+      "tokens": [
+        "gta",
+        "mechanic",
+        "nerf",
+        "rockstar",
+        "silently",
+        "to",
+        "updates",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-29T16:57:50+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-lucia-jason-relationship-nerf-update",
+      "title": "Rockstar тайком понерфила механику отношений Люсии и Джейсона в GTA VI",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechanic/",
+      "summary": "Согласно датамайнеру Tex2, разработчики урезали количество очков за совместные активности и сократили таймер их угасания с 6 до 3 игровых часов (15 реальных минут). Пропуск времени через сон или сюжетные миссии теперь отнимает 5 очков, а после разлуки кнопка «Check In» появляется только через 15 минут, когда 5 очков уже сгорают.",
+      "published_utc": "2026-12-29T17:02:14.707340+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: RockstarINTEL"
+    },
+    {
+      "id": "rog-xbox-ally-x-free-4x-frame-generation-amd-npu",
+      "title": "Энтузиаст выпустил бесплатный генератор кадров Ally FrameGen на базе NPU для ROG Xbox Ally X",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/rog-xbox-ally-x-gets-free-4x-frame-generation-tool-powered-by-amd-npu",
+      "summary": "Разработчик u/SDil87 запустил утилиту Ally FrameGen 0.5.0, задействовавшую NPU на 50 TOPS в чипе Ryzen AI Z2 Extreme для оценки движения без лишней нагрузки на GPU. В Death Stranding при профиле 13 Вт в 1080p с FSR 3.1 показатель вырос с 42,1 до 74,9 FPS, обогнав OptiScaler (63,3 FPS) и Lossless Scaling (58,2 FPS), а просадка базового FPS составила лишь 11–13% против 23–31% у конкурентов.",
+      "published_utc": "2026-12-29T17:02:14.707340+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "intel-no-plans-arc-xe4-druid-gpus",
       "title": "Инсайдер: Intel отказалась от игровых видеокарт Arc Xe4 Druid",
@@ -6998,18 +7035,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "fe32d63e017106a4d958",
-      "title": "The Elder Scrolls: A Legacy of Innovation",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/28/the-elder-scrolls-a-legacy-of-innovation/",
-      "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine . You can see the original article, and so much more, right here .\nA ship arriving at the docks at Seyda Neen. A cell in the Imperial Prison. “You’re finally awake.”\nIf you’ve spent any time in Tamriel, you don’t just remember these opening moments. You remember what you did next, as soon as the world opened up. The direction you walked. The hil",
-      "published_utc": "2026-12-28T17:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7025,7 +7050,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 16:36:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 16:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cbfe9305e6530c82b31b2c97b83da8c3\"",
@@ -7039,23 +7064,23 @@
       "etag": "W/\"944a75e243b01b7d25462c01c543e965\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b33e154-abc\"",
-      "last_modified": "Tue, 29 Dec 2026 16:35:32 GMT"
+      "etag": "W/\"6b33e730-abb\"",
+      "last_modified": "Tue, 29 Dec 2026 17:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 16:39:23 GMT"
+      "last_modified": "Tue, 29 Dec 2026 16:57:39 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"84741206c4bbf0eda6fc4d10ca190a49\"",
-      "last_modified": "Tue, 29 Dec 2026 15:14:15 GMT"
+      "etag": "\"0d201718099511ccf635870a2dc2f513\"",
+      "last_modified": "Tue, 29 Dec 2026 16:57:52 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T16:39:28.401827+00:00"
+  "updated_utc": "2026-12-29T17:02:15.070867+00:00"
 }
