@@ -1,5 +1,6 @@
 {
   "seen": {
+    "cd12f6360b7c10808c55": "2026-12-29T00:00:00+00:00",
     "47717f7a0bdaed2352dd": "2026-12-28T20:45:59.856000+00:00",
     "281926bb8e10879fb62f": "2026-12-28T20:00:00+00:00",
     "4b054961606408629dd8": "2026-12-28T20:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "83342e9903d06c3d5018": "2026-08-26T14:51:00+00:00",
     "93c15f236a39b162eba1": "2026-08-25T14:53:00+00:00",
     "fa610e78c5d2d9ec373e": "2026-08-24T12:40:27+00:00",
-    "2febd252649be5ec63e0": "2026-08-21T09:17:00+00:00",
-    "c6f422ad6cc864a6112e": "2026-08-19T14:33:00+00:00"
+    "2febd252649be5ec63e0": "2026-08-21T09:17:00+00:00"
   },
   "recent_alerts": [
     {
@@ -6024,9 +6024,37 @@
       ],
       "source": "Bluesky: Shinobi602",
       "first_seen_utc": "2026-12-28T20:45:59.856000+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "early",
+        "exclusive",
+        "in",
+        "includes",
+        "month",
+        "next",
+        "rancher",
+        "slime",
+        "toy"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-29T00:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "cd12f6360b7c10808c55",
+      "title": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
+      "summary": "It's almost slime time!\nNext month just got a little busier with Slime Rancher 2 now confirmed to be coming to the Switch 2 on 13th January 2027 .\nThis sequel, which was officially released on other platforms in 2025, previously popped up during the Indie World showcase in October. It's a farm life game where you'll continue the adventures of Beatrix LeBeau, explore Rainbow Island, discover new slimes, and \"build, ra",
+      "published_utc": "2026-12-29T00:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "47717f7a0bdaed2352dd",
       "title": "Just your average day in Vice City #GTA6",
@@ -6587,7 +6615,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 23:56:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 00:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a56dce534c4c68fcac56a609d2c7b989\"",
@@ -6601,14 +6629,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b32f820-a9c\"",
-      "last_modified": "Tue, 29 Dec 2026 00:00:32 GMT"
+      "etag": "W/\"6b32ff28-a9c\"",
+      "last_modified": "Tue, 29 Dec 2026 00:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 00:00:09 GMT"
+      "last_modified": "Tue, 29 Dec 2026 00:30:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6619,5 +6647,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T00:01:20.310916+00:00"
+  "updated_utc": "2026-12-29T00:31:03.447498+00:00"
 }
