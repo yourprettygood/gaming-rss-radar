@@ -4738,96 +4738,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "7g100",
-        "bar",
-        "encoding",
-        "fan",
-        "gpu",
-        "hardware",
-        "lisuan",
-        "lx",
-        "mode",
-        "quiet"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-27T11:33:40+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "bungie",
-        "engine",
-        "in",
-        "is",
-        "marathon",
-        "remaking",
-        "someone",
-        "unreal"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-27T11:42:30+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "7",
-        "buffs",
-        "build",
-        "changes",
-        "character",
-        "genshin",
-        "guide",
-        "how",
-        "impact",
-        "liyue",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-27T11:55:50+00:00"
-    },
-    {
-      "tokens": [
-        "esports",
-        "memorable",
-        "moments",
-        "most",
-        "of",
-        "valorant"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-27T12:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "6",
-        "back",
-        "chapter",
-        "go",
-        "gta",
-        "happens",
-        "if",
-        "in",
-        "motel",
-        "starlet",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-27T12:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "community",
-        "which",
-        "wishlisting",
-        "you"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-27T12:00:00+00:00"
-    },
-    {
-      "tokens": [
         "5060",
         "as",
         "catches",
@@ -6616,54 +6526,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Подтверждено данными из интервью Famitsu и утечкой от Centro Leaks."
-    },
-    {
-      "id": "f5aefa79d142333e3577",
-      "title": "The Best Counter-Strike Moments of 2026",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/the-best-moments-in-counter-strike-of-2026/",
-      "summary": "2026 in Counter-Strike has been quite the treat, so let's take a look back at some of CS's best moments in 2026.",
-      "published_utc": "2026-12-28T12:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "c67e1638689cb05b6fb0",
-      "title": "Should You Eat Mutated Strawberry in GTA 6? Both Answers & Solution, Explained",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/mutated-strawberry-gta-6/",
-      "summary": "It's hard to know what to do with a Mutated Strawberry, and you're posed with this very dilemma in GTA 6, thanks to Kyle McKittrick.",
-      "published_utc": "2026-12-28T12:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "a6e71146b816aadd9083",
-      "title": "Talking Point: Our 2027 Nintendo And Switch 2 Predictions",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/talking-point-our-2027-nintendo-and-switch-2-predictions",
-      "summary": "Our hopes for 2027 and the games we're most excited to play.\nRemember when we were gearing up for our first full year with the Switch 2? That was a whole 12 months ago. A lot has happened in 2026, and it was a jam-packed year for video games, but 2027 looks even more stacked.\nWe already know a bit more about Nintendo's 2027 than we did this time last year about its 2026, but there's still plenty of open space for the",
-      "published_utc": "2026-12-28T12:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "980648f492573ef151d6",
-      "title": "ASRock unveils 32-inch 4K 240Hz Tandem WOLED and 520Hz Triple Mode IPS gaming monitors",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/asrock-unveils-32-inch-4k-240hz-tandem-woled-and-520hz-triple-mode-ips-gaming-monitors",
-      "summary": "ASRock expands Taichi and Phantom Gaming monitor series ASRock has announced two new gaming monitors ahead of CES 2027. The company is expanding its flagship Taichi OLED series with its...\nKeep on reading: ASRock unveils 32-inch 4K 240Hz Tandem WOLED and 520Hz Triple Mode IPS gaming monitors",
-      "published_utc": "2026-12-28T11:49:03+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6679,7 +6541,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 11:26:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 12:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Tue, 29 Dec 2026 03:54:30 GMT"
@@ -6692,14 +6554,14 @@
       "etag": "W/\"0d07a92fd10c2dfcb87850fcd08e5814\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3399d8-a9b\"",
-      "last_modified": "Tue, 29 Dec 2026 11:30:32 GMT"
+      "etag": "W/\"6b33a0e0-a9b\"",
+      "last_modified": "Tue, 29 Dec 2026 12:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 11:26:39 GMT"
+      "last_modified": "Tue, 29 Dec 2026 11:57:53 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"b045b9a7b864e6bcbcd64aa306bfeebe\"",
@@ -6710,5 +6572,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T11:31:12.494519+00:00"
+  "updated_utc": "2026-12-29T12:01:07.321271+00:00"
 }
