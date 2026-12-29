@@ -4503,14 +4503,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "rockstar-trademarks-gta-vi-online-launcher-sixm",
-      "summary": "Take-Two trademarks SixM amid GTA VI roleplay speculation",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-25T23:31:13.841825+00:00",
-      "url": "https://rockstarintel.com/rockstar-trademarks-gta-vi-online-launcher-sixm/",
-      "tier": "RED"
-    },
-    {
       "topic": "gta-6-vignette-setting-datamine-fix",
       "summary": "Dataminer finds hidden vignette setting in GTA 6 files",
       "source": "RockstarINTEL",
@@ -4720,18 +4712,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "celebrates",
-        "holiday",
-        "music",
-        "season",
-        "soundtrack",
-        "wii"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-27T00:00:00+00:00"
-    },
     {
       "tokens": [
         "fortnite",
@@ -6592,18 +6572,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "d331dc9d9f371e373892",
-      "title": "Rune Factory Dev Says Fans Will Have To Wait \"Just A Little Longer\" For Rune Factory 6",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6",
-      "summary": "\"Please look forward to it\".\nThe fantasy RPG and farming sim series Rune Factory has continued to grow over the years, and following release of the spin-off ‘ Guardians of Azuma ’ on the Switch 2 and other platforms in 2025, Marvelous is now once again focused on the future.\nRune Factory 6 was actually announced way back in 2023 , and as part of Famitsu’s annual end-of-year interviews with Japanese creators, we’ve no",
-      "published_utc": "2026-12-28T00:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6619,7 +6587,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Mon, 28 Dec 2026 23:28:00 GMT"
+      "last_modified": "Mon, 28 Dec 2026 23:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a56dce534c4c68fcac56a609d2c7b989\"",
@@ -6633,14 +6601,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b32f118-a9c\"",
-      "last_modified": "Mon, 28 Dec 2026 23:30:32 GMT"
+      "etag": "W/\"6b32f820-a9c\"",
+      "last_modified": "Tue, 29 Dec 2026 00:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Mon, 28 Dec 2026 23:29:27 GMT"
+      "last_modified": "Tue, 29 Dec 2026 00:00:09 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6651,5 +6619,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-28T23:30:56.426699+00:00"
+  "updated_utc": "2026-12-29T00:01:20.310916+00:00"
 }
