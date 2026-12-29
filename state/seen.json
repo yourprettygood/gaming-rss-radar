@@ -1,9 +1,11 @@
 {
   "seen": {
+    "66b0a1e45db37acaca16": "2026-12-29T12:30:00+00:00",
     "17bd31ba87849b320cc0": "2026-12-29T12:00:40+00:00",
     "a77baf7b22baedea60e8": "2026-12-29T12:00:00+00:00",
     "af56c910a2b390870635": "2026-12-29T12:00:00+00:00",
     "2aaa42c70a4f4e2d892f": "2026-12-29T11:00:00+00:00",
+    "ae42188965c8c8b07cfc": "2026-12-29T10:31:32+00:00",
     "739993cdd216ebcdab82": "2026-12-29T10:30:00+00:00",
     "78afbdf29c1e52aac713": "2026-12-29T10:18:53+00:00",
     "64d889e26d97bc2e912b": "2026-12-29T10:06:52+00:00",
@@ -4497,9 +4499,7 @@
     "1263a45a09e9d240684f": "2026-09-30T20:21:35+00:00",
     "b5c31e97678666a79c63": "2026-09-24T13:00:27+00:00",
     "d3bc902d4a8fca4a6309": "2026-09-18T13:32:50+00:00",
-    "35d057ba1ea951d8e356": "2026-09-17T11:57:00+00:00",
-    "3d2b69476e91a755281c": "2026-09-17T00:22:09+00:00",
-    "13b68066d8b5248ba624": "2026-09-17T00:22:09+00:00"
+    "35d057ba1ea951d8e356": "2026-09-17T11:57:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4736,36 +4736,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "5060",
-        "as",
-        "catches",
-        "fire",
-        "geforce",
-        "in",
-        "restarts",
-        "rtx",
-        "seconds",
-        "six",
-        "twice"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-27T12:35:22+00:00"
-    },
-    {
-      "tokens": [
-        "date",
-        "dog",
-        "down",
-        "intergalactic",
-        "narrowed",
-        "naughty",
-        "rumour"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-27T13:00:00+00:00"
-    },
     {
       "tokens": [
         "asus",
@@ -6051,9 +6021,52 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-29T12:00:40+00:00"
+    },
+    {
+      "tokens": [
+        "17",
+        "5060",
+        "inch",
+        "laptop",
+        "lg",
+        "lightest",
+        "rtx",
+        "to",
+        "world"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-29T10:31:32+00:00"
+    },
+    {
+      "tokens": [
+        "charts",
+        "christmas",
+        "ocarina",
+        "of",
+        "resort",
+        "sports",
+        "time",
+        "top",
+        "uk",
+        "week"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-29T12:30:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "66b0a1e45db37acaca16",
+      "title": "UK Charts: Switch Sports Resort & Ocarina Of Time Top Nintendo's Christmas Week",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/uk-charts-switch-sports-resort-and-ocarina-of-time-top-nintendos-christmas-week",
+      "summary": "Behind GTA 6 and EA Sports FC.\nThe UK Charts covering the Christmas week are here, and it's pretty similar to last week.\nThe top two games remain the same as last week — Grand Theft Auto VI is going to be here for a while and EA Sports FC 27 is always a staple this time of the year. But topping Nintendo's week is Nintendo Switch Sports Resort ; it's the perfect family game, after all, so no surprises there.\nRead the ",
+      "published_utc": "2026-12-29T12:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "17bd31ba87849b320cc0",
       "title": "NYT Connections Hints Today (#1297)—Answers for Tuesday, December 29",
@@ -6114,6 +6127,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Forbes, The Times of India, Gadget Review)"
+    },
+    {
+      "id": "ae42188965c8c8b07cfc",
+      "title": "LG to launch world’s lightest 17-inch RTX 5060 laptop",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/lg-to-launch-worlds-lightest-17-inch-rtx-5060-laptop",
+      "summary": "LG gram Pro 17 weighs just 1,570 grams LG has announced its expanded 2027 gram Pro laptop series ahead of CES 2027. The company claims its new gram Pro 17...\nKeep on reading: LG to launch world’s lightest 17-inch RTX 5060 laptop",
+      "published_utc": "2026-12-29T10:31:32+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "739993cdd216ebcdab82",
@@ -6613,7 +6638,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 12:28:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 12:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Tue, 29 Dec 2026 03:54:30 GMT"
@@ -6626,14 +6651,14 @@
       "etag": "W/\"0d07a92fd10c2dfcb87850fcd08e5814\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b33a7e8-a9c\"",
-      "last_modified": "Tue, 29 Dec 2026 12:30:32 GMT"
+      "etag": "W/\"6b33aef0-a9c\"",
+      "last_modified": "Tue, 29 Dec 2026 13:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 12:30:30 GMT"
+      "last_modified": "Tue, 29 Dec 2026 12:56:20 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"b045b9a7b864e6bcbcd64aa306bfeebe\"",
@@ -6644,5 +6669,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T12:31:34.395374+00:00"
+  "updated_utc": "2026-12-29T13:01:13.952686+00:00"
 }
