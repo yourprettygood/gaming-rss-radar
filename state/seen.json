@@ -4714,22 +4714,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "action",
-        "apparently",
-        "is",
-        "leaving",
-        "live",
-        "movie",
-        "paramount",
-        "psa",
-        "sonic",
-        "us"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-27T03:00:00+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "aonuma",
         "eiji",
@@ -6560,18 +6544,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "faee748fe29356241035",
-      "title": "Star Wars: Knights Of The Old Republic Remake Dev Says It Would Be Interested In Reviving Mass Effect",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
-      "summary": "It's already been discussed \"internally\".\nAlthough BioWare recently closed its doors, its legendary RPG STAR WARS: Knights of the Old Republic will be returning in the future as a remake.\nSaber Interactive is developing this version of the title in partnership with Lucasfilm Games, and it's already raised questions if the same studio would be interested in working on the Mass Effect IP, if it was ever given the oppor",
-      "published_utc": "2026-12-28T03:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6587,7 +6559,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 02:28:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 03:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a56dce534c4c68fcac56a609d2c7b989\"",
@@ -6601,14 +6573,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b331b48-a9d\"",
-      "last_modified": "Tue, 29 Dec 2026 02:30:32 GMT"
+      "etag": "W/\"6b332250-a9c\"",
+      "last_modified": "Tue, 29 Dec 2026 03:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 02:30:03 GMT"
+      "last_modified": "Tue, 29 Dec 2026 03:01:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6619,5 +6591,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T02:31:11.449163+00:00"
+  "updated_utc": "2026-12-29T03:01:05.810750+00:00"
 }
