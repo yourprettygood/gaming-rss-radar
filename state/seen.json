@@ -6542,43 +6542,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "fallout-4-rtx-path-tracing-mod-free",
-      "title": "Мод с трассировкой путей для Fallout 4 вышел в бесплатный доступ",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/fallout-4-rtx-path-tracing-mod-released-for-free-to-everyone/",
-      "summary": "Модификация с полноценной трассировкой путей (Path Tracing) для Fallout 4 перешла из раннего доступа в полноценный публичный релиз и теперь доступна абсолютно бесплатно для всех игроков.",
-      "published_utc": "2026-12-28T06:31:09.615414+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (DSOGaming, TweakTown, ScreenRant)"
-    },
-    {
-      "id": "switch-2-pm-studios-game-key-cards",
-      "title": "Издатель PM Studios отговаривает партнёров от карт с ключами для Switch 2",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
-      "summary": "Генеральный и сооснователь независимого издательства PM Studios Майкл Юм заявил, что компания никогда не рассматривала формат Game-Key Card (GKC) для Switch 2 и смогла убедить «многих» своих партнёров отказаться от него в пользу полноценных физических картриджей. При этом в некоторых регионах, где издатель не контролировал процесс полностью, релизы с GKC всё же возможны.",
-      "published_utc": "2026-12-28T06:31:09.615414+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "15ec2c94e688ee5a9421",
-      "title": "Classic Chrono Trigger Has Been Remastered on PC",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/pc-ports/classic-chrono-trigger-has-been-remastered-on-pc/",
-      "summary": "Chrono Trigger is one of the best JRPGs on the SNES. Some even consider it one of the best RPGs ever released. And now, PC gamers can enjoy it on PC without the need to use an emulator, as a remastered version has just been released. The PC port brings the original PlayStation movies into … Continue reading Classic Chrono Trigger Has Been Remastered on PC →",
-      "published_utc": "2026-12-28T06:03:02+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6594,7 +6557,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 06:00:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 06:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Tue, 29 Dec 2026 03:54:30 GMT"
@@ -6607,14 +6570,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b334c80-a9c\"",
-      "last_modified": "Tue, 29 Dec 2026 06:00:32 GMT"
+      "etag": "W/\"6b335388-a9d\"",
+      "last_modified": "Tue, 29 Dec 2026 06:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 06:01:04 GMT"
+      "last_modified": "Tue, 29 Dec 2026 06:30:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6625,5 +6588,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T06:01:06.926842+00:00"
+  "updated_utc": "2026-12-29T06:31:09.947687+00:00"
 }
