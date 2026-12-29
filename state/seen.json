@@ -4714,19 +4714,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "fortnite",
-        "journeys",
-        "lord",
-        "next",
-        "of",
-        "rings",
-        "update"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-27T01:00:00+00:00"
-    },
-    {
-      "tokens": [
         "assets",
         "fantasy",
         "final",
@@ -6588,18 +6575,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "3bd560c113f3f42f3597",
-      "title": "Atlus To Celebrate 35 Years Of Shin Megami Tensei In 2027",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027",
-      "summary": "\"We hope to make 2027 a year of celebration\".\nMore anniversary celebrations are on the way in 2027, and next year in October, the developer Atlus will celebrate the 35th anniversary of its JRPG series, Shin Megami Tensei .\nAhead of the new year, Atlus producer Shinjiro Takata has shared a message about this anniversary and also thanked fans for supporting the series over the years.\nRead the full article on nintendoli",
-      "published_utc": "2026-12-28T01:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6615,7 +6590,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 00:28:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 00:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a56dce534c4c68fcac56a609d2c7b989\"",
@@ -6629,14 +6604,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b32ff28-a9c\"",
-      "last_modified": "Tue, 29 Dec 2026 00:30:32 GMT"
+      "etag": "W/\"6b330630-a9c\"",
+      "last_modified": "Tue, 29 Dec 2026 01:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 00:30:54 GMT"
+      "last_modified": "Tue, 29 Dec 2026 01:01:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6647,5 +6622,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T00:31:03.447498+00:00"
+  "updated_utc": "2026-12-29T01:01:05.783788+00:00"
 }
