@@ -1,5 +1,7 @@
 {
   "seen": {
+    "2e69821a34849d49db40": "2026-12-29T14:58:29.354000+00:00",
+    "9de252d5da0e2633ad9f": "2026-12-29T14:30:30+00:00",
     "455cc42dc90b3ede7263": "2026-12-29T14:30:00+00:00",
     "7b6d0bdb72a6cdc8146a": "2026-12-29T14:28:57+00:00",
     "e3e294cba1705b5bfc5a": "2026-12-29T14:04:29.545000+00:00",
@@ -25,6 +27,7 @@
     "72bad2d1d826bd7d94f6": "2026-12-29T10:03:51+00:00",
     "988e48f95907536dabb1": "2026-12-29T10:01:25+00:00",
     "8bd84f011f783a7791be": "2026-12-29T09:35:37+00:00",
+    "18deca3eb9e06ec32c38": "2026-12-29T09:30:51+00:00",
     "0e326153090f71c83e09": "2026-12-29T09:25:51+00:00",
     "ee64186cc094c3d64297": "2026-12-29T09:00:00+00:00",
     "0f28a7cd86b35b1d83dc": "2026-12-29T08:10:55+00:00",
@@ -4496,10 +4499,7 @@
     "a7da83e8d8abb0cd1f37": "2026-10-15T14:10:49+00:00",
     "38f61bf9d5c085ec4e74": "2026-10-15T13:00:26+00:00",
     "b5d772f2085b9d180798": "2026-10-15T13:00:04+00:00",
-    "b7be564aa88e5ecb09f8": "2026-10-12T18:34:00+00:00",
-    "30b570c207872c2da95b": "2026-10-10T13:50:00+00:00",
-    "3e39df6a5fdfa28caee3": "2026-10-09T04:00:28+00:00",
-    "34cc7155b82f94235abb": "2026-10-09T00:00:36+00:00"
+    "b7be564aa88e5ecb09f8": "2026-10-12T18:34:00+00:00"
   },
   "recent_alerts": [
     {
@@ -6130,9 +6130,72 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-29T14:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "2",
+        "adventure",
+        "com",
+        "dark",
+        "ever",
+        "fables",
+        "fairy",
+        "gematsu",
+        "tale",
+        "www"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-27T16:32:27.527000+00:00"
+    },
+    {
+      "tokens": [
+        "000",
+        "500",
+        "awakening",
+        "dragonsword",
+        "sales",
+        "top"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-29T09:30:51+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "come",
+        "hill",
+        "konami",
+        "news",
+        "of",
+        "second",
+        "silent",
+        "third",
+        "to",
+        "wants",
+        "waves"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-29T14:30:30+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "2e69821a34849d49db40",
+      "title": "DragonSword: Awakening sales top 500,000 www.gematsu.com/2026/12/drag...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5sw4yuyjs2z",
+      "summary": "DragonSword: Awakening sales top 500,000 www.gematsu.com/2026/12/drag...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-29T14:58:29.354000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
     {
       "id": "gta-6-cut-radio-songs-list-leak",
       "title": "Утечка из файлов GTA 6: датамайнеры нашли сотни вырезанных песен с радио",
@@ -6145,6 +6208,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "⚠️ Слух (1 источник)"
+    },
+    {
+      "id": "9de252d5da0e2633ad9f",
+      "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+      "summary": "Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games.\nRead more",
+      "published_utc": "2026-12-29T14:30:30+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "455cc42dc90b3ede7263",
@@ -6705,42 +6780,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (VideoCardz)"
-    },
-    {
-      "id": "920b011b85e962f9a7b5",
-      "title": "Feature: The Best Hidden Gems & Underrated Switch 1 & 2 Games Of 2026",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/the-best-hidden-gems-and-underrated-switch-1-and-2-games-of-2026",
-      "summary": "Just below the surface.\nThe sheer number of games releasing in 2026 made it harder than ever to keep up with the good stuff, even if you only play a specific type of game.\nWith so much quality, even games that might have been tentpoles in years past struggled to get the attention they deserve, and the swathe of layoffs and closures across the industry continued this year, so it's more important than ever to champion ",
-      "published_utc": "2026-12-28T15:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "31f78f298da66d0062c9",
-      "title": "DF Direct Q+A: The Good + Bad of 2026 And Looking Ahead To The New Year",
-      "source": "YouTube: Digital Foundry",
-      "url": "https://www.youtube.com/watch?v=YvFZtlolCg0",
-      "summary": "The final DF podcast of the year, with Rich, Oliver and Will discussing how great 2026 was for games and how utterly dismal it was for hardware, so will things improve in 2027? Then it's on to Supporter questions. Did Rockstar miscalculate in holding back the PC version of GTA 6? What do we want to see from the 007 First Light sequel? Will we test Switch 2 overclocking? All this and more!\nExamine the DF Website:\n00:0",
-      "published_utc": "2026-12-28T14:57:46+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "36e945f5b6ac39299963",
-      "title": "NYT Connections Hints Today (#1296)—Answers for Monday, December 28",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-28-1296/",
-      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
-      "published_utc": "2026-12-28T14:34:59+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6756,10 +6795,11 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 14:28:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 14:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 14:02:47 GMT"
+      "etag": "\"22d6974af0a9765d2be5017829160f26\"",
+      "last_modified": "Tue, 29 Dec 2026 14:58:10 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"1cc2f74d9e6646b8f50bda3a1deaf430\"",
@@ -6769,14 +6809,14 @@
       "etag": "W/\"944a75e243b01b7d25462c01c543e965\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b33c409-ab1\"",
-      "last_modified": "Tue, 29 Dec 2026 14:30:33 GMT"
+      "etag": "W/\"6b33cb11-ab0\"",
+      "last_modified": "Tue, 29 Dec 2026 15:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 14:30:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 14:30:57 GMT"
+      "last_modified": "Tue, 29 Dec 2026 15:00:31 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"4c7df1db4d4462f16b5ce657102d3534\"",
@@ -6787,5 +6827,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T14:32:12.739555+00:00"
+  "updated_utc": "2026-12-29T15:01:14.821532+00:00"
 }
