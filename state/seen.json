@@ -1,6 +1,10 @@
 {
   "seen": {
+    "6e8e0256e887f318726a": "2026-12-29T16:00:22+00:00",
     "28c8bbea917d6fce419f": "2026-12-29T16:00:00+00:00",
+    "ece77838116cf342e8f1": "2026-12-29T16:00:00+00:00",
+    "61e9ff8ddb8a4bf099d5": "2026-12-29T16:00:00+00:00",
+    "336a5f6e2190e74e6d83": "2026-12-29T16:00:00+00:00",
     "b42851ccfdbffeb9b65d": "2026-12-29T15:52:10+00:00",
     "125d7f447f161b89d338": "2026-12-29T15:38:54+00:00",
     "988174767413605c5129": "2026-12-29T15:30:00+00:00",
@@ -4495,11 +4499,7 @@
     "76a542fbae3bc10b04d6": "2026-11-04T00:29:45+00:00",
     "3cff782f7a33b1728a1f": "2026-11-03T20:46:00+00:00",
     "f7a8e6c9aaf3b622f944": "2026-11-03T15:53:00+00:00",
-    "f54cc118dd595e96d54c": "2026-11-02T16:12:00+00:00",
-    "8cb74f30f22f2eed1ce7": "2026-10-30T23:18:00+00:00",
-    "418d9f9fc87edf882057": "2026-10-30T14:02:00+00:00",
-    "ed7c4e4b7aa326ae26ac": "2026-10-29T20:29:00+00:00",
-    "119d15962474c899fdbc": "2026-10-29T10:13:00+00:00"
+    "f54cc118dd595e96d54c": "2026-11-02T16:12:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4760,24 +4760,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "away",
-        "boxes",
-        "but",
-        "it",
-        "owners",
-        "requires",
-        "returns",
-        "sony",
-        "still",
-        "tells",
-        "throw",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-27T16:15:07+00:00"
-    },
     {
       "tokens": [
         "alpha",
@@ -6278,6 +6260,67 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-29T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "in",
+        "play",
+        "plus",
+        "to",
+        "top"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "best",
+        "in",
+        "must",
+        "on",
+        "online",
+        "play",
+        "you"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-29T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "feature",
+        "how",
+        "in",
+        "learned",
+        "love",
+        "mon",
+        "or",
+        "pok",
+        "pokopia",
+        "thy",
+        "timburr",
+        "to"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-29T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "biggest",
+        "creative",
+        "decades",
+        "dog",
+        "heretic",
+        "in",
+        "intergalactic",
+        "mark",
+        "naughty",
+        "prophet",
+        "risk"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-29T16:00:22+00:00"
     }
   ],
   "brief_pool": [
@@ -6295,6 +6338,18 @@
       "verification_ru": "🔎 Первоисточник: VideoCardz"
     },
     {
+      "id": "6e8e0256e887f318726a",
+      "title": "Intergalactic: The Heretic Prophet could mark Naughty Dog’s biggest creative risk in decades",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/intergalactic-the-heretic-prophet/",
+      "summary": "2027 Preview: It'll soon finally be time to see what's next from PlayStation's A1 studio…\nSource",
+      "published_utc": "2026-12-29T16:00:22+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
       "id": "28c8bbea917d6fce419f",
       "title": "Behind Closed Doors: The Unique Personalities of XBOX Studios",
       "source": "Xbox Wire",
@@ -6302,6 +6357,30 @@
       "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine . You can see the original article, and so much more, right here .\nEvery studio is unique – from the people who make them up, to their histories in the industry, to the cultures that form inside them. They might all make games, but the way they make them – and the way they interact with one another while making them – can be wildly different.\nHe",
       "published_utc": "2026-12-29T16:00:00+00:00",
       "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "61e9ff8ddb8a4bf099d5",
+      "title": "10 Best Games You Must Play On Nintendo Switch Online In 2026",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/10-best-games-you-must-play-on-nintendo-switch-online-in-2026/",
+      "summary": "While there are many games available on Nintendo Switch Online and more are still being added, these are the 10 we think you should play.",
+      "published_utc": "2026-12-29T16:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "336a5f6e2190e74e6d83",
+      "title": "Feature: Love Thy Timburr, Or How I Learned To Love All Pokémon In Pokopia",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/love-thy-timburr-or-how-i-learned-to-love-all-pokemon-in-pokopia",
+      "summary": "From Conkledurr to Pawmo.\nYou can probably judge a person by asking what their favourite Pokémon are. I could wax lyrical about Dragapult's cute chunky tail, or how Salazzle dazzled when she first crawled onto the scene, or Totodile’s big eyes and big jaw. Yeah, okay, I like lizards and lizard-adjacent monsters.\nBut with well over 1000 of the critters, you can’t love them all, can you? I don’t really ever think of Vo",
+      "published_utc": "2026-12-29T16:00:00+00:00",
+      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -6959,23 +7038,11 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "5f473e773b55acaa76dc",
-      "title": "Blitz x+ Hands On First Look, A Thin & Light Windows 11 Tablet!",
-      "source": "YouTube: The Game Awards",
-      "url": "https://www.youtube.com/watch?v=oR9PJamQY7U",
-      "summary": "In this video, we take a first look at the X-Plus Blitz, a 13.2-inch Windows 11 2-in-1 tablet powered by a 12th Gen Intel Core i3-1215U with a detachable docking keyboard included right in the box. We unbox it, go over the build and specs, test 4K60 AV1 video playback, and put it through PC gaming (Hollow Knight: Silksong) plus 1080p GameCube and PS2 emulation to see if it's worth the $539.99 price tag.\nLearn More He",
-      "published_utc": "2026-12-28T16:11:35+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"89df4f18f453223bcbcb4ed5d3c84f3c\""
+      "etag": "\"65694a09658056f3b235b69358b4b92d\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"b57c2b8015417eb88a657310253f5a92\"",
@@ -6986,28 +7053,28 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 15:56:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 16:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cbfe9305e6530c82b31b2c97b83da8c3\"",
       "last_modified": "Tue, 29 Dec 2026 15:43:03 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"1cc2f74d9e6646b8f50bda3a1deaf430\"",
-      "last_modified": "Tue, 29 Dec 2026 14:00:00 GMT"
+      "etag": "W/\"b57c2b8015417eb88a657310253f5a92\"",
+      "last_modified": "Tue, 29 Dec 2026 16:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"944a75e243b01b7d25462c01c543e965\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b33d921-aae\"",
-      "last_modified": "Tue, 29 Dec 2026 16:00:33 GMT"
+      "etag": "W/\"6b33e029-abd\"",
+      "last_modified": "Tue, 29 Dec 2026 16:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 16:00:39 GMT"
+      "last_modified": "Tue, 29 Dec 2026 16:30:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"84741206c4bbf0eda6fc4d10ca190a49\"",
@@ -7018,5 +7085,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T16:02:07.611001+00:00"
+  "updated_utc": "2026-12-29T16:31:08.047459+00:00"
 }
