@@ -4714,50 +4714,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "assets",
-        "fantasy",
-        "final",
-        "hd",
-        "on",
-        "remastered"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-27T01:42:09+00:00"
-    },
-    {
-      "tokens": [
-        "3d",
-        "mod",
-        "path",
-        "rain",
-        "ray",
-        "stalker",
-        "traced",
-        "tracing"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-27T02:00:06+00:00"
-    },
-    {
-      "tokens": [
-        "40th",
-        "anniversary",
-        "celebrate",
-        "good",
-        "hopes",
-        "lots",
-        "man",
-        "mega",
-        "news",
-        "of",
-        "team",
-        "to"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-27T02:00:00+00:00"
-    },
-    {
-      "tokens": [
         "action",
         "apparently",
         "is",
@@ -6590,18 +6546,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ba5ae577f337862a0607",
-      "title": "Sonic Racing: CrossWorlds 'Year Two' Might Be Getting More Free Characters Than Expected",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected",
-      "summary": "Who else would you like to see join the race?\nSonic Racing: CrossWorlds is now in its second season of DLC, and while Sega has already given fans a rough idea of what to expect in terms of free and paid content, it seems one other surprise may have been revealed.\nIn the original \"Year Two\" announcement, Sega revealed eight more free racers would be added (one of these included the McLaren Racing version of Sonic). No",
-      "published_utc": "2026-12-28T02:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6617,7 +6561,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 01:28:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 01:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a56dce534c4c68fcac56a609d2c7b989\"",
@@ -6631,14 +6575,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b330d38-a9d\"",
-      "last_modified": "Tue, 29 Dec 2026 01:30:32 GMT"
+      "etag": "W/\"6b331440-a9b\"",
+      "last_modified": "Tue, 29 Dec 2026 02:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 01:26:26 GMT"
+      "last_modified": "Tue, 29 Dec 2026 02:01:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6649,5 +6593,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T01:31:01.536498+00:00"
+  "updated_utc": "2026-12-29T02:01:07.454023+00:00"
 }
