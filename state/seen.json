@@ -4714,21 +4714,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2",
-        "accessory",
-        "in",
-        "marvel",
-        "pack",
-        "rivals",
-        "spotted",
-        "stores",
-        "supposedly"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-27T07:00:00+00:00"
-    },
-    {
-      "tokens": [
         "1295",
         "27",
         "answers",
@@ -6530,18 +6515,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ac7bac5aa35f6a8a797c",
-      "title": "Fans Are Remastering Medal of Honor: Allied Assault on PC",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/videotrailer-news/fans-are-remastering-medal-of-honor-allied-assault-on-pc/",
-      "summary": "Medal of Honor: Allied Assault was the first Medal of Honor game that came out on PC. And, if memory serves well, it is the most-played and most popular Medal of Honor game to date. And sometime in 2027, PC gamers will be able to re-experience it with brand-new graphics as a team of modders … Continue reading Fans Are Remastering Medal of Honor: Allied Assault on PC →",
-      "published_utc": "2026-12-28T06:35:49+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6557,7 +6530,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 06:28:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 07:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Tue, 29 Dec 2026 03:54:30 GMT"
@@ -6570,14 +6543,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b335388-a9d\"",
-      "last_modified": "Tue, 29 Dec 2026 06:30:32 GMT"
+      "etag": "W/\"6b335a90-a9c\"",
+      "last_modified": "Tue, 29 Dec 2026 07:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 06:30:58 GMT"
+      "last_modified": "Tue, 29 Dec 2026 07:01:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6588,5 +6561,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T06:31:09.947687+00:00"
+  "updated_utc": "2026-12-29T07:01:13.231320+00:00"
 }
