@@ -1,10 +1,13 @@
 {
   "seen": {
+    "56e7328060b94eab3983": "2026-12-29T14:00:33+00:00",
+    "dac9ac5c98c756a70267": "2026-12-29T13:47:40+00:00",
     "91b15050fe9b78d49f83": "2026-12-29T13:15:00+00:00",
     "66b0a1e45db37acaca16": "2026-12-29T12:30:00+00:00",
     "17bd31ba87849b320cc0": "2026-12-29T12:00:40+00:00",
     "a77baf7b22baedea60e8": "2026-12-29T12:00:00+00:00",
     "af56c910a2b390870635": "2026-12-29T12:00:00+00:00",
+    "6d01f3557cf0269d1011": "2026-12-29T11:39:19+00:00",
     "2aaa42c70a4f4e2d892f": "2026-12-29T11:00:00+00:00",
     "ae42188965c8c8b07cfc": "2026-12-29T10:31:32+00:00",
     "739993cdd216ebcdab82": "2026-12-29T10:30:00+00:00",
@@ -4496,20 +4499,9 @@
     "33ca38b11655a3111084": "2026-10-02T22:20:00+00:00",
     "fa04eee193f4b5804c1c": "2026-10-02T16:04:43+00:00",
     "ea3ad548d49de77cbb3b": "2026-10-02T09:49:00+00:00",
-    "564762ebf63fe3b6c8be": "2026-10-01T19:04:00+00:00",
-    "1263a45a09e9d240684f": "2026-09-30T20:21:35+00:00",
-    "b5c31e97678666a79c63": "2026-09-24T13:00:27+00:00",
-    "d3bc902d4a8fca4a6309": "2026-09-18T13:32:50+00:00"
+    "564762ebf63fe3b6c8be": "2026-10-01T19:04:00+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "ps5-windows-11-rtx-4060-geekbench-7",
-      "summary": "PS5 running Windows 11 matches RTX 4060 in Geekbench 7",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-26T14:01:13.244868+00:00",
-      "url": "https://videocardz.com/newz/playstation-5-hardware-running-windows-11-matches-geforce-rtx-4060-in-geekbench-7-vulkan-test",
-      "tier": "RED"
-    },
     {
       "topic": "final-fantasy-7-rebirth-pc-path-tracing-mod-digital-foundry",
       "summary": "Digital Foundry tests phenomenal path tracing mod for FF7 Rebirth PC",
@@ -4725,6 +4717,14 @@
       "sent_utc": "2026-12-29T13:31:40.244224+00:00",
       "url": "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
       "tier": "RED"
+    },
+    {
+      "topic": "thrill-kill-remastered-pc-path-tracing",
+      "summary": "Thrill Kill Has Been Remastered on PC With Path Tracing",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-29T14:02:19.963439+00:00",
+      "url": "https://www.dsogaming.com/pc-ports/thrill-kill-has-been-remastered-on-pc-with-path-tracing/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4736,60 +4736,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "6",
-        "claims",
-        "dataminer",
-        "effect",
-        "fixed",
-        "gta",
-        "secretly",
-        "update",
-        "vignette"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-27T13:39:28+00:00"
-    },
-    {
-      "tokens": [
-        "best",
-        "horror",
-        "insider",
-        "of",
-        "year"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-27T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "best",
-        "even",
-        "isn",
-        "opinion",
-        "zelda"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-27T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "3d",
-        "beyond",
-        "forgotten",
-        "fulfil",
-        "kirby",
-        "land",
-        "looks",
-        "promise",
-        "started",
-        "to",
-        "world"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-27T14:00:18+00:00"
-    },
     {
       "tokens": [
         "browser",
@@ -5420,19 +5366,6 @@
     },
     {
       "tokens": [
-        "active",
-        "codes",
-        "escape",
-        "free",
-        "items",
-        "reward",
-        "tarkov"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-27T13:53:24+00:00"
-    },
-    {
-      "tokens": [
         "arenas",
         "extra",
         "fate",
@@ -6055,9 +5988,86 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-29T13:15:00+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "of",
+        "rpg",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-27T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "240",
+        "4080",
+        "cores",
+        "cuda",
+        "geforce",
+        "on",
+        "overclocker",
+        "rtx",
+        "unlocks"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-29T11:39:19+00:00"
+    },
+    {
+      "tokens": [
+        "kill",
+        "on",
+        "path",
+        "remastered",
+        "thrill",
+        "tracing"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-29T13:47:40+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "2",
+        "7",
+        "arknights",
+        "end",
+        "endfield",
+        "pallid",
+        "update",
+        "version"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-29T14:00:33+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "thrill-kill-remastered-pc-path-tracing",
+      "title": "Thrill Kill Has Been Remastered on PC With Path Tracing",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/pc-ports/thrill-kill-has-been-remastered-on-pc-with-path-tracing/",
+      "summary": "Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\nIncompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.dsogaming.com. To resol",
+      "published_utc": "2026-12-29T14:02:19.963439+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "56e7328060b94eab3983",
+      "title": "Arknights: Endfield version 2.0 update ‘The Pallid’s End’ launches January 7, 2027",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/arknights-endfield-version-2-0-update-the-pallids-end-launches-january-7-2027",
+      "summary": "Publisher GRYPHLINE and developer Mountain Contour will release the version 2.0 update for free-to-play 3D …\nSource",
+      "published_utc": "2026-12-29T14:00:33+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "gta-6-upcoming-patch-vignette-complaint",
       "title": "GTA 6: Rockstar позволит отключить раздражающее затемнение по краям экрана",
@@ -6115,6 +6125,18 @@
       "summary": "Remappy days.\nOver the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in January. Enjoy!\nThe long-awaited Metroid Prime 4: Beyond finally released in December, and well, not everyone is happy with it.\nRead the full article on nintendolife.com",
       "published_utc": "2026-12-29T12:00:00+00:00",
       "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "6d01f3557cf0269d1011",
+      "title": "Overclocker unlocks all 10,240 CUDA cores on GeForce RTX 4080",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/overclocker-unlocks-all-10240-cuda-cores-on-geforce-rtx-4080",
+      "summary": "Modder successfully enables disabled CUDA cores on GeForce RTX 4080 and RTX 4090 GeForce RTX 40 GPU modification delivers first successful results. Following our coverage of the new method to...\nKeep on reading: Overclocker unlocks all 10,240 CUDA cores on GeForce RTX 4080",
+      "published_utc": "2026-12-29T11:39:19+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -6561,47 +6583,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "playstation-privacy-policy-ai-training-backlash",
-      "title": "Новая политика конфиденциальности PS5 разрешила обучать ИИ на данных игроков",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
-      "summary": "Sony обновила документ, разрешающий использовать личные данные игроков для обучения моделей машинного обучения и ИИ. Под сбор подпадают игровая активность, голосовой чат, история покупок и привычки серфинга. Босс PlayStation Хидеаки Нисино ранее заявлял об использовании ИИ для анализа привычек ради рекомендаций в PS Store.",
-      "published_utc": "2026-12-28T14:01:19.971414+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Push Square, Inven Global, BetaNews, TechPowerUp)"
-    },
-    {
-      "id": "281674c3e145eccb05db",
-      "title": "Zaleste, the new shoot 'em up developed by M2 under Compile Heart, has been rated by the ESRB: www.esrb.org/ratings/4161...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5qchdpid22a",
-      "summary": "Zaleste, the new shoot 'em up developed by M2 under Compile Heart, has been rated by the ESRB: www.esrb.org/ratings/4161...\n\nIt launches in Japan in 2027, and hasn't been officially announced for release in the west yet. \n\nGematsu page: www.gematsu.com/games/zaleste\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-28T14:01:01.921000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "83af79c47b1025293ea5",
-      "title": "Final Fantasy 7 Revelation finally ends a story announced 11 years ago, and everyone’s invited",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/final-fantasy-7-revelation-2027/",
-      "summary": "2027 Preview: Square Enix's epic remake trilogy will roll credits on all formats at once…\nSource",
-      "published_utc": "2026-12-28T14:00:30+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6617,27 +6598,28 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 13:30:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 13:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 03:54:30 GMT"
+      "etag": "W/\"6b33bd08-12ed\"",
+      "last_modified": "Tue, 29 Dec 2026 14:00:40 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"04d979eaf9258b8963c3bb69c6546acf\"",
       "last_modified": "Tue, 29 Dec 2026 12:00:42 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"0d07a92fd10c2dfcb87850fcd08e5814\""
+      "etag": "W/\"944a75e243b01b7d25462c01c543e965\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b33b5f8-a9d\"",
-      "last_modified": "Tue, 29 Dec 2026 13:30:32 GMT"
+      "etag": "W/\"6b33bd01-a9a\"",
+      "last_modified": "Tue, 29 Dec 2026 14:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 13:26:03 GMT"
+      "last_modified": "Tue, 29 Dec 2026 13:56:48 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"b045b9a7b864e6bcbcd64aa306bfeebe\"",
@@ -6648,5 +6630,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T13:31:40.763132+00:00"
+  "updated_utc": "2026-12-29T14:02:20.574515+00:00"
 }
