@@ -1,5 +1,9 @@
 {
   "seen": {
+    "28c8bbea917d6fce419f": "2026-12-29T16:00:00+00:00",
+    "b42851ccfdbffeb9b65d": "2026-12-29T15:52:10+00:00",
+    "125d7f447f161b89d338": "2026-12-29T15:38:54+00:00",
+    "988174767413605c5129": "2026-12-29T15:30:00+00:00",
     "85789a8c49fb453d52e0": "2026-12-29T15:14:20+00:00",
     "942a128c65047823aff1": "2026-12-29T15:14:12+00:00",
     "f75fa3e5bb8cf6b72b23": "2026-12-29T15:11:12.581000+00:00",
@@ -17,8 +21,10 @@
     "173763a4ab3d0335c00c": "2026-12-29T14:00:17+00:00",
     "9edc6ca215edc2a5d8e1": "2026-12-29T14:00:00+00:00",
     "2f1fe9ab2218cf964173": "2026-12-29T14:00:00+00:00",
+    "ecc6d2b27491d9e6aac1": "2026-12-29T13:57:55+00:00",
     "dac9ac5c98c756a70267": "2026-12-29T13:47:40+00:00",
     "91b15050fe9b78d49f83": "2026-12-29T13:15:00+00:00",
+    "94d6d007352616001010": "2026-12-29T13:08:48+00:00",
     "66b0a1e45db37acaca16": "2026-12-29T12:30:00+00:00",
     "faf9c973b0e77b239aac": "2026-12-29T12:20:47+00:00",
     "17bd31ba87849b320cc0": "2026-12-29T12:00:40+00:00",
@@ -4493,13 +4499,7 @@
     "8cb74f30f22f2eed1ce7": "2026-10-30T23:18:00+00:00",
     "418d9f9fc87edf882057": "2026-10-30T14:02:00+00:00",
     "ed7c4e4b7aa326ae26ac": "2026-10-29T20:29:00+00:00",
-    "119d15962474c899fdbc": "2026-10-29T10:13:00+00:00",
-    "0580a2a18537e5b22e9d": "2026-10-28T10:22:00+00:00",
-    "eb7bbe5f5383f9e08556": "2026-10-23T09:47:00+00:00",
-    "7f87e27bbe224cff1edb": "2026-10-22T15:37:00+00:00",
-    "099b33488d1159ebd45f": "2026-10-21T14:57:22+00:00",
-    "8e9a6a95038a8f083931": "2026-10-20T11:14:11+00:00",
-    "3c50f796a05d3b2e91f5": "2026-10-20T00:01:20+00:00"
+    "119d15962474c899fdbc": "2026-10-29T10:13:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4741,6 +4741,14 @@
       "sent_utc": "2026-12-29T15:32:53.530383+00:00",
       "url": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
       "tier": "HOT"
+    },
+    {
+      "topic": "intel-no-plans-arc-xe4-druid-gpus",
+      "summary": "Intel reportedly has no plans for Arc Xe4 Druid gaming GPUs",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-29T16:02:07.040257+00:00",
+      "url": "https://videocardz.com/newz/intel-reportedly-has-no-plans-for-arc-xe4-druid-gaming-gpus",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4752,71 +4760,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "10",
-        "in",
-        "pass",
-        "play",
-        "to",
-        "top"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-27T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "act",
-        "dazzling",
-        "duology",
-        "generational",
-        "housemarque",
-        "in",
-        "is",
-        "of",
-        "saros",
-        "second",
-        "shooter"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-27T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "an",
-        "bought",
-        "feature",
-        "me",
-        "my",
-        "n64",
-        "newborn",
-        "nightmare",
-        "parents",
-        "sane",
-        "stay",
-        "to"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-27T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "classic",
-        "deserves",
-        "dreamcast",
-        "evil",
-        "finally",
-        "give",
-        "it",
-        "mainstream",
-        "recognition",
-        "resident",
-        "veronica"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-27T16:00:51+00:00"
-    },
     {
       "tokens": [
         "away",
@@ -6247,9 +6190,146 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-29T15:14:20+00:00"
+    },
+    {
+      "tokens": [
+        "8533",
+        "amd",
+        "lpcamm2",
+        "memory",
+        "mini",
+        "replaceable",
+        "teases",
+        "vzmore",
+        "zen6"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-29T13:08:48+00:00"
+    },
+    {
+      "tokens": [
+        "arc",
+        "druid",
+        "gpus",
+        "intel",
+        "no",
+        "plans",
+        "xe4"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-29T13:57:55+00:00"
+    },
+    {
+      "tokens": [
+        "anticipated",
+        "dark",
+        "date",
+        "heresy",
+        "retreats",
+        "rpg",
+        "warhammer"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-29T15:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "ayaneo",
+        "built",
+        "controller",
+        "flex",
+        "hands",
+        "in",
+        "microsd",
+        "on",
+        "sticks",
+        "tmr"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-29T15:38:54+00:00"
+    },
+    {
+      "tokens": [
+        "abandon",
+        "ai",
+        "backlash",
+        "boycott",
+        "developer",
+        "it",
+        "marbles",
+        "on",
+        "review",
+        "stream",
+        "tools",
+        "twitch"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-29T15:52:10+00:00"
+    },
+    {
+      "tokens": [
+        "behind",
+        "closed",
+        "doors",
+        "of",
+        "personalities",
+        "studios",
+        "unique"
+      ],
+      "source": "Xbox Wire",
+      "first_seen_utc": "2026-12-29T16:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "intel-no-plans-arc-xe4-druid-gpus",
+      "title": "Инсайдер: Intel отказалась от игровых видеокарт Arc Xe4 Druid",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/intel-reportedly-has-no-plans-for-arc-xe4-druid-gaming-gpus",
+      "summary": "По данным инсайдера Jaykihn, у Intel нет планов по выпуску потребительских видеокарт на архитектуре Xe4 (серия Arc Druid). Ранее сообщалось об отмене игровых GPU Xe3P «Celestial», а разработка компании теперь сосредоточена на ИИ-ускорителях вроде D270 без поддержки 3D-графики и трассировки лучей. Таким образом, Intel может пропустить два поколения дискретных видеокарт для геймеров.",
+      "published_utc": "2026-12-29T16:02:07.040257+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: VideoCardz"
+    },
+    {
+      "id": "28c8bbea917d6fce419f",
+      "title": "Behind Closed Doors: The Unique Personalities of XBOX Studios",
+      "source": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/",
+      "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine . You can see the original article, and so much more, right here .\nEvery studio is unique – from the people who make them up, to their histories in the industry, to the cultures that form inside them. They might all make games, but the way they make them – and the way they interact with one another while making them – can be wildly different.\nHe",
+      "published_utc": "2026-12-29T16:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "b42851ccfdbffeb9b65d",
+      "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+      "summary": "The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI.\nRead more",
+      "published_utc": "2026-12-29T15:52:10+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "125d7f447f161b89d338",
+      "title": "AYANEO Controller FLEX Hands On – Built-In MicroSD, TMR Sticks!",
+      "source": "YouTube: The Game Awards",
+      "url": "https://www.youtube.com/watch?v=fpOKc6ZDaso",
+      "summary": "The new AYANEO Controller FLEX is a $69 wired USB-C telescopic controller that does something most mobile controllers don't: it adds a built-in microSD card reader (up to 2TB) directly to your Android phone or 8-inch tablet—meaning you can carry your entire ROM library or PC emulation games on the controller and swap devices without popping the card out.\nLearn More Here:\nFollow Me On Twitter:\nFollow Me On Instagram:\n",
+      "published_utc": "2026-12-29T15:38:54+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "digital-foundry-ps5-qssr-updates-tested",
       "title": "Digital Foundry протестировала обновление QSSR на базовой PS5",
@@ -6285,6 +6365,18 @@
       "published_utc": "2026-12-29T15:32:53.530383+00:00",
       "tier": "HOT",
       "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "988174767413605c5129",
+      "title": "Anticipated Warhammer RPG Dark Heresy Retreats from January Release Date",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/anticipated-warhammer-rpg-dark-heresy-retreats-from-january-release-date",
+      "summary": "By the Emperor's will.\nWarhammer 40,000: Dark Heresy has been hit with a delay.\nThe RPG, developed by the genre specialists at OwlCat Games, was previously set to release on the 28th January, but it's now been pushed back by about a month.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-29T15:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -6501,6 +6593,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Push Square, GAMINGbible, Mashable, RockstarINTEL)"
+    },
+    {
+      "id": "94d6d007352616001010",
+      "title": "VZMORE teases AMD Zen6 mini-PC with replaceable LPCAMM2-8533 memory",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/vzmore-teases-amd-zen6-mini-pc-with-replaceable-lpcamm2-8533-memory",
+      "summary": "VZMORE brings removable LPDDR5X memory to AMD mini-PCs VZMORE has announced plans to showcase its AX9 Max Gen 2 mini-PC at CES 2027. The system will feature a next-generation AMD...\nKeep on reading: VZMORE teases AMD Zen6 mini-PC with replaceable LPCAMM2-8533 memory",
+      "published_utc": "2026-12-29T13:08:48+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "66b0a1e45db37acaca16",
@@ -6867,62 +6971,26 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "0f1c21c201c84f88bb6c",
-      "title": "Pokémon Winds and Waves needs to avoid Scarlet and Violet’s biggest mistakes on Switch 2",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/pokemon-winds-and-waves/",
-      "summary": "2027 preview: Can Pokémon kick off the next generation with a bang?\nSource",
-      "published_utc": "2026-12-28T16:00:30+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "07c93176c448719c3cca",
-      "title": "How modern indie games are channeling the original PlayStation era",
-      "source": "PlayStation Blog",
-      "url": "https://blog.playstation.com/2026/12/28/how-modern-indie-games-are-channeling-the-original-playstation-era/",
-      "summary": "When PlayStation first emerged on the entertainment landscape, video game visuals were changed forever. And sure, we’ve come a long way since the 1990s, but since then we’ve seen a resurgence of that era’s chunky aesthetic to craft some unique, compelling, and sometimes wonderfully disturbing experiences.\nWe spoke with several developers on how the PlayStation era influenced their own modern-day homages.\nQueen’s Doma",
-      "published_utc": "2026-12-28T16:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "dc0ae2651f47f261c3d1",
-      "title": "Game of the Year: #5 - Control Resonant Is Brilliant Remedy Quirkiness",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-5-control-resonant-is-brilliant-remedy-quirkiness",
-      "summary": "Weird and wonderful.\nRemedy is quite possibly the most inventive developer working today.\nAcross everything from Quantum Break to Alan Wake 2 , each game has that undeniable Remedy flare. That intangible quirkiness that permeates every gameplay system, every story moment, and every music choice.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-28T16:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"a5ccf29850d1521ea3162664bc5599f2\""
+      "etag": "\"89df4f18f453223bcbcb4ed5d3c84f3c\""
     },
     "https://news.xbox.com/en-us/feed/": {
-      "etag": "W/\"5d1124716ed06974165161ca57038a65\"",
-      "last_modified": "Mon, 28 Dec 2026 17:00:00 GMT"
+      "etag": "W/\"b57c2b8015417eb88a657310253f5a92\"",
+      "last_modified": "Tue, 29 Dec 2026 16:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
       "etag": "\"aedd284b3a65d222f29cc657278a34f0\"",
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 15:30:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 15:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"00c76bc9cec4e12597baad2c150ec266\"",
-      "last_modified": "Tue, 29 Dec 2026 15:10:46 GMT"
+      "etag": "\"cbfe9305e6530c82b31b2c97b83da8c3\"",
+      "last_modified": "Tue, 29 Dec 2026 15:43:03 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"1cc2f74d9e6646b8f50bda3a1deaf430\"",
@@ -6932,14 +7000,14 @@
       "etag": "W/\"944a75e243b01b7d25462c01c543e965\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b33d219-ab2\"",
-      "last_modified": "Tue, 29 Dec 2026 15:30:33 GMT"
+      "etag": "W/\"6b33d921-aae\"",
+      "last_modified": "Tue, 29 Dec 2026 16:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Tue, 29 Dec 2026 15:14:20 GMT"
+      "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 15:31:13 GMT"
+      "last_modified": "Tue, 29 Dec 2026 16:00:39 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"84741206c4bbf0eda6fc4d10ca190a49\"",
@@ -6950,5 +7018,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T15:32:54.174956+00:00"
+  "updated_utc": "2026-12-29T16:02:07.611001+00:00"
 }
