@@ -1,7 +1,10 @@
 {
   "seen": {
+    "a5b880ae9be5c9e71274": "2026-12-29T20:26:22.199000+00:00",
+    "66880d8d12c698cd9b75": "2026-12-29T20:00:00+00:00",
     "0b0eee8d7fd4e4cca96b": "2026-12-29T19:26:16.227000+00:00",
     "b8986f648fde39be759d": "2026-12-29T18:29:42+00:00",
+    "4e383a9058dda616a04f": "2026-12-29T18:17:59+00:00",
     "769c122ebaa5a6e67f67": "2026-12-29T18:08:19.292000+00:00",
     "f9f7f9cf172753839f69": "2026-12-29T18:00:00+00:00",
     "0859b07ab21146d3f8c4": "2026-12-29T17:34:02+00:00",
@@ -4496,10 +4499,7 @@
     "569541c23524fb76a867": "2026-11-11T21:52:00+00:00",
     "810cf100894f3b7ae90f": "2026-11-11T16:38:00+00:00",
     "8ce3cf4f4cdf06ae7659": "2026-11-11T14:46:40+00:00",
-    "b2619f8c7d797dcaff00": "2026-11-11T12:10:40+00:00",
-    "4ee6ace1a2c547d37d67": "2026-11-11T10:40:00+00:00",
-    "cb169a73d9629b510ea8": "2026-11-11T09:10:30+00:00",
-    "0d110ef2862ee57cb1e8": "2026-11-10T20:38:00+00:00"
+    "b2619f8c7d797dcaff00": "2026-11-11T12:10:40+00:00"
   },
   "recent_alerts": [
     {
@@ -6398,9 +6398,61 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-28T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "16gb",
+        "20th",
+        "5060",
+        "anniversary",
+        "at",
+        "ces",
+        "geforce",
+        "ichill",
+        "inno3d",
+        "rtx",
+        "ti",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-29T18:17:59+00:00"
+    },
+    {
+      "tokens": [
+        "be",
+        "championship",
+        "crazy",
+        "darts",
+        "fallen",
+        "final",
+        "in",
+        "is",
+        "knows",
+        "many",
+        "seeds",
+        "so"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-29T20:26:22.199000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "a5b880ae9be5c9e71274",
+      "title": "the World Darts Championship this year is crazy. So many seeds have fallen. Who knows who will be in the final 🤯",
+      "source": "Bluesky: Tom Warren",
+      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n5tihces2s2s",
+      "summary": "the World Darts Championship this year is crazy. So many seeds have fallen. Who knows who will be in the final 🤯\n[Bluesky engagement: 3 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-29T20:26:22.199000+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
     {
       "id": "0b0eee8d7fd4e4cca96b",
       "title": "Steam: Best of 2026 store.steampowered.com/charts/besto...",
@@ -6424,6 +6476,18 @@
       "url": "https://www.dsogaming.com/articles/best-pc-game-graphics-of-2026/",
       "summary": "And it’s that time of year again. 2026 has been an interesting year for PC gaming. We may not have gotten any new GPUs, but we did get some great-looking games. So, let’s take a look at the best PC game graphics of 2026! For this list, I focused on the games that have just … Continue reading Best PC Game Graphics of 2026 →",
       "published_utc": "2026-12-29T18:29:42+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "4e383a9058dda616a04f",
+      "title": "INNO3D to unveil GeForce RTX 5060 Ti 16GB iCHILL X3 20th Anniversary Edition at CES 2027",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/inno3d-to-unveil-geforce-rtx-5060-ti-16gb-ichill-x3-20th-anniversary-edition-at-ces-2027",
+      "summary": "INNO3D celebrates 20 years of iCHILL graphics cards INNO3D has confirmed that it will showcase a special edition of its GeForce RTX 5060 Ti at CES 2027. The company is...\nKeep on reading: INNO3D to unveil GeForce RTX 5060 Ti 16GB iCHILL X3 20th Anniversary Edition at CES 2027",
+      "published_utc": "2026-12-29T18:17:59+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -7233,7 +7297,7 @@
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"38ead8acd1bb0efe20893e633b9a6850\""
+      "etag": "\"eff9085360b7243f4533dc5ee01ffdde\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"1144a3e87e6fe298b7d93a3b9eb99ba3\"",
@@ -7244,7 +7308,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 19:58:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 20:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"7e19b25370f11426cfe660a076da39db\"",
@@ -7258,14 +7322,14 @@
       "etag": "W/\"ddf4a3c65cfdc420f1fc8c2c396b23ef\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b341161-abb\"",
-      "last_modified": "Tue, 29 Dec 2026 20:00:33 GMT"
+      "etag": "W/\"6b341868-abb\"",
+      "last_modified": "Tue, 29 Dec 2026 20:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 20:00:28 GMT"
+      "last_modified": "Tue, 29 Dec 2026 20:26:07 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9f06347fb86bd7471a53a91135f29fae\"",
@@ -7276,5 +7340,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T20:01:08.488230+00:00"
+  "updated_utc": "2026-12-29T20:31:22.267068+00:00"
 }
