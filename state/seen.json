@@ -4786,21 +4786,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "do",
-        "helix",
-        "in",
-        "need",
-        "or",
-        "project",
-        "ps6",
-        "really",
-        "we"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-27T20:00:00+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "dev",
         "factory",
@@ -5824,16 +5809,6 @@
     },
     {
       "tokens": [
-        "best",
-        "of",
-        "rpg",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-27T20:00:00+00:00"
-    },
-    {
-      "tokens": [
         "10",
         "240",
         "4080",
@@ -6414,6 +6389,15 @@
       ],
       "source": "Bluesky: Wario64",
       "first_seen_utc": "2026-12-29T19:26:16.227000+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "of",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-28T20:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -7245,18 +7229,6 @@
         "reposts": 4,
         "replies": 3
       }
-    },
-    {
-      "id": "4b054961606408629dd8",
-      "title": "All Safehouses & Places To Sleep in GTA 6",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/safehouses-gta-6/",
-      "summary": "There's a lot to do in GTA 6, and Jason and Lucia need rest. So find out where they can sleep in safehouses throughout the game.",
-      "published_utc": "2026-12-28T20:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7272,11 +7244,11 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 19:28:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 19:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"efd9bc81cb7319a2638a99f6a856657c\"",
-      "last_modified": "Tue, 29 Dec 2026 17:54:27 GMT"
+      "etag": "\"7e19b25370f11426cfe660a076da39db\"",
+      "last_modified": "Tue, 29 Dec 2026 19:32:48 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"d4756c4d718fc82a8c830a8ef5581f3c\"",
@@ -7286,14 +7258,14 @@
       "etag": "W/\"ddf4a3c65cfdc420f1fc8c2c396b23ef\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b340a58-abc\"",
-      "last_modified": "Tue, 29 Dec 2026 19:30:32 GMT"
+      "etag": "W/\"6b341161-abb\"",
+      "last_modified": "Tue, 29 Dec 2026 20:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 19:29:44 GMT"
+      "last_modified": "Tue, 29 Dec 2026 20:00:28 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9f06347fb86bd7471a53a91135f29fae\"",
@@ -7304,5 +7276,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T19:31:35.406462+00:00"
+  "updated_utc": "2026-12-29T20:01:08.488230+00:00"
 }
