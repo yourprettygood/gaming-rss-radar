@@ -1,7 +1,13 @@
 {
   "seen": {
+    "739993cdd216ebcdab82": "2026-12-29T10:30:00+00:00",
+    "78afbdf29c1e52aac713": "2026-12-29T10:18:53+00:00",
+    "64d889e26d97bc2e912b": "2026-12-29T10:06:52+00:00",
+    "72bad2d1d826bd7d94f6": "2026-12-29T10:03:51+00:00",
+    "988e48f95907536dabb1": "2026-12-29T10:01:25+00:00",
     "8bd84f011f783a7791be": "2026-12-29T09:35:37+00:00",
     "ee64186cc094c3d64297": "2026-12-29T09:00:00+00:00",
+    "0f28a7cd86b35b1d83dc": "2026-12-29T08:10:55+00:00",
     "06f14c1f92452a5fb0ae": "2026-12-29T07:28:31+00:00",
     "2f664602bad2b5725921": "2026-12-29T05:00:00+00:00",
     "6fc115b454d3b6429edd": "2026-12-29T04:00:00+00:00",
@@ -4493,13 +4499,7 @@
     "a67a8eae1b54a1182155": "2026-09-14T17:00:08+00:00",
     "b7034812677725a31314": "2026-09-14T07:33:00+00:00",
     "f82db552f5f2ca979cb4": "2026-09-11T09:45:00+00:00",
-    "a4f3f29f435c3941b624": "2026-09-10T14:08:07+00:00",
-    "0a2eb383e43c8d787c9b": "2026-09-10T10:22:00+00:00",
-    "ac1378b5c58871484c19": "2026-08-28T01:01:30+00:00",
-    "0eb5b4bf7c64ecd75b48": "2026-08-28T01:01:28+00:00",
-    "f4249cbb90522bc5570f": "2026-08-28T01:01:24+00:00",
-    "15c575d2748765f080bd": "2026-08-28T01:01:21+00:00",
-    "7207910fe39dd7ea0289": "2026-08-28T01:01:18+00:00"
+    "a4f3f29f435c3941b624": "2026-09-10T14:08:07+00:00"
   },
   "recent_alerts": [
     {
@@ -4709,6 +4709,14 @@
       "sent_utc": "2026-12-29T10:01:19.557484+00:00",
       "url": "https://www.dsogaming.com/pc-ports/ps3-exclusive-killzone-3-gets-unofficial-pc-port/",
       "tier": "RED"
+    },
+    {
+      "topic": "gta-6-hospital-violence-controversy",
+      "summary": "ACEP demands Rockstar remove hospital violence from GTA VI",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-29T10:31:44.514274+00:00",
+      "url": "https://rockstarintel.com/doctors-send-letter-to-sam-houser-over-gta-vi-hospital-violence/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4720,22 +4728,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "31",
-        "5",
-        "5k",
-        "h2",
-        "in",
-        "inch",
-        "oled",
-        "panel",
-        "qd",
-        "samsung"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-27T10:30:40+00:00"
-    },
     {
       "tokens": [
         "7g100",
@@ -5995,9 +5987,168 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-29T09:35:37+00:00"
+    },
+    {
+      "tokens": [
+        "16x",
+        "192gb",
+        "4k",
+        "displays",
+        "gpu",
+        "moore",
+        "mtt",
+        "supports",
+        "threads",
+        "workstation",
+        "x500"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-29T08:10:55+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "6",
+        "max",
+        "mod",
+        "path",
+        "payne",
+        "released",
+        "remix",
+        "rtx",
+        "tracing",
+        "version"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-29T10:01:25+00:00"
+    },
+    {
+      "tokens": [
+        "dedicated",
+        "getting",
+        "gta",
+        "hub",
+        "is",
+        "mods",
+        "nexus",
+        "ready",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-29T10:03:51+00:00"
+    },
+    {
+      "tokens": [
+        "doctors",
+        "gta",
+        "hospital",
+        "houser",
+        "letter",
+        "sam",
+        "send",
+        "to",
+        "vi",
+        "violence"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-29T10:06:52+00:00"
+    },
+    {
+      "tokens": [
+        "20",
+        "7",
+        "fantasy",
+        "final",
+        "minutes",
+        "mod",
+        "multiplayer",
+        "of",
+        "rebirth"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-29T10:18:53+00:00"
+    },
+    {
+      "tokens": [
+        "60",
+        "america",
+        "buy",
+        "europe",
+        "feature",
+        "in",
+        "massive",
+        "north",
+        "ps",
+        "sale",
+        "store",
+        "to"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-29T10:30:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-hospital-violence-controversy",
+      "title": "Врачи требуют от Rockstar убрать насилие в больницах GTA VI",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/doctors-send-letter-to-sam-houser-over-gta-vi-hospital-violence/",
+      "summary": "Американский колледж врачей скорой помощи (ACEP) направил письмо Сэму Хаузеру с требованием запретить насилие над медперсоналом в GTA VI. Организация ссылается на статистику 2024 года, согласно которой 91% врачей сталкивались с угрозами, и просит сделать больницы в игре «безопасными зонами».",
+      "published_utc": "2026-12-29T10:31:44.514274+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Forbes, The Times of India, Gadget Review)"
+    },
+    {
+      "id": "739993cdd216ebcdab82",
+      "title": "Feature: 60+ PS5 Games to Buy in PS Store's Massive January Sale (North America/Europe)",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/60plus-ps5-games-to-buy-in-ps-stores-massive-january-sale-north-americaeurope",
+      "summary": "Prepare those wallets.\nThe January sale on PS Store is now live, and as you'd expect, it's a big one.\nRunning now through to 9th January 2027, thousands of PS5 and PS4 games are going cheap over the holiday period, and it's a lot to look through.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-29T10:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "78afbdf29c1e52aac713",
+      "title": "20 Minutes of Gameplay From Final Fantasy 7: Rebirth Multiplayer Mod",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/videotrailer-news/20-minutes-of-gameplay-from-final-fantasy-7-rebirth-multiplayer-mod/",
+      "summary": "Modder ‘Claymore’ has been working on a multiplayer mod for Final Fantasy 7: Rebirth and has shared a video showcasing 20 minutes of gameplay from it. So, if you are a big FF fan, you should definitely check it out. Going into more detail, this mod lets you play Final Fantasy VII: Rebirth with friends. … Continue reading 20 Minutes of Gameplay From Final Fantasy 7: Rebirth Multiplayer Mod →",
+      "published_utc": "2026-12-29T10:18:53+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "72bad2d1d826bd7d94f6",
+      "title": "Nexus Mods Is Getting Ready for GTA VI With a New Dedicated Hub",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/nexus-mods-is-getting-ready-for-gta-vi-with-a-new-dedicated-hub/",
+      "summary": "Nexus Mods is already preparing for the arrival of Grand Theft Auto VI on PC. The popular modding platform has launched a dedicated page for Rockstar’s upcoming game, giving players a place to follow updates and prepare for its future modding community.\nThe new GTA VI hub currently displays a “Coming soon” message. Players can also sign up for email updates to hear when Rockstar announces the PC version and when the ",
+      "published_utc": "2026-12-29T10:03:51+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "988e48f95907536dabb1",
+      "title": "Max Payne RTX Remix Path Tracing Mod Version 0.6 Released",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/max-payne-rtx-remix-path-tracing-mod-version-0-6-released/",
+      "summary": "Max Payne fans, here is something for you today. Modder ‘Neo_minigan’ has just released Version 0.6 of his RTX Remix Path Tracing Mod for the first Max Payne. So, if you own a high-end GPU and want to experience Max Payne with Path Tracing, you should definitely try it. Version 0.6 adds support for Chapter … Continue reading Max Payne RTX Remix Path Tracing Mod Version 0.6 Released →",
+      "published_utc": "2026-12-29T10:01:25+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "killzone-3-unofficial-pc-port",
       "title": "Killzone 3 на ПК? Пока только слухи",
@@ -6018,6 +6169,18 @@
       "url": "https://insider-gaming.com/most-watched-esports-tournaments-2026/",
       "summary": "Esports Charts has revealed the most-watched esports tournaments in 2026, with MLBB, League of Legends, and Counter-Strike 2 leading the way",
       "published_utc": "2026-12-29T09:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "0f28a7cd86b35b1d83dc",
+      "title": "Moore Threads MTT X500 workstation GPU has 192GB, supports 16x 4K displays",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/moore-threads-mtt-x500-workstation-gpu-has-192gb-supports-16x-4k-displays",
+      "summary": "MTT X500 features twice the memory of RTX PRO 6000 Blackwell Alongside its 96GB MTT S180 gaming graphics card, Moore Threads has announced a new workstation GPU called MTT X500....\nKeep on reading: Moore Threads MTT X500 workstation GPU has 192GB, supports 16x 4K displays",
+      "published_utc": "2026-12-29T08:10:55+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -6534,7 +6697,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 09:58:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 10:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Tue, 29 Dec 2026 03:54:30 GMT"
@@ -6544,26 +6707,26 @@
       "last_modified": "Tue, 29 Dec 2026 09:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"04ae9ecb52a74ea8735ff3daffd1851a\""
+      "etag": "W/\"0d07a92fd10c2dfcb87850fcd08e5814\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3384c0-a9c\"",
-      "last_modified": "Tue, 29 Dec 2026 10:00:32 GMT"
+      "etag": "W/\"6b338bc8-a9d\"",
+      "last_modified": "Tue, 29 Dec 2026 10:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 09:56:07 GMT"
+      "last_modified": "Tue, 29 Dec 2026 10:30:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
-      "last_modified": "Sat, 26 Dec 2026 12:43:36 GMT"
+      "etag": "\"b045b9a7b864e6bcbcd64aa306bfeebe\"",
+      "last_modified": "Tue, 29 Dec 2026 10:06:55 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T10:01:19.895877+00:00"
+  "updated_utc": "2026-12-29T10:31:44.872363+00:00"
 }
