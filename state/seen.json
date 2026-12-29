@@ -1,5 +1,6 @@
 {
   "seen": {
+    "6fc115b454d3b6429edd": "2026-12-29T04:00:00+00:00",
     "85d5451f8a461f05a3c4": "2026-12-29T02:00:00+00:00",
     "3b244bdfd002512a2603": "2026-12-29T01:00:00+00:00",
     "cd12f6360b7c10808c55": "2026-12-29T00:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "c3f1bb3e863366669f5c": "2026-08-28T01:01:15+00:00",
     "59757a239240d06153bf": "2026-08-28T01:00:48+00:00",
     "8b7ca82d7c49c7d4707b": "2026-08-27T12:59:03+00:00",
-    "83342e9903d06c3d5018": "2026-08-26T14:51:00+00:00",
-    "93c15f236a39b162eba1": "2026-08-25T14:53:00+00:00"
+    "83342e9903d06c3d5018": "2026-08-26T14:51:00+00:00"
   },
   "recent_alerts": [
     {
@@ -5996,9 +5996,32 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-29T02:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "downloaded",
+        "in",
+        "japan",
+        "most"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-29T04:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "6fc115b454d3b6429edd",
+      "title": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
+      "summary": "Pokémon Pokopia takes out the top spot!\nAs we approach the end of 2026, Nintendo has officially revealed the most-downloaded Switch 2 games of the year in Japan.\nAt the top of the eShop charts we've got the relaxing life sim Pokémon Pokopia and it's joined by the excellent Splatoon Raiders in second, and stunning Ocarina of Time remake in third. There's also plenty of third-party representation in the top 20.\nRead th",
+      "published_utc": "2026-12-29T04:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "85d5451f8a461f05a3c4",
       "title": "Dragon Ball FighterZ Continues The Fight In 2027 With A New Balance Patch",
@@ -6559,7 +6582,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 03:58:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 04:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Tue, 29 Dec 2026 03:54:30 GMT"
@@ -6572,14 +6595,14 @@
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b333061-a9c\"",
-      "last_modified": "Tue, 29 Dec 2026 04:00:33 GMT"
+      "etag": "W/\"6b333768-a9d\"",
+      "last_modified": "Tue, 29 Dec 2026 04:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 04:01:08 GMT"
+      "last_modified": "Tue, 29 Dec 2026 04:30:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6590,5 +6613,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T04:01:09.588876+00:00"
+  "updated_utc": "2026-12-29T04:31:18.005204+00:00"
 }
