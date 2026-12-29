@@ -1,9 +1,18 @@
 {
   "seen": {
+    "455cc42dc90b3ede7263": "2026-12-29T14:30:00+00:00",
+    "7b6d0bdb72a6cdc8146a": "2026-12-29T14:28:57+00:00",
+    "e3e294cba1705b5bfc5a": "2026-12-29T14:04:29.545000+00:00",
+    "8b37841b64f8e6350a68": "2026-12-29T14:01:31.737000+00:00",
+    "16633605996edc6da126": "2026-12-29T14:01:07.629000+00:00",
     "56e7328060b94eab3983": "2026-12-29T14:00:33+00:00",
+    "173763a4ab3d0335c00c": "2026-12-29T14:00:17+00:00",
+    "9edc6ca215edc2a5d8e1": "2026-12-29T14:00:00+00:00",
+    "2f1fe9ab2218cf964173": "2026-12-29T14:00:00+00:00",
     "dac9ac5c98c756a70267": "2026-12-29T13:47:40+00:00",
     "91b15050fe9b78d49f83": "2026-12-29T13:15:00+00:00",
     "66b0a1e45db37acaca16": "2026-12-29T12:30:00+00:00",
+    "faf9c973b0e77b239aac": "2026-12-29T12:20:47+00:00",
     "17bd31ba87849b320cc0": "2026-12-29T12:00:40+00:00",
     "a77baf7b22baedea60e8": "2026-12-29T12:00:00+00:00",
     "af56c910a2b390870635": "2026-12-29T12:00:00+00:00",
@@ -4490,16 +4499,7 @@
     "b7be564aa88e5ecb09f8": "2026-10-12T18:34:00+00:00",
     "30b570c207872c2da95b": "2026-10-10T13:50:00+00:00",
     "3e39df6a5fdfa28caee3": "2026-10-09T04:00:28+00:00",
-    "34cc7155b82f94235abb": "2026-10-09T00:00:36+00:00",
-    "e2daecc7b46df12e9d66": "2026-10-08T16:06:08+00:00",
-    "42fbe3234f0eee4bca79": "2026-10-08T00:04:46+00:00",
-    "950bba5832d5f59d5a3e": "2026-10-07T21:58:09+00:00",
-    "ec90267b84c22f3e72ad": "2026-10-06T11:45:00+00:00",
-    "f44c2936aa48ee7b4763": "2026-10-05T22:58:00+00:00",
-    "33ca38b11655a3111084": "2026-10-02T22:20:00+00:00",
-    "fa04eee193f4b5804c1c": "2026-10-02T16:04:43+00:00",
-    "ea3ad548d49de77cbb3b": "2026-10-02T09:49:00+00:00",
-    "564762ebf63fe3b6c8be": "2026-10-01T19:04:00+00:00"
+    "34cc7155b82f94235abb": "2026-10-09T00:00:36+00:00"
   },
   "recent_alerts": [
     {
@@ -4725,6 +4725,14 @@
       "sent_utc": "2026-12-29T14:02:19.963439+00:00",
       "url": "https://www.dsogaming.com/pc-ports/thrill-kill-has-been-remastered-on-pc-with-path-tracing/",
       "tier": "HOT"
+    },
+    {
+      "topic": "gta-6-cut-radio-songs-list-leak",
+      "summary": "Dataminers leak massive cut radio songs list for GTA VI",
+      "source": "RockstarINTEL",
+      "sent_utc": "2026-12-29T14:32:12.171796+00:00",
+      "url": "https://rockstarintel.com/cut-gta-vi-radio-songs-list-revealed/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4736,23 +4744,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "browser",
-        "cards",
-        "custom",
-        "design",
-        "directly",
-        "gamers",
-        "graphics",
-        "in",
-        "lets",
-        "paint",
-        "palit"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-27T14:28:00+00:00"
-    },
     {
       "tokens": [
         "76",
@@ -4850,19 +4841,6 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-27T16:15:07+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "adventure",
-        "dark",
-        "ever",
-        "fables",
-        "fairy",
-        "tale"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-27T14:30:58+00:00"
     },
     {
       "tokens": [
@@ -6041,9 +6019,161 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-29T14:00:33+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "6",
+        "concept",
+        "design",
+        "dual",
+        "hinge",
+        "in",
+        "intel",
+        "lake",
+        "lenovo",
+        "panther",
+        "thinkbook"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-29T12:20:47+00:00"
+    },
+    {
+      "tokens": [
+        "biggest",
+        "hit",
+        "insider",
+        "of",
+        "surprise"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "5",
+        "mai",
+        "of",
+        "top"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "atlantis",
+        "be",
+        "charm",
+        "legacy",
+        "of",
+        "raider",
+        "third",
+        "time",
+        "tomb"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-29T14:00:17+00:00"
+    },
+    {
+      "tokens": [
+        "100he",
+        "analog",
+        "effect",
+        "hall",
+        "io",
+        "just",
+        "keyboards",
+        "of",
+        "popular",
+        "size",
+        "version",
+        "wooting"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-29T14:01:31.737000+00:00"
+    },
+    {
+      "tokens": [
+        "accounts",
+        "ai",
+        "automatically",
+        "collects",
+        "data",
+        "few",
+        "it",
+        "last",
+        "months",
+        "personal",
+        "sony",
+        "systems"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-29T14:04:29.545000+00:00"
+    },
+    {
+      "tokens": [
+        "cut",
+        "gta",
+        "list",
+        "radio",
+        "songs",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-29T14:28:57+00:00"
+    },
+    {
+      "tokens": [
+        "120fps",
+        "guide"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-29T14:30:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-cut-radio-songs-list-leak",
+      "title": "Утечка из файлов GTA 6: датамайнеры нашли сотни вырезанных песен с радио",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/cut-gta-vi-radio-songs-list-revealed/",
+      "summary": "Датамайнер MGgames100 обнаружил в файлах утекшего билда Xbox (из GPU-сниппета июля 2026 года) огромный список вырезанных треков и неиспользуемых плейлистов для радио GTA VI. Среди сотен треков упоминаются треки Burna Boy, Travis Scott, 2 Chainz и других, а группа Avenged Sevenfold ранее подтверждала, что Rockstar платила им за появление в игре, но их треков в финале нет.",
+      "published_utc": "2026-12-29T14:32:12.171796+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "⚠️ Слух (1 источник)"
+    },
+    {
+      "id": "455cc42dc90b3ede7263",
+      "title": "Guide: All 120fps PS5 Games",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/guides/120fps-ps5-games",
+      "summary": "Gotta go fast.\nIf you're looking for a list of all PS5 games running at 120fps (or 120Hz), then you've come to the right place.\nFrames-per-second is the metric attributed to the refresh rate of a given game, and it can help explain why some games look and feel \"smoother\" than others.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-29T14:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "e3e294cba1705b5bfc5a",
+      "title": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months,",
+      "source": "Bluesky: Tom Warren",
+      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n5st4h5tlc2h",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week 🫠 www.theverge.com/games/106318...\n[Link]: PlayStation has been training AI on your personal data for months — The policy update took effect in September, and doesn’t give gamers a clear way to opt-out.﻿ (https://www.theverge.c",
+      "published_utc": "2026-12-29T14:04:29.545000+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 39,
+        "reposts": 17,
+        "replies": 3
+      }
+    },
     {
       "id": "thrill-kill-remastered-pc-path-tracing",
       "title": "Thrill Kill Has Been Remastered on PC With Path Tracing",
@@ -6057,6 +6187,38 @@
       "engagement": {}
     },
     {
+      "id": "8b37841b64f8e6350a68",
+      "title": "Wooting just announced the 100HE, a full-size version of the popular analog Hall Effect keyboards wooting.io/wooting-100he",
+      "source": "Bluesky: Tom Warren",
+      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n5ssx5lnv22h",
+      "summary": "Wooting just announced the 100HE, a full-size version of the popular analog Hall Effect keyboards wooting.io/wooting-100he\n[Bluesky engagement: 4 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-29T14:01:31.737000+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "16633605996edc6da126",
+      "title": "Arknights: Endfield version 2.0 update 'The Pallid's End' launches January 7, 2027 www.gematsu.com/2026/12/arkn...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5sswgmjhs2z",
+      "summary": "Arknights: Endfield version 2.0 update 'The Pallid's End' launches January 7, 2027 www.gematsu.com/2026/12/arkn...\n[Bluesky engagement: 3 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-29T14:01:07.629000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
       "id": "56e7328060b94eab3983",
       "title": "Arknights: Endfield version 2.0 update ‘The Pallid’s End’ launches January 7, 2027",
       "source": "Gematsu",
@@ -6064,6 +6226,42 @@
       "summary": "Publisher GRYPHLINE and developer Mountain Contour will release the version 2.0 update for free-to-play 3D …\nSource",
       "published_utc": "2026-12-29T14:00:33+00:00",
       "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "173763a4ab3d0335c00c",
+      "title": "Will third time be the charm for Tomb Raider: Legacy of Atlantis?",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/will-third-time-be-the-charm-for-tomb-raider-legacy-of-atlantis/",
+      "summary": "2027 Preview: How will the third telling of Lara's debut adventure add to the story this time?\nSource",
+      "published_utc": "2026-12-29T14:00:17+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "9edc6ca215edc2a5d8e1",
+      "title": "Insider Gaming’s Biggest Surprise Hit Of 2026",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/insider-gamings-biggest-surprise-hit-of-2026/",
+      "summary": "2026 had plenty of surprise hits that caught us off guard by how good they were, but which games were the best of the lot?",
+      "published_utc": "2026-12-29T14:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "2f1fe9ab2218cf964173",
+      "title": "Video: Here Are Mai's Top 5 Switch 2 Games Of 2026",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/video-here-are-mais-top-5-switch-2-games-of-2026",
+      "summary": "A Mai-vellous year.\nThe end of the year is here, and you know what that means? We're sharing our favourites of 2026.\nAlongside our overall Nintendo Life list, the lovely video folks like to carve out some time and champion their faves in in video form.\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-29T14:00:00+00:00",
+      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -6089,6 +6287,18 @@
       "summary": "Behind GTA 6 and EA Sports FC.\nThe UK Charts covering the Christmas week are here, and it's pretty similar to last week.\nThe top two games remain the same as last week — Grand Theft Auto VI is going to be here for a while and EA Sports FC 27 is always a staple this time of the year. But topping Nintendo's week is Nintendo Switch Sports Resort ; it's the perfect family game, after all, so no surprises there.\nRead the ",
       "published_utc": "2026-12-29T12:30:00+00:00",
       "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "faf9c973b0e77b239aac",
+      "title": "Lenovo ThinkBook 6-in-1 concept features Intel Panther Lake and a dual-hinge design",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/lenovo-thinkbook-6-in-1-concept-features-intel-panther-lake-and-a-dual-hinge-design",
+      "summary": "Lenovo ThinkBook 6-in-1 transforms into a side-by-side dual-monitor setup Lenovo prepares another dual-screen laptop concept for CES 2027 Lenovo is working on a new laptop concept called the ThinkBook 6-in-1...\nKeep on reading: Lenovo ThinkBook 6-in-1 concept features Intel Panther Lake and a dual-hinge design",
+      "published_utc": "2026-12-29T12:20:47+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -6531,58 +6741,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ps5-linux-multi-boot-m2-support",
-      "title": "На PS5 запустили мультибут Linux и прямую загрузку с M.2 SSD без использования флешки",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/playstation-5-gains-linux-multi-boot-support-and-m-2-booting-without-usb",
-      "summary": "Разработчик abrocoma выпустил утилиту PS5 Add Linux для установки нескольких ОС (протестированы CachyOS и Bazzite) с быстрым переключением между ними через горячую перезагрузку. Новый неофициальный образ CachyOS на ядре Linux 7.3.11 добавил прямую загрузку с M.2 SSD без подключённого USB-накопителя и спящий режим для прошивок 3.00–13.60. Для работы нужен джейлбрейк консоли, а полная установка Linux на M.2 полностью у",
-      "published_utc": "2026-12-28T14:31:30.015292+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "02bc468d905b37ed541a",
-      "title": "Ananta's Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video",
-      "summary": "But is it shameless?\nAnanta has showcased a series of short promo videos which will presumably run on YouTube and television in the weeks leading up to its 15th January launch.\nThese give us our first look at the game’s Watch Dogs -inspired hacking gameplay, which allows you to move cars, commandeer security cameras, and even eject items from vending machines.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-28T14:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "ec4c02dc4835b923717e",
-      "title": "The Awakener: Battle Tendency now available for PS5 www.gematsu.com/2026/12/the-...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5qdxmeqnk2a",
-      "summary": "The Awakener: Battle Tendency now available for PS5 www.gematsu.com/2026/12/the-...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-28T14:28:01.636000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "7fe143dcb574164f263e",
-      "title": "The Awakener: Battle Tendency now available for PS5",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/the-awakener-battle-tendency-now-available-for-ps5",
-      "summary": "Hack-and-slash action RPG The Awakener: Battle Tendency is now available for PlayStation 5 via PlayStation …\nSource",
-      "published_utc": "2026-12-28T14:27:52+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6598,37 +6756,36 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 13:58:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 14:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"6b33bd08-12ed\"",
-      "last_modified": "Tue, 29 Dec 2026 14:00:40 GMT"
+      "last_modified": "Tue, 29 Dec 2026 14:02:47 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"04d979eaf9258b8963c3bb69c6546acf\"",
-      "last_modified": "Tue, 29 Dec 2026 12:00:42 GMT"
+      "etag": "W/\"1cc2f74d9e6646b8f50bda3a1deaf430\"",
+      "last_modified": "Tue, 29 Dec 2026 14:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"944a75e243b01b7d25462c01c543e965\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b33bd01-a9a\"",
-      "last_modified": "Tue, 29 Dec 2026 14:00:33 GMT"
+      "etag": "W/\"6b33c409-ab1\"",
+      "last_modified": "Tue, 29 Dec 2026 14:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 13:56:48 GMT"
+      "last_modified": "Tue, 29 Dec 2026 14:30:57 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"b045b9a7b864e6bcbcd64aa306bfeebe\"",
-      "last_modified": "Tue, 29 Dec 2026 10:06:55 GMT"
+      "etag": "\"4c7df1db4d4462f16b5ce657102d3534\"",
+      "last_modified": "Tue, 29 Dec 2026 14:29:01 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T14:02:20.574515+00:00"
+  "updated_utc": "2026-12-29T14:32:12.739555+00:00"
 }
