@@ -1,5 +1,6 @@
 {
   "seen": {
+    "3b244bdfd002512a2603": "2026-12-29T01:00:00+00:00",
     "cd12f6360b7c10808c55": "2026-12-29T00:00:00+00:00",
     "47717f7a0bdaed2352dd": "2026-12-28T20:45:59.856000+00:00",
     "281926bb8e10879fb62f": "2026-12-28T20:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "8b7ca82d7c49c7d4707b": "2026-08-27T12:59:03+00:00",
     "83342e9903d06c3d5018": "2026-08-26T14:51:00+00:00",
     "93c15f236a39b162eba1": "2026-08-25T14:53:00+00:00",
-    "fa610e78c5d2d9ec373e": "2026-08-24T12:40:27+00:00",
-    "2febd252649be5ec63e0": "2026-08-21T09:17:00+00:00"
+    "fa610e78c5d2d9ec373e": "2026-08-24T12:40:27+00:00"
   },
   "recent_alerts": [
     {
@@ -6027,9 +6027,36 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-29T00:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "art",
+        "card",
+        "download",
+        "eshop",
+        "includes",
+        "lenticular",
+        "metroid",
+        "ravenous"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-29T01:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "3b244bdfd002512a2603",
+      "title": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
+      "summary": "Here's a closer look.\nAhead of the Metroid Ravenous Direct next week, a first look at the game's Switch 2 eShop download card has surfaced online.\nWhile a download card isn't always worth highlighting, this one is a little different to other cards you see in store as it includes lenticular art. As highlighted by 'Nintedeal' on social media , when you move the card, you'll be able to see two different versions of Samu",
+      "published_utc": "2026-12-29T01:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "cd12f6360b7c10808c55",
       "title": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
@@ -6590,7 +6617,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 00:58:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 01:02:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"a56dce534c4c68fcac56a609d2c7b989\"",
@@ -6622,5 +6649,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T01:01:05.783788+00:00"
+  "updated_utc": "2026-12-29T01:03:31.025463+00:00"
 }
