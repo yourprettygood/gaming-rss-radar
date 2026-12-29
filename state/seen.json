@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d442fa9e349a52da8c5d": "2026-12-29T21:00:00+00:00",
     "a5b880ae9be5c9e71274": "2026-12-29T20:26:22.199000+00:00",
     "66880d8d12c698cd9b75": "2026-12-29T20:00:00+00:00",
     "0b0eee8d7fd4e4cca96b": "2026-12-29T19:26:16.227000+00:00",
@@ -4498,8 +4499,7 @@
     "3029834c5b37a67d7711": "2026-11-12T08:34:30+00:00",
     "569541c23524fb76a867": "2026-11-11T21:52:00+00:00",
     "810cf100894f3b7ae90f": "2026-11-11T16:38:00+00:00",
-    "8ce3cf4f4cdf06ae7659": "2026-11-11T14:46:40+00:00",
-    "b2619f8c7d797dcaff00": "2026-11-11T12:10:40+00:00"
+    "8ce3cf4f4cdf06ae7659": "2026-11-11T14:46:40+00:00"
   },
   "recent_alerts": [
     {
@@ -6434,9 +6434,35 @@
       ],
       "source": "Bluesky: Tom Warren",
       "first_seen_utc": "2026-12-29T20:26:22.199000+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "already",
+        "in",
+        "movie",
+        "sonic",
+        "stores",
+        "toys",
+        "up"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-29T21:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "d442fa9e349a52da8c5d",
+      "title": "Sonic 4 Movie Toys Are Already Showing Up In Stores",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-4-movie-toys-are-already-showing-up-in-stores",
+      "summary": "Gotta sell fast.\nSonic the Hedgehog ’s fourth live-action movie outing isn’t out until next March, but fans are already spotting themed merchandise in stores.\nAs seen in Walmart, JAKKS Pacific toy figures for the Sonic the Hedgehog 4 Movie range have appeared on shelves in North America (thanks for the heads up, My Nintendo News ). You can see Sonic, Shadow along with Amy and Metal Sonic , who join the cast in this l",
+      "published_utc": "2026-12-29T21:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "a5b880ae9be5c9e71274",
       "title": "the World Darts Championship this year is crazy. So many seeds have fallen. Who knows who will be in the final 🤯",
@@ -7292,7 +7318,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 21:00:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 21:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"7e19b25370f11426cfe660a076da39db\"",
@@ -7306,14 +7332,14 @@
       "etag": "W/\"ddf4a3c65cfdc420f1fc8c2c396b23ef\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b341f70-abc\"",
-      "last_modified": "Tue, 29 Dec 2026 21:00:32 GMT"
+      "etag": "W/\"6b342678-abc\"",
+      "last_modified": "Tue, 29 Dec 2026 21:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 21:00:03 GMT"
+      "last_modified": "Tue, 29 Dec 2026 21:29:49 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9f06347fb86bd7471a53a91135f29fae\"",
@@ -7324,5 +7350,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T21:01:11.233476+00:00"
+  "updated_utc": "2026-12-29T21:31:34.707328+00:00"
 }
