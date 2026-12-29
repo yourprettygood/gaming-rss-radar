@@ -5326,17 +5326,6 @@
     },
     {
       "tokens": [
-        "5",
-        "of",
-        "robert",
-        "top",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-27T11:00:00+00:00"
-    },
-    {
-      "tokens": [
         "70",
         "90",
         "accounted",
@@ -6085,6 +6074,17 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-29T10:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "of",
+        "stephen",
+        "top",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-28T11:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -6670,18 +6670,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Eurogamer, Gematsu, The Escapist, VideoGamer)"
-    },
-    {
-      "id": "76141549f829a8e24fbe",
-      "title": "AMD Ryzen accounted for 70% of Japan’s Akihabara CPU sales, reaching 90% at some store",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/amd-ryzen-accounted-for-70-of-japans-akihabara-cpu-sales-reaching-90-at-some-store",
-      "summary": "AMD Ryzen accounted for up to 90% of CPU sales at some Tokyo retailers Japanese hardware retailers have shared their CPU sales estimates for 2026. According to ITmedia's survey of...\nKeep on reading: AMD Ryzen accounted for 70% of Japan’s Akihabara CPU sales, reaching 90% at some store",
-      "published_utc": "2026-12-28T10:32:34+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6697,7 +6685,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 10:28:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 10:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Tue, 29 Dec 2026 03:54:30 GMT"
@@ -6710,14 +6698,14 @@
       "etag": "W/\"0d07a92fd10c2dfcb87850fcd08e5814\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b338bc8-a9d\"",
-      "last_modified": "Tue, 29 Dec 2026 10:30:32 GMT"
+      "etag": "W/\"6b3392d0-a9b\"",
+      "last_modified": "Tue, 29 Dec 2026 11:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 10:30:55 GMT"
+      "last_modified": "Tue, 29 Dec 2026 11:01:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"b045b9a7b864e6bcbcd64aa306bfeebe\"",
@@ -6728,5 +6716,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T10:31:44.872363+00:00"
+  "updated_utc": "2026-12-29T11:01:34.094747+00:00"
 }
