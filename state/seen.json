@@ -1,5 +1,7 @@
 {
   "seen": {
+    "a6e05dc74326a1a628c7": "2026-12-29T22:46:22+00:00",
+    "fc98e4c2045847377422": "2026-12-29T22:41:30+00:00",
     "1f5893845b0dcb3de2c4": "2026-12-29T21:52:07.994000+00:00",
     "d442fa9e349a52da8c5d": "2026-12-29T21:00:00+00:00",
     "a5b880ae9be5c9e71274": "2026-12-29T20:26:22.199000+00:00",
@@ -4497,9 +4499,7 @@
     "11221fe478977f8cfdc5": "2026-11-12T11:53:40+00:00",
     "d2b6408e82061363815c": "2026-11-12T10:17:40+00:00",
     "9524a09c9344789582aa": "2026-11-12T10:16:00+00:00",
-    "3029834c5b37a67d7711": "2026-11-12T08:34:30+00:00",
-    "569541c23524fb76a867": "2026-11-11T21:52:00+00:00",
-    "810cf100894f3b7ae90f": "2026-11-11T16:38:00+00:00"
+    "3029834c5b37a67d7711": "2026-11-12T08:34:30+00:00"
   },
   "recent_alerts": [
     {
@@ -6458,9 +6458,60 @@
       ],
       "source": "Bluesky: Shinobi602",
       "first_seen_utc": "2026-12-29T21:52:07.994000+00:00"
+    },
+    {
+      "tokens": [
+        "boobie",
+        "ike",
+        "in",
+        "lawsuit",
+        "response",
+        "rockstar"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-29T22:41:30+00:00"
+    },
+    {
+      "tokens": [
+        "action",
+        "gta",
+        "in",
+        "reduce",
+        "setting",
+        "shown",
+        "unreleased",
+        "vi",
+        "vignetting"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-29T22:46:22+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "a6e05dc74326a1a628c7",
+      "title": "GTA VI’s Unreleased Reduce Vignetting Setting Shown in Action",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/gta-vis-unreleased-reduce-vignetting-setting-shown-in-action/",
+      "summary": "Rockstar Games’ unreleased “Reduce Vignetting” setting for GTA VI has now been shown in action. New footage shared online gives us a better look at how the option changes the game’s visuals.\nGTA community member Nima shared a video on X showing a working version of the graphics setting. When enabled, it completely removes the vignette effect while walking and significantly reduces it when driving at high speeds.\nThe ",
+      "published_utc": "2026-12-29T22:46:22+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "fc98e4c2045847377422",
+      "title": "Rockstar Response Revealed In Boobie Ike Lawsuit",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/rockstar-response-revealed-in-boobie-ike-lawsuit/",
+      "summary": "New details have emerged in the lawsuit filed by actor George Anthony Richardson against Rockstar Games and Take-Two Interactive over the character Boobie Ike in Grand Theft Auto VI.\nAccording to the New York Post , Richardson signed two contracts with Take 2 Productions in June 2022 and February 2023. Both listed him as a “Principal” performer.\nRichardson claims his work involved more than voice recordings. He says ",
+      "published_utc": "2026-12-29T22:41:30+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "1f5893845b0dcb3de2c4",
       "title": "LMAO this game man. I'm dying 😂 #GTA6",
@@ -7344,7 +7395,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 22:30:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 22:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"7e19b25370f11426cfe660a076da39db\"",
@@ -7358,23 +7409,23 @@
       "etag": "W/\"ddf4a3c65cfdc420f1fc8c2c396b23ef\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b343488-abd\"",
-      "last_modified": "Tue, 29 Dec 2026 22:30:32 GMT"
+      "etag": "W/\"6b343b90-abc\"",
+      "last_modified": "Tue, 29 Dec 2026 23:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 22:30:51 GMT"
+      "last_modified": "Tue, 29 Dec 2026 23:00:13 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"9f06347fb86bd7471a53a91135f29fae\"",
-      "last_modified": "Tue, 29 Dec 2026 17:34:06 GMT"
+      "etag": "\"52a7af3d6e9a11095df40021f346f4d3\"",
+      "last_modified": "Tue, 29 Dec 2026 22:46:25 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-29T22:30:55.166023+00:00"
+  "updated_utc": "2026-12-29T23:01:08.013472+00:00"
 }
