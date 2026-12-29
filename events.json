@@ -80,7 +80,16 @@
       "angle_ru": "Релиз новой крупной части Tomb Raider. Повод обсудить обновленную механику геймплея, возвращение Лары Крофт и первые отзывы критиков.",
       "visual_ru": "Кадр из нового геймплейного трейлера с Ларой Крофт в Tomb Raider: Legacy of Atlantis",
       "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool"
+    },
+    {
+      "id": "warhammer-40k-dark-heresy-release",
+      "title_ru": "Релиз Warhammer 40,000: Dark Heresy от Owlcat Games",
+      "post_target_utc": "2027-02-25T15:00:00+00:00",
+      "remind_hours_before": 5,
+      "angle_ru": "Долгожданная cRPG от мастеров жанра Owlcat Games наконец выходит после переноса. Это ключевой релиз для фанатов вселенной Warhammer и любителей глубоких тактических RPG.",
+      "visual_ru": "Трейлер или официальный арт с датой релиза и логотипом Owlcat Games.",
+      "url": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027"
     }
   ],
-  "updated_utc": "2026-12-24T20:01:00.718253+00:00"
+  "updated_utc": "2026-12-29T22:01:10.444981+00:00"
 }
