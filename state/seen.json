@@ -1,5 +1,7 @@
 {
   "seen": {
+    "ee64186cc094c3d64297": "2026-12-29T09:00:00+00:00",
+    "06f14c1f92452a5fb0ae": "2026-12-29T07:28:31+00:00",
     "2f664602bad2b5725921": "2026-12-29T05:00:00+00:00",
     "6fc115b454d3b6429edd": "2026-12-29T04:00:00+00:00",
     "85d5451f8a461f05a3c4": "2026-12-29T02:00:00+00:00",
@@ -4497,9 +4499,7 @@
     "f4249cbb90522bc5570f": "2026-08-28T01:01:24+00:00",
     "15c575d2748765f080bd": "2026-08-28T01:01:21+00:00",
     "7207910fe39dd7ea0289": "2026-08-28T01:01:18+00:00",
-    "c3f1bb3e863366669f5c": "2026-08-28T01:01:15+00:00",
-    "59757a239240d06153bf": "2026-08-28T01:00:48+00:00",
-    "8b7ca82d7c49c7d4707b": "2026-08-27T12:59:03+00:00"
+    "c3f1bb3e863366669f5c": "2026-08-28T01:01:15+00:00"
   },
   "recent_alerts": [
     {
@@ -4712,22 +4712,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "120hz",
-        "4",
-        "4x",
-        "chat",
-        "discord",
-        "frame",
-        "generation",
-        "output",
-        "unofficial",
-        "voice"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-27T09:30:01+00:00"
-    },
     {
       "tokens": [
         "art",
@@ -5960,9 +5944,60 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-29T05:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "96gb",
+        "china",
+        "gpu",
+        "moore",
+        "mtt",
+        "of",
+        "s180",
+        "threads",
+        "vram"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-29T07:28:31+00:00"
+    },
+    {
+      "tokens": [
+        "esports",
+        "in",
+        "most",
+        "tournaments",
+        "watched",
+        "what"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-29T09:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ee64186cc094c3d64297",
+      "title": "What Were The Most-Watched Esports Tournaments in 2026?",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/most-watched-esports-tournaments-2026/",
+      "summary": "Esports Charts has revealed the most-watched esports tournaments in 2026, with MLBB, League of Legends, and Counter-Strike 2 leading the way",
+      "published_utc": "2026-12-29T09:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "06f14c1f92452a5fb0ae",
+      "title": "China’s Moore Threads announces MTT S180 gaming GPU with 96GB of VRAM",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/chinas-moore-threads-announces-mtt-s180-gaming-gpu-with-96gb-of-vram",
+      "summary": "Moore Threads returns to high-end gaming with Lushan GPU Moore Threads has officially unveiled its MTT S180 graphics card at the MUSA Developer Conference 2026 in Beijing. The new graphics...\nKeep on reading: China’s Moore Threads announces MTT S180 gaming GPU with 96GB of VRAM",
+      "published_utc": "2026-12-29T07:28:31+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "2f664602bad2b5725921",
       "title": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027",
@@ -6486,27 +6521,27 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 09:00:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 09:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Tue, 29 Dec 2026 03:54:30 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"63354539e98e6bcb547be086d9374b34\"",
-      "last_modified": "Mon, 28 Dec 2026 20:00:00 GMT"
+      "etag": "W/\"dc409b6f27f34f275aff7a7145cf5776\"",
+      "last_modified": "Tue, 29 Dec 2026 09:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"5e6f27f14186174754928da8626feba6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3376b0-a9c\"",
-      "last_modified": "Tue, 29 Dec 2026 09:00:32 GMT"
+      "etag": "W/\"6b337db8-a9d\"",
+      "last_modified": "Tue, 29 Dec 2026 09:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 09:01:08 GMT"
+      "last_modified": "Tue, 29 Dec 2026 09:30:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"116dc5abaa992bc0c471d974a1b424f1\"",
@@ -6517,5 +6552,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T09:01:11.608435+00:00"
+  "updated_utc": "2026-12-29T09:31:16.032007+00:00"
 }
