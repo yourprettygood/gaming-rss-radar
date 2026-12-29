@@ -1,5 +1,8 @@
 {
   "seen": {
+    "17bd31ba87849b320cc0": "2026-12-29T12:00:40+00:00",
+    "a77baf7b22baedea60e8": "2026-12-29T12:00:00+00:00",
+    "af56c910a2b390870635": "2026-12-29T12:00:00+00:00",
     "2aaa42c70a4f4e2d892f": "2026-12-29T11:00:00+00:00",
     "739993cdd216ebcdab82": "2026-12-29T10:30:00+00:00",
     "78afbdf29c1e52aac713": "2026-12-29T10:18:53+00:00",
@@ -4496,10 +4499,7 @@
     "d3bc902d4a8fca4a6309": "2026-09-18T13:32:50+00:00",
     "35d057ba1ea951d8e356": "2026-09-17T11:57:00+00:00",
     "3d2b69476e91a755281c": "2026-09-17T00:22:09+00:00",
-    "13b68066d8b5248ba624": "2026-09-17T00:22:09+00:00",
-    "e446775eb58152495b13": "2026-09-14T17:00:13+00:00",
-    "a67a8eae1b54a1182155": "2026-09-14T17:00:08+00:00",
-    "b7034812677725a31314": "2026-09-14T07:33:00+00:00"
+    "13b68066d8b5248ba624": "2026-09-17T00:22:09+00:00"
   },
   "recent_alerts": [
     {
@@ -6002,9 +6002,94 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-29T09:25:51+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "enter",
+        "explained",
+        "gta",
+        "house",
+        "how",
+        "in",
+        "is",
+        "location",
+        "mandy",
+        "to",
+        "where"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-29T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "any",
+        "better",
+        "does",
+        "metroid",
+        "one",
+        "opinion",
+        "other",
+        "prime",
+        "than",
+        "thing"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-29T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1297",
+        "29",
+        "answers",
+        "connections",
+        "hints",
+        "nyt",
+        "today",
+        "tuesday"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-29T12:00:40+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "17bd31ba87849b320cc0",
+      "title": "NYT Connections Hints Today (#1297)—Answers for Tuesday, December 29",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-29-1297/",
+      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
+      "published_utc": "2026-12-29T12:00:40+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a77baf7b22baedea60e8",
+      "title": "Where is Mandy’s House in GTA 6? Location & How To Enter, Explained",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/mandys-house-gta-6-location/",
+      "summary": "Lucia was temporarily dropped from the headlines in GTA 6 once players discovered Mandy, so find out where her house is.",
+      "published_utc": "2026-12-29T12:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "af56c910a2b390870635",
+      "title": "Opinion: Metroid Prime 4 Does This One Thing Better Than Any Other Nintendo Game",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/opinion-metroid-prime-4-does-this-one-thing-better-than-any-other-nintendo-game",
+      "summary": "Remappy days.\nOver the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in January. Enjoy!\nThe long-awaited Metroid Prime 4: Beyond finally released in December, and well, not everyone is happy with it.\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-29T12:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "moore-threads-dlss-competitor-mtagr",
       "title": "Китайский ответ DLSS: Moore Threads представила технологию MTAGR с генерацией кадров",
@@ -6513,19 +6598,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Факт подтвержден: официальная страница возврата Sony требует оригинальную упаковку."
-    },
-    {
-      "id": "pokemon-winds-and-waves-development-leaks",
-      "title": "Разработка Pokémon Winds and Waves кипит на фоне утечки геймплея",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
-      "summary": "Директор Game Freak Сигэру Омори заявил в интервью Famitsu, что разработка Pokémon Winds and Waves и Pokopia Expansion Pass идет полным ходом, сохранив окно релиза на 2027 год для Switch 2. Тем временем инсайдер Centro Leaks слил ролики ранней сборки от июля 2024 года, где показаны битва Чаризарда с несколькими врагами, бросок покебола в стиле Legends: Arceus и новая погодная механика «Маджинизация».",
-      "published_utc": "2026-12-28T12:31:31.368090+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Подтверждено данными из интервью Famitsu и утечкой от Centro Leaks."
     }
   ],
   "feed_cache": {
@@ -6541,27 +6613,27 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 12:00:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 12:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Tue, 29 Dec 2026 03:54:30 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"dc409b6f27f34f275aff7a7145cf5776\"",
-      "last_modified": "Tue, 29 Dec 2026 09:00:00 GMT"
+      "etag": "W/\"04d979eaf9258b8963c3bb69c6546acf\"",
+      "last_modified": "Tue, 29 Dec 2026 12:00:42 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"0d07a92fd10c2dfcb87850fcd08e5814\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b33a0e0-a9b\"",
-      "last_modified": "Tue, 29 Dec 2026 12:00:32 GMT"
+      "etag": "W/\"6b33a7e8-a9c\"",
+      "last_modified": "Tue, 29 Dec 2026 12:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 11:57:53 GMT"
+      "last_modified": "Tue, 29 Dec 2026 12:30:30 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"b045b9a7b864e6bcbcd64aa306bfeebe\"",
@@ -6572,5 +6644,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T12:01:07.321271+00:00"
+  "updated_utc": "2026-12-29T12:31:34.395374+00:00"
 }
