@@ -1,5 +1,6 @@
 {
   "seen": {
+    "91b15050fe9b78d49f83": "2026-12-29T13:15:00+00:00",
     "66b0a1e45db37acaca16": "2026-12-29T12:30:00+00:00",
     "17bd31ba87849b320cc0": "2026-12-29T12:00:40+00:00",
     "a77baf7b22baedea60e8": "2026-12-29T12:00:00+00:00",
@@ -4498,18 +4499,9 @@
     "564762ebf63fe3b6c8be": "2026-10-01T19:04:00+00:00",
     "1263a45a09e9d240684f": "2026-09-30T20:21:35+00:00",
     "b5c31e97678666a79c63": "2026-09-24T13:00:27+00:00",
-    "d3bc902d4a8fca4a6309": "2026-09-18T13:32:50+00:00",
-    "35d057ba1ea951d8e356": "2026-09-17T11:57:00+00:00"
+    "d3bc902d4a8fca4a6309": "2026-09-18T13:32:50+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "gta-6-vignette-setting-datamine-fix",
-      "summary": "Dataminer finds hidden vignette setting in GTA 6 files",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-26T13:02:00.848627+00:00",
-      "url": "https://rockstarintel.com/hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-complaint/",
-      "tier": "HOT"
-    },
     {
       "topic": "ps5-windows-11-rtx-4060-geekbench-7",
       "summary": "PS5 running Windows 11 matches RTX 4060 in Geekbench 7",
@@ -4725,6 +4717,14 @@
       "sent_utc": "2026-12-29T11:31:09.544061+00:00",
       "url": "https://videocardz.com/newz/chinas-moore-threads-launches-dlss-competitor-with-ai-upscaling-and-frame-generation",
       "tier": "HOT"
+    },
+    {
+      "topic": "gta-6-upcoming-patch-vignette-complaint",
+      "summary": "GTA 6 hidden setting to reduce vignetting discovered",
+      "source": "Push Square",
+      "sent_utc": "2026-12-29T13:31:40.244224+00:00",
+      "url": "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4736,19 +4736,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "asus",
-        "cards",
-        "ces",
-        "drops",
-        "generation",
-        "graphics",
-        "next"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-27T13:22:51+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -6052,9 +6039,38 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-29T12:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "biggest",
+        "complaints",
+        "fans",
+        "fix",
+        "gta",
+        "of",
+        "one",
+        "patch",
+        "upcoming"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-29T13:15:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-upcoming-patch-vignette-complaint",
+      "title": "GTA 6: Rockstar позволит отключить раздражающее затемнение по краям экрана",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
+      "summary": "Датамайнер Tex2 обнаружил в файлах игры скрытую настройку «Softens camera vignetting effects», которая позволит уменьшить эффект виньетирования. Функция была добавлена в недавнем патче, но пока скрыта от игроков; ожидается, что Rockstar активирует её на стороне сервера после новогодних праздников.",
+      "published_utc": "2026-12-29T13:31:40.244224+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Push Square, GAMINGbible, Mashable, RockstarINTEL)"
+    },
     {
       "id": "66b0a1e45db37acaca16",
       "title": "UK Charts: Switch Sports Resort & Ocarina Of Time Top Nintendo's Christmas Week",
@@ -6586,43 +6602,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "e2877255d7c4991d0aac",
-      "title": "AMD RDNA 5 gains support in Mesa’s ACO shader compiler",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/amd-rdna-5-gains-support-in-mesas-aco-shader-compiler",
-      "summary": "AMD expands RDNA 5 Linux support ahead of Mesa 27.0 AMD has merged the first set of GFX13 patches for Mesa's ACO shader compiler. The changes were merged on December...\nKeep on reading: AMD RDNA 5 gains support in Mesa’s ACO shader compiler",
-      "published_utc": "2026-12-28T13:18:39+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "sk-hynix-hbm4e-mass-production",
-      "title": "SK hynix начала массовое производство памяти HBM4E со скоростью выше 16 Гбит/с",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/sk-hynix-begins-mass-production-of-32gb-hbm4e-memory-with-over-16-gbps-speeds",
-      "summary": "Компания SK hynix досрочно запустила производство 32 ГБ стеков HBM4E, состоящих из восьми 32-гигабитных чипов DRAM на базе 1c-техпроцесса. Новая память обеспечивает скорость передачи данных более 16 Гбит/с на контакт и на 20% выше энергоэффективность по сравнению с HBM4.",
-      "published_utc": "2026-12-28T13:01:49.056641+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "playstation-uk-ps5-box-policy-fail",
-      "title": "PlayStation UK советует выкинуть коробку от PS5, но их же правила требуют обратного",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
-      "summary": "SMM-команда PlayStation UK опубликовала пост с советом выбросить коробку от PS5, однако официальная страница возврата товаров Sony гласит: любое оборудование должно возвращаться строго в оригинальной упаковке со всеми аксессуарами. Пользователи X уже приложили скриншоты правил к посту, но компания пока не удалила и не исправила свою рекомендацию.",
-      "published_utc": "2026-12-28T13:01:49.056641+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Факт подтвержден: официальная страница возврата Sony требует оригинальную упаковку."
     }
   ],
   "feed_cache": {
@@ -6638,7 +6617,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 12:58:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 13:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "last_modified": "Tue, 29 Dec 2026 03:54:30 GMT"
@@ -6651,14 +6630,14 @@
       "etag": "W/\"0d07a92fd10c2dfcb87850fcd08e5814\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b33aef0-a9c\"",
-      "last_modified": "Tue, 29 Dec 2026 13:00:32 GMT"
+      "etag": "W/\"6b33b5f8-a9d\"",
+      "last_modified": "Tue, 29 Dec 2026 13:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Mon, 28 Dec 2026 12:51:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 12:56:20 GMT"
+      "last_modified": "Tue, 29 Dec 2026 13:26:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"b045b9a7b864e6bcbcd64aa306bfeebe\"",
@@ -6669,5 +6648,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T13:01:13.952686+00:00"
+  "updated_utc": "2026-12-29T13:31:40.763132+00:00"
 }
