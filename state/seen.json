@@ -1,5 +1,8 @@
 {
   "seen": {
+    "b8986f648fde39be759d": "2026-12-29T18:29:42+00:00",
+    "769c122ebaa5a6e67f67": "2026-12-29T18:08:19.292000+00:00",
+    "f9f7f9cf172753839f69": "2026-12-29T18:00:00+00:00",
     "0859b07ab21146d3f8c4": "2026-12-29T17:34:02+00:00",
     "df3314e16c366cfa00fe": "2026-12-29T17:20:24.077000+00:00",
     "6df3cce8a3558152bba4": "2026-12-29T17:05:00+00:00",
@@ -4496,10 +4499,7 @@
     "0d110ef2862ee57cb1e8": "2026-11-10T20:38:00+00:00",
     "f080e8a9d7d87c77ba38": "2026-11-10T13:55:42+00:00",
     "0a8d49d5331a1ea61cf5": "2026-11-10T13:55:06+00:00",
-    "a0b151932342824ab7cf": "2026-11-10T12:59:01+00:00",
-    "7b2ae1c60501738d80ec": "2026-11-09T21:31:16+00:00",
-    "6b53d9eed4755a8eedb1": "2026-11-09T21:18:00+00:00",
-    "805a6761d13ef4ea35f6": "2026-11-09T20:59:12+00:00"
+    "a0b151932342824ab7cf": "2026-11-10T12:59:01+00:00"
   },
   "recent_alerts": [
     {
@@ -6344,9 +6344,74 @@
       ],
       "source": "RockstarINTEL",
       "first_seen_utc": "2026-12-29T17:34:02+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "gem",
+        "hidden",
+        "of"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-29T18:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1tb",
+        "759",
+        "available",
+        "certified",
+        "com",
+        "deck",
+        "oled",
+        "on",
+        "refurbished",
+        "sale",
+        "steamde",
+        "steampowered"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2026-12-29T18:08:19.292000+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "graphics",
+        "of"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-29T18:29:42+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "b8986f648fde39be759d",
+      "title": "Best PC Game Graphics of 2026",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/articles/best-pc-game-graphics-of-2026/",
+      "summary": "And it’s that time of year again. 2026 has been an interesting year for PC gaming. We may not have gotten any new GPUs, but we did get some great-looking games. So, let’s take a look at the best PC game graphics of 2026! For this list, I focused on the games that have just … Continue reading Best PC Game Graphics of 2026 →",
+      "published_utc": "2026-12-29T18:29:42+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "769c122ebaa5a6e67f67",
+      "title": "Steam Deck 1TB OLED - Valve Certified Refurbished showing available on Steam (US) - $759 store.steampowered.com/sale/steamde...",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5taqh6cuc2g",
+      "summary": "Steam Deck 1TB OLED - Valve Certified Refurbished showing available on Steam (US) - $759 store.steampowered.com/sale/steamde...\n[Bluesky engagement: 29 likes, 2 reposts, 2 replies]",
+      "published_utc": "2026-12-29T18:08:19.292000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 29,
+        "reposts": 2,
+        "replies": 2
+      }
+    },
     {
       "id": "gta-6-christmas-sales-65-million",
       "title": "Продажи GTA VI превысили 65 миллионов копий после рекордного Рождества",
@@ -6359,6 +6424,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: RockstarINTEL"
+    },
+    {
+      "id": "f9f7f9cf172753839f69",
+      "title": "10 Hidden Gem Games of 2026",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/hidden-gem-games-2026/",
+      "summary": "It's impossible to keep up with everything these days. Here are ten video games from 2026 you should make sure to go back for.",
+      "published_utc": "2026-12-29T18:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "df3314e16c366cfa00fe",
@@ -7123,7 +7200,7 @@
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"0aa600763be17f22d348737daca9e4e1\""
+      "etag": "\"349b17c43ead9ffe7c57832397e434b9\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"58d755d8b5ce0a9225565afa9ab94bfa\"",
@@ -7134,18 +7211,18 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 17:58:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 18:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"efd9bc81cb7319a2638a99f6a856657c\"",
       "last_modified": "Tue, 29 Dec 2026 17:54:27 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"b57c2b8015417eb88a657310253f5a92\"",
-      "last_modified": "Tue, 29 Dec 2026 16:00:00 GMT"
+      "etag": "W/\"d4756c4d718fc82a8c830a8ef5581f3c\"",
+      "last_modified": "Tue, 29 Dec 2026 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"944a75e243b01b7d25462c01c543e965\""
+      "etag": "W/\"c1a28d0560ca89ba93901909af6609dc\""
     },
     "https://www.videogameschronicle.com/feed/": {
       "etag": "W/\"6b33f540-abc\"",
@@ -7155,7 +7232,7 @@
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 18:00:28 GMT"
+      "last_modified": "Tue, 29 Dec 2026 18:31:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"9f06347fb86bd7471a53a91135f29fae\"",
@@ -7166,5 +7243,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-28T22:01:04.652525+00:00",
-  "updated_utc": "2026-12-29T18:01:20.640449+00:00"
+  "updated_utc": "2026-12-29T18:31:35.158532+00:00"
 }
