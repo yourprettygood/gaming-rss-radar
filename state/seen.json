@@ -7,6 +7,7 @@
     "ed01904cb24914aaa100": "2026-12-30T13:00:00+00:00",
     "90f4b704f646b38593c3": "2026-12-30T13:00:00+00:00",
     "e29c7f1c97d6a2681340": "2026-12-30T12:30:00+00:00",
+    "85cd85201ed199751a2c": "2026-12-30T12:16:57+00:00",
     "eec6563b800337dcaf78": "2026-12-30T12:00:00+00:00",
     "001a557b2ae9d17e215d": "2026-12-30T12:00:00+00:00",
     "89c6797f9218ed924468": "2026-12-30T11:42:16+00:00",
@@ -4498,8 +4499,7 @@
     "fd3d530e060b4431dae6": "2026-11-17T16:27:00+00:00",
     "2302536a40aa2eef9288": "2026-11-17T16:17:40+00:00",
     "d1f2bf06b62f4ede82b8": "2026-11-17T16:00:57+00:00",
-    "f344d5f065b406ee400d": "2026-11-17T15:07:20+00:00",
-    "c8357bda010d9683bdb7": "2026-11-17T14:28:00+00:00"
+    "f344d5f065b406ee400d": "2026-11-17T15:07:20+00:00"
   },
   "recent_alerts": [
     {
@@ -4741,6 +4741,14 @@
       "sent_utc": "2026-12-30T13:31:57.774935+00:00",
       "url": "https://insider-gaming.com/stalker-2-dlc-trailer-uploaded-gsc-game-world/",
       "tier": "HOT"
+    },
+    {
+      "topic": "nvidia-rtx-5090-unofficial-sli-mod-3dmark",
+      "summary": "Overclockers unlock unofficial SLI support on dual RTX 5090 GPUs",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-30T14:31:47.566107+00:00",
+      "url": "https://videocardz.com/newz/nvidia-sli-is-back-geforce-rtx-5090-gets-unofficial-sli-support-to-break-3dmark-records",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4752,43 +4760,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "5",
-        "boot",
-        "booting",
-        "gains",
-        "linux",
-        "multi",
-        "support",
-        "usb",
-        "without"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-28T14:03:42+00:00"
-    },
-    {
-      "tokens": [
-        "available",
-        "awakener",
-        "battle",
-        "tendency"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-28T14:27:52+00:00"
-    },
-    {
-      "tokens": [
-        "ananta",
-        "dogs",
-        "in",
-        "inspired",
-        "promo"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-28T14:30:00+00:00"
-    },
     {
       "tokens": [
         "1296",
@@ -6113,20 +6084,6 @@
     },
     {
       "tokens": [
-        "12",
-        "arenas",
-        "com",
-        "extra",
-        "fate",
-        "gematsu",
-        "record",
-        "www"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-28T14:22:59.280000+00:00"
-    },
-    {
-      "tokens": [
         "esports",
         "in",
         "lol",
@@ -6385,9 +6342,39 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-30T14:00:03+00:00"
+    },
+    {
+      "tokens": [
+        "3dmark",
+        "5090",
+        "back",
+        "break",
+        "geforce",
+        "is",
+        "nvidia",
+        "records",
+        "rtx",
+        "sli",
+        "support",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-30T12:16:57+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "nvidia-rtx-5090-unofficial-sli-mod-3dmark",
+      "title": "Оверклокеры неофициально включили SLI на двух RTX 5090 и ворвались в топ 3DMark",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/nvidia-sli-is-back-geforce-rtx-5090-gets-unofficial-sli-support-to-break-3dmark-records",
+      "summary": "Энтузиасты Madness и Dr.Antoine разблокировали режим SLI на видеокартах GeForce RTX 5090 без мостика NVLink — передача данных идет через PCIe. В бенчмарке 3DMark Time Spy Extreme система Madness с двумя RTX 5090 и Intel Core i9-14900K набрала 40 160 баллов (3-е место в мире), а Dr.Antoine с i9-13900KF выбил 45 910 очков. Мод работает в DX12 и DX11, но софт пока не выложен в открытый доступ, а тестов в играх нет.",
+      "published_utc": "2026-12-30T14:31:47.566107+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "443bc02a1e008ca5244b",
       "title": "Kingdom Hearts 4 could be the series’ most important entry since the original",
@@ -7157,74 +7144,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "⚠️ Слух (1 источник)"
-    },
-    {
-      "id": "9de252d5da0e2633ad9f",
-      "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
-      "summary": "Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games.\nRead more",
-      "published_utc": "2026-12-29T14:30:30+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "455cc42dc90b3ede7263",
-      "title": "Guide: All 120fps PS5 Games",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/guides/120fps-ps5-games",
-      "summary": "Gotta go fast.\nIf you're looking for a list of all PS5 games running at 120fps (or 120Hz), then you've come to the right place.\nFrames-per-second is the metric attributed to the refresh rate of a given game, and it can help explain why some games look and feel \"smoother\" than others.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-29T14:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "e3e294cba1705b5bfc5a",
-      "title": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months,",
-      "source": "Bluesky: Tom Warren",
-      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n5st4h5tlc2h",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week 🫠 www.theverge.com/games/106318...\n[Link]: PlayStation has been training AI on your personal data for months — The policy update took effect in September, and doesn’t give gamers a clear way to opt-out.﻿ (https://www.theverge.c",
-      "published_utc": "2026-12-29T14:04:29.545000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 39,
-        "reposts": 17,
-        "replies": 3
-      }
-    },
-    {
-      "id": "thrill-kill-remastered-pc-path-tracing",
-      "title": "Thrill Kill Has Been Remastered on PC With Path Tracing",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/pc-ports/thrill-kill-has-been-remastered-on-pc-with-path-tracing/",
-      "summary": "Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\nIncompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.dsogaming.com. To resol",
-      "published_utc": "2026-12-29T14:02:19.963439+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "8b37841b64f8e6350a68",
-      "title": "Wooting just announced the 100HE, a full-size version of the popular analog Hall Effect keyboards wooting.io/wooting-100he",
-      "source": "Bluesky: Tom Warren",
-      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n5ssx5lnv22h",
-      "summary": "Wooting just announced the 100HE, a full-size version of the popular analog Hall Effect keyboards wooting.io/wooting-100he\n[Bluesky engagement: 4 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-29T14:01:31.737000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 4,
-        "reposts": 0,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -7240,7 +7159,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 13:58:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 14:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"b842218e6c480c930983a34a9ea58994\"",
@@ -7254,14 +7173,14 @@
       "etag": "W/\"d9bd9b2eed28ed04045d59d9e5e18773\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b350e81-aec\"",
-      "last_modified": "Wed, 30 Dec 2026 14:00:33 GMT"
+      "etag": "W/\"6b351588-aee\"",
+      "last_modified": "Wed, 30 Dec 2026 14:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 14:01:05 GMT"
+      "last_modified": "Wed, 30 Dec 2026 14:30:43 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7272,5 +7191,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T14:01:28.705297+00:00"
+  "updated_utc": "2026-12-30T14:31:47.982162+00:00"
 }
