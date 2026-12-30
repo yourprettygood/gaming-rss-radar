@@ -4754,19 +4754,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "average",
-        "city",
-        "day",
-        "gta6",
-        "in",
-        "just",
-        "vice"
-      ],
-      "source": "Bluesky: Shinobi602",
-      "first_seen_utc": "2026-12-28T20:45:59.856000+00:00"
-    },
-    {
-      "tokens": [
         "2",
         "early",
         "exclusive",
@@ -7207,18 +7194,6 @@
         "reposts": 0,
         "replies": 1
       }
-    },
-    {
-      "id": "d442fa9e349a52da8c5d",
-      "title": "Sonic 4 Movie Toys Are Already Showing Up In Stores",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/sonic-4-movie-toys-are-already-showing-up-in-stores",
-      "summary": "Gotta sell fast.\nSonic the Hedgehog ’s fourth live-action movie outing isn’t out until next March, but fans are already spotting themed merchandise in stores.\nAs seen in Walmart, JAKKS Pacific toy figures for the Sonic the Hedgehog 4 Movie range have appeared on shelves in North America (thanks for the heads up, My Nintendo News ). You can see Sonic, Shadow along with Amy and Metal Sonic , who join the cast in this l",
-      "published_utc": "2026-12-29T21:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7234,7 +7209,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 20:28:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 21:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"c361e6627f05d93b1d48fd7863274ea2\"",
@@ -7248,14 +7223,14 @@
       "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3569e8-ade\"",
-      "last_modified": "Wed, 30 Dec 2026 20:30:32 GMT"
+      "etag": "W/\"6b3570f0-add\"",
+      "last_modified": "Wed, 30 Dec 2026 21:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 20:28:13 GMT"
+      "last_modified": "Wed, 30 Dec 2026 21:01:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7266,5 +7241,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T20:31:26.970393+00:00"
+  "updated_utc": "2026-12-30T21:01:12.770018+00:00"
 }
