@@ -4503,14 +4503,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "zelda-producer-switch-2-untapped-potential",
-      "summary": "Zelda producer says Switch 2 has untapped potential",
-      "source": "Nintendo Life",
-      "sent_utc": "2026-12-27T06:31:11.044551+00:00",
-      "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
-      "tier": "HOT"
-    },
-    {
       "topic": "ps4-homebrew-120hz-frame-generation-discord",
       "summary": "PS4 homebrew adds 120Hz, frame generation, and Discord",
       "source": "VideoCardz",
@@ -4784,20 +4776,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "allied",
-        "assault",
-        "fans",
-        "honor",
-        "medal",
-        "of",
-        "on",
-        "remastering"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-28T06:35:49+00:00"
-    },
     {
       "tokens": [
         "144mb",
@@ -7355,7 +7333,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 06:30:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 07:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cc0a46b1392bd641eca9e4bc4b4ff0c3\"",
@@ -7369,14 +7347,14 @@
       "etag": "W/\"ddf4a3c65cfdc420f1fc8c2c396b23ef\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b34a508-abd\"",
-      "last_modified": "Wed, 30 Dec 2026 06:30:32 GMT"
+      "etag": "W/\"6b34ac10-abb\"",
+      "last_modified": "Wed, 30 Dec 2026 07:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 06:30:53 GMT"
+      "last_modified": "Wed, 30 Dec 2026 07:00:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"52a7af3d6e9a11095df40021f346f4d3\"",
@@ -7387,5 +7365,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T06:30:53.952452+00:00"
+  "updated_utc": "2026-12-30T07:01:12.750113+00:00"
 }
