@@ -1,5 +1,9 @@
 {
   "seen": {
+    "e8dfc5c14f20cc7106b4": "2026-12-30T17:20:00.620000+00:00",
+    "2fe4b865b7636286fa13": "2026-12-30T17:12:50+00:00",
+    "b7e398509e1af43bff35": "2026-12-30T17:08:56+00:00",
+    "0ed01a77ea3ccf74305f": "2026-12-30T17:07:23+00:00",
     "e98303456d1f0e5e012d": "2026-12-30T17:00:00+00:00",
     "0887d907be994faee238": "2026-12-30T16:58:57+00:00",
     "92ad2395847c192112a7": "2026-12-30T16:42:24.619000+00:00",
@@ -12,6 +16,7 @@
     "de65c92aee6e2445f545": "2026-12-30T16:00:00+00:00",
     "81e3afdb903265506b8e": "2026-12-30T16:00:00+00:00",
     "1fd6011dcc4fdbef94c1": "2026-12-30T16:00:00+00:00",
+    "cd6539bf62680cc8ea86": "2026-12-30T15:25:52+00:00",
     "085f906f7bbb6c48a2a0": "2026-12-30T15:01:40+00:00",
     "7eb01b9db271249294a9": "2026-12-30T15:00:00+00:00",
     "e77286c47b46d1569a74": "2026-12-30T14:42:06.096000+00:00",
@@ -4494,12 +4499,7 @@
     "fd20d68be2a8004c7e84": "2026-11-19T10:03:40+00:00",
     "ac1cbcd9e81faec93efe": "2026-11-19T07:36:00+00:00",
     "e73b83ac91508c6f4ee9": "2026-11-19T06:15:00+00:00",
-    "6535a58e97ecf7617118": "2026-11-18T23:03:00+00:00",
-    "6da8e1db24421c399d82": "2026-11-18T20:30:28+00:00",
-    "193e54d1c33cb6a5af69": "2026-11-18T19:15:00+00:00",
-    "b6a3a4d18ba4b2c6ca63": "2026-11-18T17:36:20+00:00",
-    "7a795f4995b4af25e92b": "2026-11-18T17:11:50+00:00",
-    "74c2f3774df4eb5dd7e8": "2026-11-18T16:58:00+00:00"
+    "6535a58e97ecf7617118": "2026-11-18T23:03:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4733,6 +4733,14 @@
       "sent_utc": "2026-12-30T14:31:47.566107+00:00",
       "url": "https://videocardz.com/newz/nvidia-sli-is-back-geforce-rtx-5090-gets-unofficial-sli-support-to-break-3dmark-records",
       "tier": "HOT"
+    },
+    {
+      "topic": "playstation-portal-android-15-q-hen-jailbreak",
+      "summary": "PlayStation Portal hacked to run Android 15 via Q-HEN",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-30T17:31:50.685467+00:00",
+      "url": "https://videocardz.com/newz/playstation-portal-gets-android-15-with-new-q-hen-jailbreak",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4744,19 +4752,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "710hz",
-        "aoc",
-        "introduces",
-        "ips",
-        "mode",
-        "monitor",
-        "triple"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-28T17:28:13+00:00"
-    },
     {
       "tokens": [
         "ai",
@@ -6385,9 +6380,116 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-30T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "15",
+        "android",
+        "hen",
+        "jailbreak",
+        "portal"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-30T15:25:52+00:00"
+    },
+    {
+      "tokens": [
+        "future",
+        "insider",
+        "of",
+        "readers",
+        "thank",
+        "to",
+        "you"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-30T17:08:56+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "daughter",
+        "ditching",
+        "him",
+        "interviewing",
+        "is",
+        "it",
+        "mark",
+        "my",
+        "not",
+        "right",
+        "rober"
+      ],
+      "source": "Bluesky: Stephen Totilo",
+      "first_seen_utc": "2026-12-30T17:20:00.620000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "playstation-portal-android-15-q-hen-jailbreak",
+      "title": "PlayStation Portal взломана: разработчик запустил на консоли Android 15",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/playstation-portal-gets-android-15-with-new-q-hen-jailbreak",
+      "summary": "Известный разработчик Andy Nguyen (TheFloW) выпустил открытый проект Q-HEN, позволяющий установить Android 15 на PlayStation Portal с прошивкой не выше 7.3.0. Прошивка сохраняет поддержку встроенного контроллера (вибрация, тачпад, подсветка), Bluetooth и аудиосистем PlayStation Link, но стирает данные и требует Linux-систему для установки.",
+      "published_utc": "2026-12-30T17:31:50.685467+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (VideoCardz, Notebookcheck)"
+    },
+    {
+      "id": "e8dfc5c14f20cc7106b4",
+      "title": "Star YouTuber Mark Rober, as my daughter was interviewing him: Is it not school time right now? Are you ditching school for this?",
+      "source": "Bluesky: Stephen Totilo",
+      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n5voiyalj22l",
+      "summary": "Star YouTuber Mark Rober, as my daughter was interviewing him: Is it not school time right now? Are you ditching school for this?\n\nMy kids: We had a half day!\n\nRober: Oh, lucky! Otherwise, I’d have to teach you something.\n\n(Then he did, in 2026's final Game File)\n\nwww.gamefile.news/p/are-you-di...\n[Link]: ‘Are you ditching school for this?’ - Mark Rober, as interviewed by my twins — I had a couple of questions for th",
+      "published_utc": "2026-12-30T17:20:00.620000+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 9,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
+    {
+      "id": "2fe4b865b7636286fa13",
+      "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+      "summary": "Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks.\nRead more",
+      "published_utc": "2026-12-30T17:12:50+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "b7e398509e1af43bff35",
+      "title": "The Future of Insider Gaming and a Thank You to Our Readers",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/inisder-gaming-thank-you/",
+      "summary": "The Future of Insider Gaming and a Thank You to Our Readers",
+      "published_utc": "2026-12-30T17:08:56+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "0ed01a77ea3ccf74305f",
+      "title": "Merge pull request #22419 from github/updates",
+      "source": "GitHub DMCA",
+      "url": "https://github.com/github/dmca/commit/2f50f9e186c4dad669bef3d6a8b251a43e45575b",
+      "summary": "Merge pull request #22419 from github/updates\nAdded 2026/12/2026-12-28-valve-2.md",
+      "published_utc": "2026-12-30T17:07:23+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "e98303456d1f0e5e012d",
       "title": "Does This Man Have the Strangest Job at an XBOX Studio?",
@@ -7064,92 +7166,11 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "67779b4c55599e7d8786",
-      "title": "GIGABYTE’s 32-inch 240Hz/480Hz Tandem WOLED monitor gets $999.99 US pricing",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gigabytes-32-inch-240hz-480hz-tandem-woled-monitor-gets-999-99-us-pricing",
-      "summary": "AORUS ELITE FO32U24G listed for January 7 release Newegg has opened preorders for GIGABYTE's AORUS ELITE FO32U24G gaming monitor at $999.99. The retailer lists January 7, 2027, as its release...\nKeep on reading: GIGABYTE’s 32-inch 240Hz/480Hz Tandem WOLED monitor gets $999.99 US pricing",
-      "published_utc": "2026-12-29T17:22:36+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "df3314e16c366cfa00fe",
-      "title": "Xbox closing out the year with another special edition controller. This time it’s marking the Lunar New Year with red and gold flecks and a",
-      "source": "Bluesky: Tom Warren",
-      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n5t62r5ppk2m",
-      "summary": "Xbox closing out the year with another special edition controller. This time it’s marking the Lunar New Year with red and gold flecks and a metallic gold D-pad www.youtube.com/watch?v=rQSt...\n[Bluesky engagement: 5 likes, 0 reposts, 1 replies]",
-      "published_utc": "2026-12-29T17:20:24.077000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 5,
-        "reposts": 0,
-        "replies": 1
-      }
-    },
-    {
-      "id": "6df3cce8a3558152bba4",
-      "title": "Introducing the Lunar New Year Special Edition Controller",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
-      "summary": "The Breaker Series started with three. Now it’s time to meet the fourth and final member of the lineup: the XBOX Wireless Controller – Lunar New Year Special Edition.\nTo celebrate Lunar New Year in red and gold, this controller pairs vibrant reds with flecks of radiant, metallic gold to heat up your game. Whether you’re chasing a new high score solo or gaming with friends and family, this one’s ready when you are.\nTh",
-      "published_utc": "2026-12-29T17:05:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "a33527971f162c3d0ab0",
-      "title": "XBOX Wireless Controller - Lunar New Year Special Edition announced www.youtube.com/watch?v=rQSt...",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5t52xxxw22g",
-      "summary": "XBOX Wireless Controller - Lunar New Year Special Edition announced www.youtube.com/watch?v=rQSt...\n[Bluesky engagement: 14 likes, 0 reposts, 1 replies]",
-      "published_utc": "2026-12-29T17:02:37.487000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 14,
-        "reposts": 0,
-        "replies": 1
-      }
-    },
-    {
-      "id": "gta-6-lucia-jason-relationship-nerf-update",
-      "title": "Rockstar тайком понерфила механику отношений Люсии и Джейсона в GTA VI",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechanic/",
-      "summary": "Согласно датамайнеру Tex2, разработчики урезали количество очков за совместные активности и сократили таймер их угасания с 6 до 3 игровых часов (15 реальных минут). Пропуск времени через сон или сюжетные миссии теперь отнимает 5 очков, а после разлуки кнопка «Check In» появляется только через 15 минут, когда 5 очков уже сгорают.",
-      "published_utc": "2026-12-29T17:02:14.707340+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: RockstarINTEL"
-    },
-    {
-      "id": "rog-xbox-ally-x-free-4x-frame-generation-amd-npu",
-      "title": "Энтузиаст выпустил бесплатный генератор кадров Ally FrameGen на базе NPU для ROG Xbox Ally X",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/rog-xbox-ally-x-gets-free-4x-frame-generation-tool-powered-by-amd-npu",
-      "summary": "Разработчик u/SDil87 запустил утилиту Ally FrameGen 0.5.0, задействовавшую NPU на 50 TOPS в чипе Ryzen AI Z2 Extreme для оценки движения без лишней нагрузки на GPU. В Death Stranding при профиле 13 Вт в 1080p с FSR 3.1 показатель вырос с 42,1 до 74,9 FPS, обогнав OptiScaler (63,3 FPS) и Lossless Scaling (58,2 FPS), а просадка базового FPS составила лишь 11–13% против 23–31% у конкурентов.",
-      "published_utc": "2026-12-29T17:02:14.707340+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
     "https://github.com/github/dmca/commits/master.atom": {
-      "etag": "\"e2fdbea57745121b34eb7ddde55a1d16\""
+      "etag": "\"920b6f95db613ced5266e3b48a06f732\""
     },
     "https://news.xbox.com/en-us/feed/": {
       "etag": "W/\"6c740f29a1c12ce11ba3b4c954dc9643\"",
@@ -7160,28 +7181,28 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 16:56:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 17:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cf39759d56015f06fe1c39bbc74a2028\"",
       "last_modified": "Wed, 30 Dec 2026 16:42:10 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"4232a12ca09d707d433b9f8bfbb5c0c5\"",
-      "last_modified": "Wed, 30 Dec 2026 16:00:00 GMT"
+      "etag": "W/\"f2083bab3089bfda3af14943a4b65371\"",
+      "last_modified": "Wed, 30 Dec 2026 17:12:13 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"d9bd9b2eed28ed04045d59d9e5e18773\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3538b0-add\"",
-      "last_modified": "Wed, 30 Dec 2026 17:00:32 GMT"
+      "etag": "W/\"6b353fb8-adf\"",
+      "last_modified": "Wed, 30 Dec 2026 17:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Wed, 30 Dec 2026 16:14:20 GMT"
+      "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 17:00:51 GMT"
+      "last_modified": "Wed, 30 Dec 2026 17:26:14 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7192,5 +7213,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T17:01:48.673209+00:00"
+  "updated_utc": "2026-12-30T17:31:51.284786+00:00"
 }
