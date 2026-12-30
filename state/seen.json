@@ -1,5 +1,8 @@
 {
   "seen": {
+    "beb7cdb77bb57921388c": "2026-12-30T03:29:34.482000+00:00",
+    "91df0fcd0a89b5b2d9fc": "2026-12-30T03:28:35+00:00",
+    "d58ee7e14d0d7575d57c": "2026-12-30T03:00:00+00:00",
     "faed45e67c0f99918bc8": "2026-12-30T02:00:00+00:00",
     "1678e008d5a577cd7c68": "2026-12-30T01:00:00+00:00",
     "a6e05dc74326a1a628c7": "2026-12-29T22:46:22+00:00",
@@ -4496,10 +4499,7 @@
     "8a69df6ee7583cbd51fe": "2026-11-12T17:00:00+00:00",
     "42ad87e963b1811f0423": "2026-11-12T16:03:50+00:00",
     "c48236ce71a92e58c6ba": "2026-11-12T14:42:10+00:00",
-    "d78273ba934e4a960931": "2026-11-12T14:36:10+00:00",
-    "9db65987c8ba3bcca4f6": "2026-11-12T13:52:41+00:00",
-    "11221fe478977f8cfdc5": "2026-11-12T11:53:40+00:00",
-    "d2b6408e82061363815c": "2026-11-12T10:17:40+00:00"
+    "d78273ba934e4a960931": "2026-11-12T14:36:10+00:00"
   },
   "recent_alerts": [
     {
@@ -6447,9 +6447,74 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-30T02:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "40th",
+        "anniversary",
+        "celebrations",
+        "fighter",
+        "soon",
+        "start",
+        "street",
+        "very"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-30T03:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "begins",
+        "stargazer",
+        "startou",
+        "test"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-30T03:28:35+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "beb7cdb77bb57921388c",
+      "title": "StarToU 'Stargazer Test' begins January 11, 2027 www.gematsu.com/2026/12/star...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5ua42dkls2u",
+      "summary": "StarToU 'Stargazer Test' begins January 11, 2027 www.gematsu.com/2026/12/star...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-30T03:29:34.482000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "91df0fcd0a89b5b2d9fc",
+      "title": "StarToU ‘Stargazer Test’ begins January 11, 2027",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/startou-stargazer-test-begins-january-11-2027",
+      "summary": "The “Stargazer Test” for story-rich 3D mobile idol management and rhythm game StarToU will begin …\nSource",
+      "published_utc": "2026-12-30T03:28:35+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "d58ee7e14d0d7575d57c",
+      "title": "Street Fighter's 40th Anniversary Celebrations Start Very Soon",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
+      "summary": "\"The 40th anniversary celebration period will be a playful one\".\n2026 has been quite a big year for Street Fighter with the release of a new live-action movie, but next year should be even bigger with the series' celebrating its 40th anniversary.\nAlthough the anniversary doesn't technically take place until the end of August, Capcom will apparently be starting celebrations as soon as the date rolls over to the new ye",
+      "published_utc": "2026-12-30T03:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "faed45e67c0f99918bc8",
       "title": "Professor Layton And The New World Of Steam Update Announced For Switch 1 & 2, Here Are The Patch Notes",
@@ -7345,11 +7410,11 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 02:58:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 03:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"7e19b25370f11426cfe660a076da39db\"",
-      "last_modified": "Tue, 29 Dec 2026 19:32:48 GMT"
+      "etag": "\"9736378552e3ef09256abec42f845a53\"",
+      "last_modified": "Wed, 30 Dec 2026 03:28:35 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"d4756c4d718fc82a8c830a8ef5581f3c\"",
@@ -7359,14 +7424,14 @@
       "etag": "W/\"ddf4a3c65cfdc420f1fc8c2c396b23ef\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3473d0-abc\"",
-      "last_modified": "Wed, 30 Dec 2026 03:00:32 GMT"
+      "etag": "W/\"6b347ad8-abd\"",
+      "last_modified": "Wed, 30 Dec 2026 03:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 02:57:36 GMT"
+      "last_modified": "Wed, 30 Dec 2026 03:30:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"52a7af3d6e9a11095df40021f346f4d3\"",
@@ -7377,5 +7442,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T03:01:08.049658+00:00"
+  "updated_utc": "2026-12-30T03:31:11.601985+00:00"
 }
