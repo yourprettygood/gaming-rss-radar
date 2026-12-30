@@ -1,5 +1,6 @@
 {
   "seen": {
+    "1678e008d5a577cd7c68": "2026-12-30T01:00:00+00:00",
     "a6e05dc74326a1a628c7": "2026-12-29T22:46:22+00:00",
     "fc98e4c2045847377422": "2026-12-29T22:41:30+00:00",
     "1f5893845b0dcb3de2c4": "2026-12-29T21:52:07.994000+00:00",
@@ -4498,8 +4499,7 @@
     "9db65987c8ba3bcca4f6": "2026-11-12T13:52:41+00:00",
     "11221fe478977f8cfdc5": "2026-11-12T11:53:40+00:00",
     "d2b6408e82061363815c": "2026-11-12T10:17:40+00:00",
-    "9524a09c9344789582aa": "2026-11-12T10:16:00+00:00",
-    "3029834c5b37a67d7711": "2026-11-12T08:34:30+00:00"
+    "9524a09c9344789582aa": "2026-11-12T10:16:00+00:00"
   },
   "recent_alerts": [
     {
@@ -6453,9 +6453,36 @@
       ],
       "source": "RockstarINTEL",
       "first_seen_utc": "2026-12-29T22:46:22+00:00"
+    },
+    {
+      "tokens": [
+        "another",
+        "leaked",
+        "lego",
+        "mart",
+        "might",
+        "mon",
+        "play",
+        "pok",
+        "rumour"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-30T01:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "1678e008d5a577cd7c68",
+      "title": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
+      "summary": "Who's that Pokémon?\nBlastoise as seen in LEGO's Venusaur, Charizard and Blastoise set\nLEGO and The Pokémon Company have already confirmed more \"Smart Play\" Pokémon sets will be arriving in 2027, and to add to this, it looks like another one might have been leaked.\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-30T01:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "a6e05dc74326a1a628c7",
       "title": "GTA VI’s Unreleased Reduce Vignetting Setting Shown in Action",
@@ -7339,7 +7366,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 00:58:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 01:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"7e19b25370f11426cfe660a076da39db\"",
@@ -7353,14 +7380,14 @@
       "etag": "W/\"ddf4a3c65cfdc420f1fc8c2c396b23ef\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3457b0-abc\"",
-      "last_modified": "Wed, 30 Dec 2026 01:00:32 GMT"
+      "etag": "W/\"6b345eb8-abd\"",
+      "last_modified": "Wed, 30 Dec 2026 01:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 00:59:12 GMT"
+      "last_modified": "Wed, 30 Dec 2026 01:29:18 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"52a7af3d6e9a11095df40021f346f4d3\"",
@@ -7371,5 +7398,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T01:01:11.145625+00:00"
+  "updated_utc": "2026-12-30T01:31:09.393245+00:00"
 }
