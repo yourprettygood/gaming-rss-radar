@@ -1,5 +1,6 @@
 {
   "seen": {
+    "5a664ac527722543981c": "2026-12-30T08:12:57+00:00",
     "df66f4cdc64403843603": "2026-12-30T07:55:23+00:00",
     "beb7cdb77bb57921388c": "2026-12-30T03:29:34.482000+00:00",
     "91df0fcd0a89b5b2d9fc": "2026-12-30T03:28:35+00:00",
@@ -4498,8 +4499,7 @@
     "a07a2f59a21bd749210b": "2026-11-13T08:58:00+00:00",
     "8bc63696e6bf65aeb163": "2026-11-13T08:12:50+00:00",
     "8a69df6ee7583cbd51fe": "2026-11-12T17:00:00+00:00",
-    "42ad87e963b1811f0423": "2026-11-12T16:03:50+00:00",
-    "c48236ce71a92e58c6ba": "2026-11-12T14:42:10+00:00"
+    "42ad87e963b1811f0423": "2026-11-12T16:03:50+00:00"
   },
   "recent_alerts": [
     {
@@ -4765,6 +4765,14 @@
       "sent_utc": "2026-12-29T18:01:20.242052+00:00",
       "url": "https://rockstarintel.com/gta-vi-had-a-ridiculous-christmas-and-heres-how-many-copies-it-sold/",
       "tier": "RED"
+    },
+    {
+      "topic": "gears-of-war-judgment-pc-port-path-tracing",
+      "summary": "Unofficial Gears of War Judgment PC port gets path tracing",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-30T08:31:51.106425+00:00",
+      "url": "https://www.dsogaming.com/pc-ports/gears-of-war-judgment-gets-new-unofficial-pc-port-with-path-tracing/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -6414,9 +6422,35 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-30T07:55:23+00:00"
+    },
+    {
+      "tokens": [
+        "gears",
+        "judgment",
+        "of",
+        "path",
+        "port",
+        "tracing",
+        "unofficial",
+        "war"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-30T08:12:57+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gears-of-war-judgment-pc-port-path-tracing",
+      "title": "Неофициальный ПК-порт Gears of War: Judgment получил поддержку трассировки путей",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/pc-ports/gears-of-war-judgment-gets-new-unofficial-pc-port-with-path-tracing/",
+      "summary": "Энтузиасты подготовили новый неофициальный ПК-порт экшена Gears of War: Judgment. В релиз внедрена поддержка технологии трассировки путей (Path Tracing). Дополнительные технические подробности и авторы проекта в предоставленном тексте источника не раскрываются.",
+      "published_utc": "2026-12-30T08:31:51.106425+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "df66f4cdc64403843603",
       "title": "Street Fighter 2: Champion Edition HD Remastered on PC",
@@ -7301,18 +7335,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "0f28a7cd86b35b1d83dc",
-      "title": "Moore Threads MTT X500 workstation GPU has 192GB, supports 16x 4K displays",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/moore-threads-mtt-x500-workstation-gpu-has-192gb-supports-16x-4k-displays",
-      "summary": "MTT X500 features twice the memory of RTX PRO 6000 Blackwell Alongside its 96GB MTT S180 gaming graphics card, Moore Threads has announced a new workstation GPU called MTT X500....\nKeep on reading: Moore Threads MTT X500 workstation GPU has 192GB, supports 16x 4K displays",
-      "published_utc": "2026-12-29T08:10:55+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7328,7 +7350,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 07:58:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 08:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cc0a46b1392bd641eca9e4bc4b4ff0c3\"",
@@ -7339,17 +7361,17 @@
       "last_modified": "Tue, 29 Dec 2026 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"97a180f5dc39fdd61746904fae4b4597\""
+      "etag": "W/\"721c898b95f03ef1240d060df44dc02f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b34ba21-abc\"",
-      "last_modified": "Wed, 30 Dec 2026 08:00:33 GMT"
+      "etag": "W/\"6b34c128-abc\"",
+      "last_modified": "Wed, 30 Dec 2026 08:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 08:00:52 GMT"
+      "last_modified": "Wed, 30 Dec 2026 08:30:56 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"52a7af3d6e9a11095df40021f346f4d3\"",
@@ -7360,5 +7382,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T08:01:23.920234+00:00"
+  "updated_utc": "2026-12-30T08:31:51.586042+00:00"
 }
