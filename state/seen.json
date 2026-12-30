@@ -7383,18 +7383,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "6fc115b454d3b6429edd",
-      "title": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
-      "summary": "Pokémon Pokopia takes out the top spot!\nAs we approach the end of 2026, Nintendo has officially revealed the most-downloaded Switch 2 games of the year in Japan.\nAt the top of the eShop charts we've got the relaxing life sim Pokémon Pokopia and it's joined by the excellent Splatoon Raiders in second, and stunning Ocarina of Time remake in third. There's also plenty of third-party representation in the top 20.\nRead th",
-      "published_utc": "2026-12-29T04:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7410,7 +7398,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 03:28:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 03:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"9736378552e3ef09256abec42f845a53\"",
@@ -7424,14 +7412,14 @@
       "etag": "W/\"ddf4a3c65cfdc420f1fc8c2c396b23ef\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b347ad8-abd\"",
-      "last_modified": "Wed, 30 Dec 2026 03:30:32 GMT"
+      "etag": "W/\"6b3481e0-aba\"",
+      "last_modified": "Wed, 30 Dec 2026 04:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 03:30:52 GMT"
+      "last_modified": "Wed, 30 Dec 2026 04:00:43 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"52a7af3d6e9a11095df40021f346f4d3\"",
@@ -7442,5 +7430,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T03:31:11.601985+00:00"
+  "updated_utc": "2026-12-30T04:01:03.735482+00:00"
 }
