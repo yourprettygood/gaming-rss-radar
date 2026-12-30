@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e160a82bc1521f87fbdb": "2026-12-30T09:00:00+00:00",
     "7ce8ed1ccf5830fb6232": "2026-12-30T08:31:41+00:00",
     "5a664ac527722543981c": "2026-12-30T08:12:57+00:00",
     "df66f4cdc64403843603": "2026-12-30T07:55:23+00:00",
@@ -4498,18 +4499,9 @@
     "8d097bb57b5b47471969": "2026-11-13T12:00:00+00:00",
     "b22c34e2effc8822bf3e": "2026-11-13T09:33:30+00:00",
     "a07a2f59a21bd749210b": "2026-11-13T08:58:00+00:00",
-    "8bc63696e6bf65aeb163": "2026-11-13T08:12:50+00:00",
-    "8a69df6ee7583cbd51fe": "2026-11-12T17:00:00+00:00"
+    "8bc63696e6bf65aeb163": "2026-11-13T08:12:50+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "ps4-homebrew-120hz-frame-generation-discord",
-      "summary": "PS4 homebrew adds 120Hz, frame generation, and Discord",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-27T09:31:06.310806+00:00",
-      "url": "https://videocardz.com/newz/playstation-4-gets-unofficial-120hz-output-4x-frame-generation-and-discord-voice-chat",
-      "tier": "HOT"
-    },
     {
       "topic": "bungie-marathon-unreal-engine-5-remake",
       "summary": "Fan is remaking Bungie's Marathon in Unreal Engine 5",
@@ -5010,16 +5002,6 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-28T14:01:01.921000+00:00"
-    },
-    {
-      "tokens": [
-        "arenas",
-        "extra",
-        "fate",
-        "record"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-28T09:05:16+00:00"
     },
     {
       "tokens": [
@@ -6437,9 +6419,46 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-30T08:31:41+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "arenas",
+        "com",
+        "extra",
+        "fate",
+        "gematsu",
+        "record",
+        "www"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-28T14:22:59.280000+00:00"
+    },
+    {
+      "tokens": [
+        "esports",
+        "in",
+        "lol",
+        "players",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-30T09:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "e160a82bc1521f87fbdb",
+      "title": "LoL Esports Players to Watch in 2027",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/lol-esports-players-to-watch-in-2027/",
+      "summary": "Here are five of the most exciting and intriguing League of LEgends players to keep your eye on in the 2027 LoL esports season",
+      "published_utc": "2026-12-30T09:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "gears-of-war-judgment-pc-port-path-tracing",
       "title": "Неофициальный ПК-порт Gears of War: Judgment получил поддержку трассировки путей",
@@ -7351,28 +7370,28 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 08:58:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 09:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cc0a46b1392bd641eca9e4bc4b4ff0c3\"",
       "last_modified": "Wed, 30 Dec 2026 05:05:01 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"d4756c4d718fc82a8c830a8ef5581f3c\"",
-      "last_modified": "Tue, 29 Dec 2026 18:00:00 GMT"
+      "etag": "W/\"d0827030001e46fa5451a7e763bae741\"",
+      "last_modified": "Wed, 30 Dec 2026 09:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"f94ab62ebd43853a1b6c6b5d2ffda73d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b34c830-abc\"",
-      "last_modified": "Wed, 30 Dec 2026 09:00:32 GMT"
+      "etag": "W/\"6b34cf39-abc\"",
+      "last_modified": "Wed, 30 Dec 2026 09:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 08:59:49 GMT"
+      "last_modified": "Wed, 30 Dec 2026 09:30:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"52a7af3d6e9a11095df40021f346f4d3\"",
@@ -7383,5 +7402,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T09:01:07.797658+00:00"
+  "updated_utc": "2026-12-30T09:31:31.157684+00:00"
 }
