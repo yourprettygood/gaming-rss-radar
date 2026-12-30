@@ -1,7 +1,10 @@
 {
   "seen": {
+    "260d76326f6b249138fc": "2026-12-30T11:09:31+00:00",
+    "09751547e4a8e0894562": "2026-12-30T11:00:00+00:00",
     "c04f0ef54f75fffa84c6": "2026-12-30T10:11:54+00:00",
     "2ffaf9366237dbb08401": "2026-12-30T09:52:21.093000+00:00",
+    "5e1386bf2e44f9b10842": "2026-12-30T09:30:17+00:00",
     "e160a82bc1521f87fbdb": "2026-12-30T09:00:00+00:00",
     "7ce8ed1ccf5830fb6232": "2026-12-30T08:31:41+00:00",
     "2cc93b6aa9b626b934de": "2026-12-30T08:22:58+00:00",
@@ -4496,10 +4499,7 @@
     "ca93a78d200b5819d134": "2026-11-16T18:37:20+00:00",
     "3da74d5db652837e174e": "2026-11-16T17:56:40+00:00",
     "5ed62df4758547709e4c": "2026-11-16T16:46:00+00:00",
-    "f2b16737df3782b96cf3": "2026-11-16T13:00:00+00:00",
-    "68a6e2e6ba13669d5b64": "2026-11-14T16:00:16+00:00",
-    "a924c951de2acc6bf962": "2026-11-13T17:02:00+00:00",
-    "96939888723174a081fb": "2026-11-13T14:43:20+00:00"
+    "f2b16737df3782b96cf3": "2026-11-16T13:00:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4776,22 +4776,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "asrock",
-        "cpus",
-        "five",
-        "intel",
-        "lake",
-        "motherboards",
-        "nova",
-        "taichi",
-        "unveils",
-        "z990"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-28T11:03:28+00:00"
-    },
     {
       "tokens": [
         "240hz",
@@ -6428,9 +6412,54 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-29T11:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "360",
+        "45",
+        "57",
+        "g9",
+        "hz",
+        "inch",
+        "mode",
+        "monitors",
+        "neo",
+        "odyssey",
+        "oled",
+        "samsung"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-30T09:30:17+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "dance",
+        "gta",
+        "how",
+        "in",
+        "lucia",
+        "pole",
+        "to",
+        "vi"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-30T11:09:31+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "260d76326f6b249138fc",
+      "title": "How To Pole Dance As Lucia In GTA VI",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/how-to-pole-dance-as-lucia-in-gta-vi/",
+      "summary": "GTA VI players have discovered Lucia will pole dance for Jason. There’s a few small steps that seemingly help trigger it and we’ll be showing you how.\nIn Grand Theft Auto VI, there are a lot of various randomly occurring relationship events. When these can popup will depend on your relationship status, time of day, whereabouts you are and more. This all certainly adds to the feeling of spontaneity.\nNow in Chapter 3, ",
+      "published_utc": "2026-12-30T11:09:31+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "c04f0ef54f75fffa84c6",
       "title": "GTA Online Event Week: New Year 2027 Weekly Update (December 30th-January 6th)",
@@ -6458,6 +6487,18 @@
         "reposts": 0,
         "replies": 0
       }
+    },
+    {
+      "id": "5e1386bf2e44f9b10842",
+      "title": "Samsung unveils 57-inch Odyssey Neo G9 with 360 Hz mode and two 45-inch OLED monitors",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/samsung-unveils-57-inch-odyssey-neo-g9-with-360-hz-mode-and-two-45-inch-oled-monitors",
+      "summary": "Samsung expands its 2027 Odyssey gaming monitor lineup ahead of CES Samsung has confirmed six Odyssey gaming monitors for its CES 2027 showcase. We already covered the company's 49-inch OLED...\nKeep on reading: Samsung unveils 57-inch Odyssey Neo G9 with 360 Hz mode and two 45-inch OLED monitors",
+      "published_utc": "2026-12-30T09:30:17+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "e160a82bc1521f87fbdb",
@@ -7320,7 +7361,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 11:00:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 11:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cc0a46b1392bd641eca9e4bc4b4ff0c3\"",
@@ -7334,23 +7375,23 @@
       "etag": "W/\"f94ab62ebd43853a1b6c6b5d2ffda73d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b34e450-abc\"",
-      "last_modified": "Wed, 30 Dec 2026 11:00:32 GMT"
+      "etag": "W/\"6b34eb59-abe\"",
+      "last_modified": "Wed, 30 Dec 2026 11:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 10:59:14 GMT"
+      "last_modified": "Wed, 30 Dec 2026 11:30:53 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"cac9ea0491f5ccc374d8289976bcf4bd\"",
-      "last_modified": "Wed, 30 Dec 2026 10:13:46 GMT"
+      "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
+      "last_modified": "Wed, 30 Dec 2026 11:09:33 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T11:01:13.038509+00:00"
+  "updated_utc": "2026-12-30T11:30:57.707597+00:00"
 }
