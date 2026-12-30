@@ -5,6 +5,7 @@
     "001a557b2ae9d17e215d": "2026-12-30T12:00:00+00:00",
     "260d76326f6b249138fc": "2026-12-30T11:09:31+00:00",
     "09751547e4a8e0894562": "2026-12-30T11:00:00+00:00",
+    "9c711aac11b439aa7fbe": "2026-12-30T10:35:41+00:00",
     "c04f0ef54f75fffa84c6": "2026-12-30T10:11:54+00:00",
     "2ffaf9366237dbb08401": "2026-12-30T09:52:21.093000+00:00",
     "5e1386bf2e44f9b10842": "2026-12-30T09:30:17+00:00",
@@ -4498,8 +4499,7 @@
     "1463148cbf20f77d4924": "2026-11-17T01:00:00+00:00",
     "eab132bd35bba38b9b72": "2026-11-16T21:47:16+00:00",
     "52eee2bb21a8e5dbec3a": "2026-11-16T21:16:00+00:00",
-    "c22a9d32e8ef8c53df03": "2026-11-16T20:05:40+00:00",
-    "ca93a78d200b5819d134": "2026-11-16T18:37:20+00:00"
+    "c22a9d32e8ef8c53df03": "2026-11-16T20:05:40+00:00"
   },
   "recent_alerts": [
     {
@@ -4768,42 +4768,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "16",
-        "32gb",
-        "begins",
-        "gbps",
-        "hbm4e",
-        "hynix",
-        "mass",
-        "memory",
-        "of",
-        "production",
-        "sk",
-        "speeds"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-28T12:32:24+00:00"
-    },
-    {
-      "tokens": [
-        "away",
-        "boxes",
-        "by",
-        "corrected",
-        "fans",
-        "own",
-        "policy",
-        "returns",
-        "tells",
-        "throw",
-        "to",
-        "uk"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-28T12:51:00+00:00"
-    },
     {
       "tokens": [
         "5",
@@ -6416,6 +6380,24 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-30T12:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "3dmark",
+        "5060",
+        "96gb",
+        "class",
+        "delivers",
+        "in",
+        "moore",
+        "mtt",
+        "performance",
+        "rtx",
+        "s180",
+        "speed"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-30T10:35:41+00:00"
     }
   ],
   "brief_pool": [
@@ -6462,6 +6444,18 @@
       "url": "https://rockstarintel.com/how-to-pole-dance-as-lucia-in-gta-vi/",
       "summary": "GTA VI players have discovered Lucia will pole dance for Jason. There’s a few small steps that seemingly help trigger it and we’ll be showing you how.\nIn Grand Theft Auto VI, there are a lot of various randomly occurring relationship events. When these can popup will depend on your relationship status, time of day, whereabouts you are and more. This all certainly adds to the feeling of spontaneity.\nNow in Chapter 3, ",
       "published_utc": "2026-12-30T11:09:31+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "9c711aac11b439aa7fbe",
+      "title": "Moore Threads MTT S180 96GB delivers RTX 5060-class performance in 3DMark Speed Way",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/moore-threads-mtt-s180-96gb-delivers-rtx-5060-class-performance-in-3dmark-speed-way",
+      "summary": "Moore Threads Lushan GPU tested in 3DMark A video published on Bilibili and shared by HXL shows the newly announced Moore Threads MTT S180 graphics card running 3DMark Speed Way....\nKeep on reading: Moore Threads MTT S180 96GB delivers RTX 5060-class performance in 3DMark Speed Way",
+      "published_utc": "2026-12-30T10:35:41+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -7284,7 +7278,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 12:28:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 13:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cc0a46b1392bd641eca9e4bc4b4ff0c3\"",
@@ -7298,14 +7292,14 @@
       "etag": "W/\"d9bd9b2eed28ed04045d59d9e5e18773\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b34f968-abd\"",
-      "last_modified": "Wed, 30 Dec 2026 12:30:32 GMT"
+      "etag": "W/\"6b350070-abc\"",
+      "last_modified": "Wed, 30 Dec 2026 13:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 12:30:23 GMT"
+      "last_modified": "Wed, 30 Dec 2026 13:01:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7316,5 +7310,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T12:31:22.112478+00:00"
+  "updated_utc": "2026-12-30T13:01:39.265583+00:00"
 }
