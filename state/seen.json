@@ -1,5 +1,6 @@
 {
   "seen": {
+    "b75fc69e4b660e47b32e": "2026-12-30T19:52:49+00:00",
     "878045efe29f75563917": "2026-12-30T19:27:52+00:00",
     "ff21574c561f2c2b981d": "2026-12-30T18:00:00+00:00",
     "e8dfc5c14f20cc7106b4": "2026-12-30T17:20:00.620000+00:00",
@@ -4498,8 +4499,7 @@
     "27c1e590fc89268a47d5": "2026-11-19T13:16:00+00:00",
     "216d14e5242de304a352": "2026-11-19T13:00:19+00:00",
     "ac70bb6ead5c946b7d91": "2026-11-19T11:53:00+00:00",
-    "86eb0a252520b1a13ef9": "2026-11-19T11:52:10+00:00",
-    "291f14f7992b2e7dd4d1": "2026-11-19T11:04:00+00:00"
+    "86eb0a252520b1a13ef9": "2026-11-19T11:52:10+00:00"
   },
   "recent_alerts": [
     {
@@ -4744,19 +4744,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "6",
-        "gta",
-        "in",
-        "places",
-        "safehouses",
-        "sleep",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-28T20:00:00+00:00"
-    },
     {
       "tokens": [
         "average",
@@ -5647,15 +5634,6 @@
     },
     {
       "tokens": [
-        "best",
-        "of",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-28T20:00:00+00:00"
-    },
-    {
-      "tokens": [
         "16gb",
         "20th",
         "5060",
@@ -6440,9 +6418,51 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-30T19:27:52+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "absolute",
+        "best",
+        "galactic",
+        "is",
+        "of",
+        "one",
+        "racer",
+        "racing",
+        "star",
+        "wars",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-29T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "conduit",
+        "ported",
+        "ray",
+        "to",
+        "tracing",
+        "wii"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-30T19:52:49+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "b75fc69e4b660e47b32e",
+      "title": "Nintendo Wii’s The Conduit Ported to PC With Ray Tracing",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/pc-ports/nintendo-wiis-the-conduit-ported-to-pc-with-ray-tracing/",
+      "summary": "The Conduit is an FPS that reportedly pushed the Nintendo Wii to its limits. Now, PC gamers can experience it thanks to a newly released unofficial PC port. What’s more, the PC port also comes with Ray Tracing support. The PC port adds full keyboard and mouse support. You can aim with the mouse, move … Continue reading Nintendo Wii’s The Conduit Ported to PC With Ray Tracing →",
+      "published_utc": "2026-12-30T19:52:49+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "amd-rdna-5-alphatrion2-gpus-testing",
       "title": "Слух: AMD тестирует архитектуру RDNA 5 в версиях на 44, 48 и 64 CU",
@@ -7167,28 +7187,28 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 19:28:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 20:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"cf39759d56015f06fe1c39bbc74a2028\"",
-      "last_modified": "Wed, 30 Dec 2026 16:42:10 GMT"
+      "etag": "\"c361e6627f05d93b1d48fd7863274ea2\"",
+      "last_modified": "Wed, 30 Dec 2026 19:37:44 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"a25b96a2b1bb1dcc5742ea7be8579f88\"",
       "last_modified": "Wed, 30 Dec 2026 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"0d6c40bfdd4594d633dc015f90fac974\""
+      "etag": "W/\"64183f12bdd666232e62d2ba399122e9\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b355bd9-ae0\"",
-      "last_modified": "Wed, 30 Dec 2026 19:30:33 GMT"
+      "etag": "W/\"6b3562e1-add\"",
+      "last_modified": "Wed, 30 Dec 2026 20:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 19:30:55 GMT"
+      "last_modified": "Wed, 30 Dec 2026 20:00:42 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7199,5 +7219,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T19:31:10.208430+00:00"
+  "updated_utc": "2026-12-30T20:01:49.102734+00:00"
 }
