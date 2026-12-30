@@ -1,11 +1,14 @@
 {
   "seen": {
+    "085f906f7bbb6c48a2a0": "2026-12-30T15:01:40+00:00",
+    "7eb01b9db271249294a9": "2026-12-30T15:00:00+00:00",
     "e77286c47b46d1569a74": "2026-12-30T14:42:06.096000+00:00",
     "5b655ecb47d70cb06923": "2026-12-30T14:41:55+00:00",
     "443bc02a1e008ca5244b": "2026-12-30T14:00:03+00:00",
     "5407687ee395d7987ec2": "2026-12-30T14:00:00+00:00",
     "3aba23e0f4a3284d2bbc": "2026-12-30T13:57:13.435000+00:00",
     "d016310264c3e2a08e8c": "2026-12-30T13:47:38.536000+00:00",
+    "c60e1d133aba2a7df326": "2026-12-30T13:05:15+00:00",
     "ed01904cb24914aaa100": "2026-12-30T13:00:00+00:00",
     "90f4b704f646b38593c3": "2026-12-30T13:00:00+00:00",
     "e29c7f1c97d6a2681340": "2026-12-30T12:30:00+00:00",
@@ -4496,10 +4499,7 @@
     "d61ad1d8558beed8c0d1": "2026-11-18T05:28:00+00:00",
     "767b11037d01cb339854": "2026-11-17T22:24:00+00:00",
     "394d2f6cef2b20e67fac": "2026-11-17T21:20:51+00:00",
-    "e121c1a3e1fb0cbd517c": "2026-11-17T17:33:10+00:00",
-    "b4dd123efa39d2961055": "2026-11-17T17:00:09+00:00",
-    "fd3d530e060b4431dae6": "2026-11-17T16:27:00+00:00",
-    "2302536a40aa2eef9288": "2026-11-17T16:17:40+00:00"
+    "e121c1a3e1fb0cbd517c": "2026-11-17T17:33:10+00:00"
   },
   "recent_alerts": [
     {
@@ -4760,24 +4760,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "322urx",
-        "anti",
-        "brightness",
-        "controls",
-        "expanded",
-        "firmware",
-        "flicker",
-        "mpg",
-        "msi",
-        "oled",
-        "qd",
-        "unofficial"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-28T15:22:07+00:00"
-    },
     {
       "tokens": [
         "channeling",
@@ -6316,9 +6298,53 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-30T14:41:55+00:00"
+    },
+    {
+      "tokens": [
+        "3d",
+        "andreas",
+        "city",
+        "gta",
+        "iii",
+        "modders",
+        "on",
+        "printer",
+        "running",
+        "san",
+        "vice"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-30T13:05:15+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "list",
+        "most",
+        "mostly",
+        "of",
+        "old",
+        "ones",
+        "played",
+        "valve"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-30T15:01:40+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "085f906f7bbb6c48a2a0",
+      "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+      "summary": "Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games.\nRead more",
+      "published_utc": "2026-12-30T15:01:40+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "e77286c47b46d1569a74",
       "title": "Zenless Zone Zero version 3.5 update 'In Our Times' launches January 13, 2027 www.gematsu.com/2026/12/zenl...",
@@ -6396,6 +6422,18 @@
       "published_utc": "2026-12-30T13:31:57.774935+00:00",
       "tier": "HOT",
       "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "c60e1d133aba2a7df326",
+      "title": "Modders get GTA San Andreas, Vice City and GTA III running on a 3D printer",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/modders-get-gta-san-andreas-vice-city-and-gta-iii-running-on-a-3d-printer",
+      "summary": "This 3D printer can now run the classic GTA trilogy Last week, we covered a project by Damian Borkowski and Paweł Jarczak, who managed to get DOOM 3 running at...\nKeep on reading: Modders get GTA San Andreas, Vice City and GTA III running on a 3D printer",
+      "published_utc": "2026-12-30T13:05:15+00:00",
+      "tier": "T1",
+      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -7047,58 +7085,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "988174767413605c5129",
-      "title": "Anticipated Warhammer RPG Dark Heresy Retreats from January Release Date",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/anticipated-warhammer-rpg-dark-heresy-retreats-from-january-release-date",
-      "summary": "By the Emperor's will.\nWarhammer 40,000: Dark Heresy has been hit with a delay.\nThe RPG, developed by the genre specialists at OwlCat Games, was previously set to release on the 28th January, but it's now been pushed back by about a month.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-29T15:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "85789a8c49fb453d52e0",
-      "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-      "summary": "An actor who worked on GTA 6 is suing Rockstar Games , claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor.\nRead more",
-      "published_utc": "2026-12-29T15:14:20+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "f75fa3e5bb8cf6b72b23",
-      "title": "Warhammer 40,000: Dark Heresy delayed to February 25, 2027 www.gematsu.com/2026/12/warh...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5swtqqxck2q",
-      "summary": "Warhammer 40,000: Dark Heresy delayed to February 25, 2027 www.gematsu.com/2026/12/warh...\n[Bluesky engagement: 4 likes, 1 reposts, 0 replies]",
-      "published_utc": "2026-12-29T15:11:12.581000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 4,
-        "reposts": 1,
-        "replies": 0
-      }
-    },
-    {
-      "id": "b3e02a6378e9593d155c",
-      "title": "A Real-World Transit Agency Appears in GTA VI",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/a-real-world-transit-agency-appears-in-gta-vi/",
-      "summary": "Rockstar Games is known for including plenty of real-world references in its games. However, one detail in GTA VI appears to have brought an actual public transportation agency into the conversation.\nAs spotted by dataminer Tex2 on X , the Whiffler Bus in GTA VI features a real decal from TriMet, the public transportation agency serving the Portland metropolitan area in Oregon.\nThe discovery was made in the game’s bu",
-      "published_utc": "2026-12-29T15:08:59+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7114,7 +7100,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 14:58:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 15:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"bdbcfcf7d027184972d2dcb7ea76ecc6\"",
@@ -7128,14 +7114,14 @@
       "etag": "W/\"d9bd9b2eed28ed04045d59d9e5e18773\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b351c90-aee\"",
-      "last_modified": "Wed, 30 Dec 2026 15:00:32 GMT"
+      "etag": "W/\"6b352398-af0\"",
+      "last_modified": "Wed, 30 Dec 2026 15:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
+      "last_modified": "Wed, 30 Dec 2026 15:01:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 14:57:44 GMT"
+      "last_modified": "Wed, 30 Dec 2026 15:30:38 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7146,5 +7132,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T15:01:46.104967+00:00"
+  "updated_utc": "2026-12-30T15:31:31.577011+00:00"
 }
