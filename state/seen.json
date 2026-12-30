@@ -1,8 +1,10 @@
 {
   "seen": {
+    "c04f0ef54f75fffa84c6": "2026-12-30T10:11:54+00:00",
     "2ffaf9366237dbb08401": "2026-12-30T09:52:21.093000+00:00",
     "e160a82bc1521f87fbdb": "2026-12-30T09:00:00+00:00",
     "7ce8ed1ccf5830fb6232": "2026-12-30T08:31:41+00:00",
+    "2cc93b6aa9b626b934de": "2026-12-30T08:22:58+00:00",
     "5a664ac527722543981c": "2026-12-30T08:12:57+00:00",
     "df66f4cdc64403843603": "2026-12-30T07:55:23+00:00",
     "8195068857d93af0dcfd": "2026-12-30T07:52:10+00:00",
@@ -4497,9 +4499,7 @@
     "f2b16737df3782b96cf3": "2026-11-16T13:00:00+00:00",
     "68a6e2e6ba13669d5b64": "2026-11-14T16:00:16+00:00",
     "a924c951de2acc6bf962": "2026-11-13T17:02:00+00:00",
-    "96939888723174a081fb": "2026-11-13T14:43:20+00:00",
-    "8d097bb57b5b47471969": "2026-11-13T12:00:00+00:00",
-    "b22c34e2effc8822bf3e": "2026-11-13T09:33:30+00:00"
+    "96939888723174a081fb": "2026-11-13T14:43:20+00:00"
   },
   "recent_alerts": [
     {
@@ -6427,9 +6427,54 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-30T07:52:10+00:00"
+    },
+    {
+      "tokens": [
+        "000",
+        "1",
+        "4990x",
+        "9",
+        "barrier",
+        "bfc",
+        "breaks",
+        "core",
+        "cpu",
+        "in",
+        "intel",
+        "leaked"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-30T08:22:58+00:00"
+    },
+    {
+      "tokens": [
+        "30th",
+        "6th",
+        "event",
+        "gta",
+        "online",
+        "update",
+        "week",
+        "weekly",
+        "year"
+      ],
+      "source": "RockstarINTEL",
+      "first_seen_utc": "2026-12-30T10:11:54+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "c04f0ef54f75fffa84c6",
+      "title": "GTA Online Event Week: New Year 2027 Weekly Update (December 30th-January 6th)",
+      "source": "RockstarINTEL",
+      "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
+      "summary": "A new GTA Online Weekly Update has gone live and it’s a New Year! Seasonal-themed content spreads across Los Santos and Blain County! Rockstar have rotated some content but there is a bunch of stuff the same from the previous week. Check out everything happening in this GTA Online during this Event Week which will run from December 30th through January 6th 2027.\nSeasonal Changes And Modes\nSnow has been removed one we",
+      "published_utc": "2026-12-30T10:11:54+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "2ffaf9366237dbb08401",
       "title": "🚨 EXCLUSIVE 🚨",
@@ -6477,6 +6522,18 @@
       "url": "https://www.dsogaming.com/mods/ray-tracing-mod-released-for-final-fantasy-7-remake/",
       "summary": "While we are all waiting for the Path Tracing Mod for Final Fantasy 7 Rebirth, a new Ray Tracing Mod has just come out for FF7 Remake. This mod brings proper real-time Ray Tracing to the first FF7 remake. So, this is the best time to replay it, as we’ll get the third and final … Continue reading Ray Tracing Mod Released for Final Fantasy 7 Remake →",
       "published_utc": "2026-12-30T08:31:41+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "2cc93b6aa9b626b934de",
+      "title": "Intel Core Ultra 9 4990X BFC breaks 1,000-point single-thread barrier in leaked CPU-Z test",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/intel-core-ultra-9-4990x-bfc-breaks-1000-point-single-thread-barrier-in-leaked-cpu-z-test",
+      "summary": "Intel Core Ultra 9 4990X BFC scores 2.6x higher than Ryzen 9 9950X3D in CPU-Z multi-thread test A leaked CPU-Z screenshot shows the upcoming Intel Core Ultra 9 4990X BFC...\nKeep on reading: Intel Core Ultra 9 4990X BFC breaks 1,000-point single-thread barrier in leaked CPU-Z test",
+      "published_utc": "2026-12-30T08:22:58+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -7293,79 +7350,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Forbes, The Times of India, Gadget Review)"
-    },
-    {
-      "id": "ae42188965c8c8b07cfc",
-      "title": "LG to launch world’s lightest 17-inch RTX 5060 laptop",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/lg-to-launch-worlds-lightest-17-inch-rtx-5060-laptop",
-      "summary": "LG gram Pro 17 weighs just 1,570 grams LG has announced its expanded 2027 gram Pro laptop series ahead of CES 2027. The company claims its new gram Pro 17...\nKeep on reading: LG to launch world’s lightest 17-inch RTX 5060 laptop",
-      "published_utc": "2026-12-29T10:31:32+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "739993cdd216ebcdab82",
-      "title": "Feature: 60+ PS5 Games to Buy in PS Store's Massive January Sale (North America/Europe)",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/60plus-ps5-games-to-buy-in-ps-stores-massive-january-sale-north-americaeurope",
-      "summary": "Prepare those wallets.\nThe January sale on PS Store is now live, and as you'd expect, it's a big one.\nRunning now through to 9th January 2027, thousands of PS5 and PS4 games are going cheap over the holiday period, and it's a lot to look through.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-29T10:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "78afbdf29c1e52aac713",
-      "title": "20 Minutes of Gameplay From Final Fantasy 7: Rebirth Multiplayer Mod",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/videotrailer-news/20-minutes-of-gameplay-from-final-fantasy-7-rebirth-multiplayer-mod/",
-      "summary": "Modder ‘Claymore’ has been working on a multiplayer mod for Final Fantasy 7: Rebirth and has shared a video showcasing 20 minutes of gameplay from it. So, if you are a big FF fan, you should definitely check it out. Going into more detail, this mod lets you play Final Fantasy VII: Rebirth with friends. … Continue reading 20 Minutes of Gameplay From Final Fantasy 7: Rebirth Multiplayer Mod →",
-      "published_utc": "2026-12-29T10:18:53+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "72bad2d1d826bd7d94f6",
-      "title": "Nexus Mods Is Getting Ready for GTA VI With a New Dedicated Hub",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/nexus-mods-is-getting-ready-for-gta-vi-with-a-new-dedicated-hub/",
-      "summary": "Nexus Mods is already preparing for the arrival of Grand Theft Auto VI on PC. The popular modding platform has launched a dedicated page for Rockstar’s upcoming game, giving players a place to follow updates and prepare for its future modding community.\nThe new GTA VI hub currently displays a “Coming soon” message. Players can also sign up for email updates to hear when Rockstar announces the PC version and when the ",
-      "published_utc": "2026-12-29T10:03:51+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "988e48f95907536dabb1",
-      "title": "Max Payne RTX Remix Path Tracing Mod Version 0.6 Released",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/max-payne-rtx-remix-path-tracing-mod-version-0-6-released/",
-      "summary": "Max Payne fans, here is something for you today. Modder ‘Neo_minigan’ has just released Version 0.6 of his RTX Remix Path Tracing Mod for the first Max Payne. So, if you own a high-end GPU and want to experience Max Payne with Path Tracing, you should definitely try it. Version 0.6 adds support for Chapter … Continue reading Max Payne RTX Remix Path Tracing Mod Version 0.6 Released →",
-      "published_utc": "2026-12-29T10:01:25+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "killzone-3-unofficial-pc-port",
-      "title": "Killzone 3 на ПК? Пока только слухи",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/pc-ports/ps3-exclusive-killzone-3-gets-unofficial-pc-port/",
-      "summary": "В сети появились сообщения о неофициальном порте Killzone 3 для ПК. Однако, в отличие от Killzone 2, получившей подтвержденный нативный порт в конце 2026 года, независимых доказательств существования версии Killzone 3 на данный момент нет.",
-      "published_utc": "2026-12-29T10:01:19.557484+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: DSOGaming"
     }
   ],
   "feed_cache": {
@@ -7381,7 +7365,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 09:58:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 10:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cc0a46b1392bd641eca9e4bc4b4ff0c3\"",
@@ -7395,23 +7379,23 @@
       "etag": "W/\"f94ab62ebd43853a1b6c6b5d2ffda73d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b34d640-abc\"",
-      "last_modified": "Wed, 30 Dec 2026 10:00:32 GMT"
+      "etag": "W/\"6b34dd48-abd\"",
+      "last_modified": "Wed, 30 Dec 2026 10:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 10:01:10 GMT"
+      "last_modified": "Wed, 30 Dec 2026 10:27:47 GMT"
     },
     "https://rockstarintel.com/feed/": {
-      "etag": "\"52a7af3d6e9a11095df40021f346f4d3\"",
-      "last_modified": "Tue, 29 Dec 2026 22:46:25 GMT"
+      "etag": "\"cac9ea0491f5ccc374d8289976bcf4bd\"",
+      "last_modified": "Wed, 30 Dec 2026 10:13:46 GMT"
     },
     "https://www.gamesindustry.biz/feed/news": {
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T10:01:17.922047+00:00"
+  "updated_utc": "2026-12-30T10:31:38.254982+00:00"
 }
