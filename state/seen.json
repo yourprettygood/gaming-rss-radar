@@ -1,7 +1,10 @@
 {
   "seen": {
+    "684cc9f1a3ab72eb62a6": "2026-12-30T20:04:30+00:00",
+    "a505e7262dcc1a48d401": "2026-12-30T20:00:00+00:00",
     "b75fc69e4b660e47b32e": "2026-12-30T19:52:49+00:00",
     "878045efe29f75563917": "2026-12-30T19:27:52+00:00",
+    "58dab45fef11d4b04737": "2026-12-30T18:10:39+00:00",
     "ff21574c561f2c2b981d": "2026-12-30T18:00:00+00:00",
     "e8dfc5c14f20cc7106b4": "2026-12-30T17:20:00.620000+00:00",
     "fecfa868707d71e1fe53": "2026-12-30T17:15:36+00:00",
@@ -4496,10 +4499,7 @@
     "58b3e287c2dc74dec4c0": "2026-11-19T14:00:39+00:00",
     "4584a68396b080ad3b59": "2026-11-19T14:00:00+00:00",
     "11be9d9fba8348019ac4": "2026-11-19T13:59:56+00:00",
-    "27c1e590fc89268a47d5": "2026-11-19T13:16:00+00:00",
-    "216d14e5242de304a352": "2026-11-19T13:00:19+00:00",
-    "ac70bb6ead5c946b7d91": "2026-11-19T11:53:00+00:00",
-    "86eb0a252520b1a13ef9": "2026-11-19T11:52:10+00:00"
+    "27c1e590fc89268a47d5": "2026-11-19T13:16:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4732,6 +4732,14 @@
       "source": "VideoCardz",
       "sent_utc": "2026-12-30T19:31:09.730558+00:00",
       "url": "https://videocardz.com/newz/amd-reportedly-testing-rdna-5-alphatrion2-gpus-with-44-48-and-64-compute-units",
+      "tier": "HOT"
+    },
+    {
+      "topic": "gta-1997-fan-made-3d-remake",
+      "summary": "Modder creates 3D third-person remake of 1997 GTA",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-30T20:31:26.510731+00:00",
+      "url": "https://videocardz.com/newz/original-grand-theft-auto-from-1997-gets-a-fan-made-3d-remake",
       "tier": "HOT"
     }
   ],
@@ -6448,9 +6456,64 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-30T19:52:49+00:00"
+    },
+    {
+      "tokens": [
+        "1997",
+        "3d",
+        "auto",
+        "fan",
+        "grand",
+        "made",
+        "original",
+        "theft"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-30T18:10:39+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "an",
+        "camera",
+        "classic",
+        "demo",
+        "evil",
+        "mod",
+        "person",
+        "resident",
+        "shoulder",
+        "third"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-30T20:04:30+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-1997-fan-made-3d-remake",
+      "title": "Оригинальную GTA 1997 года перенесли на полноценный 3D-движок",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/original-grand-theft-auto-from-1997-gets-a-fan-made-3d-remake",
+      "summary": "Моддер Indah Solagracia Arie Tiranda реверс-инжинирил исходный код первой Grand Theft Auto 1997 года, добавив вид от третьего лица, модели машин из GTA III и Vice City, деформацию транспорта при столкновениях и персонажей из San Andreas. Публичной даты релиза проекта пока нет.",
+      "published_utc": "2026-12-30T20:31:26.510731+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "684cc9f1a3ab72eb62a6",
+      "title": "Classic Resident Evil 3 Gets an Over-the-Shoulder Third-Person Camera Demo Mod",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/classic-resident-evil-3-gets-an-over-the-shoulder-third-person-camera-demo-mod/",
+      "summary": "Now here is something cool. Modder ‘Aemaeth Tactics’ has released a demo of his third-person camera mod for the classic Resident Evil 3. This mod allows you to experience the early parts of the game with an over-the-shoulder camera. The demo lets you play from the burning streets up to the first Nemesis encounter in … Continue reading Classic Resident Evil 3 Gets an Over-the-Shoulder Third-Person Camera Demo Mod →",
+      "published_utc": "2026-12-30T20:04:30+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "b75fc69e4b660e47b32e",
       "title": "Nintendo Wii’s The Conduit Ported to PC With Ray Tracing",
@@ -7156,22 +7219,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "a5b880ae9be5c9e71274",
-      "title": "the World Darts Championship this year is crazy. So many seeds have fallen. Who knows who will be in the final 🤯",
-      "source": "Bluesky: Tom Warren",
-      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n5tihces2s2s",
-      "summary": "the World Darts Championship this year is crazy. So many seeds have fallen. Who knows who will be in the final 🤯\n[Bluesky engagement: 3 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-29T20:26:22.199000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 3,
-        "reposts": 0,
-        "replies": 0
-      }
     }
   ],
   "feed_cache": {
@@ -7187,7 +7234,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 20:00:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 20:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"c361e6627f05d93b1d48fd7863274ea2\"",
@@ -7198,17 +7245,17 @@
       "last_modified": "Wed, 30 Dec 2026 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"64183f12bdd666232e62d2ba399122e9\""
+      "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3562e1-add\"",
-      "last_modified": "Wed, 30 Dec 2026 20:00:33 GMT"
+      "etag": "W/\"6b3569e8-ade\"",
+      "last_modified": "Wed, 30 Dec 2026 20:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 20:00:42 GMT"
+      "last_modified": "Wed, 30 Dec 2026 20:28:13 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7219,5 +7266,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T20:01:49.102734+00:00"
+  "updated_utc": "2026-12-30T20:31:26.970393+00:00"
 }
