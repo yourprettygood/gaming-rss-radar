@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4b57cad8e7653972456c": "2026-12-30T20:40:58+00:00",
     "684cc9f1a3ab72eb62a6": "2026-12-30T20:04:30+00:00",
     "a505e7262dcc1a48d401": "2026-12-30T20:00:00+00:00",
     "b75fc69e4b660e47b32e": "2026-12-30T19:52:49+00:00",
@@ -4498,8 +4499,7 @@
     "544494f2d11941b0855b": "2026-11-19T15:15:00+00:00",
     "60c86adfdd284eadc892": "2026-11-19T15:04:32+00:00",
     "022dcd160bec53069bca": "2026-11-19T14:55:30+00:00",
-    "58b3e287c2dc74dec4c0": "2026-11-19T14:00:39+00:00",
-    "4584a68396b080ad3b59": "2026-11-19T14:00:00+00:00"
+    "58b3e287c2dc74dec4c0": "2026-11-19T14:00:39+00:00"
   },
   "recent_alerts": [
     {
@@ -6507,9 +6507,39 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-30T19:30:59+00:00"
+    },
+    {
+      "tokens": [
+        "16",
+        "2",
+        "4950h",
+        "5",
+        "9",
+        "boost",
+        "core",
+        "cores",
+        "ghz",
+        "intel",
+        "lake",
+        "nova"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-30T20:40:58+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "4b57cad8e7653972456c",
+      "title": "Intel Core Ultra 9 4950H “Nova Lake-H” with 16 cores and 5.2 GHz boost surfaces",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/intel-core-ultra-9-4950h-nova-lake-h-with-16-cores-and-5-2-ghz-boost-surfaces",
+      "summary": "Intel Core Ultra 9 4950H tested in Dell's next-gen Pro Precision laptop Intel's upcoming Core Ultra 4000 mobile series has reportedly appeared in Geekbench. The processor is listed as the...\nKeep on reading: Intel Core Ultra 9 4950H “Nova Lake-H” with 16 cores and 5.2 GHz boost surfaces",
+      "published_utc": "2026-12-30T20:40:58+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "gta-1997-fan-made-3d-remake",
       "title": "Оригинальную GTA 1997 года перенесли на полноценный 3D-движок",
@@ -7211,30 +7241,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "a6e05dc74326a1a628c7",
-      "title": "GTA VI’s Unreleased Reduce Vignetting Setting Shown in Action",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/gta-vis-unreleased-reduce-vignetting-setting-shown-in-action/",
-      "summary": "Rockstar Games’ unreleased “Reduce Vignetting” setting for GTA VI has now been shown in action. New footage shared online gives us a better look at how the option changes the game’s visuals.\nGTA community member Nima shared a video on X showing a working version of the graphics setting. When enabled, it completely removes the vignette effect while walking and significantly reduces it when driving at high speeds.\nThe ",
-      "published_utc": "2026-12-29T22:46:22+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "fc98e4c2045847377422",
-      "title": "Rockstar Response Revealed In Boobie Ike Lawsuit",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/rockstar-response-revealed-in-boobie-ike-lawsuit/",
-      "summary": "New details have emerged in the lawsuit filed by actor George Anthony Richardson against Rockstar Games and Take-Two Interactive over the character Boobie Ike in Grand Theft Auto VI.\nAccording to the New York Post , Richardson signed two contracts with Take 2 Productions in June 2022 and February 2023. Both listed him as a “Principal” performer.\nRichardson claims his work involved more than voice recordings. He says ",
-      "published_utc": "2026-12-29T22:41:30+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7250,7 +7256,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 22:28:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 23:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"c361e6627f05d93b1d48fd7863274ea2\"",
@@ -7264,14 +7270,14 @@
       "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b357f01-ade\"",
-      "last_modified": "Wed, 30 Dec 2026 22:00:33 GMT"
+      "etag": "W/\"6b358d11-ade\"",
+      "last_modified": "Wed, 30 Dec 2026 23:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 22:28:03 GMT"
+      "last_modified": "Wed, 30 Dec 2026 23:01:02 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7282,5 +7288,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-30T22:31:14.771504+00:00"
+  "updated_utc": "2026-12-30T23:01:12.489888+00:00"
 }
