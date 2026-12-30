@@ -7306,18 +7306,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "06f14c1f92452a5fb0ae",
-      "title": "China’s Moore Threads announces MTT S180 gaming GPU with 96GB of VRAM",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/chinas-moore-threads-announces-mtt-s180-gaming-gpu-with-96gb-of-vram",
-      "summary": "Moore Threads returns to high-end gaming with Lushan GPU Moore Threads has officially unveiled its MTT S180 graphics card at the MUSA Developer Conference 2026 in Beijing. The new graphics...\nKeep on reading: China’s Moore Threads announces MTT S180 gaming GPU with 96GB of VRAM",
-      "published_utc": "2026-12-29T07:28:31+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7333,7 +7321,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 07:00:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 07:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cc0a46b1392bd641eca9e4bc4b4ff0c3\"",
@@ -7347,14 +7335,14 @@
       "etag": "W/\"ddf4a3c65cfdc420f1fc8c2c396b23ef\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b34ac10-abb\"",
-      "last_modified": "Wed, 30 Dec 2026 07:00:32 GMT"
+      "etag": "W/\"6b34b318-abc\"",
+      "last_modified": "Wed, 30 Dec 2026 07:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 07:00:51 GMT"
+      "last_modified": "Wed, 30 Dec 2026 07:30:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"52a7af3d6e9a11095df40021f346f4d3\"",
@@ -7365,5 +7353,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T07:01:12.750113+00:00"
+  "updated_utc": "2026-12-30T07:30:53.617601+00:00"
 }
