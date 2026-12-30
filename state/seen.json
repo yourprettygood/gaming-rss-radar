@@ -6472,6 +6472,20 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-30T03:28:35+00:00"
+    },
+    {
+      "tokens": [
+        "digimon",
+        "eternal",
+        "hero",
+        "legacy",
+        "released",
+        "stranger",
+        "time",
+        "tory"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-30T05:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -7386,11 +7400,11 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 04:58:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 05:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"9736378552e3ef09256abec42f845a53\"",
-      "last_modified": "Wed, 30 Dec 2026 03:28:35 GMT"
+      "etag": "\"cc0a46b1392bd641eca9e4bc4b4ff0c3\"",
+      "last_modified": "Wed, 30 Dec 2026 05:05:01 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"d4756c4d718fc82a8c830a8ef5581f3c\"",
@@ -7400,14 +7414,14 @@
       "etag": "W/\"ddf4a3c65cfdc420f1fc8c2c396b23ef\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b348ff0-abc\"",
-      "last_modified": "Wed, 30 Dec 2026 05:00:32 GMT"
+      "etag": "W/\"6b3496f8-abd\"",
+      "last_modified": "Wed, 30 Dec 2026 05:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 05:00:49 GMT"
+      "last_modified": "Wed, 30 Dec 2026 05:29:40 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"52a7af3d6e9a11095df40021f346f4d3\"",
@@ -7418,5 +7432,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T05:01:04.687381+00:00"
+  "updated_utc": "2026-12-30T05:30:59.075928+00:00"
 }
