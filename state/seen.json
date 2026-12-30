@@ -1,5 +1,7 @@
 {
   "seen": {
+    "e77286c47b46d1569a74": "2026-12-30T14:42:06.096000+00:00",
+    "5b655ecb47d70cb06923": "2026-12-30T14:41:55+00:00",
     "443bc02a1e008ca5244b": "2026-12-30T14:00:03+00:00",
     "5407687ee395d7987ec2": "2026-12-30T14:00:00+00:00",
     "3aba23e0f4a3284d2bbc": "2026-12-30T13:57:13.435000+00:00",
@@ -4497,9 +4499,7 @@
     "e121c1a3e1fb0cbd517c": "2026-11-17T17:33:10+00:00",
     "b4dd123efa39d2961055": "2026-11-17T17:00:09+00:00",
     "fd3d530e060b4431dae6": "2026-11-17T16:27:00+00:00",
-    "2302536a40aa2eef9288": "2026-11-17T16:17:40+00:00",
-    "d1f2bf06b62f4ede82b8": "2026-11-17T16:00:57+00:00",
-    "f344d5f065b406ee400d": "2026-11-17T15:07:20+00:00"
+    "2302536a40aa2eef9288": "2026-11-17T16:17:40+00:00"
   },
   "recent_alerts": [
     {
@@ -4760,66 +4760,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "1296",
-        "28",
-        "answers",
-        "connections",
-        "hints",
-        "monday",
-        "nyt",
-        "today"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-28T14:34:59+00:00"
-    },
-    {
-      "tokens": [
-        "40",
-        "cores",
-        "cuda",
-        "disabled",
-        "geforce",
-        "gpus",
-        "modders",
-        "nvidia",
-        "on",
-        "rtx",
-        "successfully",
-        "unlock"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-28T14:46:50+00:00"
-    },
-    {
-      "tokens": [
-        "bad",
-        "df",
-        "direct",
-        "good",
-        "looking",
-        "of",
-        "to",
-        "year"
-      ],
-      "source": "YouTube: Digital Foundry",
-      "first_seen_utc": "2026-12-28T14:57:46+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "2",
-        "best",
-        "feature",
-        "gems",
-        "hidden",
-        "of",
-        "underrated"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-28T15:00:00+00:00"
-    },
     {
       "tokens": [
         "322urx",
@@ -6360,9 +6300,53 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-30T12:16:57+00:00"
+    },
+    {
+      "tokens": [
+        "13",
+        "3",
+        "5",
+        "in",
+        "times",
+        "update",
+        "version",
+        "zenless",
+        "zero",
+        "zone"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-30T14:41:55+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "e77286c47b46d1569a74",
+      "title": "Zenless Zone Zero version 3.5 update 'In Our Times' launches January 13, 2027 www.gematsu.com/2026/12/zenl...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5vfomnuzs2c",
+      "summary": "Zenless Zone Zero version 3.5 update 'In Our Times' launches January 13, 2027 www.gematsu.com/2026/12/zenl...\n[Bluesky engagement: 8 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-30T14:42:06.096000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 8,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
+    {
+      "id": "5b655ecb47d70cb06923",
+      "title": "Zenless Zone Zero version 3.5 update ‘In Our Times’ launches January 13, 2027",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/zenless-zone-zero-version-3-5-update-in-our-times-launches-january-13-2027",
+      "summary": "The version 3.5 update for Zenless Zone Zero, dubbed “In Our Times,” will launch on …\nSource",
+      "published_utc": "2026-12-30T14:41:55+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "nvidia-rtx-5090-unofficial-sli-mod-3dmark",
       "title": "Оверклокеры неофициально включили SLI на двух RTX 5090 и ворвались в топ 3DMark",
@@ -7115,35 +7099,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "2e69821a34849d49db40",
-      "title": "DragonSword: Awakening sales top 500,000 www.gematsu.com/2026/12/drag...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5sw4yuyjs2z",
-      "summary": "DragonSword: Awakening sales top 500,000 www.gematsu.com/2026/12/drag...\n[Bluesky engagement: 1 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-29T14:58:29.354000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 1,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "gta-6-cut-radio-songs-list-leak",
-      "title": "Утечка из файлов GTA 6: датамайнеры нашли сотни вырезанных песен с радио",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/cut-gta-vi-radio-songs-list-revealed/",
-      "summary": "Датамайнер MGgames100 обнаружил в файлах утекшего билда Xbox (из GPU-сниппета июля 2026 года) огромный список вырезанных треков и неиспользуемых плейлистов для радио GTA VI. Среди сотен треков упоминаются треки Burna Boy, Travis Scott, 2 Chainz и других, а группа Avenged Sevenfold ранее подтверждала, что Rockstar платила им за появление в игре, но их треков в финале нет.",
-      "published_utc": "2026-12-29T14:32:12.171796+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "⚠️ Слух (1 источник)"
     }
   ],
   "feed_cache": {
@@ -7159,11 +7114,11 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 14:28:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 14:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"b842218e6c480c930983a34a9ea58994\"",
-      "last_modified": "Wed, 30 Dec 2026 13:57:03 GMT"
+      "etag": "\"bdbcfcf7d027184972d2dcb7ea76ecc6\"",
+      "last_modified": "Wed, 30 Dec 2026 14:42:44 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"b038c332856a53ff45d0bdcf0947bfbf\"",
@@ -7173,14 +7128,14 @@
       "etag": "W/\"d9bd9b2eed28ed04045d59d9e5e18773\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b351588-aee\"",
-      "last_modified": "Wed, 30 Dec 2026 14:30:32 GMT"
+      "etag": "W/\"6b351c90-aee\"",
+      "last_modified": "Wed, 30 Dec 2026 15:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 14:30:43 GMT"
+      "last_modified": "Wed, 30 Dec 2026 14:57:44 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7191,5 +7146,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T14:31:47.982162+00:00"
+  "updated_utc": "2026-12-30T15:01:46.104967+00:00"
 }
