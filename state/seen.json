@@ -4786,22 +4786,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "6",
-        "dev",
-        "factory",
-        "fans",
-        "just",
-        "little",
-        "longer",
-        "rune",
-        "to",
-        "wait"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-28T00:00:00+00:00"
-    },
-    {
-      "tokens": [
         "35",
         "atlus",
         "celebrate",
@@ -7368,18 +7352,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "cd12f6360b7c10808c55",
-      "title": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
-      "summary": "It's almost slime time!\nNext month just got a little busier with Slime Rancher 2 now confirmed to be coming to the Switch 2 on 13th January 2027 .\nThis sequel, which was officially released on other platforms in 2025, previously popped up during the Indie World showcase in October. It's a farm life game where you'll continue the adventures of Beatrix LeBeau, explore Rainbow Island, discover new slimes, and \"build, ra",
-      "published_utc": "2026-12-29T00:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7395,7 +7367,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Tue, 29 Dec 2026 23:28:00 GMT"
+      "last_modified": "Tue, 29 Dec 2026 23:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"7e19b25370f11426cfe660a076da39db\"",
@@ -7409,14 +7381,14 @@
       "etag": "W/\"ddf4a3c65cfdc420f1fc8c2c396b23ef\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b344298-abd\"",
-      "last_modified": "Tue, 29 Dec 2026 23:30:32 GMT"
+      "etag": "W/\"6b3449a1-abc\"",
+      "last_modified": "Wed, 30 Dec 2026 00:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Tue, 29 Dec 2026 23:30:51 GMT"
+      "last_modified": "Wed, 30 Dec 2026 00:01:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"52a7af3d6e9a11095df40021f346f4d3\"",
@@ -7427,5 +7399,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-29T23:31:05.665828+00:00"
+  "updated_utc": "2026-12-30T00:01:11.820608+00:00"
 }
