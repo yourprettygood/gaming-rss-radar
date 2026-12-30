@@ -1,5 +1,8 @@
 {
   "seen": {
+    "e29c7f1c97d6a2681340": "2026-12-30T12:30:00+00:00",
+    "eec6563b800337dcaf78": "2026-12-30T12:00:00+00:00",
+    "001a557b2ae9d17e215d": "2026-12-30T12:00:00+00:00",
     "260d76326f6b249138fc": "2026-12-30T11:09:31+00:00",
     "09751547e4a8e0894562": "2026-12-30T11:00:00+00:00",
     "c04f0ef54f75fffa84c6": "2026-12-30T10:11:54+00:00",
@@ -4496,20 +4499,9 @@
     "eab132bd35bba38b9b72": "2026-11-16T21:47:16+00:00",
     "52eee2bb21a8e5dbec3a": "2026-11-16T21:16:00+00:00",
     "c22a9d32e8ef8c53df03": "2026-11-16T20:05:40+00:00",
-    "ca93a78d200b5819d134": "2026-11-16T18:37:20+00:00",
-    "3da74d5db652837e174e": "2026-11-16T17:56:40+00:00",
-    "5ed62df4758547709e4c": "2026-11-16T16:46:00+00:00",
-    "f2b16737df3782b96cf3": "2026-11-16T13:00:00+00:00"
+    "ca93a78d200b5819d134": "2026-11-16T18:37:20+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "bungie-marathon-unreal-engine-5-remake",
-      "summary": "Fan is remaking Bungie's Marathon in Unreal Engine 5",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-27T12:01:13.071975+00:00",
-      "url": "https://www.dsogaming.com/videotrailer-news/someone-is-remaking-bungies-marathon-in-unreal-engine-5/",
-      "tier": "HOT"
-    },
     {
       "topic": "geforce-rtx-5060-catches-fire-restarts",
       "summary": "GeForce RTX 5060 reportedly catches fire twice during PC restart",
@@ -4776,24 +4768,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "as",
-        "christmas",
-        "development",
-        "freak",
-        "going",
-        "is",
-        "leaks",
-        "mon",
-        "pok",
-        "strong",
-        "waves",
-        "winds"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-28T12:20:10+00:00"
-    },
     {
       "tokens": [
         "16",
@@ -6389,9 +6363,98 @@
       ],
       "source": "RockstarINTEL",
       "first_seen_utc": "2026-12-30T11:09:31+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "bar",
+        "find",
+        "gta",
+        "how",
+        "in",
+        "key",
+        "lento",
+        "location",
+        "nudist",
+        "tiki",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-30T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "accurately",
+        "but",
+        "delayed",
+        "demoralisation",
+        "describes",
+        "do",
+        "feature",
+        "is",
+        "it",
+        "many",
+        "situation",
+        "so"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-30T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "difficult",
+        "gta",
+        "in",
+        "maintain",
+        "much",
+        "relationship",
+        "rockstar",
+        "secret",
+        "to",
+        "tweak"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-30T12:30:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "e29c7f1c97d6a2681340",
+      "title": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
+      "summary": "Not-so hot together.\nGTA 6 may do its very best to fool you into thinking its open world is real, but like almost any game its systems are based on numbers changing in the background.\nJason and Lucia’s relationship is one such example: do activities together and you’ll earn points, which will begin to decay when you spend time apart. This is how you end up Hot Together or going your separate ways, dramatically affect",
+      "published_utc": "2026-12-30T12:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "eec6563b800337dcaf78",
+      "title": "How To Find Nudist Key Lento Bar In GTA 6—Tiki Touchdown Location",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/nudist-key-lento-location-gta-6-tiki-touchdown/",
+      "summary": "If you're looking for a nudist location early on in GTA 6, you should check out the Tiki Touchdown bar in Key Lento.",
+      "published_utc": "2026-12-30T12:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "001a557b2ae9d17e215d",
+      "title": "Feature: \"Demoralisation Is A Strong Word, But It Accurately Describes The Situation\" - Why Do So Many Games Get Delayed?",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/demoralisation-is-a-strong-word-but-it-accurately-describes-the-situation-why-do-so-many-games-get-delayed",
+      "summary": "Expect the unexpected, no?\nOver the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in January. Enjoy!\n\"A message from the dev team:\"\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-30T12:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "260d76326f6b249138fc",
       "title": "How To Pole Dance As Lucia In GTA VI",
@@ -7206,30 +7269,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "66b0a1e45db37acaca16",
-      "title": "UK Charts: Switch Sports Resort & Ocarina Of Time Top Nintendo's Christmas Week",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/uk-charts-switch-sports-resort-and-ocarina-of-time-top-nintendos-christmas-week",
-      "summary": "Behind GTA 6 and EA Sports FC.\nThe UK Charts covering the Christmas week are here, and it's pretty similar to last week.\nThe top two games remain the same as last week — Grand Theft Auto VI is going to be here for a while and EA Sports FC 27 is always a staple this time of the year. But topping Nintendo's week is Nintendo Switch Sports Resort ; it's the perfect family game, after all, so no surprises there.\nRead the ",
-      "published_utc": "2026-12-29T12:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "faf9c973b0e77b239aac",
-      "title": "Lenovo ThinkBook 6-in-1 concept features Intel Panther Lake and a dual-hinge design",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/lenovo-thinkbook-6-in-1-concept-features-intel-panther-lake-and-a-dual-hinge-design",
-      "summary": "Lenovo ThinkBook 6-in-1 transforms into a side-by-side dual-monitor setup Lenovo prepares another dual-screen laptop concept for CES 2027 Lenovo is working on a new laptop concept called the ThinkBook 6-in-1...\nKeep on reading: Lenovo ThinkBook 6-in-1 concept features Intel Panther Lake and a dual-hinge design",
-      "published_utc": "2026-12-29T12:20:47+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7245,28 +7284,28 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 11:58:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 12:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cc0a46b1392bd641eca9e4bc4b4ff0c3\"",
       "last_modified": "Wed, 30 Dec 2026 05:05:01 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"d0827030001e46fa5451a7e763bae741\"",
-      "last_modified": "Wed, 30 Dec 2026 09:00:00 GMT"
+      "etag": "W/\"848b95670902c3f168073fef31f57c55\"",
+      "last_modified": "Wed, 30 Dec 2026 12:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"f94ab62ebd43853a1b6c6b5d2ffda73d\""
+      "etag": "W/\"d9bd9b2eed28ed04045d59d9e5e18773\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b34f260-abc\"",
-      "last_modified": "Wed, 30 Dec 2026 12:00:32 GMT"
+      "etag": "W/\"6b34f968-abd\"",
+      "last_modified": "Wed, 30 Dec 2026 12:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 12:00:07 GMT"
+      "last_modified": "Wed, 30 Dec 2026 12:30:23 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7277,5 +7316,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T12:01:08.925786+00:00"
+  "updated_utc": "2026-12-30T12:31:22.112478+00:00"
 }
