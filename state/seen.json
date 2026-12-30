@@ -1,10 +1,15 @@
 {
   "seen": {
+    "443bc02a1e008ca5244b": "2026-12-30T14:00:03+00:00",
+    "5407687ee395d7987ec2": "2026-12-30T14:00:00+00:00",
+    "3aba23e0f4a3284d2bbc": "2026-12-30T13:57:13.435000+00:00",
+    "d016310264c3e2a08e8c": "2026-12-30T13:47:38.536000+00:00",
     "ed01904cb24914aaa100": "2026-12-30T13:00:00+00:00",
     "90f4b704f646b38593c3": "2026-12-30T13:00:00+00:00",
     "e29c7f1c97d6a2681340": "2026-12-30T12:30:00+00:00",
     "eec6563b800337dcaf78": "2026-12-30T12:00:00+00:00",
     "001a557b2ae9d17e215d": "2026-12-30T12:00:00+00:00",
+    "89c6797f9218ed924468": "2026-12-30T11:42:16+00:00",
     "260d76326f6b249138fc": "2026-12-30T11:09:31+00:00",
     "09751547e4a8e0894562": "2026-12-30T11:00:00+00:00",
     "9c711aac11b439aa7fbe": "2026-12-30T10:35:41+00:00",
@@ -15,8 +20,10 @@
     "7ce8ed1ccf5830fb6232": "2026-12-30T08:31:41+00:00",
     "2cc93b6aa9b626b934de": "2026-12-30T08:22:58+00:00",
     "5a664ac527722543981c": "2026-12-30T08:12:57+00:00",
+    "64e108c31cd70de72348": "2026-12-30T08:05:28+00:00",
     "df66f4cdc64403843603": "2026-12-30T07:55:23+00:00",
     "8195068857d93af0dcfd": "2026-12-30T07:52:10+00:00",
+    "c12b921a1fe8de4600ea": "2026-12-30T07:15:24+00:00",
     "beb7cdb77bb57921388c": "2026-12-30T03:29:34.482000+00:00",
     "91df0fcd0a89b5b2d9fc": "2026-12-30T03:28:35+00:00",
     "d58ee7e14d0d7575d57c": "2026-12-30T03:00:00+00:00",
@@ -4492,14 +4499,7 @@
     "2302536a40aa2eef9288": "2026-11-17T16:17:40+00:00",
     "d1f2bf06b62f4ede82b8": "2026-11-17T16:00:57+00:00",
     "f344d5f065b406ee400d": "2026-11-17T15:07:20+00:00",
-    "c8357bda010d9683bdb7": "2026-11-17T14:28:00+00:00",
-    "03b9f731269e2c67b5cc": "2026-11-17T14:00:32+00:00",
-    "25c44ece0d2b36fdaee1": "2026-11-17T11:44:00+00:00",
-    "f642437461d5c1524ec2": "2026-11-17T09:53:30+00:00",
-    "9625cd0d0c3f3ef2db6f": "2026-11-17T08:55:00+00:00",
-    "988588983060c34e9185": "2026-11-17T07:00:00+00:00",
-    "1463148cbf20f77d4924": "2026-11-17T01:00:00+00:00",
-    "eab132bd35bba38b9b72": "2026-11-16T21:47:16+00:00"
+    "c8357bda010d9683bdb7": "2026-11-17T14:28:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4752,58 +4752,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "ai",
-        "allows",
-        "be",
-        "data",
-        "personal",
-        "policy",
-        "privacy",
-        "to",
-        "training",
-        "updated",
-        "used"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-28T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "4161",
-        "by",
-        "compile",
-        "developed",
-        "em",
-        "esrb",
-        "heart",
-        "m2",
-        "org",
-        "rated",
-        "ratings",
-        "shoot"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-28T14:01:01.921000+00:00"
-    },
-    {
-      "tokens": [
-        "11",
-        "7",
-        "ago",
-        "ends",
-        "everyone",
-        "fantasy",
-        "final",
-        "finally",
-        "invited",
-        "revelation",
-        "years"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-28T14:00:30+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -6152,20 +6100,6 @@
     },
     {
       "tokens": [
-        "11",
-        "12",
-        "com",
-        "end",
-        "gematsu",
-        "history",
-        "of",
-        "www"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-28T13:57:48.122000+00:00"
-    },
-    {
-      "tokens": [
         "7",
         "fantasy",
         "final",
@@ -6393,9 +6327,95 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-30T13:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "09",
+        "22",
+        "chameleon",
+        "meccha",
+        "million",
+        "sales",
+        "top"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-30T07:15:24+00:00"
+    },
+    {
+      "tokens": [
+        "31",
+        "arcade",
+        "archives",
+        "fu",
+        "kung",
+        "taikun"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-30T08:05:28+00:00"
+    },
+    {
+      "tokens": [
+        "44",
+        "500",
+        "ai",
+        "amd",
+        "ces",
+        "mechrevo",
+        "medusa",
+        "of",
+        "point",
+        "processor",
+        "ryzen",
+        "threads"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-30T11:42:16+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "be",
+        "entry",
+        "hearts",
+        "important",
+        "kingdom",
+        "most",
+        "original",
+        "since"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-30T14:00:03+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "443bc02a1e008ca5244b",
+      "title": "Kingdom Hearts 4 could be the series’ most important entry since the original",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/kingdom-hearts-4-could-be-the-series-most-important-entry-since-the-original/",
+      "summary": "2027 Preview: Square Enix's Disney crossover is as impenetrable as it is irresistible…\nSource",
+      "published_utc": "2026-12-30T14:00:03+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "3aba23e0f4a3284d2bbc",
+      "title": "Meccha Chameleon sales top 22.09 million www.gematsu.com/2026/12/mecc...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5vd6epntk2c",
+      "summary": "Meccha Chameleon sales top 22.09 million www.gematsu.com/2026/12/mecc...\n[Bluesky engagement: 4 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-30T13:57:13.435000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 4,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
     {
       "id": "stalker-2-second-dlc-teaser-2027",
       "title": "Второе DLC для S.T.A.L.K.E.R. 2 затизерили с релизом в 2027 году",
@@ -6452,6 +6472,18 @@
       "summary": "Expect the unexpected, no?\nOver the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in January. Enjoy!\n\"A message from the dev team:\"\nRead the full article on nintendolife.com",
       "published_utc": "2026-12-30T12:00:00+00:00",
       "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "89c6797f9218ed924468",
+      "title": "MECHREVO confirms AMD Ryzen AI 500 Medusa Point processor with 44 threads ahead of CES 2027",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/mechrevo-confirms-amd-ryzen-ai-500-medusa-point-processor-with-44-threads-ahead-of-ces-2027",
+      "summary": "MECHREVO prepares Ryzen AI 9 590HX ​​​Medusa and GeForce RTX 5090 gaming laptops for CES 2027 AMD's 22-core Zen 6 mobile processor teased by laptop maker. MECHREVO has shared another...\nKeep on reading: MECHREVO confirms AMD Ryzen AI 500 Medusa Point processor with 44 threads ahead of CES 2027",
+      "published_utc": "2026-12-30T11:42:16+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7193,70 +7225,6 @@
         "reposts": 0,
         "replies": 0
       }
-    },
-    {
-      "id": "16633605996edc6da126",
-      "title": "Arknights: Endfield version 2.0 update 'The Pallid's End' launches January 7, 2027 www.gematsu.com/2026/12/arkn...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5sswgmjhs2z",
-      "summary": "Arknights: Endfield version 2.0 update 'The Pallid's End' launches January 7, 2027 www.gematsu.com/2026/12/arkn...\n[Bluesky engagement: 3 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-29T14:01:07.629000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 3,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "56e7328060b94eab3983",
-      "title": "Arknights: Endfield version 2.0 update ‘The Pallid’s End’ launches January 7, 2027",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/arknights-endfield-version-2-0-update-the-pallids-end-launches-january-7-2027",
-      "summary": "Publisher GRYPHLINE and developer Mountain Contour will release the version 2.0 update for free-to-play 3D …\nSource",
-      "published_utc": "2026-12-29T14:00:33+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "173763a4ab3d0335c00c",
-      "title": "Will third time be the charm for Tomb Raider: Legacy of Atlantis?",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/will-third-time-be-the-charm-for-tomb-raider-legacy-of-atlantis/",
-      "summary": "2027 Preview: How will the third telling of Lara's debut adventure add to the story this time?\nSource",
-      "published_utc": "2026-12-29T14:00:17+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "9edc6ca215edc2a5d8e1",
-      "title": "Insider Gaming’s Biggest Surprise Hit Of 2026",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/insider-gamings-biggest-surprise-hit-of-2026/",
-      "summary": "2026 had plenty of surprise hits that caught us off guard by how good they were, but which games were the best of the lot?",
-      "published_utc": "2026-12-29T14:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "2f1fe9ab2218cf964173",
-      "title": "Video: Here Are Mai's Top 5 Switch 2 Games Of 2026",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/video-here-are-mais-top-5-switch-2-games-of-2026",
-      "summary": "A Mai-vellous year.\nThe end of the year is here, and you know what that means? We're sharing our favourites of 2026.\nAlongside our overall Nintendo Life list, the lovely video folks like to carve out some time and champion their faves in in video form.\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-29T14:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7272,28 +7240,28 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 13:28:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 13:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"73f74fa4515d36752a4f7c03c7188abc\"",
-      "last_modified": "Wed, 30 Dec 2026 13:18:14 GMT"
+      "etag": "\"b842218e6c480c930983a34a9ea58994\"",
+      "last_modified": "Wed, 30 Dec 2026 13:57:03 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"452a5e8161bbf9c0006699da8806200f\"",
-      "last_modified": "Wed, 30 Dec 2026 13:00:00 GMT"
+      "etag": "W/\"b038c332856a53ff45d0bdcf0947bfbf\"",
+      "last_modified": "Wed, 30 Dec 2026 14:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"d9bd9b2eed28ed04045d59d9e5e18773\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b350779-abd\"",
-      "last_modified": "Wed, 30 Dec 2026 13:30:33 GMT"
+      "etag": "W/\"6b350e81-aec\"",
+      "last_modified": "Wed, 30 Dec 2026 14:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 13:31:16 GMT"
+      "last_modified": "Wed, 30 Dec 2026 14:01:05 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7304,5 +7272,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T13:31:59.528813+00:00"
+  "updated_utc": "2026-12-30T14:01:28.705297+00:00"
 }
