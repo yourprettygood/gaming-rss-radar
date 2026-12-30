@@ -4787,24 +4787,6 @@
     {
       "tokens": [
         "be",
-        "characters",
-        "crossworlds",
-        "expected",
-        "free",
-        "getting",
-        "might",
-        "racing",
-        "sonic",
-        "than",
-        "two",
-        "year"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-28T02:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "be",
         "dev",
         "effect",
         "in",
@@ -7339,18 +7321,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "85d5451f8a461f05a3c4",
-      "title": "Dragon Ball FighterZ Continues The Fight In 2027 With A New Balance Patch",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new-balance-patch",
-      "summary": "\"Coming soon\".\nTowards the end of 2025, Bandai Namco shocked fighting game fans when it announced Dragon Ball FighterZ would be adding another character to the roster.\nGoku (SS4, DAIMA) ended up joining the battle in April of this year, and at least for a while, it felt like more could be on the way. While there hasn’t been any major announcements since then, Bandai Namco for some time now has been teasing a new bala",
-      "published_utc": "2026-12-29T02:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7366,7 +7336,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 01:30:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 01:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"7e19b25370f11426cfe660a076da39db\"",
@@ -7380,14 +7350,14 @@
       "etag": "W/\"ddf4a3c65cfdc420f1fc8c2c396b23ef\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b345eb8-abd\"",
-      "last_modified": "Wed, 30 Dec 2026 01:30:32 GMT"
+      "etag": "W/\"6b3465c1-abc\"",
+      "last_modified": "Wed, 30 Dec 2026 02:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 01:29:18 GMT"
+      "last_modified": "Wed, 30 Dec 2026 01:56:20 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"52a7af3d6e9a11095df40021f346f4d3\"",
@@ -7398,5 +7368,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T01:31:09.393245+00:00"
+  "updated_utc": "2026-12-30T02:01:02.532499+00:00"
 }
