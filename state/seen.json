@@ -4786,22 +4786,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "35",
-        "atlus",
-        "celebrate",
-        "in",
-        "megami",
-        "of",
-        "shin",
-        "tensei",
-        "to",
-        "years"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-28T01:00:00+00:00"
-    },
-    {
-      "tokens": [
         "be",
         "characters",
         "crossworlds",
@@ -7340,18 +7324,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "3b244bdfd002512a2603",
-      "title": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
-      "summary": "Here's a closer look.\nAhead of the Metroid Ravenous Direct next week, a first look at the game's Switch 2 eShop download card has surfaced online.\nWhile a download card isn't always worth highlighting, this one is a little different to other cards you see in store as it includes lenticular art. As highlighted by 'Nintedeal' on social media , when you move the card, you'll be able to see two different versions of Samu",
-      "published_utc": "2026-12-29T01:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7367,7 +7339,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 00:30:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 00:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"7e19b25370f11426cfe660a076da39db\"",
@@ -7381,14 +7353,14 @@
       "etag": "W/\"ddf4a3c65cfdc420f1fc8c2c396b23ef\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3450a8-abc\"",
-      "last_modified": "Wed, 30 Dec 2026 00:30:32 GMT"
+      "etag": "W/\"6b3457b0-abc\"",
+      "last_modified": "Wed, 30 Dec 2026 01:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 00:30:54 GMT"
+      "last_modified": "Wed, 30 Dec 2026 00:59:12 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"52a7af3d6e9a11095df40021f346f4d3\"",
@@ -7399,5 +7371,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T00:30:58.182810+00:00"
+  "updated_utc": "2026-12-30T01:01:11.145625+00:00"
 }
