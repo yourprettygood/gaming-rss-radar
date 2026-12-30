@@ -3,6 +3,7 @@
     "684cc9f1a3ab72eb62a6": "2026-12-30T20:04:30+00:00",
     "a505e7262dcc1a48d401": "2026-12-30T20:00:00+00:00",
     "b75fc69e4b660e47b32e": "2026-12-30T19:52:49+00:00",
+    "7035124c17873f20aeb2": "2026-12-30T19:30:59+00:00",
     "878045efe29f75563917": "2026-12-30T19:27:52+00:00",
     "d9fb4ee449a36b3d8989": "2026-12-30T19:07:21+00:00",
     "58dab45fef11d4b04737": "2026-12-30T18:10:39+00:00",
@@ -4498,8 +4499,7 @@
     "60c86adfdd284eadc892": "2026-11-19T15:04:32+00:00",
     "022dcd160bec53069bca": "2026-11-19T14:55:30+00:00",
     "58b3e287c2dc74dec4c0": "2026-11-19T14:00:39+00:00",
-    "4584a68396b080ad3b59": "2026-11-19T14:00:00+00:00",
-    "11be9d9fba8348019ac4": "2026-11-19T13:59:56+00:00"
+    "4584a68396b080ad3b59": "2026-11-19T14:00:00+00:00"
   },
   "recent_alerts": [
     {
@@ -6489,6 +6489,24 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-30T19:07:21+00:00"
+    },
+    {
+      "tokens": [
+        "30",
+        "adds",
+        "apex",
+        "claims",
+        "dlss",
+        "lead",
+        "neural",
+        "ray",
+        "reconstruction",
+        "rendering",
+        "resolution",
+        "super"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-30T19:30:59+00:00"
     }
   ],
   "brief_pool": [
@@ -6540,6 +6558,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Слух подтвержден утечкой из драйверов AMD и информацией инсайдеров SixPie и Kepler_L2."
+    },
+    {
+      "id": "7035124c17873f20aeb2",
+      "title": "Apex Neural Rendering adds Super Resolution and Ray Reconstruction, claims up to 30% lead over DLSS",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/apex-neural-rendering-adds-super-resolution-and-ray-reconstruction-claims-up-to-30-lead-over-dlss",
+      "summary": "Apex Compute launches DLSS alternative with neural upscaling and ray reconstruction for AMD, Intel and NVIDIA GPUs Apex Compute has released version 0.2.0 of Apex Neural Rendering (ANR), adding Super...\nKeep on reading: Apex Neural Rendering adds Super Resolution and Ray Reconstruction, claims up to 30% lead over DLSS",
+      "published_utc": "2026-12-30T19:30:59+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "878045efe29f75563917",
@@ -7205,22 +7235,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "1f5893845b0dcb3de2c4",
-      "title": "LMAO this game man. I'm dying 😂 #GTA6",
-      "source": "Bluesky: Shinobi602",
-      "url": "https://bsky.app/profile/shinobi602.bsky.social/post/3n5tnanrrns2i",
-      "summary": "LMAO this game man. I'm dying 😂 #GTA6\n[Bluesky engagement: 17 likes, 0 reposts, 1 replies]",
-      "published_utc": "2026-12-29T21:52:07.994000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 17,
-        "reposts": 0,
-        "replies": 1
-      }
     }
   ],
   "feed_cache": {
@@ -7236,7 +7250,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 21:26:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 22:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"c361e6627f05d93b1d48fd7863274ea2\"",
@@ -7250,14 +7264,14 @@
       "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3577f8-adf\"",
-      "last_modified": "Wed, 30 Dec 2026 21:30:32 GMT"
+      "etag": "W/\"6b357f01-ade\"",
+      "last_modified": "Wed, 30 Dec 2026 22:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 21:29:17 GMT"
+      "last_modified": "Wed, 30 Dec 2026 22:00:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7268,5 +7282,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T21:30:56.068889+00:00"
+  "updated_utc": "2026-12-30T22:01:29.136094+00:00"
 }
