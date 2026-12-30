@@ -7250,7 +7250,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 22:00:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 22:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"c361e6627f05d93b1d48fd7863274ea2\"",
@@ -7271,7 +7271,7 @@
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 22:00:04 GMT"
+      "last_modified": "Wed, 30 Dec 2026 22:28:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7281,6 +7281,6 @@
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
-  "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T22:01:29.136094+00:00"
+  "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
+  "updated_utc": "2026-12-30T22:31:14.771504+00:00"
 }

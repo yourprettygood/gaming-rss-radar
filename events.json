@@ -37,6 +37,15 @@
       "url": "https://www.nintendo.com/us/nintendo-direct/"
     },
     {
+      "id": "zenless-zone-zero-version-3-5-launch",
+      "title_ru": "Релиз масштабного обновления 3.5 «In Our Times» для Zenless Zone Zero",
+      "post_target_utc": "2027-01-13T11:00:00+00:00",
+      "remind_hours_before": 5,
+      "angle_ru": "HoYoverse выпускает крупное обновление 3.5 для ZZZ под названием «In Our Times», которое принесет новый контент и сюжетные линии. Отличный повод напомнить игрокам об изменениях в мете и новых баннерах.",
+      "visual_ru": "Официальный постер обновления с ключевыми персонажами версии 3.5.",
+      "url": "https://www.gematsu.com/2026/12/zenless-zone-zero-version-3-5-update-in-our-times-launches-january-13-2027"
+    },
+    {
       "id": "forza-horizon-6-ps5-early-access",
       "title_ru": "Ранний доступ Forza Horizon 6 на PS5 и выход DLC Racers Paradise",
       "post_target_utc": "2027-01-21T16:00:00+00:00",
@@ -91,5 +100,5 @@
       "url": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027"
     }
   ],
-  "updated_utc": "2026-12-29T22:01:10.444981+00:00"
+  "updated_utc": "2026-12-30T22:31:04.429717+00:00"
 }
