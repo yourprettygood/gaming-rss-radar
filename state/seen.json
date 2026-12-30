@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7ce8ed1ccf5830fb6232": "2026-12-30T08:31:41+00:00",
     "5a664ac527722543981c": "2026-12-30T08:12:57+00:00",
     "df66f4cdc64403843603": "2026-12-30T07:55:23+00:00",
     "beb7cdb77bb57921388c": "2026-12-30T03:29:34.482000+00:00",
@@ -4498,8 +4499,7 @@
     "b22c34e2effc8822bf3e": "2026-11-13T09:33:30+00:00",
     "a07a2f59a21bd749210b": "2026-11-13T08:58:00+00:00",
     "8bc63696e6bf65aeb163": "2026-11-13T08:12:50+00:00",
-    "8a69df6ee7583cbd51fe": "2026-11-12T17:00:00+00:00",
-    "42ad87e963b1811f0423": "2026-11-12T16:03:50+00:00"
+    "8a69df6ee7583cbd51fe": "2026-11-12T17:00:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4786,22 +4786,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "000",
-        "1",
-        "2077",
-        "apologizes",
-        "cyberpunk",
-        "destroying",
-        "offers",
-        "replacement",
-        "seagate",
-        "ssd"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-28T08:55:22+00:00"
-    },
-    {
-      "tokens": [
         "amd",
         "capo",
         "case",
@@ -4991,16 +4975,6 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-28T13:18:39+00:00"
-    },
-    {
-      "tokens": [
-        "11",
-        "end",
-        "history",
-        "of"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-28T09:00:47+00:00"
     },
     {
       "tokens": [
@@ -6436,6 +6410,33 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-30T08:12:57+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "12",
+        "com",
+        "end",
+        "gematsu",
+        "history",
+        "of",
+        "www"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-28T13:57:48.122000+00:00"
+    },
+    {
+      "tokens": [
+        "7",
+        "fantasy",
+        "final",
+        "mod",
+        "ray",
+        "released",
+        "tracing"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-30T08:31:41+00:00"
     }
   ],
   "brief_pool": [
@@ -6448,6 +6449,18 @@
       "published_utc": "2026-12-30T08:31:51.106425+00:00",
       "tier": "HOT",
       "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "7ce8ed1ccf5830fb6232",
+      "title": "Ray Tracing Mod Released for Final Fantasy 7 Remake",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/ray-tracing-mod-released-for-final-fantasy-7-remake/",
+      "summary": "While we are all waiting for the Path Tracing Mod for Final Fantasy 7 Rebirth, a new Ray Tracing Mod has just come out for FF7 Remake. This mod brings proper real-time Ray Tracing to the first FF7 remake. So, this is the best time to replay it, as we’ll get the third and final … Continue reading Ray Tracing Mod Released for Final Fantasy 7 Remake →",
+      "published_utc": "2026-12-30T08:31:41+00:00",
+      "tier": "T1",
+      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -7323,18 +7336,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: DSOGaming"
-    },
-    {
-      "id": "ee64186cc094c3d64297",
-      "title": "What Were The Most-Watched Esports Tournaments in 2026?",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/most-watched-esports-tournaments-2026/",
-      "summary": "Esports Charts has revealed the most-watched esports tournaments in 2026, with MLBB, League of Legends, and Counter-Strike 2 leading the way",
-      "published_utc": "2026-12-29T09:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7350,7 +7351,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 08:28:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 08:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cc0a46b1392bd641eca9e4bc4b4ff0c3\"",
@@ -7361,17 +7362,17 @@
       "last_modified": "Tue, 29 Dec 2026 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"721c898b95f03ef1240d060df44dc02f\""
+      "etag": "W/\"f94ab62ebd43853a1b6c6b5d2ffda73d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b34c128-abc\"",
-      "last_modified": "Wed, 30 Dec 2026 08:30:32 GMT"
+      "etag": "W/\"6b34c830-abc\"",
+      "last_modified": "Wed, 30 Dec 2026 09:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 08:30:56 GMT"
+      "last_modified": "Wed, 30 Dec 2026 08:59:49 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"52a7af3d6e9a11095df40021f346f4d3\"",
@@ -7382,5 +7383,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T08:31:51.586042+00:00"
+  "updated_utc": "2026-12-30T09:01:07.797658+00:00"
 }
