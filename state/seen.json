@@ -12,6 +12,7 @@
     "85137b48297e0441419a": "2026-12-30T16:32:53.003000+00:00",
     "17e9a5a31b717bba5aff": "2026-12-30T16:30:05+00:00",
     "0d62ab721b0b9e6c60be": "2026-12-30T16:30:00+00:00",
+    "dadf0a7353512970c153": "2026-12-30T16:23:33+00:00",
     "cd63fa2b987b98f3d569": "2026-12-30T16:14:20+00:00",
     "cd0133e1643ae05161a1": "2026-12-30T16:00:11+00:00",
     "de65c92aee6e2445f545": "2026-12-30T16:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "86eb0a252520b1a13ef9": "2026-11-19T11:52:10+00:00",
     "291f14f7992b2e7dd4d1": "2026-11-19T11:04:00+00:00",
     "fd20d68be2a8004c7e84": "2026-11-19T10:03:40+00:00",
-    "ac1cbcd9e81faec93efe": "2026-11-19T07:36:00+00:00",
-    "e73b83ac91508c6f4ee9": "2026-11-19T06:15:00+00:00"
+    "ac1cbcd9e81faec93efe": "2026-11-19T07:36:00+00:00"
   },
   "recent_alerts": [
     {
@@ -6414,6 +6414,22 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-30T18:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "cores",
+        "cuda",
+        "end",
+        "gamers",
+        "geforce",
+        "gpus",
+        "higher",
+        "match",
+        "to",
+        "unlocking"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-30T16:23:33+00:00"
     }
   ],
   "brief_pool": [
@@ -6582,6 +6598,18 @@
       "summary": "A solid start to the year?\nSony’s announced the first PS Plus Essential lineup of 2027, with four games up for grabs starting next week, from the 5th January.\nThose games are:\nRead the full article on pushsquare.com",
       "published_utc": "2026-12-30T16:30:00+00:00",
       "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "dadf0a7353512970c153",
+      "title": "Gamers are now unlocking CUDA cores to match higher-end GeForce GPUs",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/gamers-are-now-unlocking-cuda-cores-to-match-higher-end-geforce-gpus-one-rtx-2060-gains-nearly-50-more-cores",
+      "summary": "Gamers are turning GTX 1660 SUPER into GTX 1660 Ti and RTX 4050 into RTX 4060 GeForce GPU owners discover more disabled CUDA cores. It appears that overclocking is no...\nKeep on reading: Gamers are now unlocking CUDA cores to match higher-end GeForce GPUs",
+      "published_utc": "2026-12-30T16:23:33+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7105,46 +7133,6 @@
         "reposts": 1,
         "replies": 1
       }
-    },
-    {
-      "id": "b8986f648fde39be759d",
-      "title": "Best PC Game Graphics of 2026",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/articles/best-pc-game-graphics-of-2026/",
-      "summary": "And it’s that time of year again. 2026 has been an interesting year for PC gaming. We may not have gotten any new GPUs, but we did get some great-looking games. So, let’s take a look at the best PC game graphics of 2026! For this list, I focused on the games that have just … Continue reading Best PC Game Graphics of 2026 →",
-      "published_utc": "2026-12-29T18:29:42+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "4e383a9058dda616a04f",
-      "title": "INNO3D to unveil GeForce RTX 5060 Ti 16GB iCHILL X3 20th Anniversary Edition at CES 2027",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/inno3d-to-unveil-geforce-rtx-5060-ti-16gb-ichill-x3-20th-anniversary-edition-at-ces-2027",
-      "summary": "INNO3D celebrates 20 years of iCHILL graphics cards INNO3D has confirmed that it will showcase a special edition of its GeForce RTX 5060 Ti at CES 2027. The company is...\nKeep on reading: INNO3D to unveil GeForce RTX 5060 Ti 16GB iCHILL X3 20th Anniversary Edition at CES 2027",
-      "published_utc": "2026-12-29T18:17:59+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "769c122ebaa5a6e67f67",
-      "title": "Steam Deck 1TB OLED - Valve Certified Refurbished showing available on Steam (US) - $759 store.steampowered.com/sale/steamde...",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5taqh6cuc2g",
-      "summary": "Steam Deck 1TB OLED - Valve Certified Refurbished showing available on Steam (US) - $759 store.steampowered.com/sale/steamde...\n[Bluesky engagement: 29 likes, 2 reposts, 2 replies]",
-      "published_utc": "2026-12-29T18:08:19.292000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 29,
-        "reposts": 2,
-        "replies": 2
-      }
     }
   ],
   "feed_cache": {
@@ -7160,7 +7148,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 18:00:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 18:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cf39759d56015f06fe1c39bbc74a2028\"",
@@ -7174,14 +7162,14 @@
       "etag": "W/\"d9bd9b2eed28ed04045d59d9e5e18773\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3546c0-add\"",
-      "last_modified": "Wed, 30 Dec 2026 18:00:32 GMT"
+      "etag": "W/\"6b354dc9-ae0\"",
+      "last_modified": "Wed, 30 Dec 2026 18:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 18:04:33 GMT"
+      "last_modified": "Wed, 30 Dec 2026 18:30:42 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7192,5 +7180,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T18:04:41.225568+00:00"
+  "updated_utc": "2026-12-30T18:31:43.772872+00:00"
 }
