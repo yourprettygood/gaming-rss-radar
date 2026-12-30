@@ -1,6 +1,11 @@
 {
   "seen": {
+    "17e9a5a31b717bba5aff": "2026-12-30T16:30:05+00:00",
+    "cd63fa2b987b98f3d569": "2026-12-30T16:14:20+00:00",
+    "cd0133e1643ae05161a1": "2026-12-30T16:00:11+00:00",
     "de65c92aee6e2445f545": "2026-12-30T16:00:00+00:00",
+    "81e3afdb903265506b8e": "2026-12-30T16:00:00+00:00",
+    "1fd6011dcc4fdbef94c1": "2026-12-30T16:00:00+00:00",
     "085f906f7bbb6c48a2a0": "2026-12-30T15:01:40+00:00",
     "7eb01b9db271249294a9": "2026-12-30T15:00:00+00:00",
     "e77286c47b46d1569a74": "2026-12-30T14:42:06.096000+00:00",
@@ -4494,12 +4499,7 @@
     "eefc7c532cc892495d4d": "2026-11-18T13:26:00+00:00",
     "2ea7024b0499aab0af9f": "2026-11-18T11:19:00+00:00",
     "8961d42686dc1d5d8291": "2026-11-18T11:18:00+00:00",
-    "f0d6d6cd209cde94f2db": "2026-11-18T11:00:00+00:00",
-    "a65c687dce5ab0de2982": "2026-11-18T10:58:50+00:00",
-    "869641000e0196be0136": "2026-11-18T09:12:10+00:00",
-    "d61ad1d8558beed8c0d1": "2026-11-18T05:28:00+00:00",
-    "767b11037d01cb339854": "2026-11-17T22:24:00+00:00",
-    "394d2f6cef2b20e67fac": "2026-11-17T21:20:51+00:00"
+    "f0d6d6cd209cde94f2db": "2026-11-18T11:00:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4754,20 +4754,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "11",
-        "blitz",
-        "hands",
-        "light",
-        "on",
-        "tablet",
-        "thin",
-        "windows"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-28T16:11:35+00:00"
-    },
-    {
-      "tokens": [
         "elder",
         "innovation",
         "legacy",
@@ -4776,23 +4762,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-28T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "16gb",
-        "8l",
-        "9060",
-        "asrock",
-        "at",
-        "ces",
-        "radeon",
-        "rx",
-        "steamos",
-        "to",
-        "xt"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-28T16:20:27+00:00"
     },
     {
       "tokens": [
@@ -6283,15 +6252,153 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-30T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "biggest",
+        "everyone",
+        "hopes",
+        "leaks",
+        "true"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-30T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "evil",
+        "greatest",
+        "of",
+        "one",
+        "pillars",
+        "requiem",
+        "resident",
+        "roof",
+        "under",
+        "weds",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-30T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "13",
+        "asus",
+        "laptop",
+        "steamos",
+        "tablet",
+        "turned"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-30T16:00:11+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "data",
+        "dedicated",
+        "lets",
+        "no",
+        "opt",
+        "policy",
+        "privacy",
+        "sony",
+        "there",
+        "to",
+        "train"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-30T16:14:20+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "animals",
+        "bridge",
+        "ghost",
+        "iron",
+        "kena",
+        "legends",
+        "monthly",
+        "of",
+        "party",
+        "plus",
+        "spirits"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2026-12-30T16:30:05+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "17e9a5a31b717bba5aff",
+      "title": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter",
+      "source": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+      "summary": "Battle supernatural warriors, cultivate spirits, and put up your paws, and adventure across a snow-ravaged land with the PlayStation Plus Monthly Games for January. Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, and Tails of Iron 2: Whiskers of Winter will be available to all PlayStation Plus members* from Tuesday, January 5 to Monday February 1.\nLet’s take a closer look at each of the games.\nView an",
+      "published_utc": "2026-12-30T16:30:05+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "cd63fa2b987b98f3d569",
+      "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+      "summary": "If you have a PlayStation account, Sony can now use your personal information to help develop and train AI, and there's no dedicated way to opt out.\nRead more",
+      "published_utc": "2026-12-30T16:14:20+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "cd0133e1643ae05161a1",
+      "title": "I Turned This 13\" ASUS Laptop Into a SteamOS Gaming Tablet!",
+      "source": "YouTube: The Game Awards",
+      "url": "https://www.youtube.com/watch?v=IOFlGsX9Otk",
+      "summary": "I installed Valve’s official SteamOS on my ASUS ProArt PX13 and kept Windows for work. Both run off the same 1TB SSD. Fold the keyboard back, grab a controller, and this 13-inch creator laptop doubles as a SteamOS gaming tablet.\nI wouldn’t buy the PX13 just for gaming. But if you already use one for work, how far can you push its Radeon 8060S integrated graphics? I tested six games, including Forza Horizon 6 on batte",
+      "published_utc": "2026-12-30T16:00:11+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "81e3afdb903265506b8e",
+      "title": "10 Biggest 2027 Gaming Leaks Everyone Hopes Are True",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/2027-gaming-leaks/",
+      "summary": "There are so many leaks that have not come true yet and we are hoping that at least some of these games are announced or released in 2027.",
+      "published_utc": "2026-12-30T16:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "de65c92aee6e2445f545",
       "title": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?",
       "source": "VGC",
       "url": "https://www.videogameschronicle.com/features/crazy-taxi-world-tour-2027/",
       "summary": "2027 Preview: Sega's reboot shows potential from what we've played, but needs to nail the landing…\nSource",
+      "published_utc": "2026-12-30T16:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "1fd6011dcc4fdbef94c1",
+      "title": "Game of the Year: #3 - Resident Evil Requiem Weds the Series' Greatest Pillars Under One Roof",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-3-resident-evil-requiem-weds-the-series-greatest-pillars-under-one-roof",
+      "summary": "A dual pack of Capcom specialty.\nFor 30 years, the Resident Evil franchise has been all about survival horror. At the same time, for 21 years, it's also been about action.\nThe two gameplay styles have let Capcom bounce between different kinds of approaches to its biggest series, creating various iterations that can lean either into survival horror or action, or even sit somewhere in between.\nRead the full article on ",
       "published_utc": "2026-12-30T16:00:00+00:00",
       "tier": "T2",
       "is_alert": false,
@@ -6915,19 +7022,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "intel-no-plans-arc-xe4-druid-gpus",
-      "title": "Инсайдер: Intel отказалась от игровых видеокарт Arc Xe4 Druid",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/intel-reportedly-has-no-plans-for-arc-xe4-druid-gaming-gpus",
-      "summary": "По данным инсайдера Jaykihn, у Intel нет планов по выпуску потребительских видеокарт на архитектуре Xe4 (серия Arc Druid). Ранее сообщалось об отмене игровых GPU Xe3P «Celestial», а разработка компании теперь сосредоточена на ИИ-ускорителях вроде D270 без поддержки 3D-графики и трассировки лучей. Таким образом, Intel может пропустить два поколения дискретных видеокарт для геймеров.",
-      "published_utc": "2026-12-29T16:02:07.040257+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: VideoCardz"
     }
   ],
   "feed_cache": {
@@ -6939,32 +7033,32 @@
       "last_modified": "Tue, 29 Dec 2026 19:05:20 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"7f60523cf2dcfd9cd4d12768f27822fc\"",
-      "last_modified": "Mon, 28 Dec 2026 16:00:27 GMT"
+      "etag": "\"d6e12388040f6bd8980b3547cb728eb5\"",
+      "last_modified": "Wed, 30 Dec 2026 16:30:26 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 15:58:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 16:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"c548ef0dc1ae8b01c9eff747bf5f4462\"",
-      "last_modified": "Wed, 30 Dec 2026 15:53:57 GMT"
+      "etag": "\"693eac32f8ba3309ff6a770f2656eeae\"",
+      "last_modified": "Wed, 30 Dec 2026 16:13:45 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"b038c332856a53ff45d0bdcf0947bfbf\"",
-      "last_modified": "Wed, 30 Dec 2026 14:00:00 GMT"
+      "etag": "W/\"4232a12ca09d707d433b9f8bfbb5c0c5\"",
+      "last_modified": "Wed, 30 Dec 2026 16:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"d9bd9b2eed28ed04045d59d9e5e18773\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b352aa1-add\"",
-      "last_modified": "Wed, 30 Dec 2026 16:00:33 GMT"
+      "etag": "W/\"6b3531a9-adf\"",
+      "last_modified": "Wed, 30 Dec 2026 16:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Wed, 30 Dec 2026 15:01:40 GMT"
+      "last_modified": "Wed, 30 Dec 2026 16:14:20 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 16:00:58 GMT"
+      "last_modified": "Wed, 30 Dec 2026 16:31:15 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6975,5 +7069,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T16:01:07.191975+00:00"
+  "updated_utc": "2026-12-30T16:31:26.537938+00:00"
 }
