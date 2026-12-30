@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ff21574c561f2c2b981d": "2026-12-30T18:00:00+00:00",
     "e8dfc5c14f20cc7106b4": "2026-12-30T17:20:00.620000+00:00",
     "2fe4b865b7636286fa13": "2026-12-30T17:12:50+00:00",
     "b7e398509e1af43bff35": "2026-12-30T17:08:56+00:00",
@@ -4498,8 +4499,7 @@
     "291f14f7992b2e7dd4d1": "2026-11-19T11:04:00+00:00",
     "fd20d68be2a8004c7e84": "2026-11-19T10:03:40+00:00",
     "ac1cbcd9e81faec93efe": "2026-11-19T07:36:00+00:00",
-    "e73b83ac91508c6f4ee9": "2026-11-19T06:15:00+00:00",
-    "6535a58e97ecf7617118": "2026-11-18T23:03:00+00:00"
+    "e73b83ac91508c6f4ee9": "2026-11-19T06:15:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4752,16 +4752,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "ai",
-        "biggest",
-        "controversies",
-        "of"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-28T18:00:00+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -6422,9 +6412,31 @@
       ],
       "source": "Bluesky: Stephen Totilo",
       "first_seen_utc": "2026-12-30T17:20:00.620000+00:00"
+    },
+    {
+      "tokens": [
+        "17",
+        "biggest",
+        "exclusives",
+        "in"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-30T18:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ff21574c561f2c2b981d",
+      "title": "17 Biggest PC Games & Exclusives Coming in 2027",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/17-biggest-pc-games-exclusives-coming-in-2027/",
+      "summary": "With so many good games to choose from for PC in 2027, we picked 17 that we're most excited to start playing in the new year.",
+      "published_utc": "2026-12-30T18:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "playstation-portal-android-15-q-hen-jailbreak",
       "title": "PlayStation Portal взломана: разработчик запустил на консоли Android 15",
@@ -7141,31 +7153,6 @@
         "reposts": 2,
         "replies": 2
       }
-    },
-    {
-      "id": "gta-6-christmas-sales-65-million",
-      "title": "Продажи GTA VI превысили 65 миллионов копий после рекордного Рождества",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/gta-vi-had-a-ridiculous-christmas-and-heres-how-many-copies-it-sold/",
-      "summary": "По данным Alinea Analytics с 22 по 28 декабря Rockstar продала еще 2.5 миллиона копий GTA VI (рост на 67% по сравнению с прошлой неделей). Общий тираж достиг 65.4 миллиона копий с выручкой в $5.7 млрд. Самым прибыльным днем стал День подарков (26 декабря) с выручкой $61.7 млн и более чем 750 тысячами проданных копий. Среднее число ежедневных активных игроков на одной только PS5 составило 17.4 миллиона, а на Xbox — 5.",
-      "published_utc": "2026-12-29T18:01:20.242052+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: RockstarINTEL"
-    },
-    {
-      "id": "f9f7f9cf172753839f69",
-      "title": "10 Hidden Gem Games of 2026",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/hidden-gem-games-2026/",
-      "summary": "It's impossible to keep up with everything these days. Here are ten video games from 2026 you should make sure to go back for.",
-      "published_utc": "2026-12-29T18:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7181,28 +7168,28 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 17:30:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 18:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cf39759d56015f06fe1c39bbc74a2028\"",
       "last_modified": "Wed, 30 Dec 2026 16:42:10 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"f2083bab3089bfda3af14943a4b65371\"",
-      "last_modified": "Wed, 30 Dec 2026 17:12:13 GMT"
+      "etag": "W/\"a25b96a2b1bb1dcc5742ea7be8579f88\"",
+      "last_modified": "Wed, 30 Dec 2026 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"d9bd9b2eed28ed04045d59d9e5e18773\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b353fb8-adf\"",
-      "last_modified": "Wed, 30 Dec 2026 17:30:32 GMT"
+      "etag": "W/\"6b3546c0-add\"",
+      "last_modified": "Wed, 30 Dec 2026 18:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 17:26:14 GMT"
+      "last_modified": "Wed, 30 Dec 2026 18:01:21 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7213,5 +7200,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T17:31:51.284786+00:00"
+  "updated_utc": "2026-12-30T18:01:25.116063+00:00"
 }
