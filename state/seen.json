@@ -4759,22 +4759,6 @@
     },
     {
       "tokens": [
-        "3070",
-        "card",
-        "comeback",
-        "fire",
-        "galax",
-        "geforce",
-        "graphics",
-        "joins",
-        "rtx",
-        "ti"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-28T18:56:35+00:00"
-    },
-    {
-      "tokens": [
         "average",
         "city",
         "day",
@@ -7148,7 +7132,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 18:26:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 18:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cf39759d56015f06fe1c39bbc74a2028\"",
@@ -7162,14 +7146,14 @@
       "etag": "W/\"d9bd9b2eed28ed04045d59d9e5e18773\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b354dc9-ae0\"",
-      "last_modified": "Wed, 30 Dec 2026 18:30:33 GMT"
+      "etag": "W/\"6b3554d0-add\"",
+      "last_modified": "Wed, 30 Dec 2026 19:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 18:30:42 GMT"
+      "last_modified": "Wed, 30 Dec 2026 18:59:41 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7180,5 +7164,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T18:31:43.772872+00:00"
+  "updated_utc": "2026-12-30T19:01:07.377220+00:00"
 }
