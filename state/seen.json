@@ -1,9 +1,11 @@
 {
   "seen": {
+    "2ffaf9366237dbb08401": "2026-12-30T09:52:21.093000+00:00",
     "e160a82bc1521f87fbdb": "2026-12-30T09:00:00+00:00",
     "7ce8ed1ccf5830fb6232": "2026-12-30T08:31:41+00:00",
     "5a664ac527722543981c": "2026-12-30T08:12:57+00:00",
     "df66f4cdc64403843603": "2026-12-30T07:55:23+00:00",
+    "8195068857d93af0dcfd": "2026-12-30T07:52:10+00:00",
     "beb7cdb77bb57921388c": "2026-12-30T03:29:34.482000+00:00",
     "91df0fcd0a89b5b2d9fc": "2026-12-30T03:28:35+00:00",
     "d58ee7e14d0d7575d57c": "2026-12-30T03:00:00+00:00",
@@ -4497,9 +4499,7 @@
     "a924c951de2acc6bf962": "2026-11-13T17:02:00+00:00",
     "96939888723174a081fb": "2026-11-13T14:43:20+00:00",
     "8d097bb57b5b47471969": "2026-11-13T12:00:00+00:00",
-    "b22c34e2effc8822bf3e": "2026-11-13T09:33:30+00:00",
-    "a07a2f59a21bd749210b": "2026-11-13T08:58:00+00:00",
-    "8bc63696e6bf65aeb163": "2026-11-13T08:12:50+00:00"
+    "b22c34e2effc8822bf3e": "2026-11-13T09:33:30+00:00"
   },
   "recent_alerts": [
     {
@@ -4776,24 +4776,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "amd",
-        "capo",
-        "case",
-        "chassis",
-        "coexist",
-        "in",
-        "intel",
-        "lets",
-        "one",
-        "sand",
-        "space",
-        "thermaltake"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-28T09:40:31+00:00"
-    },
     {
       "tokens": [
         "70",
@@ -6073,22 +6055,6 @@
     },
     {
       "tokens": [
-        "2",
-        "battle",
-        "end",
-        "gundam",
-        "in",
-        "mobile",
-        "operation",
-        "service",
-        "suit",
-        "to"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-28T10:00:33+00:00"
-    },
-    {
-      "tokens": [
         "4090",
         "540mm",
         "560mm",
@@ -6444,9 +6410,42 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-30T09:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "239",
+        "asus",
+        "driver",
+        "fixing",
+        "instead",
+        "laptop",
+        "models",
+        "of",
+        "recommends",
+        "retiring",
+        "vulnerable"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-30T07:52:10+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "2ffaf9366237dbb08401",
+      "title": "🚨 EXCLUSIVE 🚨",
+      "source": "Bluesky: billbil-kun",
+      "url": "https://bsky.app/profile/billbil-kun.bsky.social/post/3n5uviiyuoc2h",
+      "summary": "🚨 EXCLUSIVE 🚨\n\nSamsung Galaxy Fit 4\n\nSamsung has revised its PRICE since our last report 👀\n+ We have the FULL specs & features\n\nWe reveal:\n💰 New pricing in EUR and GBP\n🗒️ Complete Spec Sheet\n📅 Release window, with a potential date\n\n🔽\n🔗 www.dealabs.com/magazine/sam...\n[Link]: Samsung Galaxy Fit4 : on vous dévoile sa fiche technique complète, son nouveau prix et sa date de sortie — Prix, fiche technique complète, color",
+      "published_utc": "2026-12-30T09:52:21.093000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
     {
       "id": "e160a82bc1521f87fbdb",
       "title": "LoL Esports Players to Watch in 2027",
@@ -6490,6 +6489,18 @@
       "url": "https://www.dsogaming.com/pc-ports/street-fighter-champion-edition-hd-remastered-on-pc/",
       "summary": "Street Fighter fans, today I have something really special for you. An HD remaster of the arcade version of Street Fighter 2: Champion Edition has just been released. So, let’s take a look at it. Created by a fan, this HD remaster uses AI tools to overhaul all of the game’s sprites. It’s similar in … Continue reading Street Fighter 2: Champion Edition HD Remastered on PC →",
       "published_utc": "2026-12-30T07:55:23+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "8195068857d93af0dcfd",
+      "title": "ASUS recommends retiring 239 laptop models instead of fixing vulnerable driver",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/asus-recommends-retiring-239-laptop-models-instead-of-fixing-vulnerable-driver",
+      "summary": "ASUS ends touchpad driver support after security disclosure Just stop using old ASUS laptops, says ASUS. ASUS has issued a security advisory covering 239 older laptop models affected by a...\nKeep on reading: ASUS recommends retiring 239 laptop models instead of fixing vulnerable driver",
+      "published_utc": "2026-12-30T07:52:10+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -7370,7 +7381,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 09:28:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 09:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cc0a46b1392bd641eca9e4bc4b4ff0c3\"",
@@ -7384,14 +7395,14 @@
       "etag": "W/\"f94ab62ebd43853a1b6c6b5d2ffda73d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b34cf39-abc\"",
-      "last_modified": "Wed, 30 Dec 2026 09:30:33 GMT"
+      "etag": "W/\"6b34d640-abc\"",
+      "last_modified": "Wed, 30 Dec 2026 10:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 09:30:54 GMT"
+      "last_modified": "Wed, 30 Dec 2026 10:01:10 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"52a7af3d6e9a11095df40021f346f4d3\"",
@@ -7402,5 +7413,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T09:31:31.157684+00:00"
+  "updated_utc": "2026-12-30T10:01:17.922047+00:00"
 }
