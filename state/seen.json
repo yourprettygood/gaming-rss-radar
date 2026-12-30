@@ -1,5 +1,7 @@
 {
   "seen": {
+    "ed01904cb24914aaa100": "2026-12-30T13:00:00+00:00",
+    "90f4b704f646b38593c3": "2026-12-30T13:00:00+00:00",
     "e29c7f1c97d6a2681340": "2026-12-30T12:30:00+00:00",
     "eec6563b800337dcaf78": "2026-12-30T12:00:00+00:00",
     "001a557b2ae9d17e215d": "2026-12-30T12:00:00+00:00",
@@ -4497,35 +4499,9 @@
     "9625cd0d0c3f3ef2db6f": "2026-11-17T08:55:00+00:00",
     "988588983060c34e9185": "2026-11-17T07:00:00+00:00",
     "1463148cbf20f77d4924": "2026-11-17T01:00:00+00:00",
-    "eab132bd35bba38b9b72": "2026-11-16T21:47:16+00:00",
-    "52eee2bb21a8e5dbec3a": "2026-11-16T21:16:00+00:00",
-    "c22a9d32e8ef8c53df03": "2026-11-16T20:05:40+00:00"
+    "eab132bd35bba38b9b72": "2026-11-16T21:47:16+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "geforce-rtx-5060-catches-fire-restarts",
-      "summary": "GeForce RTX 5060 reportedly catches fire twice during PC restart",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-27T13:01:57.296241+00:00",
-      "url": "https://videocardz.com/newz/geforce-rtx-5060-reportedly-catches-fire-twice-in-six-seconds-as-pc-restarts",
-      "tier": "RED"
-    },
-    {
-      "topic": "asus-removes-next-gen-gpus-ces-2027-announcement",
-      "summary": "ASUS edits CES 2027 press release removing next-gen GPU mention",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-27T13:31:42.629745+00:00",
-      "url": "https://videocardz.com/newz/asus-drops-next-generation-graphics-cards-from-ces-2027-announcement",
-      "tier": "HOT"
-    },
-    {
-      "topic": "naughty-dog-intergalactic-ps5-release-window-rumor",
-      "summary": "Rumor sets Naughty Dog's Intergalactic release window to Fall 2027",
-      "source": "Push Square",
-      "sent_utc": "2026-12-27T13:31:42.629745+00:00",
-      "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
-      "tier": "HOT"
-    },
     {
       "topic": "steam-deck-sales-drop-76-percent-2026",
       "summary": "Steam Deck sales dropped 76 percent in 2026",
@@ -4757,6 +4733,14 @@
       "sent_utc": "2026-12-30T08:31:51.106425+00:00",
       "url": "https://www.dsogaming.com/pc-ports/gears-of-war-judgment-gets-new-unofficial-pc-port-with-path-tracing/",
       "tier": "HOT"
+    },
+    {
+      "topic": "stalker-2-second-dlc-teaser-2027",
+      "summary": "GSC Game World teases next STALKER 2 DLC for 2027 release",
+      "source": "Insider Gaming",
+      "sent_utc": "2026-12-30T13:31:57.774935+00:00",
+      "url": "https://insider-gaming.com/stalker-2-dlc-trailer-uploaded-gsc-game-world/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4768,22 +4752,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "5",
-        "aco",
-        "amd",
-        "compiler",
-        "gains",
-        "in",
-        "mesa",
-        "rdna",
-        "shader",
-        "support"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-28T13:18:39+00:00"
-    },
     {
       "tokens": [
         "ai",
@@ -6398,9 +6366,60 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-30T10:35:41+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "dlc",
+        "second",
+        "stalker",
+        "teased",
+        "window"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-30T13:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "12",
+        "2",
+        "feature",
+        "in",
+        "love",
+        "ports",
+        "see",
+        "to",
+        "we"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-30T13:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "stalker-2-second-dlc-teaser-2027",
+      "title": "Второе DLC для S.T.A.L.K.E.R. 2 затизерили с релизом в 2027 году",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/stalker-2-dlc-trailer-uploaded-gsc-game-world/",
+      "summary": "Студия GSC Game World опубликовала пятиминутный тизер, предположительно посвященный следующему дополнению для S.T.A.L.K.E.R. 2. Согласно опубликованному материалу, релиз данного DLC запланирован на 2027 год.",
+      "published_utc": "2026-12-30T13:31:57.774935+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "90f4b704f646b38593c3",
+      "title": "Feature: 12 Nintendo Switch 2 Ports We'd Love To See In 2027",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/12-nintendo-switch-2-ports-wed-love-to-see-in-2027",
+      "summary": "Spectator port.\n2026 brought a good crop of totally fresh Switch 2 games, but it was also a bumper year for ports and remakes.\nWhether you picked up classics like Elden Ring , Resident Evil 4 , or Indiana Jones and the Great Circle for the first time on Nintendo's console, or double-dipped for some portable play, things might have felt a bit familiar , even when the quality was undeniable.\nRead the full article on ni",
+      "published_utc": "2026-12-30T13:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "e29c7f1c97d6a2681340",
       "title": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak",
@@ -7238,31 +7257,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "gta-6-upcoming-patch-vignette-complaint",
-      "title": "GTA 6: Rockstar позволит отключить раздражающее затемнение по краям экрана",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
-      "summary": "Датамайнер Tex2 обнаружил в файлах игры скрытую настройку «Softens camera vignetting effects», которая позволит уменьшить эффект виньетирования. Функция была добавлена в недавнем патче, но пока скрыта от игроков; ожидается, что Rockstar активирует её на стороне сервера после новогодних праздников.",
-      "published_utc": "2026-12-29T13:31:40.244224+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Push Square, GAMINGbible, Mashable, RockstarINTEL)"
-    },
-    {
-      "id": "94d6d007352616001010",
-      "title": "VZMORE teases AMD Zen6 mini-PC with replaceable LPCAMM2-8533 memory",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/vzmore-teases-amd-zen6-mini-pc-with-replaceable-lpcamm2-8533-memory",
-      "summary": "VZMORE brings removable LPDDR5X memory to AMD mini-PCs VZMORE has announced plans to showcase its AX9 Max Gen 2 mini-PC at CES 2027. The system will feature a next-generation AMD...\nKeep on reading: VZMORE teases AMD Zen6 mini-PC with replaceable LPCAMM2-8533 memory",
-      "published_utc": "2026-12-29T13:08:48+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7278,28 +7272,28 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 13:00:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 13:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"cc0a46b1392bd641eca9e4bc4b4ff0c3\"",
-      "last_modified": "Wed, 30 Dec 2026 05:05:01 GMT"
+      "etag": "\"73f74fa4515d36752a4f7c03c7188abc\"",
+      "last_modified": "Wed, 30 Dec 2026 13:18:14 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"848b95670902c3f168073fef31f57c55\"",
-      "last_modified": "Wed, 30 Dec 2026 12:00:00 GMT"
+      "etag": "W/\"452a5e8161bbf9c0006699da8806200f\"",
+      "last_modified": "Wed, 30 Dec 2026 13:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"d9bd9b2eed28ed04045d59d9e5e18773\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b350070-abc\"",
-      "last_modified": "Wed, 30 Dec 2026 13:00:32 GMT"
+      "etag": "W/\"6b350779-abd\"",
+      "last_modified": "Wed, 30 Dec 2026 13:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 13:01:04 GMT"
+      "last_modified": "Wed, 30 Dec 2026 13:31:16 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7310,5 +7304,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T13:01:39.265583+00:00"
+  "updated_utc": "2026-12-30T13:31:59.528813+00:00"
 }
