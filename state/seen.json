@@ -4778,62 +4778,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "240hz",
-        "32",
-        "4k",
-        "520hz",
-        "asrock",
-        "inch",
-        "ips",
-        "mode",
-        "monitors",
-        "tandem",
-        "triple",
-        "unveils"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-28T11:49:03+00:00"
-    },
-    {
-      "tokens": [
-        "best",
-        "counter",
-        "moments",
-        "of",
-        "strike"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-28T12:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "answers",
-        "both",
-        "eat",
-        "explained",
-        "gta",
-        "in",
-        "mutated",
-        "solution",
-        "strawberry",
-        "you"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-28T12:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "point",
-        "predictions",
-        "talking"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-28T12:00:00+00:00"
-    },
-    {
-      "tokens": [
         "as",
         "christmas",
         "development",
@@ -7286,66 +7230,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "17bd31ba87849b320cc0",
-      "title": "NYT Connections Hints Today (#1297)—Answers for Tuesday, December 29",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-29-1297/",
-      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
-      "published_utc": "2026-12-29T12:00:40+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "a77baf7b22baedea60e8",
-      "title": "Where is Mandy’s House in GTA 6? Location & How To Enter, Explained",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/mandys-house-gta-6-location/",
-      "summary": "Lucia was temporarily dropped from the headlines in GTA 6 once players discovered Mandy, so find out where her house is.",
-      "published_utc": "2026-12-29T12:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "af56c910a2b390870635",
-      "title": "Opinion: Metroid Prime 4 Does This One Thing Better Than Any Other Nintendo Game",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/opinion-metroid-prime-4-does-this-one-thing-better-than-any-other-nintendo-game",
-      "summary": "Remappy days.\nOver the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in January. Enjoy!\nThe long-awaited Metroid Prime 4: Beyond finally released in December, and well, not everyone is happy with it.\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-29T12:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "6d01f3557cf0269d1011",
-      "title": "Overclocker unlocks all 10,240 CUDA cores on GeForce RTX 4080",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/overclocker-unlocks-all-10240-cuda-cores-on-geforce-rtx-4080",
-      "summary": "Modder successfully enables disabled CUDA cores on GeForce RTX 4080 and RTX 4090 GeForce RTX 40 GPU modification delivers first successful results. Following our coverage of the new method to...\nKeep on reading: Overclocker unlocks all 10,240 CUDA cores on GeForce RTX 4080",
-      "published_utc": "2026-12-29T11:39:19+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "moore-threads-dlss-competitor-mtagr",
-      "title": "Китайский ответ DLSS: Moore Threads представила технологию MTAGR с генерацией кадров",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/chinas-moore-threads-launches-dlss-competitor-with-ai-upscaling-and-frame-generation",
-      "summary": "Компания Moore Threads раскрыла детали технологии MTAGR для видеокарты MTT S180 на архитектуре Huagang. На презентации завили о превосходстве над NVIDIA DLSS (сравнили с Preset K): в тестовой сцене PSNR составил 38.33 против 35.89 у конкурента. SDK поддерживает MUSA, Direct3D 12 и Vulkan, но список игр и реальное влияние на FPS пока не названы.",
-      "published_utc": "2026-12-29T11:31:09.544061+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7361,7 +7245,7 @@
       "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 11:28:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 11:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cc0a46b1392bd641eca9e4bc4b4ff0c3\"",
@@ -7375,14 +7259,14 @@
       "etag": "W/\"f94ab62ebd43853a1b6c6b5d2ffda73d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b34eb59-abe\"",
-      "last_modified": "Wed, 30 Dec 2026 11:30:33 GMT"
+      "etag": "W/\"6b34f260-abc\"",
+      "last_modified": "Wed, 30 Dec 2026 12:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Tue, 29 Dec 2026 15:52:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 11:30:53 GMT"
+      "last_modified": "Wed, 30 Dec 2026 12:00:07 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7393,5 +7277,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T11:30:57.707597+00:00"
+  "updated_utc": "2026-12-30T12:01:08.925786+00:00"
 }
