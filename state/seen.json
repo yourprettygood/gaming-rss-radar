@@ -1,7 +1,9 @@
 {
   "seen": {
+    "878045efe29f75563917": "2026-12-30T19:27:52+00:00",
     "ff21574c561f2c2b981d": "2026-12-30T18:00:00+00:00",
     "e8dfc5c14f20cc7106b4": "2026-12-30T17:20:00.620000+00:00",
+    "fecfa868707d71e1fe53": "2026-12-30T17:15:36+00:00",
     "2fe4b865b7636286fa13": "2026-12-30T17:12:50+00:00",
     "b7e398509e1af43bff35": "2026-12-30T17:08:56+00:00",
     "0ed01a77ea3ccf74305f": "2026-12-30T17:07:23+00:00",
@@ -4497,19 +4499,9 @@
     "216d14e5242de304a352": "2026-11-19T13:00:19+00:00",
     "ac70bb6ead5c946b7d91": "2026-11-19T11:53:00+00:00",
     "86eb0a252520b1a13ef9": "2026-11-19T11:52:10+00:00",
-    "291f14f7992b2e7dd4d1": "2026-11-19T11:04:00+00:00",
-    "fd20d68be2a8004c7e84": "2026-11-19T10:03:40+00:00",
-    "ac1cbcd9e81faec93efe": "2026-11-19T07:36:00+00:00"
+    "291f14f7992b2e7dd4d1": "2026-11-19T11:04:00+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "nintendo-switch-2-unofficial-steam-client-windows-games",
-      "summary": "Unofficial Steam client brings Windows games to Nintendo Switch 2",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-27T19:31:03.051270+00:00",
-      "url": "https://videocardz.com/newz/nintendo-switch-2-gets-unofficial-steam-client-capable-of-running-windows-games-locally",
-      "tier": "RED"
-    },
     {
       "topic": "fallout-4-rtx-path-tracing-mod-free",
       "summary": "Fallout 4 RTX Path Tracing Mod Released Free",
@@ -4733,6 +4725,14 @@
       "sent_utc": "2026-12-30T17:31:50.685467+00:00",
       "url": "https://videocardz.com/newz/playstation-portal-gets-android-15-with-new-q-hen-jailbreak",
       "tier": "RED"
+    },
+    {
+      "topic": "amd-rdna-5-alphatrion2-gpus-testing",
+      "summary": "AMD RDNA 5 AlphaTrion2 GPUs tested in three configurations",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-30T19:31:09.730558+00:00",
+      "url": "https://videocardz.com/newz/amd-reportedly-testing-rdna-5-alphatrion2-gpus-with-44-48-and-64-compute-units",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -6414,9 +6414,60 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-30T16:23:33+00:00"
+    },
+    {
+      "tokens": [
+        "44",
+        "48",
+        "5",
+        "64",
+        "alphatrion2",
+        "amd",
+        "compute",
+        "gpus",
+        "rdna",
+        "testing",
+        "units"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-30T17:15:36+00:00"
+    },
+    {
+      "tokens": [
+        "dsogaming",
+        "of",
+        "year"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-30T19:27:52+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "amd-rdna-5-alphatrion2-gpus-testing",
+      "title": "Слух: AMD тестирует архитектуру RDNA 5 в версиях на 44, 48 и 64 CU",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/amd-reportedly-testing-rdna-5-alphatrion2-gpus-with-44-48-and-64-compute-units",
+      "summary": "По данным инсайдера SixPie с форума AnandTech, AMD тестирует графические процессоры RDNA 5 под кодовым названием AlphaTrion2 в трех конфигурациях с 44, 48 и 64 вычислительными блоками (CU). В драйверах обнаружено 17 вариантов AT2 и упоминания APU Gorgon Halo, Medusa, Bumblebee и GBR. Ранние инженерные образцы маскируются под серию Radeon RX 9070 и могут быть ограничены частотой 1 ГГц.",
+      "published_utc": "2026-12-30T19:31:09.730558+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Слух подтвержден утечкой из драйверов AMD и информацией инсайдеров SixPie и Kepler_L2."
+    },
+    {
+      "id": "878045efe29f75563917",
+      "title": "Here Are DSOGaming’s Games of the Year 2026",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/articles/here-are-dsogamings-games-of-the-year-2026/",
+      "summary": "2026 has been an interesting year. So, before we publish our list of the best-optimized PC games of 2026, it’s time to take a look at the games we enjoyed the most. Here are the GOTY picks from John, Spencer, Stephen, and pirovash88. Spencer’s GOTY 2026: Pragmata Capcom has delivered something special with Pragmata. In … Continue reading Here Are DSOGaming’s Games of the Year 2026 →",
+      "published_utc": "2026-12-30T19:27:52+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ff21574c561f2c2b981d",
       "title": "17 Biggest PC Games & Exclusives Coming in 2027",
@@ -7101,22 +7152,6 @@
         "reposts": 0,
         "replies": 0
       }
-    },
-    {
-      "id": "0b0eee8d7fd4e4cca96b",
-      "title": "Steam: Best of 2026 store.steampowered.com/charts/besto...",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5tf3th6422g",
-      "summary": "Steam: Best of 2026 store.steampowered.com/charts/besto...\n\nTop 100 products released in 2026, by revenue\n* List generated Dec 15th. Will update with final data on Jan 15th, 2027\n[Bluesky engagement: 10 likes, 1 reposts, 1 replies]",
-      "published_utc": "2026-12-29T19:26:16.227000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 10,
-        "reposts": 1,
-        "replies": 1
-      }
     }
   ],
   "feed_cache": {
@@ -7132,7 +7167,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 18:58:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 19:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"cf39759d56015f06fe1c39bbc74a2028\"",
@@ -7143,17 +7178,17 @@
       "last_modified": "Wed, 30 Dec 2026 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"d9bd9b2eed28ed04045d59d9e5e18773\""
+      "etag": "W/\"0d6c40bfdd4594d633dc015f90fac974\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3554d0-add\"",
-      "last_modified": "Wed, 30 Dec 2026 19:00:32 GMT"
+      "etag": "W/\"6b355bd9-ae0\"",
+      "last_modified": "Wed, 30 Dec 2026 19:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 18:59:41 GMT"
+      "last_modified": "Wed, 30 Dec 2026 19:30:55 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7164,5 +7199,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T19:01:07.377220+00:00"
+  "updated_utc": "2026-12-30T19:31:10.208430+00:00"
 }
