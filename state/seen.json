@@ -1,5 +1,6 @@
 {
   "seen": {
+    "de65c92aee6e2445f545": "2026-12-30T16:00:00+00:00",
     "085f906f7bbb6c48a2a0": "2026-12-30T15:01:40+00:00",
     "7eb01b9db271249294a9": "2026-12-30T15:00:00+00:00",
     "e77286c47b46d1569a74": "2026-12-30T14:42:06.096000+00:00",
@@ -4498,18 +4499,9 @@
     "869641000e0196be0136": "2026-11-18T09:12:10+00:00",
     "d61ad1d8558beed8c0d1": "2026-11-18T05:28:00+00:00",
     "767b11037d01cb339854": "2026-11-17T22:24:00+00:00",
-    "394d2f6cef2b20e67fac": "2026-11-17T21:20:51+00:00",
-    "e121c1a3e1fb0cbd517c": "2026-11-17T17:33:10+00:00"
+    "394d2f6cef2b20e67fac": "2026-11-17T21:20:51+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "steam-deck-sales-drop-76-percent-2026",
-      "summary": "Steam Deck sales dropped 76 percent in 2026",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-27T15:31:36.112894+00:00",
-      "url": "https://videocardz.com/newz/steam-deck-sales-reportedly-fell-by-76-in-2026-amid-price-hikes",
-      "tier": "HOT"
-    },
     {
       "topic": "gtx-1080-ti-doom-the-dark-ages-mod",
       "summary": "GTX 1080 Ti runs DOOM: The Dark Ages via mod",
@@ -4760,51 +4752,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "channeling",
-        "era",
-        "how",
-        "indie",
-        "modern",
-        "original"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-28T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "brilliant",
-        "control",
-        "is",
-        "of",
-        "quirkiness",
-        "remedy",
-        "resonant",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-28T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "avoid",
-        "biggest",
-        "mistakes",
-        "mon",
-        "needs",
-        "on",
-        "pok",
-        "scarlet",
-        "to",
-        "violet",
-        "waves"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-28T16:00:30+00:00"
-    },
     {
       "tokens": [
         "11",
@@ -5584,18 +5531,6 @@
     {
       "tokens": [
         "10",
-        "in",
-        "play",
-        "plus",
-        "to",
-        "top"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-28T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "10",
         "best",
         "in",
         "must",
@@ -6330,9 +6265,39 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-30T15:01:40+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "can",
+        "crazy",
+        "deliver",
+        "delivers",
+        "goods",
+        "it",
+        "passengers",
+        "taxi",
+        "tour",
+        "well",
+        "world"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-30T16:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "de65c92aee6e2445f545",
+      "title": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/crazy-taxi-world-tour-2027/",
+      "summary": "2027 Preview: Sega's reboot shows potential from what we've played, but needs to nail the landing…\nSource",
+      "published_utc": "2026-12-30T16:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "085f906f7bbb6c48a2a0",
       "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
@@ -6963,128 +6928,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: VideoCardz"
-    },
-    {
-      "id": "6e8e0256e887f318726a",
-      "title": "Intergalactic: The Heretic Prophet could mark Naughty Dog’s biggest creative risk in decades",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/intergalactic-the-heretic-prophet/",
-      "summary": "2027 Preview: It'll soon finally be time to see what's next from PlayStation's A1 studio…\nSource",
-      "published_utc": "2026-12-29T16:00:22+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "28c8bbea917d6fce419f",
-      "title": "Behind Closed Doors: The Unique Personalities of XBOX Studios",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/",
-      "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine . You can see the original article, and so much more, right here .\nEvery studio is unique – from the people who make them up, to their histories in the industry, to the cultures that form inside them. They might all make games, but the way they make them – and the way they interact with one another while making them – can be wildly different.\nHe",
-      "published_utc": "2026-12-29T16:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "61e9ff8ddb8a4bf099d5",
-      "title": "10 Best Games You Must Play On Nintendo Switch Online In 2026",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/10-best-games-you-must-play-on-nintendo-switch-online-in-2026/",
-      "summary": "While there are many games available on Nintendo Switch Online and more are still being added, these are the 10 we think you should play.",
-      "published_utc": "2026-12-29T16:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "336a5f6e2190e74e6d83",
-      "title": "Feature: Love Thy Timburr, Or How I Learned To Love All Pokémon In Pokopia",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/love-thy-timburr-or-how-i-learned-to-love-all-pokemon-in-pokopia",
-      "summary": "From Conkledurr to Pawmo.\nYou can probably judge a person by asking what their favourite Pokémon are. I could wax lyrical about Dragapult's cute chunky tail, or how Salazzle dazzled when she first crawled onto the scene, or Totodile’s big eyes and big jaw. Yeah, okay, I like lizards and lizard-adjacent monsters.\nBut with well over 1000 of the critters, you can’t love them all, can you? I don’t really ever think of Vo",
-      "published_utc": "2026-12-29T16:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "eb1c7e5836542df5aaba",
-      "title": "LiquidHaus builds GeForce RTX 4090 PC with massive 540mm and 560mm radiators",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/liquidhaus-builds-geforce-rtx-4090-pc-with-massive-540mm-and-560mm-radiators",
-      "summary": "LiquidHaus introduces $600 open-frame PC case built around a 540mm radiator LiquidHaus has introduced the ISO XL, a larger version of its open-frame PC chassis designed for custom liquid cooling....\nKeep on reading: LiquidHaus builds GeForce RTX 4090 PC with massive 540mm and 560mm radiators",
-      "published_utc": "2026-12-29T15:52:35+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "b42851ccfdbffeb9b65d",
-      "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
-      "summary": "The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI.\nRead more",
-      "published_utc": "2026-12-29T15:52:10+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "125d7f447f161b89d338",
-      "title": "AYANEO Controller FLEX Hands On – Built-In MicroSD, TMR Sticks!",
-      "source": "YouTube: The Game Awards",
-      "url": "https://www.youtube.com/watch?v=fpOKc6ZDaso",
-      "summary": "The new AYANEO Controller FLEX is a $69 wired USB-C telescopic controller that does something most mobile controllers don't: it adds a built-in microSD card reader (up to 2TB) directly to your Android phone or 8-inch tablet—meaning you can carry your entire ROM library or PC emulation games on the controller and swap devices without popping the card out.\nLearn More Here:\nFollow Me On Twitter:\nFollow Me On Instagram:\n",
-      "published_utc": "2026-12-29T15:38:54+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "digital-foundry-ps5-qssr-updates-tested",
-      "title": "Digital Foundry протестировала обновление QSSR на базовой PS5",
-      "source": "YouTube: Digital Foundry",
-      "url": "https://www.youtube.com/watch?v=bJOCy5eqIOo",
-      "summary": "Специалисты Digital Foundry проверили вторую волну игр с поддержкой QSSR на базовой PS5. Обновление улучшило качество изображения в Marvel's Spider-Man 2, Control Resonant (заменив AMD FSR) и No Man's Sky, хотя технология всё же уступает выделенному числу кремния PSSR на PS5 Pro.",
-      "published_utc": "2026-12-29T15:32:53.530383+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (PlayStation.Blog, IGN, Gematsu)"
-    },
-    {
-      "id": "gta-6-actor-suing-rockstar-likeness-boobie-ike",
-      "title": "Актёр подал в суд на Rockstar из-за сходства с персонажем GTA 6",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/gta-vi-actor-suing-rockstar-over-main-character-appearance/",
-      "summary": "Актёр Джордж Энтони Ричардсон подал иск против Rockstar Games и Take-Two 22 декабря 2026 года в Нью-Йорке. Он утверждает, что компания без разрешения использовала его внешность и черты лица для создания второстепенного персонажа Буби Айка (Boobie Ike), хотя в титрах указан Майк Форбс, а работа самого Ричардсона оформлена как «Local Population» в рамках дополнительного мокапа.",
-      "published_utc": "2026-12-29T15:32:53.530383+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (TMZ, GAMINGbible, PlayStation LifeStyle)"
-    },
-    {
-      "id": "warhammer-40000-dark-heresy-delayed-february-2027",
-      "title": "Owlcat Games перенесла Warhammer 40,000: Dark Heresy на 2027 год",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
-      "summary": "Студия Owlcat Games официально перенесла релиз своей партийной сюжетной cRPG Warhammer 40,000: Dark Heresy. Новая дата выхода игры назначена на 25 февраля 2027 года.",
-      "published_utc": "2026-12-29T15:32:53.530383+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7096,15 +6939,15 @@
       "last_modified": "Tue, 29 Dec 2026 19:05:20 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"aedd284b3a65d222f29cc657278a34f0\"",
-      "last_modified": "Mon, 28 Dec 2026 16:00:00 GMT"
+      "etag": "\"7f60523cf2dcfd9cd4d12768f27822fc\"",
+      "last_modified": "Mon, 28 Dec 2026 16:00:27 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 15:28:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 15:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"bdbcfcf7d027184972d2dcb7ea76ecc6\"",
-      "last_modified": "Wed, 30 Dec 2026 14:42:44 GMT"
+      "etag": "\"c548ef0dc1ae8b01c9eff747bf5f4462\"",
+      "last_modified": "Wed, 30 Dec 2026 15:53:57 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"b038c332856a53ff45d0bdcf0947bfbf\"",
@@ -7114,14 +6957,14 @@
       "etag": "W/\"d9bd9b2eed28ed04045d59d9e5e18773\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b352398-af0\"",
-      "last_modified": "Wed, 30 Dec 2026 15:30:32 GMT"
+      "etag": "W/\"6b352aa1-add\"",
+      "last_modified": "Wed, 30 Dec 2026 16:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 15:01:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 15:30:38 GMT"
+      "last_modified": "Wed, 30 Dec 2026 16:00:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7132,5 +6975,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-29T22:01:10.444981+00:00",
-  "updated_utc": "2026-12-30T15:31:31.577011+00:00"
+  "updated_utc": "2026-12-30T16:01:07.191975+00:00"
 }
