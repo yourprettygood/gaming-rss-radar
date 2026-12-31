@@ -7270,18 +7270,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "d58ee7e14d0d7575d57c",
-      "title": "Street Fighter's 40th Anniversary Celebrations Start Very Soon",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
-      "summary": "\"The 40th anniversary celebration period will be a playful one\".\n2026 has been quite a big year for Street Fighter with the release of a new live-action movie, but next year should be even bigger with the series' celebrating its 40th anniversary.\nAlthough the anniversary doesn't technically take place until the end of August, Capcom will apparently be starting celebrations as soon as the date rolls over to the new ye",
-      "published_utc": "2026-12-30T03:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7297,7 +7285,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 02:28:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 02:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"5411a52ceeda53b7a6c4c912ef892f32\"",
@@ -7311,14 +7299,14 @@
       "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b35be49-adf\"",
-      "last_modified": "Thu, 31 Dec 2026 02:30:33 GMT"
+      "etag": "W/\"6b35c551-ade\"",
+      "last_modified": "Thu, 31 Dec 2026 03:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 02:27:40 GMT"
+      "last_modified": "Thu, 31 Dec 2026 02:59:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7329,5 +7317,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T02:31:17.683998+00:00"
+  "updated_utc": "2026-12-31T03:01:02.119694+00:00"
 }
