@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e6130b5af560c87b8dc5": "2026-12-31T14:57:00+00:00",
     "efa60aae43ded1d55a51": "2026-12-31T14:15:01.370000+00:00",
     "d392376c85675658090b": "2026-12-31T14:14:44+00:00",
     "d2b3e4608614c27995c8": "2026-12-31T14:13:40+00:00",
@@ -12,6 +13,7 @@
     "471473fcb1dbfdd8f149": "2026-12-31T13:16:26+00:00",
     "bf77a521c24abbde04f1": "2026-12-31T13:02:25+00:00",
     "4706624ceb9cc3c74234": "2026-12-31T12:45:46+00:00",
+    "9945ef7b2c54166ed7f3": "2026-12-31T12:37:29+00:00",
     "292c1c9c471b3ddc7759": "2026-12-31T12:29:58+00:00",
     "44e816b2fe6af24c4c14": "2026-12-31T12:16:28+00:00",
     "0aa3b97903526d5cd53b": "2026-12-31T12:00:00+00:00",
@@ -4497,19 +4499,9 @@
     "aa675aed6c76a7f85f76": "2026-11-20T21:29:17+00:00",
     "a591e86511fb86bfb643": "2026-11-20T20:24:00+00:00",
     "d0aac8b117ab385b7ef8": "2026-11-20T20:02:00+00:00",
-    "7bf9372d8106b2bf153c": "2026-11-20T20:02:00+00:00",
-    "3d7e1a76e45e2a2c55ec": "2026-11-20T19:35:00+00:00",
-    "2b5d0c13e75ba0748c39": "2026-11-20T19:28:10+00:00"
+    "7bf9372d8106b2bf153c": "2026-11-20T20:02:00+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "ps5-linux-multi-boot-m2-support",
-      "summary": "PS5 gets Linux multi-boot support and direct M.2 drive booting",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-28T14:31:30.015292+00:00",
-      "url": "https://videocardz.com/newz/playstation-5-gains-linux-multi-boot-support-and-m-2-booting-without-usb",
-      "tier": "HOT"
-    },
     {
       "topic": "nvidia-rtx-40-cuda-cores-unlocked-mod",
       "summary": "Modders unlock disabled CUDA cores on RTX 40 series",
@@ -4897,23 +4889,6 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-29T16:00:22+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "ally",
-        "amd",
-        "by",
-        "frame",
-        "free",
-        "generation",
-        "npu",
-        "powered",
-        "rog",
-        "tool"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-29T14:48:08+00:00"
     },
     {
       "tokens": [
@@ -6024,23 +5999,6 @@
     },
     {
       "tokens": [
-        "000",
-        "12",
-        "500",
-        "awakening",
-        "com",
-        "drag",
-        "dragonsword",
-        "gematsu",
-        "sales",
-        "top",
-        "www"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-29T14:58:29.354000+00:00"
-    },
-    {
-      "tokens": [
         "best",
         "fighting",
         "insider",
@@ -6360,9 +6318,50 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-31T14:14:44+00:00"
+    },
+    {
+      "tokens": [
+        "1080p60",
+        "adds",
+        "capture",
+        "card",
+        "homebrew",
+        "streaming",
+        "without"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-31T12:37:29+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "development",
+        "ended",
+        "goes",
+        "open",
+        "source",
+        "spector",
+        "thick",
+        "thieves",
+        "warren"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-31T14:57:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "e6130b5af560c87b8dc5",
+      "title": "Warren Spector's Thick as Thieves goes open source now that development has ended",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+      "summary": "Warren Spector's stealth heist game Thick as Thieves has gone open source now developer OtherSide Entertainment has ended active development.\nRead more",
+      "published_utc": "2026-12-31T14:57:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "efa60aae43ded1d55a51",
       "title": "Melty Blood: Twi-Lumina 'Satsuki Yumizuka' battle trailer, opening animation www.gematsu.com/2026/12/melt...",
@@ -6516,6 +6515,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Текст первоисточника полностью заблокирован защитой Cloudflare, подробности мода требуют проверки."
+    },
+    {
+      "id": "9945ef7b2c54166ed7f3",
+      "title": "PS5 homebrew adds 1080p60 gameplay streaming without a capture card",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/ps5-homebrew-adds-1080p60-gameplay-streaming-without-a-capture-card",
+      "summary": "Jailbroken PS5 consoles get browser-based gameplay streaming PS5 REBORN brings gameplay streaming to web browsers. The developers of PS5 REBORN have released version 2.1 Beta of their unofficial PlayStation 5...\nKeep on reading: PS5 homebrew adds 1080p60 gameplay streaming without a capture card",
+      "published_utc": "2026-12-31T12:37:29+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "292c1c9c471b3ddc7759",
@@ -7046,46 +7057,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "e77286c47b46d1569a74",
-      "title": "Zenless Zone Zero version 3.5 update 'In Our Times' launches January 13, 2027 www.gematsu.com/2026/12/zenl...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5vfomnuzs2c",
-      "summary": "Zenless Zone Zero version 3.5 update 'In Our Times' launches January 13, 2027 www.gematsu.com/2026/12/zenl...\n[Bluesky engagement: 8 likes, 1 reposts, 0 replies]",
-      "published_utc": "2026-12-30T14:42:06.096000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 8,
-        "reposts": 1,
-        "replies": 0
-      }
-    },
-    {
-      "id": "5b655ecb47d70cb06923",
-      "title": "Zenless Zone Zero version 3.5 update ‘In Our Times’ launches January 13, 2027",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/zenless-zone-zero-version-3-5-update-in-our-times-launches-january-13-2027",
-      "summary": "The version 3.5 update for Zenless Zone Zero, dubbed “In Our Times,” will launch on …\nSource",
-      "published_utc": "2026-12-30T14:41:55+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "nvidia-rtx-5090-unofficial-sli-mod-3dmark",
-      "title": "Оверклокеры неофициально включили SLI на двух RTX 5090 и ворвались в топ 3DMark",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/nvidia-sli-is-back-geforce-rtx-5090-gets-unofficial-sli-support-to-break-3dmark-records",
-      "summary": "Энтузиасты Madness и Dr.Antoine разблокировали режим SLI на видеокартах GeForce RTX 5090 без мостика NVLink — передача данных идет через PCIe. В бенчмарке 3DMark Time Spy Extreme система Madness с двумя RTX 5090 и Intel Core i9-14900K набрала 40 160 баллов (3-е место в мире), а Dr.Antoine с i9-13900KF выбил 45 910 очков. Мод работает в DX12 и DX11, но софт пока не выложен в открытый доступ, а тестов в играх нет.",
-      "published_utc": "2026-12-30T14:31:47.566107+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7101,11 +7072,11 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 14:30:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 15:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"1602d5690b8c3d54c569d5a875b721e6\"",
-      "last_modified": "Thu, 31 Dec 2026 14:16:05 GMT"
+      "etag": "\"d9c9153db036fc727dab966d45d76245\"",
+      "last_modified": "Thu, 31 Dec 2026 14:57:49 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"eb16e7079ce99bc016f3032706ce3d9c\"",
@@ -7115,14 +7086,14 @@
       "etag": "W/\"432f011f0c7d831ac938354505710b74\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b366709-aac\"",
-      "last_modified": "Thu, 31 Dec 2026 14:30:33 GMT"
+      "etag": "W/\"6b366e10-aab\"",
+      "last_modified": "Thu, 31 Dec 2026 15:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Thu, 31 Dec 2026 14:13:40 GMT"
+      "last_modified": "Thu, 31 Dec 2026 14:57:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 14:30:38 GMT"
+      "last_modified": "Thu, 31 Dec 2026 14:57:48 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7133,5 +7104,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T14:31:25.098481+00:00"
+  "updated_utc": "2026-12-31T15:01:14.333034+00:00"
 }
