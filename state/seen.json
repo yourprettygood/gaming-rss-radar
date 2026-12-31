@@ -1,5 +1,7 @@
 {
   "seen": {
+    "ba947325f8358a40b943": "2026-12-31T16:57:30+00:00",
+    "4118af554066b5cc6f4e": "2026-12-31T16:43:18+00:00",
     "22a3212a141a0c844063": "2026-12-31T16:00:38+00:00",
     "a4e49b4fc1e7ad659303": "2026-12-31T16:00:00+00:00",
     "45a70e23294a809715cf": "2026-12-31T16:00:00+00:00",
@@ -10,6 +12,7 @@
     "5dda4023ad09fbbed2a8": "2026-12-31T15:00:00+00:00",
     "e6130b5af560c87b8dc5": "2026-12-31T14:57:00+00:00",
     "dce71170da0be2173f4c": "2026-12-31T14:55:46+00:00",
+    "6289f730a61ef820da0e": "2026-12-31T14:34:41+00:00",
     "efa60aae43ded1d55a51": "2026-12-31T14:15:01.370000+00:00",
     "d392376c85675658090b": "2026-12-31T14:14:44+00:00",
     "d2b3e4608614c27995c8": "2026-12-31T14:13:40+00:00",
@@ -4496,10 +4499,7 @@
     "06365f3a538868d4d5c6": "2026-11-23T00:49:00+00:00",
     "226d716c03f1269aab2a": "2026-11-22T20:30:00+00:00",
     "417729295d7f09acb12f": "2026-11-22T19:46:00+00:00",
-    "006843690534be3da685": "2026-11-22T16:43:00+00:00",
-    "92e12501a6c3a777977f": "2026-11-22T14:50:58+00:00",
-    "c7d974a5c5ec8cafc884": "2026-11-21T15:46:12+00:00",
-    "a0b5c154541f9be18363": "2026-11-21T15:22:33+00:00"
+    "006843690534be3da685": "2026-11-22T16:43:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4701,6 +4701,14 @@
       "sent_utc": "2026-12-31T15:32:09.450912+00:00",
       "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
       "tier": "HOT"
+    },
+    {
+      "topic": "russia-declares-4a-games-undesirable",
+      "summary": "Russia declares Metro developer 4A Games undesirable organization",
+      "source": "Eurogamer",
+      "sent_utc": "2026-12-31T17:01:27.126415+00:00",
+      "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4712,32 +4720,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "gta",
-        "mechanic",
-        "nerf",
-        "rockstar",
-        "silently",
-        "to",
-        "updates",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-29T16:57:50+00:00"
-    },
-    {
-      "tokens": [
-        "controller",
-        "introducing",
-        "lunar",
-        "special",
-        "wireless",
-        "year"
-      ],
-      "source": "YouTube: Xbox",
-      "first_seen_utc": "2026-12-29T17:00:19+00:00"
-    },
     {
       "tokens": [
         "christmas",
@@ -4789,22 +4771,6 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-29T18:29:42+00:00"
-    },
-    {
-      "tokens": [
-        "architecture",
-        "ax",
-        "explorer",
-        "in",
-        "intel",
-        "island",
-        "lake",
-        "razor",
-        "xe3pv3",
-        "xe5"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-29T16:34:12+00:00"
     },
     {
       "tokens": [
@@ -6303,9 +6269,96 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-31T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "another",
+        "closing",
+        "controller",
+        "flecks",
+        "gold",
+        "it",
+        "lunar",
+        "marking",
+        "red",
+        "special",
+        "time",
+        "year"
+      ],
+      "source": "Bluesky: Tom Warren",
+      "first_seen_utc": "2026-12-29T17:20:24.077000+00:00"
+    },
+    {
+      "tokens": [
+        "64gb",
+        "9600",
+        "geekom",
+        "lake",
+        "laptop",
+        "lpcamm2",
+        "memory",
+        "of",
+        "panther",
+        "teases"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-31T14:34:41+00:00"
+    },
+    {
+      "tokens": [
+        "1886",
+        "ambient",
+        "occlusion",
+        "order",
+        "ray",
+        "support",
+        "tracing"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-31T16:43:18+00:00"
+    },
+    {
+      "tokens": [
+        "2039",
+        "4a",
+        "before",
+        "declares",
+        "developer",
+        "metro",
+        "russia",
+        "undesirable",
+        "weeks"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-31T16:57:30+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "russia-declares-4a-games-undesirable",
+      "title": "Разработчиков Metro 4A Games признали нежелательными в РФ",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+      "summary": "Генпрокуратура РФ внесла мальтийскую студию 4A Games в реестр нежелательных организаций 17 декабря. Покупка игр или стримы могут грозить преследованием. Релиз Metro 2039 на PS5, Xbox Series X/S и ПК намечен на 4 февраля 2027 года.",
+      "published_utc": "2026-12-31T17:01:27.126415+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Eurogamer, Neowin, The Nerd Stash)"
+    },
+    {
+      "id": "4118af554066b5cc6f4e",
+      "title": "The Order 1886 PC Gets Support for Ray Tracing Ambient Occlusion",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/pc-ports/the-order-1886-pc-gets-support-for-ray-tracing-ambient-occlusion/",
+      "summary": "Seecto has released a new fork of the unofficial PC port of The Order 1886, The Order 1886 RTX Enhanced, which adds support for Ray Tracing. To be more precise, the game now supports ray-traced ambient occlusion. So, let’s take a closer look at it. The Order 1886 RTX Enhanced brings new upscaling tools, ray … Continue reading The Order 1886 PC Gets Support for Ray Tracing Ambient Occlusion →",
+      "published_utc": "2026-12-31T16:43:18+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "22a3212a141a0c844063",
       "title": "Mega Man: Dual Override is giving fans what they wanted, but is it one-and-done?",
@@ -6435,6 +6488,18 @@
       "summary": "Digital Foundry is now fully independent! Join the DF Supporter Program and support the team:\nThe end of year festivities start to come to a close, but the DF #content continues as Oliver Mackenzie delivers his top five games of 2026 and thoughts on the year to come.\nExamine the DF Website:\n00:00 Introduction\n00:17 #5: Halo: Campaign Evolved\n02:26 #4: Star Wars: Galactic Racer\n04:04 #3: Forza Horizon 6\n07:04 #2: The ",
       "published_utc": "2026-12-31T14:55:46+00:00",
       "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "6289f730a61ef820da0e",
+      "title": "GEEKOM teases Panther Lake laptop with 64GB of LPCAMM2-9600 memory",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/geekom-teases-panther-lake-laptop-with-64gb-of-lpcamm2-9600-memory",
+      "summary": "GEEKOM exceeds Intel's published LPCAMM2 specifications GEEKOM has announced plans to showcase its GeekBook P14 Ultra laptop at CES 2027. The system features an Intel Core Ultra X7 358H processor...\nKeep on reading: GEEKOM teases Panther Lake laptop with 64GB of LPCAMM2-9600 memory",
+      "published_utc": "2026-12-31T14:34:41+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -6958,74 +7023,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "e98303456d1f0e5e012d",
-      "title": "Does This Man Have the Strangest Job at an XBOX Studio?",
-      "source": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/12/30/blizzard-historian-interview-xbox/",
-      "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine . You can see the original article, and so much more, right here .\nDevelopers, directors, testers, artists, writers – these are all gaming jobs we’re familiar with. But you might be less au fait with gaming historians –  the folk tasked with chronicling entire fictional universes to keep them on track.\nWhen I found out about Sean Copeland, Blizz",
-      "published_utc": "2026-12-30T17:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "0887d907be994faee238",
-      "title": "Merge pull request #22418 from github/updates",
-      "source": "GitHub DMCA",
-      "url": "https://github.com/github/dmca/commit/fa808f64352d0861f4f114074e37ec311a626e2e",
-      "summary": "Merge pull request #22418 from github/updates\nAdded 2026/12/2026-12-28-valve.md",
-      "published_utc": "2026-12-30T16:58:57+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "92ad2395847c192112a7",
-      "title": "PlayStation Plus Monthly Games lineup for January 2027 announced www.gematsu.com/2026/12/play...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5vmfqr6d22t",
-      "summary": "PlayStation Plus Monthly Games lineup for January 2027 announced www.gematsu.com/2026/12/play...\n[Bluesky engagement: 9 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-30T16:42:24.619000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 9,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "f7dfd0ebe84ecb238be7",
-      "title": "PlayStation Plus Monthly Games lineup for January 2027 announced",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/playstation-plus-monthly-games-lineup-for-january-2027-announced",
-      "summary": "Sony Interactive Entertainment has announced the January 2027 Monthly Games lineup for PlayStation Plus Essential …\nSource",
-      "published_utc": "2026-12-30T16:42:10+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "85137b48297e0441419a",
-      "title": "PS+ Essential titles for January blog.playstation.com/2026/12/30/p...",
-      "source": "Bluesky: Wario64",
-      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5vlupmlr22e",
-      "summary": "PS+ Essential titles for January blog.playstation.com/2026/12/30/p...\n\n-Ghost of Yōtei Legends\n-Kena: Bridge of Spirits\n-Party Animals\n-Tails of Iron 2: Whiskers of Winter\n[Bluesky engagement: 48 likes, 4 reposts, 9 replies]",
-      "published_utc": "2026-12-30T16:32:53.003000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 48,
-        "reposts": 4,
-        "replies": 9
-      }
     }
   ],
   "feed_cache": {
@@ -7041,7 +7038,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 16:26:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 16:56:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"d9c9153db036fc727dab966d45d76245\"",
@@ -7052,17 +7049,17 @@
       "last_modified": "Thu, 31 Dec 2026 16:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"432f011f0c7d831ac938354505710b74\""
+      "etag": "W/\"858b91ee4ce2a40da59545de11644c3f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b368328-ad3\"",
-      "last_modified": "Thu, 31 Dec 2026 16:30:32 GMT"
+      "etag": "W/\"6b368a30-ad2\"",
+      "last_modified": "Thu, 31 Dec 2026 17:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Thu, 31 Dec 2026 15:41:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 16:57:30 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 16:25:51 GMT"
+      "last_modified": "Thu, 31 Dec 2026 17:01:07 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7073,5 +7070,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T16:31:17.718403+00:00"
+  "updated_utc": "2026-12-31T17:01:27.696820+00:00"
 }
