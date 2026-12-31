@@ -1,5 +1,9 @@
 {
   "seen": {
+    "22a3212a141a0c844063": "2026-12-31T16:00:38+00:00",
+    "a5cf46f52e9a6883f828": "2026-12-31T15:41:00+00:00",
+    "a33cc4f091a1b13f3948": "2026-12-31T15:33:56+00:00",
+    "38bf783e0abce5e27044": "2026-12-31T15:30:00+00:00",
     "5dda4023ad09fbbed2a8": "2026-12-31T15:00:00+00:00",
     "e6130b5af560c87b8dc5": "2026-12-31T14:57:00+00:00",
     "dce71170da0be2173f4c": "2026-12-31T14:55:46+00:00",
@@ -4495,11 +4499,7 @@
     "a0b5c154541f9be18363": "2026-11-21T15:22:33+00:00",
     "5a4483c571a1121924e9": "2026-11-21T14:22:00+00:00",
     "ab28963108e6818ddab5": "2026-11-21T14:12:26+00:00",
-    "2ef7524029b76b5431e2": "2026-11-21T01:30:00+00:00",
-    "37c199567d94374f2fea": "2026-11-21T00:21:00+00:00",
-    "3d8e18e0267366d7c0ac": "2026-11-20T23:09:33+00:00",
-    "a2f98f2a7a549b5ad8fb": "2026-11-20T23:06:00+00:00",
-    "aa675aed6c76a7f85f76": "2026-11-20T21:29:17+00:00"
+    "2ef7524029b76b5431e2": "2026-11-21T01:30:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4714,102 +4714,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "ayaneo",
-        "built",
-        "controller",
-        "flex",
-        "hands",
-        "in",
-        "microsd",
-        "on",
-        "sticks",
-        "tmr"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-29T15:38:54+00:00"
-    },
-    {
-      "tokens": [
-        "abandon",
-        "ai",
-        "backlash",
-        "boycott",
-        "developer",
-        "it",
-        "marbles",
-        "on",
-        "review",
-        "stream",
-        "tools",
-        "twitch"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-29T15:52:10+00:00"
-    },
-    {
-      "tokens": [
-        "behind",
-        "closed",
-        "doors",
-        "of",
-        "personalities",
-        "studios",
-        "unique"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-29T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "best",
-        "in",
-        "must",
-        "on",
-        "online",
-        "play",
-        "you"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-29T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "feature",
-        "how",
-        "in",
-        "learned",
-        "love",
-        "mon",
-        "or",
-        "pok",
-        "pokopia",
-        "thy",
-        "timburr",
-        "to"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-29T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "biggest",
-        "creative",
-        "decades",
-        "dog",
-        "heretic",
-        "in",
-        "intergalactic",
-        "mark",
-        "naughty",
-        "prophet",
-        "risk"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-29T16:00:22+00:00"
-    },
-    {
-      "tokens": [
         "gta",
         "mechanic",
         "nerf",
@@ -4833,21 +4737,6 @@
       ],
       "source": "YouTube: Xbox",
       "first_seen_utc": "2026-12-29T17:00:19+00:00"
-    },
-    {
-      "tokens": [
-        "4090",
-        "540mm",
-        "560mm",
-        "builds",
-        "geforce",
-        "liquidhaus",
-        "massive",
-        "radiators",
-        "rtx"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-29T15:52:35+00:00"
     },
     {
       "tokens": [
@@ -5726,24 +5615,6 @@
     },
     {
       "tokens": [
-        "4",
-        "absolute",
-        "best",
-        "galactic",
-        "is",
-        "of",
-        "one",
-        "racer",
-        "racing",
-        "star",
-        "wars",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-29T16:00:00+00:00"
-    },
-    {
-      "tokens": [
         "conduit",
         "ported",
         "ray",
@@ -6308,9 +6179,130 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "000",
+        "40",
+        "as",
+        "by",
+        "dark",
+        "delayed",
+        "four",
+        "heresy",
+        "owlcat",
+        "polish",
+        "takes",
+        "time"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-30T17:12:50+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "cast",
+        "characters",
+        "competition",
+        "hots",
+        "in",
+        "of",
+        "teases",
+        "up",
+        "zenless",
+        "zero",
+        "zone"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-31T15:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "7",
+        "gmktec",
+        "m10",
+        "mini",
+        "plus",
+        "ryzen",
+        "ssds",
+        "tiny"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2026-12-31T15:33:56+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "chapter",
+        "cryptic",
+        "in",
+        "next",
+        "pointing",
+        "stalker",
+        "teased",
+        "to",
+        "year"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-31T15:41:00+00:00"
+    },
+    {
+      "tokens": [
+        "but",
+        "done",
+        "dual",
+        "fans",
+        "giving",
+        "is",
+        "it",
+        "man",
+        "mega",
+        "one",
+        "override",
+        "they"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-31T16:00:38+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "22a3212a141a0c844063",
+      "title": "Mega Man: Dual Override is giving fans what they wanted, but is it one-and-done?",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fans-what-they-wanted-but-is-it-one-and-done/",
+      "summary": "2027 Preview: Hopefully Mega Man Dual Override is the first sign that the Blue Bomber is back for good…\nSource",
+      "published_utc": "2026-12-31T16:00:38+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a5cf46f52e9a6883f828",
+      "title": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
+      "summary": "GSC Game World has released a cryptic New Year teaser for Stalker 2: Heart of Chornobyl , offering a glimpse of the game's next chapter.\nRead more",
+      "published_utc": "2026-12-31T15:41:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a33cc4f091a1b13f3948",
+      "title": "GMKtec M10 Plus First Look: A Tiny Ryzen 7 Mini PC With 3 SSDs!",
+      "source": "YouTube: The Game Awards",
+      "url": "https://www.youtube.com/watch?v=NNj3VgfmNBM",
+      "summary": "How good is a $500 Ryzen 7 mini PC? This is the GMKtec M10 Plus, with a Ryzen 7 7735HS, Radeon 680M graphics, 24GB of RAM and three M.2 SSD slots. I take it apart, go through the BIOS power modes, run benchmarks against newer 8845HS systems, and test Forza Horizon 6, Cyberpunk 2077, Minecraft and DiRT 3.\nBuy The GMKtec M10 Plus Here\nBuy the M10 Plus on Amazon:\nAmazon Canada:\nGMKtec sent this unit for testing. Some li",
+      "published_utc": "2026-12-31T15:33:56+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "modder-unlocks-gtx-1650-cuda-cores",
       "title": "GTX 1650 превратили в RTX 2070: разблокировано 157% ядер CUDA",
@@ -6333,6 +6325,18 @@
       "published_utc": "2026-12-31T15:32:09.450912+00:00",
       "tier": "HOT",
       "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "38bf783e0abce5e27044",
+      "title": "Zenless Zone Zero Teases Its New Cast of Characters as Competition Hots Up in 2027",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/zenless-zone-zero-teases-its-new-cast-of-characters-as-competition-hots-up-in-2027",
+      "summary": "Time is limited.\nIn the increasingly crowded PS5 gacha game space, competition is at an all-time high.\nFollowing the recent release of the surprisingly strong Silver Palace , and with the highly anticipated Ananta a little over two weeks away, free-to-play titles are fighting for time more than ever.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-31T15:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -6995,54 +6999,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "cd0133e1643ae05161a1",
-      "title": "I Turned This 13\" ASUS Laptop Into a SteamOS Gaming Tablet!",
-      "source": "YouTube: The Game Awards",
-      "url": "https://www.youtube.com/watch?v=IOFlGsX9Otk",
-      "summary": "I installed Valve’s official SteamOS on my ASUS ProArt PX13 and kept Windows for work. Both run off the same 1TB SSD. Fold the keyboard back, grab a controller, and this 13-inch creator laptop doubles as a SteamOS gaming tablet.\nI wouldn’t buy the PX13 just for gaming. But if you already use one for work, how far can you push its Radeon 8060S integrated graphics? I tested six games, including Forza Horizon 6 on batte",
-      "published_utc": "2026-12-30T16:00:11+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "81e3afdb903265506b8e",
-      "title": "10 Biggest 2027 Gaming Leaks Everyone Hopes Are True",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/2027-gaming-leaks/",
-      "summary": "There are so many leaks that have not come true yet and we are hoping that at least some of these games are announced or released in 2027.",
-      "published_utc": "2026-12-30T16:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "de65c92aee6e2445f545",
-      "title": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/crazy-taxi-world-tour-2027/",
-      "summary": "2027 Preview: Sega's reboot shows potential from what we've played, but needs to nail the landing…\nSource",
-      "published_utc": "2026-12-30T16:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "1fd6011dcc4fdbef94c1",
-      "title": "Game of the Year: #3 - Resident Evil Requiem Weds the Series' Greatest Pillars Under One Roof",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-3-resident-evil-requiem-weds-the-series-greatest-pillars-under-one-roof",
-      "summary": "A dual pack of Capcom specialty.\nFor 30 years, the Resident Evil franchise has been all about survival horror. At the same time, for 21 years, it's also been about action.\nThe two gameplay styles have let Capcom bounce between different kinds of approaches to its biggest series, creating various iterations that can lean either into survival horror or action, or even sit somewhere in between.\nRead the full article on ",
-      "published_utc": "2026-12-30T16:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7058,7 +7014,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 15:28:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 16:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"d9c9153db036fc727dab966d45d76245\"",
@@ -7072,14 +7028,14 @@
       "etag": "W/\"432f011f0c7d831ac938354505710b74\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b367518-aad\"",
-      "last_modified": "Thu, 31 Dec 2026 15:30:32 GMT"
+      "etag": "W/\"6b367c49-ad2\"",
+      "last_modified": "Thu, 31 Dec 2026 16:01:13 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Thu, 31 Dec 2026 14:57:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 15:41:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 15:25:58 GMT"
+      "last_modified": "Thu, 31 Dec 2026 16:01:24 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7090,5 +7046,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T15:32:09.815777+00:00"
+  "updated_utc": "2026-12-31T16:01:59.941702+00:00"
 }
