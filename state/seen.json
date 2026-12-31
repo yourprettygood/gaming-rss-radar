@@ -1,6 +1,9 @@
 {
   "seen": {
     "22a3212a141a0c844063": "2026-12-31T16:00:38+00:00",
+    "a4e49b4fc1e7ad659303": "2026-12-31T16:00:00+00:00",
+    "45a70e23294a809715cf": "2026-12-31T16:00:00+00:00",
+    "a6444e4dcf1faa63bdd4": "2026-12-31T16:00:00+00:00",
     "a5cf46f52e9a6883f828": "2026-12-31T15:41:00+00:00",
     "a33cc4f091a1b13f3948": "2026-12-31T15:33:56+00:00",
     "38bf783e0abce5e27044": "2026-12-31T15:30:00+00:00",
@@ -4496,10 +4499,7 @@
     "006843690534be3da685": "2026-11-22T16:43:00+00:00",
     "92e12501a6c3a777977f": "2026-11-22T14:50:58+00:00",
     "c7d974a5c5ec8cafc884": "2026-11-21T15:46:12+00:00",
-    "a0b5c154541f9be18363": "2026-11-21T15:22:33+00:00",
-    "5a4483c571a1121924e9": "2026-11-21T14:22:00+00:00",
-    "ab28963108e6818ddab5": "2026-11-21T14:12:26+00:00",
-    "2ef7524029b76b5431e2": "2026-11-21T01:30:00+00:00"
+    "a0b5c154541f9be18363": "2026-11-21T15:22:33+00:00"
   },
   "recent_alerts": [
     {
@@ -6264,6 +6264,45 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-31T16:00:38+00:00"
+    },
+    {
+      "tokens": [
+        "8",
+        "happened",
+        "in",
+        "things",
+        "weird"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-31T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "007",
+        "2",
+        "best",
+        "brings",
+        "campaign",
+        "chaotic",
+        "hitman",
+        "in",
+        "light",
+        "of",
+        "one",
+        "uncharted"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-31T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "31st",
+        "eshop",
+        "to",
+        "week"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-31T16:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -6274,6 +6313,42 @@
       "url": "https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fans-what-they-wanted-but-is-it-one-and-done/",
       "summary": "2027 Preview: Hopefully Mega Man Dual Override is the first sign that the Blue Bomber is back for good…\nSource",
       "published_utc": "2026-12-31T16:00:38+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a4e49b4fc1e7ad659303",
+      "title": "8 Weird Things That Happened in Gaming in 2026",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/weird-things-that-happened-in-gaming-2026/",
+      "summary": "Weirdness was available in abundance in gaming in 2026 and here are some of the stories that we would like to highlight.",
+      "published_utc": "2026-12-31T16:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "45a70e23294a809715cf",
+      "title": "Game of the Year: #2 - 007 First Light Brings the Best of Hitman and Uncharted in One Chaotic Campaign",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-2-007-first-light-brings-the-best-of-hitman-and-uncharted-in-one-chaotic-campaign",
+      "summary": "For the players, James.\nFor my money, IOI’s Hitman: World of Assassination trilogy is one of the greatest games of all time.\nSo with its follow-up 007 First Light , I was really excited to see how the Danish dev would blend its approach to large level design with the gadgets and gizmos James Bond is best known for.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-31T16:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "a6444e4dcf1faa63bdd4",
+      "title": "Here Are All The Games Coming To The eShop This Week (31st December)",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-31st-december",
+      "summary": "Big Hops Together! Ridge Racer 2! RollerCoaster Tycoon 3!\nIt's time for North America's Nintendo Download update and our Switch eShop round-up for December 31st 2026 .\nYes, we've arrived, it's the final day of the year, and since it's the Holiday season, it's been a quiet week or two on the digital storefront. You may have noticed we missed out covering this last week while we were off enjoying the festivities, so we",
+      "published_utc": "2026-12-31T16:00:00+00:00",
       "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
@@ -6951,54 +7026,6 @@
         "reposts": 4,
         "replies": 9
       }
-    },
-    {
-      "id": "17e9a5a31b717bba5aff",
-      "title": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter",
-      "source": "PlayStation Blog",
-      "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
-      "summary": "Battle supernatural warriors, cultivate spirits, and put up your paws, and adventure across a snow-ravaged land with the PlayStation Plus Monthly Games for January. Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, and Tails of Iron 2: Whiskers of Winter will be available to all PlayStation Plus members* from Tuesday, January 5 to Monday February 1.\nLet’s take a closer look at each of the games.\nView an",
-      "published_utc": "2026-12-30T16:30:05+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "0d62ab721b0b9e6c60be",
-      "title": "PS Plus Essential Games for January 2027 Announced",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/ps-plus-essential-games-for-january-2027-announced",
-      "summary": "A solid start to the year?\nSony’s announced the first PS Plus Essential lineup of 2027, with four games up for grabs starting next week, from the 5th January.\nThose games are:\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-30T16:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "dadf0a7353512970c153",
-      "title": "Gamers are now unlocking CUDA cores to match higher-end GeForce GPUs",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gamers-are-now-unlocking-cuda-cores-to-match-higher-end-geforce-gpus-one-rtx-2060-gains-nearly-50-more-cores",
-      "summary": "Gamers are turning GTX 1660 SUPER into GTX 1660 Ti and RTX 4050 into RTX 4060 GeForce GPU owners discover more disabled CUDA cores. It appears that overclocking is no...\nKeep on reading: Gamers are now unlocking CUDA cores to match higher-end GeForce GPUs",
-      "published_utc": "2026-12-30T16:23:33+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "cd63fa2b987b98f3d569",
-      "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
-      "summary": "If you have a PlayStation account, Sony can now use your personal information to help develop and train AI, and there's no dedicated way to opt out.\nRead more",
-      "published_utc": "2026-12-30T16:14:20+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7014,28 +7041,28 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 16:00:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 16:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"d9c9153db036fc727dab966d45d76245\"",
       "last_modified": "Thu, 31 Dec 2026 14:57:49 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"eb16e7079ce99bc016f3032706ce3d9c\"",
-      "last_modified": "Thu, 31 Dec 2026 14:00:00 GMT"
+      "etag": "W/\"789453067c6d7db8e5ed30658f84b946\"",
+      "last_modified": "Thu, 31 Dec 2026 16:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"432f011f0c7d831ac938354505710b74\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b367c49-ad2\"",
-      "last_modified": "Thu, 31 Dec 2026 16:01:13 GMT"
+      "etag": "W/\"6b368328-ad3\"",
+      "last_modified": "Thu, 31 Dec 2026 16:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 15:41:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 16:01:24 GMT"
+      "last_modified": "Thu, 31 Dec 2026 16:25:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7046,5 +7073,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T16:01:59.941702+00:00"
+  "updated_utc": "2026-12-31T16:31:17.718403+00:00"
 }
