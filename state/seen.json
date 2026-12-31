@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4706624ceb9cc3c74234": "2026-12-31T12:45:46+00:00",
     "292c1c9c471b3ddc7759": "2026-12-31T12:29:58+00:00",
     "44e816b2fe6af24c4c14": "2026-12-31T12:16:28+00:00",
     "0aa3b97903526d5cd53b": "2026-12-31T12:00:00+00:00",
@@ -4498,18 +4499,9 @@
     "9f5a66b2b10de505b53f": "2026-11-20T14:07:30+00:00",
     "2b6b3c2c86e5b4532624": "2026-11-20T11:43:40+00:00",
     "06981408fc158ae77a1d": "2026-11-20T11:13:00+00:00",
-    "ed7a6e69c32c58b16948": "2026-11-20T10:27:19+00:00",
-    "e9385cf1473672633012": "2026-11-20T10:21:10+00:00"
+    "ed7a6e69c32c58b16948": "2026-11-20T10:27:19+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "pokemon-winds-and-waves-development-leaks",
-      "summary": "Game Freak updates Pokémon Winds and Waves development amid leaks",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-28T12:31:31.368090+00:00",
-      "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
-      "tier": "HOT"
-    },
     {
       "topic": "playstation-uk-ps5-box-policy-fail",
       "summary": "PlayStation UK contradicts its own PS5 return policy",
@@ -4716,6 +4708,14 @@
       "source": "Nintendo Life",
       "sent_utc": "2026-12-31T01:31:27.208457+00:00",
       "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
+      "tier": "HOT"
+    },
+    {
+      "topic": "nier-automata-real-time-path-tracing-mod",
+      "summary": "NieR Automata received a real time path tracing mod",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-31T13:01:14.308191+00:00",
+      "url": "https://www.dsogaming.com/mods/nier-automata-just-got-a-real-time-path-tracing-mod/",
       "tier": "HOT"
     }
   ],
@@ -6375,9 +6375,37 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-31T12:29:58+00:00"
+    },
+    {
+      "tokens": [
+        "automata",
+        "got",
+        "just",
+        "mod",
+        "nier",
+        "path",
+        "real",
+        "time",
+        "tracing"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-31T12:45:46+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "nier-automata-real-time-path-tracing-mod",
+      "title": "Для NieR: Automata выпустили мод на реалтайм-трессинг путей",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/nier-automata-just-got-a-real-time-path-tracing-mod/",
+      "summary": "Сайт DSOGaming сообщил о выходе модификации с реальным временем трессировки путей (path tracing) для игры NieR: Automata. Однако полный текст статьи первоисточника оказался заблокирован защитным экраном Cloudflare, поэтому точные детали установки и авторы мода пока недоступны.",
+      "published_utc": "2026-12-31T13:01:14.308191+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Текст первоисточника полностью заблокирован защитой Cloudflare, подробности мода требуют проверки."
+    },
     {
       "id": "292c1c9c471b3ddc7759",
       "title": "Grand Theft Auto 6 PC Path Tracing Mod Version 0.4.1 Released",
@@ -6999,18 +7027,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "90f4b704f646b38593c3",
-      "title": "Feature: 12 Nintendo Switch 2 Ports We'd Love To See In 2027",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/12-nintendo-switch-2-ports-wed-love-to-see-in-2027",
-      "summary": "Spectator port.\n2026 brought a good crop of totally fresh Switch 2 games, but it was also a bumper year for ports and remakes.\nWhether you picked up classics like Elden Ring , Resident Evil 4 , or Indiana Jones and the Great Circle for the first time on Nintendo's console, or double-dipped for some portable play, things might have felt a bit familiar , even when the quality was undeniable.\nRead the full article on ni",
-      "published_utc": "2026-12-30T13:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7026,7 +7042,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 12:28:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 12:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b360435-12a3\"",
@@ -7037,17 +7053,17 @@
       "last_modified": "Thu, 31 Dec 2026 12:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"c3f77cba16b58e8710e4e245b4a8ab60\""
+      "etag": "W/\"db270847f56e671f5323389de9c5957b\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b364ae8-adf\"",
-      "last_modified": "Thu, 31 Dec 2026 12:30:32 GMT"
+      "etag": "W/\"6b3651f0-add\"",
+      "last_modified": "Thu, 31 Dec 2026 13:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 12:29:14 GMT"
+      "last_modified": "Thu, 31 Dec 2026 13:00:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7058,5 +7074,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T12:31:30.575460+00:00"
+  "updated_utc": "2026-12-31T13:01:14.822277+00:00"
 }
