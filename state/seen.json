@@ -4787,21 +4787,6 @@
     },
     {
       "tokens": [
-        "17",
-        "5060",
-        "inch",
-        "laptop",
-        "lg",
-        "lightest",
-        "rtx",
-        "to",
-        "world"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-29T10:31:32+00:00"
-    },
-    {
-      "tokens": [
         "charts",
         "christmas",
         "ocarina",
@@ -5634,17 +5619,6 @@
     },
     {
       "tokens": [
-        "5",
-        "khayl",
-        "of",
-        "top",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-29T11:00:00+00:00"
-    },
-    {
-      "tokens": [
         "360",
         "45",
         "57",
@@ -6394,6 +6368,17 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-31T09:40:43+00:00"
+    },
+    {
+      "tokens": [
+        "5",
+        "of",
+        "sammy",
+        "top",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-30T11:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -7006,18 +6991,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "9c711aac11b439aa7fbe",
-      "title": "Moore Threads MTT S180 96GB delivers RTX 5060-class performance in 3DMark Speed Way",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/moore-threads-mtt-s180-96gb-delivers-rtx-5060-class-performance-in-3dmark-speed-way",
-      "summary": "Moore Threads Lushan GPU tested in 3DMark A video published on Bilibili and shared by HXL shows the newly announced Moore Threads MTT S180 graphics card running 3DMark Speed Way....\nKeep on reading: Moore Threads MTT S180 96GB delivers RTX 5060-class performance in 3DMark Speed Way",
-      "published_utc": "2026-12-30T10:35:41+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7033,7 +7006,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 10:30:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 10:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"5411a52ceeda53b7a6c4c912ef892f32\"",
@@ -7047,14 +7020,14 @@
       "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b362ec9-adf\"",
-      "last_modified": "Thu, 31 Dec 2026 10:30:33 GMT"
+      "etag": "W/\"6b3635d0-add\"",
+      "last_modified": "Thu, 31 Dec 2026 11:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 10:30:53 GMT"
+      "last_modified": "Thu, 31 Dec 2026 11:01:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7065,5 +7038,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T10:31:24.549362+00:00"
+  "updated_utc": "2026-12-31T11:01:13.474646+00:00"
 }
