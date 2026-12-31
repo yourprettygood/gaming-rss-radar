@@ -1,5 +1,7 @@
 {
   "seen": {
+    "ebe4154245f5c1b852e5": "2026-12-31T22:14:01+00:00",
+    "8d67d205af67fd00f746": "2026-12-31T20:05:26+00:00",
     "ef9291ad2f325213d932": "2026-12-31T20:00:00+00:00",
     "9cb1496729ed9893d7b3": "2026-12-31T20:00:00+00:00",
     "5763dca2811a40e1ef0f": "2026-12-31T19:21:17+00:00",
@@ -4497,9 +4499,7 @@
     "6329fe2763a331571ab9": "2026-11-23T17:59:27+00:00",
     "51e787fa628ce3efbeca": "2026-11-23T17:33:10+00:00",
     "e2cdd62784cf60aadb0a": "2026-11-23T16:38:00+00:00",
-    "c8cd0d7e7f1588708837": "2026-11-23T16:26:00+00:00",
-    "9381a0b851d3cd25b6f0": "2026-11-23T15:30:09+00:00",
-    "b938d7f11946713120cc": "2026-11-23T15:15:10+00:00"
+    "c8cd0d7e7f1588708837": "2026-11-23T16:26:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4700,6 +4700,14 @@
       "source": "Eurogamer",
       "sent_utc": "2026-12-31T17:01:27.126415+00:00",
       "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+      "tier": "RED"
+    },
+    {
+      "topic": "xbox-project-helix-2028-release-price-rumor",
+      "summary": "Xbox Project Helix 2028 release and price rumor",
+      "source": "MP1st",
+      "sent_utc": "2026-12-31T22:31:23.381808+00:00",
+      "url": "https://mp1st.com/news/project-helix-cost-and-launch-after-ps6-to-avoid-mistakes",
       "tier": "RED"
     }
   ],
@@ -6332,9 +6340,67 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-31T19:08:47+00:00"
+    },
+    {
+      "tokens": [
+        "5080",
+        "colorful",
+        "cooling",
+        "dual",
+        "fan",
+        "geforce",
+        "leaks",
+        "mini",
+        "rtx"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-31T20:05:26+00:00"
+    },
+    {
+      "tokens": [
+        "avoid",
+        "cost",
+        "expected",
+        "helix",
+        "less",
+        "mistakes",
+        "project",
+        "ps6",
+        "rumor",
+        "sony",
+        "than",
+        "to"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-31T22:14:01+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "xbox-project-helix-2028-release-price-rumor",
+      "title": "Слух: новая консоль Xbox Project Helix выйдет в 2028 году и будет стоить до $1200",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/project-helix-cost-and-launch-after-ps6-to-avoid-mistakes",
+      "summary": "По данным подкаста Broken Silicon и инсайдера Moore’s Law Is Dead, релиз Xbox Project Helix может сместиться на 2028 год, чтобы Microsoft успела учесть ошибки Sony с PS6. Ожидаемую цену удалось снизить до диапазона $999–$1200 благодаря усилиям Аши Шармы, хотя официально информация не подтверждена.",
+      "published_utc": "2026-12-31T22:31:23.381808+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "⚠️ Слух (1 источник)"
+    },
+    {
+      "id": "8d67d205af67fd00f746",
+      "title": "Colorful GeForce RTX 5080 Mini with dual-fan cooling leaks out",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/colorful-geforce-rtx-5080-mini-with-dual-fan-cooling-leaks-out",
+      "summary": "Colorful expands its compact GPU series to RTX 5080 Colorful is preparing a new addition to its iGame GeForce RTX 50 Mini graphics card series. The company is working on...\nKeep on reading: Colorful GeForce RTX 5080 Mini with dual-fan cooling leaks out",
+      "published_utc": "2026-12-31T20:05:26+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ef9291ad2f325213d932",
       "title": "7 Best Gaming-Related Christmas Gifts of the Past 20 Years",
@@ -7013,7 +7079,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 21:58:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 22:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"fcbfc71794fb51cbe037e5535970eb21\"",
@@ -7027,14 +7093,14 @@
       "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b36d080-ad2\"",
-      "last_modified": "Thu, 31 Dec 2026 22:00:32 GMT"
+      "etag": "W/\"6b36d788-ad4\"",
+      "last_modified": "Thu, 31 Dec 2026 22:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 22:00:59 GMT"
+      "last_modified": "Thu, 31 Dec 2026 22:25:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7045,5 +7111,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T22:01:06.929145+00:00"
+  "updated_utc": "2026-12-31T22:31:23.765915+00:00"
 }
