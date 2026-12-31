@@ -7183,30 +7183,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "df66f4cdc64403843603",
-      "title": "Street Fighter 2: Champion Edition HD Remastered on PC",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/pc-ports/street-fighter-champion-edition-hd-remastered-on-pc/",
-      "summary": "Street Fighter fans, today I have something really special for you. An HD remaster of the arcade version of Street Fighter 2: Champion Edition has just been released. So, let’s take a look at it. Created by a fan, this HD remaster uses AI tools to overhaul all of the game’s sprites. It’s similar in … Continue reading Street Fighter 2: Champion Edition HD Remastered on PC →",
-      "published_utc": "2026-12-30T07:55:23+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "8195068857d93af0dcfd",
-      "title": "ASUS recommends retiring 239 laptop models instead of fixing vulnerable driver",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/asus-recommends-retiring-239-laptop-models-instead-of-fixing-vulnerable-driver",
-      "summary": "ASUS ends touchpad driver support after security disclosure Just stop using old ASUS laptops, says ASUS. ASUS has issued a security advisory covering 239 older laptop models affected by a...\nKeep on reading: ASUS recommends retiring 239 laptop models instead of fixing vulnerable driver",
-      "published_utc": "2026-12-30T07:52:10+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7222,7 +7198,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 07:28:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 07:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"5411a52ceeda53b7a6c4c912ef892f32\"",
@@ -7236,14 +7212,14 @@
       "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b360499-ae0\"",
-      "last_modified": "Thu, 31 Dec 2026 07:30:33 GMT"
+      "etag": "W/\"6b360ba0-ade\"",
+      "last_modified": "Thu, 31 Dec 2026 08:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 07:30:57 GMT"
+      "last_modified": "Thu, 31 Dec 2026 08:00:06 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7254,5 +7230,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T07:30:59.675591+00:00"
+  "updated_utc": "2026-12-31T08:01:02.322328+00:00"
 }
