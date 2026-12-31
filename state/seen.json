@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4644914f2cf5461e2495": "2026-12-31T10:00:00+00:00",
     "f607b904f7002608e9ff": "2026-12-31T09:40:43+00:00",
     "da3ed20372d8a2b33d6a": "2026-12-31T08:14:13+00:00",
     "171289049b6f55e0fab2": "2026-12-31T03:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "68ce200f82cb2927612d": "2026-11-20T02:39:34+00:00",
     "6e225406909ca5b9b2ea": "2026-11-20T00:46:45+00:00",
     "8c109d17aa9342da09d6": "2026-11-20T00:39:00+00:00",
-    "53c82f9b0ac753d3f181": "2026-11-19T22:29:00+00:00",
-    "4c81d51b7c43fb6e7f99": "2026-11-19T21:04:00+00:00"
+    "53c82f9b0ac753d3f181": "2026-11-19T22:29:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4736,70 +4736,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "dedicated",
-        "getting",
-        "gta",
-        "hub",
-        "is",
-        "mods",
-        "nexus",
-        "ready",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-29T10:03:51+00:00"
-    },
-    {
-      "tokens": [
-        "doctors",
-        "gta",
-        "hospital",
-        "houser",
-        "letter",
-        "sam",
-        "send",
-        "to",
-        "vi",
-        "violence"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-29T10:06:52+00:00"
-    },
-    {
-      "tokens": [
-        "20",
-        "7",
-        "fantasy",
-        "final",
-        "minutes",
-        "mod",
-        "multiplayer",
-        "of",
-        "rebirth"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-29T10:18:53+00:00"
-    },
-    {
-      "tokens": [
-        "60",
-        "america",
-        "buy",
-        "europe",
-        "feature",
-        "in",
-        "massive",
-        "north",
-        "ps",
-        "sale",
-        "store",
-        "to"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-29T10:30:00+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -7082,18 +7018,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "c04f0ef54f75fffa84c6",
-      "title": "GTA Online Event Week: New Year 2027 Weekly Update (December 30th-January 6th)",
-      "source": "RockstarINTEL",
-      "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
-      "summary": "A new GTA Online Weekly Update has gone live and it’s a New Year! Seasonal-themed content spreads across Los Santos and Blain County! Rockstar have rotated some content but there is a bunch of stuff the same from the previous week. Check out everything happening in this GTA Online during this Event Week which will run from December 30th through January 6th 2027.\nSeasonal Changes And Modes\nSnow has been removed one we",
-      "published_utc": "2026-12-30T10:11:54+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7109,28 +7033,28 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 09:58:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 10:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"5411a52ceeda53b7a6c4c912ef892f32\"",
       "last_modified": "Wed, 30 Dec 2026 23:55:44 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"2d8611df3013302f19e036826edba75d\"",
-      "last_modified": "Thu, 31 Dec 2026 09:40:45 GMT"
+      "etag": "W/\"2473cd83f4385ed427dddce84e651270\"",
+      "last_modified": "Thu, 31 Dec 2026 10:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3627c0-add\"",
-      "last_modified": "Thu, 31 Dec 2026 10:00:32 GMT"
+      "etag": "W/\"6b362ec9-adf\"",
+      "last_modified": "Thu, 31 Dec 2026 10:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 10:00:04 GMT"
+      "last_modified": "Thu, 31 Dec 2026 10:30:53 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7141,5 +7065,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T10:01:30.581634+00:00"
+  "updated_utc": "2026-12-31T10:31:24.549362+00:00"
 }
