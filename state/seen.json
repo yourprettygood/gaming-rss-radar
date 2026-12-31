@@ -1,5 +1,8 @@
 {
   "seen": {
+    "26ecbeb9dedcaba9516e": "2026-12-31T14:00:39.562000+00:00",
+    "64fbe652e4423b8166e9": "2026-12-31T13:59:30+00:00",
+    "ccbae89356cb3bee8497": "2026-12-31T13:30:00+00:00",
     "471473fcb1dbfdd8f149": "2026-12-31T13:16:26+00:00",
     "bf77a521c24abbde04f1": "2026-12-31T13:02:25+00:00",
     "4706624ceb9cc3c74234": "2026-12-31T12:45:46+00:00",
@@ -7,6 +10,7 @@
     "44e816b2fe6af24c4c14": "2026-12-31T12:16:28+00:00",
     "0aa3b97903526d5cd53b": "2026-12-31T12:00:00+00:00",
     "665c2af1f40bcaba3e02": "2026-12-31T12:00:00+00:00",
+    "b5f19a821e73813f5d0e": "2026-12-31T11:37:09+00:00",
     "a514c731c77100583f94": "2026-12-31T11:30:00+00:00",
     "fab3b4e636bca6875d74": "2026-12-31T11:00:00+00:00",
     "e55e47b3ed71e6947815": "2026-12-31T10:07:29+00:00",
@@ -4495,21 +4499,9 @@
     "c69d258ae9749c8ae09c": "2026-11-20T16:38:31+00:00",
     "8ab34f1701a9471ab8a9": "2026-11-20T16:37:00+00:00",
     "e7ede2c5ba7a162ae4b5": "2026-11-20T16:34:00+00:00",
-    "ebfe90ea29c0b7dbb4c8": "2026-11-20T15:25:28+00:00",
-    "c35e48768eed010cb7f0": "2026-11-20T15:21:00+00:00",
-    "06f4d227746a26904cdc": "2026-11-20T15:07:30+00:00",
-    "9f5a66b2b10de505b53f": "2026-11-20T14:07:30+00:00",
-    "2b6b3c2c86e5b4532624": "2026-11-20T11:43:40+00:00"
+    "ebfe90ea29c0b7dbb4c8": "2026-11-20T15:25:28+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "playstation-privacy-policy-ai-training-backlash",
-      "summary": "Updated PS5 privacy policy allows AI training data use",
-      "source": "Push Square",
-      "sent_utc": "2026-12-28T14:01:19.971414+00:00",
-      "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
-      "tier": "RED"
-    },
     {
       "topic": "ps5-linux-multi-boot-m2-support",
       "summary": "PS5 gets Linux multi-boot support and direct M.2 drive booting",
@@ -4722,88 +4714,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "kill",
-        "on",
-        "path",
-        "remastered",
-        "thrill",
-        "tracing"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-29T13:47:40+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "2",
-        "7",
-        "arknights",
-        "end",
-        "endfield",
-        "pallid",
-        "update",
-        "version"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-29T14:00:33+00:00"
-    },
-    {
-      "tokens": [
-        "biggest",
-        "hit",
-        "insider",
-        "of",
-        "surprise"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-29T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "5",
-        "mai",
-        "of",
-        "top"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-29T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "atlantis",
-        "be",
-        "charm",
-        "legacy",
-        "of",
-        "raider",
-        "third",
-        "time",
-        "tomb"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-29T14:00:17+00:00"
-    },
-    {
-      "tokens": [
-        "100he",
-        "analog",
-        "effect",
-        "hall",
-        "io",
-        "just",
-        "keyboards",
-        "of",
-        "popular",
-        "size",
-        "version",
-        "wooting"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-29T14:01:31.737000+00:00"
-    },
-    {
-      "tokens": [
         "accounts",
         "ai",
         "automatically",
@@ -4934,19 +4844,6 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-29T15:14:20+00:00"
-    },
-    {
-      "tokens": [
-        "arc",
-        "druid",
-        "gpus",
-        "intel",
-        "no",
-        "plans",
-        "xe4"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-29T13:57:55+00:00"
     },
     {
       "tokens": [
@@ -6398,9 +6295,95 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-31T13:16:26+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "5",
+        "alex",
+        "check",
+        "of",
+        "top"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-30T15:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "50",
+        "69",
+        "adds",
+        "efficiency",
+        "geforce",
+        "hwmonitor",
+        "intel",
+        "lake",
+        "monitoring",
+        "nova",
+        "rtx"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-31T11:37:09+00:00"
+    },
+    {
+      "tokens": [
+        "but",
+        "connected",
+        "domain",
+        "in",
+        "is",
+        "next",
+        "place",
+        "queen",
+        "take",
+        "universe",
+        "unlikely"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-31T13:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "extra",
+        "fate",
+        "movie",
+        "opening",
+        "record"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-31T13:59:30+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "26ecbeb9dedcaba9516e",
+      "title": "Fate/EXTRA Record opening movie www.gematsu.com/2026/12/fate...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5xttgqtrs2r",
+      "summary": "Fate/EXTRA Record opening movie www.gematsu.com/2026/12/fate...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
+      "published_utc": "2026-12-31T14:00:39.562000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    },
+    {
+      "id": "64fbe652e4423b8166e9",
+      "title": "Fate/EXTRA Record opening movie",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/fate-extra-record-opening-movie",
+      "summary": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released the opening movie for Fate/EXTRA Record…\nSource",
+      "published_utc": "2026-12-31T13:59:30+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "gta-3-rageware-edition-gta-5-total-conversion-mod",
       "title": "Моддер перенёс весь мир, сюжет и катсцены GTA 3 на движок GTA 5",
@@ -6413,6 +6396,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: DSOGaming"
+    },
+    {
+      "id": "ccbae89356cb3bee8497",
+      "title": "Queen's Domain Sequel Is Unlikely, But Next Game Will Take Place In \"Connected Universe\"",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/queens-domain-sequel-is-unlikely-but-next-game-will-take-place-in-connected-universe",
+      "summary": "\"We were gonna probably not approach sequels ever\".\nIt's safe to say that Queen's Domain has been a hit, selling 500,000 copies in just a few months and appearing in various Game of the Year lists across the industry — including our own.\nBut those of you hoping for a sequel from Freshly Baked Games may be waiting a while, as Eric Berger — one half of the team — told Polygon that it's not really on the cards, and inst",
+      "published_utc": "2026-12-31T13:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "471473fcb1dbfdd8f149",
@@ -6471,6 +6466,18 @@
       "summary": "Breaking one's backlog.\nWith just over 24 hours left in the year, I rolled credits on Ocarina of Time . The Switch 2 remake is a game I didn’t need to play, because I’ve already played it twice before – once on N64 and once on 3DS . But I wanted to play it. So I did.\nSomeone more sensible would have looked at my Switch 2 library and reminded me that I still have a Fortune’s Weave playthrough to finish, or to start up",
       "published_utc": "2026-12-31T12:00:00+00:00",
       "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "b5f19a821e73813f5d0e",
+      "title": "HWMonitor 1.69 adds GeForce RTX 50 VRM efficiency monitoring and Intel Nova Lake support",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/hwmonitor-1-69-adds-geforce-rtx-50-vrm-efficiency-monitoring-and-intel-nova-lake-support",
+      "summary": "HWMonitor 1.69 brings detailed power monitoring to GeForce RTX 50 GPUs CPUID has released HWMonitor 1.69 with expanded GPU telemetry and preliminary support for two upcoming Intel processor families. The...\nKeep on reading: HWMonitor 1.69 adds GeForce RTX 50 VRM efficiency monitoring and Intel Nova Lake support",
+      "published_utc": "2026-12-31T11:37:09+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7008,46 +7015,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "443bc02a1e008ca5244b",
-      "title": "Kingdom Hearts 4 could be the series’ most important entry since the original",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/kingdom-hearts-4-could-be-the-series-most-important-entry-since-the-original/",
-      "summary": "2027 Preview: Square Enix's Disney crossover is as impenetrable as it is irresistible…\nSource",
-      "published_utc": "2026-12-30T14:00:03+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "3aba23e0f4a3284d2bbc",
-      "title": "Meccha Chameleon sales top 22.09 million www.gematsu.com/2026/12/mecc...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5vd6epntk2c",
-      "summary": "Meccha Chameleon sales top 22.09 million www.gematsu.com/2026/12/mecc...\n[Bluesky engagement: 4 likes, 1 reposts, 0 replies]",
-      "published_utc": "2026-12-30T13:57:13.435000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 4,
-        "reposts": 1,
-        "replies": 0
-      }
-    },
-    {
-      "id": "stalker-2-second-dlc-teaser-2027",
-      "title": "Второе DLC для S.T.A.L.K.E.R. 2 затизерили с релизом в 2027 году",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/stalker-2-dlc-trailer-uploaded-gsc-game-world/",
-      "summary": "Студия GSC Game World опубликовала пятиминутный тизер, предположительно посвященный следующему дополнению для S.T.A.L.K.E.R. 2. Согласно опубликованному материалу, релиз данного DLC запланирован на 2027 год.",
-      "published_utc": "2026-12-30T13:31:57.774935+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7063,11 +7030,11 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 13:28:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 14:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"6b360435-12a3\"",
-      "last_modified": "Thu, 31 Dec 2026 07:28:53 GMT"
+      "etag": "\"8e406aec4413266624a2c0f29e72d7af\"",
+      "last_modified": "Thu, 31 Dec 2026 13:59:30 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"713049f4ee04147accbd7d0d08f0a3a4\"",
@@ -7077,14 +7044,14 @@
       "etag": "W/\"432f011f0c7d831ac938354505710b74\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3658f8-adf\"",
-      "last_modified": "Thu, 31 Dec 2026 13:30:32 GMT"
+      "etag": "W/\"6b366001-adc\"",
+      "last_modified": "Thu, 31 Dec 2026 14:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 13:28:08 GMT"
+      "last_modified": "Thu, 31 Dec 2026 14:00:21 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7095,5 +7062,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T13:31:45.547946+00:00"
+  "updated_utc": "2026-12-31T14:01:45.278014+00:00"
 }
