@@ -1,10 +1,12 @@
 {
   "seen": {
+    "ef9291ad2f325213d932": "2026-12-31T20:00:00+00:00",
     "5763dca2811a40e1ef0f": "2026-12-31T19:21:17+00:00",
     "6ab6589a303b82535d37": "2026-12-31T18:30:00+00:00",
     "34657ca58f9d957fcc0a": "2026-12-31T18:02:59.403000+00:00",
     "f3deb71d2acfe26009f2": "2026-12-31T18:02:41+00:00",
     "e36a8671605785b711dc": "2026-12-31T18:00:00+00:00",
+    "f94366842ad02ce8a0be": "2026-12-31T17:55:25+00:00",
     "6444f4a097b508a6ae51": "2026-12-31T17:24:40+00:00",
     "86c9cf3a63089d63c7b2": "2026-12-31T17:00:00+00:00",
     "ba947325f8358a40b943": "2026-12-31T16:57:30+00:00",
@@ -4497,9 +4499,7 @@
     "9381a0b851d3cd25b6f0": "2026-11-23T15:30:09+00:00",
     "b938d7f11946713120cc": "2026-11-23T15:15:10+00:00",
     "12a6e6cf833a444496f0": "2026-11-23T15:09:50+00:00",
-    "2378e1c8db2ac988b730": "2026-11-23T14:34:30+00:00",
-    "2385b14c38e5176d9155": "2026-11-23T14:33:30+00:00",
-    "8bcb9c3abdd267054b79": "2026-11-23T14:16:00+00:00"
+    "2378e1c8db2ac988b730": "2026-11-23T14:34:30+00:00"
   },
   "recent_alerts": [
     {
@@ -6302,9 +6302,54 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-31T19:21:17+00:00"
+    },
+    {
+      "tokens": [
+        "3k",
+        "5060",
+        "asus",
+        "f14",
+        "geforce",
+        "intel",
+        "lake",
+        "leaks",
+        "nova",
+        "oled",
+        "rtx",
+        "tuf"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-31T17:55:25+00:00"
+    },
+    {
+      "tokens": [
+        "20",
+        "7",
+        "best",
+        "christmas",
+        "gifts",
+        "of",
+        "past",
+        "related",
+        "years"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-31T20:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ef9291ad2f325213d932",
+      "title": "7 Best Gaming-Related Christmas Gifts of the Past 20 Years",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/7-best-gaming-related-christmas-gifts-of-the-past-20-years/",
+      "summary": "From the 2006 Nintendo Wii craze to the Steam Deck and PS5, here are 7 of the best and most iconic gaming Christmas gifts of the past 20 years.",
+      "published_utc": "2026-12-31T20:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "5763dca2811a40e1ef0f",
       "title": "Here’s a New Look at the Dino Crisis Path Tracing Mod",
@@ -6352,6 +6397,18 @@
       "url": "https://www.gematsu.com/2026/12/games-industry-new-year-2027-cards-and-messages",
       "summary": "As 2027 arrives around the globe, game publishers, developers, and creators have begun to share …\nSource",
       "published_utc": "2026-12-31T18:02:41+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "f94366842ad02ce8a0be",
+      "title": "ASUS TUF Gaming F14 leaks with Intel Nova Lake, 3K OLED and GeForce RTX 5060",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/asus-tuf-gaming-f14-leaks-with-intel-nova-lake-3k-oled-and-geforce-rtx-5060",
+      "summary": "ASUS expands its 14-inch TUF Gaming series to Intel processors Leaked ASUS marketing material reveals the company's upcoming TUF Gaming F14 laptop for 2027. The system features Intel's next-generation Core...\nKeep on reading: ASUS TUF Gaming F14 leaks with Intel Nova Lake, 3K OLED and GeForce RTX 5060",
+      "published_utc": "2026-12-31T17:55:25+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -6956,18 +7013,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "b75fc69e4b660e47b32e",
-      "title": "Nintendo Wii’s The Conduit Ported to PC With Ray Tracing",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/pc-ports/nintendo-wiis-the-conduit-ported-to-pc-with-ray-tracing/",
-      "summary": "The Conduit is an FPS that reportedly pushed the Nintendo Wii to its limits. Now, PC gamers can experience it thanks to a newly released unofficial PC port. What’s more, the PC port also comes with Ray Tracing support. The PC port adds full keyboard and mouse support. You can aim with the mouse, move … Continue reading Nintendo Wii’s The Conduit Ported to PC With Ray Tracing →",
-      "published_utc": "2026-12-30T19:52:49+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6983,28 +7028,28 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 19:28:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 20:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"fcbfc71794fb51cbe037e5535970eb21\"",
       "last_modified": "Thu, 31 Dec 2026 18:02:41 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"d30f2081a2041d7161ca407f0294a54b\"",
-      "last_modified": "Thu, 31 Dec 2026 18:00:00 GMT"
+      "etag": "W/\"9bf2f8e6e19b5cb2dae1398f2c564605\"",
+      "last_modified": "Thu, 31 Dec 2026 20:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b36ad58-ad4\"",
-      "last_modified": "Thu, 31 Dec 2026 19:30:32 GMT"
+      "etag": "W/\"6b36b334-ad5\"",
+      "last_modified": "Thu, 31 Dec 2026 19:55:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 19:26:14 GMT"
+      "last_modified": "Thu, 31 Dec 2026 20:00:23 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7015,5 +7060,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T19:31:34.430659+00:00"
+  "updated_utc": "2026-12-31T20:00:59.577661+00:00"
 }
