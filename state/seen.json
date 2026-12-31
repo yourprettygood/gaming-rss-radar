@@ -4714,20 +4714,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "4",
-        "already",
-        "in",
-        "movie",
-        "sonic",
-        "stores",
-        "toys",
-        "up"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-29T21:00:00+00:00"
-    },
-    {
-      "tokens": [
         "dying",
         "gta6",
         "lmao",
@@ -6328,6 +6314,20 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-31T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "4",
+        "already",
+        "in",
+        "movie",
+        "sonic",
+        "stores",
+        "toys",
+        "up"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-30T00:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -6982,30 +6982,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "4b57cad8e7653972456c",
-      "title": "Intel Core Ultra 9 4950H “Nova Lake-H” with 16 cores and 5.2 GHz boost surfaces",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/intel-core-ultra-9-4950h-nova-lake-h-with-16-cores-and-5-2-ghz-boost-surfaces",
-      "summary": "Intel Core Ultra 9 4950H tested in Dell's next-gen Pro Precision laptop Intel's upcoming Core Ultra 4000 mobile series has reportedly appeared in Geekbench. The processor is listed as the...\nKeep on reading: Intel Core Ultra 9 4950H “Nova Lake-H” with 16 cores and 5.2 GHz boost surfaces",
-      "published_utc": "2026-12-30T20:40:58+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "gta-1997-fan-made-3d-remake",
-      "title": "Оригинальную GTA 1997 года перенесли на полноценный 3D-движок",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/original-grand-theft-auto-from-1997-gets-a-fan-made-3d-remake",
-      "summary": "Моддер Indah Solagracia Arie Tiranda реверс-инжинирил исходный код первой Grand Theft Auto 1997 года, добавив вид от третьего лица, модели машин из GTA III и Vice City, деформацию транспорта при столкновениях и персонажей из San Andreas. Публичной даты релиза проекта пока нет.",
-      "published_utc": "2026-12-30T20:31:26.510731+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7021,7 +6997,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 20:28:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 20:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"fcbfc71794fb51cbe037e5535970eb21\"",
@@ -7035,14 +7011,14 @@
       "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b36bb68-ad3\"",
-      "last_modified": "Thu, 31 Dec 2026 20:30:32 GMT"
+      "etag": "W/\"6b36c270-ad2\"",
+      "last_modified": "Thu, 31 Dec 2026 21:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 20:30:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 20:56:24 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7053,5 +7029,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T20:31:25.281003+00:00"
+  "updated_utc": "2026-12-31T21:01:07.965390+00:00"
 }
