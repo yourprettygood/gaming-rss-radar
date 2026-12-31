@@ -4746,18 +4746,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "esports",
-        "in",
-        "most",
-        "tournaments",
-        "watched",
-        "what"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-29T09:00:00+00:00"
-    },
-    {
-      "tokens": [
         "3",
         "exclusive",
         "killzone",
@@ -7144,42 +7132,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "e160a82bc1521f87fbdb",
-      "title": "LoL Esports Players to Watch in 2027",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/lol-esports-players-to-watch-in-2027/",
-      "summary": "Here are five of the most exciting and intriguing League of LEgends players to keep your eye on in the 2027 LoL esports season",
-      "published_utc": "2026-12-30T09:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "gears-of-war-judgment-pc-port-path-tracing",
-      "title": "Неофициальный ПК-порт Gears of War: Judgment получил поддержку трассировки путей",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/pc-ports/gears-of-war-judgment-gets-new-unofficial-pc-port-with-path-tracing/",
-      "summary": "Энтузиасты подготовили новый неофициальный ПК-порт экшена Gears of War: Judgment. В релиз внедрена поддержка технологии трассировки путей (Path Tracing). Дополнительные технические подробности и авторы проекта в предоставленном тексте источника не раскрываются.",
-      "published_utc": "2026-12-30T08:31:51.106425+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "7ce8ed1ccf5830fb6232",
-      "title": "Ray Tracing Mod Released for Final Fantasy 7 Remake",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/ray-tracing-mod-released-for-final-fantasy-7-remake/",
-      "summary": "While we are all waiting for the Path Tracing Mod for Final Fantasy 7 Rebirth, a new Ray Tracing Mod has just come out for FF7 Remake. This mod brings proper real-time Ray Tracing to the first FF7 remake. So, this is the best time to replay it, as we’ll get the third and final … Continue reading Ray Tracing Mod Released for Final Fantasy 7 Remake →",
-      "published_utc": "2026-12-30T08:31:41+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7195,7 +7147,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 08:30:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 08:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"5411a52ceeda53b7a6c4c912ef892f32\"",
@@ -7209,14 +7161,14 @@
       "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3612a9-ae0\"",
-      "last_modified": "Thu, 31 Dec 2026 08:30:33 GMT"
+      "etag": "W/\"6b3619b1-ade\"",
+      "last_modified": "Thu, 31 Dec 2026 09:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 08:27:06 GMT"
+      "last_modified": "Thu, 31 Dec 2026 08:57:31 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7227,5 +7179,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T08:31:32.147370+00:00"
+  "updated_utc": "2026-12-31T09:01:04.229891+00:00"
 }
