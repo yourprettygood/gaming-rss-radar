@@ -1,7 +1,10 @@
 {
   "seen": {
+    "0aa3b97903526d5cd53b": "2026-12-31T12:00:00+00:00",
+    "665c2af1f40bcaba3e02": "2026-12-31T12:00:00+00:00",
     "a514c731c77100583f94": "2026-12-31T11:30:00+00:00",
     "fab3b4e636bca6875d74": "2026-12-31T11:00:00+00:00",
+    "e55e47b3ed71e6947815": "2026-12-31T10:07:29+00:00",
     "4644914f2cf5461e2495": "2026-12-31T10:00:00+00:00",
     "f607b904f7002608e9ff": "2026-12-31T09:40:43+00:00",
     "e6dd2e731b3c5c3d0812": "2026-12-31T09:22:24+00:00",
@@ -4496,10 +4499,7 @@
     "ed7a6e69c32c58b16948": "2026-11-20T10:27:19+00:00",
     "e9385cf1473672633012": "2026-11-20T10:21:10+00:00",
     "0f7e34b8ea13c1bb3d58": "2026-11-20T10:07:40+00:00",
-    "cfff6617bdff60d77ce4": "2026-11-20T09:44:20+00:00",
-    "8f1e7753d3625ad34191": "2026-11-20T08:21:00+00:00",
-    "335ec348d75b6b367a84": "2026-11-20T06:24:00+00:00",
-    "68ce200f82cb2927612d": "2026-11-20T02:39:34+00:00"
+    "cfff6617bdff60d77ce4": "2026-11-20T09:44:20+00:00"
   },
   "recent_alerts": [
     {
@@ -6347,9 +6347,49 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-31T11:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "500",
+        "around",
+        "china",
+        "hisense",
+        "in",
+        "led",
+        "mini",
+        "monitor",
+        "rgb"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-31T10:07:29+00:00"
+    },
+    {
+      "tokens": [
+        "backlog",
+        "binning",
+        "enough",
+        "in",
+        "opinion",
+        "ve"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-31T12:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "665c2af1f40bcaba3e02",
+      "title": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/opinion-ive-had-enough-im-binning-the-backlog-in-2027",
+      "summary": "Breaking one's backlog.\nWith just over 24 hours left in the year, I rolled credits on Ocarina of Time . The Switch 2 remake is a game I didn’t need to play, because I’ve already played it twice before – once on N64 and once on 3DS . But I wanted to play it. So I did.\nSomeone more sensible would have looked at my Switch 2 library and reminded me that I still have a Fortune’s Weave playthrough to finish, or to start up",
+      "published_utc": "2026-12-31T12:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "a514c731c77100583f94",
       "title": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy",
@@ -6370,6 +6410,18 @@
       "summary": "Who's the all-seer?\nThe year 2026 is over, and as 2027 whirs into motion, it's time to look back on all the predictions the Push Square team made about what this past year would bring.\nAs is tradition, we each cooked up three predictions about 2026, and now we must see who was most accurate in their musings about what might happen. Who had the most accurate predictions? Who totally biffed it?\nRead the full article on",
       "published_utc": "2026-12-31T11:00:00+00:00",
       "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "e55e47b3ed71e6947815",
+      "title": "Hisense launches its first RGB Mini LED gaming monitor in China for around $1,500",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/hisense-launches-its-first-rgb-mini-led-gaming-monitor-in-china-for-around-1500",
+      "summary": "Hisense launches 32-inch RGB Mini LED gaming monitor with 4K 160Hz and 6,912 color control zones Hisense has listed its UX 32 gaming monitor in China. The 32-inch display uses...\nKeep on reading: Hisense launches its first RGB Mini LED gaming monitor in China for around $1,500",
+      "published_utc": "2026-12-31T10:07:29+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -6962,28 +7014,28 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 11:58:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 12:10:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b360435-12a3\"",
       "last_modified": "Thu, 31 Dec 2026 07:28:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"2473cd83f4385ed427dddce84e651270\"",
-      "last_modified": "Thu, 31 Dec 2026 10:00:00 GMT"
+      "etag": "W/\"713049f4ee04147accbd7d0d08f0a3a4\"",
+      "last_modified": "Thu, 31 Dec 2026 12:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3643e1-ade\"",
-      "last_modified": "Thu, 31 Dec 2026 12:00:33 GMT"
+      "etag": "W/\"6b364638-adf\"",
+      "last_modified": "Thu, 31 Dec 2026 12:10:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 11:57:12 GMT"
+      "last_modified": "Thu, 31 Dec 2026 12:11:16 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6994,5 +7046,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T12:01:39.423396+00:00"
+  "updated_utc": "2026-12-31T12:11:44.138988+00:00"
 }
