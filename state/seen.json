@@ -4754,21 +4754,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2",
-        "art",
-        "card",
-        "download",
-        "eshop",
-        "includes",
-        "lenticular",
-        "metroid",
-        "ravenous"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-29T01:00:00+00:00"
-    },
-    {
-      "tokens": [
         "balance",
         "ball",
         "continues",
@@ -7262,18 +7247,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "1678e008d5a577cd7c68",
-      "title": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
-      "summary": "Who's that Pokémon?\nBlastoise as seen in LEGO's Venusaur, Charizard and Blastoise set\nLEGO and The Pokémon Company have already confirmed more \"Smart Play\" Pokémon sets will be arriving in 2027, and to add to this, it looks like another one might have been leaked.\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-30T01:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7289,7 +7262,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 00:28:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 00:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"5411a52ceeda53b7a6c4c912ef892f32\"",
@@ -7303,14 +7276,14 @@
       "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b35a228-ade\"",
-      "last_modified": "Thu, 31 Dec 2026 00:30:32 GMT"
+      "etag": "W/\"6b35a930-add\"",
+      "last_modified": "Thu, 31 Dec 2026 01:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 00:30:53 GMT"
+      "last_modified": "Thu, 31 Dec 2026 01:00:42 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7321,5 +7294,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T00:31:03.483059+00:00"
+  "updated_utc": "2026-12-31T01:01:12.554179+00:00"
 }
