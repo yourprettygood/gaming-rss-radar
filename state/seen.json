@@ -1,6 +1,8 @@
 {
   "seen": {
+    "5dda4023ad09fbbed2a8": "2026-12-31T15:00:00+00:00",
     "e6130b5af560c87b8dc5": "2026-12-31T14:57:00+00:00",
+    "dce71170da0be2173f4c": "2026-12-31T14:55:46+00:00",
     "efa60aae43ded1d55a51": "2026-12-31T14:15:01.370000+00:00",
     "d392376c85675658090b": "2026-12-31T14:14:44+00:00",
     "d2b3e4608614c27995c8": "2026-12-31T14:13:40+00:00",
@@ -10,6 +12,7 @@
     "848ce2a439dcbaa5bbb3": "2026-12-31T14:00:00+00:00",
     "64fbe652e4423b8166e9": "2026-12-31T13:59:30+00:00",
     "ccbae89356cb3bee8497": "2026-12-31T13:30:00+00:00",
+    "924af5db15ce1799e695": "2026-12-31T13:27:01+00:00",
     "471473fcb1dbfdd8f149": "2026-12-31T13:16:26+00:00",
     "bf77a521c24abbde04f1": "2026-12-31T13:02:25+00:00",
     "4706624ceb9cc3c74234": "2026-12-31T12:45:46+00:00",
@@ -4496,20 +4499,9 @@
     "37c199567d94374f2fea": "2026-11-21T00:21:00+00:00",
     "3d8e18e0267366d7c0ac": "2026-11-20T23:09:33+00:00",
     "a2f98f2a7a549b5ad8fb": "2026-11-20T23:06:00+00:00",
-    "aa675aed6c76a7f85f76": "2026-11-20T21:29:17+00:00",
-    "a591e86511fb86bfb643": "2026-11-20T20:24:00+00:00",
-    "d0aac8b117ab385b7ef8": "2026-11-20T20:02:00+00:00",
-    "7bf9372d8106b2bf153c": "2026-11-20T20:02:00+00:00"
+    "aa675aed6c76a7f85f76": "2026-11-20T21:29:17+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "nvidia-rtx-40-cuda-cores-unlocked-mod",
-      "summary": "Modders unlock disabled CUDA cores on RTX 40 series",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-28T15:02:34.429314+00:00",
-      "url": "https://videocardz.com/newz/modders-successfully-unlock-disabled-cuda-cores-on-nvidia-geforce-rtx-40-gpus",
-      "tier": "RED"
-    },
     {
       "topic": "asrock-steamos-pc-ces-2027",
       "summary": "ASRock to showcase SteamOS gaming PC at CES 2027",
@@ -4693,6 +4685,22 @@
       "sent_utc": "2026-12-31T13:31:45.242264+00:00",
       "url": "https://www.dsogaming.com/mods/this-total-conversion-mod-brings-the-full-gta-3-map-campaign-and-cutscenes-to-gta-5/",
       "tier": "RED"
+    },
+    {
+      "topic": "modder-unlocks-gtx-1650-cuda-cores",
+      "summary": "Modder unlocks full TU106 GPU on GTX 1650",
+      "source": "VideoCardz",
+      "sent_utc": "2026-12-31T15:32:09.450912+00:00",
+      "url": "https://videocardz.com/newz/modder-unlocks-157-more-cuda-cores-and-tensor-cores-on-geforce-gtx-1650",
+      "tier": "RED"
+    },
+    {
+      "topic": "slitterhead-dead-island-2-rated-switch-2",
+      "summary": "Slitterhead and Dead Island 2 rated for Switch 2",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-31T15:32:09.450912+00:00",
+      "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4704,96 +4712,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "control",
-        "man",
-        "marvel",
-        "no",
-        "qssr",
-        "resonant",
-        "sky",
-        "spider",
-        "tested",
-        "updates"
-      ],
-      "source": "YouTube: Digital Foundry",
-      "first_seen_utc": "2026-12-29T15:06:17+00:00"
-    },
-    {
-      "tokens": [
-        "agency",
-        "appears",
-        "gta",
-        "in",
-        "real",
-        "transit",
-        "vi",
-        "world"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-29T15:08:59+00:00"
-    },
-    {
-      "tokens": [
-        "000",
-        "25",
-        "40",
-        "dark",
-        "delayed",
-        "heresy",
-        "to",
-        "warhammer"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-29T15:10:46+00:00"
-    },
-    {
-      "tokens": [
-        "actor",
-        "appearance",
-        "character",
-        "gta",
-        "main",
-        "rockstar",
-        "suing",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-29T15:14:12+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "at",
-        "back",
-        "based",
-        "boobie",
-        "character",
-        "claiming",
-        "credited",
-        "else",
-        "gta",
-        "hits",
-        "ike"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-29T15:14:20+00:00"
-    },
-    {
-      "tokens": [
-        "anticipated",
-        "dark",
-        "date",
-        "heresy",
-        "retreats",
-        "rpg",
-        "warhammer"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-29T15:30:00+00:00"
-    },
     {
       "tokens": [
         "ayaneo",
@@ -6347,9 +6265,77 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-31T14:57:00+00:00"
+    },
+    {
+      "tokens": [
+        "157",
+        "1650",
+        "cores",
+        "cuda",
+        "geforce",
+        "gtx",
+        "modder",
+        "on",
+        "tensor",
+        "unlocks"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-31T13:27:01+00:00"
+    },
+    {
+      "tokens": [
+        "collection",
+        "digital",
+        "foundry",
+        "mackenzie",
+        "of",
+        "oliver",
+        "year"
+      ],
+      "source": "YouTube: Digital Foundry",
+      "first_seen_utc": "2026-12-31T14:55:46+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "body",
+        "creator",
+        "hill",
+        "horror",
+        "rated",
+        "silent",
+        "swapping"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-31T15:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "modder-unlocks-gtx-1650-cuda-cores",
+      "title": "GTX 1650 превратили в RTX 2070: разблокировано 157% ядер CUDA",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/modder-unlocks-157-more-cuda-cores-and-tensor-cores-on-geforce-gtx-1650",
+      "summary": "Моддер ZuzeTt с помощью утилиты nv-uefi-unlocker активировал все 2304 ядра CUDA на GTX 1650 с чипом TU106, увеличив их число на 157%. В Cyberpunk 2077 производительность с DLSS (режим Balanced) выросла с 44,72 до 85,51 FPS (+91%). Важно: разблокировка возможна только на версиях карты с чипом TU106, модели на TU117 апгрейду не подлежат.",
+      "published_utc": "2026-12-31T15:32:09.450912+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (VideoCardz, Wccftech)"
+    },
+    {
+      "id": "slitterhead-dead-island-2-rated-switch-2",
+      "title": "Слух: Slitterhead и Dead Island 2 получили рейтинг для Switch 2",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
+      "summary": "На тайваньской рейтинговой доске появились записи о портах Slitterhead от создателя Silent Hill Кейитиро Тоямы и зомби-экшена Dead Island 2 для консоли Nintendo Switch 2. Информация была обнаружена пользователями Reddit и порталом Twisted Voxel в официальных реестрах.",
+      "published_utc": "2026-12-31T15:32:09.450912+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "e6130b5af560c87b8dc5",
       "title": "Warren Spector's Thick as Thieves goes open source now that development has ended",
@@ -6358,6 +6344,18 @@
       "summary": "Warren Spector's stealth heist game Thick as Thieves has gone open source now developer OtherSide Entertainment has ended active development.\nRead more",
       "published_utc": "2026-12-31T14:57:00+00:00",
       "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "dce71170da0be2173f4c",
+      "title": "Digital Foundry's Games of the Year 2026: Oliver Mackenzie Collection",
+      "source": "YouTube: Digital Foundry",
+      "url": "https://www.youtube.com/watch?v=XsZIsaz6_uU",
+      "summary": "Digital Foundry is now fully independent! Join the DF Supporter Program and support the team:\nThe end of year festivities start to come to a close, but the DF #content continues as Oliver Mackenzie delivers his top five games of 2026 and thoughts on the year to come.\nExamine the DF Website:\n00:00 Introduction\n00:17 #5: Halo: Campaign Evolved\n02:26 #4: Star Wars: Galactic Racer\n04:04 #3: Forza Horizon 6\n07:04 #2: The ",
+      "published_utc": "2026-12-31T14:55:46+00:00",
+      "tier": "T0",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7045,18 +7043,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "085f906f7bbb6c48a2a0",
-      "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
-      "summary": "Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games.\nRead more",
-      "published_utc": "2026-12-30T15:01:40+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7072,7 +7058,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 15:00:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 15:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"d9c9153db036fc727dab966d45d76245\"",
@@ -7086,14 +7072,14 @@
       "etag": "W/\"432f011f0c7d831ac938354505710b74\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b366e10-aab\"",
-      "last_modified": "Thu, 31 Dec 2026 15:00:32 GMT"
+      "etag": "W/\"6b367518-aad\"",
+      "last_modified": "Thu, 31 Dec 2026 15:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 14:57:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 14:57:48 GMT"
+      "last_modified": "Thu, 31 Dec 2026 15:25:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7104,5 +7090,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T15:01:14.333034+00:00"
+  "updated_utc": "2026-12-31T15:32:09.815777+00:00"
 }
