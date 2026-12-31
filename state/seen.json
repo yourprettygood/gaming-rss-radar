@@ -1,6 +1,12 @@
 {
   "seen": {
+    "efa60aae43ded1d55a51": "2026-12-31T14:15:01.370000+00:00",
+    "d392376c85675658090b": "2026-12-31T14:14:44+00:00",
+    "d2b3e4608614c27995c8": "2026-12-31T14:13:40+00:00",
+    "0fd0b637e234b08777e6": "2026-12-31T14:00:42+00:00",
     "26ecbeb9dedcaba9516e": "2026-12-31T14:00:39.562000+00:00",
+    "e64d255b34d951385a45": "2026-12-31T14:00:00+00:00",
+    "848ce2a439dcbaa5bbb3": "2026-12-31T14:00:00+00:00",
     "64fbe652e4423b8166e9": "2026-12-31T13:59:30+00:00",
     "ccbae89356cb3bee8497": "2026-12-31T13:30:00+00:00",
     "471473fcb1dbfdd8f149": "2026-12-31T13:16:26+00:00",
@@ -4493,13 +4499,7 @@
     "d0aac8b117ab385b7ef8": "2026-11-20T20:02:00+00:00",
     "7bf9372d8106b2bf153c": "2026-11-20T20:02:00+00:00",
     "3d7e1a76e45e2a2c55ec": "2026-11-20T19:35:00+00:00",
-    "2b5d0c13e75ba0748c39": "2026-11-20T19:28:10+00:00",
-    "e3414e8c37a069d0e018": "2026-11-20T19:25:00+00:00",
-    "b1271c7dd618c99c1ebf": "2026-11-20T17:04:00+00:00",
-    "c69d258ae9749c8ae09c": "2026-11-20T16:38:31+00:00",
-    "8ab34f1701a9471ab8a9": "2026-11-20T16:37:00+00:00",
-    "e7ede2c5ba7a162ae4b5": "2026-11-20T16:34:00+00:00",
-    "ebfe90ea29c0b7dbb4c8": "2026-11-20T15:25:28+00:00"
+    "2b5d0c13e75ba0748c39": "2026-11-20T19:28:10+00:00"
   },
   "recent_alerts": [
     {
@@ -4712,62 +4712,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "accounts",
-        "ai",
-        "automatically",
-        "collects",
-        "data",
-        "few",
-        "it",
-        "last",
-        "months",
-        "personal",
-        "sony",
-        "systems"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-29T14:04:29.545000+00:00"
-    },
-    {
-      "tokens": [
-        "cut",
-        "gta",
-        "list",
-        "radio",
-        "songs",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-29T14:28:57+00:00"
-    },
-    {
-      "tokens": [
-        "120fps",
-        "guide"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-29T14:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "come",
-        "hill",
-        "konami",
-        "news",
-        "of",
-        "second",
-        "silent",
-        "third",
-        "to",
-        "wants",
-        "waves"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-29T14:30:30+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -6353,9 +6297,124 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-31T13:59:30+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "did",
+        "gta",
+        "hype",
+        "in",
+        "live",
+        "review",
+        "to",
+        "up",
+        "year"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-31T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "another",
+        "be",
+        "duskbloods",
+        "like",
+        "might",
+        "never",
+        "there"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2026-12-31T14:00:42+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "ai",
+        "an",
+        "building",
+        "come",
+        "daniel",
+        "deliverance",
+        "director",
+        "his",
+        "is",
+        "kingdom",
+        "on"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-31T14:13:40+00:00"
+    },
+    {
+      "tokens": [
+        "animation",
+        "battle",
+        "blood",
+        "lumina",
+        "melty",
+        "opening",
+        "satsuki",
+        "twi",
+        "yumizuka"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-31T14:14:44+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "efa60aae43ded1d55a51",
+      "title": "Melty Blood: Twi-Lumina 'Satsuki Yumizuka' battle trailer, opening animation www.gematsu.com/2026/12/melt...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5xun4n46k2r",
+      "summary": "Melty Blood: Twi-Lumina 'Satsuki Yumizuka' battle trailer, opening animation www.gematsu.com/2026/12/melt...\n[Bluesky engagement: 4 likes, 1 reposts, 0 replies]",
+      "published_utc": "2026-12-31T14:15:01.370000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 4,
+        "reposts": 1,
+        "replies": 0
+      }
+    },
+    {
+      "id": "d392376c85675658090b",
+      "title": "Melty Blood: Twi-Lumina ‘Satsuki Yumizuka’ battle trailer, opening animation",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/melty-blood-twi-lumina-satsuki-yumizuka-battle-trailer-opening-animation",
+      "summary": "Publisher Aniplex and developer French-Bread released a new trailer and the opening animation for fighting …\nSource",
+      "published_utc": "2026-12-31T14:14:44+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "d2b3e4608614c27995c8",
+      "title": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+      "summary": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG prototype on his own using AI and Unreal Engine.\nRead more",
+      "published_utc": "2026-12-31T14:13:40+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "0fd0b637e234b08777e6",
+      "title": "There might never be another Nintendo Switch 2 game like The Duskbloods",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/there-might-never-be-another-nintendo-switch-2-game-like-the-duskbloods/",
+      "summary": "2027 Preview: Why The Duskbloods is FromSoftware's biggest gamble since Sekiro…\nSource",
+      "published_utc": "2026-12-31T14:00:42+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "26ecbeb9dedcaba9516e",
       "title": "Fate/EXTRA Record opening movie www.gematsu.com/2026/12/fate...",
@@ -6371,6 +6430,30 @@
         "reposts": 0,
         "replies": 0
       }
+    },
+    {
+      "id": "e64d255b34d951385a45",
+      "title": "Year In Review: Did GTA 6 Live Up To The Hype?",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/year-in-review-did-gta-6-live-up-to-the-hype/",
+      "summary": "GTA 6 was touted as the biggest video game ever—the biggest multimedia launch in history—but was it worth the hype and the wait?",
+      "published_utc": "2026-12-31T14:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "848ce2a439dcbaa5bbb3",
+      "title": "Guide: Our Most Anticipated Nintendo Switch 1 & 2 Games In 2027",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/guides/our-most-anticipated-nintendo-switch-1-and-2-games-in-2027",
+      "summary": "New year, new games.\nNintendo is fully in its stride with the Switch 2, and 2027 looks to be a stacked year for the console. Big tentpole franchises are making the jump, and the third parties aren't just porting games anymore — they're consistently coming day-and-date.\nMetroid , Kirby , Xenoblade , and Pokémon are all getting new mainline games — and we're crossing our fingers for a certain overalled guy to join the ",
+      "published_utc": "2026-12-31T14:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "64fbe652e4423b8166e9",
@@ -7003,18 +7086,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "dfca237e3b987398df30",
-      "title": "Frore unveils AirJet Mini G3 with 10W cooling capacity, coming to CES 2027 fanless laptops",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/frore-unveils-airjet-mini-g3-with-10w-cooling-capacity-coming-to-ces-2027-fanless-laptops",
-      "summary": "Frore increases AirJet cooling capacity by 33% Frore Systems has announced AirJet Mini G3, the third generation of its solid-state active cooling chip. The company will showcase new ultra-thin notebook...\nKeep on reading: Frore unveils AirJet Mini G3 with 10W cooling capacity, coming to CES 2027 fanless laptops",
-      "published_utc": "2026-12-30T14:05:57+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7030,28 +7101,28 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 14:00:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 14:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"8e406aec4413266624a2c0f29e72d7af\"",
-      "last_modified": "Thu, 31 Dec 2026 13:59:30 GMT"
+      "etag": "\"1602d5690b8c3d54c569d5a875b721e6\"",
+      "last_modified": "Thu, 31 Dec 2026 14:16:05 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"713049f4ee04147accbd7d0d08f0a3a4\"",
-      "last_modified": "Thu, 31 Dec 2026 12:00:00 GMT"
+      "etag": "W/\"eb16e7079ce99bc016f3032706ce3d9c\"",
+      "last_modified": "Thu, 31 Dec 2026 14:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"432f011f0c7d831ac938354505710b74\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b366001-adc\"",
-      "last_modified": "Thu, 31 Dec 2026 14:00:33 GMT"
+      "etag": "W/\"6b366709-aac\"",
+      "last_modified": "Thu, 31 Dec 2026 14:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
+      "last_modified": "Thu, 31 Dec 2026 14:13:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 14:00:21 GMT"
+      "last_modified": "Thu, 31 Dec 2026 14:30:38 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7062,5 +7133,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T14:01:45.278014+00:00"
+  "updated_utc": "2026-12-31T14:31:25.098481+00:00"
 }
