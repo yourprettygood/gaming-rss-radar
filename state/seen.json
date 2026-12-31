@@ -3,6 +3,7 @@
     "ef9291ad2f325213d932": "2026-12-31T20:00:00+00:00",
     "9cb1496729ed9893d7b3": "2026-12-31T20:00:00+00:00",
     "5763dca2811a40e1ef0f": "2026-12-31T19:21:17+00:00",
+    "c33c0f186b2cbd576b17": "2026-12-31T19:08:47+00:00",
     "6ab6589a303b82535d37": "2026-12-31T18:30:00+00:00",
     "34657ca58f9d957fcc0a": "2026-12-31T18:02:59.403000+00:00",
     "f3deb71d2acfe26009f2": "2026-12-31T18:02:41+00:00",
@@ -4498,8 +4499,7 @@
     "e2cdd62784cf60aadb0a": "2026-11-23T16:38:00+00:00",
     "c8cd0d7e7f1588708837": "2026-11-23T16:26:00+00:00",
     "9381a0b851d3cd25b6f0": "2026-11-23T15:30:09+00:00",
-    "b938d7f11946713120cc": "2026-11-23T15:15:10+00:00",
-    "12a6e6cf833a444496f0": "2026-11-23T15:09:50+00:00"
+    "b938d7f11946713120cc": "2026-11-23T15:15:10+00:00"
   },
   "recent_alerts": [
     {
@@ -6328,6 +6328,20 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "750hz",
+        "display",
+        "late",
+        "lg",
+        "panel",
+        "plans",
+        "qhd",
+        "woled"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2026-12-31T19:08:47+00:00"
     }
   ],
   "brief_pool": [
@@ -6362,6 +6376,18 @@
       "url": "https://www.dsogaming.com/videotrailer-news/heres-a-new-look-at-the-dino-crisis-path-tracing-mod/",
       "summary": "In the past few days, modder SuperUmai has shared three new videos of his upcoming Dino Crisis Path Tracing Mod. The videos show off Regina’s new 3D model, some of the game’s weapons, and a few new animations. So, let’s take a look! First, Regina’s new 3D model looks great. In my opinion, it stays … Continue reading Here’s a New Look at the Dino Crisis Path Tracing Mod →",
       "published_utc": "2026-12-31T19:21:17+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "c33c0f186b2cbd576b17",
+      "title": "LG Display reportedly plans 750Hz QHD WOLED panel for late 2027",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/lg-display-reportedly-plans-750hz-qhd-woled-panel-for-late-2027",
+      "summary": "LG Display to challenge Samsung with rumored 750Hz QHD WOLED panel LG Display is reportedly developing a 26.5-inch WOLED panel capable of running at 750 Hz at its native 2560×1440...\nKeep on reading: LG Display reportedly plans 750Hz QHD WOLED panel for late 2027",
+      "published_utc": "2026-12-31T19:08:47+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -6997,7 +7023,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 20:58:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 21:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"fcbfc71794fb51cbe037e5535970eb21\"",
@@ -7011,14 +7037,14 @@
       "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b36c270-ad2\"",
-      "last_modified": "Thu, 31 Dec 2026 21:00:32 GMT"
+      "etag": "W/\"6b36c978-ad4\"",
+      "last_modified": "Thu, 31 Dec 2026 21:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 20:56:24 GMT"
+      "last_modified": "Thu, 31 Dec 2026 21:28:15 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7029,5 +7055,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T21:01:07.965390+00:00"
+  "updated_utc": "2026-12-31T21:31:28.078912+00:00"
 }
