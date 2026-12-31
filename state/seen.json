@@ -1,5 +1,8 @@
 {
   "seen": {
+    "34657ca58f9d957fcc0a": "2026-12-31T18:02:59.403000+00:00",
+    "f3deb71d2acfe26009f2": "2026-12-31T18:02:41+00:00",
+    "e36a8671605785b711dc": "2026-12-31T18:00:00+00:00",
     "6444f4a097b508a6ae51": "2026-12-31T17:24:40+00:00",
     "86c9cf3a63089d63c7b2": "2026-12-31T17:00:00+00:00",
     "ba947325f8358a40b943": "2026-12-31T16:57:30+00:00",
@@ -4496,10 +4499,7 @@
     "8bcb9c3abdd267054b79": "2026-11-23T14:16:00+00:00",
     "5b2935d82fa927a24039": "2026-11-23T14:09:00+00:00",
     "afc11d6313cbb01cf7da": "2026-11-23T13:57:54+00:00",
-    "550ab77ad9fa7b1e8cc0": "2026-11-23T12:38:20+00:00",
-    "17fde1c09ccc54364306": "2026-11-23T10:57:20+00:00",
-    "e8e933725507b7c1e60d": "2026-11-23T10:12:00+00:00",
-    "06365f3a538868d4d5c6": "2026-11-23T00:49:00+00:00"
+    "550ab77ad9fa7b1e8cc0": "2026-11-23T12:38:20+00:00"
   },
   "recent_alerts": [
     {
@@ -4714,33 +4714,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "1tb",
-        "759",
-        "available",
-        "certified",
-        "com",
-        "deck",
-        "oled",
-        "on",
-        "refurbished",
-        "sale",
-        "steamde",
-        "steampowered"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-29T18:08:19.292000+00:00"
-    },
-    {
-      "tokens": [
-        "best",
-        "graphics",
-        "of"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-29T18:29:42+00:00"
-    },
-    {
-      "tokens": [
         "best",
         "besto",
         "charts",
@@ -4751,24 +4724,6 @@
       ],
       "source": "Bluesky: Wario64",
       "first_seen_utc": "2026-12-29T19:26:16.227000+00:00"
-    },
-    {
-      "tokens": [
-        "16gb",
-        "20th",
-        "5060",
-        "anniversary",
-        "at",
-        "ces",
-        "geforce",
-        "ichill",
-        "inno3d",
-        "rtx",
-        "ti",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-29T18:17:59+00:00"
     },
     {
       "tokens": [
@@ -6305,9 +6260,47 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-31T15:37:17+00:00"
+    },
+    {
+      "tokens": [
+        "cards",
+        "industry",
+        "messages",
+        "year"
+      ],
+      "source": "Gematsu",
+      "first_seen_utc": "2026-12-31T18:02:41+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "34657ca58f9d957fcc0a",
+      "title": "Games industry New Year 2027 cards and messages www.gematsu.com/2026/12/game...",
+      "source": "Bluesky: Gematsu",
+      "url": "https://bsky.app/profile/gematsu.com/post/3n5yber3dvk2r",
+      "summary": "Games industry New Year 2027 cards and messages www.gematsu.com/2026/12/game...\n[Bluesky engagement: 35 likes, 11 reposts, 0 replies]",
+      "published_utc": "2026-12-31T18:02:59.403000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 35,
+        "reposts": 11,
+        "replies": 0
+      }
+    },
+    {
+      "id": "f3deb71d2acfe26009f2",
+      "title": "Games industry New Year 2027 cards and messages",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/games-industry-new-year-2027-cards-and-messages",
+      "summary": "As 2027 arrives around the globe, game publishers, developers, and creators have begun to share …\nSource",
+      "published_utc": "2026-12-31T18:02:41+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "6444f4a097b508a6ae51",
       "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
@@ -6971,28 +6964,28 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 17:58:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 18:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"d9c9153db036fc727dab966d45d76245\"",
-      "last_modified": "Thu, 31 Dec 2026 14:57:49 GMT"
+      "etag": "\"fcbfc71794fb51cbe037e5535970eb21\"",
+      "last_modified": "Thu, 31 Dec 2026 18:02:41 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"789453067c6d7db8e5ed30658f84b946\"",
-      "last_modified": "Thu, 31 Dec 2026 16:00:00 GMT"
+      "etag": "W/\"d30f2081a2041d7161ca407f0294a54b\"",
+      "last_modified": "Thu, 31 Dec 2026 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"858b91ee4ce2a40da59545de11644c3f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b369840-ad2\"",
-      "last_modified": "Thu, 31 Dec 2026 18:00:32 GMT"
+      "etag": "W/\"6b369f48-ad4\"",
+      "last_modified": "Thu, 31 Dec 2026 18:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 18:00:54 GMT"
+      "last_modified": "Thu, 31 Dec 2026 18:30:53 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7003,5 +6996,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T18:01:40.553524+00:00"
+  "updated_utc": "2026-12-31T18:31:00.643870+00:00"
 }
