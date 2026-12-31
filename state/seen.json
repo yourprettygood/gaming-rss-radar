@@ -1,5 +1,6 @@
 {
   "seen": {
+    "5763dca2811a40e1ef0f": "2026-12-31T19:21:17+00:00",
     "6ab6589a303b82535d37": "2026-12-31T18:30:00+00:00",
     "34657ca58f9d957fcc0a": "2026-12-31T18:02:59.403000+00:00",
     "f3deb71d2acfe26009f2": "2026-12-31T18:02:41+00:00",
@@ -4498,8 +4499,7 @@
     "12a6e6cf833a444496f0": "2026-11-23T15:09:50+00:00",
     "2378e1c8db2ac988b730": "2026-11-23T14:34:30+00:00",
     "2385b14c38e5176d9155": "2026-11-23T14:33:30+00:00",
-    "8bcb9c3abdd267054b79": "2026-11-23T14:16:00+00:00",
-    "5b2935d82fa927a24039": "2026-11-23T14:09:00+00:00"
+    "8bcb9c3abdd267054b79": "2026-11-23T14:16:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4712,19 +4712,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "best",
-        "besto",
-        "charts",
-        "com",
-        "of",
-        "steampowered",
-        "store"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-29T19:26:16.227000+00:00"
-    },
     {
       "tokens": [
         "be",
@@ -6303,9 +6290,33 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-31T18:30:00+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "crisis",
+        "dino",
+        "mod",
+        "path",
+        "tracing"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-31T19:21:17+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "5763dca2811a40e1ef0f",
+      "title": "Here’s a New Look at the Dino Crisis Path Tracing Mod",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/videotrailer-news/heres-a-new-look-at-the-dino-crisis-path-tracing-mod/",
+      "summary": "In the past few days, modder SuperUmai has shared three new videos of his upcoming Dino Crisis Path Tracing Mod. The videos show off Regina’s new 3D model, some of the game’s weapons, and a few new animations. So, let’s take a look! First, Regina’s new 3D model looks great. In my opinion, it stays … Continue reading Here’s a New Look at the Dino Crisis Path Tracing Mod →",
+      "published_utc": "2026-12-31T19:21:17+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "6ab6589a303b82535d37",
       "title": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream",
@@ -6957,55 +6968,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "amd-rdna-5-alphatrion2-gpus-testing",
-      "title": "Слух: AMD тестирует архитектуру RDNA 5 в версиях на 44, 48 и 64 CU",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/amd-reportedly-testing-rdna-5-alphatrion2-gpus-with-44-48-and-64-compute-units",
-      "summary": "По данным инсайдера SixPie с форума AnandTech, AMD тестирует графические процессоры RDNA 5 под кодовым названием AlphaTrion2 в трех конфигурациях с 44, 48 и 64 вычислительными блоками (CU). В драйверах обнаружено 17 вариантов AT2 и упоминания APU Gorgon Halo, Medusa, Bumblebee и GBR. Ранние инженерные образцы маскируются под серию Radeon RX 9070 и могут быть ограничены частотой 1 ГГц.",
-      "published_utc": "2026-12-30T19:31:09.730558+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Слух подтвержден утечкой из драйверов AMD и информацией инсайдеров SixPie и Kepler_L2."
-    },
-    {
-      "id": "7035124c17873f20aeb2",
-      "title": "Apex Neural Rendering adds Super Resolution and Ray Reconstruction, claims up to 30% lead over DLSS",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/apex-neural-rendering-adds-super-resolution-and-ray-reconstruction-claims-up-to-30-lead-over-dlss",
-      "summary": "Apex Compute launches DLSS alternative with neural upscaling and ray reconstruction for AMD, Intel and NVIDIA GPUs Apex Compute has released version 0.2.0 of Apex Neural Rendering (ANR), adding Super...\nKeep on reading: Apex Neural Rendering adds Super Resolution and Ray Reconstruction, claims up to 30% lead over DLSS",
-      "published_utc": "2026-12-30T19:30:59+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "878045efe29f75563917",
-      "title": "Here Are DSOGaming’s Games of the Year 2026",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/articles/here-are-dsogamings-games-of-the-year-2026/",
-      "summary": "2026 has been an interesting year. So, before we publish our list of the best-optimized PC games of 2026, it’s time to take a look at the games we enjoyed the most. Here are the GOTY picks from John, Spencer, Stephen, and pirovash88. Spencer’s GOTY 2026: Pragmata Capcom has delivered something special with Pragmata. In … Continue reading Here Are DSOGaming’s Games of the Year 2026 →",
-      "published_utc": "2026-12-30T19:27:52+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "d9fb4ee449a36b3d8989",
-      "title": "GIGABYTE reveals seven gaming monitors for CES 2027, including 750Hz QD-OLED models",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/gigabyte-reveals-seven-gaming-monitors-for-ces-2027-including-750hz-qd-oled-models",
-      "summary": "GIGABYTE prepares five triple-mode gaming monitors GIGABYTE is preparing seven gaming monitors for CES 2027, including four QD-OLED models, two RGB Tandem WOLED 2.0 models and one IPS display. Five...\nKeep on reading: GIGABYTE reveals seven gaming monitors for CES 2027, including 750Hz QD-OLED models",
-      "published_utc": "2026-12-30T19:07:21+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7021,7 +6983,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 19:00:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 19:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"fcbfc71794fb51cbe037e5535970eb21\"",
@@ -7032,17 +6994,17 @@
       "last_modified": "Thu, 31 Dec 2026 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"858b91ee4ce2a40da59545de11644c3f\""
+      "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b36a650-ad2\"",
-      "last_modified": "Thu, 31 Dec 2026 19:00:32 GMT"
+      "etag": "W/\"6b36ad58-ad4\"",
+      "last_modified": "Thu, 31 Dec 2026 19:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 19:01:02 GMT"
+      "last_modified": "Thu, 31 Dec 2026 19:26:14 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7053,5 +7015,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T19:01:29.718182+00:00"
+  "updated_utc": "2026-12-31T19:31:34.430659+00:00"
 }
