@@ -1,5 +1,7 @@
 {
   "seen": {
+    "471473fcb1dbfdd8f149": "2026-12-31T13:16:26+00:00",
+    "bf77a521c24abbde04f1": "2026-12-31T13:02:25+00:00",
     "4706624ceb9cc3c74234": "2026-12-31T12:45:46+00:00",
     "292c1c9c471b3ddc7759": "2026-12-31T12:29:58+00:00",
     "44e816b2fe6af24c4c14": "2026-12-31T12:16:28+00:00",
@@ -4497,27 +4499,9 @@
     "c35e48768eed010cb7f0": "2026-11-20T15:21:00+00:00",
     "06f4d227746a26904cdc": "2026-11-20T15:07:30+00:00",
     "9f5a66b2b10de505b53f": "2026-11-20T14:07:30+00:00",
-    "2b6b3c2c86e5b4532624": "2026-11-20T11:43:40+00:00",
-    "06981408fc158ae77a1d": "2026-11-20T11:13:00+00:00",
-    "ed7a6e69c32c58b16948": "2026-11-20T10:27:19+00:00"
+    "2b6b3c2c86e5b4532624": "2026-11-20T11:43:40+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "playstation-uk-ps5-box-policy-fail",
-      "summary": "PlayStation UK contradicts its own PS5 return policy",
-      "source": "Eurogamer",
-      "sent_utc": "2026-12-28T13:01:49.056641+00:00",
-      "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
-      "tier": "HOT"
-    },
-    {
-      "topic": "sk-hynix-hbm4e-mass-production",
-      "summary": "SK hynix starts mass production of 32GB HBM4E memory",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-28T13:01:49.056641+00:00",
-      "url": "https://videocardz.com/newz/sk-hynix-begins-mass-production-of-32gb-hbm4e-memory-with-over-16-gbps-speeds",
-      "tier": "HOT"
-    },
     {
       "topic": "playstation-privacy-policy-ai-training-backlash",
       "summary": "Updated PS5 privacy policy allows AI training data use",
@@ -4717,6 +4701,14 @@
       "sent_utc": "2026-12-31T13:01:14.308191+00:00",
       "url": "https://www.dsogaming.com/mods/nier-automata-just-got-a-real-time-path-tracing-mod/",
       "tier": "HOT"
+    },
+    {
+      "topic": "gta-3-rageware-edition-gta-5-total-conversion-mod",
+      "summary": "GTA 3 campaign and map ported to GTA 5",
+      "source": "DSOGaming",
+      "sent_utc": "2026-12-31T13:31:45.242264+00:00",
+      "url": "https://www.dsogaming.com/mods/this-total-conversion-mod-brings-the-full-gta-3-map-campaign-and-cutscenes-to-gta-5/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4728,22 +4720,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "6",
-        "biggest",
-        "complaints",
-        "fans",
-        "fix",
-        "gta",
-        "of",
-        "one",
-        "patch",
-        "upcoming"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-29T13:15:00+00:00"
-    },
     {
       "tokens": [
         "kill",
@@ -4958,21 +4934,6 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-29T15:14:20+00:00"
-    },
-    {
-      "tokens": [
-        "8533",
-        "amd",
-        "lpcamm2",
-        "memory",
-        "mini",
-        "replaceable",
-        "teases",
-        "vzmore",
-        "zen6"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-29T13:08:48+00:00"
     },
     {
       "tokens": [
@@ -6390,9 +6351,81 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-31T12:45:46+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "60",
+        "america",
+        "best",
+        "discounted",
+        "guide",
+        "hits",
+        "in",
+        "north",
+        "of",
+        "play"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-31T13:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "5",
+        "brings",
+        "campaign",
+        "conversion",
+        "cutscenes",
+        "gta",
+        "map",
+        "mod",
+        "to",
+        "total"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-31T13:02:25+00:00"
+    },
+    {
+      "tokens": [
+        "3d",
+        "classic",
+        "is",
+        "of",
+        "snes",
+        "zero"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-31T13:16:26+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-3-rageware-edition-gta-5-total-conversion-mod",
+      "title": "Моддер перенёс весь мир, сюжет и катсцены GTA 3 на движок GTA 5",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/this-total-conversion-mod-brings-the-full-gta-3-map-campaign-and-cutscenes-to-gta-5/",
+      "summary": "Моддер CHen175 выпустил глобальный проект GTA III – RageWare Edition для GTA V Legacy на PC. Модификация полностью переносит Либерти-Сити, оригинальную сюжетную кампанию, миссии, радиостанции и аудио на движок RAGE.",
+      "published_utc": "2026-12-31T13:31:45.242264+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: DSOGaming"
+    },
+    {
+      "id": "471473fcb1dbfdd8f149",
+      "title": "F-Zero 2027 Is a Full 3D Remake of the Classic SNES Game",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/pc-ports/f-zero-2027-is-a-full-3d-remake-of-the-classic-snes-game/",
+      "summary": "F-Zero 2027 brings the classic 1990 SNES racer to modern PCs. This fan-made remake by Vintage Players is not a new take on the series. It keeps the original game as it was, with no new tracks or drivers. You still get the same fast races, sharp turns, and turbo boosts that made F-Zero so … Continue reading F-Zero 2027 Is a Full 3D Remake of the Classic SNES Game →",
+      "published_utc": "2026-12-31T13:16:26+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "nier-automata-real-time-path-tracing-mod",
       "title": "Для NieR: Automata выпустили мод на реалтайм-трессинг путей",
@@ -7015,18 +7048,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "c60e1d133aba2a7df326",
-      "title": "Modders get GTA San Andreas, Vice City and GTA III running on a 3D printer",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/modders-get-gta-san-andreas-vice-city-and-gta-iii-running-on-a-3d-printer",
-      "summary": "This 3D printer can now run the classic GTA trilogy Last week, we covered a project by Damian Borkowski and Paweł Jarczak, who managed to get DOOM 3 running at...\nKeep on reading: Modders get GTA San Andreas, Vice City and GTA III running on a 3D printer",
-      "published_utc": "2026-12-30T13:05:15+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7042,7 +7063,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 12:58:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 13:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b360435-12a3\"",
@@ -7053,17 +7074,17 @@
       "last_modified": "Thu, 31 Dec 2026 12:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"db270847f56e671f5323389de9c5957b\""
+      "etag": "W/\"432f011f0c7d831ac938354505710b74\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3651f0-add\"",
-      "last_modified": "Thu, 31 Dec 2026 13:00:32 GMT"
+      "etag": "W/\"6b3658f8-adf\"",
+      "last_modified": "Thu, 31 Dec 2026 13:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 13:00:58 GMT"
+      "last_modified": "Thu, 31 Dec 2026 13:28:08 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7074,5 +7095,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T13:01:14.822277+00:00"
+  "updated_utc": "2026-12-31T13:31:45.547946+00:00"
 }
