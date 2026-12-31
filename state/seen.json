@@ -1,5 +1,6 @@
 {
   "seen": {
+    "a514c731c77100583f94": "2026-12-31T11:30:00+00:00",
     "fab3b4e636bca6875d74": "2026-12-31T11:00:00+00:00",
     "4644914f2cf5461e2495": "2026-12-31T10:00:00+00:00",
     "f607b904f7002608e9ff": "2026-12-31T09:40:43+00:00",
@@ -4498,8 +4499,7 @@
     "cfff6617bdff60d77ce4": "2026-11-20T09:44:20+00:00",
     "8f1e7753d3625ad34191": "2026-11-20T08:21:00+00:00",
     "335ec348d75b6b367a84": "2026-11-20T06:24:00+00:00",
-    "68ce200f82cb2927612d": "2026-11-20T02:39:34+00:00",
-    "6e225406909ca5b9b2ea": "2026-11-20T00:46:45+00:00"
+    "68ce200f82cb2927612d": "2026-11-20T02:39:34+00:00"
   },
   "recent_alerts": [
     {
@@ -4730,55 +4730,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "6",
-        "enter",
-        "explained",
-        "gta",
-        "house",
-        "how",
-        "in",
-        "is",
-        "location",
-        "mandy",
-        "to",
-        "where"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-29T12:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "4",
-        "any",
-        "better",
-        "does",
-        "metroid",
-        "one",
-        "opinion",
-        "other",
-        "prime",
-        "than",
-        "thing"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-29T12:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "1297",
-        "29",
-        "answers",
-        "connections",
-        "hints",
-        "nyt",
-        "today",
-        "tuesday"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-29T12:00:40+00:00"
-    },
-    {
-      "tokens": [
         "charts",
         "christmas",
         "ocarina",
@@ -4808,22 +4759,6 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-29T13:15:00+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "240",
-        "4080",
-        "cores",
-        "cuda",
-        "geforce",
-        "on",
-        "overclocker",
-        "rtx",
-        "unlocks"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-29T11:39:19+00:00"
     },
     {
       "tokens": [
@@ -6398,9 +6333,35 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-31T11:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "before",
+        "fantasy",
+        "final",
+        "got",
+        "nearly",
+        "trilogy",
+        "vii",
+        "years"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-31T11:30:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "a514c731c77100583f94",
+      "title": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
+      "summary": "\"At that time I was the only person working on its scenario\".\nSeven years after it began, the Final Fantasy VII Remake trilogy concludes in 2027 with Final Fantasy VII Revelation , which looks to be absolutely massive. But it turns out, before the remake trilogy existed, Square Enix came close to creating a different remake of the original ears earlier.\nThat's what creative director Tetsuya Nomura told Game Informer ",
+      "published_utc": "2026-12-31T11:30:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "fab3b4e636bca6875d74",
       "title": "Feature: Our PS5 Predictions for 2026 - Results Revealed",
@@ -6986,42 +6947,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "eec6563b800337dcaf78",
-      "title": "How To Find Nudist Key Lento Bar In GTA 6—Tiki Touchdown Location",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/nudist-key-lento-location-gta-6-tiki-touchdown/",
-      "summary": "If you're looking for a nudist location early on in GTA 6, you should check out the Tiki Touchdown bar in Key Lento.",
-      "published_utc": "2026-12-30T12:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "001a557b2ae9d17e215d",
-      "title": "Feature: \"Demoralisation Is A Strong Word, But It Accurately Describes The Situation\" - Why Do So Many Games Get Delayed?",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/demoralisation-is-a-strong-word-but-it-accurately-describes-the-situation-why-do-so-many-games-get-delayed",
-      "summary": "Expect the unexpected, no?\nOver the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in January. Enjoy!\n\"A message from the dev team:\"\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-30T12:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "89c6797f9218ed924468",
-      "title": "MECHREVO confirms AMD Ryzen AI 500 Medusa Point processor with 44 threads ahead of CES 2027",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/mechrevo-confirms-amd-ryzen-ai-500-medusa-point-processor-with-44-threads-ahead-of-ces-2027",
-      "summary": "MECHREVO prepares Ryzen AI 9 590HX ​​​Medusa and GeForce RTX 5090 gaming laptops for CES 2027 AMD's 22-core Zen 6 mobile processor teased by laptop maker. MECHREVO has shared another...\nKeep on reading: MECHREVO confirms AMD Ryzen AI 500 Medusa Point processor with 44 threads ahead of CES 2027",
-      "published_utc": "2026-12-30T11:42:16+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7037,11 +6962,11 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 11:28:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 11:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"5411a52ceeda53b7a6c4c912ef892f32\"",
-      "last_modified": "Wed, 30 Dec 2026 23:55:44 GMT"
+      "etag": "W/\"6b360435-12a3\"",
+      "last_modified": "Thu, 31 Dec 2026 07:28:53 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"2473cd83f4385ed427dddce84e651270\"",
@@ -7051,14 +6976,14 @@
       "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b363cd9-adf\"",
-      "last_modified": "Thu, 31 Dec 2026 11:30:33 GMT"
+      "etag": "W/\"6b3643e1-ade\"",
+      "last_modified": "Thu, 31 Dec 2026 12:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 11:26:20 GMT"
+      "last_modified": "Thu, 31 Dec 2026 11:57:12 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7069,5 +6994,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T11:31:37.952396+00:00"
+  "updated_utc": "2026-12-31T12:01:39.423396+00:00"
 }
