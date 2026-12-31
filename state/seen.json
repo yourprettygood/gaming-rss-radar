@@ -1,5 +1,7 @@
 {
   "seen": {
+    "550ee8fa3f2b773ec2cf": "2026-12-31T00:00:00+00:00",
+    "55f9b50657f0dc67edee": "2026-12-31T00:00:00+00:00",
     "4b57cad8e7653972456c": "2026-12-30T20:40:58+00:00",
     "684cc9f1a3ab72eb62a6": "2026-12-30T20:04:30+00:00",
     "a505e7262dcc1a48d401": "2026-12-30T20:00:00+00:00",
@@ -4497,9 +4499,7 @@
     "e1339d43cfee161cbb22": "2026-11-19T17:08:07+00:00",
     "595350a3d1f121911cf2": "2026-11-19T16:47:00+00:00",
     "544494f2d11941b0855b": "2026-11-19T15:15:00+00:00",
-    "60c86adfdd284eadc892": "2026-11-19T15:04:32+00:00",
-    "022dcd160bec53069bca": "2026-11-19T14:55:30+00:00",
-    "58b3e287c2dc74dec4c0": "2026-11-19T14:00:39+00:00"
+    "60c86adfdd284eadc892": "2026-11-19T15:04:32+00:00"
   },
   "recent_alerts": [
     {
@@ -6509,9 +6509,58 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2026-12-30T20:40:58+00:00"
+    },
+    {
+      "tokens": [
+        "getting",
+        "ghost",
+        "legends",
+        "of",
+        "plus",
+        "ps",
+        "standalone",
+        "yotei"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "japan",
+        "of",
+        "physical",
+        "selling"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-31T00:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "550ee8fa3f2b773ec2cf",
+      "title": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
+      "summary": "Co-op mode available separately.\nAs was the case with its previous game, dev Sucker Punch will be decoupling co-op spin-off Ghost of Yotei Legends and giving it away to all subscribers on PS Plus Essential .\nThere’s no word just yet whether you’ll be able to purchase this separately, but it’s safe to assume you will, as Ghost of Tsushima Legends was flogged for $19.99/£15.99 on its own, as alluded to above.\nRead the ",
+      "published_utc": "2026-12-31T00:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "55f9b50657f0dc67edee",
+      "title": "Here Are Japan's Best-Selling Physical Games Of 2026",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
+      "summary": "Tomodachi Life takes out the top spot.\nAs 2026 comes to a close, Japanese outlet Famitsu has now shared a list of this year's \"best-selling\" physical games in Japan.\nNintendo games have mostly-dominated this space, with social sim Tomodachi Life: Living the Dream for the original Switch hardware actually taking out the top spot. In second place it's the other relatively new Switch release Rhythm Heaven Groove , and i",
+      "published_utc": "2026-12-31T00:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "4b57cad8e7653972456c",
       "title": "Intel Core Ultra 9 4950H “Nova Lake-H” with 16 cores and 5.2 GHz boost surfaces",
@@ -7240,7 +7289,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 23:58:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 00:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"5411a52ceeda53b7a6c4c912ef892f32\"",
@@ -7254,14 +7303,14 @@
       "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b359b21-adf\"",
-      "last_modified": "Thu, 31 Dec 2026 00:00:33 GMT"
+      "etag": "W/\"6b35a228-ade\"",
+      "last_modified": "Thu, 31 Dec 2026 00:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 00:00:50 GMT"
+      "last_modified": "Thu, 31 Dec 2026 00:30:53 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7272,5 +7321,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T00:01:08.635608+00:00"
+  "updated_utc": "2026-12-31T00:31:03.483059+00:00"
 }
