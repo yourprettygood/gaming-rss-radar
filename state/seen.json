@@ -1,6 +1,7 @@
 {
   "seen": {
     "ef9291ad2f325213d932": "2026-12-31T20:00:00+00:00",
+    "9cb1496729ed9893d7b3": "2026-12-31T20:00:00+00:00",
     "5763dca2811a40e1ef0f": "2026-12-31T19:21:17+00:00",
     "6ab6589a303b82535d37": "2026-12-31T18:30:00+00:00",
     "34657ca58f9d957fcc0a": "2026-12-31T18:02:59.403000+00:00",
@@ -4498,8 +4499,7 @@
     "c8cd0d7e7f1588708837": "2026-11-23T16:26:00+00:00",
     "9381a0b851d3cd25b6f0": "2026-11-23T15:30:09+00:00",
     "b938d7f11946713120cc": "2026-11-23T15:15:10+00:00",
-    "12a6e6cf833a444496f0": "2026-11-23T15:09:50+00:00",
-    "2378e1c8db2ac988b730": "2026-11-23T14:34:30+00:00"
+    "12a6e6cf833a444496f0": "2026-11-23T15:09:50+00:00"
   },
   "recent_alerts": [
     {
@@ -4712,24 +4712,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "be",
-        "championship",
-        "crazy",
-        "darts",
-        "fallen",
-        "final",
-        "in",
-        "is",
-        "knows",
-        "many",
-        "seeds",
-        "so"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-29T20:26:22.199000+00:00"
-    },
     {
       "tokens": [
         "4",
@@ -6335,6 +6317,17 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-31T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "10",
+        "of",
+        "soundtracks",
+        "top",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-31T20:00:00+00:00"
     }
   ],
   "brief_pool": [
@@ -6346,6 +6339,18 @@
       "summary": "From the 2006 Nintendo Wii craze to the Steam Deck and PS5, here are 7 of the best and most iconic gaming Christmas gifts of the past 20 years.",
       "published_utc": "2026-12-31T20:00:00+00:00",
       "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "9cb1496729ed9893d7b3",
+      "title": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
+      "summary": "\"A matter of interpretation, I’d say\".\nGame of the Year articles are always such a joy to put together.\nReflecting on gaming’s best moments over the past 12 months really puts into perspective just how many amazing things this industry can push out in just one short calendar year.\nRead the full article on pushsquare.com",
+      "published_utc": "2026-12-31T20:00:00+00:00",
+      "tier": "T2",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -7001,18 +7006,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "684cc9f1a3ab72eb62a6",
-      "title": "Classic Resident Evil 3 Gets an Over-the-Shoulder Third-Person Camera Demo Mod",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/classic-resident-evil-3-gets-an-over-the-shoulder-third-person-camera-demo-mod/",
-      "summary": "Now here is something cool. Modder ‘Aemaeth Tactics’ has released a demo of his third-person camera mod for the classic Resident Evil 3. This mod allows you to experience the early parts of the game with an over-the-shoulder camera. The demo lets you play from the burning streets up to the first Nemesis encounter in … Continue reading Classic Resident Evil 3 Gets an Over-the-Shoulder Third-Person Camera Demo Mod →",
-      "published_utc": "2026-12-30T20:04:30+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7028,7 +7021,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 20:00:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 20:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"fcbfc71794fb51cbe037e5535970eb21\"",
@@ -7042,14 +7035,14 @@
       "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b36b334-ad5\"",
-      "last_modified": "Thu, 31 Dec 2026 19:55:32 GMT"
+      "etag": "W/\"6b36bb68-ad3\"",
+      "last_modified": "Thu, 31 Dec 2026 20:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 20:00:23 GMT"
+      "last_modified": "Thu, 31 Dec 2026 20:30:00 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7060,5 +7053,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T20:00:59.577661+00:00"
+  "updated_utc": "2026-12-31T20:31:25.281003+00:00"
 }
