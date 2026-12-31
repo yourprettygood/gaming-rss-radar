@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ca6ab49c850c5b37e412": "2026-12-31T01:00:00+00:00",
     "550ee8fa3f2b773ec2cf": "2026-12-31T00:00:00+00:00",
     "55f9b50657f0dc67edee": "2026-12-31T00:00:00+00:00",
     "4b57cad8e7653972456c": "2026-12-30T20:40:58+00:00",
@@ -4498,8 +4499,7 @@
     "a156fe0c2a6ab712e7a7": "2026-11-19T18:14:00+00:00",
     "e1339d43cfee161cbb22": "2026-11-19T17:08:07+00:00",
     "595350a3d1f121911cf2": "2026-11-19T16:47:00+00:00",
-    "544494f2d11941b0855b": "2026-11-19T15:15:00+00:00",
-    "60c86adfdd284eadc892": "2026-11-19T15:04:32+00:00"
+    "544494f2d11941b0855b": "2026-11-19T15:15:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4740,6 +4740,14 @@
       "source": "VideoCardz",
       "sent_utc": "2026-12-30T20:31:26.510731+00:00",
       "url": "https://videocardz.com/newz/original-grand-theft-auto-from-1997-gets-a-fan-made-3d-remake",
+      "tier": "HOT"
+    },
+    {
+      "topic": "spike-chunsoft-danganronpa-2x2-leaks-response",
+      "summary": "Spike Chunsoft threatens legal action over Danganronpa 2x2 leaks",
+      "source": "Nintendo Life",
+      "sent_utc": "2026-12-31T01:31:27.208457+00:00",
+      "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
       "tier": "HOT"
     }
   ],
@@ -6519,9 +6527,38 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2x2",
+        "action",
+        "chunsoft",
+        "danganronpa",
+        "firm",
+        "leaks",
+        "responds",
+        "spike",
+        "take",
+        "to",
+        "we"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-31T01:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "spike-chunsoft-danganronpa-2x2-leaks-response",
+      "title": "Spike Chunsoft пригрозила судом за сливы Danganronpa 2x2",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
+      "summary": "Компания Spike Chunsoft официально отреагировала на утечку кадров из Danganronpa 2x2, которая выходит на Switch 1 и 2, а также других платформах 14 января 2027 года. Студия призвала фанатов игнорировать сливы и пригрозила серьёзными судебными исками в отношении злостных нарушителей за порчу впечатлений от игры.",
+      "published_utc": "2026-12-31T01:31:27.208457+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "550ee8fa3f2b773ec2cf",
       "title": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus",
@@ -7262,7 +7299,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 00:58:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 01:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"5411a52ceeda53b7a6c4c912ef892f32\"",
@@ -7276,14 +7313,14 @@
       "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b35a930-add\"",
-      "last_modified": "Thu, 31 Dec 2026 01:00:32 GMT"
+      "etag": "W/\"6b35b038-adf\"",
+      "last_modified": "Thu, 31 Dec 2026 01:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 01:00:42 GMT"
+      "last_modified": "Thu, 31 Dec 2026 01:27:13 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7294,5 +7331,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T01:01:12.554179+00:00"
+  "updated_utc": "2026-12-31T01:31:27.721108+00:00"
 }
