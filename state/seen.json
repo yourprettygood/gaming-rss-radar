@@ -4755,22 +4755,6 @@
     {
       "tokens": [
         "2",
-        "early",
-        "exclusive",
-        "in",
-        "includes",
-        "month",
-        "next",
-        "rancher",
-        "slime",
-        "toy"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-29T00:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
         "art",
         "card",
         "download",
@@ -7256,11 +7240,11 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Wed, 30 Dec 2026 23:32:00 GMT"
+      "last_modified": "Wed, 30 Dec 2026 23:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"c361e6627f05d93b1d48fd7863274ea2\"",
-      "last_modified": "Wed, 30 Dec 2026 19:37:44 GMT"
+      "etag": "\"5411a52ceeda53b7a6c4c912ef892f32\"",
+      "last_modified": "Wed, 30 Dec 2026 23:55:44 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"a25b96a2b1bb1dcc5742ea7be8579f88\"",
@@ -7270,14 +7254,14 @@
       "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b359418-adf\"",
-      "last_modified": "Wed, 30 Dec 2026 23:30:32 GMT"
+      "etag": "W/\"6b359b21-adf\"",
+      "last_modified": "Thu, 31 Dec 2026 00:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Wed, 30 Dec 2026 23:31:53 GMT"
+      "last_modified": "Thu, 31 Dec 2026 00:00:50 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7288,5 +7272,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-30T23:33:55.059221+00:00"
+  "updated_utc": "2026-12-31T00:01:08.635608+00:00"
 }
