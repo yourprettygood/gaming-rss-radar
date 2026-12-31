@@ -1,5 +1,6 @@
 {
   "seen": {
+    "da3ed20372d8a2b33d6a": "2026-12-31T08:14:13+00:00",
     "171289049b6f55e0fab2": "2026-12-31T03:00:00+00:00",
     "bf1da03f59571f2e72ba": "2026-12-31T02:00:00+00:00",
     "ca6ab49c850c5b37e412": "2026-12-31T01:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "8c109d17aa9342da09d6": "2026-11-20T00:39:00+00:00",
     "53c82f9b0ac753d3f181": "2026-11-19T22:29:00+00:00",
     "4c81d51b7c43fb6e7f99": "2026-11-19T21:04:00+00:00",
-    "a156fe0c2a6ab712e7a7": "2026-11-19T18:14:00+00:00",
-    "e1339d43cfee161cbb22": "2026-11-19T17:08:07+00:00"
+    "a156fe0c2a6ab712e7a7": "2026-11-19T18:14:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4767,23 +4767,6 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-29T09:35:37+00:00"
-    },
-    {
-      "tokens": [
-        "16x",
-        "192gb",
-        "4k",
-        "displays",
-        "gpu",
-        "moore",
-        "mtt",
-        "supports",
-        "threads",
-        "workstation",
-        "x500"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-29T08:10:55+00:00"
     },
     {
       "tokens": [
@@ -6495,9 +6478,35 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-31T03:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "alan",
+        "another",
+        "director",
+        "of",
+        "possibility",
+        "remedy",
+        "teases",
+        "wake"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2026-12-31T08:14:13+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "da3ed20372d8a2b33d6a",
+      "title": "Remedy Director Teases the Possibility of Another Alan Wake Game",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/remedy-teases-another-alan-wake-game",
+      "summary": "Remedy Entertainment has had a busy year following the release of Control Resonant , which has been a great success.\nHowever, many are now curious about what the developer will work on next.\nNow, some comments from one of Remedy’s directors may have given us an idea of what the studio has planned. Mikael Kasurinen, director of Control Resonant, has suggested that Remedy could already be preparing another Alan Wake ga",
+      "published_utc": "2026-12-31T08:14:13+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "171289049b6f55e0fab2",
       "title": "Sonic Racing: CrossWorlds Balance Update Announced For January",
@@ -7171,18 +7180,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "2cc93b6aa9b626b934de",
-      "title": "Intel Core Ultra 9 4990X BFC breaks 1,000-point single-thread barrier in leaked CPU-Z test",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/intel-core-ultra-9-4990x-bfc-breaks-1000-point-single-thread-barrier-in-leaked-cpu-z-test",
-      "summary": "Intel Core Ultra 9 4990X BFC scores 2.6x higher than Ryzen 9 9950X3D in CPU-Z multi-thread test A leaked CPU-Z screenshot shows the upcoming Intel Core Ultra 9 4990X BFC...\nKeep on reading: Intel Core Ultra 9 4990X BFC breaks 1,000-point single-thread barrier in leaked CPU-Z test",
-      "published_utc": "2026-12-30T08:22:58+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7198,7 +7195,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 07:58:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 08:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"5411a52ceeda53b7a6c4c912ef892f32\"",
@@ -7212,14 +7209,14 @@
       "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b360ba0-ade\"",
-      "last_modified": "Thu, 31 Dec 2026 08:00:32 GMT"
+      "etag": "W/\"6b3612a9-ae0\"",
+      "last_modified": "Thu, 31 Dec 2026 08:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 08:00:06 GMT"
+      "last_modified": "Thu, 31 Dec 2026 08:27:06 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7230,5 +7227,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T08:01:02.322328+00:00"
+  "updated_utc": "2026-12-31T08:31:32.147370+00:00"
 }
