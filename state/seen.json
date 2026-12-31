@@ -1,5 +1,7 @@
 {
   "seen": {
+    "292c1c9c471b3ddc7759": "2026-12-31T12:29:58+00:00",
+    "44e816b2fe6af24c4c14": "2026-12-31T12:16:28+00:00",
     "0aa3b97903526d5cd53b": "2026-12-31T12:00:00+00:00",
     "665c2af1f40bcaba3e02": "2026-12-31T12:00:00+00:00",
     "a514c731c77100583f94": "2026-12-31T11:30:00+00:00",
@@ -4497,9 +4499,7 @@
     "2b6b3c2c86e5b4532624": "2026-11-20T11:43:40+00:00",
     "06981408fc158ae77a1d": "2026-11-20T11:13:00+00:00",
     "ed7a6e69c32c58b16948": "2026-11-20T10:27:19+00:00",
-    "e9385cf1473672633012": "2026-11-20T10:21:10+00:00",
-    "0f7e34b8ea13c1bb3d58": "2026-11-20T10:07:40+00:00",
-    "cfff6617bdff60d77ce4": "2026-11-20T09:44:20+00:00"
+    "e9385cf1473672633012": "2026-11-20T10:21:10+00:00"
   },
   "recent_alerts": [
     {
@@ -4730,22 +4730,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "charts",
-        "christmas",
-        "ocarina",
-        "of",
-        "resort",
-        "sports",
-        "time",
-        "top",
-        "uk",
-        "week"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-29T12:30:00+00:00"
-    },
-    {
-      "tokens": [
         "6",
         "biggest",
         "complaints",
@@ -4786,24 +4770,6 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-29T14:00:33+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "6",
-        "concept",
-        "design",
-        "dual",
-        "hinge",
-        "in",
-        "intel",
-        "lake",
-        "lenovo",
-        "panther",
-        "thinkbook"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-29T12:20:47+00:00"
     },
     {
       "tokens": [
@@ -6375,9 +6341,67 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-31T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "3",
+        "7",
+        "available",
+        "download",
+        "fantasy",
+        "final",
+        "injector",
+        "rebirth",
+        "shader"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-31T12:16:28+00:00"
+    },
+    {
+      "tokens": [
+        "0",
+        "1",
+        "4",
+        "6",
+        "auto",
+        "grand",
+        "mod",
+        "path",
+        "released",
+        "theft",
+        "tracing",
+        "version"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2026-12-31T12:29:58+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "292c1c9c471b3ddc7759",
+      "title": "Grand Theft Auto 6 PC Path Tracing Mod Version 0.4.1 Released",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/grand-theft-auto-6-pc-path-tracing-mod-version-0-4-1-released/",
+      "summary": "Modder ‘noasden’ released Version 0.4.1 of VIPT, a mod that adds real-time Path Tracing to the unofficial PC ports of Grand Theft Auto 6. So, let’s see what this new version brings to the table. For starters, VIPT 0.4.1 comes with a new F1 menu that is now sharp at all screen sizes. It shows … Continue reading Grand Theft Auto 6 PC Path Tracing Mod Version 0.4.1 Released →",
+      "published_utc": "2026-12-31T12:29:58+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "44e816b2fe6af24c4c14",
+      "title": "Final Fantasy 7: Rebirth Shader Injector 3.0 Available for Download",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/final-fantasy-7-rebirth-shader-injector-3-0-available-for-download/",
+      "summary": "Modder ‘David Matos’ has just released Shader Injector 3.0 for Final Fantasy 7: Rebirth. This mod aims to greatly improve the graphics of Final Fantasy 7: Rebirth. So, if you are planning to replay it, you should definitely use it. Shader Injector 3.0 adds new lighting, better shadows, improved reflections, and many image tweaks. It … Continue reading Final Fantasy 7: Rebirth Shader Injector 3.0 Available for Downloa",
+      "published_utc": "2026-12-31T12:16:28+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "665c2af1f40bcaba3e02",
       "title": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
@@ -6987,18 +7011,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "e29c7f1c97d6a2681340",
-      "title": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
-      "summary": "Not-so hot together.\nGTA 6 may do its very best to fool you into thinking its open world is real, but like almost any game its systems are based on numbers changing in the background.\nJason and Lucia’s relationship is one such example: do activities together and you’ll earn points, which will begin to decay when you spend time apart. This is how you end up Hot Together or going your separate ways, dramatically affect",
-      "published_utc": "2026-12-30T12:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7014,7 +7026,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 12:10:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 12:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "W/\"6b360435-12a3\"",
@@ -7025,17 +7037,17 @@
       "last_modified": "Thu, 31 Dec 2026 12:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"044592d6b6043bde2f4b21ada99564ba\""
+      "etag": "W/\"c3f77cba16b58e8710e4e245b4a8ab60\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b364638-adf\"",
-      "last_modified": "Thu, 31 Dec 2026 12:10:32 GMT"
+      "etag": "W/\"6b364ae8-adf\"",
+      "last_modified": "Thu, 31 Dec 2026 12:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Wed, 30 Dec 2026 17:12:50 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 12:11:16 GMT"
+      "last_modified": "Thu, 31 Dec 2026 12:29:14 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7046,5 +7058,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T12:11:44.138988+00:00"
+  "updated_utc": "2026-12-31T12:31:30.575460+00:00"
 }
