@@ -1,5 +1,7 @@
 {
   "seen": {
+    "6444f4a097b508a6ae51": "2026-12-31T17:24:40+00:00",
+    "86c9cf3a63089d63c7b2": "2026-12-31T17:00:00+00:00",
     "ba947325f8358a40b943": "2026-12-31T16:57:30+00:00",
     "4118af554066b5cc6f4e": "2026-12-31T16:43:18+00:00",
     "22a3212a141a0c844063": "2026-12-31T16:00:38+00:00",
@@ -4497,9 +4499,7 @@
     "17fde1c09ccc54364306": "2026-11-23T10:57:20+00:00",
     "e8e933725507b7c1e60d": "2026-11-23T10:12:00+00:00",
     "06365f3a538868d4d5c6": "2026-11-23T00:49:00+00:00",
-    "226d716c03f1269aab2a": "2026-11-22T20:30:00+00:00",
-    "417729295d7f09acb12f": "2026-11-22T19:46:00+00:00",
-    "006843690534be3da685": "2026-11-22T16:43:00+00:00"
+    "226d716c03f1269aab2a": "2026-11-22T20:30:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4771,24 +4771,6 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-29T18:29:42+00:00"
-    },
-    {
-      "tokens": [
-        "240hz",
-        "32",
-        "480hz",
-        "99",
-        "999",
-        "gigabyte",
-        "inch",
-        "monitor",
-        "pricing",
-        "tandem",
-        "us",
-        "woled"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-29T17:22:36+00:00"
     },
     {
       "tokens": [
@@ -6272,24 +6254,6 @@
     },
     {
       "tokens": [
-        "another",
-        "closing",
-        "controller",
-        "flecks",
-        "gold",
-        "it",
-        "lunar",
-        "marking",
-        "red",
-        "special",
-        "time",
-        "year"
-      ],
-      "source": "Bluesky: Tom Warren",
-      "first_seen_utc": "2026-12-29T17:20:24.077000+00:00"
-    },
-    {
-      "tokens": [
         "64gb",
         "9600",
         "geekom",
@@ -6331,9 +6295,47 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-31T16:57:30+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "best",
+        "eshop",
+        "feature"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-31T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "65",
+        "according",
+        "analyst",
+        "copies",
+        "estimates",
+        "gta",
+        "million",
+        "sold",
+        "to"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2026-12-31T17:24:40+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "6444f4a097b508a6ae51",
+      "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+      "summary": "GTA 6 has reportedly sold more than 65 million copies since launch.\nRead more",
+      "published_utc": "2026-12-31T17:24:40+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "russia-declares-4a-games-undesirable",
       "title": "Разработчиков Metro 4A Games признали нежелательными в РФ",
@@ -6346,6 +6348,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Eurogamer, Neowin, The Nerd Stash)"
+    },
+    {
+      "id": "86c9cf3a63089d63c7b2",
+      "title": "Feature: Here Are Our 3 Best Switch eShop Games From December 2026",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-december-2026",
+      "summary": "Nintendo Life eShop Selects.\nWell here we are, folks — the final eShop Selects of the year, and our final look at the best games to arrive on the eShop before we jump into 2027. It's been a crazy year, so thank goodness we're ending things on a quieter month.\nRead the full article on nintendolife.com",
+      "published_utc": "2026-12-31T17:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "4118af554066b5cc6f4e",
@@ -6971,58 +6985,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (VideoCardz, Notebookcheck)"
-    },
-    {
-      "id": "e8dfc5c14f20cc7106b4",
-      "title": "Star YouTuber Mark Rober, as my daughter was interviewing him: Is it not school time right now? Are you ditching school for this?",
-      "source": "Bluesky: Stephen Totilo",
-      "url": "https://bsky.app/profile/stephentotilo.bsky.social/post/3n5voiyalj22l",
-      "summary": "Star YouTuber Mark Rober, as my daughter was interviewing him: Is it not school time right now? Are you ditching school for this?\n\nMy kids: We had a half day!\n\nRober: Oh, lucky! Otherwise, I’d have to teach you something.\n\n(Then he did, in 2026's final Game File)\n\nwww.gamefile.news/p/are-you-di...\n[Link]: ‘Are you ditching school for this?’ - Mark Rober, as interviewed by my twins — I had a couple of questions for th",
-      "published_utc": "2026-12-30T17:20:00.620000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 9,
-        "reposts": 1,
-        "replies": 0
-      }
-    },
-    {
-      "id": "2fe4b865b7636286fa13",
-      "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
-      "summary": "Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks.\nRead more",
-      "published_utc": "2026-12-30T17:12:50+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "b7e398509e1af43bff35",
-      "title": "The Future of Insider Gaming and a Thank You to Our Readers",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/inisder-gaming-thank-you/",
-      "summary": "The Future of Insider Gaming and a Thank You to Our Readers",
-      "published_utc": "2026-12-30T17:08:56+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "0ed01a77ea3ccf74305f",
-      "title": "Merge pull request #22419 from github/updates",
-      "source": "GitHub DMCA",
-      "url": "https://github.com/github/dmca/commit/2f50f9e186c4dad669bef3d6a8b251a43e45575b",
-      "summary": "Merge pull request #22419 from github/updates\nAdded 2026/12/2026-12-28-valve-2.md",
-      "published_utc": "2026-12-30T17:07:23+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7038,7 +7000,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Thu, 31 Dec 2026 16:56:00 GMT"
+      "last_modified": "Thu, 31 Dec 2026 17:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"d9c9153db036fc727dab966d45d76245\"",
@@ -7052,14 +7014,14 @@
       "etag": "W/\"858b91ee4ce2a40da59545de11644c3f\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b368a30-ad2\"",
-      "last_modified": "Thu, 31 Dec 2026 17:00:32 GMT"
+      "etag": "W/\"6b369138-ad4\"",
+      "last_modified": "Thu, 31 Dec 2026 17:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Thu, 31 Dec 2026 16:57:30 GMT"
+      "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Thu, 31 Dec 2026 17:01:07 GMT"
+      "last_modified": "Thu, 31 Dec 2026 17:30:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7070,5 +7032,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-30T22:31:04.429717+00:00",
-  "updated_utc": "2026-12-31T17:01:27.696820+00:00"
+  "updated_utc": "2026-12-31T17:31:31.151589+00:00"
 }
