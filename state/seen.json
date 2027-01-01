@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d6b1d7a262395c144c7b": "2027-01-01T07:20:58+00:00",
     "d51a8e491cb2f2dd8a1b": "2027-01-01T05:26:12.054000+00:00",
     "69fc507f09136202a807": "2027-01-01T05:12:02.648000+00:00",
     "769e1219976e9ccc0171": "2027-01-01T00:42:22.042000+00:00",
@@ -4498,8 +4499,7 @@
     "d9fb5548a3715b7fef01": "2026-11-23T21:34:00+00:00",
     "9ca4cb36915c1696c51a": "2026-11-23T21:12:19+00:00",
     "54eb77d97358c8dbd79c": "2026-11-23T20:56:00+00:00",
-    "f592258ec9f97ba39de1": "2026-11-23T19:47:50+00:00",
-    "2545a7e031c1bd505bb9": "2026-11-23T19:43:30+00:00"
+    "f592258ec9f97ba39de1": "2026-11-23T19:47:50+00:00"
   },
   "recent_alerts": [
     {
@@ -4959,19 +4959,6 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-30T13:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "09",
-        "22",
-        "chameleon",
-        "meccha",
-        "million",
-        "sales",
-        "top"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-30T07:15:24+00:00"
     },
     {
       "tokens": [
@@ -6315,9 +6302,55 @@
       ],
       "source": "Bluesky: Wario64",
       "first_seen_utc": "2027-01-01T05:12:02.648000+00:00"
+    },
+    {
+      "tokens": [
+        "09",
+        "12",
+        "22",
+        "chameleon",
+        "com",
+        "gematsu",
+        "mecc",
+        "meccha",
+        "million",
+        "sales",
+        "top",
+        "www"
+      ],
+      "source": "Bluesky: Gematsu",
+      "first_seen_utc": "2026-12-30T13:57:13.435000+00:00"
+    },
+    {
+      "tokens": [
+        "3",
+        "7",
+        "best",
+        "genshin",
+        "guide",
+        "imaginarium",
+        "impact",
+        "strategy",
+        "teams",
+        "theater"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2027-01-01T07:20:58+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "d6b1d7a262395c144c7b",
+      "title": "Imaginarium Theater 7.3 Guide (January 2027) for Genshin Impact–Best Teams, Strategy, & More",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/genshin-impact-imaginarium-theater-7-3-guide-january-2027/",
+      "summary": "Here is a complete guide on how to beat the Imaginarium Theater 7.3 January cycle in Genshin Impact on Lunar Mode difficulty.",
+      "published_utc": "2027-01-01T07:20:58+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "69fc507f09136202a807",
       "title": "Free hot or iced coffee at Dunkin w/ code FIRSTCUPOF2027 (redeem in app on rewards section)",
@@ -7006,28 +7039,28 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 07:00:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 07:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"53ca0b0ea5f9c001fa2eb65267bf1b38\"",
-      "last_modified": "Fri, 01 Jan 2027 03:38:03 GMT"
+      "etag": "\"3857b961ae40a7aba2bffd69f9cec709\"",
+      "last_modified": "Fri, 01 Jan 2027 07:19:37 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"9bf2f8e6e19b5cb2dae1398f2c564605\"",
-      "last_modified": "Thu, 31 Dec 2026 20:00:00 GMT"
+      "etag": "W/\"ee9c60f6ab53de16c46f5a29d22039e2\"",
+      "last_modified": "Fri, 01 Jan 2027 07:21:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b374f10-ad3\"",
-      "last_modified": "Fri, 01 Jan 2027 07:00:32 GMT"
+      "etag": "W/\"6b375618-ad4\"",
+      "last_modified": "Fri, 01 Jan 2027 07:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 07:01:23 GMT"
+      "last_modified": "Fri, 01 Jan 2027 07:30:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7038,5 +7071,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T07:01:26.096525+00:00"
+  "updated_utc": "2027-01-01T07:31:04.572923+00:00"
 }
