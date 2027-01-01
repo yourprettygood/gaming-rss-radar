@@ -1,5 +1,6 @@
 {
   "seen": {
+    "2601ebf7b02f04252be6": "2027-01-01T19:00:00+00:00",
     "16fde5258b4016d56d74": "2027-01-01T18:00:00+00:00",
     "2ee54a06017ffabcd821": "2027-01-01T17:24:43.094000+00:00",
     "ab0e8993d5c8ad69dbf8": "2027-01-01T17:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "3c693f943d1e94e4a98c": "2026-11-25T17:14:40+00:00",
     "3b5d2ef7934ffe60ce80": "2026-11-25T16:42:30+00:00",
     "3bb2a2b4c2056cfb7871": "2026-11-25T16:13:50+00:00",
-    "bdbf7c93270c7213585a": "2026-11-25T15:59:45+00:00",
-    "cdfd4246352ea09e371f": "2026-11-25T15:32:40+00:00"
+    "bdbf7c93270c7213585a": "2026-11-25T15:59:45+00:00"
   },
   "recent_alerts": [
     {
@@ -4706,15 +4706,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "dsogaming",
-        "of",
-        "year"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-30T19:27:52+00:00"
-    },
-    {
-      "tokens": [
         "conduit",
         "ported",
         "ray",
@@ -4741,39 +4732,6 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-30T20:04:30+00:00"
-    },
-    {
-      "tokens": [
-        "750hz",
-        "ces",
-        "gigabyte",
-        "including",
-        "models",
-        "monitors",
-        "oled",
-        "qd",
-        "seven"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-30T19:07:21+00:00"
-    },
-    {
-      "tokens": [
-        "30",
-        "adds",
-        "apex",
-        "claims",
-        "dlss",
-        "lead",
-        "neural",
-        "ray",
-        "reconstruction",
-        "rendering",
-        "resolution",
-        "super"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-30T19:30:59+00:00"
     },
     {
       "tokens": [
@@ -6120,9 +6078,37 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2027-01-01T16:40:45+00:00"
+    },
+    {
+      "tokens": [
+        "arknights",
+        "doubles",
+        "down",
+        "endfield",
+        "in",
+        "management",
+        "on",
+        "sim",
+        "sized",
+        "update"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2027-01-01T19:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "2601ebf7b02f04252be6",
+      "title": "PS5's Arknights: Endfield Doubles Down on Management Sim in Sequel-Sized Update",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2027/01/ps5s-arknights-endfield-doubles-down-on-management-sim-in-sequel-sized-update",
+      "summary": "Plus, PSSR improvements for better visuals on PS5 Pro.\nTwo hours !\nThat’s how long the livestream is for Arknights: Endfield’s sequel-sized v2.0 update, which adds a new Roman-inspired sandbox, a 3D recreation of the infamous Rhodes Island airship from the original Arknights, and adds several new management simulation minigames on the side.\nRead the full article on pushsquare.com",
+      "published_utc": "2027-01-01T19:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "16fde5258b4016d56d74",
       "title": "16 Biggest Games Releasing in 2027",
@@ -6619,30 +6605,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "5763dca2811a40e1ef0f",
-      "title": "Here’s a New Look at the Dino Crisis Path Tracing Mod",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/videotrailer-news/heres-a-new-look-at-the-dino-crisis-path-tracing-mod/",
-      "summary": "In the past few days, modder SuperUmai has shared three new videos of his upcoming Dino Crisis Path Tracing Mod. The videos show off Regina’s new 3D model, some of the game’s weapons, and a few new animations. So, let’s take a look! First, Regina’s new 3D model looks great. In my opinion, it stays … Continue reading Here’s a New Look at the Dino Crisis Path Tracing Mod →",
-      "published_utc": "2026-12-31T19:21:17+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "c33c0f186b2cbd576b17",
-      "title": "LG Display reportedly plans 750Hz QHD WOLED panel for late 2027",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/lg-display-reportedly-plans-750hz-qhd-woled-panel-for-late-2027",
-      "summary": "LG Display to challenge Samsung with rumored 750Hz QHD WOLED panel LG Display is reportedly developing a 26.5-inch WOLED panel capable of running at 750 Hz at its native 2560×1440...\nKeep on reading: LG Display reportedly plans 750Hz QHD WOLED panel for late 2027",
-      "published_utc": "2026-12-31T19:08:47+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6658,11 +6620,11 @@
       "last_modified": "Fri, 01 Jan 2027 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 18:58:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 19:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"211003c6bccf0310146c8de845dd71e7\"",
-      "last_modified": "Fri, 01 Jan 2027 18:09:21 GMT"
+      "etag": "\"c442def2a671ae7afa21e250f73d6666\"",
+      "last_modified": "Fri, 01 Jan 2027 19:19:10 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"1150e0d35251fd598d75905ceff73fa7\"",
@@ -6672,14 +6634,14 @@
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b37f7cf-b34\"",
-      "last_modified": "Fri, 01 Jan 2027 19:00:31 GMT"
+      "etag": "W/\"6b37fed9-b36\"",
+      "last_modified": "Fri, 01 Jan 2027 19:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 19:00:47 GMT"
+      "last_modified": "Fri, 01 Jan 2027 19:31:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6690,5 +6652,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T19:01:37.738578+00:00"
+  "updated_utc": "2027-01-01T19:31:26.141954+00:00"
 }
