@@ -1,6 +1,8 @@
 {
   "seen": {
+    "1115f608e951798acfc0": "2027-01-01T21:03:51+00:00",
     "260250b86aec28328f5a": "2027-01-01T20:00:00+00:00",
+    "6e1c594fbbf4fb4f59af": "2027-01-01T19:30:35+00:00",
     "2601ebf7b02f04252be6": "2027-01-01T19:00:00+00:00",
     "b3f1cfdd3747679452c1": "2027-01-01T18:19:33+00:00",
     "16fde5258b4016d56d74": "2027-01-01T18:00:00+00:00",
@@ -4497,9 +4499,7 @@
     "e2c43226f318ed7bd862": "2026-11-25T19:57:10+00:00",
     "153fbdc371679319987d": "2026-11-25T18:55:20+00:00",
     "fc7236a52b43ace765d0": "2026-11-25T18:03:10+00:00",
-    "16cd4c33011b7681d1ea": "2026-11-25T17:59:00+00:00",
-    "5d44d1a84d3b6a5245a9": "2026-11-25T17:19:20+00:00",
-    "3c693f943d1e94e4a98c": "2026-11-25T17:14:40+00:00"
+    "16cd4c33011b7681d1ea": "2026-11-25T17:59:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4701,6 +4701,14 @@
       "sent_utc": "2027-01-01T20:31:33.052324+00:00",
       "url": "https://videocardz.com/newz/pc-modders-make-gta-vi-playable-inside-gta-vi",
       "tier": "HOT"
+    },
+    {
+      "topic": "spt-battlestate-games-cease-and-desist",
+      "summary": "Single Player Tarkov shutdown due to Battlestate legal notice",
+      "source": "Insider Gaming",
+      "sent_utc": "2027-01-01T21:31:33.383351+00:00",
+      "url": "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -6086,9 +6094,54 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2027-01-01T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "5050",
+        "builds",
+        "chamber",
+        "chicken",
+        "geforce",
+        "his",
+        "kfconsole",
+        "modder",
+        "own",
+        "rtx",
+        "working"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2027-01-01T19:30:35+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "battlestate",
+        "cease",
+        "desist",
+        "down",
+        "order",
+        "serves",
+        "shutting",
+        "spt"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2027-01-01T21:03:51+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "spt-battlestate-games-cease-and-desist",
+      "title": "Разработчики Single Player Tarkov закрывают проект из-за претензий Battlestate Games",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/",
+      "summary": "Команда Single Player Tarkov (SPT) объявила о полном закрытии сайтов sp-mod и sp-tushonka к 14 января 2027 года после получения официального уведомления о прекращении деятельности (cease-and-desist) от Battlestate Games. Разработчики сослались на неподъемные расходы и трудозатраты на судебное разбирательство, а также призвали сообщество выразить протест без оскорблений.",
+      "published_utc": "2027-01-01T21:31:33.383351+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Insider Gaming)"
+    },
     {
       "id": "gta-6-playable-inside-gta-6-mod",
       "title": "Моддеры запустили GTA 6... внутри самой GTA 6 на телевизоре Джейсона",
@@ -6109,6 +6162,18 @@
       "summary": "Another huge year for PS5.\nAs has become a Push Square tradition, we're wrapping up our Game of the Year coverage by looking towards the future.\nNear the end of 2026, we asked the community to vote for their most anticipated PS5 games of 2027 — and thousands upon thousands of you answered the call.\nRead the full article on pushsquare.com",
       "published_utc": "2027-01-01T20:00:00+00:00",
       "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "6e1c594fbbf4fb4f59af",
+      "title": "Modder builds his own KFConsole with GeForce RTX 5050 and a working chicken chamber",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/modder-builds-his-own-kfconsole-with-geforce-rtx-5050-and-a-working-chicken-chamber",
+      "summary": "Modder gets tired of waiting for KFConsole, builds one inside an air fryer Back in December 2020, we reported on the KFConsole, a gaming PC developed by KFC and Cooler...\nKeep on reading: Modder builds his own KFConsole with GeForce RTX 5050 and a working chicken chamber",
+      "published_utc": "2027-01-01T19:30:35+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -6612,28 +6677,28 @@
       "last_modified": "Fri, 01 Jan 2027 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 20:58:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 21:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"db3288e77a01b81e30312f651287545d\"",
       "last_modified": "Fri, 01 Jan 2027 20:33:13 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"1150e0d35251fd598d75905ceff73fa7\"",
-      "last_modified": "Fri, 01 Jan 2027 18:00:00 GMT"
+      "etag": "W/\"caa8390403fa4dfbd0a3fa1c46d78cd1\"",
+      "last_modified": "Fri, 01 Jan 2027 21:03:52 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3813f0-b34\"",
-      "last_modified": "Fri, 01 Jan 2027 21:00:32 GMT"
+      "etag": "W/\"6b381af8-b35\"",
+      "last_modified": "Fri, 01 Jan 2027 21:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 21:00:57 GMT"
+      "last_modified": "Fri, 01 Jan 2027 21:27:03 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6644,5 +6709,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T21:01:01.268884+00:00"
+  "updated_utc": "2027-01-01T21:31:33.885694+00:00"
 }
