@@ -4722,31 +4722,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "22418",
-        "github",
-        "merge",
-        "pull",
-        "request",
-        "updates"
-      ],
-      "source": "GitHub DMCA",
-      "first_seen_utc": "2026-12-30T16:58:57+00:00"
-    },
-    {
-      "tokens": [
-        "an",
-        "at",
-        "does",
-        "job",
-        "man",
-        "strangest",
-        "studio"
-      ],
-      "source": "Xbox Wire",
-      "first_seen_utc": "2026-12-30T17:00:00+00:00"
-    },
-    {
-      "tokens": [
         "future",
         "insider",
         "of",
@@ -6740,18 +6715,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Eurogamer, Neowin, The Nerd Stash)"
-    },
-    {
-      "id": "86c9cf3a63089d63c7b2",
-      "title": "Feature: Here Are Our 3 Best Switch eShop Games From December 2026",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-december-2026",
-      "summary": "Nintendo Life eShop Selects.\nWell here we are, folks — the final eShop Selects of the year, and our final look at the best games to arrive on the eShop before we jump into 2027. It's been a crazy year, so thank goodness we're ending things on a quieter month.\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-31T17:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6767,7 +6730,7 @@
       "last_modified": "Fri, 01 Jan 2027 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 16:54:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 16:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
@@ -6781,8 +6744,8 @@
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b37da84-b35\"",
-      "last_modified": "Fri, 01 Jan 2027 16:55:32 GMT"
+      "etag": "W/\"6b37dbb0-b34\"",
+      "last_modified": "Fri, 01 Jan 2027 17:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
@@ -6799,5 +6762,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T16:57:46.365326+00:00"
+  "updated_utc": "2027-01-01T17:01:01.051994+00:00"
 }
