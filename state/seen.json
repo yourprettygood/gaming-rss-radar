@@ -2,6 +2,7 @@
   "seen": {
     "2601ebf7b02f04252be6": "2027-01-01T19:00:00+00:00",
     "16fde5258b4016d56d74": "2027-01-01T18:00:00+00:00",
+    "82fcfea34eb967bc2124": "2027-01-01T17:28:07+00:00",
     "2ee54a06017ffabcd821": "2027-01-01T17:24:43.094000+00:00",
     "ab0e8993d5c8ad69dbf8": "2027-01-01T17:00:00+00:00",
     "9154c3bf264b573615ce": "2027-01-01T16:40:45+00:00",
@@ -4498,8 +4499,7 @@
     "5d44d1a84d3b6a5245a9": "2026-11-25T17:19:20+00:00",
     "3c693f943d1e94e4a98c": "2026-11-25T17:14:40+00:00",
     "3b5d2ef7934ffe60ce80": "2026-11-25T16:42:30+00:00",
-    "3bb2a2b4c2056cfb7871": "2026-11-25T16:13:50+00:00",
-    "bdbf7c93270c7213585a": "2026-11-25T15:59:45+00:00"
+    "3bb2a2b4c2056cfb7871": "2026-11-25T16:13:50+00:00"
   },
   "recent_alerts": [
     {
@@ -4704,18 +4704,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "conduit",
-        "ported",
-        "ray",
-        "to",
-        "tracing",
-        "wii"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-30T19:52:49+00:00"
-    },
     {
       "tokens": [
         "3",
@@ -5733,16 +5721,6 @@
     },
     {
       "tokens": [
-        "best",
-        "developer",
-        "of",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-30T20:00:00+00:00"
-    },
-    {
-      "tokens": [
         "amd",
         "apple",
         "gpus",
@@ -6094,6 +6072,24 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2027-01-01T19:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "advises",
+        "asus",
+        "disclosing",
+        "laptops",
+        "longer",
+        "no",
+        "older",
+        "retire",
+        "security",
+        "to",
+        "unpatched",
+        "users"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2027-01-01T17:28:07+00:00"
     }
   ],
   "brief_pool": [
@@ -6133,6 +6129,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: Push Square"
+    },
+    {
+      "id": "82fcfea34eb967bc2124",
+      "title": "ASUS no longer advises users to “retire” older laptops after disclosing unpatched security vulnerability",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/asus-no-longer-advises-users-to-retire-older-laptops-after-disclosing-unpatched-security-vulnerability",
+      "summary": "ASUS changes security advice for older laptops, but driver support remains discontinued ASUS revises its guidance for 239 laptop models. ASUS has changed its recommendation regarding 239 older laptop models...\nKeep on reading: ASUS no longer advises users to “retire” older laptops after disclosing unpatched security vulnerability",
+      "published_utc": "2027-01-01T17:28:07+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "9154c3bf264b573615ce",
@@ -6581,30 +6589,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ef9291ad2f325213d932",
-      "title": "7 Best Gaming-Related Christmas Gifts of the Past 20 Years",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/7-best-gaming-related-christmas-gifts-of-the-past-20-years/",
-      "summary": "From the 2006 Nintendo Wii craze to the Steam Deck and PS5, here are 7 of the best and most iconic gaming Christmas gifts of the past 20 years.",
-      "published_utc": "2026-12-31T20:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "9cb1496729ed9893d7b3",
-      "title": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
-      "summary": "\"A matter of interpretation, I’d say\".\nGame of the Year articles are always such a joy to put together.\nReflecting on gaming’s best moments over the past 12 months really puts into perspective just how many amazing things this industry can push out in just one short calendar year.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-31T20:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6620,7 +6604,7 @@
       "last_modified": "Fri, 01 Jan 2027 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 19:30:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 20:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"c442def2a671ae7afa21e250f73d6666\"",
@@ -6634,14 +6618,14 @@
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b37fed9-b36\"",
-      "last_modified": "Fri, 01 Jan 2027 19:30:33 GMT"
+      "etag": "W/\"6b3805e0-b33\"",
+      "last_modified": "Fri, 01 Jan 2027 20:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 19:31:04 GMT"
+      "last_modified": "Fri, 01 Jan 2027 20:00:09 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6652,5 +6636,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T19:31:26.141954+00:00"
+  "updated_utc": "2027-01-01T20:01:34.416483+00:00"
 }
