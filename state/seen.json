@@ -9,6 +9,7 @@
     "b5c5e7d538100fd71005": "2027-01-01T16:00:00+00:00",
     "9aa4d3d4098e55212ed2": "2027-01-01T15:52:28+00:00",
     "1128dbaa96831424f98d": "2027-01-01T15:41:39+00:00",
+    "cdbf38bc582dd2c144d7": "2027-01-01T15:39:10+00:00",
     "ecd490e6a08f289f3a6b": "2027-01-01T15:36:15+00:00",
     "7a20c97bfd70fea6b884": "2027-01-01T15:21:56+00:00",
     "5edb69323dcac03b7599": "2027-01-01T15:04:14+00:00",
@@ -4498,8 +4499,7 @@
     "bdbf7c93270c7213585a": "2026-11-25T15:59:45+00:00",
     "cdfd4246352ea09e371f": "2026-11-25T15:32:40+00:00",
     "5bbb2bfd3e4f7d26e422": "2026-11-25T15:19:10+00:00",
-    "e026f53d41171145e622": "2026-11-25T14:55:50+00:00",
-    "5cdd11b130af2a74ece4": "2026-11-25T14:15:41+00:00"
+    "e026f53d41171145e622": "2026-11-25T14:55:50+00:00"
   },
   "recent_alerts": [
     {
@@ -4712,16 +4712,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "17",
-        "biggest",
-        "exclusives",
-        "in"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-30T18:00:00+00:00"
-    },
     {
       "tokens": [
         "dsogaming",
@@ -6108,6 +6098,24 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2027-01-01T17:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "20",
+        "2070",
+        "2080",
+        "converts",
+        "cores",
+        "cuda",
+        "gains",
+        "gamers",
+        "geforce",
+        "rtx",
+        "super",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2027-01-01T15:39:10+00:00"
     }
   ],
   "brief_pool": [
@@ -6205,6 +6213,18 @@
       "summary": "Starting from zero.\nSurprise! I bet you didn’t have GTA 6 on your Game of the Year bingo card, did you?\nLooking back on Rockstar’s open world, I think Game of the Year may be selling it a little short – this is a generation-defining title with the most reactive, masterfully designed sandbox of all time.\nRead the full article on pushsquare.com",
       "published_utc": "2027-01-01T16:00:00+00:00",
       "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "cdbf38bc582dd2c144d7",
+      "title": "Gamers converts GeForce RTX 2070 SUPER to 2080 SUPER, gains 20% more cores with CUDA unlock",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/gamers-converts-geforce-rtx-2070-super-to-2080-super-gains-20-more-cores-with-cuda-unlock",
+      "summary": "Modder restores full TU104 GPU on RTX 2070 SUPER GeForce RTX 2070 SUPER modded to match RTX 2080 SUPER CUDA core count Another GeForce RTX 20 series owner has successfully...\nKeep on reading: Gamers converts GeForce RTX 2070 SUPER to 2080 SUPER, gains 20% more cores with CUDA unlock",
+      "published_utc": "2027-01-01T15:39:10+00:00",
+      "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
@@ -6635,18 +6655,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "f94366842ad02ce8a0be",
-      "title": "ASUS TUF Gaming F14 leaks with Intel Nova Lake, 3K OLED and GeForce RTX 5060",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/asus-tuf-gaming-f14-leaks-with-intel-nova-lake-3k-oled-and-geforce-rtx-5060",
-      "summary": "ASUS expands its 14-inch TUF Gaming series to Intel processors Leaked ASUS marketing material reveals the company's upcoming TUF Gaming F14 laptop for 2027. The system features Intel's next-generation Core...\nKeep on reading: ASUS TUF Gaming F14 leaks with Intel Nova Lake, 3K OLED and GeForce RTX 5060",
-      "published_utc": "2026-12-31T17:55:25+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6662,7 +6670,7 @@
       "last_modified": "Fri, 01 Jan 2027 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 17:28:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 17:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"bba4c07bbcaa61199ab4cca68dbc18d9\"",
@@ -6676,14 +6684,14 @@
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b37e2b8-b35\"",
-      "last_modified": "Fri, 01 Jan 2027 17:30:32 GMT"
+      "etag": "W/\"6b37e9c1-b33\"",
+      "last_modified": "Fri, 01 Jan 2027 18:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 17:30:58 GMT"
+      "last_modified": "Fri, 01 Jan 2027 18:00:44 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6694,5 +6702,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T17:32:02.014924+00:00"
+  "updated_utc": "2027-01-01T18:01:11.827065+00:00"
 }
