@@ -1,6 +1,7 @@
 {
   "seen": {
     "9b76865d84d2c948cfe5": "2027-01-01T10:00:00+00:00",
+    "15a9548c5933e6a246d0": "2027-01-01T09:16:11+00:00",
     "1b83689c9c233e2387d7": "2027-01-01T09:00:00+00:00",
     "a6cbbf16e643e4b18c95": "2027-01-01T08:10:06+00:00",
     "d6b1d7a262395c144c7b": "2027-01-01T07:20:58+00:00",
@@ -4498,18 +4499,9 @@
     "95c31975a4c4936c4283": "2026-11-24T10:50:00+00:00",
     "994ae6d84affd1737ff0": "2026-11-23T22:35:00+00:00",
     "c6783c49c912b9b60781": "2026-11-23T22:29:00+00:00",
-    "739da457a34334738c14": "2026-11-23T22:03:00+00:00",
-    "d9fb5548a3715b7fef01": "2026-11-23T21:34:00+00:00"
+    "739da457a34334738c14": "2026-11-23T22:03:00+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "moore-threads-dlss-competitor-mtagr",
-      "summary": "China Moore Threads launches MTAGR AI upscaling",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-29T11:31:09.544061+00:00",
-      "url": "https://videocardz.com/newz/chinas-moore-threads-launches-dlss-competitor-with-ai-upscaling-and-frame-generation",
-      "tier": "HOT"
-    },
     {
       "topic": "gta-6-upcoming-patch-vignette-complaint",
       "summary": "GTA 6 hidden setting to reduce vignetting discovered",
@@ -4720,21 +4712,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "as",
-        "dance",
-        "gta",
-        "how",
-        "in",
-        "lucia",
-        "pole",
-        "to",
-        "vi"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-30T11:09:31+00:00"
-    },
     {
       "tokens": [
         "6",
@@ -6228,6 +6205,22 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2027-01-01T10:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "asus",
+        "at",
+        "card",
+        "ces",
+        "cooling",
+        "design",
+        "fan",
+        "graphics",
+        "mystery",
+        "triple"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2027-01-01T09:16:11+00:00"
     }
   ],
   "brief_pool": [
@@ -6251,6 +6244,18 @@
       "url": "https://insider-gaming.com/five-major-esports-updates-in-2027/",
       "summary": "Here are five major updates which should have you very excited for esports in 2027, including ENC and new versions of LoL and Rocket League",
       "published_utc": "2027-01-01T10:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "15a9548c5933e6a246d0",
+      "title": "ASUS mystery graphics card features triple-fan cooling design, launches at CES 2027",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/asus-mystery-graphics-card-features-triple-fan-cooling-design-launches-at-ces-2027",
+      "summary": "ASUS reportedly preparing new triple-fan graphics card for CES 2027 ASUS may be expanding its PRIME graphics card series. An image shared by ASUS shows what could be an upcoming...\nKeep on reading: ASUS mystery graphics card features triple-fan cooling design, launches at CES 2027",
+      "published_utc": "2027-01-01T09:16:11+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -6881,18 +6886,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "a514c731c77100583f94",
-      "title": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
-      "summary": "\"At that time I was the only person working on its scenario\".\nSeven years after it began, the Final Fantasy VII Remake trilogy concludes in 2027 with Final Fantasy VII Revelation , which looks to be absolutely massive. But it turns out, before the remake trilogy existed, Square Enix came close to creating a different remake of the original ears earlier.\nThat's what creative director Tetsuya Nomura told Game Informer ",
-      "published_utc": "2026-12-31T11:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6908,7 +6901,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 10:58:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 11:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
@@ -6922,14 +6915,14 @@
       "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b378750-ad2\"",
-      "last_modified": "Fri, 01 Jan 2027 11:00:32 GMT"
+      "etag": "W/\"6b378e58-ad4\"",
+      "last_modified": "Fri, 01 Jan 2027 11:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 11:00:56 GMT"
+      "last_modified": "Fri, 01 Jan 2027 11:30:36 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6940,5 +6933,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T11:01:00.546230+00:00"
+  "updated_utc": "2027-01-01T11:31:23.026229+00:00"
 }
