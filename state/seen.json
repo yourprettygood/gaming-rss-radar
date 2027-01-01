@@ -5,6 +5,7 @@
     "036aa928177f7597a4e4": "2027-01-01T12:00:00+00:00",
     "066972d98cebe8f2cf9d": "2027-01-01T12:00:00+00:00",
     "af9749854414c474ad53": "2027-01-01T12:00:00+00:00",
+    "90115067e117d71c3947": "2027-01-01T11:40:04+00:00",
     "40f339a8307c2bc66910": "2027-01-01T10:22:09+00:00",
     "9b76865d84d2c948cfe5": "2027-01-01T10:00:00+00:00",
     "15a9548c5933e6a246d0": "2027-01-01T09:16:11+00:00",
@@ -4498,18 +4499,9 @@
     "19557b6f485d30ca5f18": "2026-11-24T16:22:00+00:00",
     "01037d2a23148ef540bb": "2026-11-24T16:01:09+00:00",
     "2e9b067c631dcb3a6bc4": "2026-11-24T15:01:33+00:00",
-    "a13cbd1d4cd75823993c": "2026-11-24T14:24:00+00:00",
-    "d34d69c543f4ff9b675f": "2026-11-24T14:00:11+00:00"
+    "a13cbd1d4cd75823993c": "2026-11-24T14:24:00+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "gta-6-upcoming-patch-vignette-complaint",
-      "summary": "GTA 6 hidden setting to reduce vignetting discovered",
-      "source": "Push Square",
-      "sent_utc": "2026-12-29T13:31:40.244224+00:00",
-      "url": "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
-      "tier": "RED"
-    },
     {
       "topic": "thrill-kill-remastered-pc-path-tracing",
       "summary": "Thrill Kill Has Been Remastered on PC With Path Tracing",
@@ -4717,6 +4709,14 @@
       "sent_utc": "2027-01-01T13:01:40.394506+00:00",
       "url": "https://www.dsogaming.com/pc-ports/ghost-of-yotei-unofficial-pc-port-runs-at-over-40-fps/",
       "tier": "RED"
+    },
+    {
+      "topic": "amd-nvidia-gpus-apple-m4-windfall-driver",
+      "summary": "Open-source Windfall driver enables external GPUs on Apple M4 Macs",
+      "source": "VideoCardz",
+      "sent_utc": "2027-01-01T14:01:29.571265+00:00",
+      "url": "https://videocardz.com/newz/amd-and-nvidia-gpus-now-working-with-apple-m4",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4728,21 +4728,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "4",
-        "be",
-        "entry",
-        "hearts",
-        "important",
-        "kingdom",
-        "most",
-        "original",
-        "since"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-30T14:00:03+00:00"
-    },
     {
       "tokens": [
         "13",
@@ -5210,17 +5195,6 @@
       ],
       "source": "MP1st",
       "first_seen_utc": "2026-12-31T08:14:13+00:00"
-    },
-    {
-      "tokens": [
-        "best",
-        "fighting",
-        "insider",
-        "of",
-        "year"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-30T14:00:00+00:00"
     },
     {
       "tokens": [
@@ -5997,24 +5971,6 @@
     },
     {
       "tokens": [
-        "09",
-        "12",
-        "22",
-        "chameleon",
-        "com",
-        "gematsu",
-        "mecc",
-        "meccha",
-        "million",
-        "sales",
-        "top",
-        "www"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-30T13:57:13.435000+00:00"
-    },
-    {
-      "tokens": [
         "3",
         "7",
         "best",
@@ -6028,23 +5984,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2027-01-01T07:20:58+00:00"
-    },
-    {
-      "tokens": [
-        "12",
-        "31",
-        "arca",
-        "arcade",
-        "archives",
-        "com",
-        "fu",
-        "gematsu",
-        "kung",
-        "taikun",
-        "www"
-      ],
-      "source": "Bluesky: Gematsu",
-      "first_seen_utc": "2026-12-30T13:47:38.536000+00:00"
     },
     {
       "tokens": [
@@ -6187,9 +6126,44 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2027-01-01T12:43:17+00:00"
+    },
+    {
+      "tokens": [
+        "best",
+        "developer",
+        "of",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2026-12-30T20:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "amd",
+        "apple",
+        "gpus",
+        "m4",
+        "nvidia",
+        "working"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2027-01-01T11:40:04+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "amd-nvidia-gpus-apple-m4-windfall-driver",
+      "title": "Энтузиаст запустил видеокарты AMD и NVIDIA на чипах Apple M4",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/amd-and-nvidia-gpus-now-working-with-apple-m4",
+      "summary": "Разработчик Джефф Гирлинг создал открытый Metal-драйвер Windfall, который добавляет поддержку внешних eGPU на Apple Silicon. На тест с M4 MacBook Air и NVIDIA RTX PRO 6000 Blackwell Max-Q (96 ГБ GDDR7) в генерации текста Llama 3.2 3B видеокарта выдала 221 токен/с против 43 у встроенной графики, а в Blender сцена рендерилась за 6.9 секунд вместо 60 (ускорение в 8.7 раза). Для работы драйвера требуется macOS 26 или нов",
+      "published_utc": "2027-01-01T14:01:29.571265+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "Подтверждено тестами Джеффа Гирлинга с использованием адаптера ADT-Link UT3G USB4-to-PCIe."
+    },
     {
       "id": "ghost-of-yotei-unofficial-pc-port-40fps",
       "title": "Неофициальный порт Ghost of Yotei на ПК уже выдает больше 40 FPS",
@@ -6740,83 +6714,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "0fd0b637e234b08777e6",
-      "title": "There might never be another Nintendo Switch 2 game like The Duskbloods",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/there-might-never-be-another-nintendo-switch-2-game-like-the-duskbloods/",
-      "summary": "2027 Preview: Why The Duskbloods is FromSoftware's biggest gamble since Sekiro…\nSource",
-      "published_utc": "2026-12-31T14:00:42+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "26ecbeb9dedcaba9516e",
-      "title": "Fate/EXTRA Record opening movie www.gematsu.com/2026/12/fate...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5xttgqtrs2r",
-      "summary": "Fate/EXTRA Record opening movie www.gematsu.com/2026/12/fate...\n[Bluesky engagement: 0 likes, 0 reposts, 0 replies]",
-      "published_utc": "2026-12-31T14:00:39.562000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0
-      }
-    },
-    {
-      "id": "e64d255b34d951385a45",
-      "title": "Year In Review: Did GTA 6 Live Up To The Hype?",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/year-in-review-did-gta-6-live-up-to-the-hype/",
-      "summary": "GTA 6 was touted as the biggest video game ever—the biggest multimedia launch in history—but was it worth the hype and the wait?",
-      "published_utc": "2026-12-31T14:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "848ce2a439dcbaa5bbb3",
-      "title": "Guide: Our Most Anticipated Nintendo Switch 1 & 2 Games In 2027",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/guides/our-most-anticipated-nintendo-switch-1-and-2-games-in-2027",
-      "summary": "New year, new games.\nNintendo is fully in its stride with the Switch 2, and 2027 looks to be a stacked year for the console. Big tentpole franchises are making the jump, and the third parties aren't just porting games anymore — they're consistently coming day-and-date.\nMetroid , Kirby , Xenoblade , and Pokémon are all getting new mainline games — and we're crossing our fingers for a certain overalled guy to join the ",
-      "published_utc": "2026-12-31T14:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "64fbe652e4423b8166e9",
-      "title": "Fate/EXTRA Record opening movie",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/fate-extra-record-opening-movie",
-      "summary": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released the opening movie for Fate/EXTRA Record…\nSource",
-      "published_utc": "2026-12-31T13:59:30+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "gta-3-rageware-edition-gta-5-total-conversion-mod",
-      "title": "Моддер перенёс весь мир, сюжет и катсцены GTA 3 на движок GTA 5",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/this-total-conversion-mod-brings-the-full-gta-3-map-campaign-and-cutscenes-to-gta-5/",
-      "summary": "Моддер CHen175 выпустил глобальный проект GTA III – RageWare Edition для GTA V Legacy на PC. Модификация полностью переносит Либерти-Сити, оригинальную сюжетную кампанию, миссии, радиостанции и аудио на движок RAGE.",
-      "published_utc": "2026-12-31T13:31:45.242264+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "🔎 Первоисточник: DSOGaming"
     }
   ],
   "feed_cache": {
@@ -6832,7 +6729,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 13:28:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 13:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
@@ -6846,14 +6743,14 @@
       "etag": "W/\"8440fb230da31dd642d4d5f59d3952f6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b37a370-ad2\"",
-      "last_modified": "Fri, 01 Jan 2027 13:00:32 GMT"
+      "etag": "W/\"6b37b180-ad0\"",
+      "last_modified": "Fri, 01 Jan 2027 14:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 13:27:19 GMT"
+      "last_modified": "Fri, 01 Jan 2027 14:00:46 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6864,5 +6761,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T13:31:01.372836+00:00"
+  "updated_utc": "2027-01-01T14:01:29.975057+00:00"
 }
