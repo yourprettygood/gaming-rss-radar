@@ -1,5 +1,6 @@
 {
   "seen": {
+    "1b83689c9c233e2387d7": "2027-01-01T09:00:00+00:00",
     "d6b1d7a262395c144c7b": "2027-01-01T07:20:58+00:00",
     "d51a8e491cb2f2dd8a1b": "2027-01-01T05:26:12.054000+00:00",
     "69fc507f09136202a807": "2027-01-01T05:12:02.648000+00:00",
@@ -4498,8 +4499,7 @@
     "739da457a34334738c14": "2026-11-23T22:03:00+00:00",
     "d9fb5548a3715b7fef01": "2026-11-23T21:34:00+00:00",
     "9ca4cb36915c1696c51a": "2026-11-23T21:12:19+00:00",
-    "54eb77d97358c8dbd79c": "2026-11-23T20:56:00+00:00",
-    "f592258ec9f97ba39de1": "2026-11-23T19:47:50+00:00"
+    "54eb77d97358c8dbd79c": "2026-11-23T20:56:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4742,24 +4742,6 @@
       ],
       "source": "RockstarINTEL",
       "first_seen_utc": "2026-12-30T10:11:54+00:00"
-    },
-    {
-      "tokens": [
-        "360",
-        "45",
-        "57",
-        "g9",
-        "hz",
-        "inch",
-        "mode",
-        "monitors",
-        "neo",
-        "odyssey",
-        "oled",
-        "samsung"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-30T09:30:17+00:00"
     },
     {
       "tokens": [
@@ -6255,9 +6237,31 @@
       ],
       "source": "Bluesky: Gematsu",
       "first_seen_utc": "2026-12-30T13:47:38.536000+00:00"
+    },
+    {
+      "tokens": [
+        "editorial",
+        "happy",
+        "life",
+        "team"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2027-01-01T09:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "1b83689c9c233e2387d7",
+      "title": "Editorial: Happy 2027 From Team Nintendo Life",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/editorial-happy-2027-from-team-nintendo-life",
+      "summary": "New year, new cheer.\nWelcome, one and all, to 2027AD! We're one year closer to flying cars and those little pizzas you hydrate up to full size. Congratulations!\nOn this January 1st, as we look forward to another packed year of quality video games, Switch 2 emerges from its second holiday season after another tough year for the industry and its people. Studio closures and layoffs continued throughout 2026 as increased",
+      "published_utc": "2027-01-01T09:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "d6b1d7a262395c144c7b",
       "title": "Imaginarium Theater 7.3 Guide (January 2027) for Genshin Impact–Best Teams, Strategy, & More",
@@ -6919,18 +6923,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "e6dd2e731b3c5c3d0812",
-      "title": "Low-profile Radeon RX 9050 delivers 82% of RTX 5050 performance at 64% of its price in Japan",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/low-profile-radeon-rx-9050-delivers-82-of-rtx-5050-performance-at-64-of-its-price-in-japan",
-      "summary": "Radeon RX 9050 Low Profile tested against GeForce RTX 5050 Japanese website Hermitage Akihabara has tested the Crowxis Radeon RX 9050 Low Profile graphics card across ten games. We calculated...\nKeep on reading: Low-profile Radeon RX 9050 delivers 82% of RTX 5050 performance at 64% of its price in Japan",
-      "published_utc": "2026-12-31T09:22:24+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6946,7 +6938,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 09:00:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 09:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
@@ -6960,14 +6952,14 @@
       "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b376b30-ad3\"",
-      "last_modified": "Fri, 01 Jan 2027 09:00:32 GMT"
+      "etag": "W/\"6b377238-ad4\"",
+      "last_modified": "Fri, 01 Jan 2027 09:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 08:58:58 GMT"
+      "last_modified": "Fri, 01 Jan 2027 09:26:13 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6978,5 +6970,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T09:01:02.567635+00:00"
+  "updated_utc": "2027-01-01T09:31:16.022287+00:00"
 }
