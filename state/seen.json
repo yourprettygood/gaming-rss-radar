@@ -4730,20 +4730,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "40th",
-        "anniversary",
-        "celebrations",
-        "fighter",
-        "soon",
-        "start",
-        "street",
-        "very"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-30T03:00:00+00:00"
-    },
-    {
-      "tokens": [
         "11",
         "begins",
         "stargazer",
@@ -6996,18 +6982,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "171289049b6f55e0fab2",
-      "title": "Sonic Racing: CrossWorlds Balance Update Announced For January",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
-      "summary": "\"We received a wide range of feedback from players\".\nSonic Racing: CrossWorlds has been a fun ride so far, but on the competitive front recently there has been some feedback from players, including \"World Championship competitors\".\nRead the full article on nintendolife.com",
-      "published_utc": "2026-12-31T03:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7023,7 +6997,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 02:30:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 02:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"fcbfc71794fb51cbe037e5535970eb21\"",
@@ -7037,14 +7011,14 @@
       "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b370fc8-ad4\"",
-      "last_modified": "Fri, 01 Jan 2027 02:30:32 GMT"
+      "etag": "W/\"6b3716d0-ad2\"",
+      "last_modified": "Fri, 01 Jan 2027 03:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 02:28:55 GMT"
+      "last_modified": "Fri, 01 Jan 2027 03:00:49 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7055,5 +7029,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T02:30:54.367745+00:00"
+  "updated_utc": "2027-01-01T03:01:04.959433+00:00"
 }
