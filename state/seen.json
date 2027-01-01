@@ -1,5 +1,6 @@
 {
   "seen": {
+    "f6ff1ef18f7e84c161fa": "2027-01-01T21:27:16+00:00",
     "1115f608e951798acfc0": "2027-01-01T21:03:51+00:00",
     "260250b86aec28328f5a": "2027-01-01T20:00:00+00:00",
     "6e1c594fbbf4fb4f59af": "2027-01-01T19:30:35+00:00",
@@ -4498,8 +4499,7 @@
     "3abb48b2b5b62115b651": "2026-11-25T20:00:29+00:00",
     "e2c43226f318ed7bd862": "2026-11-25T19:57:10+00:00",
     "153fbdc371679319987d": "2026-11-25T18:55:20+00:00",
-    "fc7236a52b43ace765d0": "2026-11-25T18:03:10+00:00",
-    "16cd4c33011b7681d1ea": "2026-11-25T17:59:00+00:00"
+    "fc7236a52b43ace765d0": "2026-11-25T18:03:10+00:00"
   },
   "recent_alerts": [
     {
@@ -6126,6 +6126,18 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2027-01-01T21:03:51+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "believes",
+        "ceo",
+        "drive",
+        "in",
+        "superintelligent"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2027-01-01T21:27:16+00:00"
     }
   ],
   "brief_pool": [
@@ -6141,6 +6153,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Insider Gaming)"
+    },
+    {
+      "id": "f6ff1ef18f7e84c161fa",
+      "title": "XBOX CEO Believes Gaming Will Drive ‘Superintelligent’ AI in 2027",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post/",
+      "summary": "In a new post on social media, XBOX CEO Asha Sharma has addressed the immediate future of gaming and the role that AI has to play.",
+      "published_utc": "2027-01-01T21:27:16+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "gta-6-playable-inside-gta-6-mod",
@@ -6673,32 +6697,32 @@
       "last_modified": "Wed, 30 Dec 2026 17:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"09632d42ae743f10ff25f99ee8ba2996\"",
-      "last_modified": "Fri, 01 Jan 2027 16:00:00 GMT"
+      "etag": "\"7e7d746d14b916553b28b0928c24527e\"",
+      "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 21:28:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 22:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"db3288e77a01b81e30312f651287545d\"",
       "last_modified": "Fri, 01 Jan 2027 20:33:13 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"caa8390403fa4dfbd0a3fa1c46d78cd1\"",
-      "last_modified": "Fri, 01 Jan 2027 21:03:52 GMT"
+      "etag": "W/\"84dfd17a59068495bace1321609110c7\"",
+      "last_modified": "Fri, 01 Jan 2027 21:27:18 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b381af8-b35\"",
-      "last_modified": "Fri, 01 Jan 2027 21:30:32 GMT"
+      "etag": "W/\"6b382200-b34\"",
+      "last_modified": "Fri, 01 Jan 2027 22:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 21:27:03 GMT"
+      "last_modified": "Fri, 01 Jan 2027 22:00:56 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6709,5 +6733,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T21:31:33.885694+00:00"
+  "updated_utc": "2027-01-01T22:01:00.721189+00:00"
 }
