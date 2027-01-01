@@ -1,6 +1,8 @@
 {
   "seen": {
+    "260250b86aec28328f5a": "2027-01-01T20:00:00+00:00",
     "2601ebf7b02f04252be6": "2027-01-01T19:00:00+00:00",
+    "b3f1cfdd3747679452c1": "2027-01-01T18:19:33+00:00",
     "16fde5258b4016d56d74": "2027-01-01T18:00:00+00:00",
     "82fcfea34eb967bc2124": "2027-01-01T17:28:07+00:00",
     "2ee54a06017ffabcd821": "2027-01-01T17:24:43.094000+00:00",
@@ -4497,9 +4499,7 @@
     "fc7236a52b43ace765d0": "2026-11-25T18:03:10+00:00",
     "16cd4c33011b7681d1ea": "2026-11-25T17:59:00+00:00",
     "5d44d1a84d3b6a5245a9": "2026-11-25T17:19:20+00:00",
-    "3c693f943d1e94e4a98c": "2026-11-25T17:14:40+00:00",
-    "3b5d2ef7934ffe60ce80": "2026-11-25T16:42:30+00:00",
-    "3bb2a2b4c2056cfb7871": "2026-11-25T16:13:50+00:00"
+    "3c693f943d1e94e4a98c": "2026-11-25T17:14:40+00:00"
   },
   "recent_alerts": [
     {
@@ -4693,6 +4693,14 @@
       "sent_utc": "2027-01-01T17:32:01.733347+00:00",
       "url": "https://www.pushsquare.com/news/2027/01/sony-sues-us-government-over-tariff-refunds-after-judge-ruled-it-doesnt-need-to-share-windfall-with-consumers",
       "tier": "RED"
+    },
+    {
+      "topic": "gta-6-playable-inside-gta-6-mod",
+      "summary": "Modders make GTA 6 playable inside GTA 6 television",
+      "source": "VideoCardz",
+      "sent_utc": "2027-01-01T20:31:33.052324+00:00",
+      "url": "https://videocardz.com/newz/pc-modders-make-gta-vi-playable-inside-gta-vi",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4704,23 +4712,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "3",
-        "an",
-        "camera",
-        "classic",
-        "demo",
-        "evil",
-        "mod",
-        "person",
-        "resident",
-        "shoulder",
-        "third"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-30T20:04:30+00:00"
-    },
     {
       "tokens": [
         "16",
@@ -6090,9 +6081,56 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2027-01-01T17:28:07+00:00"
+    },
+    {
+      "tokens": [
+        "gta",
+        "inside",
+        "make",
+        "modders",
+        "playable",
+        "vi"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2027-01-01T18:19:33+00:00"
+    },
+    {
+      "tokens": [
+        "20",
+        "anticipated",
+        "most",
+        "of",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2027-01-01T20:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "gta-6-playable-inside-gta-6-mod",
+      "title": "Моддеры запустили GTA 6... внутри самой GTA 6 на телевизоре Джейсона",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/pc-modders-make-gta-vi-playable-inside-gta-vi",
+      "summary": "Мод ViceBox версии 1.3.0 позволяет стримить реальный геймплей PS5 через карту захвата Elgato прямо на внутриигровой телевизор Джейсона в GTA 6. Модификация затрагивает систему воспроизведения видео Bink2, сохраняя 3D-перспективу, свет и отражения. Также обновление добавляет рабочие TikTok и YouTube на внутриигровой смартфон благодаря функции VicePhone.",
+      "published_utc": "2027-01-01T20:31:33.052324+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "260250b86aec28328f5a",
+      "title": "Game of the Year: 20 Most Anticipated PS5 Games of 2027",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-20-most-anticipated-ps5-games-of-2027",
+      "summary": "Another huge year for PS5.\nAs has become a Push Square tradition, we're wrapping up our Game of the Year coverage by looking towards the future.\nNear the end of 2026, we asked the community to vote for their most anticipated PS5 games of 2027 — and thousands upon thousands of you answered the call.\nRead the full article on pushsquare.com",
+      "published_utc": "2027-01-01T20:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "2601ebf7b02f04252be6",
       "title": "PS5's Arknights: Endfield Doubles Down on Management Sim in Sequel-Sized Update",
@@ -6577,18 +6615,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "⚠️ Слух (1 источник)"
-    },
-    {
-      "id": "8d67d205af67fd00f746",
-      "title": "Colorful GeForce RTX 5080 Mini with dual-fan cooling leaks out",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/colorful-geforce-rtx-5080-mini-with-dual-fan-cooling-leaks-out",
-      "summary": "Colorful expands its compact GPU series to RTX 5080 Colorful is preparing a new addition to its iGame GeForce RTX 50 Mini graphics card series. The company is working on...\nKeep on reading: Colorful GeForce RTX 5080 Mini with dual-fan cooling leaks out",
-      "published_utc": "2026-12-31T20:05:26+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6604,11 +6630,11 @@
       "last_modified": "Fri, 01 Jan 2027 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 20:00:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 20:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"c442def2a671ae7afa21e250f73d6666\"",
-      "last_modified": "Fri, 01 Jan 2027 19:19:10 GMT"
+      "etag": "\"e972f87b59a978a2f888128734e8eb90\"",
+      "last_modified": "Fri, 01 Jan 2027 20:26:32 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"1150e0d35251fd598d75905ceff73fa7\"",
@@ -6618,14 +6644,14 @@
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3805e0-b33\"",
-      "last_modified": "Fri, 01 Jan 2027 20:00:32 GMT"
+      "etag": "W/\"6b380ce8-b35\"",
+      "last_modified": "Fri, 01 Jan 2027 20:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 20:00:09 GMT"
+      "last_modified": "Fri, 01 Jan 2027 20:30:52 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6636,5 +6662,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T20:01:34.416483+00:00"
+  "updated_utc": "2027-01-01T20:31:33.797699+00:00"
 }
