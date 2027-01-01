@@ -1,5 +1,9 @@
 {
   "seen": {
+    "0aa13dbbe4a803e02235": "2027-01-01T16:00:00+00:00",
+    "9aa4d3d4098e55212ed2": "2027-01-01T15:52:28+00:00",
+    "1128dbaa96831424f98d": "2027-01-01T15:41:39+00:00",
+    "ecd490e6a08f289f3a6b": "2027-01-01T15:36:15+00:00",
     "7a20c97bfd70fea6b884": "2027-01-01T15:21:56+00:00",
     "5edb69323dcac03b7599": "2027-01-01T15:04:14+00:00",
     "aebd7eba1e2c39312779": "2027-01-01T15:04:09+00:00",
@@ -9,6 +13,7 @@
     "9f323dba3b569d01cbd7": "2027-01-01T14:00:47+00:00",
     "dc9194a92bc616fa2727": "2027-01-01T14:00:00+00:00",
     "fc5e6d7306061b8dfc32": "2027-01-01T14:00:00+00:00",
+    "79e7220bcf7e5363290c": "2027-01-01T13:46:10+00:00",
     "4bdea6e39ceaf6d147c7": "2027-01-01T12:46:14+00:00",
     "90639cd6bfe92a858af0": "2027-01-01T12:43:17+00:00",
     "1a8540c46fe99099cb55": "2027-01-01T12:19:15+00:00",
@@ -4494,38 +4499,9 @@
     "7b31ef1de5b5001e125f": "2026-11-25T12:43:40+00:00",
     "5afeb3cd480dc6a257fb": "2026-11-25T12:42:00+00:00",
     "2c05a1124e12c41f6e06": "2026-11-25T12:04:20+00:00",
-    "119bf90d14a376197429": "2026-11-25T11:14:00+00:00",
-    "e0bde88f9a24dfeee507": "2026-11-25T10:11:20+00:00",
-    "875dadecfef0cd58e602": "2026-11-25T09:44:40+00:00",
-    "ce00158f67d858945f21": "2026-11-25T09:15:50+00:00",
-    "9d1fc9a6dd077d39e9e0": "2026-11-24T21:40:00+00:00",
-    "0a1fa7d88540c9503aed": "2026-11-24T21:33:00+00:00"
+    "119bf90d14a376197429": "2026-11-25T11:14:00+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "gta-6-actor-suing-rockstar-likeness-boobie-ike",
-      "summary": "Actor George Anthony Richardson sues Rockstar over GTA 6 character likeness",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-29T15:32:53.530383+00:00",
-      "url": "https://rockstarintel.com/gta-vi-actor-suing-rockstar-over-main-character-appearance/",
-      "tier": "RED"
-    },
-    {
-      "topic": "digital-foundry-ps5-qssr-updates-tested",
-      "summary": "Digital Foundry tests new QSSR updates on base PS5 games",
-      "source": "YouTube: Digital Foundry",
-      "sent_utc": "2026-12-29T15:32:53.530383+00:00",
-      "url": "https://www.youtube.com/watch?v=bJOCy5eqIOo",
-      "tier": "RED"
-    },
-    {
-      "topic": "warhammer-40000-dark-heresy-delayed-february-2027",
-      "summary": "Owlcat Games delays Warhammer 40000 Dark Heresy to February 2027",
-      "source": "Gematsu",
-      "sent_utc": "2026-12-29T15:32:53.530383+00:00",
-      "url": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
-      "tier": "HOT"
-    },
     {
       "topic": "intel-no-plans-arc-xe4-druid-gpus",
       "summary": "Intel reportedly has no plans for Arc Xe4 Druid gaming GPUs",
@@ -4717,6 +4693,30 @@
       "sent_utc": "2027-01-01T15:31:44.515799+00:00",
       "url": "https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/",
       "tier": "HOT"
+    },
+    {
+      "topic": "skyblivion-release-date-march-20",
+      "summary": "Skyblivion Oblivion fan remake releases March 20",
+      "source": "DSOGaming",
+      "sent_utc": "2027-01-01T16:01:53.749591+00:00",
+      "url": "https://www.dsogaming.com/news/skyblivion-oblivion-fan-remake-in-skyrim-will-come-out-on-march-20/",
+      "tier": "RED"
+    },
+    {
+      "topic": "asus-rog-zephyrus-2027-laptops-leak-rtx-5090",
+      "summary": "ASUS ROG Zephyrus 2027 leak with RTX 5090",
+      "source": "VideoCardz",
+      "sent_utc": "2027-01-01T16:01:53.749591+00:00",
+      "url": "https://videocardz.com/newz/asus-rog-zephyrus-g14-and-g16-2027-laptops-leak-with-next-gen-ryzen-nova-lake-and-rtx-5090",
+      "tier": "HOT"
+    },
+    {
+      "topic": "heroes-of-might-and-magic-3-3d-ray-tracing-remaster",
+      "summary": "Heroes of Might and Magic 3 3D ray tracing remaster",
+      "source": "DSOGaming",
+      "sent_utc": "2027-01-01T16:01:53.749591+00:00",
+      "url": "https://www.dsogaming.com/mods/heroes-of-might-and-magic-iii-got-a-3d-ray-tracing-fan-remaster/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4728,66 +4728,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "as",
-        "can",
-        "crazy",
-        "deliver",
-        "delivers",
-        "goods",
-        "it",
-        "passengers",
-        "taxi",
-        "tour",
-        "well",
-        "world"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-30T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "10",
-        "biggest",
-        "everyone",
-        "hopes",
-        "leaks",
-        "true"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-30T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "3",
-        "evil",
-        "greatest",
-        "of",
-        "one",
-        "pillars",
-        "requiem",
-        "resident",
-        "roof",
-        "under",
-        "weds",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-30T16:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "13",
-        "asus",
-        "laptop",
-        "steamos",
-        "tablet",
-        "turned"
-      ],
-      "source": "YouTube: The Game Awards",
-      "first_seen_utc": "2026-12-30T16:00:11+00:00"
-    },
     {
       "tokens": [
         "ai",
@@ -6216,9 +6156,118 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2027-01-01T15:05:23+00:00"
+    },
+    {
+      "tokens": [
+        "5090",
+        "asus",
+        "g14",
+        "g16",
+        "gen",
+        "lake",
+        "laptops",
+        "leak",
+        "next",
+        "nova",
+        "rog",
+        "rtx"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2027-01-01T13:46:10+00:00"
+    },
+    {
+      "tokens": [
+        "499",
+        "good",
+        "how",
+        "is",
+        "laptop",
+        "oled"
+      ],
+      "source": "YouTube: The Game Awards",
+      "first_seen_utc": "2027-01-01T15:36:15+00:00"
+    },
+    {
+      "tokens": [
+        "3d",
+        "fan",
+        "got",
+        "heroes",
+        "iii",
+        "magic",
+        "might",
+        "of",
+        "ray",
+        "tracing"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2027-01-01T15:41:39+00:00"
+    },
+    {
+      "tokens": [
+        "20",
+        "come",
+        "fan",
+        "in",
+        "oblivion",
+        "on",
+        "skyblivion",
+        "skyrim"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2027-01-01T15:52:28+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "skyblivion-release-date-march-20",
+      "title": "Масштабный мод Skyblivion выйдет 20 марта 2027 года",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/skyblivion-oblivion-fan-remake-in-skyrim-will-come-out-on-march-20/",
+      "summary": "Грандиозный фанатский ремейк Oblivion на движке Skyrim под названием Skyblivion официально выйдет 20 марта 2027 года. Проект находится в разработке уже 13-14 лет.",
+      "published_utc": "2027-01-01T16:01:53.749591+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Notebookcheck, GAMINGbible, MLQ.ai)"
+    },
+    {
+      "id": "heroes-of-might-and-magic-3-3d-ray-tracing-remaster",
+      "title": "Утечка: фанатский 3D-ремастер Героев 3 с трассировкой лучей",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/mods/heroes-of-might-and-magic-iii-got-a-3d-ray-tracing-fan-remaster/",
+      "summary": "Слух/Утечка: классические «Герои Меча и Магии 3» получили фанатский 3D-ремастер с поддержкой трассировки лучей. Подробности реализации и доступность проекта пока изучаются энтузиастами.",
+      "published_utc": "2027-01-01T16:01:53.749591+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "asus-rog-zephyrus-2027-laptops-leak-rtx-5090",
+      "title": "Утечка ASUS ROG Zephyrus (2027): RTX 5090 и Core Ultra 4",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/asus-rog-zephyrus-g14-and-g16-2027-laptops-leak-with-next-gen-ryzen-nova-lake-and-rtx-5090",
+      "summary": "В сеть утебли характеристики ноутбуков ASUS ROG Zephyrus 2027 года. Модель G16 получит процессор Intel Core Ultra Series 4 (Nova Lake), видеокарту до RTX 5090 с TPP до 185W, память LPDDR5X-9600 и 2.5K OLED экран на 240Hz. Младший G14 оснастят чипом AMD Ryzen и графикой до RTX 5080.",
+      "published_utc": "2027-01-01T16:01:53.749591+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "ecd490e6a08f289f3a6b",
+      "title": "How Good Is This $499 OLED Laptop for Gaming?",
+      "source": "YouTube: The Game Awards",
+      "url": "https://www.youtube.com/watch?v=I3h3Ch3qjP4",
+      "summary": "Is 8GB of RAM enough in 2027? The 2026 ASUS Zenbook 14 OLED with Snapdragon X recently dropped to just $499.99 at Best Buy, but there’s a catch. You’re stuck with 8GB of soldered RAM!\n🔥 Check out the ASUS Zenbook 14 (2026) here\n🔥 VIP-URCDKey 25% Christmas Sale!\nUse Discount Code ETA for 25% OFF Software\nWindows 11 Pro Key ($27) –\nOffice 2024 Pro Key ($22) –\nWindows 11 Home Key ($25) –\nWindows 10 Pro OEM Key ($21) –\nO",
+      "published_utc": "2027-01-01T15:36:15+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "toshihiro-nagoshi-breaks-silence-studio-closure",
       "title": "«Со мной всё в порядке»: Тосихиро Нагоси прокомментировал закрытие студии",
@@ -6694,115 +6743,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "22a3212a141a0c844063",
-      "title": "Mega Man: Dual Override is giving fans what they wanted, but is it one-and-done?",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fans-what-they-wanted-but-is-it-one-and-done/",
-      "summary": "2027 Preview: Hopefully Mega Man Dual Override is the first sign that the Blue Bomber is back for good…\nSource",
-      "published_utc": "2026-12-31T16:00:38+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "a4e49b4fc1e7ad659303",
-      "title": "8 Weird Things That Happened in Gaming in 2026",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/weird-things-that-happened-in-gaming-2026/",
-      "summary": "Weirdness was available in abundance in gaming in 2026 and here are some of the stories that we would like to highlight.",
-      "published_utc": "2026-12-31T16:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "45a70e23294a809715cf",
-      "title": "Game of the Year: #2 - 007 First Light Brings the Best of Hitman and Uncharted in One Chaotic Campaign",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-2-007-first-light-brings-the-best-of-hitman-and-uncharted-in-one-chaotic-campaign",
-      "summary": "For the players, James.\nFor my money, IOI’s Hitman: World of Assassination trilogy is one of the greatest games of all time.\nSo with its follow-up 007 First Light , I was really excited to see how the Danish dev would blend its approach to large level design with the gadgets and gizmos James Bond is best known for.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-31T16:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "a6444e4dcf1faa63bdd4",
-      "title": "Here Are All The Games Coming To The eShop This Week (31st December)",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-31st-december",
-      "summary": "Big Hops Together! Ridge Racer 2! RollerCoaster Tycoon 3!\nIt's time for North America's Nintendo Download update and our Switch eShop round-up for December 31st 2026 .\nYes, we've arrived, it's the final day of the year, and since it's the Holiday season, it's been a quiet week or two on the digital storefront. You may have noticed we missed out covering this last week while we were off enjoying the festivities, so we",
-      "published_utc": "2026-12-31T16:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "a5cf46f52e9a6883f828",
-      "title": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
-      "summary": "GSC Game World has released a cryptic New Year teaser for Stalker 2: Heart of Chornobyl , offering a glimpse of the game's next chapter.\nRead more",
-      "published_utc": "2026-12-31T15:41:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "81ac026ef55fb09df3b9",
-      "title": "Unofficial AMD Fluid Motion Frames for Linux adds 3× and 4× frame generation",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/unofficial-amd-fluid-motion-frames-for-linux-adds-3x-and-4x-frame-generation",
-      "summary": "AFMF-Linux introduces multi-frame generation The developer of AFMF-Linux has released version 2.1.0 of the open-source frame generation tool. The update introduces 3× and 4× modes, expanding on the previously available...\nKeep on reading: Unofficial AMD Fluid Motion Frames for Linux adds 3× and 4× frame generation",
-      "published_utc": "2026-12-31T15:37:17+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "a33cc4f091a1b13f3948",
-      "title": "GMKtec M10 Plus First Look: A Tiny Ryzen 7 Mini PC With 3 SSDs!",
-      "source": "YouTube: The Game Awards",
-      "url": "https://www.youtube.com/watch?v=NNj3VgfmNBM",
-      "summary": "How good is a $500 Ryzen 7 mini PC? This is the GMKtec M10 Plus, with a Ryzen 7 7735HS, Radeon 680M graphics, 24GB of RAM and three M.2 SSD slots. I take it apart, go through the BIOS power modes, run benchmarks against newer 8845HS systems, and test Forza Horizon 6, Cyberpunk 2077, Minecraft and DiRT 3.\nBuy The GMKtec M10 Plus Here\nBuy the M10 Plus on Amazon:\nAmazon Canada:\nGMKtec sent this unit for testing. Some li",
-      "published_utc": "2026-12-31T15:33:56+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "modder-unlocks-gtx-1650-cuda-cores",
-      "title": "GTX 1650 превратили в RTX 2070: разблокировано 157% ядер CUDA",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/modder-unlocks-157-more-cuda-cores-and-tensor-cores-on-geforce-gtx-1650",
-      "summary": "Моддер ZuzeTt с помощью утилиты nv-uefi-unlocker активировал все 2304 ядра CUDA на GTX 1650 с чипом TU106, увеличив их число на 157%. В Cyberpunk 2077 производительность с DLSS (режим Balanced) выросла с 44,72 до 85,51 FPS (+91%). Важно: разблокировка возможна только на версиях карты с чипом TU106, модели на TU117 апгрейду не подлежат.",
-      "published_utc": "2026-12-31T15:32:09.450912+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (VideoCardz, Wccftech)"
-    },
-    {
-      "id": "slitterhead-dead-island-2-rated-switch-2",
-      "title": "Слух: Slitterhead и Dead Island 2 получили рейтинг для Switch 2",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
-      "summary": "На тайваньской рейтинговой доске появились записи о портах Slitterhead от создателя Silent Hill Кейитиро Тоямы и зомби-экшена Dead Island 2 для консоли Nintendo Switch 2. Информация была обнаружена пользователями Reddit и порталом Twisted Voxel в официальных реестрах.",
-      "published_utc": "2026-12-31T15:32:09.450912+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6818,28 +6758,28 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 15:28:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 15:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
       "last_modified": "Fri, 01 Jan 2027 08:22:20 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"458538a50f29dd0c718cfcc5c17dedea\"",
-      "last_modified": "Fri, 01 Jan 2027 15:21:58 GMT"
+      "etag": "W/\"09632d42ae743f10ff25f99ee8ba2996\"",
+      "last_modified": "Fri, 01 Jan 2027 16:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"8440fb230da31dd642d4d5f59d3952f6\""
+      "etag": "W/\"ceeae8897ab30a99e9ffdf8992b6d73a\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b37c698-b35\"",
-      "last_modified": "Fri, 01 Jan 2027 15:30:32 GMT"
+      "etag": "W/\"6b37cda0-b32\"",
+      "last_modified": "Fri, 01 Jan 2027 16:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 15:26:07 GMT"
+      "last_modified": "Fri, 01 Jan 2027 15:58:11 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6850,5 +6790,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T15:31:44.818681+00:00"
+  "updated_utc": "2027-01-01T16:01:54.222349+00:00"
 }
