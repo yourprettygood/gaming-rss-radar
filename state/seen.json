@@ -4715,42 +4715,6 @@
     {
       "tokens": [
         "6",
-        "bar",
-        "find",
-        "gta",
-        "how",
-        "in",
-        "key",
-        "lento",
-        "location",
-        "nudist",
-        "tiki",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-30T12:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "accurately",
-        "but",
-        "delayed",
-        "demoralisation",
-        "describes",
-        "do",
-        "feature",
-        "is",
-        "it",
-        "many",
-        "situation",
-        "so"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-30T12:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "6",
         "difficult",
         "gta",
         "in",
@@ -4791,24 +4755,6 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-30T13:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "44",
-        "500",
-        "ai",
-        "amd",
-        "ces",
-        "mechrevo",
-        "medusa",
-        "of",
-        "point",
-        "processor",
-        "ryzen",
-        "threads"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-30T11:42:16+00:00"
     },
     {
       "tokens": [
@@ -6862,30 +6808,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "665c2af1f40bcaba3e02",
-      "title": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/opinion-ive-had-enough-im-binning-the-backlog-in-2027",
-      "summary": "Breaking one's backlog.\nWith just over 24 hours left in the year, I rolled credits on Ocarina of Time . The Switch 2 remake is a game I didn’t need to play, because I’ve already played it twice before – once on N64 and once on 3DS . But I wanted to play it. So I did.\nSomeone more sensible would have looked at my Switch 2 library and reminded me that I still have a Fortune’s Weave playthrough to finish, or to start up",
-      "published_utc": "2026-12-31T12:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "b5f19a821e73813f5d0e",
-      "title": "HWMonitor 1.69 adds GeForce RTX 50 VRM efficiency monitoring and Intel Nova Lake support",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/hwmonitor-1-69-adds-geforce-rtx-50-vrm-efficiency-monitoring-and-intel-nova-lake-support",
-      "summary": "HWMonitor 1.69 brings detailed power monitoring to GeForce RTX 50 GPUs CPUID has released HWMonitor 1.69 with expanded GPU telemetry and preliminary support for two upcoming Intel processor families. The...\nKeep on reading: HWMonitor 1.69 adds GeForce RTX 50 VRM efficiency monitoring and Intel Nova Lake support",
-      "published_utc": "2026-12-31T11:37:09+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6901,7 +6823,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 11:28:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 11:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
@@ -6915,14 +6837,14 @@
       "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b378e58-ad4\"",
-      "last_modified": "Fri, 01 Jan 2027 11:30:32 GMT"
+      "etag": "W/\"6b379560-ad2\"",
+      "last_modified": "Fri, 01 Jan 2027 12:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 11:30:36 GMT"
+      "last_modified": "Fri, 01 Jan 2027 12:00:54 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6933,5 +6855,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T11:31:23.026229+00:00"
+  "updated_utc": "2027-01-01T12:00:59.101323+00:00"
 }
