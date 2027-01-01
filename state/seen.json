@@ -1,6 +1,8 @@
 {
   "seen": {
+    "9b76865d84d2c948cfe5": "2027-01-01T10:00:00+00:00",
     "1b83689c9c233e2387d7": "2027-01-01T09:00:00+00:00",
+    "a6cbbf16e643e4b18c95": "2027-01-01T08:10:06+00:00",
     "d6b1d7a262395c144c7b": "2027-01-01T07:20:58+00:00",
     "d51a8e491cb2f2dd8a1b": "2027-01-01T05:26:12.054000+00:00",
     "69fc507f09136202a807": "2027-01-01T05:12:02.648000+00:00",
@@ -4497,19 +4499,9 @@
     "994ae6d84affd1737ff0": "2026-11-23T22:35:00+00:00",
     "c6783c49c912b9b60781": "2026-11-23T22:29:00+00:00",
     "739da457a34334738c14": "2026-11-23T22:03:00+00:00",
-    "d9fb5548a3715b7fef01": "2026-11-23T21:34:00+00:00",
-    "9ca4cb36915c1696c51a": "2026-11-23T21:12:19+00:00",
-    "54eb77d97358c8dbd79c": "2026-11-23T20:56:00+00:00"
+    "d9fb5548a3715b7fef01": "2026-11-23T21:34:00+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "killzone-3-unofficial-pc-port",
-      "summary": "Killzone 3 unofficial PC port rumors surface",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-29T10:01:19.557484+00:00",
-      "url": "https://www.dsogaming.com/pc-ports/ps3-exclusive-killzone-3-gets-unofficial-pc-port/",
-      "tier": "RED"
-    },
     {
       "topic": "gta-6-hospital-violence-controversy",
       "summary": "ACEP demands Rockstar remove hospital violence from GTA VI",
@@ -4717,6 +4709,14 @@
       "sent_utc": "2027-01-01T00:01:09.413636+00:00",
       "url": "https://mp1st.com/news/steam-reveals-most-profitable-games-in-2026",
       "tier": "HOT"
+    },
+    {
+      "topic": "amd-rdna-5-driver-192-compute-units-medusa-igpu",
+      "summary": "AMD RDNA 5 driver points to 192 Compute Units",
+      "source": "VideoCardz",
+      "sent_utc": "2027-01-01T10:31:24.735318+00:00",
+      "url": "https://videocardz.com/newz/amd-rdna-5-driver-reportedly-supports-up-to-192-compute-units-medusa-igpu-specs-surface",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4728,21 +4728,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "30th",
-        "6th",
-        "event",
-        "gta",
-        "online",
-        "update",
-        "week",
-        "weekly",
-        "year"
-      ],
-      "source": "RockstarINTEL",
-      "first_seen_utc": "2026-12-30T10:11:54+00:00"
-    },
     {
       "tokens": [
         "as",
@@ -6247,9 +6232,67 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2027-01-01T09:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "192",
+        "5",
+        "amd",
+        "compute",
+        "driver",
+        "igpu",
+        "medusa",
+        "rdna",
+        "specs",
+        "supports",
+        "surface",
+        "to"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2027-01-01T08:10:06+00:00"
+    },
+    {
+      "tokens": [
+        "crucial",
+        "esports",
+        "five",
+        "future",
+        "in",
+        "major",
+        "of",
+        "to",
+        "updates"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2027-01-01T10:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "amd-rdna-5-driver-192-compute-units-medusa-igpu",
+      "title": "Драйвер AMD намекает на монструозную графику RDNA 5 со 192 блоками CU",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/amd-rdna-5-driver-reportedly-supports-up-to-192-compute-units-medusa-igpu-specs-surface",
+      "summary": "Инсайдер Томаш Гавронский обнаружил в графических драйверах AMD упоминания архитектуры GFX13 (RDNA 5) с максимумом в 12 шейдерных движков. Это теоретически позволяет создать GPU со 192 вычислительными блоками (Compute Units) в рамках флагманского чипа Alpha Trion 0. Также в драйверах найдены конфигурации iGPU для будущих APU Medusa и Bumblebee (от 2 до 8 CU), хотя это лишь статичные конфигурации из PAL, а не подтверж",
+      "published_utc": "2027-01-01T10:31:24.735318+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: VideoCardz"
+    },
+    {
+      "id": "9b76865d84d2c948cfe5",
+      "title": "Five Major Updates in 2027 Crucial To The Future of Esports",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/five-major-esports-updates-in-2027/",
+      "summary": "Here are five major updates which should have you very excited for esports in 2027, including ENC and new versions of LoL and Rocket League",
+      "published_utc": "2027-01-01T10:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "1b83689c9c233e2387d7",
       "title": "Editorial: Happy 2027 From Team Nintendo Life",
@@ -6899,18 +6942,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "e55e47b3ed71e6947815",
-      "title": "Hisense launches its first RGB Mini LED gaming monitor in China for around $1,500",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/hisense-launches-its-first-rgb-mini-led-gaming-monitor-in-china-for-around-1500",
-      "summary": "Hisense launches 32-inch RGB Mini LED gaming monitor with 4K 160Hz and 6,912 color control zones Hisense has listed its UX 32 gaming monitor in China. The 32-inch display uses...\nKeep on reading: Hisense launches its first RGB Mini LED gaming monitor in China for around $1,500",
-      "published_utc": "2026-12-31T10:07:29+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6926,28 +6957,28 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 09:58:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 10:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
       "last_modified": "Fri, 01 Jan 2027 08:22:20 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"ee9c60f6ab53de16c46f5a29d22039e2\"",
-      "last_modified": "Fri, 01 Jan 2027 07:21:00 GMT"
+      "etag": "W/\"06dfe5166ac525470ba4436cab4f1559\"",
+      "last_modified": "Fri, 01 Jan 2027 10:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b377940-ad2\"",
-      "last_modified": "Fri, 01 Jan 2027 10:00:32 GMT"
+      "etag": "W/\"6b378048-ad3\"",
+      "last_modified": "Fri, 01 Jan 2027 10:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 09:57:38 GMT"
+      "last_modified": "Fri, 01 Jan 2027 10:27:14 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6958,5 +6989,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T10:01:02.778194+00:00"
+  "updated_utc": "2027-01-01T10:31:25.084555+00:00"
 }
