@@ -4761,23 +4761,6 @@
     },
     {
       "tokens": [
-        "3d",
-        "andreas",
-        "city",
-        "gta",
-        "iii",
-        "modders",
-        "on",
-        "printer",
-        "running",
-        "san",
-        "vice"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-30T13:05:15+00:00"
-    },
-    {
-      "tokens": [
         "best",
         "list",
         "most",
@@ -6834,30 +6817,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: DSOGaming"
-    },
-    {
-      "id": "ccbae89356cb3bee8497",
-      "title": "Queen's Domain Sequel Is Unlikely, But Next Game Will Take Place In \"Connected Universe\"",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/queens-domain-sequel-is-unlikely-but-next-game-will-take-place-in-connected-universe",
-      "summary": "\"We were gonna probably not approach sequels ever\".\nIt's safe to say that Queen's Domain has been a hit, selling 500,000 copies in just a few months and appearing in various Game of the Year lists across the industry — including our own.\nBut those of you hoping for a sequel from Freshly Baked Games may be waiting a while, as Eric Berger — one half of the team — told Polygon that it's not really on the cards, and inst",
-      "published_utc": "2026-12-31T13:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "471473fcb1dbfdd8f149",
-      "title": "F-Zero 2027 Is a Full 3D Remake of the Classic SNES Game",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/pc-ports/f-zero-2027-is-a-full-3d-remake-of-the-classic-snes-game/",
-      "summary": "F-Zero 2027 brings the classic 1990 SNES racer to modern PCs. This fan-made remake by Vintage Players is not a new take on the series. It keeps the original game as it was, with no new tracks or drivers. You still get the same fast races, sharp turns, and turbo boosts that made F-Zero so … Continue reading F-Zero 2027 Is a Full 3D Remake of the Classic SNES Game →",
-      "published_utc": "2026-12-31T13:16:26+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6873,7 +6832,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 13:00:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 13:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
@@ -6894,7 +6853,7 @@
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 12:59:25 GMT"
+      "last_modified": "Fri, 01 Jan 2027 13:27:19 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6905,5 +6864,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T13:01:40.758458+00:00"
+  "updated_utc": "2027-01-01T13:31:01.372836+00:00"
 }
