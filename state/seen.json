@@ -1,5 +1,7 @@
 {
   "seen": {
+    "d51a8e491cb2f2dd8a1b": "2027-01-01T05:26:12.054000+00:00",
+    "69fc507f09136202a807": "2027-01-01T05:12:02.648000+00:00",
     "769e1219976e9ccc0171": "2027-01-01T00:42:22.042000+00:00",
     "d0ce77bff8b265d69cae": "2026-12-31T23:31:49+00:00",
     "ebe4154245f5c1b852e5": "2026-12-31T22:14:01+00:00",
@@ -4497,9 +4499,7 @@
     "9ca4cb36915c1696c51a": "2026-11-23T21:12:19+00:00",
     "54eb77d97358c8dbd79c": "2026-11-23T20:56:00+00:00",
     "f592258ec9f97ba39de1": "2026-11-23T19:47:50+00:00",
-    "2545a7e031c1bd505bb9": "2026-11-23T19:43:30+00:00",
-    "6329fe2763a331571ab9": "2026-11-23T17:59:27+00:00",
-    "51e787fa628ce3efbeca": "2026-11-23T17:33:10+00:00"
+    "2545a7e031c1bd505bb9": "2026-11-23T19:43:30+00:00"
   },
   "recent_alerts": [
     {
@@ -6297,9 +6297,43 @@
       ],
       "source": "Bluesky: Tom Warren",
       "first_seen_utc": "2027-01-01T00:42:22.042000+00:00"
+    },
+    {
+      "tokens": [
+        "app",
+        "at",
+        "code",
+        "coffee",
+        "dunkin",
+        "firstcupof2027",
+        "free",
+        "hot",
+        "iced",
+        "in",
+        "on",
+        "or"
+      ],
+      "source": "Bluesky: Wario64",
+      "first_seen_utc": "2027-01-01T05:12:02.648000+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "69fc507f09136202a807",
+      "title": "Free hot or iced coffee at Dunkin w/ code FIRSTCUPOF2027 (redeem in app on rewards section)",
+      "source": "Bluesky: Wario64",
+      "url": "https://bsky.app/profile/wario64.bsky.social/post/3n5zgr4m7wk2l",
+      "summary": "Free hot or iced coffee at Dunkin w/ code FIRSTCUPOF2027 (redeem in app on rewards section)\n[Bluesky engagement: 53 likes, 14 reposts, 6 replies]",
+      "published_utc": "2027-01-01T05:12:02.648000+00:00",
+      "tier": "T0",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {
+        "likes": 53,
+        "reposts": 14,
+        "replies": 6
+      }
+    },
     {
       "id": "769e1219976e9ccc0171",
       "title": "Happy New Year! 🎉",
@@ -6972,7 +7006,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 05:00:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 05:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"53ca0b0ea5f9c001fa2eb65267bf1b38\"",
@@ -6986,14 +7020,14 @@
       "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3732f0-ad3\"",
-      "last_modified": "Fri, 01 Jan 2027 05:00:32 GMT"
+      "etag": "W/\"6b3739f8-ad4\"",
+      "last_modified": "Fri, 01 Jan 2027 05:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 05:01:04 GMT"
+      "last_modified": "Fri, 01 Jan 2027 05:30:53 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7004,5 +7038,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T05:01:29.344626+00:00"
+  "updated_utc": "2027-01-01T05:31:08.715850+00:00"
 }
