@@ -1,8 +1,11 @@
 {
   "seen": {
+    "585fb58c723d99b26044": "2027-01-01T14:56:28+00:00",
+    "de8b126a3c187ef73d1f": "2027-01-01T14:28:26+00:00",
     "9f323dba3b569d01cbd7": "2027-01-01T14:00:47+00:00",
     "dc9194a92bc616fa2727": "2027-01-01T14:00:00+00:00",
     "fc5e6d7306061b8dfc32": "2027-01-01T14:00:00+00:00",
+    "4bdea6e39ceaf6d147c7": "2027-01-01T12:46:14+00:00",
     "90639cd6bfe92a858af0": "2027-01-01T12:43:17+00:00",
     "1a8540c46fe99099cb55": "2027-01-01T12:19:15+00:00",
     "036aa928177f7597a4e4": "2027-01-01T12:00:00+00:00",
@@ -4496,20 +4499,9 @@
     "a64926c97e2d52090172": "2026-11-24T20:01:00+00:00",
     "59073a66228debe2fc14": "2026-11-24T20:00:00+00:00",
     "a9b213b0f8c1c1bd2fcb": "2026-11-24T19:11:45+00:00",
-    "1f38e56678a64e314e17": "2026-11-24T19:07:00+00:00",
-    "e2fd7841ae9201f413fd": "2026-11-24T17:00:36+00:00",
-    "93afce500a5d1d8e3e07": "2026-11-24T16:30:38+00:00",
-    "19557b6f485d30ca5f18": "2026-11-24T16:22:00+00:00"
+    "1f38e56678a64e314e17": "2026-11-24T19:07:00+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "gta-6-cut-radio-songs-list-leak",
-      "summary": "Dataminers leak massive cut radio songs list for GTA VI",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-29T14:32:12.171796+00:00",
-      "url": "https://rockstarintel.com/cut-gta-vi-radio-songs-list-revealed/",
-      "tier": "RED"
-    },
     {
       "topic": "gta-6-actor-suing-rockstar-likeness-boobie-ike",
       "summary": "Actor George Anthony Richardson sues Rockstar over GTA 6 character likeness",
@@ -4709,6 +4701,14 @@
       "sent_utc": "2027-01-01T14:01:29.571265+00:00",
       "url": "https://videocardz.com/newz/amd-and-nvidia-gpus-now-working-with-apple-m4",
       "tier": "HOT"
+    },
+    {
+      "topic": "sapphire-rx-9070-xt-third-party-cables-warning",
+      "summary": "Sapphire warns RX 9070 XT owners against third-party cables",
+      "source": "VideoCardz",
+      "sent_utc": "2027-01-01T15:01:39.573299+00:00",
+      "url": "https://videocardz.com/newz/sapphire-warns-rx-9070-xt-owners-against-using-third-party-12v-2x6-cables",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4720,37 +4720,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "13",
-        "3",
-        "5",
-        "in",
-        "times",
-        "update",
-        "version",
-        "zenless",
-        "zero",
-        "zone"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-30T14:41:55+00:00"
-    },
-    {
-      "tokens": [
-        "best",
-        "list",
-        "most",
-        "mostly",
-        "of",
-        "old",
-        "ones",
-        "played",
-        "valve"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-30T15:01:40+00:00"
-    },
     {
       "tokens": [
         "as",
@@ -5348,18 +5317,6 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-31T13:16:26+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "5",
-        "alex",
-        "check",
-        "of",
-        "top"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-30T15:00:00+00:00"
     },
     {
       "tokens": [
@@ -6174,9 +6131,93 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2027-01-01T14:00:47+00:00"
+    },
+    {
+      "tokens": [
+        "12v",
+        "2",
+        "6",
+        "9070",
+        "against",
+        "cables",
+        "owners",
+        "party",
+        "rx",
+        "sapphire",
+        "third",
+        "using"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2027-01-01T12:46:14+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "1300",
+        "answers",
+        "connections",
+        "friday",
+        "hints",
+        "nyt",
+        "today"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2027-01-01T14:28:26+00:00"
+    },
+    {
+      "tokens": [
+        "2039",
+        "by",
+        "dev",
+        "government",
+        "labeled",
+        "metro",
+        "month",
+        "russian",
+        "undesirable"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2027-01-01T14:56:28+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "sapphire-rx-9070-xt-third-party-cables-warning",
+      "title": "Sapphire грозит аннулировать гарантию на RX 9070 XT из-за кабеля Corsair",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/sapphire-warns-rx-9070-xt-owners-against-using-third-party-12v-2x6-cables",
+      "summary": "Служба поддержки Sapphire предупредила владельца видеокарты Radeon RX 9070 XT NITRO+, что использование кабеля Corsair 12V-2×6 (модель CP-8920332) вместо фирменного переходника из комплекта может стать причиной отказа в гарантийном обслуживании. Карта имеет энергопотребление 330W и поставляется с тройным переходником с 8-pin на 12V-2×6.",
+      "published_utc": "2027-01-01T15:01:39.573299+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (VideoCardz)"
+    },
+    {
+      "id": "585fb58c723d99b26044",
+      "title": "Metro 2039 Dev Labeled ‘Undesirable’ by Russian Government a Month From Launch",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/metro-2039-devs-undesirable-russian-government/",
+      "summary": "The Russian government has branded 4A Games and Metro 'undesirable' mere weeks before the game is scheduled to be released.",
+      "published_utc": "2027-01-01T14:56:28+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "de8b126a3c187ef73d1f",
+      "title": "NYT Connections Hints Today (#1300)—Answers for Friday, January 1",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-january-1-1300/",
+      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
+      "published_utc": "2027-01-01T14:28:26+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "amd-nvidia-gpus-apple-m4-windfall-driver",
       "title": "Энтузиаст запустил видеокарты AMD и NVIDIA на чипах Apple M4",
@@ -6700,42 +6741,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "e6130b5af560c87b8dc5",
-      "title": "Warren Spector's Thick as Thieves goes open source now that development has ended",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
-      "summary": "Warren Spector's stealth heist game Thick as Thieves has gone open source now developer OtherSide Entertainment has ended active development.\nRead more",
-      "published_utc": "2026-12-31T14:57:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "dce71170da0be2173f4c",
-      "title": "Digital Foundry's Games of the Year 2026: Oliver Mackenzie Collection",
-      "source": "YouTube: Digital Foundry",
-      "url": "https://www.youtube.com/watch?v=XsZIsaz6_uU",
-      "summary": "Digital Foundry is now fully independent! Join the DF Supporter Program and support the team:\nThe end of year festivities start to come to a close, but the DF #content continues as Oliver Mackenzie delivers his top five games of 2026 and thoughts on the year to come.\nExamine the DF Website:\n00:00 Introduction\n00:17 #5: Halo: Campaign Evolved\n02:26 #4: Star Wars: Galactic Racer\n04:04 #3: Forza Horizon 6\n07:04 #2: The ",
-      "published_utc": "2026-12-31T14:55:46+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "6289f730a61ef820da0e",
-      "title": "GEEKOM teases Panther Lake laptop with 64GB of LPCAMM2-9600 memory",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/geekom-teases-panther-lake-laptop-with-64gb-of-lpcamm2-9600-memory",
-      "summary": "GEEKOM exceeds Intel's published LPCAMM2 specifications GEEKOM has announced plans to showcase its GeekBook P14 Ultra laptop at CES 2027. The system features an Intel Core Ultra X7 358H processor...\nKeep on reading: GEEKOM teases Panther Lake laptop with 64GB of LPCAMM2-9600 memory",
-      "published_utc": "2026-12-31T14:34:41+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6751,28 +6756,28 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 14:28:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 15:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
       "last_modified": "Fri, 01 Jan 2027 08:22:20 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"131d4ccad6bd6df5a8346fa62f0fd3fc\"",
-      "last_modified": "Fri, 01 Jan 2027 14:00:00 GMT"
+      "etag": "W/\"19770586eb7fc69a318740be22362f3c\"",
+      "last_modified": "Fri, 01 Jan 2027 14:56:30 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"8440fb230da31dd642d4d5f59d3952f6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b37b888-b03\"",
-      "last_modified": "Fri, 01 Jan 2027 14:30:32 GMT"
+      "etag": "W/\"6b37bf91-b02\"",
+      "last_modified": "Fri, 01 Jan 2027 15:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 14:30:50 GMT"
+      "last_modified": "Fri, 01 Jan 2027 14:59:00 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6783,5 +6788,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T14:31:28.524434+00:00"
+  "updated_utc": "2027-01-01T15:01:40.120229+00:00"
 }
