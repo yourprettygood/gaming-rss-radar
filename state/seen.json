@@ -4730,19 +4730,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2",
-        "champion",
-        "fighter",
-        "hd",
-        "on",
-        "remastered",
-        "street"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-30T07:55:23+00:00"
-    },
-    {
-      "tokens": [
         "gears",
         "judgment",
         "of",
@@ -4778,23 +4765,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-30T09:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "239",
-        "asus",
-        "driver",
-        "fixing",
-        "instead",
-        "laptop",
-        "models",
-        "of",
-        "recommends",
-        "retiring",
-        "vulnerable"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-30T07:52:10+00:00"
     },
     {
       "tokens": [
@@ -7039,11 +7009,11 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 07:28:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 07:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"3857b961ae40a7aba2bffd69f9cec709\"",
-      "last_modified": "Fri, 01 Jan 2027 07:19:37 GMT"
+      "etag": "\"4e809745eb2c47e6edbf605057188072\"",
+      "last_modified": "Fri, 01 Jan 2027 07:57:24 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"ee9c60f6ab53de16c46f5a29d22039e2\"",
@@ -7053,14 +7023,14 @@
       "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b375618-ad4\"",
-      "last_modified": "Fri, 01 Jan 2027 07:30:32 GMT"
+      "etag": "W/\"6b375d20-ad2\"",
+      "last_modified": "Fri, 01 Jan 2027 08:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 07:30:54 GMT"
+      "last_modified": "Fri, 01 Jan 2027 07:57:12 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7071,5 +7041,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T07:31:04.572923+00:00"
+  "updated_utc": "2027-01-01T08:01:04.833425+00:00"
 }
