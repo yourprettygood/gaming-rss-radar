@@ -6673,19 +6673,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Данные основаны на официальном годовом отчете Valve о доходах в Steam за 2026 год"
-    },
-    {
-      "id": "xbox-project-helix-2028-release-price-rumor",
-      "title": "Слух: новая консоль Xbox Project Helix выйдет в 2028 году и будет стоить до $1200",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/project-helix-cost-and-launch-after-ps6-to-avoid-mistakes",
-      "summary": "По данным подкаста Broken Silicon и инсайдера Moore’s Law Is Dead, релиз Xbox Project Helix может сместиться на 2028 год, чтобы Microsoft успела учесть ошибки Sony с PS6. Ожидаемую цену удалось снизить до диапазона $999–$1200 благодаря усилиям Аши Шармы, хотя официально информация не подтверждена.",
-      "published_utc": "2026-12-31T22:31:23.381808+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "⚠️ Слух (1 источник)"
     }
   ],
   "feed_cache": {
@@ -6701,7 +6688,7 @@
       "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 22:28:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 22:38:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"db3288e77a01b81e30312f651287545d\"",
@@ -6715,14 +6702,14 @@
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b382908-b35\"",
-      "last_modified": "Fri, 01 Jan 2027 22:30:32 GMT"
+      "etag": "W/\"6b382b60-b35\"",
+      "last_modified": "Fri, 01 Jan 2027 22:40:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 22:30:56 GMT"
+      "last_modified": "Fri, 01 Jan 2027 22:37:12 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6733,5 +6720,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T22:31:03.673695+00:00"
+  "updated_utc": "2027-01-01T22:40:58.010007+00:00"
 }
