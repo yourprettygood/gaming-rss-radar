@@ -4730,17 +4730,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "11",
-        "begins",
-        "stargazer",
-        "startou",
-        "test"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-30T03:28:35+00:00"
-    },
-    {
-      "tokens": [
         "digimon",
         "eternal",
         "hero",
@@ -6997,7 +6986,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 02:58:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 03:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"fcbfc71794fb51cbe037e5535970eb21\"",
@@ -7011,14 +7000,14 @@
       "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b3716d0-ad2\"",
-      "last_modified": "Fri, 01 Jan 2027 03:00:32 GMT"
+      "etag": "W/\"6b371dd8-ad4\"",
+      "last_modified": "Fri, 01 Jan 2027 03:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 03:00:49 GMT"
+      "last_modified": "Fri, 01 Jan 2027 03:30:50 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7029,5 +7018,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T03:01:04.959433+00:00"
+  "updated_utc": "2027-01-01T03:30:52.155569+00:00"
 }
