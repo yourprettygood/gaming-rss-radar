@@ -1,6 +1,10 @@
 {
   "seen": {
+    "f8c4ebc1c179f4d03a69": "2027-01-01T16:13:25+00:00",
+    "4620dc4fba9f9e6de1df": "2027-01-01T16:05:28+00:00",
     "0aa13dbbe4a803e02235": "2027-01-01T16:00:00+00:00",
+    "7f1b723e53033ddf4b9c": "2027-01-01T16:00:00+00:00",
+    "b5c5e7d538100fd71005": "2027-01-01T16:00:00+00:00",
     "9aa4d3d4098e55212ed2": "2027-01-01T15:52:28+00:00",
     "1128dbaa96831424f98d": "2027-01-01T15:41:39+00:00",
     "ecd490e6a08f289f3a6b": "2027-01-01T15:36:15+00:00",
@@ -4495,21 +4499,9 @@
     "5cdd11b130af2a74ece4": "2026-11-25T14:15:41+00:00",
     "194b879e86ceed11dd73": "2026-11-25T14:00:12+00:00",
     "386ed7e9ef76d5f6b107": "2026-11-25T13:51:10+00:00",
-    "ca7b40760437fdcb6d93": "2026-11-25T13:09:40+00:00",
-    "7b31ef1de5b5001e125f": "2026-11-25T12:43:40+00:00",
-    "5afeb3cd480dc6a257fb": "2026-11-25T12:42:00+00:00",
-    "2c05a1124e12c41f6e06": "2026-11-25T12:04:20+00:00",
-    "119bf90d14a376197429": "2026-11-25T11:14:00+00:00"
+    "ca7b40760437fdcb6d93": "2026-11-25T13:09:40+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "intel-no-plans-arc-xe4-druid-gpus",
-      "summary": "Intel reportedly has no plans for Arc Xe4 Druid gaming GPUs",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-29T16:02:07.040257+00:00",
-      "url": "https://videocardz.com/newz/intel-reportedly-has-no-plans-for-arc-xe4-druid-gaming-gpus",
-      "tier": "RED"
-    },
     {
       "topic": "gta-6-lucia-jason-relationship-nerf-update",
       "summary": "Rockstar silently nerfed Lucia and Jason relationship mechanics in GTA VI",
@@ -4730,51 +4722,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "ai",
-        "data",
-        "dedicated",
-        "lets",
-        "no",
-        "opt",
-        "policy",
-        "privacy",
-        "sony",
-        "there",
-        "to",
-        "train"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-30T16:14:20+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "animals",
-        "bridge",
-        "ghost",
-        "iron",
-        "kena",
-        "legends",
-        "monthly",
-        "of",
-        "party",
-        "plus",
-        "spirits"
-      ],
-      "source": "PlayStation Blog",
-      "first_seen_utc": "2026-12-30T16:30:05+00:00"
-    },
-    {
-      "tokens": [
-        "essential",
-        "plus",
-        "ps"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-30T16:30:00+00:00"
-    },
-    {
-      "tokens": [
         "12",
         "30",
         "blog",
@@ -4860,22 +4807,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-30T18:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "cores",
-        "cuda",
-        "end",
-        "gamers",
-        "geforce",
-        "gpus",
-        "higher",
-        "match",
-        "to",
-        "unlocking"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-30T16:23:33+00:00"
     },
     {
       "tokens": [
@@ -6216,9 +6147,82 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2027-01-01T15:52:28+00:00"
+    },
+    {
+      "tokens": [
+        "14",
+        "early",
+        "most",
+        "of",
+        "wanted"
+      ],
+      "source": "PlayStation Blog",
+      "first_seen_utc": "2027-01-01T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "6",
+        "generation",
+        "gta",
+        "is",
+        "of",
+        "year"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2027-01-01T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "an",
+        "at",
+        "beijing",
+        "extended",
+        "fallout"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2027-01-01T16:05:28+00:00"
+    },
+    {
+      "tokens": [
+        "as",
+        "date",
+        "elder",
+        "fans",
+        "finally",
+        "rejoice",
+        "scrolls",
+        "skyblivion"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2027-01-01T16:13:25+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "f8c4ebc1c179f4d03a69",
+      "title": "Elder Scrolls Fans Rejoice as Skyblivion Release Date Finally Revealed",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/skyblivion-release-date-revealed-new-video/",
+      "summary": "In a new 30-minute video, the Skyblivion team has revealed a release date for the game-sized mod after many years of development.",
+      "published_utc": "2027-01-01T16:13:25+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "4620dc4fba9f9e6de1df",
+      "title": "Here’s an Extended Look at Fallout Beijing",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/videotrailer-news/heres-an-extended-look-at-fallout-beijing/",
+      "summary": "Donald Binks has shared a 37-minute gameplay video that gives us an extended look at Fallout: Beijing. The video highlights some of the new environments and quest systems that will be featured in it. Fallout: Beijing is an upcoming fan-made project by YouTube creator Donald Binks. It aims to bring the world of Fallout to … Continue reading Here’s an Extended Look at Fallout Beijing →",
+      "published_utc": "2027-01-01T16:05:28+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "skyblivion-release-date-march-20",
       "title": "Масштабный мод Skyblivion выйдет 20 марта 2027 года",
@@ -6253,6 +6257,30 @@
       "published_utc": "2027-01-01T16:01:53.749591+00:00",
       "tier": "HOT",
       "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "7f1b723e53033ddf4b9c",
+      "title": "14 most-wanted PS5 games of early 2027",
+      "source": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/",
+      "summary": "We were absolutely buried in great games in 2026. The vast and strange open world of Control Resonant, the frightening story driven horrors of Silent Hill: Townfall, the beautiful skies of Ace Combat 8: Wings of Theve, the ludicrously speedy races of Star Wars: Galactic Racer, and the shockingly detailed Vice City of Grand Theft Auto VI, it was tough to think about the future.\nBut here we are in 2027. And there are a",
+      "published_utc": "2027-01-01T16:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "b5c5e7d538100fd71005",
+      "title": "Game of the Year: #1 - GTA 6 Is the Game of the Generation",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-1-gta-6-is-the-game-of-the-generation",
+      "summary": "Starting from zero.\nSurprise! I bet you didn’t have GTA 6 on your Game of the Year bingo card, did you?\nLooking back on Rockstar’s open world, I think Game of the Year may be selling it a little short – this is a generation-defining title with the most reactive, masterfully designed sandbox of all time.\nRead the full article on pushsquare.com",
+      "published_utc": "2027-01-01T16:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -6754,32 +6782,32 @@
       "last_modified": "Wed, 30 Dec 2026 17:00:00 GMT"
     },
     "https://blog.playstation.com/feed/": {
-      "etag": "\"8b9aa3fa6348e009c93a4154716d4825\"",
-      "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
+      "etag": "\"09632d42ae743f10ff25f99ee8ba2996\"",
+      "last_modified": "Fri, 01 Jan 2027 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 15:58:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 16:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
       "last_modified": "Fri, 01 Jan 2027 08:22:20 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"09632d42ae743f10ff25f99ee8ba2996\"",
-      "last_modified": "Fri, 01 Jan 2027 16:00:00 GMT"
+      "etag": "W/\"e1425bcb2e7af8fd6aea4ae31c16bb25\"",
+      "last_modified": "Fri, 01 Jan 2027 16:14:54 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"ceeae8897ab30a99e9ffdf8992b6d73a\""
+      "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b37cda0-b32\"",
-      "last_modified": "Fri, 01 Jan 2027 16:00:32 GMT"
+      "etag": "W/\"6b37d4a8-b34\"",
+      "last_modified": "Fri, 01 Jan 2027 16:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 15:58:11 GMT"
+      "last_modified": "Fri, 01 Jan 2027 16:30:15 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6790,5 +6818,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T16:01:54.222349+00:00"
+  "updated_utc": "2027-01-01T16:31:03.460881+00:00"
 }
