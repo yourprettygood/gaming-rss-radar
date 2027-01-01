@@ -3,6 +3,7 @@
     "16fde5258b4016d56d74": "2027-01-01T18:00:00+00:00",
     "2ee54a06017ffabcd821": "2027-01-01T17:24:43.094000+00:00",
     "ab0e8993d5c8ad69dbf8": "2027-01-01T17:00:00+00:00",
+    "9154c3bf264b573615ce": "2027-01-01T16:40:45+00:00",
     "f8c4ebc1c179f4d03a69": "2027-01-01T16:13:25+00:00",
     "4620dc4fba9f9e6de1df": "2027-01-01T16:05:28+00:00",
     "0aa13dbbe4a803e02235": "2027-01-01T16:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "3b5d2ef7934ffe60ce80": "2026-11-25T16:42:30+00:00",
     "3bb2a2b4c2056cfb7871": "2026-11-25T16:13:50+00:00",
     "bdbf7c93270c7213585a": "2026-11-25T15:59:45+00:00",
-    "cdfd4246352ea09e371f": "2026-11-25T15:32:40+00:00",
-    "5bbb2bfd3e4f7d26e422": "2026-11-25T15:19:10+00:00"
+    "cdfd4246352ea09e371f": "2026-11-25T15:32:40+00:00"
   },
   "recent_alerts": [
     {
@@ -6103,6 +6103,23 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2027-01-01T18:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "beam",
+        "g2",
+        "gen",
+        "go",
+        "handheld",
+        "legion",
+        "lenovo",
+        "processor",
+        "snapdragon",
+        "teardown"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2027-01-01T16:40:45+00:00"
     }
   ],
   "brief_pool": [
@@ -6130,6 +6147,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: Push Square"
+    },
+    {
+      "id": "9154c3bf264b573615ce",
+      "title": "Lenovo Legion Go Beam handheld teardown confirms Snapdragon G2 Gen 1 processor",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/lenovo-legion-go-beam-handheld-teardown-confirms-snapdragon-g2-gen-1-processor",
+      "summary": "Lenovo's Android gaming handheld Legion Go Beam certification reveals Qualcomm processor and SK hynix memory We now have actual photographs of the upcoming Lenovo Legion Go Beam gaming handheld. The...\nKeep on reading: Lenovo Legion Go Beam handheld teardown confirms Snapdragon G2 Gen 1 processor",
+      "published_utc": "2027-01-01T16:40:45+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "f8c4ebc1c179f4d03a69",
@@ -6629,7 +6658,7 @@
       "last_modified": "Fri, 01 Jan 2027 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 18:28:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 18:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"211003c6bccf0310146c8de845dd71e7\"",
@@ -6643,14 +6672,14 @@
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b37f0c9-b35\"",
-      "last_modified": "Fri, 01 Jan 2027 18:30:33 GMT"
+      "etag": "W/\"6b37f7cf-b34\"",
+      "last_modified": "Fri, 01 Jan 2027 19:00:31 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 18:26:45 GMT"
+      "last_modified": "Fri, 01 Jan 2027 19:00:47 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6661,5 +6690,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T18:31:29.481963+00:00"
+  "updated_utc": "2027-01-01T19:01:37.738578+00:00"
 }
