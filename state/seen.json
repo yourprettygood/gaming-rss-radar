@@ -1,5 +1,8 @@
 {
   "seen": {
+    "9f323dba3b569d01cbd7": "2027-01-01T14:00:47+00:00",
+    "dc9194a92bc616fa2727": "2027-01-01T14:00:00+00:00",
+    "fc5e6d7306061b8dfc32": "2027-01-01T14:00:00+00:00",
     "90639cd6bfe92a858af0": "2027-01-01T12:43:17+00:00",
     "1a8540c46fe99099cb55": "2027-01-01T12:19:15+00:00",
     "036aa928177f7597a4e4": "2027-01-01T12:00:00+00:00",
@@ -4496,20 +4499,9 @@
     "1f38e56678a64e314e17": "2026-11-24T19:07:00+00:00",
     "e2fd7841ae9201f413fd": "2026-11-24T17:00:36+00:00",
     "93afce500a5d1d8e3e07": "2026-11-24T16:30:38+00:00",
-    "19557b6f485d30ca5f18": "2026-11-24T16:22:00+00:00",
-    "01037d2a23148ef540bb": "2026-11-24T16:01:09+00:00",
-    "2e9b067c631dcb3a6bc4": "2026-11-24T15:01:33+00:00",
-    "a13cbd1d4cd75823993c": "2026-11-24T14:24:00+00:00"
+    "19557b6f485d30ca5f18": "2026-11-24T16:22:00+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "thrill-kill-remastered-pc-path-tracing",
-      "summary": "Thrill Kill Has Been Remastered on PC With Path Tracing",
-      "source": "DSOGaming",
-      "sent_utc": "2026-12-29T14:02:19.963439+00:00",
-      "url": "https://www.dsogaming.com/pc-ports/thrill-kill-has-been-remastered-on-pc-with-path-tracing/",
-      "tier": "HOT"
-    },
     {
       "topic": "gta-6-cut-radio-songs-list-leak",
       "summary": "Dataminers leak massive cut radio songs list for GTA VI",
@@ -4854,24 +4846,6 @@
       ],
       "source": "PlayStation Blog",
       "first_seen_utc": "2026-12-30T16:30:05+00:00"
-    },
-    {
-      "tokens": [
-        "10w",
-        "airjet",
-        "capacity",
-        "ces",
-        "cooling",
-        "fanless",
-        "frore",
-        "g3",
-        "laptops",
-        "mini",
-        "to",
-        "unveils"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-30T14:05:57+00:00"
     },
     {
       "tokens": [
@@ -6148,6 +6122,58 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2027-01-01T11:40:04+00:00"
+    },
+    {
+      "tokens": [
+        "become",
+        "esports",
+        "in",
+        "love",
+        "see",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-31T10:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "insider",
+        "of",
+        "year"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2027-01-01T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "8",
+        "feature",
+        "finally",
+        "master",
+        "multiplayer",
+        "n64",
+        "of",
+        "only",
+        "player",
+        "playing"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2027-01-01T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "clockwork",
+        "developer",
+        "hoped",
+        "inxile",
+        "it",
+        "on",
+        "revolution",
+        "riding",
+        "than"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2027-01-01T14:00:47+00:00"
     }
   ],
   "brief_pool": [
@@ -6163,6 +6189,42 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Подтверждено тестами Джеффа Гирлинга с использованием адаптера ADT-Link UT3G USB4-to-PCIe."
+    },
+    {
+      "id": "9f323dba3b569d01cbd7",
+      "title": "Clockwork Revolution has more riding on it than developer InXile may have hoped",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/clockwork-revolution-has-more-riding-on-it-than-developer-inxile-may-have-hoped/",
+      "summary": "2027 Preview: As the second console exclusive since Xbox's U-turn, the pressure is on it to deliver…\nSource",
+      "published_utc": "2027-01-01T14:00:47+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "dc9194a92bc616fa2727",
+      "title": "Insider Gaming’s Game of the Year 2026",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/insider-gamings-game-of-the-year-2026/",
+      "summary": "It's time to reveal which game Insider Gaming has given its Game of the Year award to, and it's a big game indeed.",
+      "published_utc": "2027-01-01T14:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "fc5e6d7306061b8dfc32",
+      "title": "Feature: The Master Of Multiplayer - Finally Playing N64's Only 8-Player Game",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/the-master-of-multiplayer-finally-playing-n64s-only-8-player-game",
+      "summary": "Nintendo's friend machine.\nOver the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in June. Enjoy!\nRead the full article on nintendolife.com",
+      "published_utc": "2027-01-01T14:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "ghost-of-yotei-unofficial-pc-port-40fps",
@@ -6674,46 +6736,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "efa60aae43ded1d55a51",
-      "title": "Melty Blood: Twi-Lumina 'Satsuki Yumizuka' battle trailer, opening animation www.gematsu.com/2026/12/melt...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5xun4n46k2r",
-      "summary": "Melty Blood: Twi-Lumina 'Satsuki Yumizuka' battle trailer, opening animation www.gematsu.com/2026/12/melt...\n[Bluesky engagement: 4 likes, 1 reposts, 0 replies]",
-      "published_utc": "2026-12-31T14:15:01.370000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 4,
-        "reposts": 1,
-        "replies": 0
-      }
-    },
-    {
-      "id": "d392376c85675658090b",
-      "title": "Melty Blood: Twi-Lumina ‘Satsuki Yumizuka’ battle trailer, opening animation",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/melty-blood-twi-lumina-satsuki-yumizuka-battle-trailer-opening-animation",
-      "summary": "Publisher Aniplex and developer French-Bread released a new trailer and the opening animation for fighting …\nSource",
-      "published_utc": "2026-12-31T14:14:44+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "d2b3e4608614c27995c8",
-      "title": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
-      "summary": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG prototype on his own using AI and Unreal Engine.\nRead more",
-      "published_utc": "2026-12-31T14:13:40+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6729,28 +6751,28 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 13:58:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 14:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
       "last_modified": "Fri, 01 Jan 2027 08:22:20 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"6c8f946110dd42d9f322456f4af40c42\"",
-      "last_modified": "Fri, 01 Jan 2027 12:00:00 GMT"
+      "etag": "W/\"131d4ccad6bd6df5a8346fa62f0fd3fc\"",
+      "last_modified": "Fri, 01 Jan 2027 14:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"8440fb230da31dd642d4d5f59d3952f6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b37b180-ad0\"",
-      "last_modified": "Fri, 01 Jan 2027 14:00:32 GMT"
+      "etag": "W/\"6b37b888-b03\"",
+      "last_modified": "Fri, 01 Jan 2027 14:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 14:00:46 GMT"
+      "last_modified": "Fri, 01 Jan 2027 14:30:50 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6761,5 +6783,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T14:01:29.975057+00:00"
+  "updated_utc": "2027-01-01T14:31:28.524434+00:00"
 }
