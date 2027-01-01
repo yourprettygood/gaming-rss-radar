@@ -1,5 +1,7 @@
 {
   "seen": {
+    "2ee54a06017ffabcd821": "2027-01-01T17:24:43.094000+00:00",
+    "ab0e8993d5c8ad69dbf8": "2027-01-01T17:00:00+00:00",
     "f8c4ebc1c179f4d03a69": "2027-01-01T16:13:25+00:00",
     "4620dc4fba9f9e6de1df": "2027-01-01T16:05:28+00:00",
     "0aa13dbbe4a803e02235": "2027-01-01T16:00:00+00:00",
@@ -4497,27 +4499,9 @@
     "cdfd4246352ea09e371f": "2026-11-25T15:32:40+00:00",
     "5bbb2bfd3e4f7d26e422": "2026-11-25T15:19:10+00:00",
     "e026f53d41171145e622": "2026-11-25T14:55:50+00:00",
-    "5cdd11b130af2a74ece4": "2026-11-25T14:15:41+00:00",
-    "194b879e86ceed11dd73": "2026-11-25T14:00:12+00:00",
-    "386ed7e9ef76d5f6b107": "2026-11-25T13:51:10+00:00"
+    "5cdd11b130af2a74ece4": "2026-11-25T14:15:41+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "gta-6-lucia-jason-relationship-nerf-update",
-      "summary": "Rockstar silently nerfed Lucia and Jason relationship mechanics in GTA VI",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-29T17:02:14.707340+00:00",
-      "url": "https://rockstarintel.com/rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechanic/",
-      "tier": "RED"
-    },
-    {
-      "topic": "rog-xbox-ally-x-free-4x-frame-generation-amd-npu",
-      "summary": "Free NPU-powered Ally FrameGen tool released for ROG Xbox Ally X",
-      "source": "VideoCardz",
-      "sent_utc": "2026-12-29T17:02:14.707340+00:00",
-      "url": "https://videocardz.com/newz/rog-xbox-ally-x-gets-free-4x-frame-generation-tool-powered-by-amd-npu",
-      "tier": "HOT"
-    },
     {
       "topic": "gta-6-christmas-sales-65-million",
       "summary": "GTA 6 hits 65.4 million copies sold over Christmas",
@@ -4709,6 +4693,14 @@
       "sent_utc": "2027-01-01T16:01:53.749591+00:00",
       "url": "https://www.dsogaming.com/mods/heroes-of-might-and-magic-iii-got-a-3d-ray-tracing-fan-remaster/",
       "tier": "HOT"
+    },
+    {
+      "topic": "sony-sues-us-government-tariff-refunds",
+      "summary": "Sony sues US government to expedite refund of illegal tariffs without sharing with PS5 buyers",
+      "source": "Push Square",
+      "sent_utc": "2027-01-01T17:32:01.733347+00:00",
+      "url": "https://www.pushsquare.com/news/2027/01/sony-sues-us-government-over-tariff-refunds-after-judge-ruled-it-doesnt-need-to-share-windfall-with-consumers",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4722,37 +4714,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "future",
-        "insider",
-        "of",
-        "readers",
-        "thank",
-        "to",
-        "you"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-30T17:08:56+00:00"
-    },
-    {
-      "tokens": [
-        "as",
-        "daughter",
-        "ditching",
-        "him",
-        "interviewing",
-        "is",
-        "it",
-        "mark",
-        "my",
-        "not",
-        "right",
-        "rober"
-      ],
-      "source": "Bluesky: Stephen Totilo",
-      "first_seen_utc": "2026-12-30T17:20:00.620000+00:00"
-    },
-    {
-      "tokens": [
         "17",
         "biggest",
         "exclusives",
@@ -4760,23 +4721,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-30T18:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "44",
-        "48",
-        "5",
-        "64",
-        "alphatrion2",
-        "amd",
-        "compute",
-        "gpus",
-        "rdna",
-        "testing",
-        "units"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-30T17:15:36+00:00"
     },
     {
       "tokens": [
@@ -5319,24 +5263,6 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2026-12-31T15:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "000",
-        "40",
-        "as",
-        "by",
-        "dark",
-        "delayed",
-        "four",
-        "heresy",
-        "owlcat",
-        "polish",
-        "takes",
-        "time"
-      ],
-      "source": "Eurogamer",
-      "first_seen_utc": "2026-12-30T17:12:50+00:00"
     },
     {
       "tokens": [
@@ -6164,9 +6090,40 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2027-01-01T14:49:01+00:00"
+    },
+    {
+      "tokens": [
+        "consumers",
+        "doesn",
+        "government",
+        "it",
+        "judge",
+        "need",
+        "refunds",
+        "ruled",
+        "share",
+        "sony",
+        "sues",
+        "tariff"
+      ],
+      "source": "Push Square",
+      "first_seen_utc": "2027-01-01T17:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "sony-sues-us-government-tariff-refunds",
+      "title": "Sony подала в суд на США за возврат пошлин — и не обязана делиться деньгами с покупателями PS5",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2027/01/sony-sues-us-government-over-tariff-refunds-after-judge-ruled-it-doesnt-need-to-share-windfall-with-consumers",
+      "summary": "28 декабря Sony подала иск против правительства США, чтобы ускорить получение компенсации за незаконные пошлины Дональда Трампа, отмененные Верховным судом. Ранее Sony повысила цены на PS5 в США из-за этих пошлин, однако суд в декабре постановил, что компания не обязана делиться полученным возвратом с потребителями.",
+      "published_utc": "2027-01-01T17:32:01.733347+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: Push Square"
+    },
     {
       "id": "f8c4ebc1c179f4d03a69",
       "title": "Elder Scrolls Fans Rejoice as Skyblivion Release Date Finally Revealed",
@@ -6690,31 +6647,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "6444f4a097b508a6ae51",
-      "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
-      "summary": "GTA 6 has reportedly sold more than 65 million copies since launch.\nRead more",
-      "published_utc": "2026-12-31T17:24:40+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "russia-declares-4a-games-undesirable",
-      "title": "Разработчиков Metro 4A Games признали нежелательными в РФ",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
-      "summary": "Генпрокуратура РФ внесла мальтийскую студию 4A Games в реестр нежелательных организаций 17 декабря. Покупка игр или стримы могут грозить преследованием. Релиз Metro 2039 на PS5, Xbox Series X/S и ПК намечен на 4 февраля 2027 года.",
-      "published_utc": "2026-12-31T17:01:27.126415+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Eurogamer, Neowin, The Nerd Stash)"
     }
   ],
   "feed_cache": {
@@ -6730,11 +6662,11 @@
       "last_modified": "Fri, 01 Jan 2027 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 16:58:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 17:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
-      "last_modified": "Fri, 01 Jan 2027 08:22:20 GMT"
+      "etag": "\"bba4c07bbcaa61199ab4cca68dbc18d9\"",
+      "last_modified": "Fri, 01 Jan 2027 17:28:17 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"e1425bcb2e7af8fd6aea4ae31c16bb25\"",
@@ -6744,14 +6676,14 @@
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b37dbb0-b34\"",
-      "last_modified": "Fri, 01 Jan 2027 17:00:32 GMT"
+      "etag": "W/\"6b37e2b8-b35\"",
+      "last_modified": "Fri, 01 Jan 2027 17:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 16:56:58 GMT"
+      "last_modified": "Fri, 01 Jan 2027 17:30:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6762,5 +6694,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T17:01:01.051994+00:00"
+  "updated_utc": "2027-01-01T17:32:02.014924+00:00"
 }
