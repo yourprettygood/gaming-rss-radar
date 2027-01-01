@@ -6911,18 +6911,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "f607b904f7002608e9ff",
-      "title": "NYT Connections Hints Today (#1299)—Answers for Thursday, December 31",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/nyt-connections-hints-solutions-december-31-1299/",
-      "summary": "Welcome to another NYT Connections guide! In this handy walkthrough, you'll find the best NYT Connections hints, answers, and tips anywhere.",
-      "published_utc": "2026-12-31T09:40:43+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6938,7 +6926,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 09:28:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 09:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
@@ -6952,14 +6940,14 @@
       "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b377238-ad4\"",
-      "last_modified": "Fri, 01 Jan 2027 09:30:32 GMT"
+      "etag": "W/\"6b377940-ad2\"",
+      "last_modified": "Fri, 01 Jan 2027 10:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 09:26:13 GMT"
+      "last_modified": "Fri, 01 Jan 2027 09:57:38 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6970,5 +6958,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T09:31:16.022287+00:00"
+  "updated_utc": "2027-01-01T10:01:02.778194+00:00"
 }
