@@ -1,5 +1,6 @@
 {
   "seen": {
+    "fe1fe4d6e69aa0a5f599": "2027-01-01T23:26:40+00:00",
     "f6ff1ef18f7e84c161fa": "2027-01-01T21:27:16+00:00",
     "1115f608e951798acfc0": "2027-01-01T21:03:51+00:00",
     "260250b86aec28328f5a": "2027-01-01T20:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "d1b7ebab1fd4fc050d94": "2026-11-25T20:19:40+00:00",
     "3abb48b2b5b62115b651": "2026-11-25T20:00:29+00:00",
     "e2c43226f318ed7bd862": "2026-11-25T19:57:10+00:00",
-    "153fbdc371679319987d": "2026-11-25T18:55:20+00:00",
-    "fc7236a52b43ace765d0": "2026-11-25T18:03:10+00:00"
+    "153fbdc371679319987d": "2026-11-25T18:55:20+00:00"
   },
   "recent_alerts": [
     {
@@ -6138,9 +6138,34 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2027-01-01T21:27:16+00:00"
+    },
+    {
+      "tokens": [
+        "fight",
+        "fire",
+        "grandmother",
+        "house",
+        "on",
+        "sets",
+        "teen"
+      ],
+      "source": "MP1st",
+      "first_seen_utc": "2027-01-01T23:26:40+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "fe1fe4d6e69aa0a5f599",
+      "title": "Teen Sets Grandmother’s House on Fire After Fight Over PS5",
+      "source": "MP1st",
+      "url": "https://mp1st.com/news/teen-sets-grandmothers-house-fire-fight-over-ps5",
+      "summary": "You might remember back in the day when our parents forced us to share our console with a sibling. It was an annoying experience, especially when both of you wanted to play at the same time. However, one argument over a PlayStation 5 in Orlando, Florida, went much further than expected after an 18-year-old allegedly set fire to his bedroom at his grandmother’s house.\nAccording to ClickOrlando, Fredrick Zyreck Poole w",
+      "published_utc": "2027-01-01T23:26:40+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "spt-battlestate-games-cease-and-desist",
       "title": "Разработчики Single Player Tarkov закрывают проект из-за претензий Battlestate Games",
@@ -6688,7 +6713,7 @@
       "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 22:58:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 23:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"db3288e77a01b81e30312f651287545d\"",
@@ -6702,14 +6727,14 @@
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b383011-b34\"",
-      "last_modified": "Fri, 01 Jan 2027 23:00:33 GMT"
+      "etag": "W/\"6b383718-b35\"",
+      "last_modified": "Fri, 01 Jan 2027 23:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 23:00:57 GMT"
+      "last_modified": "Fri, 01 Jan 2027 23:29:49 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6719,6 +6744,6 @@
       "last_modified": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
   },
-  "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T23:01:01.787356+00:00"
+  "last_events_sync_utc": "2027-01-01T23:30:44.345199+00:00",
+  "updated_utc": "2027-01-01T23:31:13.237079+00:00"
 }
