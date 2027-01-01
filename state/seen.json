@@ -1,5 +1,6 @@
 {
   "seen": {
+    "16fde5258b4016d56d74": "2027-01-01T18:00:00+00:00",
     "2ee54a06017ffabcd821": "2027-01-01T17:24:43.094000+00:00",
     "ab0e8993d5c8ad69dbf8": "2027-01-01T17:00:00+00:00",
     "f8c4ebc1c179f4d03a69": "2027-01-01T16:13:25+00:00",
@@ -4498,18 +4499,9 @@
     "3bb2a2b4c2056cfb7871": "2026-11-25T16:13:50+00:00",
     "bdbf7c93270c7213585a": "2026-11-25T15:59:45+00:00",
     "cdfd4246352ea09e371f": "2026-11-25T15:32:40+00:00",
-    "5bbb2bfd3e4f7d26e422": "2026-11-25T15:19:10+00:00",
-    "e026f53d41171145e622": "2026-11-25T14:55:50+00:00"
+    "5bbb2bfd3e4f7d26e422": "2026-11-25T15:19:10+00:00"
   },
   "recent_alerts": [
-    {
-      "topic": "gta-6-christmas-sales-65-million",
-      "summary": "GTA 6 hits 65.4 million copies sold over Christmas",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-29T18:01:20.242052+00:00",
-      "url": "https://rockstarintel.com/gta-vi-had-a-ridiculous-christmas-and-heres-how-many-copies-it-sold/",
-      "tier": "RED"
-    },
     {
       "topic": "gears-of-war-judgment-pc-port-path-tracing",
       "summary": "Unofficial Gears of War Judgment PC port gets path tracing",
@@ -4732,20 +4724,6 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-30T19:52:49+00:00"
-    },
-    {
-      "tokens": [
-        "1997",
-        "3d",
-        "auto",
-        "fan",
-        "grand",
-        "made",
-        "original",
-        "theft"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-30T18:10:39+00:00"
     },
     {
       "tokens": [
@@ -6116,9 +6094,30 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2027-01-01T15:39:10+00:00"
+    },
+    {
+      "tokens": [
+        "16",
+        "biggest",
+        "in"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2027-01-01T18:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "16fde5258b4016d56d74",
+      "title": "16 Biggest Games Releasing in 2027",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/biggest-games-releasing-2027/",
+      "summary": "Get a head start on gaming in 2027 by keeping up with the biggest games in the works as you get ready for another exciting 12 months.",
+      "published_utc": "2027-01-01T18:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "sony-sues-us-government-tariff-refunds",
       "title": "Sony подала в суд на США за возврат пошлин — и не обязана делиться деньгами с покупателями PS5",
@@ -6615,46 +6614,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "6ab6589a303b82535d37",
-      "title": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
-      "summary": "\"Everyone's waiting for you\".\nIt's 2027 in Japan, and companies, developers, and people across the world are beginning to ring in the New Year with celebrations and announcements.\nBut here's one that surprised us, in a good way — Hobonichi Mother, the official social media account for the Mother Project, has announced a livestream concert to celebrate the 20th anniversary of Mother 3 (thanks to The World of MOTHER fo",
-      "published_utc": "2026-12-31T18:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "34657ca58f9d957fcc0a",
-      "title": "Games industry New Year 2027 cards and messages www.gematsu.com/2026/12/game...",
-      "source": "Bluesky: Gematsu",
-      "url": "https://bsky.app/profile/gematsu.com/post/3n5yber3dvk2r",
-      "summary": "Games industry New Year 2027 cards and messages www.gematsu.com/2026/12/game...\n[Bluesky engagement: 35 likes, 11 reposts, 0 replies]",
-      "published_utc": "2026-12-31T18:02:59.403000+00:00",
-      "tier": "T0",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 35,
-        "reposts": 11,
-        "replies": 0
-      }
-    },
-    {
-      "id": "f3deb71d2acfe26009f2",
-      "title": "Games industry New Year 2027 cards and messages",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/games-industry-new-year-2027-cards-and-messages",
-      "summary": "As 2027 arrives around the globe, game publishers, developers, and creators have begun to share …\nSource",
-      "published_utc": "2026-12-31T18:02:41+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6670,28 +6629,28 @@
       "last_modified": "Fri, 01 Jan 2027 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 17:58:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 18:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"bba4c07bbcaa61199ab4cca68dbc18d9\"",
-      "last_modified": "Fri, 01 Jan 2027 17:28:17 GMT"
+      "etag": "\"211003c6bccf0310146c8de845dd71e7\"",
+      "last_modified": "Fri, 01 Jan 2027 18:09:21 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"e1425bcb2e7af8fd6aea4ae31c16bb25\"",
-      "last_modified": "Fri, 01 Jan 2027 16:14:54 GMT"
+      "etag": "W/\"1150e0d35251fd598d75905ceff73fa7\"",
+      "last_modified": "Fri, 01 Jan 2027 18:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b37e9c1-b33\"",
-      "last_modified": "Fri, 01 Jan 2027 18:00:33 GMT"
+      "etag": "W/\"6b37f0c9-b35\"",
+      "last_modified": "Fri, 01 Jan 2027 18:30:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 18:00:44 GMT"
+      "last_modified": "Fri, 01 Jan 2027 18:26:45 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6702,5 +6661,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T18:01:11.827065+00:00"
+  "updated_utc": "2027-01-01T18:31:29.481963+00:00"
 }
