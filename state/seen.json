@@ -4503,14 +4503,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "gta-6-hospital-violence-controversy",
-      "summary": "ACEP demands Rockstar remove hospital violence from GTA VI",
-      "source": "RockstarINTEL",
-      "sent_utc": "2026-12-29T10:31:44.514274+00:00",
-      "url": "https://rockstarintel.com/doctors-send-letter-to-sam-houser-over-gta-vi-hospital-violence/",
-      "tier": "RED"
-    },
-    {
       "topic": "moore-threads-dlss-competitor-mtagr",
       "summary": "China Moore Threads launches MTAGR AI upscaling",
       "source": "VideoCardz",
@@ -4795,24 +4787,6 @@
       ],
       "source": "Push Square",
       "first_seen_utc": "2026-12-30T12:30:00+00:00"
-    },
-    {
-      "tokens": [
-        "3dmark",
-        "5060",
-        "96gb",
-        "class",
-        "delivers",
-        "in",
-        "moore",
-        "mtt",
-        "performance",
-        "rtx",
-        "s180",
-        "speed"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-30T10:35:41+00:00"
     },
     {
       "tokens": [
@@ -5401,17 +5375,6 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2026-12-31T09:40:43+00:00"
-    },
-    {
-      "tokens": [
-        "5",
-        "of",
-        "sammy",
-        "top",
-        "year"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-30T11:00:00+00:00"
     },
     {
       "tokens": [
@@ -6930,18 +6893,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "fab3b4e636bca6875d74",
-      "title": "Feature: Our PS5 Predictions for 2026 - Results Revealed",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/our-ps5-predictions-for-2026-results-revealed",
-      "summary": "Who's the all-seer?\nThe year 2026 is over, and as 2027 whirs into motion, it's time to look back on all the predictions the Push Square team made about what this past year would bring.\nAs is tradition, we each cooked up three predictions about 2026, and now we must see who was most accurate in their musings about what might happen. Who had the most accurate predictions? Who totally biffed it?\nRead the full article on",
-      "published_utc": "2026-12-31T11:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6957,7 +6908,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 10:26:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 10:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
@@ -6971,14 +6922,14 @@
       "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b378048-ad3\"",
-      "last_modified": "Fri, 01 Jan 2027 10:30:32 GMT"
+      "etag": "W/\"6b378750-ad2\"",
+      "last_modified": "Fri, 01 Jan 2027 11:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 10:27:14 GMT"
+      "last_modified": "Fri, 01 Jan 2027 11:00:56 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6989,5 +6940,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T10:31:25.084555+00:00"
+  "updated_utc": "2027-01-01T11:01:00.546230+00:00"
 }
