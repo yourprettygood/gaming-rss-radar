@@ -4714,24 +4714,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "16",
-        "2",
-        "4950h",
-        "5",
-        "9",
-        "boost",
-        "core",
-        "cores",
-        "ghz",
-        "intel",
-        "lake",
-        "nova"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-30T20:40:58+00:00"
-    },
-    {
-      "tokens": [
         "getting",
         "ghost",
         "legends",
@@ -6630,11 +6612,11 @@
       "last_modified": "Fri, 01 Jan 2027 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 20:28:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 20:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"e972f87b59a978a2f888128734e8eb90\"",
-      "last_modified": "Fri, 01 Jan 2027 20:26:32 GMT"
+      "etag": "\"db3288e77a01b81e30312f651287545d\"",
+      "last_modified": "Fri, 01 Jan 2027 20:33:13 GMT"
     },
     "https://insider-gaming.com/feed/": {
       "etag": "W/\"1150e0d35251fd598d75905ceff73fa7\"",
@@ -6644,14 +6626,14 @@
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b380ce8-b35\"",
-      "last_modified": "Fri, 01 Jan 2027 20:30:32 GMT"
+      "etag": "W/\"6b3813f0-b34\"",
+      "last_modified": "Fri, 01 Jan 2027 21:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 20:30:52 GMT"
+      "last_modified": "Fri, 01 Jan 2027 21:00:57 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6662,5 +6644,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T20:31:33.797699+00:00"
+  "updated_utc": "2027-01-01T21:01:01.268884+00:00"
 }
