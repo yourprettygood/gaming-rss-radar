@@ -1,5 +1,6 @@
 {
   "seen": {
+    "90639cd6bfe92a858af0": "2027-01-01T12:43:17+00:00",
     "1a8540c46fe99099cb55": "2027-01-01T12:19:15+00:00",
     "036aa928177f7597a4e4": "2027-01-01T12:00:00+00:00",
     "066972d98cebe8f2cf9d": "2027-01-01T12:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "01037d2a23148ef540bb": "2026-11-24T16:01:09+00:00",
     "2e9b067c631dcb3a6bc4": "2026-11-24T15:01:33+00:00",
     "a13cbd1d4cd75823993c": "2026-11-24T14:24:00+00:00",
-    "d34d69c543f4ff9b675f": "2026-11-24T14:00:11+00:00",
-    "115698721303d7fe4efd": "2026-11-24T12:18:30+00:00"
+    "d34d69c543f4ff9b675f": "2026-11-24T14:00:11+00:00"
   },
   "recent_alerts": [
     {
@@ -4709,6 +4709,14 @@
       "sent_utc": "2027-01-01T12:31:32.575878+00:00",
       "url": "https://www.dsogaming.com/news/ps3-exclusive-resistance-fall-of-man-gets-unofficial-pc-port/",
       "tier": "RED"
+    },
+    {
+      "topic": "ghost-of-yotei-unofficial-pc-port-40fps",
+      "summary": "Unofficial Ghost of Yotei PC port runs via emulator",
+      "source": "DSOGaming",
+      "sent_utc": "2027-01-01T13:01:40.394506+00:00",
+      "url": "https://www.dsogaming.com/pc-ports/ghost-of-yotei-unofficial-pc-port-runs-at-over-40-fps/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4720,33 +4728,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "2",
-        "dlc",
-        "second",
-        "stalker",
-        "teased",
-        "window"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-30T13:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "12",
-        "2",
-        "feature",
-        "in",
-        "love",
-        "ports",
-        "see",
-        "to",
-        "we"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-30T13:00:00+00:00"
-    },
     {
       "tokens": [
         "4",
@@ -6208,9 +6189,37 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2027-01-01T12:19:15+00:00"
+    },
+    {
+      "tokens": [
+        "40",
+        "at",
+        "fps",
+        "ghost",
+        "of",
+        "port",
+        "runs",
+        "unofficial",
+        "yotei"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2027-01-01T12:43:17+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ghost-of-yotei-unofficial-pc-port-40fps",
+      "title": "Неофициальный порт Ghost of Yotei на ПК уже выдает больше 40 FPS",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/pc-ports/ghost-of-yotei-unofficial-pc-port-runs-at-over-40-fps/",
+      "summary": "Энтузиасты разрабатывают неофициальный порт Ghost of Yotei на базе эмулятора KytyPS5. В текущей рабочей версии игра выдает от 40 до 65 кадров в секунду в нагруженных сценах с поддержкой DLSS, трассировки лучей и генерации кадров.",
+      "published_utc": "2027-01-01T13:01:40.394506+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Wccftech, GameGPU, IGN India, TechPowerUp)"
+    },
     {
       "id": "resistance-fall-of-man-unofficial-pc-port",
       "title": "Эксклюзив с PS3 Resistance: Fall of Man получил неофициальный порт на ПК",
@@ -6849,31 +6858,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "nier-automata-real-time-path-tracing-mod",
-      "title": "Для NieR: Automata выпустили мод на реалтайм-трессинг путей",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/nier-automata-just-got-a-real-time-path-tracing-mod/",
-      "summary": "Сайт DSOGaming сообщил о выходе модификации с реальным временем трессировки путей (path tracing) для игры NieR: Automata. Однако полный текст статьи первоисточника оказался заблокирован защитным экраном Cloudflare, поэтому точные детали установки и авторы мода пока недоступны.",
-      "published_utc": "2026-12-31T13:01:14.308191+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Текст первоисточника полностью заблокирован защитой Cloudflare, подробности мода требуют проверки."
-    },
-    {
-      "id": "9945ef7b2c54166ed7f3",
-      "title": "PS5 homebrew adds 1080p60 gameplay streaming without a capture card",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/ps5-homebrew-adds-1080p60-gameplay-streaming-without-a-capture-card",
-      "summary": "Jailbroken PS5 consoles get browser-based gameplay streaming PS5 REBORN brings gameplay streaming to web browsers. The developers of PS5 REBORN have released version 2.1 Beta of their unofficial PlayStation 5...\nKeep on reading: PS5 homebrew adds 1080p60 gameplay streaming without a capture card",
-      "published_utc": "2026-12-31T12:37:29+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6889,7 +6873,7 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 12:28:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 13:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
@@ -6900,17 +6884,17 @@
       "last_modified": "Fri, 01 Jan 2027 12:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"9ced5a7fd5df3000a47cfd60a22e20e9\""
+      "etag": "W/\"8440fb230da31dd642d4d5f59d3952f6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b379c68-ad4\"",
-      "last_modified": "Fri, 01 Jan 2027 12:30:32 GMT"
+      "etag": "W/\"6b37a370-ad2\"",
+      "last_modified": "Fri, 01 Jan 2027 13:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 12:30:47 GMT"
+      "last_modified": "Fri, 01 Jan 2027 12:59:25 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6921,5 +6905,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T12:31:32.996523+00:00"
+  "updated_utc": "2027-01-01T13:01:40.758458+00:00"
 }
