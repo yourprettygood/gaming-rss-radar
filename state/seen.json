@@ -1,5 +1,9 @@
 {
   "seen": {
+    "7a20c97bfd70fea6b884": "2027-01-01T15:21:56+00:00",
+    "5edb69323dcac03b7599": "2027-01-01T15:04:14+00:00",
+    "aebd7eba1e2c39312779": "2027-01-01T15:04:09+00:00",
+    "941a3b27ed40f94384da": "2027-01-01T15:03:05+00:00",
     "585fb58c723d99b26044": "2027-01-01T14:56:28+00:00",
     "de8b126a3c187ef73d1f": "2027-01-01T14:28:26+00:00",
     "9f323dba3b569d01cbd7": "2027-01-01T14:00:47+00:00",
@@ -4495,11 +4499,7 @@
     "875dadecfef0cd58e602": "2026-11-25T09:44:40+00:00",
     "ce00158f67d858945f21": "2026-11-25T09:15:50+00:00",
     "9d1fc9a6dd077d39e9e0": "2026-11-24T21:40:00+00:00",
-    "0a1fa7d88540c9503aed": "2026-11-24T21:33:00+00:00",
-    "a64926c97e2d52090172": "2026-11-24T20:01:00+00:00",
-    "59073a66228debe2fc14": "2026-11-24T20:00:00+00:00",
-    "a9b213b0f8c1c1bd2fcb": "2026-11-24T19:11:45+00:00",
-    "1f38e56678a64e314e17": "2026-11-24T19:07:00+00:00"
+    "0a1fa7d88540c9503aed": "2026-11-24T21:33:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4709,6 +4709,14 @@
       "sent_utc": "2027-01-01T15:01:39.573299+00:00",
       "url": "https://videocardz.com/newz/sapphire-warns-rx-9070-xt-owners-against-using-third-party-12v-2x6-cables",
       "tier": "RED"
+    },
+    {
+      "topic": "toshihiro-nagoshi-breaks-silence-studio-closure",
+      "summary": "Toshihiro Nagoshi addresses studio closure and vows to return to roots",
+      "source": "VGC",
+      "sent_utc": "2027-01-01T15:31:44.515799+00:00",
+      "url": "https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4871,17 +4879,6 @@
       ],
       "source": "Xbox Wire",
       "first_seen_utc": "2026-12-30T17:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "15",
-        "android",
-        "hen",
-        "jailbreak",
-        "portal"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-30T15:25:52+00:00"
     },
     {
       "tokens": [
@@ -6178,9 +6175,86 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2027-01-01T14:56:28+00:00"
+    },
+    {
+      "tokens": [
+        "breaks",
+        "closure",
+        "doing",
+        "fine",
+        "his",
+        "nagoshi",
+        "on",
+        "return",
+        "roots",
+        "silence",
+        "studio",
+        "to"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2027-01-01T15:03:05+00:00"
+    },
+    {
+      "tokens": [
+        "codes",
+        "diamonds",
+        "fire",
+        "free",
+        "in",
+        "max"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2027-01-01T15:04:09+00:00"
+    },
+    {
+      "tokens": [
+        "codes",
+        "explained",
+        "promo",
+        "stalcraft",
+        "stalzone"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2027-01-01T15:05:23+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "toshihiro-nagoshi-breaks-silence-studio-closure",
+      "title": "«Со мной всё в порядке»: Тосихиро Нагоси прокомментировал закрытие студии",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/",
+      "summary": "Создатель серии Like a Dragon Тосихиро Нагоси впервые прокомментировал закрытие своей студии, заявив, что с ним всё в порядке, и пообещав вернуться к истокам. Разработчик также извинился за то, что не смог довести до релиза проект Gang of Dragon.",
+      "published_utc": "2027-01-01T15:31:44.515799+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "5edb69323dcac03b7599",
+      "title": "Free Diamonds in Free Fire—All Free Fire Redeem Codes (January 2027)",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/how-to-get-free-diamonds-in-free-fire-guide/",
+      "summary": "With this handy guide, learn how to get free Diamonds in Free Fire. What's the best method to get Free Fire Diamonds without paying?",
+      "published_utc": "2027-01-01T15:04:14+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "aebd7eba1e2c39312779",
+      "title": "Free Diamonds in Free Fire MAX—All Codes for January 2027",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/how-to-get-free-diamonds-in-free-fire-max-guide/",
+      "summary": "Are you looking for the latest active codes for Free Fire MAX Diamonds? Look no further than this guide, we've got the codes you need.",
+      "published_utc": "2027-01-01T15:04:09+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "sapphire-rx-9070-xt-third-party-cables-warning",
       "title": "Sapphire грозит аннулировать гарантию на RX 9070 XT из-за кабеля Corsair",
@@ -6729,18 +6803,6 @@
       "is_alert": true,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "38bf783e0abce5e27044",
-      "title": "Zenless Zone Zero Teases Its New Cast of Characters as Competition Hots Up in 2027",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/zenless-zone-zero-teases-its-new-cast-of-characters-as-competition-hots-up-in-2027",
-      "summary": "Time is limited.\nIn the increasingly crowded PS5 gacha game space, competition is at an all-time high.\nFollowing the recent release of the surprisingly strong Silver Palace , and with the highly anticipated Ananta a little over two weeks away, free-to-play titles are fighting for time more than ever.\nRead the full article on pushsquare.com",
-      "published_utc": "2026-12-31T15:30:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6756,28 +6818,28 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 15:00:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 15:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
       "last_modified": "Fri, 01 Jan 2027 08:22:20 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"19770586eb7fc69a318740be22362f3c\"",
-      "last_modified": "Fri, 01 Jan 2027 14:56:30 GMT"
+      "etag": "W/\"458538a50f29dd0c718cfcc5c17dedea\"",
+      "last_modified": "Fri, 01 Jan 2027 15:21:58 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"8440fb230da31dd642d4d5f59d3952f6\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b37bf91-b02\"",
-      "last_modified": "Fri, 01 Jan 2027 15:00:33 GMT"
+      "etag": "W/\"6b37c698-b35\"",
+      "last_modified": "Fri, 01 Jan 2027 15:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 14:59:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 15:26:07 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6788,5 +6850,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T15:01:40.120229+00:00"
+  "updated_utc": "2027-01-01T15:31:44.818681+00:00"
 }
