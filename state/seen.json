@@ -13,6 +13,7 @@
     "aebd7eba1e2c39312779": "2027-01-01T15:04:09+00:00",
     "941a3b27ed40f94384da": "2027-01-01T15:03:05+00:00",
     "585fb58c723d99b26044": "2027-01-01T14:56:28+00:00",
+    "3adcda83afd838b43671": "2027-01-01T14:49:01+00:00",
     "de8b126a3c187ef73d1f": "2027-01-01T14:28:26+00:00",
     "9f323dba3b569d01cbd7": "2027-01-01T14:00:47+00:00",
     "dc9194a92bc616fa2727": "2027-01-01T14:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "e026f53d41171145e622": "2026-11-25T14:55:50+00:00",
     "5cdd11b130af2a74ece4": "2026-11-25T14:15:41+00:00",
     "194b879e86ceed11dd73": "2026-11-25T14:00:12+00:00",
-    "386ed7e9ef76d5f6b107": "2026-11-25T13:51:10+00:00",
-    "ca7b40760437fdcb6d93": "2026-11-25T13:09:40+00:00"
+    "386ed7e9ef76d5f6b107": "2026-11-25T13:51:10+00:00"
   },
   "recent_alerts": [
     {
@@ -4720,28 +4720,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "12",
-        "30",
-        "blog",
-        "com",
-        "essential",
-        "ps",
-        "titles"
-      ],
-      "source": "Bluesky: Wario64",
-      "first_seen_utc": "2026-12-30T16:32:53.003000+00:00"
-    },
-    {
-      "tokens": [
-        "lineup",
-        "monthly",
-        "plus"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-30T16:42:10+00:00"
-    },
     {
       "tokens": [
         "22418",
@@ -6196,6 +6174,21 @@
       ],
       "source": "Insider Gaming",
       "first_seen_utc": "2027-01-01T16:13:25+00:00"
+    },
+    {
+      "tokens": [
+        "7",
+        "9800hx3d",
+        "amd",
+        "laptop",
+        "mechrevo",
+        "possibly",
+        "ryzen",
+        "teases",
+        "x3d"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2027-01-01T14:49:01+00:00"
     }
   ],
   "brief_pool": [
@@ -6352,6 +6345,18 @@
       "url": "https://insider-gaming.com/metro-2039-devs-undesirable-russian-government/",
       "summary": "The Russian government has branded 4A Games and Metro 'undesirable' mere weeks before the game is scheduled to be released.",
       "published_utc": "2027-01-01T14:56:28+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "3adcda83afd838b43671",
+      "title": "MECHREVO teases new AMD X3D gaming laptop, possibly featuring Ryzen 7 9800HX3D",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/mechrevo-teases-new-amd-x3d-gaming-laptop-possibly-featuring-ryzen-7-9800hx3d",
+      "summary": "AMD's eight-core X3D mobile CPU could debut this month MECHREVO has teased its new Jiaolong 16 Pro gaming laptop, set to debut this month. The company confirms that the system...\nKeep on reading: MECHREVO teases new AMD X3D gaming laptop, possibly featuring Ryzen 7 9800HX3D",
+      "published_utc": "2027-01-01T14:49:01+00:00",
       "tier": "T1",
       "is_alert": false,
       "is_reddit": false,
@@ -6747,30 +6752,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "eeb3b3f3ac7faa23931c",
-      "title": "26-year-old 3dfx Voodoo 5 runs Painkiller at 44 FPS thanks to new graphics driver",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/26-year-old-3dfx-voodoo-5-runs-painkiller-at-44-fps-thanks-to-new-graphics-driver",
-      "summary": "ReinventFX brings new capabilities to 26-year-old 3dfx graphics cards HotHardware has shared a demonstration of Painkiller running on a 3dfx Voodoo 5 5500 PCI graphics card. The 2004 game does...\nKeep on reading: 26-year-old 3dfx Voodoo 5 runs Painkiller at 44 FPS thanks to new graphics driver",
-      "published_utc": "2026-12-31T16:55:55+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "4118af554066b5cc6f4e",
-      "title": "The Order 1886 PC Gets Support for Ray Tracing Ambient Occlusion",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/pc-ports/the-order-1886-pc-gets-support-for-ray-tracing-ambient-occlusion/",
-      "summary": "Seecto has released a new fork of the unofficial PC port of The Order 1886, The Order 1886 RTX Enhanced, which adds support for Ray Tracing. To be more precise, the game now supports ray-traced ambient occlusion. So, let’s take a closer look at it. The Order 1886 RTX Enhanced brings new upscaling tools, ray … Continue reading The Order 1886 PC Gets Support for Ray Tracing Ambient Occlusion →",
-      "published_utc": "2026-12-31T16:43:18+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6786,7 +6767,7 @@
       "last_modified": "Fri, 01 Jan 2027 16:00:00 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 16:28:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 16:54:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
@@ -6800,14 +6781,14 @@
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b37d4a8-b34\"",
-      "last_modified": "Fri, 01 Jan 2027 16:30:32 GMT"
+      "etag": "W/\"6b37da84-b35\"",
+      "last_modified": "Fri, 01 Jan 2027 16:55:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 16:30:15 GMT"
+      "last_modified": "Fri, 01 Jan 2027 16:56:58 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6818,5 +6799,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T16:31:03.460881+00:00"
+  "updated_utc": "2027-01-01T16:57:46.365326+00:00"
 }
