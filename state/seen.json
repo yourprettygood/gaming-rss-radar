@@ -1,5 +1,10 @@
 {
   "seen": {
+    "1a8540c46fe99099cb55": "2027-01-01T12:19:15+00:00",
+    "036aa928177f7597a4e4": "2027-01-01T12:00:00+00:00",
+    "066972d98cebe8f2cf9d": "2027-01-01T12:00:00+00:00",
+    "af9749854414c474ad53": "2027-01-01T12:00:00+00:00",
+    "40f339a8307c2bc66910": "2027-01-01T10:22:09+00:00",
     "9b76865d84d2c948cfe5": "2027-01-01T10:00:00+00:00",
     "15a9548c5933e6a246d0": "2027-01-01T09:16:11+00:00",
     "1b83689c9c233e2387d7": "2027-01-01T09:00:00+00:00",
@@ -4494,12 +4499,7 @@
     "2e9b067c631dcb3a6bc4": "2026-11-24T15:01:33+00:00",
     "a13cbd1d4cd75823993c": "2026-11-24T14:24:00+00:00",
     "d34d69c543f4ff9b675f": "2026-11-24T14:00:11+00:00",
-    "115698721303d7fe4efd": "2026-11-24T12:18:30+00:00",
-    "51eb5b40a9f2acd2e6e6": "2026-11-24T11:44:10+00:00",
-    "95c31975a4c4936c4283": "2026-11-24T10:50:00+00:00",
-    "994ae6d84affd1737ff0": "2026-11-23T22:35:00+00:00",
-    "c6783c49c912b9b60781": "2026-11-23T22:29:00+00:00",
-    "739da457a34334738c14": "2026-11-23T22:03:00+00:00"
+    "115698721303d7fe4efd": "2026-11-24T12:18:30+00:00"
   },
   "recent_alerts": [
     {
@@ -4701,6 +4701,14 @@
       "sent_utc": "2027-01-01T10:31:24.735318+00:00",
       "url": "https://videocardz.com/newz/amd-rdna-5-driver-reportedly-supports-up-to-192-compute-units-medusa-igpu-specs-surface",
       "tier": "RED"
+    },
+    {
+      "topic": "resistance-fall-of-man-unofficial-pc-port",
+      "summary": "PS3 exclusive Resistance Fall of Man unofficial PC port released",
+      "source": "DSOGaming",
+      "sent_utc": "2027-01-01T12:31:32.575878+00:00",
+      "url": "https://www.dsogaming.com/news/ps3-exclusive-resistance-fall-of-man-gets-unofficial-pc-port/",
+      "tier": "RED"
     }
   ],
   "reminded_events": {
@@ -4712,23 +4720,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "6",
-        "difficult",
-        "gta",
-        "in",
-        "maintain",
-        "much",
-        "relationship",
-        "rockstar",
-        "secret",
-        "to",
-        "tweak"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-30T12:30:00+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -4770,24 +4761,6 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2026-12-30T14:00:03+00:00"
-    },
-    {
-      "tokens": [
-        "3dmark",
-        "5090",
-        "back",
-        "break",
-        "geforce",
-        "is",
-        "nvidia",
-        "records",
-        "rtx",
-        "sli",
-        "support",
-        "to"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-30T12:16:57+00:00"
     },
     {
       "tokens": [
@@ -6167,9 +6140,114 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2027-01-01T09:16:11+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "bar",
+        "calique",
+        "find",
+        "gta",
+        "how",
+        "in",
+        "location",
+        "nudist",
+        "rooftop",
+        "to"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2026-12-31T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "55",
+        "arc",
+        "b580",
+        "gains",
+        "in",
+        "intel",
+        "linux",
+        "on",
+        "one",
+        "performance",
+        "year"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2027-01-01T10:22:09+00:00"
+    },
+    {
+      "tokens": [
+        "11",
+        "best",
+        "in",
+        "remakes",
+        "remasters"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2027-01-01T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "accessories",
+        "guide",
+        "upcoming"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2027-01-01T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "exclusive",
+        "man",
+        "of",
+        "port",
+        "ps3",
+        "resistance",
+        "unofficial"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2027-01-01T12:19:15+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "resistance-fall-of-man-unofficial-pc-port",
+      "title": "Эксклюзив с PS3 Resistance: Fall of Man получил неофициальный порт на ПК",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/news/ps3-exclusive-resistance-fall-of-man-gets-unofficial-pc-port/",
+      "summary": "Неофициальный нативный порт шутера Resistance: Fall of Man на ПК создал моддер Simon3Sarkis. Проект поддерживает разрешение до 240 FPS, технологии NVIDIA DLSS, HDR и ультраширокие мониторы.",
+      "published_utc": "2027-01-01T12:31:32.575878+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "✅ Подтверждено (Wccftech, GameGPU)"
+    },
+    {
+      "id": "066972d98cebe8f2cf9d",
+      "title": "11 Best Remakes and Remasters Releasing in 2027",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/11-best-remakes-and-remasters-releasing-in-2027/",
+      "summary": "Here's a detailed guide listing out all the major remake/remasters that players should surely look forward to in 2027.",
+      "published_utc": "2027-01-01T12:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "af9749854414c474ad53",
+      "title": "Guide: Upcoming Nintendo Switch 2 Games & Accessories For January & February 2027",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-january-and-february-2027",
+      "summary": "Ravenous.\nAs we enter a whole new year, you may be thinking you've got time to catch your breath after a barnstorming 2026. Watch out, though, because 2027 is bringing out some big guns from the off.\nNorth America is getting its first official release of SNES classic Terranigma in just a fortnight, alongside a return of Danganronpa . Samus returns once more with a diabolical appetite in Metroid Ravenous a couple of w",
+      "published_utc": "2027-01-01T12:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "amd-rdna-5-driver-192-compute-units-medusa-igpu",
       "title": "Драйвер AMD намекает на монструозную графику RDNA 5 со 192 блоками CU",
@@ -6182,6 +6260,18 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: VideoCardz"
+    },
+    {
+      "id": "40f339a8307c2bc66910",
+      "title": "Intel Arc B580 gains 55% performance on Linux in one year",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/intel-arc-b580-gains-55-performance-on-linux-in-one-year",
+      "summary": "Intel Battlemage benefits from a year of Linux driver updates Phoronix has published a year-end performance comparison of the Intel Arc B580 graphics card under Linux. The Battlemage GPU is...\nKeep on reading: Intel Arc B580 gains 55% performance on Linux in one year",
+      "published_utc": "2027-01-01T10:22:09+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "9b76865d84d2c948cfe5",
@@ -6784,30 +6874,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "292c1c9c471b3ddc7759",
-      "title": "Grand Theft Auto 6 PC Path Tracing Mod Version 0.4.1 Released",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/grand-theft-auto-6-pc-path-tracing-mod-version-0-4-1-released/",
-      "summary": "Modder ‘noasden’ released Version 0.4.1 of VIPT, a mod that adds real-time Path Tracing to the unofficial PC ports of Grand Theft Auto 6. So, let’s see what this new version brings to the table. For starters, VIPT 0.4.1 comes with a new F1 menu that is now sharp at all screen sizes. It shows … Continue reading Grand Theft Auto 6 PC Path Tracing Mod Version 0.4.1 Released →",
-      "published_utc": "2026-12-31T12:29:58+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "44e816b2fe6af24c4c14",
-      "title": "Final Fantasy 7: Rebirth Shader Injector 3.0 Available for Download",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/mods/final-fantasy-7-rebirth-shader-injector-3-0-available-for-download/",
-      "summary": "Modder ‘David Matos’ has just released Shader Injector 3.0 for Final Fantasy 7: Rebirth. This mod aims to greatly improve the graphics of Final Fantasy 7: Rebirth. So, if you are planning to replay it, you should definitely use it. Shader Injector 3.0 adds new lighting, better shadows, improved reflections, and many image tweaks. It … Continue reading Final Fantasy 7: Rebirth Shader Injector 3.0 Available for Downloa",
-      "published_utc": "2026-12-31T12:16:28+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6823,28 +6889,28 @@
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 11:58:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 12:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"1aa8276d9d7d657fefd3d0fc7f801172\"",
       "last_modified": "Fri, 01 Jan 2027 08:22:20 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"06dfe5166ac525470ba4436cab4f1559\"",
-      "last_modified": "Fri, 01 Jan 2027 10:00:00 GMT"
+      "etag": "W/\"6c8f946110dd42d9f322456f4af40c42\"",
+      "last_modified": "Fri, 01 Jan 2027 12:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"acf63a53ea0baa48b09301fd5d7f0d10\""
+      "etag": "W/\"9ced5a7fd5df3000a47cfd60a22e20e9\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b379560-ad2\"",
-      "last_modified": "Fri, 01 Jan 2027 12:00:32 GMT"
+      "etag": "W/\"6b379c68-ad4\"",
+      "last_modified": "Fri, 01 Jan 2027 12:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 12:00:54 GMT"
+      "last_modified": "Fri, 01 Jan 2027 12:30:47 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6855,5 +6921,5 @@
     }
   },
   "last_events_sync_utc": "2026-12-31T23:00:55.636290+00:00",
-  "updated_utc": "2027-01-01T12:00:59.101323+00:00"
+  "updated_utc": "2027-01-01T12:31:32.996523+00:00"
 }
