@@ -1,5 +1,7 @@
 {
   "seen": {
+    "fe2144552adf6c411a9f": "2027-01-02T07:47:16+00:00",
+    "ace602e4b5d1a9cf8a38": "2027-01-02T07:36:33+00:00",
     "945def767134ea3cc875": "2027-01-02T07:00:00+00:00",
     "736d9dd2126144d57885": "2027-01-02T06:50:45+00:00",
     "512691d142f59adbe463": "2027-01-02T06:23:55+00:00",
@@ -4497,9 +4499,7 @@
     "ff3d95817d0325502177": "2026-11-26T10:46:10+00:00",
     "431c240da1ac69a1b2d1": "2026-11-26T10:07:50+00:00",
     "a3a89cf21c6b99d06339": "2026-11-26T09:40:10+00:00",
-    "b160aaee4a9f33bcfde5": "2026-11-26T02:57:00+00:00",
-    "114821d7b9d9f0ba23db": "2026-11-26T01:09:00+00:00",
-    "b7e0724f5f6cccbdf376": "2026-11-26T01:01:10+00:00"
+    "b160aaee4a9f33bcfde5": "2026-11-26T02:57:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4709,6 +4709,22 @@
       "sent_utc": "2027-01-01T21:31:33.383351+00:00",
       "url": "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/",
       "tier": "RED"
+    },
+    {
+      "topic": "bloodborne-unofficial-pc-port-1-9-10-450-fps",
+      "summary": "Bloodborne unofficial PC port version 1.9.10 released",
+      "source": "DSOGaming",
+      "sent_utc": "2027-01-02T08:01:14.656440+00:00",
+      "url": "https://www.dsogaming.com/patches/bloodborne-unofficial-pc-port-1-9-10-brings-massive-performance-improvements/",
+      "tier": "RED"
+    },
+    {
+      "topic": "steel-battalion-xbox-exclusive-unofficial-pc-port",
+      "summary": "Capcom Xbox exclusive Steel Battalion ported to PC",
+      "source": "DSOGaming",
+      "sent_utc": "2027-01-02T08:01:14.656440+00:00",
+      "url": "https://www.dsogaming.com/pc-ports/capcoms-xbox-exclusive-steel-battalion-ported-to-pc/",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -6214,9 +6230,62 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2027-01-02T07:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "battalion",
+        "capcom",
+        "exclusive",
+        "ported",
+        "steel",
+        "to"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2027-01-02T07:36:33+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "10",
+        "9",
+        "bloodborne",
+        "brings",
+        "improvements",
+        "massive",
+        "performance",
+        "port",
+        "unofficial"
+      ],
+      "source": "DSOGaming",
+      "first_seen_utc": "2027-01-02T07:47:16+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "bloodborne-unofficial-pc-port-1-9-10-450-fps",
+      "title": "Вышла новая версия 1.9.10 неофициального порта Bloodborne на ПК",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/patches/bloodborne-unofficial-pc-port-1-9-10-brings-massive-performance-improvements/",
+      "summary": "Состоялся релиз неофициального ПК-порта Bloodborne версии 1.9.10, принесшего значительные улучшения производительности игры.",
+      "published_utc": "2027-01-02T08:01:14.656440+00:00",
+      "tier": "RED",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {},
+      "verification_ru": "🔎 Первоисточник: DSOGaming"
+    },
+    {
+      "id": "steel-battalion-xbox-exclusive-unofficial-pc-port",
+      "title": "Эксклюзив с Xbox: культовый симулятор Steel Battalion от Capcom портировали на ПК",
+      "source": "DSOGaming",
+      "url": "https://www.dsogaming.com/pc-ports/capcoms-xbox-exclusive-steel-battalion-ported-to-pc/",
+      "summary": "Классический эксклюзивный проект Steel Battalion от компании Capcom был успешно перенесен на персональные компьютеры силами энтузиастов.",
+      "published_utc": "2027-01-02T08:01:14.656440+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "945def767134ea3cc875",
       "title": "Rumour: LEGO Star Wars: The Skywalker Saga Switch 2 Physical Release Spotted",
@@ -6803,7 +6872,7 @@
       "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 02 Jan 2027 07:26:00 GMT"
+      "last_modified": "Sat, 02 Jan 2027 07:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"bcaca1d7049a82ec7e0b3160b8f79faf\"",
@@ -6814,17 +6883,17 @@
       "last_modified": "Fri, 01 Jan 2027 21:27:18 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"5c1aaf666a6de403c9e79fef78e2f3e4\""
+      "etag": "W/\"e02ddeaa5a300b74132ed4b9dd5316ff\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b38a798-b35\"",
-      "last_modified": "Sat, 02 Jan 2027 07:30:32 GMT"
+      "etag": "W/\"6b38aea0-b34\"",
+      "last_modified": "Sat, 02 Jan 2027 08:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 02 Jan 2027 07:27:16 GMT"
+      "last_modified": "Sat, 02 Jan 2027 07:59:08 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6835,5 +6904,5 @@
     }
   },
   "last_events_sync_utc": "2027-01-01T23:30:44.345199+00:00",
-  "updated_utc": "2027-01-02T07:30:56.141518+00:00"
+  "updated_utc": "2027-01-02T08:01:15.314643+00:00"
 }
