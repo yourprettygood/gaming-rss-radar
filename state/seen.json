@@ -6793,18 +6793,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "🔎 Первоисточник: VideoCardz"
-    },
-    {
-      "id": "40f339a8307c2bc66910",
-      "title": "Intel Arc B580 gains 55% performance on Linux in one year",
-      "source": "VideoCardz",
-      "url": "https://videocardz.com/newz/intel-arc-b580-gains-55-performance-on-linux-in-one-year",
-      "summary": "Intel Battlemage benefits from a year of Linux driver updates Phoronix has published a year-end performance comparison of the Intel Arc B580 graphics card under Linux. The Battlemage GPU is...\nKeep on reading: Intel Arc B580 gains 55% performance on Linux in one year",
-      "published_utc": "2027-01-01T10:22:09+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6820,7 +6808,7 @@
       "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 02 Jan 2027 10:08:00 GMT"
+      "last_modified": "Sat, 02 Jan 2027 10:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"bcaca1d7049a82ec7e0b3160b8f79faf\"",
@@ -6834,14 +6822,14 @@
       "etag": "W/\"e02ddeaa5a300b74132ed4b9dd5316ff\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b38cd18-b35\"",
-      "last_modified": "Sat, 02 Jan 2027 10:10:32 GMT"
+      "etag": "W/\"6b38d1c8-b35\"",
+      "last_modified": "Sat, 02 Jan 2027 10:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 02 Jan 2027 10:12:48 GMT"
+      "last_modified": "Sat, 02 Jan 2027 10:30:48 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6852,5 +6840,5 @@
     }
   },
   "last_events_sync_utc": "2027-01-01T23:30:44.345199+00:00",
-  "updated_utc": "2027-01-02T10:12:52.717712+00:00"
+  "updated_utc": "2027-01-02T10:30:54.871598+00:00"
 }
