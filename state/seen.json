@@ -4722,31 +4722,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "getting",
-        "ghost",
-        "legends",
-        "of",
-        "plus",
-        "ps",
-        "standalone",
-        "yotei"
-      ],
-      "source": "Push Square",
-      "first_seen_utc": "2026-12-31T00:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "best",
-        "japan",
-        "of",
-        "physical",
-        "selling"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-31T00:00:00+00:00"
-    },
-    {
-      "tokens": [
         "2x2",
         "action",
         "chunsoft",
@@ -6685,19 +6660,6 @@
         "reposts": 1,
         "replies": 1
       }
-    },
-    {
-      "id": "steam-most-profitable-games-2026-valve",
-      "title": "Valve опубликовала список самых прибыльных игр в Steam за 2026 год",
-      "source": "MP1st",
-      "url": "https://mp1st.com/news/steam-reveals-most-profitable-games-in-2026",
-      "summary": "Valve подвела финансовые итоги 2026 года в Steam, разделив самые прибыльные игры на четыре категории: Platinum, Gold, Silver и Bronze. В платиновую категорию вошли Crimson Desert, Resident Evil Requiem, Phantom Blade Zero, WARDOGS, AION 2, Call of Duty: Modern Warfare 4, Meccha Chameleon, Slay the Spire II, EA SPORTS FC 27, Subnautica 2, Forza Horizon 6 и Assassin’s Creed Black Flag Resynced. Игры внутри категорий не",
-      "published_utc": "2027-01-01T00:01:09.413636+00:00",
-      "tier": "HOT",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "Данные основаны на официальном годовом отчете Valve о доходах в Steam за 2026 год"
     }
   ],
   "feed_cache": {
@@ -6713,7 +6675,7 @@
       "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Fri, 01 Jan 2027 23:28:00 GMT"
+      "last_modified": "Fri, 01 Jan 2027 23:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"db3288e77a01b81e30312f651287545d\"",
@@ -6727,14 +6689,14 @@
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b383718-b35\"",
-      "last_modified": "Fri, 01 Jan 2027 23:30:32 GMT"
+      "etag": "W/\"6b383e21-b35\"",
+      "last_modified": "Sat, 02 Jan 2027 00:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Fri, 01 Jan 2027 23:29:49 GMT"
+      "last_modified": "Fri, 01 Jan 2027 23:56:13 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6745,5 +6707,5 @@
     }
   },
   "last_events_sync_utc": "2027-01-01T23:30:44.345199+00:00",
-  "updated_utc": "2027-01-01T23:31:13.237079+00:00"
+  "updated_utc": "2027-01-02T00:01:13.762244+00:00"
 }
