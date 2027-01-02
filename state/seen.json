@@ -4730,20 +4730,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "1299",
-        "31",
-        "answers",
-        "connections",
-        "hints",
-        "nyt",
-        "thursday",
-        "today"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-31T09:40:43+00:00"
-    },
-    {
-      "tokens": [
         "feature",
         "predictions",
         "results"
@@ -5622,18 +5608,6 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2027-01-01T11:40:04+00:00"
-    },
-    {
-      "tokens": [
-        "become",
-        "esports",
-        "in",
-        "love",
-        "see",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-31T10:00:00+00:00"
     },
     {
       "tokens": [
@@ -6847,18 +6821,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "9b76865d84d2c948cfe5",
-      "title": "Five Major Updates in 2027 Crucial To The Future of Esports",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/five-major-esports-updates-in-2027/",
-      "summary": "Here are five major updates which should have you very excited for esports in 2027, including ENC and new versions of LoL and Rocket League",
-      "published_utc": "2027-01-01T10:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6874,7 +6836,7 @@
       "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 02 Jan 2027 09:30:00 GMT"
+      "last_modified": "Sat, 02 Jan 2027 09:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"bcaca1d7049a82ec7e0b3160b8f79faf\"",
@@ -6888,14 +6850,14 @@
       "etag": "W/\"e02ddeaa5a300b74132ed4b9dd5316ff\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b38c3b8-b35\"",
-      "last_modified": "Sat, 02 Jan 2027 09:30:32 GMT"
+      "etag": "W/\"6b38cac0-b34\"",
+      "last_modified": "Sat, 02 Jan 2027 10:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 02 Jan 2027 09:30:49 GMT"
+      "last_modified": "Sat, 02 Jan 2027 10:00:57 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6906,5 +6868,5 @@
     }
   },
   "last_events_sync_utc": "2027-01-01T23:30:44.345199+00:00",
-  "updated_utc": "2027-01-02T09:30:56.974610+00:00"
+  "updated_utc": "2027-01-02T10:01:02.256630+00:00"
 }
