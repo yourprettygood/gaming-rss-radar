@@ -4503,14 +4503,6 @@
   },
   "recent_alerts": [
     {
-      "topic": "stalker-2-second-dlc-teaser-2027",
-      "summary": "GSC Game World teases next STALKER 2 DLC for 2027 release",
-      "source": "Insider Gaming",
-      "sent_utc": "2026-12-30T13:31:57.774935+00:00",
-      "url": "https://insider-gaming.com/stalker-2-dlc-trailer-uploaded-gsc-game-world/",
-      "tier": "HOT"
-    },
-    {
       "topic": "nvidia-rtx-5090-unofficial-sli-mod-3dmark",
       "summary": "Overclockers unlock unofficial SLI support on dual RTX 5090 GPUs",
       "source": "VideoCardz",
@@ -4761,47 +4753,6 @@
     "steam-awards-2026-winners": "2027-01-02T13:00:51.928193+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "extra",
-        "fate",
-        "movie",
-        "opening",
-        "record"
-      ],
-      "source": "Gematsu",
-      "first_seen_utc": "2026-12-31T13:59:30+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "did",
-        "gta",
-        "hype",
-        "in",
-        "live",
-        "review",
-        "to",
-        "up",
-        "year"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-31T14:00:00+00:00"
-    },
-    {
-      "tokens": [
-        "2",
-        "another",
-        "be",
-        "duskbloods",
-        "like",
-        "might",
-        "never",
-        "there"
-      ],
-      "source": "VGC",
-      "first_seen_utc": "2026-12-31T14:00:42+00:00"
-    },
     {
       "tokens": [
         "2",
@@ -6217,18 +6168,6 @@
     },
     {
       "tokens": [
-        "1",
-        "2",
-        "anticipated",
-        "guide",
-        "in",
-        "most"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-31T14:00:00+00:00"
-    },
-    {
-      "tokens": [
         "120hz",
         "27",
         "4k",
@@ -6972,42 +6911,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "Подтверждено тестами Джеффа Гирлинга с использованием адаптера ADT-Link UT3G USB4-to-PCIe."
-    },
-    {
-      "id": "9f323dba3b569d01cbd7",
-      "title": "Clockwork Revolution has more riding on it than developer InXile may have hoped",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/clockwork-revolution-has-more-riding-on-it-than-developer-inxile-may-have-hoped/",
-      "summary": "2027 Preview: As the second console exclusive since Xbox's U-turn, the pressure is on it to deliver…\nSource",
-      "published_utc": "2027-01-01T14:00:47+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "dc9194a92bc616fa2727",
-      "title": "Insider Gaming’s Game of the Year 2026",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/insider-gamings-game-of-the-year-2026/",
-      "summary": "It's time to reveal which game Insider Gaming has given its Game of the Year award to, and it's a big game indeed.",
-      "published_utc": "2027-01-01T14:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "fc5e6d7306061b8dfc32",
-      "title": "Feature: The Master Of Multiplayer - Finally Playing N64's Only 8-Player Game",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/features/the-master-of-multiplayer-finally-playing-n64s-only-8-player-game",
-      "summary": "Nintendo's friend machine.\nOver the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in June. Enjoy!\nRead the full article on nintendolife.com",
-      "published_utc": "2027-01-01T14:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -7023,28 +6926,28 @@
       "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 02 Jan 2027 13:28:00 GMT"
+      "last_modified": "Sat, 02 Jan 2027 13:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"bcaca1d7049a82ec7e0b3160b8f79faf\"",
       "last_modified": "Sat, 02 Jan 2027 04:15:12 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"3df7881274443ef6943c5e107bcb604d\"",
-      "last_modified": "Sat, 02 Jan 2027 13:06:51 GMT"
+      "etag": "W/\"38391c82f12a7e550104cf144f61e8ee\"",
+      "last_modified": "Sat, 02 Jan 2027 13:56:45 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"ee2bf8204af346136b966607d4c6a6d3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b38fbf8-b6a\"",
-      "last_modified": "Sat, 02 Jan 2027 13:30:32 GMT"
+      "etag": "W/\"6b390300-b67\"",
+      "last_modified": "Sat, 02 Jan 2027 14:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 02 Jan 2027 12:37:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 02 Jan 2027 13:30:51 GMT"
+      "last_modified": "Sat, 02 Jan 2027 14:00:04 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7055,5 +6958,5 @@
     }
   },
   "last_events_sync_utc": "2027-01-01T23:30:44.345199+00:00",
-  "updated_utc": "2027-01-02T13:31:35.570415+00:00"
+  "updated_utc": "2027-01-02T14:00:57.868810+00:00"
 }
