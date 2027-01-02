@@ -1,5 +1,6 @@
 {
   "seen": {
+    "945def767134ea3cc875": "2027-01-02T07:00:00+00:00",
     "736d9dd2126144d57885": "2027-01-02T06:50:45+00:00",
     "512691d142f59adbe463": "2027-01-02T06:23:55+00:00",
     "90bc5987555f1ee92b37": "2027-01-02T02:00:00+00:00",
@@ -4498,8 +4499,7 @@
     "a3a89cf21c6b99d06339": "2026-11-26T09:40:10+00:00",
     "b160aaee4a9f33bcfde5": "2026-11-26T02:57:00+00:00",
     "114821d7b9d9f0ba23db": "2026-11-26T01:09:00+00:00",
-    "b7e0724f5f6cccbdf376": "2026-11-26T01:01:10+00:00",
-    "6b21f3eaeac5c1a0210a": "2026-11-26T00:38:00+00:00"
+    "b7e0724f5f6cccbdf376": "2026-11-26T01:01:10+00:00"
   },
   "recent_alerts": [
     {
@@ -6199,9 +6199,36 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2027-01-02T06:50:45+00:00"
+    },
+    {
+      "tokens": [
+        "2",
+        "lego",
+        "physical",
+        "rumour",
+        "saga",
+        "skywalker",
+        "spotted",
+        "star",
+        "wars"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2027-01-02T07:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "945def767134ea3cc875",
+      "title": "Rumour: LEGO Star Wars: The Skywalker Saga Switch 2 Physical Release Spotted",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2027/01/rumour-lego-star-wars-the-skywalker-saga-switch-2-physical-release-spotted",
+      "summary": "Hello there!\nAt a convention in Zurich in 2025, LEGO Star Wars: The Skywalker Saga was spotted on a Switch 2 banner alongside multiple other LEGO titles.\nIn what might be an update, physical boxes for a Switch 2 version of the title are now reportedly appearing in GameStop . The same retailer is also apparently taking pre-orders, but there are no details about the price, release date, card format or potential upgrade",
+      "published_utc": "2027-01-02T07:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "736d9dd2126144d57885",
       "title": "Play Classics Metal Gear Solid and Street of Rage in First-Person with VR",
@@ -6761,18 +6788,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "d6b1d7a262395c144c7b",
-      "title": "Imaginarium Theater 7.3 Guide (January 2027) for Genshin Impact–Best Teams, Strategy, & More",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/genshin-impact-imaginarium-theater-7-3-guide-january-2027/",
-      "summary": "Here is a complete guide on how to beat the Imaginarium Theater 7.3 January cycle in Genshin Impact on Lunar Mode difficulty.",
-      "published_utc": "2027-01-01T07:20:58+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6788,7 +6803,7 @@
       "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 02 Jan 2027 07:00:00 GMT"
+      "last_modified": "Sat, 02 Jan 2027 07:26:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"bcaca1d7049a82ec7e0b3160b8f79faf\"",
@@ -6799,17 +6814,17 @@
       "last_modified": "Fri, 01 Jan 2027 21:27:18 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"a9d3ef7888ca1d48acdaab8bcdb97d99\""
+      "etag": "W/\"5c1aaf666a6de403c9e79fef78e2f3e4\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b38a090-b34\"",
-      "last_modified": "Sat, 02 Jan 2027 07:00:32 GMT"
+      "etag": "W/\"6b38a798-b35\"",
+      "last_modified": "Sat, 02 Jan 2027 07:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 02 Jan 2027 07:00:33 GMT"
+      "last_modified": "Sat, 02 Jan 2027 07:27:16 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6820,5 +6835,5 @@
     }
   },
   "last_events_sync_utc": "2027-01-01T23:30:44.345199+00:00",
-  "updated_utc": "2027-01-02T07:01:02.886663+00:00"
+  "updated_utc": "2027-01-02T07:30:56.141518+00:00"
 }
