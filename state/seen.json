@@ -1,5 +1,6 @@
 {
   "seen": {
+    "911d014cbdbfab3d9e50": "2027-01-02T01:00:00+00:00",
     "759dec05d001aa297da6": "2027-01-02T00:00:00+00:00",
     "1b68bfaa85dc2be97e25": "2027-01-02T00:00:00+00:00",
     "459ade2c2b2e3d7cecfd": "2027-01-01T23:57:50+00:00",
@@ -4498,8 +4499,7 @@
     "6b21f3eaeac5c1a0210a": "2026-11-26T00:38:00+00:00",
     "41eed6d704689aa935a8": "2026-11-25T22:39:00+00:00",
     "5bbe998b0ede49ec803a": "2026-11-25T20:48:20+00:00",
-    "5cfe280c530120451b89": "2026-11-25T20:40:00+00:00",
-    "d1b7ebab1fd4fc050d94": "2026-11-25T20:19:40+00:00"
+    "5cfe280c530120451b89": "2026-11-25T20:40:00+00:00"
   },
   "recent_alerts": [
     {
@@ -6153,9 +6153,37 @@
       ],
       "source": "Nintendo Life",
       "first_seen_utc": "2027-01-02T00:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "an",
+        "denpa",
+        "f2p",
+        "getting",
+        "is",
+        "men",
+        "offline",
+        "version"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2027-01-02T01:00:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "911d014cbdbfab3d9e50",
+      "title": "Switch 1 & 2 F2P 'The New Denpa Men' Is Getting An Offline Version",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version",
+      "summary": "Services ended last month.\nLast year, the free-to-play title The New Denpa Men got a Switch 2 version, and this was followed by the news in December that its online service would be ending.\nNow, in another update, developer and publisher Genius Sonority has confirmed an offline version of the role-playing game is in development.\nRead the full article on nintendolife.com",
+      "published_utc": "2027-01-02T01:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "759dec05d001aa297da6",
       "title": "Talking Point: What Are You Playing This Weekend? - Issue 665",
@@ -6722,7 +6750,7 @@
       "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 02 Jan 2027 00:58:00 GMT"
+      "last_modified": "Sat, 02 Jan 2027 01:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"db3288e77a01b81e30312f651287545d\"",
@@ -6736,14 +6764,14 @@
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b384c31-b34\"",
-      "last_modified": "Sat, 02 Jan 2027 01:00:33 GMT"
+      "etag": "W/\"6b385338-b35\"",
+      "last_modified": "Sat, 02 Jan 2027 01:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 02 Jan 2027 00:59:10 GMT"
+      "last_modified": "Sat, 02 Jan 2027 01:30:33 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6754,5 +6782,5 @@
     }
   },
   "last_events_sync_utc": "2027-01-01T23:30:44.345199+00:00",
-  "updated_utc": "2027-01-02T01:01:15.960325+00:00"
+  "updated_utc": "2027-01-02T01:30:58.552458+00:00"
 }
