@@ -1,5 +1,7 @@
 {
   "seen": {
+    "be59f585cb7a8bb261ba": "2027-01-02T12:44:44+00:00",
+    "53bed84d54ebcd1261e0": "2027-01-02T12:37:10+00:00",
     "9b2b3c3859712c660ae3": "2027-01-02T12:03:00+00:00",
     "e9add41492e3613aff39": "2027-01-02T12:00:00+00:00",
     "72f542a0dc5d5dc1c986": "2027-01-02T12:00:00+00:00",
@@ -11,6 +13,7 @@
     "5684768a5cddf544dbe7": "2027-01-02T11:06:14+00:00",
     "ce4486968550640083b6": "2027-01-02T10:48:26+00:00",
     "1e3da7a30f62dc42bd01": "2027-01-02T10:32:14.922000+00:00",
+    "55d8cd5982832bf912d2": "2027-01-02T10:01:10+00:00",
     "e82e0fb0719b041aee66": "2027-01-02T10:00:00+00:00",
     "1108efc43d30b3e14d34": "2027-01-02T09:18:01+00:00",
     "5fc22b96ec2d0287578f": "2027-01-02T09:11:55+00:00",
@@ -4496,10 +4499,7 @@
     "060e007cd209c2bbe9f4": "2026-11-26T16:46:30+00:00",
     "da96119232a917b70c72": "2026-11-26T15:56:00+00:00",
     "3319f4708be665c57bc8": "2026-11-26T15:32:20+00:00",
-    "0a3144b9204d6c3042b7": "2026-11-26T15:29:00+00:00",
-    "88fba369914bd4a79cc8": "2026-11-26T15:17:42+00:00",
-    "21723286d67f2ceb4a28": "2026-11-26T15:04:00+00:00",
-    "18efd1deb3c5f93a83b0": "2026-11-26T14:59:10+00:00"
+    "0a3144b9204d6c3042b7": "2026-11-26T15:29:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4749,42 +4749,10 @@
     "overwatch-hudson-launch": "2026-12-08T13:00:57.080438+00:00",
     "nvidia-huang-congress-and-dotd": "2026-12-09T11:01:00.822243+00:00",
     "the-game-awards-2026-live": "2026-12-10T19:30:48.874532+00:00",
-    "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
+    "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00",
+    "steam-awards-2026-winners": "2027-01-02T13:00:51.928193+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "automata",
-        "got",
-        "just",
-        "mod",
-        "nier",
-        "path",
-        "real",
-        "time",
-        "tracing"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-31T12:45:46+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "2",
-        "60",
-        "america",
-        "best",
-        "discounted",
-        "guide",
-        "hits",
-        "in",
-        "north",
-        "of",
-        "play"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-31T13:00:00+00:00"
-    },
     {
       "tokens": [
         "3",
@@ -4904,19 +4872,6 @@
       ],
       "source": "Gematsu",
       "first_seen_utc": "2026-12-31T14:14:44+00:00"
-    },
-    {
-      "tokens": [
-        "1080p60",
-        "adds",
-        "capture",
-        "card",
-        "homebrew",
-        "streaming",
-        "without"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-31T12:37:29+00:00"
     },
     {
       "tokens": [
@@ -6313,9 +6268,97 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2027-01-02T12:03:00+00:00"
+    },
+    {
+      "tokens": [
+        "1",
+        "2",
+        "anticipated",
+        "guide",
+        "in",
+        "most"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2026-12-31T14:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "120hz",
+        "27",
+        "4k",
+        "599",
+        "99",
+        "available",
+        "inch",
+        "inkjet",
+        "is",
+        "monitor",
+        "msi",
+        "oled"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2027-01-02T10:01:10+00:00"
+    },
+    {
+      "tokens": [
+        "advance",
+        "asha",
+        "be",
+        "believes",
+        "bigger",
+        "ceo",
+        "helps",
+        "how",
+        "in",
+        "it",
+        "sharma",
+        "superintelligence"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2027-01-02T12:37:10+00:00"
+    },
+    {
+      "tokens": [
+        "ai",
+        "breaking",
+        "ceo",
+        "discovery",
+        "due",
+        "explosion",
+        "in",
+        "is",
+        "to",
+        "warns"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2027-01-02T12:44:44+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "be59f585cb7a8bb261ba",
+      "title": "Xbox CEO warns game discovery is ‘breaking’ due to explosion in AI games",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/xbox-ceo-warns-game-discovery-is-breaking-due-to-explosion-in-ai-games/",
+      "summary": "Asha Sharma believes gaming will improve due to the use of AI, but “this change will be hard”…\nSource",
+      "published_utc": "2027-01-02T12:44:44+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "53bed84d54ebcd1261e0",
+      "title": "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\"",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027",
+      "summary": "Xbox CEO Asha Sharma has used her New Year message to suggest that the \"bigger story\" for gaming in 2027 will be how it \"continues to advance superintelligence\".\nRead more",
+      "published_utc": "2027-01-02T12:37:10+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "ps-plus-january-2027-games-lineup",
       "title": "Январская подборка PS Plus: Ghost of Yōtei Legends, Kena и Tails of Iron 2",
@@ -6428,6 +6471,18 @@
         "reposts": 0,
         "replies": 2
       }
+    },
+    {
+      "id": "55d8cd5982832bf912d2",
+      "title": "MSI’s 27-inch 4K 120Hz inkjet-printed OLED monitor is now available for $599.99",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/msis-27-inch-4k-120hz-inkjet-printed-oled-monitor-is-now-available-for-599-99",
+      "summary": "MSI's first IJP OLED monitor reaches US retail MSI has started selling its PRO MAX OLED 271UPJW12 monitor through its official US store. The monitor is priced at $599.99 and...\nKeep on reading: MSI’s 27-inch 4K 120Hz inkjet-printed OLED monitor is now available for $599.99",
+      "published_utc": "2027-01-02T10:01:10+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
     },
     {
       "id": "1108efc43d30b3e14d34",
@@ -6978,7 +7033,7 @@
       "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 02 Jan 2027 12:28:00 GMT"
+      "last_modified": "Sat, 02 Jan 2027 13:00:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"bcaca1d7049a82ec7e0b3160b8f79faf\"",
@@ -6992,14 +7047,14 @@
       "etag": "W/\"ee2bf8204af346136b966607d4c6a6d3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b38ede8-b5e\"",
-      "last_modified": "Sat, 02 Jan 2027 12:30:32 GMT"
+      "etag": "W/\"6b38f4f0-b6a\"",
+      "last_modified": "Sat, 02 Jan 2027 13:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Sat, 02 Jan 2027 12:03:00 GMT"
+      "last_modified": "Sat, 02 Jan 2027 12:37:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 02 Jan 2027 12:29:33 GMT"
+      "last_modified": "Sat, 02 Jan 2027 12:59:24 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7010,5 +7065,5 @@
     }
   },
   "last_events_sync_utc": "2027-01-01T23:30:44.345199+00:00",
-  "updated_utc": "2027-01-02T12:31:43.043778+00:00"
+  "updated_utc": "2027-01-02T13:01:27.584928+00:00"
 }
