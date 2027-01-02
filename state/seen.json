@@ -4738,20 +4738,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "alan",
-        "another",
-        "director",
-        "of",
-        "possibility",
-        "remedy",
-        "teases",
-        "wake"
-      ],
-      "source": "MP1st",
-      "first_seen_utc": "2026-12-31T08:14:13+00:00"
-    },
-    {
-      "tokens": [
         "1299",
         "31",
         "answers",
@@ -6872,7 +6858,7 @@
       "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 02 Jan 2027 07:58:00 GMT"
+      "last_modified": "Sat, 02 Jan 2027 08:30:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"bcaca1d7049a82ec7e0b3160b8f79faf\"",
@@ -6886,14 +6872,14 @@
       "etag": "W/\"e02ddeaa5a300b74132ed4b9dd5316ff\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b38aea0-b34\"",
-      "last_modified": "Sat, 02 Jan 2027 08:00:32 GMT"
+      "etag": "W/\"6b38b5a8-b35\"",
+      "last_modified": "Sat, 02 Jan 2027 08:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 02 Jan 2027 07:59:08 GMT"
+      "last_modified": "Sat, 02 Jan 2027 08:26:34 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6904,5 +6890,5 @@
     }
   },
   "last_events_sync_utc": "2027-01-01T23:30:44.345199+00:00",
-  "updated_utc": "2027-01-02T08:01:15.314643+00:00"
+  "updated_utc": "2027-01-02T08:31:11.801118+00:00"
 }
