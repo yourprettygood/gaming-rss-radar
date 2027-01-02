@@ -1,5 +1,9 @@
 {
   "seen": {
+    "9b2b3c3859712c660ae3": "2027-01-02T12:03:00+00:00",
+    "e9add41492e3613aff39": "2027-01-02T12:00:00+00:00",
+    "72f542a0dc5d5dc1c986": "2027-01-02T12:00:00+00:00",
+    "e2a3c2415cf70af2f0fe": "2027-01-02T12:00:00+00:00",
     "d0ecd8502955d18a0105": "2027-01-02T11:36:35+00:00",
     "7df82ee6f4499397bcd9": "2027-01-02T11:28:45+00:00",
     "e7259dd23409f32fca75": "2027-01-02T11:24:59+00:00",
@@ -4495,11 +4499,7 @@
     "0a3144b9204d6c3042b7": "2026-11-26T15:29:00+00:00",
     "88fba369914bd4a79cc8": "2026-11-26T15:17:42+00:00",
     "21723286d67f2ceb4a28": "2026-11-26T15:04:00+00:00",
-    "18efd1deb3c5f93a83b0": "2026-11-26T14:59:10+00:00",
-    "91e61014b851c093e94f": "2026-11-26T14:56:23+00:00",
-    "70ef9c0117a2090ed363": "2026-11-26T14:52:55+00:00",
-    "0fe61e39a8900a9b9621": "2026-11-26T14:51:00+00:00",
-    "acf872cb10f7e6ff7daa": "2026-11-26T14:46:00+00:00"
+    "18efd1deb3c5f93a83b0": "2026-11-26T14:59:10+00:00"
   },
   "recent_alerts": [
     {
@@ -4733,6 +4733,14 @@
       "sent_utc": "2027-01-02T11:31:31.068264+00:00",
       "url": "https://www.dsogaming.com/mods/skyrim-just-got-continuous-3d-lods-and-virtualized-meshlet-geometry-similar-to-unreal-engine-5s-nanite/",
       "tier": "HOT"
+    },
+    {
+      "topic": "ps-plus-january-2027-games-lineup",
+      "summary": "PlayStation Plus January 2027 monthly games lineup announced featuring Ghost of Yōtei Legends",
+      "source": "Eurogamer",
+      "sent_utc": "2027-01-02T12:31:42.018484+00:00",
+      "url": "https://www.eurogamer.net/playstation-plus-january-2027-ghost-of-yotei-legends-kena-party-animals",
+      "tier": "HOT"
     }
   ],
   "reminded_events": {
@@ -4744,40 +4752,6 @@
     "steam-winter-sale-and-awards-2026": "2026-12-17T13:00:57.449821+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "0",
-        "3",
-        "7",
-        "available",
-        "download",
-        "fantasy",
-        "final",
-        "injector",
-        "rebirth",
-        "shader"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-31T12:16:28+00:00"
-    },
-    {
-      "tokens": [
-        "0",
-        "1",
-        "4",
-        "6",
-        "auto",
-        "grand",
-        "mod",
-        "path",
-        "released",
-        "theft",
-        "tracing",
-        "version"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-31T12:29:58+00:00"
-    },
     {
       "tokens": [
         "automata",
@@ -6277,9 +6251,107 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2027-01-02T11:36:35+00:00"
+    },
+    {
+      "tokens": [
+        "6",
+        "boat",
+        "find",
+        "gta",
+        "how",
+        "in",
+        "location",
+        "nudist",
+        "party",
+        "to",
+        "topless",
+        "yachts"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2027-01-01T16:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "at",
+        "emea",
+        "every",
+        "kickoff",
+        "player",
+        "vct"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2027-01-02T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "20",
+        "galaxy",
+        "it",
+        "mario",
+        "me",
+        "nearly",
+        "opinion",
+        "orbit",
+        "to",
+        "took",
+        "years"
+      ],
+      "source": "Nintendo Life",
+      "first_seen_utc": "2027-01-02T12:00:00+00:00"
+    },
+    {
+      "tokens": [
+        "bridge",
+        "ghost",
+        "include",
+        "kena",
+        "legends",
+        "of",
+        "plus",
+        "spirits",
+        "tei"
+      ],
+      "source": "Eurogamer",
+      "first_seen_utc": "2027-01-02T12:03:00+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "ps-plus-january-2027-games-lineup",
+      "title": "Январская подборка PS Plus: Ghost of Yōtei Legends, Kena и Tails of Iron 2",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/playstation-plus-january-2027-ghost-of-yotei-legends-kena-party-animals",
+      "summary": "Sony анонсировала январскую раздачу PS Plus (с 5 января по 1 февраля 2027 года), куда вошли Kena: Bridge of Spirits, Tails of Iron 2: Whiskers of Winter, Party Animals и Ghost of Yōtei Legends. Мультиплеер Ghost of Yōtei от Sucker Punch отдают в виде отдельного режима без одиночной кампании: в нём есть кооператив на четверых, 4 класса (Samurai, Archer, Mercenary, Shinobi), сюжетные миссии на двоих и рейд.",
+      "published_utc": "2027-01-02T12:31:42.018484+00:00",
+      "tier": "HOT",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "72f542a0dc5d5dc1c986",
+      "title": "Every Player at VCT 2027 EMEA Kickoff",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/every-player-at-vct-2027-emea-kickoff/",
+      "summary": "If you haven't kept up with all the Valorant roster moves, don't worry. We have every player on every roster at VCT 2027 EMEA Kickoff.",
+      "published_utc": "2027-01-02T12:00:00+00:00",
+      "tier": "T1",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "e2a3c2415cf70af2f0fe",
+      "title": "Opinion: It Took Me Nearly 20 Years To Fall Into Mario Galaxy's Orbit",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/features/opinion-it-took-me-nearly-20-years-to-fall-into-mario-galaxys-orbit",
+      "summary": "Just one click away.\nOver the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in May. Enjoy!\nThe Launch Stars in Super Mario Galaxy are pure cinema, from that spinning wind-up with the quick arpeggio to that compressed pause before a cannon-blast hurl into an arc unknown.\nRead the full article on nintendolife.co",
+      "published_utc": "2027-01-02T12:00:00+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "d0ecd8502955d18a0105",
       "title": "Russia brands Metro 2039 studio 4A Games as ‘undesirable’ organization",
@@ -6891,19 +6963,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Wccftech, GameGPU, IGN India, TechPowerUp)"
-    },
-    {
-      "id": "resistance-fall-of-man-unofficial-pc-port",
-      "title": "Эксклюзив с PS3 Resistance: Fall of Man получил неофициальный порт на ПК",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/news/ps3-exclusive-resistance-fall-of-man-gets-unofficial-pc-port/",
-      "summary": "Неофициальный нативный порт шутера Resistance: Fall of Man на ПК создал моддер Simon3Sarkis. Проект поддерживает разрешение до 240 FPS, технологии NVIDIA DLSS, HDR и ультраширокие мониторы.",
-      "published_utc": "2027-01-01T12:31:32.575878+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Wccftech, GameGPU)"
     }
   ],
   "feed_cache": {
@@ -6919,28 +6978,28 @@
       "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 02 Jan 2027 11:58:00 GMT"
+      "last_modified": "Sat, 02 Jan 2027 12:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"bcaca1d7049a82ec7e0b3160b8f79faf\"",
       "last_modified": "Sat, 02 Jan 2027 04:15:12 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"93047f4bc5c1a98ad64af39aba7c77dd\"",
-      "last_modified": "Sat, 02 Jan 2027 09:18:02 GMT"
+      "etag": "W/\"59e6e8e894d118b63ad4defce6b2e3e9\"",
+      "last_modified": "Sat, 02 Jan 2027 12:00:00 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"ee2bf8204af346136b966607d4c6a6d3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b38e6e0-b5d\"",
-      "last_modified": "Sat, 02 Jan 2027 12:00:32 GMT"
+      "etag": "W/\"6b38ede8-b5e\"",
+      "last_modified": "Sat, 02 Jan 2027 12:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
-      "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
+      "last_modified": "Sat, 02 Jan 2027 12:03:00 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 02 Jan 2027 11:55:57 GMT"
+      "last_modified": "Sat, 02 Jan 2027 12:29:33 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6951,5 +7010,5 @@
     }
   },
   "last_events_sync_utc": "2027-01-01T23:30:44.345199+00:00",
-  "updated_utc": "2027-01-02T12:00:58.824747+00:00"
+  "updated_utc": "2027-01-02T12:31:43.043778+00:00"
 }
