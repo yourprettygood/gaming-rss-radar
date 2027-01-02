@@ -4722,23 +4722,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "2x2",
-        "action",
-        "chunsoft",
-        "danganronpa",
-        "firm",
-        "leaks",
-        "responds",
-        "spike",
-        "take",
-        "to",
-        "we"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-31T01:00:00+00:00"
-    },
-    {
-      "tokens": [
         "arcade",
         "archives",
         "corporation",
@@ -6724,22 +6707,6 @@
         "reposts": 14,
         "replies": 6
       }
-    },
-    {
-      "id": "769e1219976e9ccc0171",
-      "title": "Happy New Year! 🎉",
-      "source": "Bluesky: Tom Warren",
-      "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n5yxovl7xc2n",
-      "summary": "Happy New Year! 🎉\n\na big thank you to everyone who’s taken the time to read and share my work over the past year. I really, really appreciate the support\n\nhere’s to another year of trying to make sense of a tech industry that's changing faster than ever before! 🥂\n[Bluesky engagement: 32 likes, 1 reposts, 1 replies]",
-      "published_utc": "2027-01-01T00:42:22.042000+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {
-        "likes": 32,
-        "reposts": 1,
-        "replies": 1
-      }
     }
   ],
   "feed_cache": {
@@ -6755,7 +6722,7 @@
       "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 02 Jan 2027 00:30:00 GMT"
+      "last_modified": "Sat, 02 Jan 2027 00:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"db3288e77a01b81e30312f651287545d\"",
@@ -6769,14 +6736,14 @@
       "etag": "W/\"53f768e154056c32a971c2e3e1d9206d\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b384528-b34\"",
-      "last_modified": "Sat, 02 Jan 2027 00:30:32 GMT"
+      "etag": "W/\"6b384c31-b34\"",
+      "last_modified": "Sat, 02 Jan 2027 01:00:33 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 02 Jan 2027 00:25:53 GMT"
+      "last_modified": "Sat, 02 Jan 2027 00:59:10 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6787,5 +6754,5 @@
     }
   },
   "last_events_sync_utc": "2027-01-01T23:30:44.345199+00:00",
-  "updated_utc": "2027-01-02T00:30:51.272848+00:00"
+  "updated_utc": "2027-01-02T01:01:15.960325+00:00"
 }
