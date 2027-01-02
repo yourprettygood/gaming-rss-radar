@@ -1,5 +1,6 @@
 {
   "seen": {
+    "d0ecd8502955d18a0105": "2027-01-02T11:36:35+00:00",
     "7df82ee6f4499397bcd9": "2027-01-02T11:28:45+00:00",
     "e7259dd23409f32fca75": "2027-01-02T11:24:59+00:00",
     "fb54ae784a5297fadc4a": "2027-01-02T11:11:04+00:00",
@@ -4498,8 +4499,7 @@
     "91e61014b851c093e94f": "2026-11-26T14:56:23+00:00",
     "70ef9c0117a2090ed363": "2026-11-26T14:52:55+00:00",
     "0fe61e39a8900a9b9621": "2026-11-26T14:51:00+00:00",
-    "acf872cb10f7e6ff7daa": "2026-11-26T14:46:00+00:00",
-    "9c16bf339e162e535bde": "2026-11-26T14:41:00+00:00"
+    "acf872cb10f7e6ff7daa": "2026-11-26T14:46:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4746,18 +4746,6 @@
   "seen_titles": [
     {
       "tokens": [
-        "backlog",
-        "binning",
-        "enough",
-        "in",
-        "opinion",
-        "ve"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-31T12:00:00+00:00"
-    },
-    {
-      "tokens": [
         "0",
         "3",
         "7",
@@ -4851,24 +4839,6 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2026-12-31T13:16:26+00:00"
-    },
-    {
-      "tokens": [
-        "1",
-        "50",
-        "69",
-        "adds",
-        "efficiency",
-        "geforce",
-        "hwmonitor",
-        "intel",
-        "lake",
-        "monitoring",
-        "nova",
-        "rtx"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-31T11:37:09+00:00"
     },
     {
       "tokens": [
@@ -5490,23 +5460,6 @@
       ],
       "source": "VideoCardz",
       "first_seen_utc": "2027-01-01T09:16:11+00:00"
-    },
-    {
-      "tokens": [
-        "6",
-        "bar",
-        "calique",
-        "find",
-        "gta",
-        "how",
-        "in",
-        "location",
-        "nudist",
-        "rooftop",
-        "to"
-      ],
-      "source": "Insider Gaming",
-      "first_seen_utc": "2026-12-31T12:00:00+00:00"
     },
     {
       "tokens": [
@@ -6309,9 +6262,36 @@
       ],
       "source": "DSOGaming",
       "first_seen_utc": "2027-01-02T11:28:45+00:00"
+    },
+    {
+      "tokens": [
+        "2039",
+        "4a",
+        "as",
+        "brands",
+        "metro",
+        "organization",
+        "russia",
+        "studio",
+        "undesirable"
+      ],
+      "source": "VGC",
+      "first_seen_utc": "2027-01-02T11:36:35+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "d0ecd8502955d18a0105",
+      "title": "Russia brands Metro 2039 studio 4A Games as ‘undesirable’ organization",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/russia-brands-metro-2039-studio-4a-games-as-undesirable-organization/",
+      "summary": "Russian players and streamers are potentially at risk if they support Metro 2039…\nSource",
+      "published_utc": "2027-01-02T11:36:35+00:00",
+      "tier": "T2",
+      "is_alert": false,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "infamous-second-son-unofficial-pc-port-ray-tracing",
       "title": "Эксклюзив PlayStation 4 inFAMOUS Second Son неофициально портировали на ПК",
@@ -6924,30 +6904,6 @@
       "is_reddit": false,
       "engagement": {},
       "verification_ru": "✅ Подтверждено (Wccftech, GameGPU)"
-    },
-    {
-      "id": "066972d98cebe8f2cf9d",
-      "title": "11 Best Remakes and Remasters Releasing in 2027",
-      "source": "Insider Gaming",
-      "url": "https://insider-gaming.com/11-best-remakes-and-remasters-releasing-in-2027/",
-      "summary": "Here's a detailed guide listing out all the major remake/remasters that players should surely look forward to in 2027.",
-      "published_utc": "2027-01-01T12:00:00+00:00",
-      "tier": "T1",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
-    },
-    {
-      "id": "af9749854414c474ad53",
-      "title": "Guide: Upcoming Nintendo Switch 2 Games & Accessories For January & February 2027",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-january-and-february-2027",
-      "summary": "Ravenous.\nAs we enter a whole new year, you may be thinking you've got time to catch your breath after a barnstorming 2026. Watch out, though, because 2027 is bringing out some big guns from the off.\nNorth America is getting its first official release of SNES classic Terranigma in just a fortnight, alongside a return of Danganronpa . Samus returns once more with a diabolical appetite in Metroid Ravenous a couple of w",
-      "published_utc": "2027-01-01T12:00:00+00:00",
-      "tier": "T2",
-      "is_alert": false,
-      "is_reddit": false,
-      "engagement": {}
     }
   ],
   "feed_cache": {
@@ -6963,7 +6919,7 @@
       "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 02 Jan 2027 11:28:00 GMT"
+      "last_modified": "Sat, 02 Jan 2027 11:58:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"bcaca1d7049a82ec7e0b3160b8f79faf\"",
@@ -6974,17 +6930,17 @@
       "last_modified": "Sat, 02 Jan 2027 09:18:02 GMT"
     },
     "https://www.dsogaming.com/feed/": {
-      "etag": "W/\"c80f90cb3550136e1ded560294c33352\""
+      "etag": "W/\"ee2bf8204af346136b966607d4c6a6d3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b38dfd8-b4f\"",
-      "last_modified": "Sat, 02 Jan 2027 11:30:32 GMT"
+      "etag": "W/\"6b38e6e0-b5d\"",
+      "last_modified": "Sat, 02 Jan 2027 12:00:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Thu, 31 Dec 2026 17:24:40 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 02 Jan 2027 11:30:47 GMT"
+      "last_modified": "Sat, 02 Jan 2027 11:55:57 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -6995,5 +6951,5 @@
     }
   },
   "last_events_sync_utc": "2027-01-01T23:30:44.345199+00:00",
-  "updated_utc": "2027-01-02T11:31:31.531582+00:00"
+  "updated_utc": "2027-01-02T12:00:58.824747+00:00"
 }
