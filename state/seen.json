@@ -1,5 +1,6 @@
 {
   "seen": {
+    "db2b8323b8a2a6e6a1ed": "2027-01-02T13:05:53+00:00",
     "be59f585cb7a8bb261ba": "2027-01-02T12:44:44+00:00",
     "53bed84d54ebcd1261e0": "2027-01-02T12:37:10+00:00",
     "9b2b3c3859712c660ae3": "2027-01-02T12:03:00+00:00",
@@ -8,6 +9,7 @@
     "e2a3c2415cf70af2f0fe": "2027-01-02T12:00:00+00:00",
     "d0ecd8502955d18a0105": "2027-01-02T11:36:35+00:00",
     "7df82ee6f4499397bcd9": "2027-01-02T11:28:45+00:00",
+    "56a02e5e17283cc9e7b5": "2027-01-02T11:25:43+00:00",
     "e7259dd23409f32fca75": "2027-01-02T11:24:59+00:00",
     "fb54ae784a5297fadc4a": "2027-01-02T11:11:04+00:00",
     "5684768a5cddf544dbe7": "2027-01-02T11:06:14+00:00",
@@ -4497,9 +4499,7 @@
     "bff955a2d9ba465f8d9f": "2026-11-26T17:07:50+00:00",
     "cf8fdc33f1e3255222a4": "2026-11-26T17:07:00+00:00",
     "060e007cd209c2bbe9f4": "2026-11-26T16:46:30+00:00",
-    "da96119232a917b70c72": "2026-11-26T15:56:00+00:00",
-    "3319f4708be665c57bc8": "2026-11-26T15:32:20+00:00",
-    "0a3144b9204d6c3042b7": "2026-11-26T15:29:00+00:00"
+    "da96119232a917b70c72": "2026-11-26T15:56:00+00:00"
   },
   "recent_alerts": [
     {
@@ -4741,6 +4741,14 @@
       "sent_utc": "2027-01-02T12:31:42.018484+00:00",
       "url": "https://www.eurogamer.net/playstation-plus-january-2027-ghost-of-yotei-legends-kena-party-animals",
       "tier": "HOT"
+    },
+    {
+      "topic": "spt-tarkov-nikita-buyanov-response",
+      "summary": "Nikita Buyanov addresses SPT cease-and-desist and promises official modding",
+      "source": "Insider Gaming",
+      "sent_utc": "2027-01-02T13:31:35.046818+00:00",
+      "url": "https://insider-gaming.com/nikita-tarkov-head-spt-situation/",
+      "tier": "UPDATE"
     }
   ],
   "reminded_events": {
@@ -4753,52 +4761,6 @@
     "steam-awards-2026-winners": "2027-01-02T13:00:51.928193+00:00"
   },
   "seen_titles": [
-    {
-      "tokens": [
-        "3",
-        "5",
-        "brings",
-        "campaign",
-        "conversion",
-        "cutscenes",
-        "gta",
-        "map",
-        "mod",
-        "to",
-        "total"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-31T13:02:25+00:00"
-    },
-    {
-      "tokens": [
-        "3d",
-        "classic",
-        "is",
-        "of",
-        "snes",
-        "zero"
-      ],
-      "source": "DSOGaming",
-      "first_seen_utc": "2026-12-31T13:16:26+00:00"
-    },
-    {
-      "tokens": [
-        "but",
-        "connected",
-        "domain",
-        "in",
-        "is",
-        "next",
-        "place",
-        "queen",
-        "take",
-        "universe",
-        "unlikely"
-      ],
-      "source": "Nintendo Life",
-      "first_seen_utc": "2026-12-31T13:30:00+00:00"
-    },
     {
       "tokens": [
         "extra",
@@ -4888,22 +4850,6 @@
       ],
       "source": "Eurogamer",
       "first_seen_utc": "2026-12-31T14:57:00+00:00"
-    },
-    {
-      "tokens": [
-        "157",
-        "1650",
-        "cores",
-        "cuda",
-        "geforce",
-        "gtx",
-        "modder",
-        "on",
-        "tensor",
-        "unlocks"
-      ],
-      "source": "VideoCardz",
-      "first_seen_utc": "2026-12-31T13:27:01+00:00"
     },
     {
       "tokens": [
@@ -6332,9 +6278,54 @@
       ],
       "source": "VGC",
       "first_seen_utc": "2027-01-02T12:44:44+00:00"
+    },
+    {
+      "tokens": [
+        "000",
+        "192gb",
+        "6",
+        "aoostar",
+        "china",
+        "costs",
+        "in",
+        "mini",
+        "nex",
+        "ram"
+      ],
+      "source": "VideoCardz",
+      "first_seen_utc": "2027-01-02T11:25:43+00:00"
+    },
+    {
+      "tokens": [
+        "addresses",
+        "anyone",
+        "don",
+        "head",
+        "situation",
+        "spt",
+        "tarkov",
+        "to",
+        "upset",
+        "want",
+        "we"
+      ],
+      "source": "Insider Gaming",
+      "first_seen_utc": "2027-01-02T13:05:53+00:00"
     }
   ],
   "brief_pool": [
+    {
+      "id": "spt-tarkov-nikita-buyanov-response",
+      "title": "Никита Буянов прокомментировал закрытие SPT: BSG отложит иск и обещает официальные моды",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/nikita-tarkov-head-spt-situation/",
+      "summary": "Разработчики модификации Single Player Tushonka (ранее SPT) начали закрывать репозитории после получения вимоги о прекращении нарушений (cease-and-desist) от Battlestate Games. Глава студии Никита Буянов заявил, что BSG пока приостановит юридические действия против мода и не хочет разрушать моддерское сообщество, но их расстраивает нелегальный разбор исходного кода игры. Буянов и дизайн-менеджер BSG Сергей Домонтович",
+      "published_utc": "2027-01-02T13:31:35.046818+00:00",
+      "tier": "UPDATE",
+      "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
     {
       "id": "be59f585cb7a8bb261ba",
       "title": "Xbox CEO warns game discovery is ‘breaking’ due to explosion in AI games",
@@ -6429,6 +6420,18 @@
       "published_utc": "2027-01-02T11:31:31.068264+00:00",
       "tier": "HOT",
       "is_alert": true,
+      "is_reddit": false,
+      "engagement": {}
+    },
+    {
+      "id": "56a02e5e17283cc9e7b5",
+      "title": "AOOSTAR NEX S mini-PC with 192GB RAM costs $6,000 in China",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/aoostar-nex-s-mini-pc-with-192gb-ram-costs-6000-in-china",
+      "summary": "AOOSTAR's Gorgon Halo mini-PC gets Chinese pricing AOOSTAR has reportedly opened preorders for its NEX S mini-PC in China. The configuration with 192GB of LPDDR5X-8533 memory and a 2TB PCIe...\nKeep on reading: AOOSTAR NEX S mini-PC with 192GB RAM costs $6,000 in China",
+      "published_utc": "2027-01-02T11:25:43+00:00",
+      "tier": "T1",
+      "is_alert": false,
       "is_reddit": false,
       "engagement": {}
     },
@@ -7005,19 +7008,6 @@
       "is_alert": false,
       "is_reddit": false,
       "engagement": {}
-    },
-    {
-      "id": "ghost-of-yotei-unofficial-pc-port-40fps",
-      "title": "Неофициальный порт Ghost of Yotei на ПК уже выдает больше 40 FPS",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/pc-ports/ghost-of-yotei-unofficial-pc-port-runs-at-over-40-fps/",
-      "summary": "Энтузиасты разрабатывают неофициальный порт Ghost of Yotei на базе эмулятора KytyPS5. В текущей рабочей версии игра выдает от 40 до 65 кадров в секунду в нагруженных сценах с поддержкой DLSS, трассировки лучей и генерации кадров.",
-      "published_utc": "2027-01-01T13:01:40.394506+00:00",
-      "tier": "RED",
-      "is_alert": true,
-      "is_reddit": false,
-      "engagement": {},
-      "verification_ru": "✅ Подтверждено (Wccftech, GameGPU, IGN India, TechPowerUp)"
     }
   ],
   "feed_cache": {
@@ -7033,28 +7023,28 @@
       "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT"
     },
     "https://store.steampowered.com/feeds/news.xml": {
-      "last_modified": "Sat, 02 Jan 2027 13:00:00 GMT"
+      "last_modified": "Sat, 02 Jan 2027 13:28:00 GMT"
     },
     "https://www.gematsu.com/feed": {
       "etag": "\"bcaca1d7049a82ec7e0b3160b8f79faf\"",
       "last_modified": "Sat, 02 Jan 2027 04:15:12 GMT"
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"59e6e8e894d118b63ad4defce6b2e3e9\"",
-      "last_modified": "Sat, 02 Jan 2027 12:00:00 GMT"
+      "etag": "W/\"3df7881274443ef6943c5e107bcb604d\"",
+      "last_modified": "Sat, 02 Jan 2027 13:06:51 GMT"
     },
     "https://www.dsogaming.com/feed/": {
       "etag": "W/\"ee2bf8204af346136b966607d4c6a6d3\""
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "W/\"6b38f4f0-b6a\"",
-      "last_modified": "Sat, 02 Jan 2027 13:00:32 GMT"
+      "etag": "W/\"6b38fbf8-b6a\"",
+      "last_modified": "Sat, 02 Jan 2027 13:30:32 GMT"
     },
     "https://www.eurogamer.net/feed/news": {
       "last_modified": "Sat, 02 Jan 2027 12:37:10 GMT"
     },
     "https://mp1st.com/feed": {
-      "last_modified": "Sat, 02 Jan 2027 12:59:24 GMT"
+      "last_modified": "Sat, 02 Jan 2027 13:30:51 GMT"
     },
     "https://rockstarintel.com/feed/": {
       "etag": "\"6c059c5341c58b722b21e99ee0592aa2\"",
@@ -7065,5 +7055,5 @@
     }
   },
   "last_events_sync_utc": "2027-01-01T23:30:44.345199+00:00",
-  "updated_utc": "2027-01-02T13:01:27.584928+00:00"
+  "updated_utc": "2027-01-02T13:31:35.570415+00:00"
 }
